@@ -3371,6 +3371,54 @@ def thumb_open_brl():
     ], "note": "Editorial composite; logo for identification only; no endorsement by B3 or the participating banks implied."}
 
 
+def thumb_binance_bhutan():
+    """Maroon and saffron board: Binance logo (Wikimedia Commons, identification only) and the flag of Bhutan
+    (Wikimedia Commons, public domain) above a drawn four-step licensing path: in-principle approval (done),
+    conditions, full license, operations. Facts: Binance announcement, Nov. 28, 2026."""
+    binance = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    flag = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/9/91/Flag_of_Bhutan.svg", CACHE/"flag-of-bhutan.svg")).convert("RGBA")
+    base = gradient_bg(top=(92, 22, 30), bottom=(34, 8, 14))
+    d = Draw(base)
+    saf, ink, mute, green, grey = (255, 196, 37), (255, 244, 232), (242, 190, 170), (74, 222, 128), (150, 110, 110)
+    paste_contain(base, binance, (24, 20, 44, 40), pad=2)
+    d = Draw(base)
+    d.text((78, 28), "BINANCE · BHUTAN", font=font(FONT_B, 20), fill=saf)
+    d.text((26, 76), "Gelephu Central Bank gives", font=font(FONT_B, 22), fill=ink)
+    d.text((26, 106), "in-principle approval for an Asia hub", font=font(FONT_B, 22), fill=ink)
+    # flag with thin frame
+    d.rounded_rectangle([498, 22, 616, 102], radius=6, fill=(255, 255, 255))
+    paste_contain(base, flag, (500, 24, 114, 76), pad=0)
+    d = Draw(base)
+    # four-step path
+    steps = [("In-principle", "approval", True), ("Meet the", "conditions", False), ("Full", "license", False), ("Operations", "start", False)]
+    xs = [80, 240, 400, 560]
+    y = 200
+    d.line([(xs[0], y), (xs[-1], y)], fill=(110, 50, 58), width=6)
+    d.line([(xs[0], y), (xs[0] + 80, y)], fill=green, width=6)
+    for i, (a, b_, done) in enumerate(steps):
+        x = xs[i]
+        if done:
+            d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=green)
+            d.line([(x - 10, y + 1), (x - 3, y + 9), (x + 11, y - 8)], fill=(20, 60, 30), width=5)
+        else:
+            d.ellipse([x - 20, y - 20, x + 20, y + 20], fill=(52, 14, 20), outline=grey, width=3)
+            tw = d.textlength(str(i + 1), font=font(FONT_B, 18)); d.text((x - tw / 2, y - 11), str(i + 1), font=font(FONT_B, 18), fill=mute)
+        col = green if done else mute
+        for j, t in enumerate((a, b_)):
+            tw = d.textlength(t, font=font(FONT_B if done else FONT_R, 15))
+            d.text((x - tw / 2, y + 32 + j * 20), t, font=font(FONT_B if done else FONT_R, 15), fill=col)
+    d.text((xs[0] - 40, y - 54), "DONE NOV. 28", font=font(FONT_B, 12), fill=green)
+    d.text((xs[1] - 30, y - 54), "STILL AHEAD, NO DATES GIVEN", font=font(FONT_B, 12), fill=mute)
+    d.rounded_rectangle([26, 292, 614, 320], radius=9, fill=(52, 14, 20), outline=(130, 60, 66), width=1)
+    d.text((38, 299), "Not a full license yet · plus a non-binding USDT payments deal with DK Bank and Tether", font=font(FONT_R, 11), fill=ink)
+    d.text((26, 332), "Logo: Binance (Wikimedia Commons) · flag of Bhutan (Wikimedia Commons, public domain) · source: Binance", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance"},
+        {"file": "Flag_of_Bhutan.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg", "credit": "Wikimedia Commons"},
+        {"file": "Binance Secures In-Principle Approval in Gelephu Mindfulness City (2026-11-28)", "license": "Facts cited", "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302952037.html", "credit": "Binance"},
+    ], "note": "Editorial composite; logo for identification only; no endorsement by Binance or the Gelephu Central Bank implied."}
+
+
 def thumb_safu_usdc_swap():
     """Binance-black board: Binance logo (Wikimedia Commons, identification only), Bitcoin logo and Circle USDC logo
     (Wikimedia Commons) in a drawn two-way swap diagram: 7,500 BTC out of SAFU, 500 million USDC in.
@@ -3464,6 +3512,7 @@ def thumb_wlfi_crash():
 
 
 BUILDERS = {
+    "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026": thumb_binance_bhutan,
     "binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026": thumb_safu_usdc_swap,
     "wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026": thumb_wlfi_crash,
     "bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026": thumb_btc_slip_stocks_rally,

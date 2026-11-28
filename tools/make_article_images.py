@@ -6790,8 +6790,67 @@ def build_wlfi_crash():
     ]
 
 
+BHUTAN_SLUG = "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026"
+
+
+def build_binance_bhutan():
+    d = OUT / BHUTAN_SLUG
+    cmp_ = make_compare_card(
+        d / "compare-binance-gelephu-approved-vs-pending",
+        "Binance in Gelephu, Bhutan: status on Nov. 28, 2026",
+        "Done",
+        "Still needed",
+        [
+            ("Approval", "In-principle approval from the Gelephu Central Bank", "A full license"),
+            ("Agreement", "Cooperation deal with the city, signed in Bangkok", "Meet the bank's conditions (not published)"),
+            ("Plans", "Asia hub, local hiring and training", "No launch date or product list yet"),
+        ],
+        footer="Source: Binance announcement, Nov. 28, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-binance-bhutan-2025-2026",
+        "Binance and Bhutan",
+        [
+            ("May 2025", "Binance Pay and DK Bank start crypto tourism payments", (96, 165, 250)),
+            ("Nov. 1, 2026", "Royal decree creates the Gelephu Central Bank", (251, 191, 36)),
+            ("Nov. 28", "Binance gets in-principle approval for an Asia hub", GREEN),
+            ("Nov. 28", "Non-binding USDT payments deal with DK Bank, Tether", ORANGE),
+        ],
+        footer="Sources: Binance; Binance Pay, DK Bank and Tether; The Bhutanese",
+        margin=170, wrap_w=230,
+    )
+    return [
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card of Binance's status in Gelephu, Bhutan on Nov. 28, 2026. Done: in-principle approval from the Gelephu Central Bank, a cooperation deal with the city signed in Bangkok, and plans for an Asia hub with local hiring and training. Still needed: a full license, meeting the bank's conditions, which are not published, and a launch date or product list", {
+            "es": "Tarjeta comparativa de la situación de Binance en Gelephu, Bután, el 28 de noviembre de 2026. Hecho: aprobación de principio del Banco Central de Gelephu, un acuerdo de cooperación con la ciudad firmado en Bangkok y planes para un centro en Asia con contratación y formación local. Pendiente: una licencia completa, cumplir las condiciones del banco, que no se han publicado, y una fecha de lanzamiento o lista de productos",
+            "pt": "Cartão comparativo da situação da Binance em Gelephu, Butão, em 28 de novembro de 2026. Feito: aprovação preliminar do Banco Central de Gelephu, um acordo de cooperação com a cidade assinado em Bangkok e planos para um centro na Ásia com contratação e treinamento locais. Pendente: uma licença completa, cumprir as condições do banco, que não foram publicadas, e uma data de lançamento ou lista de produtos",
+            "fr": "Encadré comparatif de la situation de Binance à Gelephu, au Bhoutan, au 28 novembre 2026. Acquis : un accord de principe de la Banque centrale de Gelephu, un accord de coopération avec la ville signé à Bangkok et un projet de centre asiatique avec embauches et formation locales. Reste à faire : obtenir une licence complète, remplir les conditions de la banque, non publiées, et fixer une date de lancement ou une liste de produits",
+            "de": "Vergleichskarte zum Stand von Binance in Gelephu, Bhutan, am 28. November 2026. Erledigt: Grundsatzgenehmigung der Gelephu Central Bank, ein in Bangkok unterzeichnetes Kooperationsabkommen mit der Stadt und Pläne für einen Asien-Hub mit lokalen Einstellungen und Schulungen. Noch offen: eine Volllizenz, die Erfüllung der nicht veröffentlichten Auflagen der Bank sowie ein Starttermin oder eine Produktliste",
+            "ru": "Карточка сравнения статуса Binance в Гелепху (Бутан) на 28 ноября 2026 года. Сделано: предварительное одобрение Центрального банка Гелепху, соглашение о сотрудничестве с городом, подписанное в Бангкоке, и планы азиатского хаба с наймом и обучением местных кадров. Ещё нужно: полная лицензия, выполнение условий банка, которые не опубликованы, а также дата запуска или список продуктов",
+            "tr": "Binance'in 28 Kasım 2026 itibarıyla Butan'ın Gelephu bölgesindeki durumunu gösteren karşılaştırma kartı. Tamamlanan: Gelephu Merkez Bankası'ndan ön onay, Bangkok'ta şehirle imzalanan iş birliği anlaşması ve yerel istihdam ile eğitim içeren bir Asya merkezi planı. Eksik olan: tam lisans, bankanın yayımlanmamış koşullarını karşılamak ve bir başlangıç tarihi ya da ürün listesi",
+            "id": "Kartu perbandingan status Binance di Gelephu, Bhutan, per 28 November 2026. Selesai: persetujuan prinsip dari Bank Sentral Gelephu, perjanjian kerja sama dengan kota yang diteken di Bangkok, dan rencana pusat Asia dengan perekrutan serta pelatihan lokal. Masih diperlukan: izin penuh, memenuhi syarat bank yang belum dipublikasikan, serta tanggal peluncuran atau daftar produk",
+            "ja": "2026年11月28日時点のブータン・ゲレフでのBinanceの状況を比べたカード。済み：ゲレフ中央銀行からの予備承認、バンコクで市と結んだ協力協定、現地採用と研修を伴うアジア拠点の計画。未了：正式ライセンス、非公表の同行の条件を満たすこと、開始日や提供商品の一覧",
+            "ko": "2026년 11월 28일 기준 부탄 겔레푸에서의 바이낸스 현황 비교 카드. 완료: 겔레푸 중앙은행의 예비 승인, 방콕에서 시와 체결한 협력 협정, 현지 채용과 교육을 포함한 아시아 허브 계획. 남은 과제: 정식 라이선스, 공개되지 않은 은행 조건 충족, 출시일이나 상품 목록",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Binance announcement, Nov. 28, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of Binance and Bhutan: May 2025, Binance Pay and DK Bank launch crypto tourism payments; Nov. 1, 2026, a royal decree turns the city regulator into the Gelephu Central Bank; Nov. 28, Binance gets in-principle approval and plans an Asia hub; Nov. 28, Binance Pay, DK Bank and Tether sign a non-binding USDT payments memorandum", {
+            "es": "Cronología de Binance y Bután: mayo de 2025, Binance Pay y DK Bank lanzan pagos turísticos con cripto; 1 de noviembre de 2026, un decreto real convierte al regulador de la ciudad en el Banco Central de Gelephu; 28 de noviembre, Binance obtiene la aprobación de principio y planea un centro en Asia; 28 de noviembre, Binance Pay, DK Bank y Tether firman un memorando no vinculante de pagos con USDT",
+            "pt": "Linha do tempo da Binance e do Butão: maio de 2025, Binance Pay e DK Bank lançam pagamentos turísticos com cripto; 1º de novembro de 2026, um decreto real transforma o regulador da cidade no Banco Central de Gelephu; 28 de novembro, a Binance recebe aprovação preliminar e planeja um centro na Ásia; 28 de novembro, Binance Pay, DK Bank e Tether assinam um memorando não vinculante de pagamentos em USDT",
+            "fr": "Chronologie de Binance et du Bhoutan : mai 2025, Binance Pay et DK Bank lancent les paiements touristiques en crypto ; 1er novembre 2026, un décret royal transforme le régulateur de la ville en Banque centrale de Gelephu ; 28 novembre, Binance obtient un accord de principe et prévoit un centre asiatique ; 28 novembre, Binance Pay, DK Bank et Tether signent un protocole d'accord non contraignant sur les paiements en USDT",
+            "de": "Zeitleiste Binance und Bhutan: Mai 2025, Binance Pay und DK Bank starten Krypto-Zahlungen für Touristen; 1. November 2026, ein königliches Dekret macht die Aufsicht der Stadt zur Gelephu Central Bank; 28. November, Binance erhält eine Grundsatzgenehmigung und plant einen Asien-Hub; 28. November, Binance Pay, DK Bank und Tether unterzeichnen eine unverbindliche Absichtserklärung zu USDT-Zahlungen",
+            "ru": "Хронология Binance и Бутана: май 2025 года, Binance Pay и DK Bank запускают криптоплатежи для туристов; 1 ноября 2026 года королевский указ превращает регулятора города в Центральный банк Гелепху; 28 ноября Binance получает предварительное одобрение и планирует азиатский хаб; 28 ноября Binance Pay, DK Bank и Tether подписывают необязывающий меморандум о платежах в USDT",
+            "tr": "Binance ve Butan zaman çizelgesi: Mayıs 2025, Binance Pay ve DK Bank turistler için kripto ödemeleri başlatır; 1 Kasım 2026, bir kraliyet kararnamesi şehrin düzenleyicisini Gelephu Merkez Bankası'na dönüştürür; 28 Kasım, Binance ön onay alır ve bir Asya merkezi planlar; 28 Kasım, Binance Pay, DK Bank ve Tether bağlayıcı olmayan bir USDT ödeme mutabakatı imzalar",
+            "id": "Linimasa Binance dan Bhutan: Mei 2025, Binance Pay dan DK Bank meluncurkan pembayaran kripto untuk wisata; 1 November 2026, dekret kerajaan mengubah regulator kota menjadi Bank Sentral Gelephu; 28 November, Binance mendapat persetujuan prinsip dan merencanakan pusat Asia; 28 November, Binance Pay, DK Bank, dan Tether meneken nota kesepahaman tidak mengikat untuk pembayaran USDT",
+            "ja": "Binanceとブータンの時系列：2025年5月、Binance PayとDK Bankが観光向け暗号資産決済を開始。2026年11月1日、勅令で市の規制当局がゲレフ中央銀行に。11月28日、Binanceが予備承認を得てアジア拠点を計画。11月28日、Binance Pay、DK Bank、TetherがUSDT決済に関する法的拘束力のない覚書に署名",
+            "ko": "바이낸스와 부탄 타임라인: 2025년 5월 바이낸스 페이와 DK은행이 관광객용 암호화폐 결제 시작. 2026년 11월 1일 왕실 칙령으로 시의 규제 기관이 겔레푸 중앙은행으로 전환. 11월 28일 바이낸스가 예비 승인을 받고 아시아 허브 계획. 11월 28일 바이낸스 페이, DK은행, 테더가 구속력 없는 USDT 결제 양해각서 체결",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Binance; Binance Pay, DK Bank and Tether; The Bhutanese")},
+    ]
+
 
 BUILDERS = {
+    "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026": "bnbbhutan",
     "binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026": "safuusdc",
     "wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026": "wlficrash",
     "bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026": "btc60slip",
@@ -6910,7 +6969,9 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "safuusdc":
+    if key == "bnbbhutan":
+        figs = build_binance_bhutan()
+    elif key == "safuusdc":
         figs = build_safu_usdc_swap()
     elif key == "wlficrash":
         figs = build_wlfi_crash()
