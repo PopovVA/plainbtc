@@ -3511,7 +3511,115 @@ def thumb_wlfi_crash():
     ], "note": "Editorial composite; no endorsement implied."}
 
 
+def thumb_etf578_whales():
+    """Deep-teal 'tug of war' board: left, U.S. spot bitcoin ETF net outflow Nov. 2-27, 2026 (-$5.78B, Farside daily
+    Total column frozen in chart-data.json) with a strip of the 19 daily bars; right, CryptoQuant's whale cohort
+    (1k-10k BTC addresses) adding 121,117 BTC Sept. 30 to Nov. 21. Bitcoin logo (Wikimedia, public domain)."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-wiki.svg")).convert("RGBA")
+    data = json.loads((I18N / "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026" / "chart-data.json").read_text(encoding="utf-8"))
+    vals = [v for _, v in data["nov_days"]]; assert len(vals) == 19 and round(sum(vals), 1) == -5780.1
+    base = gradient_bg(top=(7, 62, 70), bottom=(3, 22, 30))
+    d = Draw(base)
+    ink, mute, red, teal = (236, 253, 250), (153, 204, 200), (248, 113, 113), (45, 212, 191)
+    paste_contain(base, btc, (22, 16, 40, 40), pad=1)
+    d = Draw(base)
+    d.text((70, 22), "Bitcoin in November 2026", font=font(FONT_B, 19), fill=ink)
+    d.text((70, 46), "Two groups of big buyers, opposite moves", font=font(FONT_R, 12), fill=mute)
+    # left card: ETFs
+    d.rounded_rectangle([20, 76, 308, 300], radius=16, fill=(60, 16, 22))
+    d.text((38, 92), "SPOT BITCOIN ETFs", font=font(FONT_B, 13), fill=(252, 165, 165))
+    d.text((36, 114), "-$5.78B", font=font(FONT_B, 46), fill=(255, 255, 255))
+    d.text((38, 170), "net outflow, Nov. 2-27 (record)", font=font(FONT_R, 12), fill=(254, 202, 202))
+    # mini daily bars
+    bx, by, bw, gap, scale = 38, 196, 11, 2.6, 80 / 669.2
+    for i, v in enumerate(vals):
+        x = bx + i * (bw + gap)
+        if v >= 0:
+            d.rectangle([x, by - max(2, v * scale), x + bw, by], fill=(74, 222, 128))
+        else:
+            d.rectangle([x, by, x + bw, by + max(2, -v * scale)], fill=red if i < 18 else (220, 38, 38))
+    d.line([(bx - 4, by), (bx + 19 * (bw + gap), by)], fill=(254, 202, 202), width=1)
+    d.text((38, 282), "Daily flows · Farside Investors", font=font(FONT_R, 10), fill=(254, 202, 202))
+    # right card: whales
+    d.rounded_rectangle([332, 76, 620, 300], radius=16, fill=(6, 78, 72))
+    d.text((350, 92), "WHALE ADDRESSES", font=font(FONT_B, 13), fill=teal)
+    d.text((348, 114), "+121,117", font=font(FONT_B, 42), fill=(255, 255, 255))
+    d.text((350, 166), "BTC added, Sept. 30 to Nov. 21", font=font(FONT_R, 12), fill=(204, 251, 241))
+    # balance bar: 2.83M -> 2.95M BTC
+    d.text((350, 194), "Balance of 1,000-10,000 BTC addresses", font=font(FONT_R, 11), fill=(204, 251, 241))
+    for k, (lab, v) in enumerate((("Sept. 30", 2825937), ("Nov. 21", 2947054))):
+        y = 214 + k * 34
+        wpx = 150 * v / 2947054
+        d.rounded_rectangle([350, y, 350 + wpx, y + 14], radius=4, fill=(20, 184, 166) if k else (94, 160, 152))
+        d.text((350, y + 16), lab, font=font(FONT_R, 10), fill=(204, 251, 241))
+        d.text((350 + wpx + 8, y), f"{v/1e6:.2f}M", font=font(FONT_B, 12), fill=(255, 255, 255))
+    d.text((350, 282), "CryptoQuant · price fell 29.5%", font=font(FONT_R, 10), fill=(204, 251, 241))
+    # vs badge
+    d.ellipse([302, 170, 338, 206], fill=(3, 22, 30), outline=(153, 204, 200), width=2)
+    tw = d.textlength("vs", font=font(FONT_B, 13)); d.text((320 - tw / 2, 179), "vs", font=font(FONT_B, 13), fill=ink)
+    d.text((22, 314), "Logo: Bitcoin (Wikimedia Commons) · data: Farside Investors, CryptoQuant via crypto.news", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Farside Investors Bitcoin ETF Flow - All Data", "license": "Public data, cited", "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/", "credit": "Daily U.S. spot bitcoin ETF net flows, Nov. 2-27, 2026 (read Nov. 28, 2026)"},
+        {"file": "CryptoQuant Q4 whale report (2026-11-27)", "license": "Facts cited", "url": "https://crypto.news/bitcoin-whale-addresses-add-121117-btc-q4-2026/", "credit": "CryptoQuant via crypto.news"},
+    ]}
+
+
+def thumb_woori_bnb_pilot():
+    """Indigo corridor map: flags of Brazil and Hong Kong (Wikimedia Commons, public domain) with BNB-yellow arrows to
+    the flag of South Korea (public domain) and the Woori Bank logo (Wikimedia Commons, public domain), BNB logo
+    (Wikimedia Commons, identification only) on the route. Facts: BNB Chain post on X, Nov. 28, 2026."""
+    br = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg", CACHE/"flag-of-brazil.svg")).convert("RGBA")
+    hk = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/5b/Flag_of_Hong_Kong.svg", CACHE/"flag-of-hong-kong.svg")).convert("RGBA")
+    kr = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg", CACHE/"flag-of-south-korea.svg")).convert("RGBA")
+    woori = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e7/Logo_of_Woori_Bank.svg", CACHE/"logo-woori-bank.svg")).convert("RGBA")
+    bnb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/BNB%2C_native_cryptocurrency_for_the_Binance_Smart_Chain.svg", CACHE/"bnb-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(36, 30, 92), bottom=(14, 12, 44))
+    d = Draw(base)
+    ink, mute, yel = (238, 236, 255), (178, 172, 230), (240, 185, 11)
+    d.text((24, 20), "PLANNED STABLECOIN PAYMENT PILOT", font=font(FONT_B, 14), fill=yel)
+    d.text((24, 42), "Two corridors into South Korea", font=font(FONT_B, 21), fill=ink)
+    # left flag cards
+    cards = [(br, "Brazil", 92), (hk, "Hong Kong", 206)]
+    for im, name, y in cards:
+        d.rounded_rectangle([24, y, 164, y + 86], radius=10, fill=(255, 255, 255))
+        paste_contain(base, im, (30, y + 6, 128, 56), pad=0)
+        d = Draw(base)
+        tw = d.textlength(name, font=font(FONT_B, 13)); d.text((94 - tw / 2, y + 64), name, font=font(FONT_B, 13), fill=(30, 27, 75))
+    # Korea card
+    d.rounded_rectangle([452, 112, 616, 300], radius=12, fill=(255, 255, 255))
+    paste_contain(base, kr, (462, 120, 144, 96), pad=0)
+    paste_contain(base, woori, (462, 222, 144, 40), pad=2)
+    d = Draw(base)
+    tw = d.textlength("South Korea", font=font(FONT_B, 13)); d.text((534 - tw / 2, 270), "South Korea", font=font(FONT_B, 13), fill=(30, 27, 75))
+    # arrows from both flags into the BNB node, then to Korea
+    nx, ny = 318, 206
+    for y in (135, 249):
+        d.line([(166, y), (nx - 26, ny)], fill=yel, width=5)
+    d.line([(nx + 26, ny), (444, ny)], fill=yel, width=6)
+    d.polygon([(450, ny), (434, ny - 11), (434, ny + 11)], fill=yel)
+    d.ellipse([nx - 30, ny - 30, nx + 30, ny + 30], fill=(14, 12, 44), outline=yel, width=3)
+    paste_contain(base, bnb, (nx - 26, ny - 26, 52, 52), pad=2)
+    d = Draw(base)
+    for t, yy, f in (("BNB Chain", ny + 36, font(FONT_B, 13)), ("+ BPN network", ny + 54, font(FONT_R, 11))):
+        tw = d.textlength(t, font=f); d.text((nx - tw / 2, yy), t, font=f, fill=ink if f.size > 21 else mute)
+    d.rounded_rectangle([196, 104, 420, 150], radius=9, fill=(24, 20, 66), outline=(90, 84, 160), width=1)
+    d.text((208, 112), "No start date, token or", font=font(FONT_R, 12), fill=ink)
+    d.text((208, 129), "approval announced yet", font=font(FONT_R, 12), fill=ink)
+    d.text((24, 316), "Flags: Wikimedia Commons (public domain) · logos: Woori Bank, BNB (Wikimedia Commons) · source: BNB Chain, Nov. 28", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Flag_of_Brazil.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg", "credit": "Wikimedia Commons"},
+        {"file": "Flag_of_Hong_Kong.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong.svg", "credit": "Wikimedia Commons"},
+        {"file": "Flag_of_South_Korea.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg", "credit": "Wikimedia Commons"},
+        {"file": "Logo_of_Woori_Bank.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Logo_of_Woori_Bank.svg", "credit": "Woori Bank"},
+        {"file": "BNB, native cryptocurrency for the Binance Smart Chain.svg", "license": "CC BY-SA 4.0 (logo)", "url": "https://commons.wikimedia.org/wiki/File:BNB,_native_cryptocurrency_for_the_Binance_Smart_Chain.svg", "credit": "Binance"},
+        {"file": "BNB Chain post on X (2026-11-28)", "license": "Facts cited", "url": "https://x.com/BNBCHAIN/status/2126647329029537889", "credit": "BNB Chain"},
+    ], "note": "Editorial composite; logos for identification only; no endorsement by BNB Chain, Woori Bank or BPN implied."}
+
+
 BUILDERS = {
+    "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026": thumb_etf578_whales,
+    "bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026": thumb_woori_bnb_pilot,
     "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026": thumb_binance_bhutan,
     "binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026": thumb_safu_usdc_swap,
     "wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026": thumb_wlfi_crash,

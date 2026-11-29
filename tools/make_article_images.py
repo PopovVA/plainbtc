@@ -6849,7 +6849,120 @@ def build_binance_bhutan():
     ]
 
 
+ETF578_SLUG = "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026"
+WOORI_SLUG = "bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026"
+
+
+def build_etf_578_whales():
+    d = OUT / ETF578_SLUG
+    # Daily net flows of U.S. spot bitcoin ETFs, Farside "Total" column (US$m), Nov. 2-27, 2026, frozen in chart-data.json (read Nov. 28, 2026).
+    data = json.loads((I18N / ETF578_SLUG / "chart-data.json").read_text(encoding="utf-8"))
+    days = data["nov_days"]
+    vals = [v for _, v in days]
+    assert len(vals) == 19 and round(sum(vals), 1) == -5780.1, sum(vals)
+    import datetime as _dt
+    labels = [_dt.date.fromisoformat(k).strftime("%-d") for k, _ in days]
+    cols = ["#34d399" if v > 0 else "#f87171" for v in vals]
+    cols[-1] = "#dc2626"
+    chart = make_bar_chart(
+        d / "chart-btc-etf-daily-flows-november-2026",
+        labels, vals,
+        title=r"U.S. spot bitcoin ETFs: daily net flows, Nov. 2-27, 2026 (US\$ millions, total -\$5.78B)",
+        colors=cols,
+        value_fmt=lambda v: f"+{v:,.0f}" if v > 0 else f"{v:,.0f}",
+        axis_fmt=lambda x, _p: f"${x:,.0f}M",
+    )
+    fact = make_fact_card(
+        d / "fact-whales-add-121117-btc",
+        "CryptoQuant · Sept. 30 to Nov. 21, 2026",
+        "+121,117 BTC",
+        "Net added by addresses holding 1,000 to 10,000 BTC while bitcoin fell 29.5%; their balance is now about 2.95 million BTC",
+        footer="CryptoQuant whale report, Nov. 27, 2026 (via crypto.news)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 675, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows into U.S. spot bitcoin ETFs from Nov. 2 to Nov. 27, 2026: outflows on 17 of 19 trading days, inflows only on Nov. 4 and Nov. 16, the largest outflow $669.2 million on Nov. 20, and $389.0 million out on Nov. 27, for a November total of minus $5.78 billion", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. del 2 al 27 de noviembre de 2026: salidas en 17 de 19 sesiones, entradas solo el 4 y el 16 de noviembre, la mayor salida de 669,2 millones de dólares el 20 de noviembre y 389,0 millones el 27 de noviembre, para un total de noviembre de menos 5.780 millones de dólares",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA de 2 a 27 de novembro de 2026: saídas em 17 de 19 pregões, entradas só em 4 e 16 de novembro, a maior saída de US$ 669,2 milhões em 20 de novembro e US$ 389,0 milhões em 27 de novembro, com total de novembro de menos US$ 5,78 bilhões",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains du 2 au 27 novembre 2026 : sorties lors de 17 séances sur 19, entrées seulement les 4 et 16 novembre, la plus forte sortie de 669,2 millions de dollars le 20 novembre et 389,0 millions le 27 novembre, soit un total de moins 5,78 milliards de dollars en novembre",
+            "de": "Balkendiagramm der täglichen Nettoflüsse der US-Spot-Bitcoin-ETFs vom 2. bis 27. November 2026: Abflüsse an 17 von 19 Handelstagen, Zuflüsse nur am 4. und 16. November, der größte Abfluss mit 669,2 Mio. Dollar am 20. November und 389,0 Mio. Dollar am 27. November, zusammen minus 5,78 Mrd. Dollar im November",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF со 2 по 27 ноября 2026 года: отток в 17 из 19 торговых дней, приток только 4 и 16 ноября, крупнейший отток $669,2 млн 20 ноября и $389,0 млн 27 ноября, итого за ноябрь минус $5,78 млрд",
+            "tr": "ABD spot bitcoin ETF'lerinin 2-27 Kasım 2026 arasındaki günlük net akışlarının çubuk grafiği: 19 işlem gününün 17'sinde çıkış, yalnızca 4 ve 16 Kasım'da giriş, en büyük çıkış 20 Kasım'da 669,2 milyon dolar ve 27 Kasım'da 389,0 milyon dolar; kasım toplamı eksi 5,78 milyar dolar",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS pada 2-27 November 2026: arus keluar pada 17 dari 19 hari perdagangan, arus masuk hanya pada 4 dan 16 November, arus keluar terbesar US$669,2 juta pada 20 November dan US$389,0 juta pada 27 November, dengan total November minus US$5,78 miliar",
+            "ja": "2026年11月2日から27日までの米国ビットコイン現物ETFの日次純フローの棒グラフ：19営業日のうち17日が流出、流入は11月4日と16日のみ、最大の流出は11月20日の6億6920万ドル、11月27日は3億8900万ドルの流出で、11月の合計はマイナス57.8億ドル",
+            "ko": "2026년 11월 2~27일 미국 비트코인 현물 ETF 일별 순유출입 막대그래프: 19거래일 중 17일 유출, 유입은 11월 4일과 16일뿐, 최대 유출은 11월 20일 6억 6,920만 달러, 11월 27일 3억 8,900만 달러 유출로 11월 합계 마이너스 57.8억 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: bitcoin addresses holding 1,000 to 10,000 BTC added a net 121,117 BTC from Sept. 30 to Nov. 21, 2026, while bitcoin fell 29.5%, bringing their balance to about 2.95 million BTC, according to CryptoQuant", {
+            "es": "Tarjeta: las direcciones de bitcoin con entre 1.000 y 10.000 BTC sumaron en neto 121.117 BTC del 30 de septiembre al 21 de noviembre de 2026, mientras el bitcoin caía un 29,5%, y su saldo llegó a unos 2,95 millones de BTC, según CryptoQuant",
+            "pt": "Cartão: endereços de bitcoin com 1.000 a 10.000 BTC adicionaram em termos líquidos 121.117 BTC de 30 de setembro a 21 de novembro de 2026, enquanto o bitcoin caía 29,5%, elevando o saldo para cerca de 2,95 milhões de BTC, segundo a CryptoQuant",
+            "fr": "Fiche : les adresses bitcoin détenant entre 1 000 et 10 000 BTC ont ajouté en net 121 117 BTC du 30 septembre au 21 novembre 2026, alors que le bitcoin perdait 29,5 %, portant leur solde à environ 2,95 millions de BTC, selon CryptoQuant",
+            "de": "Faktenkarte: Bitcoin-Adressen mit 1.000 bis 10.000 BTC kamen vom 30. September bis 21. November 2026 netto auf 121.117 BTC mehr, während Bitcoin 29,5 % verlor; ihr Bestand liegt nun bei rund 2,95 Mio. BTC, so CryptoQuant",
+            "ru": "Карточка: биткоин-адреса с балансом от 1000 до 10 000 BTC в чистом выражении добавили 121 117 BTC с 30 сентября по 21 ноября 2026 года, хотя биткоин упал на 29,5%; их общий баланс вырос примерно до 2,95 млн BTC, по данным CryptoQuant",
+            "tr": "Bilgi kartı: 1.000 ile 10.000 BTC tutan bitcoin adresleri 30 Eylül-21 Kasım 2026 arasında, bitcoin yüzde 29,5 düşerken net 121.117 BTC ekledi ve bakiyeleri yaklaşık 2,95 milyon BTC'ye çıktı (CryptoQuant)",
+            "id": "Kartu fakta: alamat bitcoin yang memegang 1.000 hingga 10.000 BTC menambah bersih 121.117 BTC pada 30 September hingga 21 November 2026, saat bitcoin turun 29,5%, sehingga saldonya menjadi sekitar 2,95 juta BTC, menurut CryptoQuant",
+            "ja": "ファクトカード：CryptoQuantによると、1000〜1万BTCを保有するビットコインアドレスは2026年9月30日から11月21日に差し引き12万1117BTCを買い増した。同期間にビットコインは29.5％下落し、保有量は約295万BTCになった",
+            "ko": "팩트 카드: CryptoQuant에 따르면 1,000~10,000 BTC를 보유한 비트코인 주소는 2026년 9월 30일부터 11월 21일까지 비트코인이 29.5% 하락하는 동안 순 121,117 BTC를 늘려 보유량이 약 295만 BTC가 됐다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CryptoQuant via crypto.news, Nov. 27, 2026")},
+    ]
+
+
+def build_woori_bnb_pilot():
+    d = OUT / WOORI_SLUG
+    fact = make_fact_card(
+        d / "fact-woori-bnb-two-corridors",
+        "BNB Chain announcement · Nov. 28, 2026",
+        "2 corridors",
+        "Brazil to Korea and Hong Kong to Korea: a planned stablecoin payment pilot with Woori Bank and BPN. No start date or token named yet",
+        footer="Source: BNB Chain on X, Nov. 28, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-woori-stablecoin-tests-2026",
+        "Woori Bank and stablecoins",
+        [
+            ("Jul. 2026", "Woori and Coupang test real-time merchant payouts with a won stablecoin", (96, 165, 250)),
+            ("Nov. 24", "FSC presents a draft law: bank-majority groups would issue won stablecoins", (251, 191, 36)),
+            ("Nov. 28", "BNB Chain announces a pilot with Woori Bank and BPN", (52, 211, 153)),
+            ("Next", "Start date, token and approvals not announced", (148, 163, 184)),
+        ],
+        footer="Sources: Korea Credit News, FSC, BNB Chain",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: BNB Chain's planned stablecoin payment pilot with Woori Bank and BPN starts with two corridors, Brazil to Korea and Hong Kong to Korea; no start date or token has been named", {
+            "es": "Tarjeta: el piloto de pagos con stablecoins que BNB Chain planea con Woori Bank y BPN empieza con dos corredores, de Brasil a Corea y de Hong Kong a Corea; aún no hay fecha de inicio ni token",
+            "pt": "Cartão: o piloto de pagamentos com stablecoins que a BNB Chain planeja com o Woori Bank e a BPN começa com dois corredores, do Brasil para a Coreia e de Hong Kong para a Coreia; ainda não há data de início nem token",
+            "fr": "Fiche : le pilote de paiements en stablecoins prévu par BNB Chain avec Woori Bank et BPN commence par deux corridors, du Brésil vers la Corée et de Hong Kong vers la Corée ; ni date de lancement ni jeton annoncés",
+            "de": "Faktenkarte: Das geplante Stablecoin-Zahlungspilotprojekt von BNB Chain mit Woori Bank und BPN beginnt mit zwei Korridoren, Brasilien nach Korea und Hongkong nach Korea; Starttermin und Token sind noch nicht genannt",
+            "ru": "Карточка: планируемый пилот платежей в стейблкоинах BNB Chain с Woori Bank и BPN начнётся с двух коридоров, из Бразилии в Корею и из Гонконга в Корею; дата запуска и токен пока не названы",
+            "tr": "Bilgi kartı: BNB Chain'in Woori Bank ve BPN ile planladığı stablecoin ödeme pilotu iki koridorla başlıyor: Brezilya'dan Kore'ye ve Hong Kong'dan Kore'ye; başlangıç tarihi ve token henüz açıklanmadı",
+            "id": "Kartu fakta: uji coba pembayaran stablecoin yang direncanakan BNB Chain bersama Woori Bank dan BPN dimulai dengan dua koridor, Brasil ke Korea dan Hong Kong ke Korea; tanggal mulai dan token belum disebutkan",
+            "ja": "ファクトカード：BNB ChainがWoori BankおよびBPNと計画するステーブルコイン決済の試験は、ブラジルから韓国、香港から韓国の2つのルートで始まる。開始日やトークンはまだ明らかにされていない",
+            "ko": "팩트 카드: BNB체인이 우리은행, BPN과 계획한 스테이블코인 결제 시범사업은 브라질에서 한국, 홍콩에서 한국으로 가는 두 경로로 시작한다. 시작일과 토큰은 아직 공개되지 않았다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="BNB Chain on X, Nov. 28, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: July 2026, Woori Bank and Coupang test real-time merchant payouts with a won stablecoin; Nov. 24, South Korea's FSC presents a draft law under which bank-majority groups would issue won stablecoins; Nov. 28, BNB Chain announces a pilot with Woori Bank and BPN; next, the start date, token and approvals have not been announced", {
+            "es": "Cronología: julio de 2026, Woori Bank y Coupang prueban pagos en tiempo real a comercios con una stablecoin en wones; 24 de noviembre, la FSC de Corea del Sur presenta un proyecto de ley según el cual grupos con mayoría bancaria emitirían stablecoins en wones; 28 de noviembre, BNB Chain anuncia un piloto con Woori Bank y BPN; después, aún no se han anunciado fecha de inicio, token ni aprobaciones",
+            "pt": "Linha do tempo: julho de 2026, Woori Bank e Coupang testam pagamentos em tempo real a lojistas com uma stablecoin em won; 24 de novembro, a FSC da Coreia do Sul apresenta um projeto de lei pelo qual grupos de maioria bancária emitiriam stablecoins em won; 28 de novembro, a BNB Chain anuncia um piloto com o Woori Bank e a BPN; a seguir, data de início, token e aprovações ainda não anunciados",
+            "fr": "Chronologie : juillet 2026, Woori Bank et Coupang testent des paiements en temps réel aux commerçants avec un stablecoin en wons ; 24 novembre, la FSC sud-coréenne présente un projet de loi selon lequel des groupes à majorité bancaire émettraient les stablecoins en wons ; 28 novembre, BNB Chain annonce un pilote avec Woori Bank et BPN ; ensuite, date de lancement, jeton et autorisations pas encore annoncés",
+            "de": "Zeitleiste: Juli 2026, Woori Bank und Coupang testen Echtzeit-Auszahlungen an Händler mit einem Won-Stablecoin; 24. November, Südkoreas FSC legt einen Gesetzentwurf vor, nach dem Gruppen mit Bankenmehrheit Won-Stablecoins ausgeben würden; 28. November, BNB Chain kündigt ein Pilotprojekt mit Woori Bank und BPN an; danach: Starttermin, Token und Genehmigungen noch nicht bekannt",
+            "ru": "Хронология: июль 2026 года, Woori Bank и Coupang тестируют выплаты продавцам в реальном времени в стейблкоине на воне; 24 ноября FSC Южной Кореи представляет законопроект, по которому стейблкоины на воне выпускали бы группы с большинством у банков; 28 ноября BNB Chain объявляет пилот с Woori Bank и BPN; далее: дата запуска, токен и одобрения не объявлены",
+            "tr": "Zaman çizelgesi: Temmuz 2026, Woori Bank ve Coupang won stablecoin ile satıcılara anlık ödeme testi yapıyor; 24 Kasım, Güney Kore FSC'si won stablecoin'lerini banka çoğunluklu grupların çıkaracağı bir yasa taslağı sunuyor; 28 Kasım, BNB Chain Woori Bank ve BPN ile bir pilot duyuruyor; sırada: başlangıç tarihi, token ve onaylar açıklanmadı",
+            "id": "Linimasa: Juli 2026, Woori Bank dan Coupang menguji pembayaran real-time ke pedagang dengan stablecoin won; 24 November, FSC Korea Selatan menyajikan rancangan undang-undang yang membuat kelompok mayoritas bank menerbitkan stablecoin won; 28 November, BNB Chain mengumumkan uji coba dengan Woori Bank dan BPN; berikutnya, tanggal mulai, token, dan persetujuan belum diumumkan",
+            "ja": "年表：2026年7月、Woori BankとCoupangがウォン建てステーブルコインで加盟店へのリアルタイム支払いを試験。11月24日、韓国FSCが銀行が過半を持つグループがウォン建てステーブルコインを発行する法案を提示。11月28日、BNB ChainがWoori Bank、BPNとの試験を発表。今後：開始日、トークン、承認は未発表",
+            "ko": "타임라인: 2026년 7월 우리은행과 쿠팡이 원화 스테이블코인으로 가맹점 실시간 정산을 시험; 11월 24일 금융위원회가 은행 과반 컨소시엄이 원화 스테이블코인을 발행하는 법안 제시; 11월 28일 BNB체인이 우리은행, BPN과 시범사업 발표; 다음: 시작일, 토큰, 승인은 미발표",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Korea Credit News, FSC, BNB Chain")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026": "etf578",
+    "bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026": "wooribnb",
     "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026": "bnbbhutan",
     "binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026": "safuusdc",
     "wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026": "wlficrash",
@@ -6969,7 +7082,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "bnbbhutan":
+    if key == "etf578":
+        figs = build_etf_578_whales()
+    elif key == "wooribnb":
+        figs = build_woori_bnb_pilot()
+    elif key == "bnbbhutan":
         figs = build_binance_bhutan()
     elif key == "safuusdc":
         figs = build_safu_usdc_swap()
