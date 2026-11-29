@@ -1,0 +1,20 @@
+{
+  "_note": "Coins and exchanges of the /prices section. Keep COINS in functions/_lib/prices.js in the same order. 'match' finds related articles by slug words.",
+  "exchanges": [
+    {"id": "binance", "name": "Binance", "quote": "USDT"},
+    {"id": "coinbase", "name": "Coinbase", "quote": "USD"},
+    {"id": "kraken", "name": "Kraken", "quote": "USD"},
+    {"id": "okx", "name": "OKX", "quote": "USDT"},
+    {"id": "bybit", "name": "Bybit", "quote": "USDT"}
+  ],
+  "coins": [
+    {"sym": "BTC", "slug": "bitcoin", "color": "#f7931a", "match": ["bitcoin", "btc"]},
+    {"sym": "ETH", "slug": "ethereum", "color": "#627eea", "match": ["ethereum", "ether", "eth"]},
+    {"sym": "SOL", "slug": "solana", "color": "#14f195", "match": ["solana", "sol"]},
+    {"sym": "XRP", "slug": "xrp", "color": "#23292f", "match": ["xrp", "ripple"]},
+    {"sym": "BNB", "slug": "bnb", "color": "#f3ba2f", "match": ["bnb"]},
+    {"sym": "DOGE", "slug": "dogecoin", "color": "#c2a633", "match": ["dogecoin", "doge"]},
+    {"sym": "ADA", "slug": "cardano", "color": "#0033ad", "match": ["cardano", "ada"]},
+    {"sym": "LTC", "slug": "litecoin", "color": "#345d9d", "match": ["litecoin", "ltc"]}
+  ]
+}

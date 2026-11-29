@@ -3,7 +3,7 @@
 
   python3 tools/check_site.py            # exits 1 when something is broken
 
-What it verifies on every indexable page (home, about, disclosure and articles, in all languages):
+What it verifies on every indexable page (home, about, disclosure, articles and /prices, in all languages):
 * one <title>, one meta description, one self-referencing canonical, one <h1>, <html lang>
 * titles and descriptions are unique inside a language
 * Open Graph + Twitter card tags, robots allows indexing with large image previews
@@ -99,9 +99,9 @@ def file_for(url_path: str) -> Path | None:
 
 def pages() -> list[Path]:
     out = [ROOT / "index.html", ROOT / "about.html", ROOT / "disclosure.html"]
-    out += sorted((ROOT / "articles").glob("*.html"))
+    out += sorted((ROOT / "articles").glob("*.html")) + sorted((ROOT / "prices").glob("*.html"))
     for l in LANGS[1:]:
-        out += sorted((ROOT / l).glob("*.html")) + sorted((ROOT / l / "articles").glob("*.html"))
+        out += sorted((ROOT / l).glob("*.html")) + sorted((ROOT / l / "articles").glob("*.html")) + sorted((ROOT / l / "prices").glob("*.html"))
     return [p for p in out if p.exists()]
 
 
@@ -197,6 +197,11 @@ def main() -> int:
         if "/articles/" in url:
             if not ({"NewsArticle", "Article"} & set(types)) or "BreadcrumbList" not in types:
                 err(f"article needs (News)Article + BreadcrumbList JSON-LD, has {types}")
+        elif "/prices/" in url:
+            if "BreadcrumbList" not in types or not ({"WebPage", "CollectionPage"} & set(types)):
+                err(f"price page needs WebPage/CollectionPage + BreadcrumbList JSON-LD, has {types}")
+            if url.rstrip("/").endswith("/prices") is False and "FAQPage" not in types:
+                err("coin price page needs FAQPage JSON-LD")
         elif url == "/" or url.strip("/") in LANGS:
             if "WebSite" not in types or "Organization" not in types:
                 err(f"home needs WebSite + Organization JSON-LD, has {types}")

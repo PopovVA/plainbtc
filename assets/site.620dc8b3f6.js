@@ -266,3 +266,101 @@
   window.addEventListener("resize", onScroll, { passive: true });
   onScroll();
 })();
+
+/* ---------------------------------------------------------------------------------------------
+   /prices: refresh live exchange prices every 30 s while the tab is visible. The server
+   (functions/_middleware.js) already wrote the numbers into the HTML; this keeps them current.
+   Formatting rules match functions/_lib/prices.js.
+   --------------------------------------------------------------------------------------------- */
+(() => {
+  const roots = document.querySelectorAll("[data-prices]");
+  if (!roots.length || !window.fetch) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const locale = document.documentElement.lang || "en";
+  const nf = {};
+  const fmt = (key, opts) => (nf[key] = nf[key] || new Intl.NumberFormat(locale, opts));
+  const dec = (p) => (p >= 10 ? 2 : p >= 1 ? 3 : p >= 0.1 ? 4 : 5);
+  const usd = (p) => Number.isFinite(p) ? fmt("u" + dec(p), { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", minimumFractionDigits: dec(p), maximumFractionDigits: dec(p) }).format(p) : "—";
+  const pct = (v, signed) => Number.isFinite(v) ? fmt("p" + signed, { style: "percent", minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: signed ? "exceptZero" : "auto" }).format(v / 100) : "—";
+  const vol = (v) => Number.isFinite(v) ? fmt("v", { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", notation: "compact", maximumFractionDigits: 2 }).format(v) : "—";
+  const time = (d) => fmt("t", { hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(d);
+  const spark = (s, w, h) => {
+    if (!s || s.length < 2) return null;
+    const lo = Math.min(...s), hi = Math.max(...s), span = hi - lo || 1;
+    const pts = s.map((v, i) => [(i / (s.length - 1)) * w, h - 2 - ((v - lo) / span) * (h - 4)]);
+    const line = "M" + pts.map(([x, y]) => x.toFixed(1) + " " + y.toFixed(1)).join("L");
+    return { line, area: line + "L" + w + " " + h + "L0 " + h + "Z" };
+  };
+  const value = (data, key) => {
+    const [sym, a, b] = key.split(".");
+    const c = data.coins[sym];
+    if (!c) return { raw: null, kind: "usd" };
+    if (b) {
+      const ex = c.ex[a];
+      return { raw: ex ? ex[b] : null, kind: b === "diff" ? "pct" : b === "vol" ? "vol" : "usd" };
+    }
+    return { raw: c[a], kind: a === "change" ? "pct" : a === "spread" ? "pct0" : a === "vol" ? "vol" : "usd" };
+  };
+  const show = (v) => v.kind === "pct" ? pct(v.raw, true) : v.kind === "pct0" ? pct(v.raw, false) : v.kind === "vol" ? vol(v.raw) : usd(v.raw);
+  let last = {};
+  const apply = (data) => {
+    document.querySelectorAll("[data-p]").forEach((el) => {
+      const key = el.getAttribute("data-p");
+      if (key === "ts") {
+        const d = new Date(data.ts * 1000);
+        el.setAttribute("datetime", d.toISOString());
+        el.textContent = time(d);
+        return;
+      }
+      const v = value(data, key);
+      const txt = show(v);
+      if (el.textContent !== txt) {
+        el.textContent = txt;
+        if (!reduce && v.kind === "usd" && Number.isFinite(v.raw) && Number.isFinite(last[key]) && v.raw !== last[key]) {
+          const cls = v.raw > last[key] ? "flash-up" : "flash-down";
+          el.classList.remove("flash-up", "flash-down");
+          void el.offsetWidth;
+          el.classList.add(cls);
+        }
+      }
+      if (Number.isFinite(v.raw)) last[key] = v.raw;
+      if (v.kind === "pct") {
+        if (Number.isFinite(v.raw)) el.setAttribute("data-dir", v.raw > 0.005 ? "up" : v.raw < -0.005 ? "down" : "flat");
+        else el.removeAttribute("data-dir");
+      }
+    });
+    document.querySelectorAll("[data-row]").forEach((el) => {
+      const [sym, ex] = el.getAttribute("data-row").split(".");
+      el.setAttribute("data-state", data.coins[sym] && data.coins[sym].ex[ex] ? "live" : "down");
+    });
+    document.querySelectorAll("[data-spark]").forEach((svg) => {
+      const c = data.coins[svg.getAttribute("data-spark")];
+      if (!c || !c.spark || c.spark.length < 2) return;
+      svg.setAttribute("data-dir", c.spark[c.spark.length - 1] >= c.spark[0] ? "up" : "down");
+      svg.querySelectorAll("path").forEach((p) => {
+        const s = spark(c.spark, +p.getAttribute("data-w") || 120, +p.getAttribute("data-h") || 32);
+        if (s) p.setAttribute("d", p.hasAttribute("data-spark-line") ? s.line : s.area);
+      });
+    });
+    roots.forEach((r) => {
+      r.setAttribute("data-ts", String(data.ts));
+      r.setAttribute("data-state", data.stale ? "stale" : "live");
+      const w = r.querySelector(".live-word");
+      if (w) w.textContent = w.getAttribute(data.stale ? "data-stale-word" : "data-live-word");
+    });
+  };
+  let busy = false;
+  const load = async () => {
+    if (busy || document.hidden) return;
+    busy = true;
+    try {
+      const r = await fetch("/api/prices", { headers: { Accept: "application/json" } });
+      if (r.ok) apply(await r.json());
+    } catch (_) { /* keep the numbers we have */ }
+    busy = false;
+  };
+  const ts = +roots[0].getAttribute("data-ts") || 0;
+  if (Date.now() / 1000 - ts > 20) load();
+  setInterval(load, 30000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+})();
