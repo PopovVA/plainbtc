@@ -189,21 +189,55 @@ class Section:
         return (f'      <p class="price-note">{e(s["usdt_note"])}</p>\n'
                 f'      <p class="price-note">{e(s["method"])}</p>\n')
 
-    def related_news(self, lang: str, coin: dict, limit: int = 4) -> list[tuple[str, str, str]]:
+    NEWS_VISIBLE = 6
+    NEWS_MAX = 30
+
+    def related_news(self, lang: str, coin: dict, limit: int | None = None) -> list[str]:
+        """Articles about a coin in this language, newest first: slug or English headline names the coin."""
         B = self.B
-        words = set(coin["match"])
-        out = []
-        for slug in B.SLUGS:
-            if not set(slug.split("-")) & words:
-                continue
+        words = set(coin["match"]) | {coin["slug"]}
+        hits = []
+        for i, slug in enumerate(B.SLUGS):
             c = B.CONTENT.get(slug, {})
             if lang not in c or not B.has_page(lang, "article", slug):
                 continue
-            head = c[lang][0]
-            d = c.get("meta", {}).get("date", "")
-            out.append((B.path_for(lang, "article", slug), head["title"], B.fmt_date(lang, d) if d else ""))
-            if len(out) >= limit:
-                break
+            en_title = c.get("en", [{}])[0].get("title", "") if "en" in c else ""
+            toks = set(slug.split("-")) | set(re.findall(r"[a-z0-9]+", en_title.lower()))
+            if toks & words:
+                hits.append((B.pub_iso(slug) or c.get("meta", {}).get("date", ""), -i, slug))
+        hits.sort(reverse=True)  # newest first; same time keeps the site order
+        out = [h[2] for h in hits]
+        return out[: limit or self.NEWS_MAX]
+
+    def news_html(self, lang: str, coin: dict) -> str:
+        """Articles about the coin, newest first; topped up with the latest market news when there are few."""
+        B = self.B
+        e = B.esc
+        slugs = self.related_news(lang, coin)
+        out = ""
+        if slugs:
+            cards = [B.card_html(lang, x) for x in slugs]
+            grid = "\n\n".join(cards[: self.NEWS_VISIBLE])
+            if cards[self.NEWS_VISIBLE:]:
+                grid += (f'\n\n      <details class="older">\n        <summary>{e(B.STR[lang]["older_articles"])}</summary>\n'
+                         '        <div class="article-grid">\n' + "\n\n".join(cards[self.NEWS_VISIBLE:]) + "\n        </div>\n      </details>")
+            out += f'''      <section class="price-section price-news-section" aria-labelledby="news-h">
+        <h2 id="news-h">{e(self.t(lang, "h2_news", coin))}</h2>
+        <div class="article-grid">
+{grid}
+        </div>
+      </section>
+'''
+        if len(slugs) < self.NEWS_VISIBLE:
+            fill = [x for x in B.visible_slugs(lang) if x not in slugs][: self.NEWS_VISIBLE - len(slugs) if slugs else self.NEWS_VISIBLE]
+            if fill:
+                out += f'''      <section class="price-section price-news-section" aria-labelledby="latest-h">
+        <h2 id="latest-h">{e(B.STR[lang]["section_latest"])}</h2>
+        <div class="article-grid">
+{"\n\n".join(B.card_html(lang, x) for x in fill)}
+        </div>
+      </section>
+'''
         return out
 
     def exchange_table(self, lang: str, coin: dict) -> str:
@@ -255,17 +289,6 @@ class Section:
              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
         ]
         head = self.head(lang, slug, title, desc, og_title, live, "\n".join(B.jsonld(x) for x in ld))
-        news = self.related_news(lang, coin)
-        news_html = ""
-        if news:
-            lis = "\n".join(f'          <li><a href="{h}">{e(t)}</a><span class="meta">{e(d)}</span></li>' for h, t, d in news)
-            news_html = f'''      <section class="price-section" aria-labelledby="news-h">
-        <h2 id="news-h">{e(self.t(lang, "h2_news", coin))}</h2>
-        <ul class="price-news">
-{lis}
-        </ul>
-      </section>
-'''
         others = "\n".join(
             f'          <li><a href="{self.path(lang, c["slug"])}">{self.coin_badge(c)}<span class="oc-name">{e(self.name(lang, c))}</span>'
             f'<span class="oc-sym">{c["sym"]}</span><span class="num oc-price" data-p="{c["sym"]}.price">—</span>'
@@ -312,6 +335,7 @@ class Section:
         <h2 id="ex-h">{e(self.t(lang, "h2_exchanges", coin))}</h2>
 {self.exchange_table(lang, coin)}{self.notes_html(lang)}      </section>
 
+{self.news_html(lang, coin)}
       <div class="price-prose">
         <h2>{e(self.t(lang, "h2_about", coin))}</h2>
         <p>{e(s["coins"][sym]["about"])}</p>
@@ -321,7 +345,7 @@ class Section:
 {faq_html}
       </div>
 
-{news_html}      <section class="price-section" aria-labelledby="other-h">
+      <section class="price-section" aria-labelledby="other-h">
         <h2 id="other-h">{e(s["h2_other"])}</h2>
         <ul class="other-coins" data-prices>
 {others}
