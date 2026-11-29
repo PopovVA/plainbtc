@@ -290,9 +290,14 @@ class Section:
           <p class="price-cap">{e(s["avg_label"])} · {e(s["change_label"])}</p>
           {self.updated_html(lang)}
         </div>
-        <figure class="price-chart">
-          {self.spark_svg(sym, 600, 160, "spark-lg", ea(self.t(lang, "chart_alt", coin)))}
-          <figcaption>{e(s["col_chart"])}</figcaption>
+        <figure class="price-chart" data-chart="{sym}" data-first="{coin["since"]}">
+{self.period_tabs(lang, ["24h", "7d", "30d", "90d", "1y", "all"])}
+          <div class="chart-box">
+            {self.spark_svg(sym, 600, 160, "spark-lg", ea(self.t(lang, "chart_alt", coin)))}
+            <span class="chart-hi num" aria-hidden="true"></span><span class="chart-lo num" aria-hidden="true"></span>
+            <div class="chart-tip" hidden></div>
+          </div>
+          <figcaption class="chart-sum" aria-live="polite">{e(s["col_chart"])}</figcaption>
         </figure>
         <dl class="price-stats">
           <div><dt>{e(s["high"])}</dt><dd class="num" data-p="{sym}.high">—</dd></div>
@@ -302,6 +307,7 @@ class Section:
         </dl>
 {B.share_html(lang, url, og_title)}      </section>
 
+{self.tools_html(lang, coin)}
       <section class="price-section" aria-labelledby="ex-h">
         <h2 id="ex-h">{e(self.t(lang, "h2_exchanges", coin))}</h2>
 {self.exchange_table(lang, coin)}{self.notes_html(lang)}      </section>
@@ -348,10 +354,10 @@ class Section:
         rows = []
         for c in COINS:
             sym = c["sym"]
-            rows.append(f'''          <tr data-coin="{e(self.search_terms(lang, c))}">
+            rows.append(f'''          <tr class="row-link" data-href="{self.path(lang, c["slug"])}" data-coin="{e(self.search_terms(lang, c))}">
             <th scope="row"><a class="coin-link" href="{self.path(lang, c["slug"])}">{self.coin_badge(c)}<span class="cl-name">{e(self.name(lang, c))}</span><span class="cl-sym">{sym}</span></a></th>
             <td class="num price-cell" data-p="{sym}.price">—</td>
-            <td class="num" data-p="{sym}.change">—</td>
+            <td class="num" data-p="{sym}.change" data-pchg="{sym}">—</td>
             <td class="num hide-sm range"><span data-p="{sym}.low">—</span> – <span data-p="{sym}.high">—</span></td>
             <td class="num hide-md" data-p="{sym}.vol">—</td>
             <td class="chart-cell hide-sm">{self.spark_svg(sym, 120, 32, "spark-sm")}</td>
@@ -360,7 +366,7 @@ class Section:
         for c in COINS:
             sym = c["sym"]
             cells = "".join(f'<td class="num" data-row="{sym}.{x["id"]}" data-p="{sym}.{x["id"]}.price">—</td>' for x in EXCHANGES)
-            mrows.append(f'          <tr><th scope="row"><a href="{self.path(lang, c["slug"])}">{sym}</a></th>{cells}</tr>')
+            mrows.append(f'          <tr class="row-link" data-href="{self.path(lang, c["slug"])}"><th scope="row"><a href="{self.path(lang, c["slug"])}">{sym}</a></th>{cells}</tr>')
         ex_head = "".join(f'<th scope="col" class="num">{e(x["name"])}</th>' for x in EXCHANGES)
         ld = [
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": s["hub_og_title"], "headline": s["hub_h1"],
@@ -386,6 +392,7 @@ class Section:
       <section class="price-section" aria-labelledby="coins-h" data-prices>
         <div class="coins-head">
           <h2 id="coins-h">{e(s["hub_h2_coins"])}</h2>
+{self.period_tabs(lang, ["24h", "7d", "30d", "1y"], hub=True)}
           <label class="coin-filter" hidden>
             <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
             <input type="search" placeholder="{B.esc_attr(s["filter_placeholder"])}" aria-label="{B.esc_attr(s["filter_placeholder"])}" autocomplete="off" spellcheck="false" data-filter="coins">
@@ -394,7 +401,7 @@ class Section:
         <p class="filter-empty" hidden>{e(s["filter_empty"])}</p>
         <div class="table-scroll">
           <table class="price-table price-table-hub">
-            <thead><tr><th scope="col">{e(s["col_coin"])}</th><th scope="col" class="num">{e(s["col_price"])}</th><th scope="col" class="num">{e(s["col_change"])}</th><th scope="col" class="num hide-sm">{e(s["col_range"])}</th><th scope="col" class="num hide-md">{e(s["col_volume"])}</th><th scope="col" class="hide-sm">{e(s["col_chart"])}</th></tr></thead>
+            <thead><tr><th scope="col">{e(s["col_coin"])}</th><th scope="col" class="num">{e(s["col_price"])}</th><th scope="col" class="num" data-col="change">{e(s["col_change"])}</th><th scope="col" class="num hide-sm">{e(s["col_range"])}</th><th scope="col" class="num hide-md">{e(s["col_volume"])}</th><th scope="col" class="hide-sm" data-col="chart">{e(s["col_chart"])}</th></tr></thead>
             <tbody>
 {chr(10).join(rows)}
             </tbody>
@@ -426,6 +433,56 @@ class Section:
   </main>
 '''
         return "\n".join([head, B.header_html(lang, "prices", ""), body, B.footer_html(lang, "prices", "")])
+
+    # ------------------------------------------------------------------ price history (charts, compare, one day)
+    def history_attrs(self, lang: str) -> str:
+        """Localized words the history script needs, as data attributes on the element it drives."""
+        s = self.S[lang]
+        ea = self.B.esc_attr
+        keys = ["per_24h", "per_7d", "per_30d", "per_90d", "per_1y", "per_all", "sum_tpl", "min_label", "max_label",
+                "loading", "load_error", "out_change", "out_open", "out_close", "out_high", "out_low", "out_note",
+                "out_today", "bad_dates"]
+        return " ".join(f'data-t-{k.replace("_", "-")}="{ea(s[k])}"' for k in keys)
+
+    def period_tabs(self, lang: str, ranges: list[str], hub: bool = False) -> str:
+        s = self.S[lang]
+        e, ea = self.B.esc, self.B.esc_attr
+        btns = "".join(f'<button type="button" role="tab" data-range="{r}" aria-selected="{str(r == "24h").lower()}">{e(s["p_" + r])}</button>'
+                       for r in ranges)
+        cls = "period-tabs period-tabs-hub" if hub else "period-tabs"
+        return f'          <div class="{cls}" role="tablist" aria-label="{ea(s["period_label"])}" {self.history_attrs(lang)}>{btns}</div>'
+
+    def tools_html(self, lang: str, coin: dict) -> str:
+        s = self.S[lang]
+        e, ea = self.B.esc, self.B.esc_attr
+        sym = coin["sym"]
+        first = coin["since"]
+        today = self.B.date.today().isoformat()
+        lead = self.t(lang, "compare_lead", coin, first=self.B.fmt_date(lang, first))
+        return f'''      <section class="price-section price-tools" aria-labelledby="cmp-h" data-tools="{sym}" data-first="{first}" {self.history_attrs(lang)}>
+        <h2 id="cmp-h">{e(self.t(lang, "h2_compare", coin))}</h2>
+        <p class="price-note tools-lead">{e(lead)}</p>
+        <div class="tools-grid">
+          <form class="tool-card" data-tool="compare">
+            <h3>{e(s["compare_title"])}</h3>
+            <div class="tool-fields">
+              <label><span>{e(s["from_label"])}</span><input type="date" name="from" min="{first}" max="{today}" required></label>
+              <label><span>{e(s["to_label"])}</span><input type="date" name="to" min="{first}" max="{today}" required></label>
+            </div>
+            <button type="submit" class="btn btn-primary">{e(s["compare_btn"])}</button>
+            <div class="tool-out" aria-live="polite"></div>
+          </form>
+          <form class="tool-card" data-tool="day">
+            <h3>{e(self.t(lang, "day_title", coin))}</h3>
+            <div class="tool-fields">
+              <label><span>{e(s["day_label"])}</span><input type="date" name="day" min="{first}" max="{today}" required></label>
+            </div>
+            <button type="submit" class="btn btn-primary">{e(s["day_btn"])}</button>
+            <div class="tool-out" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+'''
 
     # ------------------------------------------------------------------ search + home strip
     def search_terms(self, lang: str, coin: dict) -> str:

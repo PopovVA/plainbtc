@@ -268,12 +268,31 @@
 })();
 
 /* ---------------------------------------------------------------------------------------------
-   /prices: refresh live exchange prices every 30 s while the tab is visible. The server
-   (functions/_middleware.js) already wrote the numbers into the HTML; this keeps them current.
+   /prices and the home price strip.
+   * Live prices every second: the browser listens to the public WebSocket ticker feeds of
+     Binance, Coinbase, Kraken, OKX and Bybit (no keys) and redraws once a second. /api/prices
+     (server snapshot, refreshed every 30 s) is the base and the fallback for any feed that is down.
+   * Whole table rows are links (tr[data-href]).
+   * Coin pages: chart with periods (24h ... all), hover read-out, compare two dates, price on a day
+     (/api/history). The hub: change column and sparklines for 24h / 7d / 30d / 1y.
    Formatting rules match functions/_lib/prices.js.
    --------------------------------------------------------------------------------------------- */
 (() => {
   const roots = document.querySelectorAll("[data-prices]");
+  const rowLinks = document.querySelectorAll("tr[data-href]");
+
+  /* ---- whole row clickable (the coin name stays the real link for keyboards and crawlers) */
+  rowLinks.forEach((tr) => {
+    tr.addEventListener("click", (e) => {
+      if (e.target.closest("a, button, input")) return;
+      if (String(window.getSelection ? window.getSelection() : "").length) return;
+      const href = tr.getAttribute("data-href");
+      if (e.ctrlKey || e.metaKey || e.button === 1) window.open(href, "_blank", "noopener");
+      else location.href = href;
+    });
+    tr.addEventListener("auxclick", (e) => { if (e.button === 1 && !e.target.closest("a")) window.open(tr.getAttribute("data-href"), "_blank", "noopener"); });
+  });
+
   if (!roots.length || !window.fetch) return;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const locale = document.documentElement.lang || "en";
@@ -281,15 +300,153 @@
   const fmt = (key, opts) => (nf[key] = nf[key] || new Intl.NumberFormat(locale, opts));
   const dec = (p) => (p >= 10 ? 2 : p >= 1 ? 3 : p >= 0.1 ? 4 : 5);
   const usd = (p) => Number.isFinite(p) ? fmt("u" + dec(p), { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", minimumFractionDigits: dec(p), maximumFractionDigits: dec(p) }).format(p) : "—";
+  const usdSigned = (p) => Number.isFinite(p) ? (p > 0 ? "+" : p < 0 ? "−" : "") + usd(Math.abs(p)) : "—";
   const pct = (v, signed) => Number.isFinite(v) ? fmt("p" + signed, { style: "percent", minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: signed ? "exceptZero" : "auto" }).format(v / 100) : "—";
   const vol = (v) => Number.isFinite(v) ? fmt("v", { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", notation: "compact", maximumFractionDigits: 2 }).format(v) : "—";
-  const time = (d) => fmt("t", { hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(d);
-  const spark = (s, w, h) => {
+  let clockFmt = null;
+  const clock = (d) => (clockFmt = clockFmt || new Intl.DateTimeFormat(locale, { hour: "2-digit", minute: "2-digit", second: "2-digit" })).format(d);
+  const dfmt = {};
+  const dateFmt = (ms, withTime) => (dfmt[withTime] = dfmt[withTime] || new Intl.DateTimeFormat(locale, withTime
+    ? { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC", timeZoneName: "short" }
+    : { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })).format(new Date(ms));
+  const median = (xs) => {
+    const v = xs.filter(Number.isFinite).sort((a, b) => a - b);
+    if (!v.length) return null;
+    const m = v.length >> 1;
+    return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
+  };
+  const dirOf = (v) => (v > 0.005 ? "up" : v < -0.005 ? "down" : "flat");
+
+  /* ---------------------------------------------------------------- state: snapshot + live feeds */
+  const SYMS = ["BTC", "ETH", "SOL", "XRP", "BNB", "DOGE", "ADA", "LTC"];
+  const EXS = ["binance", "coinbase", "kraken", "okx", "bybit"];
+  const QUOTE = { binance: "USDT", coinbase: "USD", kraken: "USD", okx: "USDT", bybit: "USDT" };
+  const FRESH = 120000; // an exchange quote older than this is left out of the average
+  const book = {};      // book[sym][ex] = { price, change, high, low, vol, ts, live }
+  let spark = {};       // hourly closes from the snapshot
+  let snapTs = 0, liveAt = 0, dirty = false, stale = false;
+  SYMS.forEach((s) => { book[s] = {}; });
+
+  const take = (sym, ex, q, live) => {
+    const b = book[sym];
+    if (!b) return;
+    const cur = b[ex] || (b[ex] = {});
+    if (!live && cur.live && Date.now() - cur.ts < 15000) return; // a live feed beats the snapshot
+    if (!(q.price > 0)) return;
+    Object.assign(cur, q, { ts: live ? Date.now() : q.ts || Date.now(), live: !!live });
+    if (!Number.isFinite(cur.change) && q.open > 0) cur.change = ((q.price - q.open) / q.open) * 100;
+    if (live) liveAt = Date.now();
+    dirty = true;
+  };
+
+  const compute = () => {
+    const now = Date.now();
+    const coins = {};
+    SYMS.forEach((sym) => {
+      const ex = {};
+      Object.entries(book[sym]).forEach(([id, q]) => { if (q.price > 0 && now - q.ts < FRESH) ex[id] = { ...q, pair: sym + "/" + QUOTE[id] }; });
+      const rows = Object.values(ex);
+      if (!rows.length) return;
+      const price = rows.reduce((a, r) => a + r.price, 0) / rows.length;
+      rows.forEach((r) => { r.diff = ((r.price - price) / price) * 100; });
+      const ps = rows.map((r) => r.price);
+      const vols = rows.map((r) => r.vol).filter(Number.isFinite);
+      coins[sym] = {
+        price, ex, n: rows.length,
+        change: median(rows.map((r) => r.change)),
+        high: median(rows.map((r) => r.high)),
+        low: median(rows.map((r) => r.low)),
+        vol: vols.length ? vols.reduce((a, b) => a + b, 0) : null,
+        spread: ((Math.max(...ps) - Math.min(...ps)) / price) * 100,
+        spark: spark[sym] || [],
+      };
+    });
+    return { ts: now / 1000, coins, stale: stale && now - liveAt > 30000 };
+  };
+
+  const loadSnapshot = async () => {
+    try {
+      const r = await fetch("/api/prices", { headers: { Accept: "application/json" } });
+      if (!r.ok) return;
+      const d = await r.json();
+      snapTs = d.ts * 1000;
+      stale = !!d.stale;
+      Object.entries(d.coins || {}).forEach(([sym, c]) => {
+        if (c.spark && c.spark.length) spark[sym] = c.spark;
+        Object.entries(c.ex || {}).forEach(([id, q]) => take(sym, id, { ...q, ts: snapTs }, false));
+      });
+    } catch (_) { /* keep what we have */ }
+  };
+
+  /* ---------------------------------------------------------------- exchange WebSocket feeds */
+  const lower = (s) => s.toLowerCase();
+  const FEEDS = {
+    binance: {
+      url: "wss://data-stream.binance.vision/stream?streams=" + SYMS.map((s) => lower(s) + "usdt@miniTicker").join("/"),
+      msg: (m) => { const d = m.data; if (d && d.s) take(d.s.replace(/USDT$/, ""), "binance", { price: +d.c, open: +d.o, high: +d.h, low: +d.l, vol: +d.q, change: ((+d.c - +d.o) / +d.o) * 100 }, true); },
+    },
+    coinbase: {
+      url: "wss://ws-feed.exchange.coinbase.com",
+      sub: { type: "subscribe", product_ids: SYMS.map((s) => s + "-USD"), channels: ["ticker"] },
+      msg: (m) => { if (m.type === "ticker" && m.product_id) { const p = +m.price; take(m.product_id.split("-")[0], "coinbase", { price: p, change: ((p - +m.open_24h) / +m.open_24h) * 100, high: +m.high_24h, low: +m.low_24h, vol: +m.volume_24h * p }, true); } },
+    },
+    kraken: {
+      url: "wss://ws.kraken.com/v2",
+      sub: { method: "subscribe", params: { channel: "ticker", symbol: SYMS.map((s) => s + "/USD") } },
+      msg: (m) => { if (m.channel === "ticker" && Array.isArray(m.data)) m.data.forEach((t) => take(t.symbol.split("/")[0], "kraken", { price: +t.last, change: +t.change_pct, high: +t.high, low: +t.low, vol: +t.volume * +t.last }, true)); },
+    },
+    okx: {
+      url: "wss://ws.okx.com:8443/ws/v5/public",
+      sub: { op: "subscribe", args: SYMS.map((s) => ({ channel: "tickers", instId: s + "-USDT" })) },
+      ping: "ping",
+      msg: (m) => { if (m.arg && Array.isArray(m.data)) m.data.forEach((t) => take(t.instId.split("-")[0], "okx", { price: +t.last, open: +t.open24h, change: ((+t.last - +t.open24h) / +t.open24h) * 100, high: +t.high24h, low: +t.low24h, vol: +t.volCcy24h }, true)); },
+    },
+    bybit: {
+      url: "wss://stream.bybit.com/v5/public/spot",
+      sub: { op: "subscribe", args: SYMS.map((s) => "tickers." + s + "USDT") },
+      ping: '{"op":"ping"}',
+      msg: (m) => { const t = m.data; if (m.topic && t && t.symbol) take(t.symbol.replace(/USDT$/, ""), "bybit", { price: +t.lastPrice, change: +t.price24hPcnt * 100, high: +t.highPrice24h, low: +t.lowPrice24h, vol: +t.turnover24h }, true); },
+    },
+  };
+  const socks = {};
+  const connect = (id) => {
+    const f = FEEDS[id];
+    const st = socks[id] || (socks[id] = { tries: 0 });
+    if (st.ws || document.hidden || !window.WebSocket) return;
+    let ws;
+    try { ws = new WebSocket(f.url); } catch (_) { return; }
+    st.ws = ws;
+    ws.onopen = () => {
+      st.tries = 0;
+      if (f.sub) ws.send(JSON.stringify(f.sub));
+      if (f.ping) st.ping = setInterval(() => { try { ws.send(f.ping); } catch (_) {} }, 20000);
+    };
+    ws.onmessage = (ev) => {
+      if (typeof ev.data !== "string" || ev.data === "pong") return;
+      try { f.msg(JSON.parse(ev.data)); } catch (_) { /* ignore odd frames */ }
+    };
+    ws.onclose = () => {
+      clearInterval(st.ping);
+      st.ws = null;
+      if (st.stop) return;
+      st.tries++;
+      // blocked in this region or offline: back off up to 2 minutes, the snapshot covers the gap
+      st.timer = setTimeout(() => connect(id), Math.min(120000, 1500 * 2 ** Math.min(st.tries, 7)));
+    };
+    ws.onerror = () => { try { ws.close(); } catch (_) {} };
+  };
+  const startFeeds = () => EXS.forEach((id) => { const st = socks[id]; if (st) { st.stop = false; clearTimeout(st.timer); } connect(id); });
+  const stopFeeds = () => Object.values(socks).forEach((st) => { st.stop = true; clearTimeout(st.timer); if (st.ws) try { st.ws.close(); } catch (_) {} });
+
+  /* ---------------------------------------------------------------- painting the page */
+  const sparkPath = (s, w, h) => {
     if (!s || s.length < 2) return null;
-    const lo = Math.min(...s), hi = Math.max(...s), span = hi - lo || 1;
+    let lo = Infinity, hi = -Infinity;
+    s.forEach((v) => { if (v < lo) lo = v; if (v > hi) hi = v; });
+    const span = hi - lo || 1;
     const pts = s.map((v, i) => [(i / (s.length - 1)) * w, h - 2 - ((v - lo) / span) * (h - 4)]);
     const line = "M" + pts.map(([x, y]) => x.toFixed(1) + " " + y.toFixed(1)).join("L");
-    return { line, area: line + "L" + w + " " + h + "L0 " + h + "Z" };
+    return { line, area: line + "L" + w + " " + h + "L0 " + h + "Z", lo, hi };
   };
   const value = (data, key) => {
     const [sym, a, b] = key.split(".");
@@ -302,30 +459,33 @@
     return { raw: c[a], kind: a === "change" ? "pct" : a === "spread" ? "pct0" : a === "vol" ? "vol" : "usd" };
   };
   const show = (v) => v.kind === "pct" ? pct(v.raw, true) : v.kind === "pct0" ? pct(v.raw, false) : v.kind === "vol" ? vol(v.raw) : usd(v.raw);
-  let last = {};
+  const last = {};
   const apply = (data) => {
     document.querySelectorAll("[data-p]").forEach((el) => {
       const key = el.getAttribute("data-p");
       if (key === "ts") {
         const d = new Date(data.ts * 1000);
         el.setAttribute("datetime", d.toISOString());
-        el.textContent = time(d);
+        el.textContent = clock(d);
         return;
       }
       const v = value(data, key);
+      if (!Number.isFinite(v.raw) && el.textContent !== "—" && data.coins[key.split(".")[0]]) {
+        // keep the last good number for a coin we still have; only a whole missing exchange shows a dash
+        if (key.split(".").length < 3) return;
+      }
       const txt = show(v);
       if (el.textContent !== txt) {
         el.textContent = txt;
-        if (!reduce && v.kind === "usd" && Number.isFinite(v.raw) && Number.isFinite(last[key]) && v.raw !== last[key]) {
-          const cls = v.raw > last[key] ? "flash-up" : "flash-down";
+        if (!reduce && /\.price$/.test(key) && Number.isFinite(v.raw) && Number.isFinite(last[key]) && v.raw !== last[key]) {
           el.classList.remove("flash-up", "flash-down");
           void el.offsetWidth;
-          el.classList.add(cls);
+          el.classList.add(v.raw > last[key] ? "flash-up" : "flash-down");
         }
       }
       if (Number.isFinite(v.raw)) last[key] = v.raw;
       if (v.kind === "pct") {
-        if (Number.isFinite(v.raw)) el.setAttribute("data-dir", v.raw > 0.005 ? "up" : v.raw < -0.005 ? "down" : "flat");
+        if (Number.isFinite(v.raw)) el.setAttribute("data-dir", dirOf(v.raw));
         else el.removeAttribute("data-dir");
       }
     });
@@ -333,36 +493,273 @@
       const [sym, ex] = el.getAttribute("data-row").split(".");
       el.setAttribute("data-state", data.coins[sym] && data.coins[sym].ex[ex] ? "live" : "down");
     });
-    document.querySelectorAll("[data-spark]").forEach((svg) => {
+    document.querySelectorAll("svg[data-spark]:not([data-frozen])").forEach((svg) => {
       const c = data.coins[svg.getAttribute("data-spark")];
       if (!c || !c.spark || c.spark.length < 2) return;
-      svg.setAttribute("data-dir", c.spark[c.spark.length - 1] >= c.spark[0] ? "up" : "down");
+      const s = c.spark.slice(0, -1).concat([c.price]); // last point follows the live price
+      svg.setAttribute("data-dir", s[s.length - 1] >= s[0] ? "up" : "down");
       svg.querySelectorAll("path").forEach((p) => {
-        const s = spark(c.spark, +p.getAttribute("data-w") || 120, +p.getAttribute("data-h") || 32);
-        if (s) p.setAttribute("d", p.hasAttribute("data-spark-line") ? s.line : s.area);
+        const sp = sparkPath(s, +p.getAttribute("data-w") || 120, +p.getAttribute("data-h") || 32);
+        if (sp) p.setAttribute("d", p.hasAttribute("data-spark-line") ? sp.line : sp.area);
       });
     });
+    const isLive = Date.now() - liveAt < 10000;
     roots.forEach((r) => {
-      r.setAttribute("data-ts", String(data.ts));
-      r.setAttribute("data-state", data.stale ? "stale" : "live");
+      r.setAttribute("data-ts", String(Math.floor(data.ts)));
+      r.setAttribute("data-state", isLive ? "live" : data.stale ? "stale" : "live");
       const w = r.querySelector(".live-word");
-      if (w) w.textContent = w.getAttribute(data.stale ? "data-stale-word" : "data-live-word");
+      if (w) w.textContent = w.getAttribute(data.stale && !isLive ? "data-stale-word" : "data-live-word");
     });
+    charts.forEach((ch) => ch.live(data));
   };
-  let busy = false;
-  const load = async () => {
-    if (busy || document.hidden) return;
-    busy = true;
-    try {
-      const r = await fetch("/api/prices", { headers: { Accept: "application/json" } });
-      if (r.ok) apply(await r.json());
-    } catch (_) { /* keep the numbers we have */ }
-    busy = false;
+
+  /* ---------------------------------------------------------------- history (charts, compare, one day) */
+  const words = (el) => {
+    const t = {};
+    Array.from(el.attributes).forEach((a) => { if (a.name.startsWith("data-t-")) t[a.name.slice(7).replace(/-/g, "_")] = a.value; });
+    return t;
   };
-  const ts = +roots[0].getAttribute("data-ts") || 0;
-  if (Date.now() / 1000 - ts > 20) load();
-  setInterval(load, 30000);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+  const tpl = (s, kw) => s.replace(/\{(\w+)\}/g, (m, k) => (k in kw ? kw[k] : m));
+  const histCache = {};
+  const getHistory = (qs) => (histCache[qs] = histCache[qs] || fetch("/api/history?" + qs).then((r) => {
+    if (!r.ok) { delete histCache[qs]; throw new Error(String(r.status)); }
+    return r.json();
+  }).catch((e) => { delete histCache[qs]; throw e; }));
+  const todayIso = () => new Date().toISOString().slice(0, 10);
+
+  const charts = [];
+  document.querySelectorAll("figure[data-chart]").forEach((fig) => {
+    const sym = fig.getAttribute("data-chart");
+    const tabs = fig.querySelector(".period-tabs");
+    const t = words(tabs);
+    const svg = fig.querySelector("svg");
+    const line = svg.querySelector("[data-spark-line]"), area = svg.querySelector("[data-spark-area]");
+    const box = fig.querySelector(".chart-box");
+    const tip = fig.querySelector(".chart-tip");
+    const hiEl = fig.querySelector(".chart-hi"), loEl = fig.querySelector(".chart-lo");
+    const sum = fig.querySelector(".chart-sum");
+    const W = +line.getAttribute("data-w"), H = +line.getAttribute("data-h");
+    let cur = null, pts = [], scale = null, req = 0;
+    svg.setAttribute("data-frozen", "");
+
+    const draw = () => {
+      if (pts.length < 2) return;
+      const ys = pts.map((p) => p[1]);
+      const sp = sparkPath(ys, W, H);
+      line.setAttribute("d", sp.line);
+      area.setAttribute("d", sp.area);
+      scale = sp;
+      const first = ys[0], lastV = ys[ys.length - 1];
+      svg.setAttribute("data-dir", lastV >= first ? "up" : "down");
+      hiEl.textContent = t.max_label + " " + usd(sp.hi);
+      loEl.textContent = t.min_label + " " + usd(sp.lo);
+      const ch = ((lastV - first) / first) * 100;
+      const day = (iso) => dateFmt(Date.parse(iso + "T00:00:00Z"));
+      const period = cur.custom ? day(cur.from) + " – " + day(cur.to) : t["per_" + cur.range];
+      sum.innerHTML = "";
+      const span = document.createElement("span");
+      span.textContent = tpl(t.sum_tpl, { period, change: pct(ch, true), abs: usdSigned(lastV - first) });
+      span.setAttribute("data-dir", dirOf(ch));
+      sum.appendChild(span);
+    };
+    const load = async (q) => {
+      cur = q;
+      const my = ++req;
+      fig.setAttribute("aria-busy", "true");
+      tabs.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(!q.custom && b.dataset.range === q.range)));
+      const qs = q.custom ? `sym=${sym}&from=${q.from}&to=${q.to}` : `sym=${sym}&range=${q.range}`;
+      try {
+        const d = await getHistory(qs);
+        if (my !== req) return;
+        pts = d.points.slice();
+        // a period that ends today follows the live price
+        q.liveEnd = !q.custom || q.to >= todayIso();
+        draw();
+      } catch (_) {
+        if (my === req) sum.textContent = t.load_error;
+      } finally {
+        if (my === req) fig.removeAttribute("aria-busy");
+      }
+    };
+    tabs.addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-range]");
+      if (b) load({ range: b.dataset.range });
+    });
+    // hover / touch read-out
+    const point = (clientX) => {
+      if (pts.length < 2 || !scale) return;
+      const r = box.getBoundingClientRect();
+      const x = Math.min(Math.max(clientX - r.left, 0), r.width);
+      const i = Math.round((x / r.width) * (pts.length - 1));
+      const [ts, v] = pts[i];
+      const px = (i / (pts.length - 1)) * r.width;
+      const py = (1 - (v - scale.lo) / (scale.hi - scale.lo || 1)) * (r.height - 4 * r.height / H) + 2 * r.height / H;
+      box.style.setProperty("--cx", px + "px");
+      box.style.setProperty("--cy", py + "px");
+      box.classList.add("hovering");
+      const intraday = pts[pts.length - 1][0] - pts[0][0] < 40 * 86400000;
+      tip.textContent = "";
+      const b = document.createElement("strong"); b.textContent = usd(v);
+      const s = document.createElement("span"); s.textContent = dateFmt(ts, intraday);
+      tip.append(b, s);
+      tip.hidden = false;
+      tip.style.left = Math.min(Math.max(px, 70), r.width - 70) + "px";
+    };
+    const leave = () => { box.classList.remove("hovering"); tip.hidden = true; };
+    box.addEventListener("pointermove", (e) => point(e.clientX));
+    box.addEventListener("pointerdown", (e) => point(e.clientX));
+    box.addEventListener("pointerleave", leave);
+    charts.push({
+      sym,
+      load,
+      live(data) {
+        const c = data.coins[sym];
+        if (!cur || !cur.liveEnd || !c || pts.length < 2 || box.classList.contains("hovering")) return;
+        pts[pts.length - 1] = [pts[pts.length - 1][0], c.price];
+        draw();
+      },
+    });
+    load({ range: "24h" });
+  });
+
+  /* compare two dates / price on one day */
+  document.querySelectorAll("[data-tools]").forEach((sec) => {
+    const sym = sec.getAttribute("data-tools");
+    const first = sec.getAttribute("data-first");
+    const t = words(sec);
+    const chart = charts.find((c) => c.sym === sym);
+    const today = todayIso();
+    sec.querySelectorAll('input[type="date"]').forEach((i) => { i.max = today; });
+    const row = (label, val, dir) => {
+      const d = document.createElement("div");
+      d.className = "tool-row";
+      const a = document.createElement("span"); a.textContent = label;
+      const b = document.createElement("strong"); b.textContent = val;
+      if (dir) b.setAttribute("data-dir", dir);
+      d.append(a, b);
+      return d;
+    };
+    const out = (form, nodes) => { const o = form.querySelector(".tool-out"); o.textContent = ""; nodes.forEach((n) => o.append(n)); };
+    const valid = (d) => d && d >= first && d <= today;
+    const badDates = (form) => out(form, [Object.assign(document.createElement("p"), { className: "tool-err", textContent: tpl(t.bad_dates, { first: dateFmt(Date.parse(first + "T00:00:00Z")) }) })]);
+    const liveNow = () => { const d = compute(); return d.coins[sym] ? d.coins[sym].price : null; };
+    const closeOn = async (day) => {
+      if (day === today) { const p = liveNow(); if (p) return { price: p, today: true }; }
+      const d = await getHistory(`sym=${sym}&day=${day}`);
+      return { price: d.close, today: day === today };
+    };
+    sec.querySelector('[data-tool="compare"]').addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = e.currentTarget;
+      let a = f.from.value, b = f.to.value;
+      if (!valid(a) || !valid(b)) return badDates(f);
+      if (a > b) [a, b] = [b, a];
+      out(f, [Object.assign(document.createElement("p"), { className: "tool-wait", textContent: t.loading })]);
+      try {
+        const [x, y] = await Promise.all([closeOn(a), closeOn(b)]);
+        const ch = ((y.price - x.price) / x.price) * 100;
+        const lab = (d, v) => dateFmt(Date.parse(d + "T00:00:00Z")) + (v.today ? " (" + t.out_today + ")" : "");
+        out(f, [row(lab(a, x), usd(x.price)), row(lab(b, y), usd(y.price)),
+                row(t.out_change, pct(ch, true) + " (" + usdSigned(y.price - x.price) + ")", dirOf(ch)),
+                Object.assign(document.createElement("p"), { className: "tool-note", textContent: t.out_note })]);
+        if (chart) {
+          chart.load({ custom: true, from: a, to: b });
+          const fig = document.querySelector(`figure[data-chart="${sym}"]`);
+          const r = fig.getBoundingClientRect();
+          if (r.bottom < 0 || r.top > innerHeight) fig.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+        }
+      } catch (_) {
+        out(f, [Object.assign(document.createElement("p"), { className: "tool-err", textContent: t.load_error })]);
+      }
+    });
+    sec.querySelector('[data-tool="day"]').addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = e.currentTarget;
+      const day = f.day.value;
+      if (!valid(day)) return badDates(f);
+      out(f, [Object.assign(document.createElement("p"), { className: "tool-wait", textContent: t.loading })]);
+      try {
+        const d = await getHistory(`sym=${sym}&day=${day}`);
+        const close = day === today && liveNow() ? liveNow() : d.close;
+        const ch = ((close - d.open) / d.open) * 100;
+        out(f, [row(t.out_open, usd(d.open)), row(t.out_high, usd(d.high)), row(t.out_low, usd(d.low)),
+                row(t.out_close + (day === today ? " (" + t.out_today + ")" : ""), usd(close)),
+                row(t.out_change, pct(ch, true), dirOf(ch))]);
+      } catch (_) {
+        out(f, [Object.assign(document.createElement("p"), { className: "tool-err", textContent: t.load_error })]);
+      }
+    });
+  });
+
+  /* hub: change column and sparklines for another period */
+  const hubTabs = document.querySelector(".period-tabs-hub");
+  if (hubTabs) {
+    const t = words(hubTabs);
+    const colChange = document.querySelector('th[data-col="change"]'), colChart = document.querySelector('th[data-col="chart"]');
+    const orig = { change: colChange && colChange.textContent, chart: colChart && colChart.textContent };
+    let req = 0;
+    hubTabs.addEventListener("click", async (e) => {
+      const b = e.target.closest("button[data-range]");
+      if (!b) return;
+      const range = b.dataset.range, my = ++req;
+      hubTabs.querySelectorAll("button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      const cells = document.querySelectorAll("[data-pchg]");
+      if (range === "24h") {
+        cells.forEach((c) => { c.setAttribute("data-p", c.getAttribute("data-pchg") + ".change"); });
+        document.querySelectorAll(".price-table-hub svg[data-spark]").forEach((s) => s.removeAttribute("data-frozen"));
+        if (colChange) colChange.textContent = orig.change;
+        if (colChart) colChart.textContent = orig.chart;
+        apply(compute());
+        return;
+      }
+      if (colChange) colChange.textContent = b.textContent;
+      if (colChart) colChart.textContent = t["per_" + range];
+      cells.forEach((c) => { c.removeAttribute("data-p"); c.classList.add("loading"); });
+      await Promise.all(Array.from(cells).map(async (c) => {
+        const sym = c.getAttribute("data-pchg");
+        const svg = document.querySelector(`.price-table-hub svg[data-spark="${sym}"]`);
+        if (svg) svg.setAttribute("data-frozen", "");
+        try {
+          const d = await getHistory(`sym=${sym}&range=${range}`);
+          if (my !== req) return;
+          c.textContent = pct(d.change, true);
+          c.setAttribute("data-dir", dirOf(d.change));
+          if (svg) {
+            const sp = sparkPath(d.points.map((p) => p[1]), 120, 32);
+            svg.setAttribute("data-dir", d.change >= 0 ? "up" : "down");
+            svg.querySelectorAll("path").forEach((p) => p.setAttribute("d", p.hasAttribute("data-spark-line") ? sp.line : sp.area));
+          }
+        } catch (_) {
+          if (my === req) { c.textContent = "—"; c.removeAttribute("data-dir"); }
+        } finally {
+          c.classList.remove("loading");
+        }
+      }));
+    });
+  }
+
+  /* ---------------------------------------------------------------- run */
+  const ssr = +roots[0].getAttribute("data-ts") || 0;
+  loadSnapshot().then(() => { if (dirty || Date.now() / 1000 - ssr > 20) apply(compute()); dirty = false; });
+  startFeeds();
+  setInterval(() => {
+    if (document.hidden) return;
+    if (dirty) { dirty = false; apply(compute()); }
+    else if (Date.now() - liveAt < 10000) { // keep the clock ticking every second
+      document.querySelectorAll('time[data-p="ts"]').forEach((el) => { el.textContent = clock(new Date()); });
+    }
+  }, 1000);
+  setInterval(() => { if (!document.hidden) loadSnapshot(); }, 30000);
+  let hiddenAt = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      hiddenAt = Date.now();
+      setTimeout(() => { if (document.hidden && Date.now() - hiddenAt >= 30000) stopFeeds(); }, 30500);
+    } else {
+      startFeeds();
+      if (Date.now() - snapTs > 30000) loadSnapshot();
+    }
+  });
 })();
 
 /* ---------------------------------------------------------------------------------------------

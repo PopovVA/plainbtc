@@ -48,7 +48,8 @@
         "sats",
         "satoshi"
       ],
-      "logo": "/assets/img/coins/btc.svg"
+      "logo": "/assets/img/coins/btc.svg",
+      "since": "2015-07-20"
     },
     {
       "sym": "ETH",
@@ -70,7 +71,8 @@
         "이더리움",
         "이더"
       ],
-      "logo": "/assets/img/coins/eth.svg"
+      "logo": "/assets/img/coins/eth.svg",
+      "since": "2016-05-18"
     },
     {
       "sym": "SOL",
@@ -86,7 +88,8 @@
         "ソラナ",
         "솔라나"
       ],
-      "logo": "/assets/img/coins/sol.svg"
+      "logo": "/assets/img/coins/sol.svg",
+      "since": "2020-08-11"
     },
     {
       "sym": "XRP",
@@ -102,7 +105,8 @@
         "リップル",
         "리플"
       ],
-      "logo": "/assets/img/coins/xrp.svg"
+      "logo": "/assets/img/coins/xrp.svg",
+      "since": "2018-05-04"
     },
     {
       "sym": "BNB",
@@ -117,7 +121,8 @@
         "бнб",
         "바이낸스코인"
       ],
-      "logo": "/assets/img/coins/bnb.svg"
+      "logo": "/assets/img/coins/bnb.svg",
+      "since": "2017-11-06"
     },
     {
       "sym": "DOGE",
@@ -137,7 +142,8 @@
         "도지코인",
         "도지"
       ],
-      "logo": "/assets/img/coins/doge.svg"
+      "logo": "/assets/img/coins/doge.svg",
+      "since": "2019-07-05"
     },
     {
       "sym": "ADA",
@@ -154,7 +160,8 @@
         "카르다노",
         "에이다"
       ],
-      "logo": "/assets/img/coins/ada.svg"
+      "logo": "/assets/img/coins/ada.svg",
+      "since": "2018-04-17"
     },
     {
       "sym": "LTC",
@@ -171,7 +178,8 @@
         "ライトコイン",
         "라이트코인"
       ],
-      "logo": "/assets/img/coins/ltc.svg"
+      "logo": "/assets/img/coins/ltc.svg",
+      "since": "2016-08-17"
     }
   ]
 }
