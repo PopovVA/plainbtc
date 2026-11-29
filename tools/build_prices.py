@@ -82,6 +82,9 @@ class Section:
         for l in self.B.LANGS:
             if l["code"] in self.B.STR and l["code"] not in self.S:
                 errs.append(f"[prices] no i18n/prices/{l['code']}.json")
+        for c in COINS:
+            if not (ROOT / c["logo"].lstrip("/")).exists():
+                errs.append(f"[prices] missing logo {c['logo']} (see tools/make_coin_logos.py)")
         for slug in [""] + [c["slug"] for c in COINS]:
             if not (ROOT / "assets/og/prices" / f"{slug or 'index'}.jpg").exists():
                 errs.append(f"[prices] missing preview assets/og/prices/{slug or 'index'}.jpg (run tools/make_price_card.py --defaults)")
@@ -169,8 +172,10 @@ class Section:
                 f'<path class="spark-area" data-spark-area="{sym}" data-w="{w}" data-h="{h}" d=""/>'
                 f'<path class="spark-line" data-spark-line="{sym}" data-w="{w}" data-h="{h}" d=""/></svg>')
 
-    def coin_badge(self, coin: dict) -> str:
-        return f'<span class="coin-mark" style="--coin:{coin["color"]}" aria-hidden="true">{coin["sym"][:1]}</span>'
+    def coin_badge(self, coin: dict, size: int = 32) -> str:
+        """Official coin logo (assets/img/coins/<sym>.svg, see tools/make_coin_logos.py)."""
+        return (f'<img class="coin-logo" src="{coin["logo"]}" width="{size}" height="{size}" alt="" '
+                f'loading="lazy" decoding="async">')
 
     def updated_html(self, lang: str) -> str:
         s = self.S[lang]
@@ -275,7 +280,7 @@ class Section:
 {self.crumbs(lang, coin)}
       <section class="price-hero" data-prices data-coin="{sym}" aria-labelledby="price-h1">
         <div class="price-hero-main">
-          <div class="price-id">{self.coin_badge(coin)}<span class="price-sym">{sym}</span></div>
+          <div class="price-id">{self.coin_badge(coin, 40)}<span class="price-sym">{sym}</span></div>
           <h1 id="price-h1">{e(self.t(lang, "coin_h1", coin))}</h1>
           <p class="price-lead">{e(self.t(lang, "coin_lead", coin))}</p>
           <div class="price-now">
@@ -343,7 +348,7 @@ class Section:
         rows = []
         for c in COINS:
             sym = c["sym"]
-            rows.append(f'''          <tr>
+            rows.append(f'''          <tr data-coin="{e(self.search_terms(lang, c))}">
             <th scope="row"><a class="coin-link" href="{self.path(lang, c["slug"])}">{self.coin_badge(c)}<span class="cl-name">{e(self.name(lang, c))}</span><span class="cl-sym">{sym}</span></a></th>
             <td class="num price-cell" data-p="{sym}.price">—</td>
             <td class="num" data-p="{sym}.change">—</td>
@@ -379,7 +384,14 @@ class Section:
 {B.share_html(lang, url, s["hub_og_title"])}      </section>
 
       <section class="price-section" aria-labelledby="coins-h" data-prices>
-        <h2 id="coins-h">{e(s["hub_h2_coins"])}</h2>
+        <div class="coins-head">
+          <h2 id="coins-h">{e(s["hub_h2_coins"])}</h2>
+          <label class="coin-filter" hidden>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="{B.esc_attr(s["filter_placeholder"])}" aria-label="{B.esc_attr(s["filter_placeholder"])}" autocomplete="off" spellcheck="false" data-filter="coins">
+          </label>
+        </div>
+        <p class="filter-empty" hidden>{e(s["filter_empty"])}</p>
         <div class="table-scroll">
           <table class="price-table price-table-hub">
             <thead><tr><th scope="col">{e(s["col_coin"])}</th><th scope="col" class="num">{e(s["col_price"])}</th><th scope="col" class="num">{e(s["col_change"])}</th><th scope="col" class="num hide-sm">{e(s["col_range"])}</th><th scope="col" class="num hide-md">{e(s["col_volume"])}</th><th scope="col" class="hide-sm">{e(s["col_chart"])}</th></tr></thead>
@@ -414,6 +426,41 @@ class Section:
   </main>
 '''
         return "\n".join([head, B.header_html(lang, "prices", ""), body, B.footer_html(lang, "prices", "")])
+
+    # ------------------------------------------------------------------ search + home strip
+    def search_terms(self, lang: str, coin: dict) -> str:
+        """Everything a reader may type for a coin: ticker, names in all languages, aliases."""
+        terms = [coin["sym"], coin["slug"]] + coin.get("aliases", []) + coin["match"]
+        terms += [self.S[l]["coins"][coin["sym"]]["name"] for l in self.langs]
+        seen, out = set(), []
+        for t in terms:
+            k = t.lower()
+            if k not in seen:
+                seen.add(k)
+                out.append(k)
+        return " ".join(out)
+
+    def search_coins(self, lang: str) -> list[dict]:
+        return [{"s": c["sym"], "n": self.name(lang, c), "u": self.path(lang, c["slug"]), "l": c["logo"],
+                 "a": self.search_terms(lang, c), "m": c["match"]} for c in COINS]
+
+    def home_strip(self, lang: str) -> str:
+        if lang not in self.S:
+            return ""
+        s = self.S[lang]
+        e, ea = self.B.esc, self.B.esc_attr
+        items = "".join(
+            f'<li><a href="{self.path(lang, c["slug"])}" title="{ea(self.t(lang, "coin_og_title", c))}">{self.coin_badge(c, 20)}'
+            f'<span class="ps-sym">{c["sym"]}</span><span class="ps-price" data-p="{c["sym"]}.price">—</span>'
+            f'<span class="ps-chg" data-p="{c["sym"]}.change">—</span></a></li>'
+            for c in COINS)
+        return (f'    <section class="price-strip" data-prices aria-label="{ea(s["hub_og_title"])}">\n'
+                f'      <div class="wrap price-strip-inner">\n'
+                f'        <a class="price-strip-label" href="{self.path(lang)}"><span class="live-dot" aria-hidden="true"></span>{e(s["strip_label"])}</a>\n'
+                f'        <ul class="price-strip-list">{items}</ul>\n'
+                f'        <a class="price-strip-all" href="{self.path(lang)}">{e(s["all_prices"])}</a>\n'
+                f'      </div>\n'
+                f'    </section>')
 
     # ------------------------------------------------------------------ outputs
     def pages(self) -> list[tuple[str, str]]:

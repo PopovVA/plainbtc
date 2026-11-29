@@ -86,5 +86,11 @@
   "ref_upto": "Hasta",
   "bmc_label": "Apoyar PlainBTC",
   "bmc_text": "¿Te resultó útil? PlainBTC es gratuito e independiente, sin muros de pago y sin bombo. Si quieres apoyarlo, puedes invitarme a un café.",
-  "bmc_button": "☕ Invítame un café"
+  "bmc_button": "☕ Invítame un café",
+  "search": "Buscar",
+  "search_placeholder": "Busca monedas y artículos: BTC, ETH, ETF…",
+  "search_empty": "Sin resultados. Prueba un ticker como BTC o una palabra como ETF.",
+  "search_coins": "Monedas",
+  "search_articles": "Artículos",
+  "search_close": "Cerrar búsqueda"
 }

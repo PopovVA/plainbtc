@@ -364,3 +364,169 @@
   setInterval(load, 30000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 })();
+
+/* ---------------------------------------------------------------------------------------------
+   Site search (header button, "/" or Ctrl/Cmd+K): coins by ticker, name in any language or alias
+   (BTC, xbt, биткоин, ビットコイン ...) and articles by words. A ticker also finds that coin's news.
+   The index is /search-index/<lang>.json, built by tools/build_i18n.py. Also the coin filter on /prices/.
+   --------------------------------------------------------------------------------------------- */
+(() => {
+  const norm = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ё/g, "е");
+  const tokens = (s) => norm(s).split(/[\s,.;:!?()"'«»“”/]+/).filter(Boolean);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  /* coin filter on the /prices hub */
+  const filter = document.querySelector('input[data-filter="coins"]');
+  if (filter) {
+    const label = filter.closest(".coin-filter");
+    const rows = Array.from(document.querySelectorAll("tr[data-coin]"));
+    const empty = document.querySelector(".filter-empty");
+    if (label) label.hidden = false;
+    filter.addEventListener("input", () => {
+      const q = tokens(filter.value);
+      let shown = 0;
+      rows.forEach((r) => {
+        const hay = norm(r.getAttribute("data-coin")).split(" ");
+        const ok = q.every((t) => hay.some((h) => h.startsWith(t)));
+        r.hidden = !ok;
+        if (ok) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    });
+  }
+
+  const dlg = document.querySelector(".search-dialog");
+  const btn = document.querySelector(".search-toggle");
+  if (!dlg || !btn || typeof dlg.showModal !== "function") return;
+  btn.hidden = false;
+  const input = dlg.querySelector("input");
+  const box = dlg.querySelector(".search-results");
+  const locale = document.documentElement.lang || "en";
+  let index = null, prices = null, sel = -1;
+
+  const load = () => {
+    if (!index) {
+      index = fetch(dlg.dataset.index).then((r) => r.json()).then((d) => {
+        d.coins.forEach((c) => { c._a = norm(c.a).split(" "); c._s = norm(c.s); });
+        d.articles.forEach((a) => { a._t = norm(a.t); a._h = norm(a.t + " " + a.s + " " + a.k + " " + a.g); });
+        return d;
+      }).catch(() => ({ coins: [], articles: [] }));
+    }
+    if (!prices) prices = fetch("/api/prices").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    return index;
+  };
+  const fmtUsd = (p) => {
+    const d = p >= 10 ? 2 : p >= 1 ? 3 : p >= 0.1 ? 4 : 5;
+    return new Intl.NumberFormat(locale, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", minimumFractionDigits: d, maximumFractionDigits: d }).format(p);
+  };
+  const fmtPct = (v) => new Intl.NumberFormat(locale, { style: "percent", minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" }).format(v / 100);
+  const mark = (text, qs) => {
+    let out = esc(text);
+    qs.filter((q) => q.length > 1).forEach((q) => {
+      const re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi");
+      out = out.replace(/(^|>)([^<]*)/g, (m, a, b) => a + b.replace(re, "<mark>$1</mark>"));
+    });
+    return out;
+  };
+
+  const search = (d, raw) => {
+    const qs = tokens(raw);
+    if (!qs.length) return { coins: [], articles: [] };
+    const coins = [];
+    d.coins.forEach((c) => {
+      let best = 0;
+      qs.forEach((q) => {
+        let sc = 0;
+        if (c._s === q) sc = 100;
+        else if (c._a.includes(q)) sc = 90;
+        else if (q.length >= 2 && c._a.some((a) => a.startsWith(q))) sc = 70;
+        else if (q.length >= 3 && c._a.some((a) => a.includes(q))) sc = 40;
+        best = Math.max(best, sc);
+      });
+      if (best) coins.push({ c, sc: best });
+    });
+    coins.sort((a, b) => b.sc - a.sc);
+    // a ticker or coin name also means "articles about this coin"
+    const expand = qs.map((q) => {
+      const hit = d.coins.find((c) => c._s === q || c._a.includes(q));
+      return hit ? [q].concat(hit.m.map(norm)) : [q];
+    });
+    const words = (h) => " " + h.replace(/[^\p{L}\p{N}]+/gu, " ") + " ";
+    const arts = [];
+    d.articles.forEach((a) => {
+      const hw = words(a._h), tw = words(a._t);
+      let sc = 0;
+      const all = expand.every((alts) => {
+        let hit = 0;
+        alts.forEach((t) => {
+          const whole = t.length <= 3 ? hw.includes(" " + t + " ") : a._h.includes(t);
+          if (whole) hit = Math.max(hit, (t.length <= 3 ? tw.includes(" " + t + " ") : a._t.includes(t)) ? 3 : 1);
+        });
+        sc += hit;
+        return hit > 0;
+      });
+      if (all) arts.push({ a, sc });
+    });
+    arts.sort((x, y) => y.sc - x.sc); // stable: newest first among equals (index is newest first)
+    return { coins: coins.slice(0, 4).map((x) => x.c), articles: arts.slice(0, 8).map((x) => x.a), qs };
+  };
+
+  const render = async () => {
+    const raw = input.value.trim();
+    const d = await load();
+    if (raw !== input.value.trim()) return;
+    sel = -1;
+    if (!raw) { box.innerHTML = ""; return; }
+    const r = search(d, raw);
+    const p = await Promise.race([prices, new Promise((res) => setTimeout(() => res(null), 400))]);
+    let html = "";
+    if (r.coins.length) {
+      html += `<p class="sr-head">${esc(dlg.dataset.coins)}</p>`;
+      html += r.coins.map((c) => {
+        const live = p && p.coins && p.coins[c.s];
+        const price = live ? `<span class="sr-price">${esc(fmtUsd(live.price))}<small data-dir="${live.change >= 0 ? "up" : "down"}">${esc(Number.isFinite(live.change) ? fmtPct(live.change) : "")}</small></span>` : "";
+        return `<a class="sr-item" role="option" href="${esc(c.u)}"><img class="coin-logo" src="${esc(c.l)}" width="30" height="30" alt=""><span class="sr-main"><span class="sr-title">${mark(c.n, r.qs)}</span><span class="sr-sub">${esc(c.s)}</span></span>${price}</a>`;
+      }).join("");
+    }
+    if (r.articles.length) {
+      html += `<p class="sr-head">${esc(dlg.dataset.articles)}</p>`;
+      html += r.articles.map((a) => `<a class="sr-item" role="option" href="${esc(a.u)}"><span class="sr-main"><span class="sr-title">${mark(a.t, r.qs)}</span><span class="sr-sub">${esc(a.k)} · ${esc(a.d)}</span></span></a>`).join("");
+    }
+    box.innerHTML = html || `<p class="sr-empty">${esc(dlg.dataset.empty)}</p>`;
+  };
+
+  const open = () => {
+    if (dlg.open) return;
+    load();
+    dlg.showModal();
+    input.focus();
+    input.select();
+  };
+  btn.addEventListener("click", open);
+  dlg.querySelector(".search-close").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  let timer = 0;
+  input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 80); });
+  input.addEventListener("keydown", (e) => {
+    const items = Array.from(box.querySelectorAll(".sr-item"));
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!items.length) return;
+      sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+      items.forEach((it, i) => it.setAttribute("aria-selected", String(i === sel)));
+      items[sel].scrollIntoView({ block: "nearest" });
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      const target = items[sel >= 0 ? sel : 0];
+      if (target) location.href = target.href;
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    const t = e.target;
+    const typing = t && (t.isContentEditable || /^(input|textarea|select)$/i.test(t.tagName));
+    if ((e.key === "/" && !typing) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
+      e.preventDefault();
+      open();
+    }
+  });
+})();

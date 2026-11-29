@@ -10,7 +10,7 @@
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
   <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.a65d7c40ea.css">
+  <link rel="stylesheet" href="/assets/styles.0fabad0714.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -142,12 +142,21 @@
         <a href="/disclosure">Disclosure</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Search" title="Search (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="Language"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">English</span><span class="lang-code" aria-hidden="true">EN</span></summary><ul><li><a href="/articles/bitcoin-volatility-liquidations-nov-2026" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/es/articles/bitcoin-volatility-liquidations-nov-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/bitcoin-volatility-liquidations-nov-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/bitcoin-volatility-liquidations-nov-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/bitcoin-volatility-liquidations-nov-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/bitcoin-volatility-liquidations-nov-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/bitcoin-volatility-liquidations-nov-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/bitcoin-volatility-liquidations-nov-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/bitcoin-volatility-liquidations-nov-2026" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/bitcoin-volatility-liquidations-nov-2026" lang="ko" hreflang="ko">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Switch between light and dark theme" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="Search" data-index="/search-index/en.json" data-empty="Nothing found. Try a coin ticker like BTC or a word like ETF." data-coins="Coins" data-articles="Articles">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Search coins and articles: BTC, ETH, ETF…" aria-label="Search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Close search">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Search"></div>
+    </dialog>
   </header>
 
   <main class="article-page" id="main" data-toc="On this page" data-nl="Get new articles by email" data-nl-cta="Subscribe" data-close="Close">
@@ -371,6 +380,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.620dc8b3f6.js" defer></script>
+  <script src="/assets/site.98c36448a5.js" defer></script>
 </body>
 </html>

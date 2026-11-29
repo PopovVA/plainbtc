@@ -20,6 +20,16 @@
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
+# Site search index (rebuilt with every article)
+/search-index/*
+  Cache-Control: public, max-age=600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+
+# Official coin logos
+/assets/img/coins/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
 /site.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=86400

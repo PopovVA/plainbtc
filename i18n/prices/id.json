@@ -20,9 +20,18 @@
   "why": "Setiap bursa adalah pasar tersendiri dengan pembeli dan penjualnya sendiri, sehingga harganya sedikit bergeser dari bursa lain. Trader yang membeli di bursa yang lebih murah dan menjual di yang lebih mahal biasanya menutup selisih itu dalam hitungan detik, sehingga selisihnya umumnya di bawah beberapa persepuluh persen. Selisih yang jauh lebih besar bisa menandakan deposit atau penarikan sedang dihentikan, atau sebuah bursa sedang bermasalah.",
   "h2_faq": "Tanya jawab",
   "faq": [
-    ["Berapa harga {name} hari ini?", "Bagian atas halaman ini menampilkan harga {name} ({sym}) terkini dalam dolar AS, rata-rata dari Binance, Coinbase, Kraken, OKX, dan Bybit, dan tabelnya menunjukkan harga di tiap bursa. Angka diperbarui setiap 30 detik."],
-    ["Bursa mana yang menjual {name} paling murah?", "Kolom “vs. rata-rata” menunjukkan seberapa jauh tiap bursa saat ini di atas atau di bawah rata-rata. Selisihnya biasanya sangat kecil dan berubah setiap detik. Biaya trading dan selisih antara harga beli dan jual sering lebih penting daripada harga yang tertera."],
-    ["Dari mana harga ini berasal?", "Dari API data pasar publik setiap bursa. PlainBTC tidak menjual kripto, dan tidak ada bursa yang membayar untuk halaman ini."]
+    [
+      "Berapa harga {name} hari ini?",
+      "Bagian atas halaman ini menampilkan harga {name} ({sym}) terkini dalam dolar AS, rata-rata dari Binance, Coinbase, Kraken, OKX, dan Bybit, dan tabelnya menunjukkan harga di tiap bursa. Angka diperbarui setiap 30 detik."
+    ],
+    [
+      "Bursa mana yang menjual {name} paling murah?",
+      "Kolom “vs. rata-rata” menunjukkan seberapa jauh tiap bursa saat ini di atas atau di bawah rata-rata. Selisihnya biasanya sangat kecil dan berubah setiap detik. Biaya trading dan selisih antara harga beli dan jual sering lebih penting daripada harga yang tertera."
+    ],
+    [
+      "Dari mana harga ini berasal?",
+      "Dari API data pasar publik setiap bursa. PlainBTC tidak menjual kripto, dan tidak ada bursa yang membayar untuk halaman ini."
+    ]
   ],
   "h2_news": "Berita {name}",
   "h2_other": "Koin lain",
@@ -60,13 +69,40 @@
   "post_down": "{name} turun {change} dalam 24 jam, kini {price}.",
   "post_tail": "Harga langsung di 5 bursa:",
   "coins": {
-    "BTC": {"name": "Bitcoin", "about": "Bitcoin adalah mata uang kripto pertama. Diluncurkan pada 2009 oleh sosok dengan nama samaran Satoshi Nakamoto, Bitcoin berjalan tanpa perusahaan atau bank yang memegang kendali: jaringan komputer di seluruh dunia menjaga buku besar bersama, dan para penambang mengamankannya. Kodenya membatasi pasokan hingga 21 juta koin, sehingga banyak pemegangnya menganggapnya emas digital."},
-    "ETH": {"name": "Ethereum", "about": "Ethereum adalah blockchain yang menjalankan program bernama kontrak pintar, dasar banyak stablecoin, bursa terdesentralisasi, dan NFT. Diluncurkan pada 2015. Koinnya, ether (ETH), dipakai membayar biaya jaringan, dan sejak 2022 jaringan diamankan dengan staking, bukan penambangan."},
-    "SOL": {"name": "Solana", "about": "Solana adalah blockchain cepat berbiaya rendah yang diluncurkan pada 2020 dan populer untuk aplikasi trading, pembayaran, dan memecoin. SOL dipakai untuk membayar biaya jaringan dan di-stake untuk mengamankan jaringan."},
-    "XRP": {"name": "XRP", "about": "XRP adalah koin dari XRP Ledger, blockchain yang diluncurkan pada 2012 untuk pembayaran cepat dan murah. Perusahaan Ripple memakainya untuk transfer lintas negara. XRP tidak ditambang: semua koin dibuat saat peluncuran."},
-    "BNB": {"name": "BNB", "about": "BNB adalah koin BNB Chain, ekosistem blockchain yang dimulai bursa Binance pada 2017. BNB membayar biaya transaksi di BNB Chain dan memberi potongan biaya trading di Binance."},
-    "DOGE": {"name": "Dogecoin", "about": "Dogecoin lahir pada 2013 sebagai lelucon dari meme anjing Shiba Inu “Doge” dan menjadi salah satu koin paling terkenal. Koin ini ditambang seperti Bitcoin, tetapi tidak punya batas pasokan: koin baru tercipta setiap menit."},
-    "ADA": {"name": "Cardano", "about": "Cardano adalah blockchain proof of stake yang diluncurkan pada 2017 dan dipimpin oleh salah satu pendiri Ethereum, Charles Hoskinson. Koinnya, ADA, dinamai dari matematikawan Ada Lovelace, dipakai membayar biaya dan di-stake untuk mengamankan jaringan."},
-    "LTC": {"name": "Litecoin", "about": "Litecoin dibuat pada 2011 oleh Charlie Lee sebagai versi Bitcoin yang lebih ringan. Satu blok dihasilkan setiap 2,5 menit, bukan 10, dan pasokannya dibatasi 84 juta koin. Litecoin sering dipakai untuk pembayaran cepat dan murah."}
-  }
+    "BTC": {
+      "name": "Bitcoin",
+      "about": "Bitcoin adalah mata uang kripto pertama. Diluncurkan pada 2009 oleh sosok dengan nama samaran Satoshi Nakamoto, Bitcoin berjalan tanpa perusahaan atau bank yang memegang kendali: jaringan komputer di seluruh dunia menjaga buku besar bersama, dan para penambang mengamankannya. Kodenya membatasi pasokan hingga 21 juta koin, sehingga banyak pemegangnya menganggapnya emas digital."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "about": "Ethereum adalah blockchain yang menjalankan program bernama kontrak pintar, dasar banyak stablecoin, bursa terdesentralisasi, dan NFT. Diluncurkan pada 2015. Koinnya, ether (ETH), dipakai membayar biaya jaringan, dan sejak 2022 jaringan diamankan dengan staking, bukan penambangan."
+    },
+    "SOL": {
+      "name": "Solana",
+      "about": "Solana adalah blockchain cepat berbiaya rendah yang diluncurkan pada 2020 dan populer untuk aplikasi trading, pembayaran, dan memecoin. SOL dipakai untuk membayar biaya jaringan dan di-stake untuk mengamankan jaringan."
+    },
+    "XRP": {
+      "name": "XRP",
+      "about": "XRP adalah koin dari XRP Ledger, blockchain yang diluncurkan pada 2012 untuk pembayaran cepat dan murah. Perusahaan Ripple memakainya untuk transfer lintas negara. XRP tidak ditambang: semua koin dibuat saat peluncuran."
+    },
+    "BNB": {
+      "name": "BNB",
+      "about": "BNB adalah koin BNB Chain, ekosistem blockchain yang dimulai bursa Binance pada 2017. BNB membayar biaya transaksi di BNB Chain dan memberi potongan biaya trading di Binance."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "about": "Dogecoin lahir pada 2013 sebagai lelucon dari meme anjing Shiba Inu “Doge” dan menjadi salah satu koin paling terkenal. Koin ini ditambang seperti Bitcoin, tetapi tidak punya batas pasokan: koin baru tercipta setiap menit."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "about": "Cardano adalah blockchain proof of stake yang diluncurkan pada 2017 dan dipimpin oleh salah satu pendiri Ethereum, Charles Hoskinson. Koinnya, ADA, dinamai dari matematikawan Ada Lovelace, dipakai membayar biaya dan di-stake untuk mengamankan jaringan."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "about": "Litecoin dibuat pada 2011 oleh Charlie Lee sebagai versi Bitcoin yang lebih ringan. Satu blok dihasilkan setiap 2,5 menit, bukan 10, dan pasokannya dibatasi 84 juta koin. Litecoin sering dipakai untuk pembayaran cepat dan murah."
+    }
+  },
+  "filter_placeholder": "Saring koin: nama atau ticker",
+  "filter_empty": "Tidak ada koin yang cocok.",
+  "strip_label": "Harga"
 }

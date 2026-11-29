@@ -20,9 +20,18 @@
   "why": "Jede Börse ist ein eigener Markt mit eigenen Käufern und Verkäufern, deshalb weicht ihr Kurs ein wenig von den anderen ab. Trader, die auf der günstigeren Börse kaufen und auf der teureren verkaufen, schließen die Lücke meist innerhalb von Sekunden. Darum liegt sie normalerweise unter einigen Zehntelprozent. Ein deutlich größerer Abstand kann bedeuten, dass Ein- oder Auszahlungen pausiert sind oder eine Börse in Schwierigkeiten steckt.",
   "h2_faq": "Fragen und Antworten",
   "faq": [
-    ["Wie steht der {name} Kurs heute?", "Oben auf dieser Seite steht der aktuelle Kurs von {name} ({sym}) in US-Dollar, gemittelt über Binance, Coinbase, Kraken, OKX und Bybit, und die Tabelle zeigt den Kurs auf jeder Börse. Die Zahlen werden alle 30 Sekunden aktualisiert."],
-    ["Auf welcher Börse ist {name} am günstigsten?", "Die Spalte „ggü. Mittel“ zeigt, wie weit jede Börse gerade über oder unter dem Durchschnitt liegt. Die Unterschiede sind meist winzig und ändern sich jede Sekunde. Gebühren und die Spanne zwischen Kauf- und Verkaufspreis wiegen oft schwerer als der angezeigte Kurs."],
-    ["Woher stammen diese Kurse?", "Aus den öffentlichen Marktdaten-APIs der einzelnen Börsen. PlainBTC verkauft keine Kryptowährungen, und keine Börse bezahlt für diese Seite."]
+    [
+      "Wie steht der {name} Kurs heute?",
+      "Oben auf dieser Seite steht der aktuelle Kurs von {name} ({sym}) in US-Dollar, gemittelt über Binance, Coinbase, Kraken, OKX und Bybit, und die Tabelle zeigt den Kurs auf jeder Börse. Die Zahlen werden alle 30 Sekunden aktualisiert."
+    ],
+    [
+      "Auf welcher Börse ist {name} am günstigsten?",
+      "Die Spalte „ggü. Mittel“ zeigt, wie weit jede Börse gerade über oder unter dem Durchschnitt liegt. Die Unterschiede sind meist winzig und ändern sich jede Sekunde. Gebühren und die Spanne zwischen Kauf- und Verkaufspreis wiegen oft schwerer als der angezeigte Kurs."
+    ],
+    [
+      "Woher stammen diese Kurse?",
+      "Aus den öffentlichen Marktdaten-APIs der einzelnen Börsen. PlainBTC verkauft keine Kryptowährungen, und keine Börse bezahlt für diese Seite."
+    ]
   ],
   "h2_news": "Nachrichten zu {name}",
   "h2_other": "Weitere Coins",
@@ -60,13 +69,40 @@
   "post_down": "{name} fällt in 24 Stunden um {change} auf {price}.",
   "post_tail": "Live-Kurs auf 5 Börsen:",
   "coins": {
-    "BTC": {"name": "Bitcoin", "about": "Bitcoin ist die erste Kryptowährung. Sie startete 2009, geschaffen von jemandem unter dem Pseudonym Satoshi Nakamoto, und läuft ohne Unternehmen oder Bank an der Spitze: Ein weltweites Netz von Computern führt das gemeinsame Kassenbuch, Miner sichern es. Der Code begrenzt die Menge auf 21 Millionen Coins, weshalb viele Bitcoin als digitales Gold sehen."},
-    "ETH": {"name": "Ethereum", "about": "Ethereum ist eine Blockchain, auf der Programme laufen, sogenannte Smart Contracts. Sie ist die Basis vieler Stablecoins, dezentraler Börsen und NFTs und startete 2015. Ihr Coin Ether (ETH) bezahlt die Netzwerkgebühren; seit 2022 sichert Staking statt Mining das Netzwerk."},
-    "SOL": {"name": "Solana", "about": "Solana ist eine schnelle Blockchain mit niedrigen Gebühren, gestartet 2020 und beliebt für Trading-Apps, Zahlungen und Memecoins. Mit SOL werden die Netzwerkgebühren bezahlt, und SOL wird gestakt, um das Netzwerk zu sichern."},
-    "XRP": {"name": "XRP", "about": "XRP ist der Coin des XRP Ledger, einer 2012 gestarteten Blockchain für schnelle, günstige Zahlungen. Das Unternehmen Ripple nutzt ihn für Auslandsüberweisungen. XRP wird nicht gemint: Alle Coins wurden beim Start erzeugt."},
-    "BNB": {"name": "BNB", "about": "BNB ist der Coin von BNB Chain, dem Blockchain-Ökosystem, das die Börse Binance 2017 gestartet hat. Er bezahlt Transaktionsgebühren auf BNB Chain und bringt Rabatte auf die Handelsgebühren von Binance."},
-    "DOGE": {"name": "Dogecoin", "about": "Dogecoin entstand 2013 als Scherz auf Basis des Shiba-Inu-Memes „Doge“ und wurde zu einem der bekanntesten Coins. Er wird wie Bitcoin gemint, hat aber keine Obergrenze: Jede Minute entstehen neue Coins."},
-    "ADA": {"name": "Cardano", "about": "Cardano ist eine Proof-of-Stake-Blockchain, 2017 gestartet und geführt von Ethereum-Mitgründer Charles Hoskinson. Ihr Coin ADA, benannt nach der Mathematikerin Ada Lovelace, bezahlt Gebühren und wird zur Sicherung des Netzwerks gestakt."},
-    "LTC": {"name": "Litecoin", "about": "Litecoin wurde 2011 von Charlie Lee als leichtere Version von Bitcoin geschaffen. Alle 2,5 statt 10 Minuten entsteht ein Block, und die Menge ist auf 84 Millionen Coins begrenzt. Litecoin wird oft für schnelle, günstige Zahlungen genutzt."}
-  }
+    "BTC": {
+      "name": "Bitcoin",
+      "about": "Bitcoin ist die erste Kryptowährung. Sie startete 2009, geschaffen von jemandem unter dem Pseudonym Satoshi Nakamoto, und läuft ohne Unternehmen oder Bank an der Spitze: Ein weltweites Netz von Computern führt das gemeinsame Kassenbuch, Miner sichern es. Der Code begrenzt die Menge auf 21 Millionen Coins, weshalb viele Bitcoin als digitales Gold sehen."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "about": "Ethereum ist eine Blockchain, auf der Programme laufen, sogenannte Smart Contracts. Sie ist die Basis vieler Stablecoins, dezentraler Börsen und NFTs und startete 2015. Ihr Coin Ether (ETH) bezahlt die Netzwerkgebühren; seit 2022 sichert Staking statt Mining das Netzwerk."
+    },
+    "SOL": {
+      "name": "Solana",
+      "about": "Solana ist eine schnelle Blockchain mit niedrigen Gebühren, gestartet 2020 und beliebt für Trading-Apps, Zahlungen und Memecoins. Mit SOL werden die Netzwerkgebühren bezahlt, und SOL wird gestakt, um das Netzwerk zu sichern."
+    },
+    "XRP": {
+      "name": "XRP",
+      "about": "XRP ist der Coin des XRP Ledger, einer 2012 gestarteten Blockchain für schnelle, günstige Zahlungen. Das Unternehmen Ripple nutzt ihn für Auslandsüberweisungen. XRP wird nicht gemint: Alle Coins wurden beim Start erzeugt."
+    },
+    "BNB": {
+      "name": "BNB",
+      "about": "BNB ist der Coin von BNB Chain, dem Blockchain-Ökosystem, das die Börse Binance 2017 gestartet hat. Er bezahlt Transaktionsgebühren auf BNB Chain und bringt Rabatte auf die Handelsgebühren von Binance."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "about": "Dogecoin entstand 2013 als Scherz auf Basis des Shiba-Inu-Memes „Doge“ und wurde zu einem der bekanntesten Coins. Er wird wie Bitcoin gemint, hat aber keine Obergrenze: Jede Minute entstehen neue Coins."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "about": "Cardano ist eine Proof-of-Stake-Blockchain, 2017 gestartet und geführt von Ethereum-Mitgründer Charles Hoskinson. Ihr Coin ADA, benannt nach der Mathematikerin Ada Lovelace, bezahlt Gebühren und wird zur Sicherung des Netzwerks gestakt."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "about": "Litecoin wurde 2011 von Charlie Lee als leichtere Version von Bitcoin geschaffen. Alle 2,5 statt 10 Minuten entsteht ein Block, und die Menge ist auf 84 Millionen Coins begrenzt. Litecoin wird oft für schnelle, günstige Zahlungen genutzt."
+    }
+  },
+  "filter_placeholder": "Coins filtern: Name oder Kürzel",
+  "filter_empty": "Kein Coin passt.",
+  "strip_label": "Kurse"
 }

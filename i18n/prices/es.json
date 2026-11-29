@@ -20,9 +20,18 @@
   "why": "Cada exchange es un mercado propio, con sus compradores y vendedores, así que su precio se separa un poco del de los demás. Los traders que compran en el exchange más barato y venden en el más caro suelen cerrar la diferencia en segundos, por eso normalmente se queda por debajo de unas décimas de punto porcentual. Una brecha mucho mayor puede indicar que los depósitos o retiros están pausados o que un exchange tiene problemas.",
   "h2_faq": "Preguntas y respuestas",
   "faq": [
-    ["¿Cuál es el precio de {name} hoy?", "Arriba en esta página aparece el precio de {name} ({sym}) en dólares en tiempo real, promediado entre Binance, Coinbase, Kraken, OKX y Bybit, y la tabla muestra el precio en cada exchange. Los números se actualizan cada 30 segundos."],
-    ["¿Qué exchange tiene {name} más barato?", "La columna «vs. promedio» muestra cuánto está cada exchange por encima o por debajo del promedio en este momento. Las diferencias suelen ser mínimas y cambian cada segundo. Las comisiones y el diferencial entre precio de compra y de venta a menudo importan más que el precio cotizado."],
-    ["¿De dónde salen estos precios?", "De las API públicas de datos de mercado de cada exchange. PlainBTC no vende criptomonedas y ningún exchange paga por esta página."]
+    [
+      "¿Cuál es el precio de {name} hoy?",
+      "Arriba en esta página aparece el precio de {name} ({sym}) en dólares en tiempo real, promediado entre Binance, Coinbase, Kraken, OKX y Bybit, y la tabla muestra el precio en cada exchange. Los números se actualizan cada 30 segundos."
+    ],
+    [
+      "¿Qué exchange tiene {name} más barato?",
+      "La columna «vs. promedio» muestra cuánto está cada exchange por encima o por debajo del promedio en este momento. Las diferencias suelen ser mínimas y cambian cada segundo. Las comisiones y el diferencial entre precio de compra y de venta a menudo importan más que el precio cotizado."
+    ],
+    [
+      "¿De dónde salen estos precios?",
+      "De las API públicas de datos de mercado de cada exchange. PlainBTC no vende criptomonedas y ningún exchange paga por esta página."
+    ]
   ],
   "h2_news": "Noticias sobre {name}",
   "h2_other": "Otras monedas",
@@ -60,13 +69,40 @@
   "post_down": "{name} cae {change} en 24 horas y cotiza en {price}.",
   "post_tail": "Precio en vivo en 5 exchanges:",
   "coins": {
-    "BTC": {"name": "Bitcoin", "about": "Bitcoin es la primera criptomoneda. Se lanzó en 2009, creada por alguien con el seudónimo Satoshi Nakamoto, y funciona sin una empresa ni un banco al mando: una red mundial de computadoras mantiene el registro compartido y los mineros lo protegen. Su código limita la oferta a 21 millones de monedas, por eso muchos la ven como oro digital."},
-    "ETH": {"name": "Ethereum", "about": "Ethereum es una blockchain que ejecuta programas llamados contratos inteligentes, la base de muchas stablecoins, exchanges descentralizados y NFT. Se lanzó en 2015. Su moneda, ether (ETH), paga las comisiones de la red, y desde 2022 la red se protege con staking en lugar de minería."},
-    "SOL": {"name": "Solana", "about": "Solana es una blockchain rápida y de comisiones bajas, lanzada en 2020 y popular entre apps de trading, pagos y memecoins. SOL se usa para pagar las comisiones de la red y se deposita en staking para protegerla."},
-    "XRP": {"name": "XRP", "about": "XRP es la moneda del XRP Ledger, una blockchain lanzada en 2012 y diseñada para pagos rápidos y baratos. La empresa Ripple la usa para transferencias internacionales. XRP no se mina: todas las monedas se crearon al inicio."},
-    "BNB": {"name": "BNB", "about": "BNB es la moneda de BNB Chain, el ecosistema de blockchains que el exchange Binance inició en 2017. Paga las comisiones de las transacciones en BNB Chain y da descuentos en las comisiones de trading de Binance."},
-    "DOGE": {"name": "Dogecoin", "about": "Dogecoin nació en 2013 como una broma basada en el meme del perro Shiba Inu «Doge» y se convirtió en una de las monedas más conocidas. Se mina como Bitcoin, pero no tiene límite de oferta: se crean monedas nuevas cada minuto."},
-    "ADA": {"name": "Cardano", "about": "Cardano es una blockchain de prueba de participación (proof of stake) lanzada en 2017 y dirigida por Charles Hoskinson, cofundador de Ethereum. Su moneda ADA, llamada así por la matemática Ada Lovelace, paga las comisiones y se usa en staking para proteger la red."},
-    "LTC": {"name": "Litecoin", "about": "Litecoin fue creada en 2011 por Charlie Lee como una versión más ligera de Bitcoin. Produce un bloque cada 2,5 minutos en lugar de 10 y limita la oferta a 84 millones de monedas. Se usa a menudo para pagos rápidos y baratos."}
-  }
+    "BTC": {
+      "name": "Bitcoin",
+      "about": "Bitcoin es la primera criptomoneda. Se lanzó en 2009, creada por alguien con el seudónimo Satoshi Nakamoto, y funciona sin una empresa ni un banco al mando: una red mundial de computadoras mantiene el registro compartido y los mineros lo protegen. Su código limita la oferta a 21 millones de monedas, por eso muchos la ven como oro digital."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "about": "Ethereum es una blockchain que ejecuta programas llamados contratos inteligentes, la base de muchas stablecoins, exchanges descentralizados y NFT. Se lanzó en 2015. Su moneda, ether (ETH), paga las comisiones de la red, y desde 2022 la red se protege con staking en lugar de minería."
+    },
+    "SOL": {
+      "name": "Solana",
+      "about": "Solana es una blockchain rápida y de comisiones bajas, lanzada en 2020 y popular entre apps de trading, pagos y memecoins. SOL se usa para pagar las comisiones de la red y se deposita en staking para protegerla."
+    },
+    "XRP": {
+      "name": "XRP",
+      "about": "XRP es la moneda del XRP Ledger, una blockchain lanzada en 2012 y diseñada para pagos rápidos y baratos. La empresa Ripple la usa para transferencias internacionales. XRP no se mina: todas las monedas se crearon al inicio."
+    },
+    "BNB": {
+      "name": "BNB",
+      "about": "BNB es la moneda de BNB Chain, el ecosistema de blockchains que el exchange Binance inició en 2017. Paga las comisiones de las transacciones en BNB Chain y da descuentos en las comisiones de trading de Binance."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "about": "Dogecoin nació en 2013 como una broma basada en el meme del perro Shiba Inu «Doge» y se convirtió en una de las monedas más conocidas. Se mina como Bitcoin, pero no tiene límite de oferta: se crean monedas nuevas cada minuto."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "about": "Cardano es una blockchain de prueba de participación (proof of stake) lanzada en 2017 y dirigida por Charles Hoskinson, cofundador de Ethereum. Su moneda ADA, llamada así por la matemática Ada Lovelace, paga las comisiones y se usa en staking para proteger la red."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "about": "Litecoin fue creada en 2011 por Charlie Lee como una versión más ligera de Bitcoin. Produce un bloque cada 2,5 minutos en lugar de 10 y limita la oferta a 84 millones de monedas. Se usa a menudo para pagos rápidos y baratos."
+    }
+  },
+  "filter_placeholder": "Filtrar monedas: nombre o ticker",
+  "filter_empty": "Ninguna moneda coincide.",
+  "strip_label": "Precios"
 }

@@ -20,9 +20,18 @@
   "why": "Every exchange is its own market with its own buyers and sellers, so its price drifts a little away from the others. Traders who buy on the cheaper exchange and sell on the dearer one usually close the gap within seconds, which is why it normally stays below a few tenths of a percent. A much wider gap can mean that deposits or withdrawals are paused, or that an exchange is under stress.",
   "h2_faq": "Questions and answers",
   "faq": [
-    ["What is the {name} price today?", "The top of this page shows the live {name} ({sym}) price in US dollars, averaged across Binance, Coinbase, Kraken, OKX and Bybit, and the table shows the price on each exchange. The numbers refresh every 30 seconds."],
-    ["Which exchange has the cheapest {name}?", "The “vs. average” column shows how far each exchange is above or below the average right now. The differences are usually tiny and change every second. Trading fees and the spread between buy and sell prices often matter more than the quoted price."],
-    ["Where do these prices come from?", "From the public market-data feeds of each exchange. PlainBTC does not sell crypto, and no exchange pays for this page."]
+    [
+      "What is the {name} price today?",
+      "The top of this page shows the live {name} ({sym}) price in US dollars, averaged across Binance, Coinbase, Kraken, OKX and Bybit, and the table shows the price on each exchange. The numbers refresh every 30 seconds."
+    ],
+    [
+      "Which exchange has the cheapest {name}?",
+      "The “vs. average” column shows how far each exchange is above or below the average right now. The differences are usually tiny and change every second. Trading fees and the spread between buy and sell prices often matter more than the quoted price."
+    ],
+    [
+      "Where do these prices come from?",
+      "From the public market-data feeds of each exchange. PlainBTC does not sell crypto, and no exchange pays for this page."
+    ]
   ],
   "h2_news": "{name} news",
   "h2_other": "Other coins",
@@ -60,13 +69,40 @@
   "post_down": "{name} is down {change} in 24 hours, now {price}.",
   "post_tail": "Live price on 5 exchanges:",
   "coins": {
-    "BTC": {"name": "Bitcoin", "about": "Bitcoin is the first cryptocurrency. It launched in 2009, created by the pseudonymous Satoshi Nakamoto, and runs without a company or bank in charge: a worldwide network of computers keeps the shared ledger, and miners secure it. Its code caps the supply at 21 million coins, which is why many holders see it as digital gold."},
-    "ETH": {"name": "Ethereum", "about": "Ethereum is a blockchain that runs programs called smart contracts, the base for many stablecoins, decentralized exchanges and NFTs. It launched in 2015. Its coin, ether (ETH), pays the network's fees, and since 2022 the network is secured by staking instead of mining."},
-    "SOL": {"name": "Solana", "about": "Solana is a fast blockchain with low fees, launched in 2020 and popular for trading apps, payments and memecoins. SOL is used to pay network fees and is staked to secure the network."},
-    "XRP": {"name": "XRP", "about": "XRP is the coin of the XRP Ledger, a blockchain launched in 2012 and built for fast, cheap payments. The company Ripple uses it for cross-border transfers. XRP is not mined: all coins were created at launch."},
-    "BNB": {"name": "BNB", "about": "BNB is the coin of BNB Chain, the blockchain ecosystem started by the exchange Binance in 2017. It pays transaction fees on BNB Chain and gives discounts on Binance trading fees."},
-    "DOGE": {"name": "Dogecoin", "about": "Dogecoin started in 2013 as a joke based on the Shiba Inu “Doge” meme and grew into one of the best-known coins. It is mined like Bitcoin, but has no supply cap: new coins are created every minute."},
-    "ADA": {"name": "Cardano", "about": "Cardano is a proof-of-stake blockchain launched in 2017 and led by Ethereum co-founder Charles Hoskinson. Its coin ADA, named after the mathematician Ada Lovelace, pays fees and is staked to secure the network."},
-    "LTC": {"name": "Litecoin", "about": "Litecoin was created in 2011 by Charlie Lee as a lighter version of Bitcoin. It produces a block every 2.5 minutes instead of 10 and caps the supply at 84 million coins. It is often used for cheap, quick payments."}
-  }
+    "BTC": {
+      "name": "Bitcoin",
+      "about": "Bitcoin is the first cryptocurrency. It launched in 2009, created by the pseudonymous Satoshi Nakamoto, and runs without a company or bank in charge: a worldwide network of computers keeps the shared ledger, and miners secure it. Its code caps the supply at 21 million coins, which is why many holders see it as digital gold."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "about": "Ethereum is a blockchain that runs programs called smart contracts, the base for many stablecoins, decentralized exchanges and NFTs. It launched in 2015. Its coin, ether (ETH), pays the network's fees, and since 2022 the network is secured by staking instead of mining."
+    },
+    "SOL": {
+      "name": "Solana",
+      "about": "Solana is a fast blockchain with low fees, launched in 2020 and popular for trading apps, payments and memecoins. SOL is used to pay network fees and is staked to secure the network."
+    },
+    "XRP": {
+      "name": "XRP",
+      "about": "XRP is the coin of the XRP Ledger, a blockchain launched in 2012 and built for fast, cheap payments. The company Ripple uses it for cross-border transfers. XRP is not mined: all coins were created at launch."
+    },
+    "BNB": {
+      "name": "BNB",
+      "about": "BNB is the coin of BNB Chain, the blockchain ecosystem started by the exchange Binance in 2017. It pays transaction fees on BNB Chain and gives discounts on Binance trading fees."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "about": "Dogecoin started in 2013 as a joke based on the Shiba Inu “Doge” meme and grew into one of the best-known coins. It is mined like Bitcoin, but has no supply cap: new coins are created every minute."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "about": "Cardano is a proof-of-stake blockchain launched in 2017 and led by Ethereum co-founder Charles Hoskinson. Its coin ADA, named after the mathematician Ada Lovelace, pays fees and is staked to secure the network."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "about": "Litecoin was created in 2011 by Charlie Lee as a lighter version of Bitcoin. It produces a block every 2.5 minutes instead of 10 and caps the supply at 84 million coins. It is often used for cheap, quick payments."
+    }
+  },
+  "filter_placeholder": "Filter coins: name or ticker",
+  "filter_empty": "No coin matches.",
+  "strip_label": "Prices"
 }

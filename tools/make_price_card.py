@@ -185,14 +185,11 @@ def brand(d: ImageDraw.ImageDraw, x: int = 64, y: int = 52):
 
 
 def coin_mark(im: Image.Image, coin: dict, x: int, y: int, r: int):
-    d = ImageDraw.Draw(im, "RGBA")
-    col = tuple(int(coin["color"][i:i + 2], 16) for i in (1, 3, 5))
-    if sum(col) < 150:  # very dark brand colours (XRP) need a light ring on navy
-        d.ellipse([(x - r - 3) * S, (y - r - 3) * S, (x + r + 3) * S, (y + r + 3) * S], fill=(243, 238, 226, 70))
-    d.ellipse([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], fill=col)
-    f = font(SANS_B, int(r * 1.05))
-    ink = NAVY if sum(col) > 420 else CREAM
-    d.text((x * S, y * S), coin["sym"][0], font=f, fill=ink, anchor="mm")
+    """Official coin logo (assets/img/coins/<sym>.png, made by tools/make_coin_logos.js), centred on (x, y)."""
+    logo = Image.open(ROOT / "assets/img/coins" / f"{coin['sym'].lower()}.png").convert("RGBA")
+    size = 2 * r * S
+    logo = logo.resize((size, size), Image.LANCZOS)
+    im.paste(logo, ((x - r) * S, (y - r) * S), logo)
 
 
 def chip(d, xy, text, f, fg, bg, pad=(18, 10)):

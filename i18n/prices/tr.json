@@ -20,9 +20,18 @@
   "why": "Her borsa kendi alıcıları ve satıcıları olan ayrı bir piyasadır, bu yüzden fiyatı diğerlerinden biraz ayrışır. Ucuz borsadan alıp pahalı borsada satan trader'lar farkı genellikle saniyeler içinde kapatır; bu nedenle fark çoğu zaman yüzde birkaç onda birin altında kalır. Çok daha büyük bir fark, yatırma ya da çekme işlemlerinin durdurulduğuna veya bir borsanın sıkıntıda olduğuna işaret edebilir.",
   "h2_faq": "Sorular ve cevaplar",
   "faq": [
-    ["Bugün {name} fiyatı ne kadar?", "Bu sayfanın üst kısmında Binance, Coinbase, Kraken, OKX ve Bybit ortalaması olarak dolar cinsinden canlı {name} ({sym}) fiyatı yer alır; tablo ise her borsadaki fiyatı gösterir. Rakamlar her 30 saniyede güncellenir."],
-    ["{name} hangi borsada daha ucuz?", "“Ortalamaya göre” sütunu, her borsanın şu anda ortalamanın ne kadar üstünde ya da altında olduğunu gösterir. Farklar genellikle çok küçüktür ve her saniye değişir. İşlem ücretleri ve alış-satış fiyatı arasındaki makas çoğu zaman görünen fiyattan daha önemlidir."],
-    ["Bu fiyatlar nereden geliyor?", "Her borsanın herkese açık piyasa verisi API'lerinden. PlainBTC kripto para satmaz ve hiçbir borsa bu sayfa için ödeme yapmaz."]
+    [
+      "Bugün {name} fiyatı ne kadar?",
+      "Bu sayfanın üst kısmında Binance, Coinbase, Kraken, OKX ve Bybit ortalaması olarak dolar cinsinden canlı {name} ({sym}) fiyatı yer alır; tablo ise her borsadaki fiyatı gösterir. Rakamlar her 30 saniyede güncellenir."
+    ],
+    [
+      "{name} hangi borsada daha ucuz?",
+      "“Ortalamaya göre” sütunu, her borsanın şu anda ortalamanın ne kadar üstünde ya da altında olduğunu gösterir. Farklar genellikle çok küçüktür ve her saniye değişir. İşlem ücretleri ve alış-satış fiyatı arasındaki makas çoğu zaman görünen fiyattan daha önemlidir."
+    ],
+    [
+      "Bu fiyatlar nereden geliyor?",
+      "Her borsanın herkese açık piyasa verisi API'lerinden. PlainBTC kripto para satmaz ve hiçbir borsa bu sayfa için ödeme yapmaz."
+    ]
   ],
   "h2_news": "{name} haberleri",
   "h2_other": "Diğer coinler",
@@ -60,13 +69,40 @@
   "post_down": "{name} son 24 saatte {change} düştü, şu an {price}.",
   "post_tail": "5 borsada canlı fiyat:",
   "coins": {
-    "BTC": {"name": "Bitcoin", "about": "Bitcoin ilk kripto paradır. 2009'da Satoshi Nakamoto takma adlı biri tarafından başlatıldı ve başında bir şirket ya da banka olmadan çalışır: Dünya çapında bir bilgisayar ağı ortak defteri tutar, madenciler de onu korur. Kodu arzı 21 milyon coinle sınırlar; bu yüzden pek çok kişi onu dijital altın olarak görür."},
-    "ETH": {"name": "Ethereum", "about": "Ethereum, akıllı sözleşme denen programları çalıştıran bir blokzincirdir; birçok stablecoin, merkeziyetsiz borsa ve NFT'nin temelidir. 2015'te başlatıldı. Coini ether (ETH) ağ ücretlerini öder ve ağ 2022'den beri madencilik yerine staking ile korunur."},
-    "SOL": {"name": "Solana", "about": "Solana, 2020'de başlatılan, hızlı ve ücretleri düşük bir blokzincirdir; trading uygulamaları, ödemeler ve memecoinlerde popülerdir. SOL ağ ücretlerini ödemek için kullanılır ve ağı korumak için stake edilir."},
-    "XRP": {"name": "XRP", "about": "XRP, hızlı ve ucuz ödemeler için 2012'de başlatılan XRP Ledger blokzincirinin coinidir. Ripple şirketi onu uluslararası transferlerde kullanır. XRP madencilikle üretilmez: tüm coinler başlangıçta oluşturuldu."},
-    "BNB": {"name": "BNB", "about": "BNB, Binance borsasının 2017'de başlattığı blokzincir ekosistemi BNB Chain'in coinidir. BNB Chain'deki işlem ücretlerini öder ve Binance'teki işlem ücretlerinde indirim sağlar."},
-    "DOGE": {"name": "Dogecoin", "about": "Dogecoin, 2013'te Shiba Inu köpeğinin yer aldığı “Doge” memesine dayanan bir şaka olarak doğdu ve en bilinen coinlerden biri oldu. Bitcoin gibi madencilikle üretilir ama arz sınırı yoktur: her dakika yeni coinler oluşur."},
-    "ADA": {"name": "Cardano", "about": "Cardano, 2017'de başlatılan ve Ethereum'un kurucu ortaklarından Charles Hoskinson'ın yönettiği bir hisse kanıtı (proof of stake) blokzinciridir. Adını matematikçi Ada Lovelace'tan alan ADA coini ücretleri öder ve ağı korumak için stake edilir."},
-    "LTC": {"name": "Litecoin", "about": "Litecoin, 2011'de Charlie Lee tarafından Bitcoin'in daha hafif bir sürümü olarak oluşturuldu. 10 yerine her 2,5 dakikada bir blok üretir ve arzı 84 milyon coinle sınırlıdır. Genellikle hızlı ve ucuz ödemeler için kullanılır."}
-  }
+    "BTC": {
+      "name": "Bitcoin",
+      "about": "Bitcoin ilk kripto paradır. 2009'da Satoshi Nakamoto takma adlı biri tarafından başlatıldı ve başında bir şirket ya da banka olmadan çalışır: Dünya çapında bir bilgisayar ağı ortak defteri tutar, madenciler de onu korur. Kodu arzı 21 milyon coinle sınırlar; bu yüzden pek çok kişi onu dijital altın olarak görür."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "about": "Ethereum, akıllı sözleşme denen programları çalıştıran bir blokzincirdir; birçok stablecoin, merkeziyetsiz borsa ve NFT'nin temelidir. 2015'te başlatıldı. Coini ether (ETH) ağ ücretlerini öder ve ağ 2022'den beri madencilik yerine staking ile korunur."
+    },
+    "SOL": {
+      "name": "Solana",
+      "about": "Solana, 2020'de başlatılan, hızlı ve ücretleri düşük bir blokzincirdir; trading uygulamaları, ödemeler ve memecoinlerde popülerdir. SOL ağ ücretlerini ödemek için kullanılır ve ağı korumak için stake edilir."
+    },
+    "XRP": {
+      "name": "XRP",
+      "about": "XRP, hızlı ve ucuz ödemeler için 2012'de başlatılan XRP Ledger blokzincirinin coinidir. Ripple şirketi onu uluslararası transferlerde kullanır. XRP madencilikle üretilmez: tüm coinler başlangıçta oluşturuldu."
+    },
+    "BNB": {
+      "name": "BNB",
+      "about": "BNB, Binance borsasının 2017'de başlattığı blokzincir ekosistemi BNB Chain'in coinidir. BNB Chain'deki işlem ücretlerini öder ve Binance'teki işlem ücretlerinde indirim sağlar."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "about": "Dogecoin, 2013'te Shiba Inu köpeğinin yer aldığı “Doge” memesine dayanan bir şaka olarak doğdu ve en bilinen coinlerden biri oldu. Bitcoin gibi madencilikle üretilir ama arz sınırı yoktur: her dakika yeni coinler oluşur."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "about": "Cardano, 2017'de başlatılan ve Ethereum'un kurucu ortaklarından Charles Hoskinson'ın yönettiği bir hisse kanıtı (proof of stake) blokzinciridir. Adını matematikçi Ada Lovelace'tan alan ADA coini ücretleri öder ve ağı korumak için stake edilir."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "about": "Litecoin, 2011'de Charlie Lee tarafından Bitcoin'in daha hafif bir sürümü olarak oluşturuldu. 10 yerine her 2,5 dakikada bir blok üretir ve arzı 84 milyon coinle sınırlıdır. Genellikle hızlı ve ucuz ödemeler için kullanılır."
+    }
+  },
+  "filter_placeholder": "Coin filtrele: ad veya kısaltma",
+  "filter_empty": "Eşleşen coin yok.",
+  "strip_label": "Fiyatlar"
 }

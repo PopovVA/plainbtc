@@ -70,6 +70,13 @@ python3 tools/make_price_card.py bitcoin --lang ru        # live card assets/og/
 python3 tools/make_price_card.py --movers --threshold 5   # a card for every coin that moved >= 5 % in 24 h
 ```
 
+* **Home price strip**: every home page shows a strip of the 8 coins above the news ticker (`home_strip()` in `tools/build_prices.py`); the middleware fills it on `/` and `/<lang>/` too.
+* **Official coin logos**: `assets/img/coins/<sym>.svg` (sources and licences in `assets/img/coins/credits.json`: Wikimedia Commons, `@web3icons/core` branded marks, `cryptocurrency-icons`; marks are unchanged, glyph-only marks sit on a round backdrop). `node tools/make_coin_logos.js` rasterizes them to `<sym>.png` for the share cards. A new coin needs its logo here (the build checks it).
+
+## Site search
+
+A search button in the header (also `/` or Ctrl/Cmd+K) opens a dialog that searches coins and articles of the current language. Coins match by ticker (`BTC`), name in any language, slug and aliases (`xbt`, `биткоин`, `эфир`, `ビットコイン`; edit `aliases` in `i18n/prices/coins.json`); a ticker or coin name also finds that coin's articles. The index is `/search-index/<lang>.json`, rebuilt by `tools/build_i18n.py`; UI strings are `search*` in `i18n/strings/<lang>.json`; the code is the last block of `assets/site.js`. The `/prices/` hub also has a coin filter (name or ticker).
+
 A live card is used only on its own link `.../prices/bitcoin?card=<YYYYMMDD-HHMM>` (the middleware swaps `og:image`; the canonical stays clean, and X caches previews per URL). **Commit and push the card and wait for the deploy before posting the link.**
 
 

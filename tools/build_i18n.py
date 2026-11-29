@@ -1379,6 +1379,37 @@ def prices_nav(lang: str, current: str = "", indent: int = 8) -> str:
     return f'\n{" " * indent}<a href="{pre(lang)}/prices/"{current}>{esc(PRICES_NAV[lang])}</a>'
 
 
+ICON_SEARCH = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+
+
+def search_dialog_html(lang: str) -> str:
+    """Site search (coins by ticker or name, articles). The index is /search-index/<lang>.json; assets/site.js runs it."""
+    s = STR[lang]
+    return (f'    <dialog class="search-dialog" aria-label="{esc_attr(s["search"])}" data-index="/search-index/{lang}.json" '
+            f'data-empty="{esc_attr(s["search_empty"])}" data-coins="{esc_attr(s["search_coins"])}" data-articles="{esc_attr(s["search_articles"])}">\n'
+            f'      <form class="search-form" role="search" method="dialog">\n'
+            f'        {ICON_SEARCH}\n'
+            f'        <input type="search" name="q" placeholder="{esc_attr(s["search_placeholder"])}" aria-label="{esc_attr(s["search"])}" '
+            f'autocomplete="off" spellcheck="false" enterkeyhint="search">\n'
+            f'        <button class="search-close" type="button" aria-label="{esc_attr(s["search_close"])}">Esc</button>\n'
+            f'      </form>\n'
+            f'      <div class="search-results" role="listbox" aria-label="{esc_attr(s["search"])}"></div>\n'
+            f'    </dialog>')
+
+
+def build_search_index(lang: str) -> str:
+    arts = []
+    for slug in SLUGS:
+        if not has_page(lang, "article", slug) or slug not in CONTENT or lang not in CONTENT[slug]:
+            continue
+        h = CONTENT[slug][lang][0]
+        d = CONTENT[slug]["meta"].get("date", "")
+        arts.append({"t": h["title"], "u": path_for(lang, "article", slug), "s": h.get("summary", ""),
+                     "k": h.get("label", ""), "d": fmt_date(lang, d) if d else "", "g": slug.replace("-", " ")})
+    return json.dumps({"coins": PRICES.search_coins(lang) if lang in PRICES.S else [], "articles": arts},
+                      ensure_ascii=False, separators=(",", ":"))
+
+
 def site_header_html(lang, kind, slug) -> str:
     s = STR[lang]
     p = pre(lang)
@@ -1395,10 +1426,12 @@ def site_header_html(lang, kind, slug) -> str:
         <a href="{p}/disclosure"{cur('disclosure')}>{esc(s['nav_disclosure'])}</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="{esc_attr(s['search'])}" title="{esc_attr(s['search'])} (/)" aria-haspopup="dialog" hidden>{ICON_SEARCH}</button>
 {lang_menu(kind, slug, lang)}
         <button class="theme-toggle" type="button" aria-label="{esc_attr(s['theme_toggle'])}" title="{esc_attr(s['theme_toggle'])}" hidden>{ICON_THEME}</button>
       </div>
     </div>
+{search_dialog_html(lang)}
   </header>'''
 
 
@@ -1864,6 +1897,7 @@ def home_main(lang: str, h1_text: str, lead_html: str, about_html: str) -> str:
     </section>
 '''
     return f'''  <main id="main">
+{PRICES.home_strip(lang)}
 {ticker_html(lang, slugs[:8])}
     <section class="hero">
       <div class="wrap hero-copy">
@@ -2402,6 +2436,9 @@ def main():
         patch_en(ROOT / "articles" / f"{slug}.html", "article", slug)
     patch_404()
     n_prices = PRICES.build()
+    for l in LANGS:
+        if l["code"] in STR:
+            write(ROOT / "search-index" / f"{l['code']}.json", build_search_index(l["code"]))
     write(ROOT / "feed.xml", build_feed(DEFAULT))
     write(ROOT / "sitemap.xml", build_sitemap())
     write(ROOT / "llms.txt", build_llms_txt())

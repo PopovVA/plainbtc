@@ -9,7 +9,7 @@
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
-  <link rel="stylesheet" href="/assets/styles.a65d7c40ea.css">
+  <link rel="stylesheet" href="/assets/styles.0fabad0714.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -178,12 +178,21 @@
         <a href="/ko/disclosure">공시</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/prices/" lang="en" hreflang="en">English</a></li><li><a href="/es/prices/" lang="es" hreflang="es">Español</a></li><li><a href="/pt/prices/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/prices/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/prices/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/prices/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/prices/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/prices/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/prices/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/prices/" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
   </header>
 
   <main class="prices-page" id="main">
@@ -207,69 +216,76 @@
       </section>
 
       <section class="price-section" aria-labelledby="coins-h" data-prices>
-        <h2 id="coins-h">코인별 시세</h2>
+        <div class="coins-head">
+          <h2 id="coins-h">코인별 시세</h2>
+          <label class="coin-filter" hidden>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="코인 필터: 이름 또는 티커" aria-label="코인 필터: 이름 또는 티커" autocomplete="off" spellcheck="false" data-filter="coins">
+          </label>
+        </div>
+        <p class="filter-empty" hidden>일치하는 코인이 없습니다.</p>
         <div class="table-scroll">
           <table class="price-table price-table-hub">
             <thead><tr><th scope="col">코인</th><th scope="col" class="num">가격</th><th scope="col" class="num">24시간</th><th scope="col" class="num hide-sm">24시간 최저 / 최고</th><th scope="col" class="num hide-md">24시간 거래대금</th><th scope="col" class="hide-sm">최근 24시간</th></tr></thead>
             <tbody>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/bitcoin"><span class="coin-mark" style="--coin:#f7931a" aria-hidden="true">B</span><span class="cl-name">비트코인</span><span class="cl-sym">BTC</span></a></th>
+          <tr data-coin="btc bitcoin xbt биткоин биткойн биток бтк ビットコイン 비트코인 sats satoshi">
+            <th scope="row"><a class="coin-link" href="/ko/prices/bitcoin"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">비트코인</span><span class="cl-sym">BTC</span></a></th>
             <td class="num price-cell" data-p="BTC.price">—</td>
             <td class="num" data-p="BTC.change">—</td>
             <td class="num hide-sm range"><span data-p="BTC.low">—</span> – <span data-p="BTC.high">—</span></td>
             <td class="num hide-md" data-p="BTC.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="BTC" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="BTC" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="BTC" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/ethereum"><span class="coin-mark" style="--coin:#627eea" aria-hidden="true">E</span><span class="cl-name">이더리움</span><span class="cl-sym">ETH</span></a></th>
+          <tr data-coin="eth ethereum ether эфир эфириум этериум イーサリアム イーサ 이더리움 이더">
+            <th scope="row"><a class="coin-link" href="/ko/prices/ethereum"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">이더리움</span><span class="cl-sym">ETH</span></a></th>
             <td class="num price-cell" data-p="ETH.price">—</td>
             <td class="num" data-p="ETH.change">—</td>
             <td class="num hide-sm range"><span data-p="ETH.low">—</span> – <span data-p="ETH.high">—</span></td>
             <td class="num hide-md" data-p="ETH.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="ETH" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="ETH" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="ETH" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/solana"><span class="coin-mark" style="--coin:#14f195" aria-hidden="true">S</span><span class="cl-name">솔라나</span><span class="cl-sym">SOL</span></a></th>
+          <tr data-coin="sol solana солана ソラナ 솔라나">
+            <th scope="row"><a class="coin-link" href="/ko/prices/solana"><img class="coin-logo" src="/assets/img/coins/sol.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">솔라나</span><span class="cl-sym">SOL</span></a></th>
             <td class="num price-cell" data-p="SOL.price">—</td>
             <td class="num" data-p="SOL.change">—</td>
             <td class="num hide-sm range"><span data-p="SOL.low">—</span> – <span data-p="SOL.high">—</span></td>
             <td class="num hide-md" data-p="SOL.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="SOL" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="SOL" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="SOL" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/xrp"><span class="coin-mark" style="--coin:#23292f" aria-hidden="true">X</span><span class="cl-name">XRP</span><span class="cl-sym">XRP</span></a></th>
+          <tr data-coin="xrp ripple рипл リップル 리플">
+            <th scope="row"><a class="coin-link" href="/ko/prices/xrp"><img class="coin-logo" src="/assets/img/coins/xrp.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">XRP</span><span class="cl-sym">XRP</span></a></th>
             <td class="num price-cell" data-p="XRP.price">—</td>
             <td class="num" data-p="XRP.change">—</td>
             <td class="num hide-sm range"><span data-p="XRP.low">—</span> – <span data-p="XRP.high">—</span></td>
             <td class="num hide-md" data-p="XRP.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="XRP" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="XRP" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="XRP" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/bnb"><span class="coin-mark" style="--coin:#f3ba2f" aria-hidden="true">B</span><span class="cl-name">BNB</span><span class="cl-sym">BNB</span></a></th>
+          <tr data-coin="bnb binance coin bnb chain бнб 바이낸스코인">
+            <th scope="row"><a class="coin-link" href="/ko/prices/bnb"><img class="coin-logo" src="/assets/img/coins/bnb.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">BNB</span><span class="cl-sym">BNB</span></a></th>
             <td class="num price-cell" data-p="BNB.price">—</td>
             <td class="num" data-p="BNB.change">—</td>
             <td class="num hide-sm range"><span data-p="BNB.low">—</span> – <span data-p="BNB.high">—</span></td>
             <td class="num hide-md" data-p="BNB.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="BNB" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="BNB" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="BNB" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/dogecoin"><span class="coin-mark" style="--coin:#c2a633" aria-hidden="true">D</span><span class="cl-name">도지코인</span><span class="cl-sym">DOGE</span></a></th>
+          <tr data-coin="doge dogecoin доги догикоин дожкоин ドージコイン 도지코인 도지">
+            <th scope="row"><a class="coin-link" href="/ko/prices/dogecoin"><img class="coin-logo" src="/assets/img/coins/doge.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">도지코인</span><span class="cl-sym">DOGE</span></a></th>
             <td class="num price-cell" data-p="DOGE.price">—</td>
             <td class="num" data-p="DOGE.change">—</td>
             <td class="num hide-sm range"><span data-p="DOGE.low">—</span> – <span data-p="DOGE.high">—</span></td>
             <td class="num hide-md" data-p="DOGE.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="DOGE" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="DOGE" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="DOGE" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/cardano"><span class="coin-mark" style="--coin:#0033ad" aria-hidden="true">A</span><span class="cl-name">카르다노</span><span class="cl-sym">ADA</span></a></th>
+          <tr data-coin="ada cardano кардано カルダノ 카르다노 에이다">
+            <th scope="row"><a class="coin-link" href="/ko/prices/cardano"><img class="coin-logo" src="/assets/img/coins/ada.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">카르다노</span><span class="cl-sym">ADA</span></a></th>
             <td class="num price-cell" data-p="ADA.price">—</td>
             <td class="num" data-p="ADA.change">—</td>
             <td class="num hide-sm range"><span data-p="ADA.low">—</span> – <span data-p="ADA.high">—</span></td>
             <td class="num hide-md" data-p="ADA.vol">—</td>
             <td class="chart-cell hide-sm"><svg class="spark spark-sm" data-spark="ADA" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="spark-area" data-spark-area="ADA" data-w="120" data-h="32" d=""/><path class="spark-line" data-spark-line="ADA" data-w="120" data-h="32" d=""/></svg></td>
           </tr>
-          <tr>
-            <th scope="row"><a class="coin-link" href="/ko/prices/litecoin"><span class="coin-mark" style="--coin:#345d9d" aria-hidden="true">L</span><span class="cl-name">라이트코인</span><span class="cl-sym">LTC</span></a></th>
+          <tr data-coin="ltc litecoin лайткоин лайт ライトコイン 라이트코인">
+            <th scope="row"><a class="coin-link" href="/ko/prices/litecoin"><img class="coin-logo" src="/assets/img/coins/ltc.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="cl-name">라이트코인</span><span class="cl-sym">LTC</span></a></th>
             <td class="num price-cell" data-p="LTC.price">—</td>
             <td class="num" data-p="LTC.change">—</td>
             <td class="num hide-sm range"><span data-p="LTC.low">—</span> – <span data-p="LTC.high">—</span></td>
@@ -351,6 +367,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.620dc8b3f6.js" defer></script>
+  <script src="/assets/site.98c36448a5.js" defer></script>
 </body>
 </html>

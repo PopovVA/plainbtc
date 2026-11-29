@@ -1,6 +1,7 @@
 import { getPrices, fmtUsd, fmtPct, fmtVol, sparkPath } from "./_lib/prices.js";
 
-const PRICE_PAGE = /^\/(?:(?:es|pt|fr|de|ru|tr|id|ja|ko)\/)?prices\/(?:([a-z-]+))?$/;
+// /prices pages and the home pages (their price strip)
+const PRICE_PAGE = /^\/(?:(?:es|pt|fr|de|ru|tr|id|ja|ko)\/)?(?:prices\/([a-z-]+)?)?$/;
 const CARD_ID = /^\d{8}-\d{4}$/;
 
 // Send visitors on the bare Pages host (plainbtc.pages.dev) to the real domain,
@@ -49,7 +50,7 @@ function format(locale, { raw, kind }) {
 async function renderPrices(context, res, url, coinSlug) {
   const data = await Promise.race([
     getPrices(context),
-    new Promise((r) => setTimeout(() => r(null), 4500)),
+    new Promise((r) => setTimeout(() => r(null), 3000)),
   ]);
   if (!data) return res;
   let locale = "en-US";

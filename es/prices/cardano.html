@@ -10,7 +10,7 @@
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
   <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.a65d7c40ea.css">
+  <link rel="stylesheet" href="/assets/styles.0fabad0714.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -176,12 +176,21 @@
         <a href="/es/disclosure">Divulgación</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Buscar" title="Buscar (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="Idioma"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">Español</span><span class="lang-code" aria-hidden="true">ES</span></summary><ul><li><a href="/prices/cardano" lang="en" hreflang="en">English</a></li><li><a href="/es/prices/cardano" lang="es" hreflang="es" aria-current="true">Español</a></li><li><a href="/pt/prices/cardano" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/prices/cardano" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/prices/cardano" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/prices/cardano" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/prices/cardano" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/prices/cardano" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/prices/cardano" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/prices/cardano" lang="ko" hreflang="ko">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="Buscar" data-index="/search-index/es.json" data-empty="Sin resultados. Prueba un ticker como BTC o una palabra como ETF." data-coins="Monedas" data-articles="Artículos">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Busca monedas y artículos: BTC, ETH, ETF…" aria-label="Buscar" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Cerrar búsqueda">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Buscar"></div>
+    </dialog>
   </header>
 
   <main class="prices-page" id="main">
@@ -191,7 +200,7 @@
       <!-- /i18n:crumbs -->
       <section class="price-hero" data-prices data-coin="ADA" aria-labelledby="price-h1">
         <div class="price-hero-main">
-          <div class="price-id"><span class="coin-mark" style="--coin:#0033ad" aria-hidden="true">A</span><span class="price-sym">ADA</span></div>
+          <div class="price-id"><img class="coin-logo" src="/assets/img/coins/ada.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><span class="price-sym">ADA</span></div>
           <h1 id="price-h1">Precio de Cardano hoy</h1>
           <p class="price-lead">El precio de Cardano en dólares en tiempo real, promediado entre cinco grandes exchanges. Abajo: el precio en cada exchange y cuánto se separan.</p>
           <div class="price-now">
@@ -291,13 +300,13 @@
       <section class="price-section" aria-labelledby="other-h">
         <h2 id="other-h">Otras monedas</h2>
         <ul class="other-coins" data-prices>
-          <li><a href="/es/prices/bitcoin"><span class="coin-mark" style="--coin:#f7931a" aria-hidden="true">B</span><span class="oc-name">Bitcoin</span><span class="oc-sym">BTC</span><span class="num oc-price" data-p="BTC.price">—</span><span class="num oc-chg" data-p="BTC.change">—</span></a></li>
-          <li><a href="/es/prices/ethereum"><span class="coin-mark" style="--coin:#627eea" aria-hidden="true">E</span><span class="oc-name">Ethereum</span><span class="oc-sym">ETH</span><span class="num oc-price" data-p="ETH.price">—</span><span class="num oc-chg" data-p="ETH.change">—</span></a></li>
-          <li><a href="/es/prices/solana"><span class="coin-mark" style="--coin:#14f195" aria-hidden="true">S</span><span class="oc-name">Solana</span><span class="oc-sym">SOL</span><span class="num oc-price" data-p="SOL.price">—</span><span class="num oc-chg" data-p="SOL.change">—</span></a></li>
-          <li><a href="/es/prices/xrp"><span class="coin-mark" style="--coin:#23292f" aria-hidden="true">X</span><span class="oc-name">XRP</span><span class="oc-sym">XRP</span><span class="num oc-price" data-p="XRP.price">—</span><span class="num oc-chg" data-p="XRP.change">—</span></a></li>
-          <li><a href="/es/prices/bnb"><span class="coin-mark" style="--coin:#f3ba2f" aria-hidden="true">B</span><span class="oc-name">BNB</span><span class="oc-sym">BNB</span><span class="num oc-price" data-p="BNB.price">—</span><span class="num oc-chg" data-p="BNB.change">—</span></a></li>
-          <li><a href="/es/prices/dogecoin"><span class="coin-mark" style="--coin:#c2a633" aria-hidden="true">D</span><span class="oc-name">Dogecoin</span><span class="oc-sym">DOGE</span><span class="num oc-price" data-p="DOGE.price">—</span><span class="num oc-chg" data-p="DOGE.change">—</span></a></li>
-          <li><a href="/es/prices/litecoin"><span class="coin-mark" style="--coin:#345d9d" aria-hidden="true">L</span><span class="oc-name">Litecoin</span><span class="oc-sym">LTC</span><span class="num oc-price" data-p="LTC.price">—</span><span class="num oc-chg" data-p="LTC.change">—</span></a></li>
+          <li><a href="/es/prices/bitcoin"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Bitcoin</span><span class="oc-sym">BTC</span><span class="num oc-price" data-p="BTC.price">—</span><span class="num oc-chg" data-p="BTC.change">—</span></a></li>
+          <li><a href="/es/prices/ethereum"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Ethereum</span><span class="oc-sym">ETH</span><span class="num oc-price" data-p="ETH.price">—</span><span class="num oc-chg" data-p="ETH.change">—</span></a></li>
+          <li><a href="/es/prices/solana"><img class="coin-logo" src="/assets/img/coins/sol.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Solana</span><span class="oc-sym">SOL</span><span class="num oc-price" data-p="SOL.price">—</span><span class="num oc-chg" data-p="SOL.change">—</span></a></li>
+          <li><a href="/es/prices/xrp"><img class="coin-logo" src="/assets/img/coins/xrp.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">XRP</span><span class="oc-sym">XRP</span><span class="num oc-price" data-p="XRP.price">—</span><span class="num oc-chg" data-p="XRP.change">—</span></a></li>
+          <li><a href="/es/prices/bnb"><img class="coin-logo" src="/assets/img/coins/bnb.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">BNB</span><span class="oc-sym">BNB</span><span class="num oc-price" data-p="BNB.price">—</span><span class="num oc-chg" data-p="BNB.change">—</span></a></li>
+          <li><a href="/es/prices/dogecoin"><img class="coin-logo" src="/assets/img/coins/doge.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Dogecoin</span><span class="oc-sym">DOGE</span><span class="num oc-price" data-p="DOGE.price">—</span><span class="num oc-chg" data-p="DOGE.change">—</span></a></li>
+          <li><a href="/es/prices/litecoin"><img class="coin-logo" src="/assets/img/coins/ltc.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Litecoin</span><span class="oc-sym">LTC</span><span class="num oc-price" data-p="LTC.price">—</span><span class="num oc-chg" data-p="LTC.change">—</span></a></li>
         </ul>
         <p class="price-more"><a href="/es/prices/">Todos los precios →</a></p>
       </section>
@@ -346,6 +355,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">Volver arriba <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.620dc8b3f6.js" defer></script>
+  <script src="/assets/site.98c36448a5.js" defer></script>
 </body>
 </html>
