@@ -131,18 +131,21 @@ async function okx() {
 }
 
 async function bybit() {
+  // one request for all spot tickers: Bybit refuses some regions (Cloudflare's US locations among them),
+  // and eight refused requests would only eat into the 50-subrequest budget of a Cloudflare invocation
+  const j = await getJSON("https://api.bybit.com/v5/market/tickers?category=spot");
+  const list = (j.result && j.result.list) || [];
+  const want = new Set(COINS.map((c) => c.sym + "USDT"));
   const out = {};
-  await Promise.all(COINS.map(async (c) => {
-    try {
-      const j = await getJSON(`https://api.bybit.com/v5/market/tickers?category=spot&symbol=${c.sym}USDT`);
-      const t = j.result && j.result.list && j.result.list[0];
-      const price = num(t && t.lastPrice);
-      if (!price) return;
-      const ch = parseFloat(t.price24hPcnt);
-      out[c.sym] = { price, change: Number.isFinite(ch) ? ch * 100 : null, high: num(t.highPrice24h),
-                     low: num(t.lowPrice24h), vol: num(t.turnover24h), pair: `${c.sym}/USDT` };
-    } catch (_) { /* skip */ }
-  }));
+  for (const t of list) {
+    if (!want.has(t.symbol)) continue;
+    const sym = t.symbol.replace(/USDT$/, "");
+    const price = num(t.lastPrice);
+    if (!price) continue;
+    const ch = parseFloat(t.price24hPcnt);
+    out[sym] = { price, change: Number.isFinite(ch) ? ch * 100 : null, high: num(t.highPrice24h),
+                 low: num(t.lowPrice24h), vol: num(t.turnover24h), pair: `${sym}/USDT` };
+  }
   return out;
 }
 
@@ -154,20 +157,28 @@ let sparkMemo = null;
 let sparkError = ""; // last reason a sparkline failed, shown in the snapshot to diagnose from outside
 
 async function sparkFor(c) {
+  // Binance, else OKX, else Coinbase, else Kraken; no retries (every request counts against Cloudflare's
+  // 50 subrequests per invocation, and the whole snapshot shares that budget)
   const errs = [];
   try {
     const k = await binanceJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${c.sym}USDT&interval=1h&limit=25`);
     return k.map((r) => parseFloat(r[4])).filter(Number.isFinite);
   } catch (e) { errs.push(String(e.message || e)); }
   try {
+    const j = await getJSON(`https://www.okx.com/api/v5/market/candles?instId=${c.sym}-USDT&bar=1H&limit=25`);
+    const rows = (j && j.data) || [];
+    if (rows.length > 1) return rows.map((r) => parseFloat(r[4])).filter(Number.isFinite).reverse();
+    errs.push("okx empty");
+  } catch (e) { errs.push(String(e.message || e)); }
+  try {
     const end = Date.now(), start = end - 25 * 3600000;
-    const rows = await getJSON(`https://api.exchange.coinbase.com/products/${c.sym}-USD/candles?granularity=3600&start=${new Date(start).toISOString()}&end=${new Date(end).toISOString()}`, TIMEOUT, 2);
+    const rows = await getJSON(`https://api.exchange.coinbase.com/products/${c.sym}-USD/candles?granularity=3600&start=${new Date(start).toISOString()}&end=${new Date(end).toISOString()}`);
     if (Array.isArray(rows) && rows.length > 1) return rows.map((r) => r[4]).reverse();
     errs.push("coinbase " + JSON.stringify(rows).slice(0, 60));
   } catch (e) { errs.push(String(e.message || e)); }
   try {
     const since = Math.floor(Date.now() / 1000) - 25 * 3600;
-    const j = await getJSON(`https://api.kraken.com/0/public/OHLC?pair=${c.kraken}&interval=60&since=${since}`, TIMEOUT, 1);
+    const j = await getJSON(`https://api.kraken.com/0/public/OHLC?pair=${c.kraken}&interval=60&since=${since}`);
     const key = Object.keys(j.result || {}).find((x) => x !== "last");
     if (key) return j.result[key].map((r) => parseFloat(r[4])).filter(Number.isFinite).slice(-25);
     errs.push("kraken " + JSON.stringify(j.error || j).slice(0, 60));
@@ -192,9 +203,11 @@ async function sparks() {
       try { const s = await sparkFor(c); if (s.length > 1) out[c.sym] = s; } catch (e) { sparkError = String((e && e.message) || e).slice(0, 120); }
     }));
   }
-  if (Object.keys(out).length === COINS.length) {
-    sparkMemo = { ts: now, data: out };
-    if (cache) cache.put(SPARK_KEY, new Response(JSON.stringify(sparkMemo), { headers: { "Cache-Control": `max-age=${SPARK_TTL}` } })).catch(() => {});
+  if (Object.keys(out).length) {
+    // a partial set is kept for a minute only, so the missing coins are retried soon
+    const ttl = Object.keys(out).length === COINS.length ? SPARK_TTL : 60;
+    sparkMemo = { ts: now - (SPARK_TTL - ttl), data: out };
+    if (cache) cache.put(SPARK_KEY, new Response(JSON.stringify(sparkMemo), { headers: { "Cache-Control": `max-age=${ttl}` } })).catch(() => {});
   }
   return out;
 }

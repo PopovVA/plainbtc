@@ -70,6 +70,24 @@ async function binancePages(sym, interval, start, end) {
   return out;
 }
 
+/* OKX: reachable from Cloudflare and generous with rate limits. history-candles pages backwards, 100 per page. */
+const OKX_BAR = { "5m": "5m", "1h": "1H", "4h": "4H", "1d": "1Dutc", "1w": "1Wutc" };
+async function okx(sym, interval, start, end) {
+  const out = [];
+  let after = end + 1;
+  for (let page = 0; page < 8; page++) {
+    const j = await getJSON(`https://www.okx.com/api/v5/market/history-candles?instId=${sym}-USDT&bar=${OKX_BAR[interval]}&limit=100&after=${after}`, TIMEOUT, 0);
+    const rows = (j && j.data) || [];
+    if (!rows.length) break;
+    for (const r of rows) { const t = +r[0]; if (t >= start && t <= end) out.push([t, +r[1], +r[2], +r[3], +r[4]]); }
+    const oldest = +rows[rows.length - 1][0];
+    if (oldest <= start || rows.length < 100) break;
+    after = oldest;
+  }
+  out.sort((a, b) => a[0] - b[0]);
+  return out;
+}
+
 async function coinbase(sym, gran, start, end) {
   const out = [];
   // At most 300 candles per request, and both ends count: ask for 299 intervals at a time.
@@ -81,7 +99,7 @@ async function coinbase(sym, gran, start, end) {
   }
   // three requests at a time keeps us under Coinbase's public rate limit
   for (let i = 0; i < urls.length; i += 3) {
-    const pages = await Promise.all(urls.slice(i, i + 3).map((u) => getJSON(u, TIMEOUT, 2)));
+    const pages = await Promise.all(urls.slice(i, i + 3).map((u) => getJSON(u, TIMEOUT, 1)));
     for (const rows of pages) {
       if (!Array.isArray(rows)) throw new Error("coinbase " + JSON.stringify(rows).slice(0, 80));
       for (const r of rows) out.push([r[0] * 1000, r[3], r[2], r[1], r[4]]);
@@ -142,10 +160,18 @@ async function liveCandles(sym, start, end, pick) {
   }
   if (end > bStart) {
     const from = Math.max(start, bStart);
+    // Binance, else OKX, else Coinbase (Binance is blocked and Coinbase rate-limited at some Cloudflare locations)
     try {
       main = await binance(sym, interval, from, end);
       if (main.length) sources.push("Binance");
-    } catch (_) {
+    } catch (_) { /* next */ }
+    if (!main.length) {
+      try {
+        main = await okx(sym, interval, from, end);
+        if (main.length) sources.push("OKX");
+      } catch (_) { /* next */ }
+    }
+    if (!main.length) {
       const cb = await coinbase(sym, gran, from, end);
       main = interval === "1w" ? weekly(cb) : cb;
       if (main.length) sources.push("Coinbase");
