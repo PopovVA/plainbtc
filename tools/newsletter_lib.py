@@ -137,3 +137,84 @@ def confirm_email(lang: str) -> tuple[str, str, str]:
     text = (f'{s["conf_heading"]}\n\n{s["conf_body"]}\n\n{s["conf_button"]}: {{{{confirm_url}}}}\n\n{s["conf_ignore"]}\n\n* * *\n'
             f'{s["why_confirm"]}\n{s["unsub_label"]}: {{{{unsubscribe_url}}}}\n')
     return s["conf_subject"], html, text
+
+
+# ---------------------------------------------------------------- prices (digest price strip)
+UP, DOWN = "#1c7a45", "#b3261e"   # --ok / --err of the light theme
+
+
+def _dec(p: float) -> int:
+    return 2 if p >= 10 else 3 if p >= 1 else 4 if p >= 0.1 else 5   # same rule as the site (functions/_lib/prices.js)
+
+
+def fmt_usd(lang: str, p: float) -> str:
+    """$60,409.60 / 60 409,60 $ etc. Mirrors Intl.NumberFormat on the site closely enough for mail."""
+    s = f"{p:,.{_dec(p)}f}"
+    if lang in ("es", "pt", "de", "tr", "id"):
+        s = s.replace(",", "\x00").replace(".", ",").replace("\x00", ".")
+    elif lang in ("fr", "ru"):
+        s = s.replace(",", "\u202f").replace(".", ",")
+    return s + "\u00a0$" if lang in ("fr", "ru", "de", "es") else "$" + s
+
+
+def fmt_pct(lang: str, v: float) -> str:
+    s = f"{v:+.2f}".replace("-", "\u2212")
+    if lang in ("es", "pt", "de", "tr", "id", "fr", "ru"):
+        s = s.replace(".", ",")
+    if lang == "tr":
+        return s[0] + "%" + s[1:]
+    return s + ("\u00a0%" if lang in ("fr", "ru", "de", "es") else "%")
+
+
+def price_strip(lang: str, data: dict, campaign: str) -> tuple[str, str]:
+    """Email block with the 8 coins of /prices: logo, ticker, price, 24 h change, each linking to its page.
+
+    `data` is the JSON of https://plainbtc.com/api/prices (taken when the digest is sent; mail has no live
+    updates, so the block says the time). Returns (html, text); ("", "") when there is nothing to show.
+    """
+    P = json.loads((ROOT / "i18n/prices" / f"{lang}.json").read_text(encoding="utf-8"))
+    coins = json.loads((ROOT / "i18n/prices/coins.json").read_text(encoding="utf-8"))["coins"]
+    pre = "" if lang == "en" else f"/{lang}"
+    utm = f"utm_source=newsletter&utm_medium=email&utm_campaign={campaign}"
+    rows = [c for c in coins if (data.get("coins") or {}).get(c["sym"], {}).get("price")]
+    if len(rows) < 4:
+        return "", ""
+    from datetime import datetime, timezone
+    when = datetime.fromtimestamp(int(data.get("ts") or 0), timezone.utc).strftime("%H:%M UTC")
+    ff = font(lang)
+    cells, text = [], []
+    for c in rows:
+        q = data["coins"][c["sym"]]
+        ch = q.get("change")
+        url = f"{SITE}{pre}/prices/{c['slug']}?{utm}"
+        chg = ""
+        if isinstance(ch, (int, float)):
+            col = UP if ch > 0.005 else DOWN if ch < -0.005 else MUTED
+            chg = f'<span style="font-family:{MONO};font-size:12px;font-weight:700;color:{col};white-space:nowrap;">{esc(fmt_pct(lang, ch))}</span>'
+        cells.append(
+            f'<td width="50%" valign="middle" style="padding:7px 8px;border-top:1px solid {LINE};">'
+            f'<a href="{esc(url)}" style="text-decoration:none;color:{INK};display:block;">'
+            f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>'
+            f'<td width="26" valign="middle" style="padding:0 8px 0 0;"><img src="{SITE}/assets/img/coins/{c["sym"].lower()}.png" width="22" height="22" alt="" '
+            f'style="display:block;width:22px;height:22px;border:0;border-radius:11px;"></td>'
+            f'<td valign="middle" style="font-family:{MONO};font-size:13px;font-weight:700;color:{INK};white-space:nowrap;">{esc(c["sym"])}</td>'
+            f'<td valign="middle" align="right" style="font-family:{MONO};font-size:13px;color:{INK};white-space:nowrap;line-height:1.35;">'
+            f'{esc(fmt_usd(lang, q["price"]))}<br>{chg}</td>'
+            f'</tr></table></a></td>')
+        text.append(f'{c["sym"]} {fmt_usd(lang, q["price"])}' + (f" ({fmt_pct(lang, ch)})" if isinstance(ch, (int, float)) else ""))
+    trs = "".join(f"<tr>{cells[i]}{cells[i + 1] if i + 1 < len(cells) else '<td></td>'}</tr>" for i in range(0, len(cells), 2))
+    hub = f"{SITE}{pre}/prices/?{utm}"
+    head = (f'<tr><td colspan="2" style="padding:12px 8px 10px;">'
+            f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>'
+            f'<td style="font-family:{MONO};font-size:11px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:{INK};">'
+            f'<span style="color:{ACCENT};">&#9679;</span>&nbsp;{esc(P["strip_label"])}'
+            f'<span style="color:{MUTED};font-weight:600;"> &middot; {esc(P["change_label"])} &middot; {when}</span></td>'
+            f'<td align="right" style="font-family:{MONO};font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;">'
+            f'<a href="{esc(hub)}" style="color:{ACCENT_INK};text-decoration:none;">{esc(P["all_prices"])}</a></td>'
+            f'</tr></table></td></tr>')
+    html = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{CARD}" '
+            f'style="background:{CARD};border:1px solid {LINE};border-radius:14px;border-collapse:separate;margin:0 0 22px;">'
+            f'{head}{trs}</table>')
+    txt = f'{P["strip_label"]} ({P["change_label"]}, {when}): ' + " · ".join(text) + f"\n{P['all_prices']} {hub}\n"
+    return html, txt
+

@@ -23,6 +23,8 @@ Usage
   python3 tools/send_digest.py --baseline                # mark every current article as already sent (no mail)
   python3 tools/send_digest.py --stats                   # subscriber counts
   python3 tools/send_digest.py --send-pending-confirmations   # (re)send confirmation mails stuck without a send
+Price strip: the digest opens with the 8 coins of /prices (price and 24 h change at send time, each linking to
+its price page) from https://plainbtc.com/api/prices; if that fails the mail goes out without it. --no-prices skips it.
 Options: --days N (first run without state: only articles from the last N days, default 1 = last 24h), --max-articles N (default 5)
 """
 from __future__ import annotations
@@ -31,7 +33,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from newsletter_lib import (NL, ROOT, SITE, INK, INK2, ACCENT_INK, CARD, LINE, MONO, esc, font, layout)  # noqa: E402
+from newsletter_lib import (NL, ROOT, SITE, INK, INK2, ACCENT_INK, CARD, LINE, MONO, esc, font, layout, price_strip)  # noqa: E402
 
 SB_URL = "https://ygilpnmqkduzhdkxdyxj.supabase.co"
 # Admin RPCs are service_role only; this edge function holds the service key and checks the admin token.
@@ -140,6 +142,19 @@ def article_url(lang: str, slug: str, campaign: str) -> str:
     return f"{SITE}{pre}/articles/{slug}?utm_source=newsletter&utm_medium=email&utm_campaign={campaign}"
 
 
+# ---------------------------------------------------------------- prices
+PRICES: dict = {}   # snapshot of https://plainbtc.com/api/prices, taken once per run (see load_prices)
+
+
+def load_prices() -> dict:
+    """Prices for the strip at the top of the digest. A failure only drops the strip, never the mail."""
+    st, res = http("GET", f"{SITE}/api/prices", {"User-Agent": "plainbtc-digest/1", "Accept": "application/json"})
+    if st == 200 and isinstance(res, dict) and res.get("coins"):
+        return res
+    print(f"warn: no price strip ({SITE}/api/prices answered {st})", file=sys.stderr)
+    return {}
+
+
 # ---------------------------------------------------------------- rendering
 def render(lang: str, slugs: list[str], unsub_url: str, campaign: str, day: str) -> tuple[str, str, str]:
     s = NL[lang]
@@ -171,11 +186,12 @@ def render(lang: str, slugs: list[str], unsub_url: str, campaign: str, day: str)
             f'color:{INK};text-decoration:underline;text-decoration-color:#f7931a;text-underline-offset:4px;">{esc(s["digest_read"])}</a>'
             f'</td></tr></table>')
         items_txt.append(f'{head["title"]}\n{head.get("summary", "")}\n{s["digest_read"]} {url}\n')
+    strip_html, strip_txt = price_strip(lang, PRICES, campaign) if PRICES else ("", "")
     inner = (f'<p style="margin:0 0 20px;font-family:{ff};font-size:18px;line-height:{"1.7" if cjk else "1.5"};color:{INK2};">{esc(s["digest_intro"])}</p>'
-             + "".join(items_html))
+             + strip_html + "".join(items_html))
     subject = s["digest_subject"].format(date=day)
     html = layout(lang, s["digest_intro"], inner, [esc(s["digest_why"]), esc(s["digest_note"])], unsub_url, s["unsub_label"])
-    text = (s["digest_intro"] + "\n\n" + "\n".join(items_txt) + f'\n* * *\n{s["digest_why"]}\n{s["digest_note"]}\n{s["unsub_label"]}: {unsub_url}\n')
+    text = (s["digest_intro"] + "\n\n" + (strip_txt + "\n" if strip_txt else "") + "\n".join(items_txt) + f'\n* * *\n{s["digest_why"]}\n{s["digest_note"]}\n{s["unsub_label"]}: {unsub_url}\n')
     return subject, html, text
 
 
@@ -215,7 +231,10 @@ def main():
     ap.add_argument("--days", type=int, default=1)
     ap.add_argument("--max-articles", type=int, default=5)
     ap.add_argument("--slugs", help="comma-separated slugs to force (test/dry-run only)")
+    ap.add_argument("--no-prices", action="store_true", help="leave out the price strip")
     a = ap.parse_args()
+    if not a.no_prices and not (a.stats or a.baseline or a.send_pending_confirmations):
+        PRICES.update(load_prices())
 
     if a.preview:
         from newsletter_lib import confirm_email
