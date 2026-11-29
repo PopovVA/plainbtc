@@ -151,21 +151,28 @@ async function bybit() {
 const SPARK_TTL = 300;
 const SPARK_KEY = "https://plainbtc.com/__cache/sparks-v2";
 let sparkMemo = null;
+let sparkError = ""; // last reason a sparkline failed, shown in the snapshot to diagnose from outside
 
 async function sparkFor(c) {
+  const errs = [];
   try {
     const k = await binanceJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${c.sym}USDT&interval=1h&limit=25`);
     return k.map((r) => parseFloat(r[4])).filter(Number.isFinite);
-  } catch (_) { /* next source */ }
+  } catch (e) { errs.push(String(e.message || e)); }
   try {
     const end = Date.now(), start = end - 25 * 3600000;
     const rows = await getJSON(`https://api.exchange.coinbase.com/products/${c.sym}-USD/candles?granularity=3600&start=${new Date(start).toISOString()}&end=${new Date(end).toISOString()}`, TIMEOUT, 2);
     if (Array.isArray(rows) && rows.length > 1) return rows.map((r) => r[4]).reverse();
-  } catch (_) { /* next source */ }
-  const since = Math.floor(Date.now() / 1000) - 25 * 3600;
-  const j = await getJSON(`https://api.kraken.com/0/public/OHLC?pair=${c.kraken}&interval=60&since=${since}`, TIMEOUT, 1);
-  const key = Object.keys(j.result || {}).find((x) => x !== "last");
-  return key ? j.result[key].map((r) => parseFloat(r[4])).filter(Number.isFinite).slice(-25) : [];
+    errs.push("coinbase " + JSON.stringify(rows).slice(0, 60));
+  } catch (e) { errs.push(String(e.message || e)); }
+  try {
+    const since = Math.floor(Date.now() / 1000) - 25 * 3600;
+    const j = await getJSON(`https://api.kraken.com/0/public/OHLC?pair=${c.kraken}&interval=60&since=${since}`, TIMEOUT, 1);
+    const key = Object.keys(j.result || {}).find((x) => x !== "last");
+    if (key) return j.result[key].map((r) => parseFloat(r[4])).filter(Number.isFinite).slice(-25);
+    errs.push("kraken " + JSON.stringify(j.error || j).slice(0, 60));
+  } catch (e) { errs.push(String(e.message || e)); }
+  throw new Error(c.sym + ": " + errs.join(" | "));
 }
 
 async function sparks() {
@@ -182,7 +189,7 @@ async function sparks() {
   // three coins at a time: shared Cloudflare IPs run into the exchanges' rate limits with eight at once
   for (let i = 0; i < COINS.length; i += 3) {
     await Promise.all(COINS.slice(i, i + 3).map(async (c) => {
-      try { const s = await sparkFor(c); if (s.length > 1) out[c.sym] = s; } catch (_) { /* no sparkline */ }
+      try { const s = await sparkFor(c); if (s.length > 1) out[c.sym] = s; } catch (e) { sparkError = String((e && e.message) || e).slice(0, 120); }
     }));
   }
   if (Object.keys(out).length === COINS.length) {
@@ -237,7 +244,9 @@ export async function fetchSnapshot() {
       ex,
     };
   }
-  return { ts: Math.floor(Date.now() / 1000), coins, down, stale: false };
+  const out = { ts: Math.floor(Date.now() / 1000), coins, down, stale: false };
+  if (Object.values(coins).some((c) => !c.spark.length) && sparkError) out.spark_error = sparkError;
+  return out;
 }
 
 let memo = null; // per-isolate copy, saves a cache round trip on warm requests

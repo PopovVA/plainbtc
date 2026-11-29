@@ -104,7 +104,33 @@ function weekly(daily) {
   return out;
 }
 
-async function candles(sym, start, end, pick) {
+/* Daily periods read the committed daily history (assets/history/<sym>.json, tools/update_history.py) and only
+   ask an exchange for the days after the file ends: one request instead of ten or more for "all time". */
+async function candles(sym, start, end, pick, loadDaily) {
+  const [, interval] = pick;
+  if ((interval === "1d" || interval === "1w") && loadDaily) {
+    let st = null;
+    try { st = await loadDaily(sym); } catch (_) { /* fall back to the exchanges */ }
+    if (st && Array.isArray(st.d) && st.d.length) {
+      const lastDay = st.d[st.d.length - 1][0] * 1000;
+      let rows = [];
+      for (const r of st.d) { const t = r[0] * 1000; if (t >= start && t <= end) rows.push([t, r[1], r[2], r[3], r[4]]); }
+      const sources = rows.length ? st.src.slice() : [];
+      const tailFrom = Math.max(start, lastDay + DAY);
+      if (end >= tailFrom) {
+        try {
+          const tail = await liveCandles(sym, tailFrom, end, INTERVALS.find((i) => i[1] === "1d"));
+          rows = rows.concat(tail.all.filter((c) => c[0] > lastDay));
+          tail.sources.forEach((x) => { if (!sources.includes(x)) sources.push(x); });
+        } catch (_) { /* the committed history is still a full answer, a day or two short */ }
+      }
+      if (rows.length) return { all: interval === "1w" ? weekly(rows) : rows, sources };
+    }
+  }
+  return liveCandles(sym, start, end, pick);
+}
+
+async function liveCandles(sym, start, end, pick) {
   const [, interval, , gran] = pick;
   const bStart = dayMs(BINANCE_START[sym]);
   const sources = [];
@@ -179,17 +205,17 @@ export function parseQuery(params, now = Date.now()) {
   return { sym, kind: "range", range, start: now - span, end: now, key: `range=${range}`, closed: false };
 }
 
-export async function history(q) {
+export async function history(q, loadDaily) {
   if (q.kind === "day") {
     const pick = INTERVALS.find((i) => i[1] === "1d");
-    const { all, sources } = await candles(q.sym, q.start, q.end, pick);
+    const { all, sources } = await candles(q.sym, q.start, q.end, pick, loadDaily);
     const c = all.find((x) => x[0] >= q.start - 1 && x[0] <= q.end) || all[0];
     if (!c) return null;
     return { sym: q.sym, day: isoDay(q.start), open: c[1], high: c[2], low: c[3], close: c[4],
              change: ((c[4] - c[1]) / c[1]) * 100, complete: q.closed, sources, first: FIRST_DAY[q.sym] };
   }
   const pick = INTERVALS.find((i) => q.end - q.start <= i[0]);
-  const { all, sources } = await candles(q.sym, q.start, q.end, pick);
+  const { all, sources } = await candles(q.sym, q.start, q.end, pick, loadDaily);
   return summary(q.sym, all, sources, { interval: pick[1], from: isoDay(q.start), to: isoDay(q.end), range: q.range || null,
                                         first: FIRST_DAY[q.sym] });
 }

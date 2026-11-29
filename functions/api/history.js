@@ -9,6 +9,20 @@ const base = { "Content-Type": "application/json; charset=utf-8", "Access-Contro
 const json = (obj, status, maxAge) =>
   new Response(JSON.stringify(obj), { status, headers: { ...base, "Cache-Control": maxAge ? `public, max-age=${maxAge}` : "no-store" } });
 
+// committed daily history (assets/history/<sym>.json), kept per isolate for an hour
+const daily = {};
+function dailyLoader(context) {
+  return async (sym) => {
+    const hit = daily[sym];
+    if (hit && Date.now() - hit.at < 3600000) return hit.data;
+    const r = await context.env.ASSETS.fetch(new URL(`/assets/history/${sym.toLowerCase()}.json`, context.request.url));
+    if (!r.ok) throw new Error("history file " + r.status);
+    const data = await r.json();
+    daily[sym] = { at: Date.now(), data };
+    return data;
+  };
+}
+
 export async function onRequestGet(context) {
   const url = new URL(context.request.url);
   const q = parseQuery(url.searchParams);
@@ -19,11 +33,13 @@ export async function onRequestGet(context) {
     const hit = await cache.match(key).catch(() => null);
     if (hit) return new Response(hit.body, { headers: { ...base, "Cache-Control": hit.headers.get("Cache-Control") || "public, max-age=60" } });
   }
-  let data = null;
+  let data = null, why = "";
   try {
-    data = await history(q);
-  } catch (_) { /* below */ }
-  if (!data) return json({ error: "unavailable" }, 503, 0);
+    data = await history(q, context.env && context.env.ASSETS ? dailyLoader(context) : null);
+  } catch (e) {
+    why = String((e && e.message) || e).slice(0, 120); // e.g. "api.exchange.coinbase.com 429", to diagnose from outside
+  }
+  if (!data) return json({ error: "unavailable", detail: why }, 503, 0);
   const res = json(data, 200, Math.min(ttl(q), 3600));
   if (cache) {
     const stored = new Response(JSON.stringify(data), { headers: { ...base, "Cache-Control": `public, max-age=${ttl(q)}` } });
