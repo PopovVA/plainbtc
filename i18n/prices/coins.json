@@ -1,0 +1,185 @@
+{
+  "_note": "Coins and exchanges of the /prices section. Keep COINS in functions/_lib/prices.js in the same order. 'match' finds related articles by slug words.",
+  "exchanges": [
+    {
+      "id": "binance",
+      "name": "Binance",
+      "quote": "USDT"
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "quote": "USD"
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "quote": "USD"
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "quote": "USDT"
+    },
+    {
+      "id": "bybit",
+      "name": "Bybit",
+      "quote": "USDT"
+    }
+  ],
+  "coins": [
+    {
+      "sym": "BTC",
+      "slug": "bitcoin",
+      "color": "#f7931a",
+      "match": [
+        "bitcoin",
+        "btc"
+      ],
+      "aliases": [
+        "xbt",
+        "bitcoin",
+        "биткоин",
+        "биткойн",
+        "биток",
+        "бтк",
+        "ビットコイン",
+        "비트코인",
+        "sats",
+        "satoshi"
+      ],
+      "logo": "/assets/img/coins/btc.svg",
+      "since": "2015-07-20"
+    },
+    {
+      "sym": "ETH",
+      "slug": "ethereum",
+      "color": "#627eea",
+      "match": [
+        "ethereum",
+        "ether",
+        "eth"
+      ],
+      "aliases": [
+        "ether",
+        "ethereum",
+        "эфир",
+        "эфириум",
+        "этериум",
+        "イーサリアム",
+        "イーサ",
+        "이더리움",
+        "이더"
+      ],
+      "logo": "/assets/img/coins/eth.svg",
+      "since": "2016-05-18"
+    },
+    {
+      "sym": "SOL",
+      "slug": "solana",
+      "color": "#14f195",
+      "match": [
+        "solana",
+        "sol"
+      ],
+      "aliases": [
+        "solana",
+        "солана",
+        "ソラナ",
+        "솔라나"
+      ],
+      "logo": "/assets/img/coins/sol.svg",
+      "since": "2020-08-11"
+    },
+    {
+      "sym": "XRP",
+      "slug": "xrp",
+      "color": "#23292f",
+      "match": [
+        "xrp",
+        "ripple"
+      ],
+      "aliases": [
+        "ripple",
+        "рипл",
+        "リップル",
+        "리플"
+      ],
+      "logo": "/assets/img/coins/xrp.svg",
+      "since": "2018-05-04"
+    },
+    {
+      "sym": "BNB",
+      "slug": "bnb",
+      "color": "#f3ba2f",
+      "match": [
+        "bnb"
+      ],
+      "aliases": [
+        "binance coin",
+        "bnb chain",
+        "бнб",
+        "바이낸스코인"
+      ],
+      "logo": "/assets/img/coins/bnb.svg",
+      "since": "2017-11-06"
+    },
+    {
+      "sym": "DOGE",
+      "slug": "dogecoin",
+      "color": "#c2a633",
+      "match": [
+        "dogecoin",
+        "doge"
+      ],
+      "aliases": [
+        "dogecoin",
+        "доги",
+        "догикоин",
+        "дожкоин",
+        "dogecoin",
+        "ドージコイン",
+        "도지코인",
+        "도지"
+      ],
+      "logo": "/assets/img/coins/doge.svg",
+      "since": "2019-07-05"
+    },
+    {
+      "sym": "ADA",
+      "slug": "cardano",
+      "color": "#0033ad",
+      "match": [
+        "cardano",
+        "ada"
+      ],
+      "aliases": [
+        "cardano",
+        "кардано",
+        "カルダノ",
+        "카르다노",
+        "에이다"
+      ],
+      "logo": "/assets/img/coins/ada.svg",
+      "since": "2018-04-17"
+    },
+    {
+      "sym": "LTC",
+      "slug": "litecoin",
+      "color": "#345d9d",
+      "match": [
+        "litecoin",
+        "ltc"
+      ],
+      "aliases": [
+        "litecoin",
+        "лайткоин",
+        "лайт",
+        "ライトコイン",
+        "라이트코인"
+      ],
+      "logo": "/assets/img/coins/ltc.svg",
+      "since": "2016-08-17"
+    }
+  ]
+}

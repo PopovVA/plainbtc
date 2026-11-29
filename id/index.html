@@ -10,7 +10,7 @@
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
   <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.d7a61a8be7.css">
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -172,19 +172,36 @@
       <nav class="nav" aria-label="Primary">
         <a href="/id/#articles">Artikel</a>
         <a href="/id/#guides">Panduan</a>
+        <a href="/id/prices/">Harga</a>
         <a href="/id/about">Tentang</a>
         <a href="/id/disclosure">Keterbukaan</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Cari" title="Cari (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="Bahasa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">Bahasa Indonesia</span><span class="lang-code" aria-hidden="true">ID</span></summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/" lang="id" hreflang="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="Ganti antara tema terang dan gelap" title="Ganti antara tema terang dan gelap" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="Cari" data-index="/search-index/id.json" data-empty="Tidak ada hasil. Coba ticker seperti BTC atau kata seperti ETF." data-coins="Koin" data-articles="Artikel">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Cari koin dan artikel: BTC, ETH, ETF…" aria-label="Cari" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Tutup pencarian">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Cari"></div>
+    </dialog>
   </header>
 
   <main id="main">
+    <section class="price-strip" data-prices aria-label="Harga kripto langsung di 5 bursa">
+      <div class="wrap price-strip-inner">
+        <a class="price-strip-label" href="/id/prices/"><span class="live-dot" aria-hidden="true"></span>Harga</a>
+        <ul class="price-strip-list"><li><a href="/id/prices/bitcoin" title="Harga Bitcoin (BTC) hari ini"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">BTC</span><span class="ps-price" data-p="BTC.price">—</span><span class="ps-chg" data-p="BTC.change">—</span></a></li><li><a href="/id/prices/ethereum" title="Harga Ethereum (ETH) hari ini"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">ETH</span><span class="ps-price" data-p="ETH.price">—</span><span class="ps-chg" data-p="ETH.change">—</span></a></li><li><a href="/id/prices/solana" title="Harga Solana (SOL) hari ini"><img class="coin-logo" src="/assets/img/coins/sol.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">SOL</span><span class="ps-price" data-p="SOL.price">—</span><span class="ps-chg" data-p="SOL.change">—</span></a></li><li><a href="/id/prices/xrp" title="Harga XRP (XRP) hari ini"><img class="coin-logo" src="/assets/img/coins/xrp.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">XRP</span><span class="ps-price" data-p="XRP.price">—</span><span class="ps-chg" data-p="XRP.change">—</span></a></li><li><a href="/id/prices/bnb" title="Harga BNB (BNB) hari ini"><img class="coin-logo" src="/assets/img/coins/bnb.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">BNB</span><span class="ps-price" data-p="BNB.price">—</span><span class="ps-chg" data-p="BNB.change">—</span></a></li><li><a href="/id/prices/dogecoin" title="Harga Dogecoin (DOGE) hari ini"><img class="coin-logo" src="/assets/img/coins/doge.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">DOGE</span><span class="ps-price" data-p="DOGE.price">—</span><span class="ps-chg" data-p="DOGE.change">—</span></a></li><li><a href="/id/prices/cardano" title="Harga Cardano (ADA) hari ini"><img class="coin-logo" src="/assets/img/coins/ada.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">ADA</span><span class="ps-price" data-p="ADA.price">—</span><span class="ps-chg" data-p="ADA.change">—</span></a></li><li><a href="/id/prices/litecoin" title="Harga Litecoin (LTC) hari ini"><img class="coin-logo" src="/assets/img/coins/ltc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">LTC</span><span class="ps-price" data-p="LTC.price">—</span><span class="ps-chg" data-p="LTC.change">—</span></a></li></ul>
+        <a class="price-strip-all" href="/id/prices/">Semua harga →</a>
+      </div>
+    </section>
     <div class="ticker" role="region" aria-label="Terbaru">
       <span class="ticker-label">Terbaru</span>
       <div class="ticker-viewport"><ul class="ticker-track"><li><a href="/id/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026">Trump Media menghadapi tuntutan tunai hingga 883,5 juta dolar AS pada Senin: apa artinya bagi 15.649 bitcoin miliknya</a></li><li><a href="/id/articles/pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026">Pots Money kehilangan 5,7 juta dolar AS setelah akun berhak istimewa mencetak 1 miliar token IBS dan mengosongkan pool-nya</a></li><li><a href="/id/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026">Rekor 11,1 juta bitcoin kini dalam posisi rugi saat BTC bertahan di sekitar US$59.000</a></li><li><a href="/id/articles/telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026">Telegram dan aplikasi terkait Binance memperingatkan pengguna iPhone dengan iOS lama: mengapa pemilik kripto harus segera memperbarui</a></li><li><a href="/id/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026">ETF bitcoin kehilangan rekor US$5,78 miliar pada November saat alamat paus menambah 121.000 BTC</a></li><li><a href="/id/articles/bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026">BNB Chain rencanakan uji coba pembayaran stablecoin ke Korea Selatan bersama Woori Bank</a></li><li><a href="/id/articles/binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026">Binance dapat persetujuan awal di Bhutan untuk pusat baru di Asia</a></li><li><a href="/id/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026">Token WLFI yang didukung keluarga Trump anjlok sekitar 50% ke rekor terendah setelah penjualan ether US$20 juta</a></li></ul></div>
@@ -1644,6 +1661,7 @@
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/id/">Beranda</a>
+        <a href="/id/prices/">Harga</a>
         <a href="/id/about">Tentang</a>
         <a href="/id/disclosure">Keterbukaan</a>
         <a href="/id/feed.xml">RSS</a>
@@ -1657,6 +1675,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">Kembali ke atas <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.a911afff6c.js" defer></script>
+  <script src="/assets/site.66e0d36553.js" defer></script>
 </body>
 </html>

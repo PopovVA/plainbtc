@@ -1,0 +1,143 @@
+{
+  "nav": "Precios",
+  "hub_title": "Precio de las criptomonedas hoy en Binance, Coinbase, Kraken, OKX y Bybit",
+  "hub_og_title": "Precios de criptomonedas en vivo en 5 exchanges",
+  "hub_h1": "Precio de las criptomonedas hoy",
+  "hub_desc": "Precios en vivo de Bitcoin, Ethereum, Solana, XRP, BNB, Dogecoin, Cardano y Litecoin en dólares, comparados entre Binance, Coinbase, Kraken, OKX y Bybit. Se actualizan cada segundo.",
+  "hub_lead": "Precios en vivo de las ocho monedas más seguidas, tomados directamente de los datos públicos de cinco grandes exchanges y actualizados cada segundo. Números claros, nada que descifrar.",
+  "hub_live": "BTC {BTC.price} ({BTC.change}) · ETH {ETH.price} ({ETH.change}) · SOL {SOL.price} · XRP {XRP.price}. Precios en vivo en 5 exchanges.",
+  "hub_h2_coins": "Precio por moneda",
+  "hub_h2_matrix": "La misma moneda en cada exchange",
+  "coin_title": "Precio de {name} hoy ({sym} a USD), en vivo en 5 exchanges",
+  "coin_og_title": "Precio de {name} ({sym}) hoy",
+  "coin_h1": "Precio de {name} hoy",
+  "coin_desc": "Precio de {name} ({sym}) en dólares en vivo en Binance, Coinbase, Kraken, OKX y Bybit, con la variación de 24 horas, el máximo, el mínimo y la diferencia entre exchanges. Se actualiza cada segundo.",
+  "coin_live": "{name} {P.price} ({P.change} en 24 horas). Precio de {sym} en vivo en Binance, Coinbase, Kraken, OKX y Bybit.",
+  "coin_lead": "El precio de {name} en dólares en tiempo real, promediado entre cinco grandes exchanges. Abajo: el precio en cada exchange y cuánto se separan.",
+  "h2_exchanges": "Precio de {name} en cada exchange",
+  "h2_about": "¿Qué es {name}?",
+  "h2_why": "¿Por qué el precio es distinto en cada exchange?",
+  "why": "Cada exchange es un mercado propio, con sus compradores y vendedores, así que su precio se separa un poco del de los demás. Los traders que compran en el exchange más barato y venden en el más caro suelen cerrar la diferencia en segundos, por eso normalmente se queda por debajo de unas décimas de punto porcentual. Una brecha mucho mayor puede indicar que los depósitos o retiros están pausados o que un exchange tiene problemas.",
+  "h2_faq": "Preguntas y respuestas",
+  "faq": [
+    [
+      "¿Cuál es el precio de {name} hoy?",
+      "Arriba en esta página aparece el precio de {name} ({sym}) en dólares en tiempo real, promediado entre Binance, Coinbase, Kraken, OKX y Bybit, y la tabla muestra el precio en cada exchange. Los números se actualizan cada segundo."
+    ],
+    [
+      "¿Qué exchange tiene {name} más barato?",
+      "La columna «vs. promedio» muestra cuánto está cada exchange por encima o por debajo del promedio en este momento. Las diferencias suelen ser mínimas y cambian cada segundo. Las comisiones y el diferencial entre precio de compra y de venta a menudo importan más que el precio cotizado."
+    ],
+    [
+      "¿De dónde salen estos precios?",
+      "De las API públicas de datos de mercado de cada exchange. PlainBTC no vende criptomonedas y ningún exchange paga por esta página."
+    ]
+  ],
+  "h2_news": "Noticias sobre {name}",
+  "h2_other": "Otras monedas",
+  "col_coin": "Moneda",
+  "col_price": "Precio",
+  "col_change": "24 h",
+  "col_range": "Mín. / máx. 24 h",
+  "col_volume": "Volumen 24 h",
+  "col_chart": "Últimas 24 horas",
+  "col_exchange": "Exchange",
+  "col_pair": "Par",
+  "col_vs_avg": "vs. promedio",
+  "avg_label": "Promedio entre exchanges",
+  "change_label": "24 horas",
+  "high": "Máximo 24 h",
+  "low": "Mínimo 24 h",
+  "volume": "Volumen 24 h, los 5 exchanges",
+  "spread": "Diferencia entre exchanges",
+  "updated": "Actualizado",
+  "live": "En vivo",
+  "stale": "Con retraso",
+  "down": "sin datos",
+  "chart_alt": "Precio de {name} en las últimas 24 horas, por hora",
+  "usdt_note": "Binance, OKX y Bybit cotizan en USDT, una stablecoin que normalmente vale casi exactamente un dólar estadounidense; Coinbase y Kraken cotizan en dólares estadounidenses.",
+  "method": "Fuente: las API públicas de datos de mercado de Binance, Coinbase, Kraken, OKX y Bybit. El promedio es la media simple de los exchanges que respondieron; la variación, el máximo y el mínimo de 24 horas son la mediana de las cifras móviles de 24 horas de los exchanges. Un exchange que no responde aparece como «sin datos». Los precios en vivo llegan a tu navegador directamente desde los canales públicos de los exchanges, así que tu navegador se conecta a esos exchanges mientras la página está abierta.",
+  "not_advice": "<strong>No es asesoramiento financiero.</strong> Los precios son solo informativos y pueden ir unos segundos por detrás del mercado. Las criptomonedas son volátiles y puedes perder dinero.",
+  "view": "Precio de {name} →",
+  "all_prices": "Todos los precios →",
+  "card_avg": "Promedio entre exchanges",
+  "card_24h": "24 h",
+  "card_footer": "Precio en vivo en Binance · Coinbase · Kraken · OKX · Bybit",
+  "card_default": "Precio en vivo en 5 exchanges",
+  "card_hub": "Precios cripto en vivo",
+  "post_up": "{name} sube {change} en 24 horas y cotiza en {price}.",
+  "post_down": "{name} cae {change} en 24 horas y cotiza en {price}.",
+  "post_tail": "Precio en vivo en 5 exchanges:",
+  "coins": {
+    "BTC": {
+      "name": "Bitcoin",
+      "about": "Bitcoin es la primera criptomoneda. Se lanzó en 2009, creada por alguien con el seudónimo Satoshi Nakamoto, y funciona sin una empresa ni un banco al mando: una red mundial de computadoras mantiene el registro compartido y los mineros lo protegen. Su código limita la oferta a 21 millones de monedas, por eso muchos la ven como oro digital."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "about": "Ethereum es una blockchain que ejecuta programas llamados contratos inteligentes, la base de muchas stablecoins, exchanges descentralizados y NFT. Se lanzó en 2015. Su moneda, ether (ETH), paga las comisiones de la red, y desde 2022 la red se protege con staking en lugar de minería."
+    },
+    "SOL": {
+      "name": "Solana",
+      "about": "Solana es una blockchain rápida y de comisiones bajas, lanzada en 2020 y popular entre apps de trading, pagos y memecoins. SOL se usa para pagar las comisiones de la red y se deposita en staking para protegerla."
+    },
+    "XRP": {
+      "name": "XRP",
+      "about": "XRP es la moneda del XRP Ledger, una blockchain lanzada en 2012 y diseñada para pagos rápidos y baratos. La empresa Ripple la usa para transferencias internacionales. XRP no se mina: todas las monedas se crearon al inicio."
+    },
+    "BNB": {
+      "name": "BNB",
+      "about": "BNB es la moneda de BNB Chain, el ecosistema de blockchains que el exchange Binance inició en 2017. Paga las comisiones de las transacciones en BNB Chain y da descuentos en las comisiones de trading de Binance."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "about": "Dogecoin nació en 2013 como una broma basada en el meme del perro Shiba Inu «Doge» y se convirtió en una de las monedas más conocidas. Se mina como Bitcoin, pero no tiene límite de oferta: se crean monedas nuevas cada minuto."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "about": "Cardano es una blockchain de prueba de participación (proof of stake) lanzada en 2017 y dirigida por Charles Hoskinson, cofundador de Ethereum. Su moneda ADA, llamada así por la matemática Ada Lovelace, paga las comisiones y se usa en staking para proteger la red."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "about": "Litecoin fue creada en 2011 por Charlie Lee como una versión más ligera de Bitcoin. Produce un bloque cada 2,5 minutos en lugar de 10 y limita la oferta a 84 millones de monedas. Se usa a menudo para pagos rápidos y baratos."
+    }
+  },
+  "filter_placeholder": "Filtrar monedas: nombre o ticker",
+  "filter_empty": "Ninguna moneda coincide.",
+  "strip_label": "Precios",
+  "p_24h": "24 h",
+  "p_7d": "7 d",
+  "p_30d": "30 d",
+  "p_90d": "90 d",
+  "p_1y": "1 a",
+  "p_all": "Todo",
+  "per_24h": "24 horas",
+  "per_7d": "7 días",
+  "per_30d": "30 días",
+  "per_90d": "90 días",
+  "per_1y": "1 año",
+  "per_all": "Todo el historial",
+  "period_label": "Periodo",
+  "sum_tpl": "{period}: {change} ({abs})",
+  "min_label": "Mín.",
+  "max_label": "Máx.",
+  "loading": "Cargando…",
+  "load_error": "No se pudieron cargar los datos. Inténtalo de nuevo.",
+  "h2_compare": "Compara el precio de {name} entre dos fechas",
+  "compare_lead": "Elige dos días para ver cómo cambió el precio entre ellos; el gráfico de arriba pasa a ese periodo. Los precios son cierres diarios en UTC; el historial empieza el {first}.",
+  "compare_title": "Cómo cambió el precio",
+  "from_label": "Desde",
+  "to_label": "Hasta",
+  "compare_btn": "Comparar",
+  "day_title": "Precio de {name} en un día concreto",
+  "day_label": "Fecha",
+  "day_btn": "Ver precio",
+  "out_change": "Variación",
+  "out_open": "Apertura",
+  "out_close": "Cierre",
+  "out_high": "Máximo",
+  "out_low": "Mínimo",
+  "out_note": "El gráfico de arriba muestra ahora este periodo.",
+  "out_today": "hoy, en vivo",
+  "bad_dates": "Elige fechas entre el {first} y hoy."
+}

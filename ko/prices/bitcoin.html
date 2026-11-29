@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (한국어)" href="/ko/feed.xml">
+  <link rel="preconnect" href="/api/prices">
+  <title>오늘의 비트코인(BTC) 시세, 달러 기준 5개 거래소 실시간 | PlainBTC</title>
+  <meta name="description" content="바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 비트코인(BTC) 달러 기준 실시간 시세와 24시간 변동률, 최고가, 최저가, 거래소 간 가격 차이. 매초 업데이트됩니다.">
+  <link rel="canonical" href="https://plainbtc.com/ko/prices/bitcoin">
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/prices/bitcoin">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/prices/bitcoin">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/prices/bitcoin">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/prices/bitcoin">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/prices/bitcoin">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/prices/bitcoin">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/prices/bitcoin">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/prices/bitcoin">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/prices/bitcoin">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/prices/bitcoin">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/prices/bitcoin">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="오늘의 비트코인(BTC) 시세">
+  <meta property="og:description" content="바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 비트코인(BTC) 달러 기준 실시간 시세와 24시간 변동률, 최고가, 최저가, 거래소 간 가격 차이. 매초 업데이트됩니다." data-live="비트코인 {BTC.price} (24시간 {BTC.change}). 바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 BTC 실시간 시세.">
+  <meta property="og:url" content="https://plainbtc.com/ko/prices/bitcoin">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/prices/bitcoin.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="오늘의 비트코인(BTC) 시세">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lean_redfield">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/prices/bitcoin.jpg">
+  <meta name="twitter:title" content="오늘의 비트코인(BTC) 시세">
+  <meta name="twitter:description" content="바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 비트코인(BTC) 달러 기준 실시간 시세와 24시간 변동률, 최고가, 최저가, 거래소 간 가격 차이. 매초 업데이트됩니다." data-live="비트코인 {BTC.price} (24시간 {BTC.change}). 바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 BTC 실시간 시세.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "오늘의 비트코인(BTC) 시세",
+    "headline": "오늘의 비트코인 시세",
+    "description": "바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 비트코인(BTC) 달러 기준 실시간 시세와 24시간 변동률, 최고가, 최저가, 거래소 간 가격 차이. 매초 업데이트됩니다.",
+    "url": "https://plainbtc.com/ko/prices/bitcoin",
+    "inLanguage": "ko",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/prices/bitcoin.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "비트코인",
+      "alternateName": "BTC"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/lean_redfield"
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PlainBTC",
+        "item": "https://plainbtc.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "시세",
+        "item": "https://plainbtc.com/ko/prices/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "비트코인",
+        "item": "https://plainbtc.com/ko/prices/bitcoin"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ko",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "오늘 비트코인 시세는 얼마인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "이 페이지 상단에 바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 평균으로 계산한 비트코인(BTC)의 달러 기준 실시간 시세가, 표에 거래소별 가격이 나옵니다. 숫자는 매초 업데이트됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "비트코인 가격이 가장 싼 거래소는 어디인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "'평균 대비' 열은 각 거래소 가격이 지금 평균보다 얼마나 높거나 낮은지 보여 줍니다. 차이는 보통 아주 작고 매초 바뀝니다. 표시된 가격보다 거래 수수료와 매수·매도 호가 차이(스프레드)가 더 중요한 경우가 많습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "이 시세는 어디서 가져오나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "각 거래소의 공개 시장 데이터 API에서 가져옵니다. PlainBTC는 암호화폐를 팔지 않으며, 어떤 거래소도 이 페이지에 대가를 지불하지 않습니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="메뉴">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ko/#articles">기사</a>
+        <a href="/ko/#guides">가이드</a>
+        <a href="/ko/prices/" aria-current="page">시세</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/prices/bitcoin" lang="en" hreflang="en">English</a></li><li><a href="/es/prices/bitcoin" lang="es" hreflang="es">Español</a></li><li><a href="/pt/prices/bitcoin" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/prices/bitcoin" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/prices/bitcoin" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/prices/bitcoin" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/prices/bitcoin" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/prices/bitcoin" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/prices/bitcoin" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/prices/bitcoin" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
+  </header>
+
+  <main class="prices-page" id="main">
+    <div class="wrap">
+      <!-- i18n:crumbs -->
+      <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ko/prices/">시세</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">비트코인</span></nav>
+      <!-- /i18n:crumbs -->
+      <section class="price-hero" data-prices data-coin="BTC" aria-labelledby="price-h1">
+        <div class="price-hero-main">
+          <div class="price-id"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><span class="price-sym">BTC</span></div>
+          <h1 id="price-h1">오늘의 비트코인 시세</h1>
+          <p class="price-lead">대형 거래소 5곳의 평균으로 계산한 비트코인의 달러 기준 실시간 시세입니다. 아래에서 거래소별 가격과 그 차이를 확인할 수 있습니다.</p>
+          <div class="price-now">
+            <span class="price-val" data-p="BTC.price">—</span>
+            <span class="price-chg" data-p="BTC.change">—</span>
+          </div>
+          <p class="price-cap">거래소 평균 · 24시간</p>
+          <p class="price-updated"><span class="live-dot" aria-hidden="true"></span><span class="live-word" data-live-word="실시간" data-stale-word="지연">실시간</span> · 업데이트 <time data-p="ts">—</time></p>
+        </div>
+        <figure class="price-chart" data-chart="BTC" data-first="2015-07-20">
+          <div class="period-tabs" role="tablist" aria-label="기간" data-t-per-24h="24시간" data-t-per-7d="7일" data-t-per-30d="30일" data-t-per-90d="90일" data-t-per-1y="1년" data-t-per-all="전체 기간" data-t-sum-tpl="{period}: {change} ({abs})" data-t-min-label="최저" data-t-max-label="최고" data-t-loading="불러오는 중…" data-t-load-error="데이터를 불러오지 못했습니다. 다시 시도해 주세요." data-t-out-change="변동" data-t-out-open="시가" data-t-out-close="종가" data-t-out-high="고가" data-t-out-low="저가" data-t-out-note="위 차트가 이제 이 기간을 보여 줍니다." data-t-out-today="오늘, 실시간" data-t-bad-dates="{first}부터 오늘 사이의 날짜를 고르세요."><button type="button" role="tab" data-range="24h" aria-selected="true">24시간</button><button type="button" role="tab" data-range="7d" aria-selected="false">7일</button><button type="button" role="tab" data-range="30d" aria-selected="false">30일</button><button type="button" role="tab" data-range="90d" aria-selected="false">90일</button><button type="button" role="tab" data-range="1y" aria-selected="false">1년</button><button type="button" role="tab" data-range="all" aria-selected="false">전체</button></div>
+          <div class="chart-box">
+            <svg class="spark spark-lg" data-spark="BTC" viewBox="0 0 600 160" preserveAspectRatio="none" role="img" aria-label="최근 24시간 비트코인 시세, 1시간 단위"><path class="spark-area" data-spark-area="BTC" data-w="600" data-h="160" d=""/><path class="spark-line" data-spark-line="BTC" data-w="600" data-h="160" d=""/></svg>
+            <span class="chart-hi num" aria-hidden="true"></span><span class="chart-lo num" aria-hidden="true"></span>
+            <div class="chart-tip" hidden></div>
+          </div>
+          <figcaption class="chart-sum" aria-live="polite">최근 24시간</figcaption>
+        </figure>
+        <dl class="price-stats">
+          <div><dt>24시간 최고가</dt><dd class="num" data-p="BTC.high">—</dd></div>
+          <div><dt>24시간 최저가</dt><dd class="num" data-p="BTC.low">—</dd></div>
+          <div><dt>24시간 거래대금, 5개 거래소 합계</dt><dd class="num" data-p="BTC.vol">—</dd></div>
+          <div><dt>거래소 간 가격 차이</dt><dd class="num" data-p="BTC.spread">—</dd></div>
+        </dl>
+        <div class="share" role="group" aria-label="공유">
+          <span class="share-label">공유</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fko%2Fprices%2Fbitcoin%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=%EC%98%A4%EB%8A%98%EC%9D%98%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%28BTC%29%20%EC%8B%9C%EC%84%B8" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fko%2Fprices%2Fbitcoin%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ko/prices/bitcoin" data-copied="링크를 복사했습니다" aria-label="링크 복사" title="링크 복사" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="price-section price-tools" aria-labelledby="cmp-h" data-tools="BTC" data-first="2015-07-20" data-t-per-24h="24시간" data-t-per-7d="7일" data-t-per-30d="30일" data-t-per-90d="90일" data-t-per-1y="1년" data-t-per-all="전체 기간" data-t-sum-tpl="{period}: {change} ({abs})" data-t-min-label="최저" data-t-max-label="최고" data-t-loading="불러오는 중…" data-t-load-error="데이터를 불러오지 못했습니다. 다시 시도해 주세요." data-t-out-change="변동" data-t-out-open="시가" data-t-out-close="종가" data-t-out-high="고가" data-t-out-low="저가" data-t-out-note="위 차트가 이제 이 기간을 보여 줍니다." data-t-out-today="오늘, 실시간" data-t-bad-dates="{first}부터 오늘 사이의 날짜를 고르세요.">
+        <h2 id="cmp-h">두 날짜의 비트코인 시세 비교</h2>
+        <p class="price-note tools-lead">두 날짜를 고르면 그 사이 가격 변화를 볼 수 있으며, 위 차트도 해당 기간으로 바뀝니다. 가격은 UTC 기준 일별 종가이며, 기록은 2015년 7월 20일부터 있습니다.</p>
+        <div class="tools-grid">
+          <form class="tool-card" data-tool="compare">
+            <h3>가격 변화</h3>
+            <div class="tool-fields">
+              <label><span>시작일</span><input type="date" name="from" min="2015-07-20" max="2026-11-29" required></label>
+              <label><span>종료일</span><input type="date" name="to" min="2015-07-20" max="2026-11-29" required></label>
+            </div>
+            <button type="submit" class="btn btn-primary">비교하기</button>
+            <div class="tool-out" aria-live="polite"></div>
+          </form>
+          <form class="tool-card" data-tool="day">
+            <h3>특정 날짜의 비트코인 시세</h3>
+            <div class="tool-fields">
+              <label><span>날짜</span><input type="date" name="day" min="2015-07-20" max="2026-11-29" required></label>
+            </div>
+            <button type="submit" class="btn btn-primary">시세 보기</button>
+            <div class="tool-out" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="price-section" aria-labelledby="ex-h">
+        <h2 id="ex-h">거래소별 비트코인 시세</h2>
+      <div class="table-scroll">
+        <table class="price-table">
+          <thead><tr><th scope="col">거래소</th><th scope="col" class="hide-sm">페어</th><th scope="col" class="num">가격</th><th scope="col" class="num">평균 대비</th><th scope="col" class="num hide-sm">24시간 거래대금</th></tr></thead>
+          <tbody>
+          <tr data-row="BTC.binance">
+            <th scope="row">Binance</th>
+            <td class="pair hide-sm">BTC/USDT</td>
+            <td class="num price-cell" data-p="BTC.binance.price">—</td>
+            <td class="num" data-p="BTC.binance.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.binance.vol">—</td>
+          </tr>
+          <tr data-row="BTC.coinbase">
+            <th scope="row">Coinbase</th>
+            <td class="pair hide-sm">BTC/USD</td>
+            <td class="num price-cell" data-p="BTC.coinbase.price">—</td>
+            <td class="num" data-p="BTC.coinbase.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.coinbase.vol">—</td>
+          </tr>
+          <tr data-row="BTC.kraken">
+            <th scope="row">Kraken</th>
+            <td class="pair hide-sm">BTC/USD</td>
+            <td class="num price-cell" data-p="BTC.kraken.price">—</td>
+            <td class="num" data-p="BTC.kraken.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.kraken.vol">—</td>
+          </tr>
+          <tr data-row="BTC.okx">
+            <th scope="row">OKX</th>
+            <td class="pair hide-sm">BTC/USDT</td>
+            <td class="num price-cell" data-p="BTC.okx.price">—</td>
+            <td class="num" data-p="BTC.okx.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.okx.vol">—</td>
+          </tr>
+          <tr data-row="BTC.bybit">
+            <th scope="row">Bybit</th>
+            <td class="pair hide-sm">BTC/USDT</td>
+            <td class="num price-cell" data-p="BTC.bybit.price">—</td>
+            <td class="num" data-p="BTC.bybit.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.bybit.vol">—</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="price-note">바이낸스, OKX, 바이비트는 USDT 기준으로 가격을 표시합니다. USDT는 보통 거의 정확히 1달러에 거래되는 스테이블코인입니다. 코인베이스와 크라켄은 미국 달러 기준입니다.</p>
+      <p class="price-note">출처: 바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 공개 시장 데이터 API. 평균은 응답한 거래소의 단순 평균이며, 24시간 변동률·최고가·최저가는 거래소별 최근 24시간 수치의 중앙값입니다. 응답하지 않은 거래소는 '데이터 없음'으로 표시합니다. 실시간 시세는 거래소의 공개 데이터 스트림에서 브라우저로 바로 전달되므로, 페이지가 열려 있는 동안 브라우저가 해당 거래소에 연결됩니다.</p>
+      </section>
+
+      <section class="price-section price-news-section" aria-labelledby="news-h">
+        <h2 id="news-h">비트코인 뉴스</h2>
+        <div class="article-grid">
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026/thumb.webp" width="640" height="360" alt="트럼프 미디어, 월요일 최대 8억 8,350만 달러 현금 상환 요구 직면: 보유 비트코인 15,649개에 주는 의미" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">비즈니스</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-29">2026년 11월 29일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026">트럼프 미디어, 월요일 최대 8억 8,350만 달러 현금 상환 요구 직면: 보유 비트코인 15,649개에 주는 의미</a></h3>
+          <p>트럼프 미디어의 남은 전환사채 8억 8,350만 달러 보유자는 11월 30일 월요일 액면가 전액의 현금 상환을 요구할 수 있다. 회사는 9월 30일 기준 비트코인 약 15,649개와 현금 및 단기 투자 3억 9,300만 달러를 보유했다. 현금과 신용으로 대응할 계획이지만, 분기 보고서에서는 비트코인을 팔아야 할 수도 있다고 경고했다.</p>
+          <a class="read-more" href="/ko/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026/thumb.webp" width="640" height="360" alt="손실 상태 비트코인 사상 최대 1,110만 개, BTC는 5만 9,000달러 안팎" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-29">2026년 11월 29일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026">손실 상태 비트코인 사상 최대 1,110만 개, BTC는 5만 9,000달러 안팎</a></h3>
+          <p>크립토퀀트 기고자 다크포스트는 11월 28일 약 1,110만 BTC가 평가손실 상태로, 수익 상태인 900만 BTC보다 많아 2022년 약세장 어느 시점보다도 많다고 밝혔다. 비트코인은 일요일 아침 크라켄에서 5만 9,600달러 부근, 10월 31일 종가보다 약 23% 낮은 수준에서 거래됐다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 ETF, 11월 사상 최대 57.8억 달러 유출… 고래 주소는 12만 1천 BTC 매집" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-28">2026년 11월 28일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026">비트코인 ETF, 11월 사상 최대 57.8억 달러 유출… 고래 주소는 12만 1천 BTC 매집</a></h3>
+          <p>Farside 데이터에 따르면 미국 비트코인 현물 ETF에서 금요일 순 3억 8,900만 달러가 빠져나가 8거래일 연속 유출이 이어졌고, 11월 합계는 사상 최대인 57.8억 달러에 달했다. 같은 시기 CryptoQuant는 1,000~10,000 BTC를 보유한 주소가 이번 분기에 약 12만 1,000 BTC를 늘렸다고 밝혔다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026/thumb.webp" width="640" height="360" alt="바이낸스, SAFU 기금에 남은 비트코인 7,500개를 5억 USDC로 교체" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">비즈니스</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-28">2026년 11월 28일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026">바이낸스, SAFU 기금에 남은 비트코인 7,500개를 5억 USDC로 교체</a></h3>
+          <p>바이낸스가 비상 기금 SAFU에 남아 있던 비트코인 7,500개를 자체 자금 계정의 5억 USDC와 맞바꾼다. 이번 변경은 규제 요건을 충족하기 위한 것이며 비트코인은 전혀 팔지 않는다고 밝혔다. 코인은 토요일 아침 기금의 공개 주소에서 빠져나갔다.</p>
+          <a class="read-more" href="/ko/articles/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026/thumb.webp" width="640" height="360" alt="추수감사절 이후 주가가 오르는 가운데 비트코인은 다시 6만 달러 아래로" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-27">2026년 11월 27일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026">추수감사절 이후 주가가 오르는 가운데 비트코인은 다시 6만 달러 아래로</a></h3>
+          <p>비트코인은 금요일 새벽 크라켄에서 약 62,100달러까지 올랐다가 미국 증시 개장 후 약 58,700달러로 떨어졌다. S&amp;P 500은 1.6% 상승했다. 레버리지 롱 포지션 1억 달러 이상이 청산됐고, 비트코인은 6월 이후 최악의 달을 향하고 있다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026/thumb.webp" width="640" height="360" alt="말레이시아 첫 비트코인 ETF, 할로겐의 샤리아 적격 펀드가 12월 2일 부르사 말레이시아 상장 예정" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">비즈니스</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-27">2026년 11월 27일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026">말레이시아 첫 비트코인 ETF, 할로겐의 샤리아 적격 펀드가 12월 2일 부르사 말레이시아 상장 예정</a></h3>
+          <p>할로겐 캐피털의 Shariah Bitcoin ETF는 회사가 세계 최초의 샤리아 적격 비트코인 ETF라고 소개하는 상품으로, 12월 2일 부르사 말레이시아 상장이 예정돼 있다. 11월 27일 발행된 투자설명서는 1좌당 1달러에 최대 10억 좌 발행을 허용하며, 자산의 95% 이상을 현물 비트코인으로 보유한다.</p>
+          <a class="read-more" href="/ko/articles/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <details class="older">
+        <summary>이전 기사</summary>
+        <div class="article-grid">
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026/thumb.webp" width="640" height="360" alt="스위스 첫 현물 비트코인 ETF &#x27;BBIT&#x27;, 350 BTC로 SIX에서 거래 시작" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">비즈니스</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-27">2026년 11월 27일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026">스위스 첫 현물 비트코인 ETF 'BBIT', 350 BTC로 SIX에서 거래 시작</a></h3>
+          <p>스위스 첫 현물 비트코인 ETF가 11월 26일 350 BTC로 SIX 스위스 거래소에서 거래를 시작했다. 유럽 대부분의 비트코인 상품과 달리 BBIT는 채무증권이 아닌 펀드다. 목표 보수는 연 0.19%이며 공모는 스위스에서만 이뤄지고 미국인은 살 수 없다.</p>
+          <a class="read-more" href="/ko/articles/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026/thumb.webp" width="640" height="360" alt="미국 정부 비트코인을 20년간 묶는 법안, 하원 본회의 일정에 올랐지만 시간이 촉박하다" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">규제</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-26">2026년 11월 26일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026">미국 정부 비트코인을 20년간 묶는 법안, 하원 본회의 일정에 올랐지만 시간이 촉박하다</a></h3>
+          <p>미국 전략적 비트코인 준비금을 영구 법률로 만들고 보유 코인 매각을 최소 20년간 금지하는 법안이 하원 표결이 가능한 단계에 올랐다. 날짜는 정해지지 않았고 의회는 1월 3일 끝나며, 폴리마켓은 올해 준비금 법이 생길 확률을 약 4%로 본다.</p>
+          <a class="read-more" href="/ko/articles/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026/thumb.webp" width="640" height="360" alt="가짜 인터넷 경로에 속아 1,000곳 넘는 비트코인 채굴장이 공격자를 위해 일했다고 Braiins가 밝혀" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">보안</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-26">2026년 11월 26일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026">가짜 인터넷 경로에 속아 1,000곳 넘는 비트코인 채굴장이 공격자를 위해 일했다고 Braiins가 밝혀</a></h3>
+          <p>Braiins에 따르면 공격자가 인터넷 경로를 가로채 오래되고 암호화되지 않은 Stratum V1 프로토콜을 쓰는 비트코인 채굴기를 가짜 풀로 보냈다. 11월 20일에는 한 번에 1,000곳 넘는 채굴장이 유도됐고 최대 1.9 EH/s의 채굴 연산력이 빼돌려졌다. Braiins는 Stratum V2 전환을 권한다.</p>
+          <a class="read-more" href="/ko/articles/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 추수감사절에 6만 달러 회복, 미국 현물 비트코인 ETF는 7거래일 연속 자금 유출" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-26">2026년 11월 26일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026">비트코인 추수감사절에 6만 달러 회복, 미국 현물 비트코인 ETF는 7거래일 연속 자금 유출</a></h3>
+          <p>비트코인은 추수감사절 아침 약 60,800달러로 돌아와 수요일 크라켄에서 기록한 약 57,200달러 저점보다 약 6% 높았다. 미국 현물 비트코인 ETF는 수요일 4억5300만 달러가 빠져나가 7거래일 연속 유출을 기록했고, 11월 유출액은 약 53.9억 달러다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026/thumb.webp" width="640" height="360" alt="연준이 가장 중시하는 물가 지표 3.8%로 상승, 비트코인은 5만8000달러로 밀리며 8주 연속 하락 눈앞" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-25">2026년 11월 25일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026">연준이 가장 중시하는 물가 지표 3.8%로 상승, 비트코인은 5만8000달러로 밀리며 8주 연속 하락 눈앞</a></h3>
+          <p>10월 PCE 물가 상승률이 3.8%로 나오고 근원 물가가 예상을 조금 웃돌자 비트코인은 수요일 약 5만8000달러로 떨어졌다. 미국의 새 관세 보도에 주가 선물이 밀렸고, 현물 비트코인 ETF는 6일째 자금이 빠졌으며, 비트코인은 11월에 약 25% 하락했다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026/thumb.webp" width="640" height="360" alt="프랭클린 템플턴 암호화폐 인덱스 ETF, 12월 1일 하이퍼리퀴드 HYPE 편입, 비트코인·이더와 함께 8번째 코인" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-25">2026년 11월 25일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026">프랭클린 템플턴 암호화폐 인덱스 ETF, 12월 1일 하이퍼리퀴드 HYPE 편입, 비트코인·이더와 함께 8번째 코인</a></h3>
+          <p>프랭클린 템플턴의 Franklin Crypto Index ETF(EZPZ)가 2026년 12월 1일께 하이퍼리퀴드의 HYPE 토큰을 편입한다고 11월 25일 SEC 제출 서류가 밝혔다. 편입 후 펀드는 8개 코인을 보유한다. 9월 30일 기준 순자산은 약 1,700만 달러였고 비트코인 비중은 76.39%였다.</p>
+          <a class="read-more" href="/ko/articles/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026/thumb.webp" width="640" height="360" alt="Coldcard 제조사, 사후 분석 보고서 공개... 약한 복구 문구로 약 1,779 BTC 도난, 해킹된 기기는 없어" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">보안</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-24">2026년 11월 24일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026">Coldcard 제조사, 사후 분석 보고서 공개... 약한 복구 문구로 약 1,779 BTC 도난, 해킹된 기기는 없어</a></h3>
+          <p>Coinkite가 Coldcard 시드 결함에 관한 보고서를 공개했다. 2021년 3월부터 2026년 7월까지 지갑은 약한 소프트웨어 생성기로 복구 문구를 만들었고, 도둑들은 오프라인에서 키를 재구성했다. Galaxy Research는 약 1,779 BTC가 도난당했다고 집계했다. 펌웨어를 업데이트해도 기존 시드는 고쳐지지 않으므로 새 시드로 자금을 옮겨야 한다.</p>
+          <a class="read-more" href="/ko/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 ETF, 11월 유출액 사상 최대 47억1000만 달러 기록 비트코인은 6만 달러로 되밀려" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-24">2026년 11월 24일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026">비트코인 ETF, 11월 유출액 사상 최대 47억1000만 달러 기록 비트코인은 6만 달러로 되밀려</a></h3>
+          <p>미국 비트코인 현물 ETF에서 월요일 5억6970만 달러가 빠져나가 5거래일 연속 순유출을 기록했고, 11월 유출액은 사상 최대인 47억1000만 달러에 이르렀다. 비트코인은 새벽 크라켄에서 약 5만9300달러까지 떨어졌고 화요일 아침에는 6만 달러 안팎에서 거래됐다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026/thumb.webp" width="640" height="360" alt="Kraken의 앱 Krak, 최대 4% 비트코인 캐시백 미국 신용카드 대기자 명단 개설… USDC 담보 카드도" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">비즈니스</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-24">2026년 11월 24일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026">Kraken의 앱 Krak, 최대 4% 비트코인 캐시백 미국 신용카드 대기자 명단 개설… USDC 담보 카드도</a></h3>
+          <p>Kraken 모회사 Payward의 Krak 앱이 달러 또는 비트코인으로 최대 4% 캐시백을 주는 미국 Visa 신용카드 2종의 대기자 명단을 열었다. 담보형은 350~5,000달러의 USDC를 담보로 쓴다. 두 카드 모두 Krakpass 멤버십이 필요하고 2027년 초 출시 예정이며, 금리와 수수료는 아직 공개되지 않았다.</p>
+          <a class="read-more" href="/ko/articles/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026/thumb.webp" width="640" height="360" alt="비트코인, 젠슨 황의 엔비디아 복귀에 6만4500달러로 급등했다가 증시 급등 속에 상승분 모두 반납" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">2026년 11월 23일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026">비트코인, 젠슨 황의 엔비디아 복귀에 6만4500달러로 급등했다가 증시 급등 속에 상승분 모두 반납</a></h3>
+          <p>엔비디아가 젠슨 황을 CEO로 복귀시키자 비트코인은 크라켄에서 약 6만1000달러에서 6만4520달러로 급등했지만 저녁에는 다시 약 6만1200달러로 돌아왔다. 나스닥은 6.51%, 엔비디아는 약 32% 올랐지만 비트코인은 거의 보합으로 하루를 마쳤다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026/thumb.webp" width="640" height="360" alt="CFTC 실무진 &quot;거래소·청산소, 비트코인·이더·스테이블코인을 준비금에 산입 가능&quot;" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">규제</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">2026년 11월 23일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026">CFTC 실무진 "거래소·청산소, 비트코인·이더·스테이블코인을 준비금에 산입 가능"</a></h3>
+          <p>CFTC 실무진은 규제 대상 파생상품 거래소와 청산소가 12개월치 운영비를 충당해야 하는 준비금에 비트코인, 이더, 결제용 스테이블코인을 산입할 수 있다고 밝혔다. BTC와 ETH는 최소 20%, 스테이블코인은 2%의 헤어컷을 적용한다. 암호화폐는 여전히 현금으로 인정되지 않는다.</p>
+          <a class="read-more" href="/ko/articles/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 ETF, 일주일 새 17억9000만 달러 유출… 4주 연속 자금 이탈" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">2026년 11월 23일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026">비트코인 ETF, 일주일 새 17억9000만 달러 유출… 4주 연속 자금 이탈</a></h3>
+          <p>미국 현물 비트코인 ETF는 11월 16~20일 순 17억9000만 달러를 잃으며 4주 연속 순유출, 6월 이후 최악의 한 주를 보냈다. 블랙록 IBIT에서는 금요일 하루에만 5억4470만 달러가 빠져나가 일일 최대 기록을 경신했다. 비트코인은 월요일 약 6만2900달러로 반등했다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026/thumb.webp" width="640" height="360" alt="스트래티지, 비트코인 457개 추가 매수… STRC 주식 재매입엔 7배를 썼다" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">비즈니스</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">2026년 11월 23일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026">스트래티지, 비트코인 457개 추가 매수… STRC 주식 재매입엔 7배를 썼다</a></h3>
+          <p>스트래티지는 지난주 비트코인 457개를 2960만 달러에 매수해 평균 매입가 75,446달러로 851,305 BTC를 보유하게 됐다. 그보다 훨씬 많은 2억1180만 달러를 STRC 우선주 재매입에 썼고, 재매입 한도를 30억 달러에서 40억 달러로 늘렸다.</p>
+          <a class="read-more" href="/ko/articles/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 6만1,500달러 돌파…추적 업체들 &quot;한 펀드가 거래소에서 10억 달러어치 비트코인 출금&quot;" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-22">2026년 11월 22일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026">비트코인 6만1,500달러 돌파…추적 업체들 "한 펀드가 거래소에서 10억 달러어치 비트코인 출금"</a></h3>
+          <p>비트코인은 일요일 미국 중부시간 오전 6시 15분 크라켄에서 6만1,590달러를 기록해 토요일 저점보다 11.8% 올랐다. 추적 업체들에 따르면 아브락사스 캐피털로 표시된 지갑들이 하락 중 바이낸스와 크라켄에서 1만7,597 BTC, 약 10억4,000만 달러를 출금했다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026/thumb.webp" width="640" height="360" alt="체인플립 &quot;해커가 비트코인 122.86개도 가져가&quot; 피해 약 1,200만 달러로 늘어, 10% 보상금 제시" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">보안</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-22">2026년 11월 22일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026">체인플립 "해커가 비트코인 122.86개도 가져가" 피해 약 1,200만 달러로 늘어, 10% 보상금 제시</a></h3>
+          <p>체인플립은 11월 21일 탈취된 자산 목록에 ETH와 스테이블코인 외에 122.86 BTC를 추가했다. 총 약 1,200만 달러다. 공격자에게 월요일 미국 중부시간 오후 12시 38분까지 90%를 돌려주면 10%를 가져도 된다고 제안했다.</p>
+          <a class="read-more" href="/ko/articles/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 코어, AI가 찾은 노드 멈춤 버그 수정… 공개 노드 약 40%는 여전히 영향받는 버전 사용" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">보안</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-22">2026년 11월 22일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026">비트코인 코어, AI가 찾은 노드 멈춤 버그 수정… 공개 노드 약 40%는 여전히 영향받는 버전 사용</a></h3>
+          <p>비트코인 코어가 AI 스캔으로 발견된 버그 CVE-2026-117348을 공개했다. 메시지 하나마다 노드가 십수 초 이상 멈출 수 있었다. 수정은 30.5, 31.3, 32.1에 들어 있으며, 공개 노드 약 8,800개는 아직 영향받는 버전을 쓰고 있다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026/thumb.webp" width="640" height="360" alt="크라켄 캐나다 달러 시장서 비트코인 2만4250캐나다달러에 체결… 크라켄 &quot;거래는 유효&quot;" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-21">2026년 11월 21일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026">크라켄 캐나다 달러 시장서 비트코인 2만4250캐나다달러에 체결… 크라켄 "거래는 유효"</a></h3>
+          <p>토요일 새벽 크라켄 캐나다 달러 시장에서 비트코인이 2만4250캐나다달러에 팔렸다. 같은 시각 달러 가격은 5만7000달러를 웃돌았다. 크라켄은 해킹은 없었고 거래는 유효하다고 밝혔다.</p>
+          <a class="read-more" href="/ko/articles/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026/thumb.webp" width="640" height="360" alt="비트코인, 2024년 이후 최저인 5만5100달러로 폭락한 뒤 다시 6만 달러 위로 반등" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-21">2026년 11월 21일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026">비트코인, 2024년 이후 최저인 5만5100달러로 폭락한 뒤 다시 6만 달러 위로 반등</a></h3>
+          <p>비트코인은 토요일 미국 중부시간 오전 0시 17분 크라켄에서 5만5100달러를 찍으며 2024년 9월 이후 최저치를 기록했고, 그사이 약 24억 달러 규모의 레버리지 베팅이 청산됐다. 오전 8시 3분에는 6만883달러까지 올라 저점 대비 10.5% 반등했다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026/thumb.webp" width="640" height="360" alt="비트코인, 한때 2026년 최저가 경신 5만7660달러 부근… 스트래티지 주가 10% 가까이 급락" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-20">2026년 11월 20일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026">비트코인, 한때 2026년 최저가 경신 5만7660달러 부근… 스트래티지 주가 10% 가까이 급락</a></h3>
+          <p>비트코인이 금요일 미국 중부시간 오후 1시 26분 크라켄에서 5만7661달러를 기록해 100달러도 안 되는 차이로 2026년 최저가를 경신한 뒤 약 5만8800달러로 반등했다. 스트래티지는 9.7% 내린 77.80달러, 나스닥은 5.3% 하락했다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-below-59000-near-2026-low-liquidations-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-below-59000-near-2026-low-liquidations-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 5만9000달러 붕괴, 2026년 저점 근접… 15억 달러 베팅 청산" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-20">2026년 11월 20일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-below-59000-near-2026-low-liquidations-nov-2026">비트코인 5만9000달러 붕괴, 2026년 저점 근접… 15억 달러 베팅 청산</a></h3>
+          <p>비트코인이 금요일 정오 무렵 크라켄에서 약 5만8005달러까지 떨어져 7월 초 이후 최저가를 기록했다. 2026년 저점 5만7740달러와의 차이는 0.5% 미만이다. 나스닥은 4% 가까이 떨어졌고 레버리지 포지션 약 15억 달러가 청산됐다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-below-59000-near-2026-low-liquidations-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/blackrock-ibit-record-541-million-outflow-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/blackrock-ibit-record-541-million-outflow-nov-2026/thumb.webp" width="640" height="360" alt="블랙록 비트코인 ETF, 사상 최대 하루 유출 5억4110만 달러" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-20">2026년 11월 20일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/blackrock-ibit-record-541-million-outflow-nov-2026">블랙록 비트코인 ETF, 사상 최대 하루 유출 5억4110만 달러</a></h3>
+          <p>블랙록의 iShares Bitcoin Trust(IBIT)는 11월 19일(목) 5억4110만 달러가 순유출되며 1월에 세운 기존 하루 최대 기록 5억2830만 달러를 넘어섰다. 미국 현물 비트코인 ETF 전체로는 이날 5억8230만 달러, 11월 들어 지금까지 약 34억7000만 달러가 빠져나갔다.</p>
+          <a class="read-more" href="/ko/articles/blackrock-ibit-record-541-million-outflow-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026/thumb.webp" width="640" height="360" alt="비트코인 6만2000달러 붕괴, 7월 이후 최저가… 주식시장 급락 여파" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-19">2026년 11월 19일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026">비트코인 6만2000달러 붕괴, 7월 이후 최저가… 주식시장 급락 여파</a></h3>
+          <p>비트코인이 목요일 오후 크라켄에서 약 6만1353달러까지 떨어지며 지난 주말 저점을 밑돌았고 7월 6일 이후 최저가를 기록했다. 나스닥과 다우는 각각 약 2% 하락했다. 미국 현물 비트코인 ETF의 11월 순유출은 약 28억9000만 달러다.</p>
+          <a class="read-more" href="/ko/articles/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026/thumb.webp" width="640" height="360" alt="연준 의사록, 추가 금리 인상 시사… 비트코인 6만3000달러 아래로" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">시장</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-18">2026년 11월 18일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026">연준 의사록, 추가 금리 인상 시사… 비트코인 6만3000달러 아래로</a></h3>
+          <p>수요일 공개된 연준의 10월 27~28일 회의 의사록에 따르면 거의 모든 위원이 추가 금리 인상을 예상했다. 비트코인은 앞서 크리스토퍼 월러 이사가 12월 0.5%포인트 인상을 촉구한 뒤 6만3000달러 아래로 떨어졌다.</p>
+          <a class="read-more" href="/ko/articles/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ko/articles/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026/thumb.webp" width="640" height="360" alt="러시아, 일반 투자자에 비트코인·이더·USDT 매수 허용… 연간 30만 루블 한도" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">규제</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-18">2026년 11월 18일</time><span class="sep" aria-hidden="true"> · </span><span>약 5분 소요</span></div>
+          <h3><a href="/ko/articles/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026">러시아, 일반 투자자에 비트코인·이더·USDT 매수 허용… 연간 30만 루블 한도</a></h3>
+          <p>11월 17일 시행된 러시아 중앙은행 규정으로 일반 투자자는 지식 테스트를 통과하면 인가 중개업체를 통해 업체당 연 30만 루블까지 비트코인, 이더, USDT를 살 수 있게 됐다. T-Bank와 VTB는 아직 테스트 중이다.</p>
+          <a class="read-more" href="/ko/articles/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026" tabindex="-1" aria-hidden="true">기사 읽기 →</a>
+        </div>
+      </article>
+        </div>
+      </details>
+        </div>
+      </section>
+
+      <div class="price-prose">
+        <h2>비트코인 소개</h2>
+        <p>비트코인은 최초의 암호화폐입니다. 2009년 사토시 나카모토라는 가명을 쓴 인물이 만들었으며, 운영하는 회사나 은행이 없습니다. 전 세계 컴퓨터 네트워크가 공동 장부를 관리하고 채굴자들이 이를 보호합니다. 코드로 발행량이 2,100만 개로 제한돼 있어 많은 보유자가 '디지털 금'으로 여깁니다.</p>
+        <h2>거래소마다 가격이 다른 이유는?</h2>
+        <p>거래소는 각자 매수자와 매도자가 있는 별개의 시장이라서 가격이 다른 거래소와 조금씩 차이가 납니다. 싼 거래소에서 사서 비싼 거래소에서 파는 트레이더들이 보통 몇 초 안에 차이를 메우기 때문에, 차이는 대개 0.몇 퍼센트 아래에 머뭅니다. 차이가 훨씬 크다면 입출금이 중단됐거나 거래소에 문제가 생겼다는 신호일 수 있습니다.</p>
+        <h2>자주 묻는 질문</h2>
+        <details class="faq-item">
+          <summary>오늘 비트코인 시세는 얼마인가요?</summary>
+          <p>이 페이지 상단에 바이낸스, 코인베이스, 크라켄, OKX, 바이비트의 평균으로 계산한 비트코인(BTC)의 달러 기준 실시간 시세가, 표에 거래소별 가격이 나옵니다. 숫자는 매초 업데이트됩니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>비트코인 가격이 가장 싼 거래소는 어디인가요?</summary>
+          <p>'평균 대비' 열은 각 거래소 가격이 지금 평균보다 얼마나 높거나 낮은지 보여 줍니다. 차이는 보통 아주 작고 매초 바뀝니다. 표시된 가격보다 거래 수수료와 매수·매도 호가 차이(스프레드)가 더 중요한 경우가 많습니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>이 시세는 어디서 가져오나요?</summary>
+          <p>각 거래소의 공개 시장 데이터 API에서 가져옵니다. PlainBTC는 암호화폐를 팔지 않으며, 어떤 거래소도 이 페이지에 대가를 지불하지 않습니다.</p>
+        </details>
+      </div>
+
+      <section class="price-section" aria-labelledby="other-h">
+        <h2 id="other-h">다른 코인</h2>
+        <ul class="other-coins" data-prices>
+          <li><a href="/ko/prices/ethereum"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">이더리움</span><span class="oc-sym">ETH</span><span class="num oc-price" data-p="ETH.price">—</span><span class="num oc-chg" data-p="ETH.change">—</span></a></li>
+          <li><a href="/ko/prices/solana"><img class="coin-logo" src="/assets/img/coins/sol.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">솔라나</span><span class="oc-sym">SOL</span><span class="num oc-price" data-p="SOL.price">—</span><span class="num oc-chg" data-p="SOL.change">—</span></a></li>
+          <li><a href="/ko/prices/xrp"><img class="coin-logo" src="/assets/img/coins/xrp.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">XRP</span><span class="oc-sym">XRP</span><span class="num oc-price" data-p="XRP.price">—</span><span class="num oc-chg" data-p="XRP.change">—</span></a></li>
+          <li><a href="/ko/prices/bnb"><img class="coin-logo" src="/assets/img/coins/bnb.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">BNB</span><span class="oc-sym">BNB</span><span class="num oc-price" data-p="BNB.price">—</span><span class="num oc-chg" data-p="BNB.change">—</span></a></li>
+          <li><a href="/ko/prices/dogecoin"><img class="coin-logo" src="/assets/img/coins/doge.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">도지코인</span><span class="oc-sym">DOGE</span><span class="num oc-price" data-p="DOGE.price">—</span><span class="num oc-chg" data-p="DOGE.change">—</span></a></li>
+          <li><a href="/ko/prices/cardano"><img class="coin-logo" src="/assets/img/coins/ada.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">카르다노</span><span class="oc-sym">ADA</span><span class="num oc-price" data-p="ADA.price">—</span><span class="num oc-chg" data-p="ADA.change">—</span></a></li>
+          <li><a href="/ko/prices/litecoin"><img class="coin-logo" src="/assets/img/coins/ltc.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">라이트코인</span><span class="oc-sym">LTC</span><span class="num oc-price" data-p="LTC.price">—</span><span class="num oc-chg" data-p="LTC.change">—</span></a></li>
+        </ul>
+        <p class="price-more"><a href="/ko/prices/">전체 시세 →</a></p>
+      </section>
+
+      <aside class="disclosure price-disclosure"><strong>투자 조언이 아닙니다.</strong> 시세는 참고용이며 시장보다 몇 초 늦을 수 있습니다. 암호화폐는 변동성이 크며 손실을 볼 수 있습니다.</aside>
+
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">새 글을 이메일로 받아보세요</h2>
+        <p>초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스를 글이 올라올 때마다 이메일로 보내드립니다. 스팸 없이, 언제든 구독 해지할 수 있습니다.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="거의 끝났습니다. 받은편지함에서 확인 링크를 눌러 주세요." data-invalid="올바른 이메일 주소를 입력해 주세요." data-rate="시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요." data-error="문제가 발생했습니다. 다시 시도해 주세요." data-sending="전송 중…">
+          <input type="hidden" name="lang" value="ko">
+          <input type="hidden" name="source" value="/ko/prices/bitcoin">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">이메일 주소</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">구독하기</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">이메일 주소는 PlainBTC 새 글 알림 발송에만 사용합니다. 확인 절차가 필요합니다. <a href="/ko/disclosure">개인정보 안내</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ko/">홈</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+        <a href="/ko/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="커뮤니티 링크"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/prices/bitcoin" lang="en" hreflang="en">English</a> <a href="/es/prices/bitcoin" lang="es" hreflang="es">Español</a> <a href="/pt/prices/bitcoin" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/prices/bitcoin" lang="fr" hreflang="fr">Français</a> <a href="/de/prices/bitcoin" lang="de" hreflang="de">Deutsch</a> <a href="/ru/prices/bitcoin" lang="ru" hreflang="ru">Русский</a> <a href="/tr/prices/bitcoin" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/prices/bitcoin" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/prices/bitcoin" lang="ja" hreflang="ja">日本語</a> <a href="/ko/prices/bitcoin" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

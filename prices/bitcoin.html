@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (English)" href="/feed.xml">
+  <link rel="preconnect" href="/api/prices">
+  <title>Bitcoin price today (BTC to USD), live on 5 exchanges | PlainBTC</title>
+  <meta name="description" content="Live Bitcoin (BTC) price in US dollars on Binance, Coinbase, Kraken, OKX and Bybit, with the 24-hour change, high and low and the gap between exchanges. Updated every second.">
+  <link rel="canonical" href="https://plainbtc.com/prices/bitcoin">
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/prices/bitcoin">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/prices/bitcoin">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/prices/bitcoin">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/prices/bitcoin">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/prices/bitcoin">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/prices/bitcoin">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/prices/bitcoin">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/prices/bitcoin">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/prices/bitcoin">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/prices/bitcoin">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/prices/bitcoin">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bitcoin (BTC) price today">
+  <meta property="og:description" content="Live Bitcoin (BTC) price in US dollars on Binance, Coinbase, Kraken, OKX and Bybit, with the 24-hour change, high and low and the gap between exchanges. Updated every second." data-live="Bitcoin {BTC.price} ({BTC.change} in 24 hours). Live BTC price on Binance, Coinbase, Kraken, OKX and Bybit.">
+  <meta property="og:url" content="https://plainbtc.com/prices/bitcoin">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/prices/bitcoin.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bitcoin (BTC) price today">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lean_redfield">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/prices/bitcoin.jpg">
+  <meta name="twitter:title" content="Bitcoin (BTC) price today">
+  <meta name="twitter:description" content="Live Bitcoin (BTC) price in US dollars on Binance, Coinbase, Kraken, OKX and Bybit, with the 24-hour change, high and low and the gap between exchanges. Updated every second." data-live="Bitcoin {BTC.price} ({BTC.change} in 24 hours). Live BTC price on Binance, Coinbase, Kraken, OKX and Bybit.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Bitcoin (BTC) price today",
+    "headline": "Bitcoin price today",
+    "description": "Live Bitcoin (BTC) price in US dollars on Binance, Coinbase, Kraken, OKX and Bybit, with the 24-hour change, high and low and the gap between exchanges. Updated every second.",
+    "url": "https://plainbtc.com/prices/bitcoin",
+    "inLanguage": "en",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/prices/bitcoin.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "Bitcoin",
+      "alternateName": "BTC"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/lean_redfield"
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PlainBTC",
+        "item": "https://plainbtc.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Prices",
+        "item": "https://plainbtc.com/prices/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Bitcoin",
+        "item": "https://plainbtc.com/prices/bitcoin"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the Bitcoin price today?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The top of this page shows the live Bitcoin (BTC) price in US dollars, averaged across Binance, Coinbase, Kraken, OKX and Bybit, and the table shows the price on each exchange. The numbers update every second."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which exchange has the cheapest Bitcoin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The “vs. average” column shows how far each exchange is above or below the average right now. The differences are usually tiny and change every second. Trading fees and the spread between buy and sell prices often matter more than the quoted price."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where do these prices come from?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "From the public market-data feeds of each exchange. PlainBTC does not sell crypto, and no exchange pays for this page."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/#articles">Articles</a>
+        <a href="/#guides">Guides</a>
+        <a href="/prices/" aria-current="page">Prices</a>
+        <a href="/about">About</a>
+        <a href="/disclosure">Disclosure</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Search" title="Search (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="Language"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">English</span><span class="lang-code" aria-hidden="true">EN</span></summary><ul><li><a href="/prices/bitcoin" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/es/prices/bitcoin" lang="es" hreflang="es">Español</a></li><li><a href="/pt/prices/bitcoin" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/prices/bitcoin" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/prices/bitcoin" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/prices/bitcoin" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/prices/bitcoin" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/prices/bitcoin" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/prices/bitcoin" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/prices/bitcoin" lang="ko" hreflang="ko">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Switch between light and dark theme" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="Search" data-index="/search-index/en.json" data-empty="Nothing found. Try a coin ticker like BTC or a word like ETF." data-coins="Coins" data-articles="Articles">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Search coins and articles: BTC, ETH, ETF…" aria-label="Search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Close search">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Search"></div>
+    </dialog>
+  </header>
+
+  <main class="prices-page" id="main">
+    <div class="wrap">
+      <!-- i18n:crumbs -->
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/prices/">Prices</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">Bitcoin</span></nav>
+      <!-- /i18n:crumbs -->
+      <section class="price-hero" data-prices data-coin="BTC" aria-labelledby="price-h1">
+        <div class="price-hero-main">
+          <div class="price-id"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><span class="price-sym">BTC</span></div>
+          <h1 id="price-h1">Bitcoin price today</h1>
+          <p class="price-lead">The live Bitcoin price in US dollars, averaged across five large exchanges. Below: the price on each exchange and how far apart they are.</p>
+          <div class="price-now">
+            <span class="price-val" data-p="BTC.price">—</span>
+            <span class="price-chg" data-p="BTC.change">—</span>
+          </div>
+          <p class="price-cap">Average across exchanges · 24 hours</p>
+          <p class="price-updated"><span class="live-dot" aria-hidden="true"></span><span class="live-word" data-live-word="Live" data-stale-word="Delayed">Live</span> · Updated <time data-p="ts">—</time></p>
+        </div>
+        <figure class="price-chart" data-chart="BTC" data-first="2015-07-20">
+          <div class="period-tabs" role="tablist" aria-label="Period" data-t-per-24h="24 hours" data-t-per-7d="7 days" data-t-per-30d="30 days" data-t-per-90d="90 days" data-t-per-1y="1 year" data-t-per-all="All time" data-t-sum-tpl="{period}: {change} ({abs})" data-t-min-label="Low" data-t-max-label="High" data-t-loading="Loading…" data-t-load-error="Could not load the data. Please try again." data-t-out-change="Change" data-t-out-open="Open" data-t-out-close="Close" data-t-out-high="High" data-t-out-low="Low" data-t-out-note="The chart above now shows this period." data-t-out-today="today, live" data-t-bad-dates="Pick dates between {first} and today."><button type="button" role="tab" data-range="24h" aria-selected="true">24H</button><button type="button" role="tab" data-range="7d" aria-selected="false">7D</button><button type="button" role="tab" data-range="30d" aria-selected="false">30D</button><button type="button" role="tab" data-range="90d" aria-selected="false">90D</button><button type="button" role="tab" data-range="1y" aria-selected="false">1Y</button><button type="button" role="tab" data-range="all" aria-selected="false">All</button></div>
+          <div class="chart-box">
+            <svg class="spark spark-lg" data-spark="BTC" viewBox="0 0 600 160" preserveAspectRatio="none" role="img" aria-label="Bitcoin price over the last 24 hours, hourly"><path class="spark-area" data-spark-area="BTC" data-w="600" data-h="160" d=""/><path class="spark-line" data-spark-line="BTC" data-w="600" data-h="160" d=""/></svg>
+            <span class="chart-hi num" aria-hidden="true"></span><span class="chart-lo num" aria-hidden="true"></span>
+            <div class="chart-tip" hidden></div>
+          </div>
+          <figcaption class="chart-sum" aria-live="polite">Last 24 hours</figcaption>
+        </figure>
+        <dl class="price-stats">
+          <div><dt>24h high</dt><dd class="num" data-p="BTC.high">—</dd></div>
+          <div><dt>24h low</dt><dd class="num" data-p="BTC.low">—</dd></div>
+          <div><dt>24h volume, all 5 exchanges</dt><dd class="num" data-p="BTC.vol">—</dd></div>
+          <div><dt>Gap between exchanges</dt><dd class="num" data-p="BTC.spread">—</dd></div>
+        </dl>
+        <div class="share" role="group" aria-label="Share">
+          <span class="share-label">Share</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fprices%2Fbitcoin%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=Bitcoin%20%28BTC%29%20price%20today" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fprices%2Fbitcoin%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/prices/bitcoin" data-copied="Link copied" aria-label="Copy link" title="Copy link" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="price-section price-tools" aria-labelledby="cmp-h" data-tools="BTC" data-first="2015-07-20" data-t-per-24h="24 hours" data-t-per-7d="7 days" data-t-per-30d="30 days" data-t-per-90d="90 days" data-t-per-1y="1 year" data-t-per-all="All time" data-t-sum-tpl="{period}: {change} ({abs})" data-t-min-label="Low" data-t-max-label="High" data-t-loading="Loading…" data-t-load-error="Could not load the data. Please try again." data-t-out-change="Change" data-t-out-open="Open" data-t-out-close="Close" data-t-out-high="High" data-t-out-low="Low" data-t-out-note="The chart above now shows this period." data-t-out-today="today, live" data-t-bad-dates="Pick dates between {first} and today.">
+        <h2 id="cmp-h">Compare Bitcoin prices between two dates</h2>
+        <p class="price-note tools-lead">Pick two days to see how the price changed between them; the chart above switches to that period. Prices are daily closes in UTC; history starts on Jul 20, 2015.</p>
+        <div class="tools-grid">
+          <form class="tool-card" data-tool="compare">
+            <h3>How the price changed</h3>
+            <div class="tool-fields">
+              <label><span>From</span><input type="date" name="from" min="2015-07-20" max="2026-11-29" required></label>
+              <label><span>To</span><input type="date" name="to" min="2015-07-20" max="2026-11-29" required></label>
+            </div>
+            <button type="submit" class="btn btn-primary">Compare</button>
+            <div class="tool-out" aria-live="polite"></div>
+          </form>
+          <form class="tool-card" data-tool="day">
+            <h3>Bitcoin price on a specific day</h3>
+            <div class="tool-fields">
+              <label><span>Date</span><input type="date" name="day" min="2015-07-20" max="2026-11-29" required></label>
+            </div>
+            <button type="submit" class="btn btn-primary">Show price</button>
+            <div class="tool-out" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="price-section" aria-labelledby="ex-h">
+        <h2 id="ex-h">Bitcoin price on each exchange</h2>
+      <div class="table-scroll">
+        <table class="price-table">
+          <thead><tr><th scope="col">Exchange</th><th scope="col" class="hide-sm">Pair</th><th scope="col" class="num">Price</th><th scope="col" class="num">vs. average</th><th scope="col" class="num hide-sm">24h volume</th></tr></thead>
+          <tbody>
+          <tr data-row="BTC.binance">
+            <th scope="row">Binance</th>
+            <td class="pair hide-sm">BTC/USDT</td>
+            <td class="num price-cell" data-p="BTC.binance.price">—</td>
+            <td class="num" data-p="BTC.binance.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.binance.vol">—</td>
+          </tr>
+          <tr data-row="BTC.coinbase">
+            <th scope="row">Coinbase</th>
+            <td class="pair hide-sm">BTC/USD</td>
+            <td class="num price-cell" data-p="BTC.coinbase.price">—</td>
+            <td class="num" data-p="BTC.coinbase.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.coinbase.vol">—</td>
+          </tr>
+          <tr data-row="BTC.kraken">
+            <th scope="row">Kraken</th>
+            <td class="pair hide-sm">BTC/USD</td>
+            <td class="num price-cell" data-p="BTC.kraken.price">—</td>
+            <td class="num" data-p="BTC.kraken.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.kraken.vol">—</td>
+          </tr>
+          <tr data-row="BTC.okx">
+            <th scope="row">OKX</th>
+            <td class="pair hide-sm">BTC/USDT</td>
+            <td class="num price-cell" data-p="BTC.okx.price">—</td>
+            <td class="num" data-p="BTC.okx.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.okx.vol">—</td>
+          </tr>
+          <tr data-row="BTC.bybit">
+            <th scope="row">Bybit</th>
+            <td class="pair hide-sm">BTC/USDT</td>
+            <td class="num price-cell" data-p="BTC.bybit.price">—</td>
+            <td class="num" data-p="BTC.bybit.diff">—</td>
+            <td class="num hide-sm" data-p="BTC.bybit.vol">—</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="price-note">Binance, OKX and Bybit quote prices in USDT, a stablecoin that normally trades within a fraction of a cent of one US dollar; Coinbase and Kraken quote in US dollars.</p>
+      <p class="price-note">Source: the public market-data APIs of Binance, Coinbase, Kraken, OKX and Bybit. The average is the simple mean of the exchanges that answered; the 24-hour change, high and low are the median of the exchanges' rolling 24-hour figures. An exchange that does not answer is shown as “no data”. Live prices stream to your browser straight from the exchanges' public feeds, so your browser connects to those exchanges while the page is open.</p>
+      </section>
+
+      <section class="price-section price-news-section" aria-labelledby="news-h">
+        <h2 id="news-h">Bitcoin news</h2>
+        <div class="article-grid">
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026/thumb.webp" width="640" height="360" alt="Trump Media faces up to $883.5 million in cash demands on Monday: what it means for its 15,649 bitcoin" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Business</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-29">Nov 29, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026">Trump Media faces up to $883.5 million in cash demands on Monday: what it means for its 15,649 bitcoin</a></h3>
+          <p>Holders of Trump Media's remaining $883.5 million in convertible notes can ask for full cash repayment on Monday, Nov. 30. The company held about 15,649 bitcoin and $393 million in cash and short-term investments on Sept. 30. It plans to use cash and credit, but its quarterly filing warns it may have to sell bitcoin.</p>
+          <a class="read-more" href="/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026/thumb.webp" width="640" height="360" alt="A record 11.1 million bitcoin are now held at a loss as BTC hovers near $59,000" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-29">Nov 29, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026">A record 11.1 million bitcoin are now held at a loss as BTC hovers near $59,000</a></h3>
+          <p>About 11.1 million bitcoin are now held at a paper loss versus 9 million in profit, more than at any point in the 2022 bear market, CryptoQuant contributor Darkfost said on Nov. 28. Bitcoin traded near $59,600 on Kraken on Sunday morning, down about 23% from its Oct. 31 close.</p>
+          <a class="read-more" href="/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin ETFs lose a record $5.78 billion in November as whale addresses add 121,000 BTC" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-28">Nov 28, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026">Bitcoin ETFs lose a record $5.78 billion in November as whale addresses add 121,000 BTC</a></h3>
+          <p>U.S. spot bitcoin ETFs saw a net $389 million leave on Friday, the eighth straight day of outflows, taking November's total to a record $5.78 billion, Farside data show. At the same time, CryptoQuant says addresses holding 1,000 to 10,000 BTC added about 121,000 BTC this quarter.</p>
+          <a class="read-more" href="/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026/thumb.webp" width="640" height="360" alt="Binance swaps its SAFU fund&#x27;s last 7,500 bitcoin for 500 million USDC" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Business</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-28">Nov 28, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026">Binance swaps its SAFU fund's last 7,500 bitcoin for 500 million USDC</a></h3>
+          <p>Binance is swapping the 7,500 bitcoin left in its SAFU emergency fund for 500 million USDC from its own treasury. It says the change meets a regulatory requirement and that no bitcoin is being sold. The coins left the fund's public address on Saturday morning.</p>
+          <a class="read-more" href="/articles/binance-safu-swaps-7500-bitcoin-for-500-million-usdc-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin slips back below $60,000 as stocks rally after Thanksgiving" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market News</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-27">Nov 27, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026">Bitcoin slips back below $60,000 as stocks rally after Thanksgiving</a></h3>
+          <p>Bitcoin touched about $62,100 on Kraken early Friday, then fell to about $58,700 after the U.S. stock market opened, even though the S&amp;P 500 gained 1.6%. Over $100 million in leveraged long bets were wiped out, and bitcoin is on track for its worst month since June.</p>
+          <a class="read-more" href="/articles/bitcoin-slips-below-60000-as-stocks-rally-november-down-20-percent-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026/thumb.webp" width="640" height="360" alt="Malaysia&#x27;s first bitcoin ETF, a Shariah-compliant fund from Halogen, is set to list on Bursa Malaysia on Dec. 2" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Business</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-27">Nov 27, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026">Malaysia's first bitcoin ETF, a Shariah-compliant fund from Halogen, is set to list on Bursa Malaysia on Dec. 2</a></h3>
+          <p>Halogen Capital's Shariah Bitcoin ETF, which the firm calls the world's first Shariah-compliant bitcoin ETF, is scheduled to list on Bursa Malaysia on Dec. 2. The prospectus, issued Nov. 27, allows up to 1 billion units at US$1 each, with at least 95% of assets in spot bitcoin.</p>
+          <a class="read-more" href="/articles/malaysia-halogen-shariah-bitcoin-etf-bursa-listing-dec-2-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <details class="older">
+        <summary>Older articles</summary>
+        <div class="article-grid">
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026/thumb.webp" width="640" height="360" alt="Switzerland&#x27;s first spot bitcoin ETF, BBIT, starts trading on SIX with 350 bitcoin" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Business</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-27">Nov 27, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026">Switzerland's first spot bitcoin ETF, BBIT, starts trading on SIX with 350 bitcoin</a></h3>
+          <p>Switzerland's first spot bitcoin ETF began trading on SIX Swiss Exchange on Nov. 26 with 350 BTC. Unlike most European bitcoin products, BBIT is a fund rather than a debt note. It targets a 0.19% yearly fee and is offered publicly only in Switzerland, not to U.S. persons.</p>
+          <a class="read-more" href="/articles/switzerland-first-spot-bitcoin-etf-bbit-six-350-btc-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026/thumb.webp" width="640" height="360" alt="Bill to lock U.S. government bitcoin for 20 years reaches the full House, but time is short" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Regulation</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-26">Nov 26, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026">Bill to lock U.S. government bitcoin for 20 years reaches the full House, but time is short</a></h3>
+          <p>A bill that would make the U.S. Strategic Bitcoin Reserve permanent law and ban selling its coins for at least 20 years is now eligible for a House vote. No date is set, Congress ends on Jan. 3, and Polymarket puts the odds of a reserve law this year at about 4%.</p>
+          <a class="read-more" href="/articles/house-strategic-bitcoin-reserve-bill-20-year-lock-floor-vote-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026/thumb.webp" width="640" height="360" alt="Fake internet routes tricked over 1,000 bitcoin mining sites into working for an attacker, Braiins says" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Security</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-26">Nov 26, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026">Fake internet routes tricked over 1,000 bitcoin mining sites into working for an attacker, Braiins says</a></h3>
+          <p>Braiins says an attacker hijacked internet routes to send bitcoin miners on the old, unencrypted Stratum V1 protocol to a fake pool. On Nov. 20, more than 1,000 sites at a time were diverted, with up to 1.9 EH/s of mining power. Braiins urges an upgrade to Stratum V2.</p>
+          <a class="read-more" href="/articles/braiins-hashrate-hijacking-stratum-v1-1000-mining-sites-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin climbs back above $60,000 on Thanksgiving as spot bitcoin ETFs log a seventh straight day of outflows" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-26">Nov 26, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026">Bitcoin climbs back above $60,000 on Thanksgiving as spot bitcoin ETFs log a seventh straight day of outflows</a></h3>
+          <p>Bitcoin was back near $60,800 on Thanksgiving morning, about 6% above Wednesday's low near $57,200 on Kraken. U.S. spot bitcoin ETFs lost $453 million on Wednesday, their seventh straight day of outflows, and November withdrawals now total about $5.39 billion.</p>
+          <a class="read-more" href="/articles/bitcoin-back-above-60000-thanksgiving-etf-outflows-seventh-day-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin slides to $58,000 as the Fed&#x27;s favorite inflation gauge hits 3.8%, on track for an eighth straight weekly loss" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-25">Nov 25, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026">Bitcoin slides to $58,000 as the Fed's favorite inflation gauge hits 3.8%, on track for an eighth straight weekly loss</a></h3>
+          <p>Bitcoin dropped to about $58,000 on Wednesday after October PCE inflation came in at 3.8%, with core prices a bit hotter than forecast. Stock futures slid on reports of new U.S. tariffs, spot bitcoin ETFs lost money for a sixth day, and bitcoin is down about 25% in November.</p>
+          <a class="read-more" href="/articles/bitcoin-58000-pce-inflation-3-8-percent-eighth-weekly-loss-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026/thumb.webp" width="640" height="360" alt="Franklin Templeton&#x27;s crypto index ETF will add Hyperliquid&#x27;s HYPE on Dec. 1, its eighth coin next to bitcoin and ether" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Markets</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-25">Nov 25, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026">Franklin Templeton's crypto index ETF will add Hyperliquid's HYPE on Dec. 1, its eighth coin next to bitcoin and ether</a></h3>
+          <p>Franklin Templeton's Franklin Crypto Index ETF (EZPZ) will add Hyperliquid's HYPE token on or about Dec. 1, 2026, according to a Nov. 25 SEC filing. The fund will then hold eight coins. As of Sept. 30 it had about $17 million in net assets, with bitcoin at 76.39%.</p>
+          <a class="read-more" href="/articles/franklin-templeton-ezpz-etf-adds-hyperliquid-hype-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026/thumb.webp" width="640" height="360" alt="Coldcard maker publishes postmortem: weak recovery phrases let thieves take about 1,779 BTC, and no device was hacked" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Security</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-24">Nov 24, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026">Coldcard maker publishes postmortem: weak recovery phrases let thieves take about 1,779 BTC, and no device was hacked</a></h3>
+          <p>Coinkite published its postmortem on the Coldcard seed flaw: from March 2021 to July 2026 the wallets built recovery phrases with a weak software generator, and thieves recreated keys offline. Galaxy Research counted about 1,779 BTC stolen. Updating firmware does not fix an old seed; owners must move funds to a new one.</p>
+          <a class="read-more" href="/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin ETFs set a monthly outflow record: $4.71 billion out in November as bitcoin slips back to $60,000" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-24">Nov 24, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026">Bitcoin ETFs set a monthly outflow record: $4.71 billion out in November as bitcoin slips back to $60,000</a></h3>
+          <p>U.S. spot bitcoin ETFs lost $569.7 million on Monday, their fifth losing day in a row, and November outflows reached a record $4.71 billion. Bitcoin dipped to about $59,300 on Kraken overnight and traded near $60,000 Tuesday morning.</p>
+          <a class="read-more" href="/articles/bitcoin-etfs-record-4-71-billion-november-outflows-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026/thumb.webp" width="640" height="360" alt="Kraken&#x27;s Krak opens a waitlist for U.S. credit cards with up to 4% bitcoin cashback, including one secured by USDC" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Business</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-24">Nov 24, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026">Kraken's Krak opens a waitlist for U.S. credit cards with up to 4% bitcoin cashback, including one secured by USDC</a></h3>
+          <p>Kraken parent Payward's Krak app opened a waitlist for two U.S. Visa credit cards that pay up to 4% cashback in dollars or bitcoin. The secured version uses $350 to $5,000 in USDC as collateral. Both need a Krakpass membership, ship in early 2027, and still have no published interest rates or fees.</p>
+          <a class="read-more" href="/articles/kraken-krak-credit-cards-4-percent-bitcoin-cashback-usdc-secured-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin jumps to $64,500 on Jensen Huang&#x27;s return to Nvidia, then gives it all back as stocks soar" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">Nov 23, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026">Bitcoin jumps to $64,500 on Jensen Huang's return to Nvidia, then gives it all back as stocks soar</a></h3>
+          <p>Bitcoin jumped from about $61,000 to $64,520 on Kraken after Nvidia reinstated Jensen Huang as CEO, then slipped back to about $61,200 by evening. The Nasdaq closed up 6.51% and Nvidia rose about 32%, but bitcoin ended the day almost flat.</p>
+          <a class="read-more" href="/articles/bitcoin-spikes-to-64500-on-huang-return-then-fades-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026/thumb.webp" width="640" height="360" alt="CFTC staff say exchanges and clearinghouses can count bitcoin, ether and stablecoins toward their reserves" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Regulation</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">Nov 23, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026">CFTC staff say exchanges and clearinghouses can count bitcoin, ether and stablecoins toward their reserves</a></h3>
+          <p>CFTC staff said regulated derivatives exchanges and clearinghouses may count bitcoin, ether and payment stablecoins toward the reserves that must cover 12 months of operating costs, after haircuts of at least 20% for BTC and ETH and 2% for stablecoins. Crypto still cannot count as cash.</p>
+          <a class="read-more" href="/articles/cftc-staff-bitcoin-ether-stablecoins-count-toward-exchange-reserves-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin ETFs lose $1.79 billion in a week, their fourth straight week of outflows" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">Nov 23, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026">Bitcoin ETFs lose $1.79 billion in a week, their fourth straight week of outflows</a></h3>
+          <p>U.S. spot bitcoin ETFs lost a net $1.79 billion from Nov. 16 to 20, the fourth losing week in a row and the biggest since June. BlackRock's IBIT lost $544.7 million on Friday alone, a new one-day record. Bitcoin bounced to about $62,900 on Monday.</p>
+          <a class="read-more" href="/articles/bitcoin-etfs-1-79-billion-weekly-outflow-fourth-week-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026/thumb.webp" width="640" height="360" alt="Strategy buys 457 more bitcoin but spends seven times as much buying back its STRC shares" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Business</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-23">Nov 23, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026">Strategy buys 457 more bitcoin but spends seven times as much buying back its STRC shares</a></h3>
+          <p>Strategy bought 457 bitcoin for $29.6 million last week and now holds 851,305 BTC at an average cost of $75,446. It spent far more, $211.8 million, buying back its STRC preferred shares, and raised that buyback program from $3 billion to $4 billion.</p>
+          <a class="read-more" href="/articles/strategy-buys-457-bitcoin-212-million-strc-buyback-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin tops $61,500 as trackers say one fund pulled $1 billion in bitcoin off exchanges" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-22">Nov 22, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026">Bitcoin tops $61,500 as trackers say one fund pulled $1 billion in bitcoin off exchanges</a></h3>
+          <p>Bitcoin reached $61,590 on Kraken at 6:15 a.m. Central time on Sunday, up 11.8% from Saturday's low. Trackers say wallets labeled as Abraxas Capital withdrew 17,597 BTC, about $1.04 billion, from Binance and Kraken during the dip.</p>
+          <a class="read-more" href="/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026/thumb.webp" width="640" height="360" alt="Chainflip says hacker also took 122.86 bitcoin, lifting the loss to about $12 million; it offers a 10% bounty" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Security</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-22">Nov 22, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026">Chainflip says hacker also took 122.86 bitcoin, lifting the loss to about $12 million; it offers a 10% bounty</a></h3>
+          <p>Chainflip now lists 122.86 BTC among the coins taken on Nov. 21, on top of the ETH and stablecoins, about $12 million in total. It offers the attacker 10% to return 90% by 12:38 p.m. Central time on Monday.</p>
+          <a class="read-more" href="/articles/chainflip-loss-12-million-bitcoin-10-percent-bounty-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin Core fixes an AI-found bug that could stall nodes; about 40% of public nodes still run affected versions" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Security</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-22">Nov 22, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026">Bitcoin Core fixes an AI-found bug that could stall nodes; about 40% of public nodes still run affected versions</a></h3>
+          <p>Bitcoin Core disclosed CVE-2026-117348, a bug found by an AI scan that let a peer stall a node for over a dozen seconds per message. Fixes are in 30.5, 31.3 and 32.1; about 8,800 public nodes still report affected versions.</p>
+          <a class="read-more" href="/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin sold for C$24,250 on Kraken&#x27;s Canadian-dollar market; Kraken says the trades stand" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Markets</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-21">Nov 21, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026">Bitcoin sold for C$24,250 on Kraken's Canadian-dollar market; Kraken says the trades stand</a></h3>
+          <p>Early Saturday, bitcoin sold for as little as C$24,250 on Kraken's Canadian-dollar market while its dollar price stayed above $57,000. Kraken says it found no breach and the trades stand.</p>
+          <a class="read-more" href="/articles/kraken-bitcoin-cad-flash-crash-24250-trades-stand-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin crashes to $55,100, its lowest since 2024, then jumps back above $60,000" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-21">Nov 21, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026">Bitcoin crashes to $55,100, its lowest since 2024, then jumps back above $60,000</a></h3>
+          <p>Bitcoin hit $55,100 on Kraken at 12:17 a.m. Central time on Saturday, its lowest since September 2024, as about $2.4 billion in leveraged bets were liquidated. By 8:03 a.m. it had bounced to $60,883, up 10.5% from the low.</p>
+          <a class="read-more" href="/articles/bitcoin-crashes-to-55100-rebounds-above-60000-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin briefly sets a new 2026 low near $57,660 as Strategy shares sink nearly 10%" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-20">Nov 20, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026">Bitcoin briefly sets a new 2026 low near $57,660 as Strategy shares sink nearly 10%</a></h3>
+          <p>Bitcoin hit $57,661 on Kraken at 1:26 p.m. Central time on Friday, a new low for 2026 by less than $100, before bouncing to about $58,800. Strategy shares fell 9.7% to $77.80 and the Nasdaq dropped 5.3%.</p>
+          <a class="read-more" href="/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-below-59000-near-2026-low-liquidations-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-below-59000-near-2026-low-liquidations-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin falls below $59,000 and nears its 2026 low as $1.5 billion in bets are wiped out" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-20">Nov 20, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-below-59000-near-2026-low-liquidations-nov-2026">Bitcoin falls below $59,000 and nears its 2026 low as $1.5 billion in bets are wiped out</a></h3>
+          <p>Bitcoin fell to about $58,005 on Kraken around midday Friday, its lowest price since early July and less than 0.5% above the 2026 low of $57,740, as the Nasdaq slid nearly 4% and about $1.5 billion in leveraged crypto positions were liquidated.</p>
+          <a class="read-more" href="/articles/bitcoin-below-59000-near-2026-low-liquidations-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/blackrock-ibit-record-541-million-outflow-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/blackrock-ibit-record-541-million-outflow-nov-2026/thumb.webp" width="640" height="360" alt="BlackRock&#x27;s bitcoin ETF has its biggest one-day outflow ever: $541.1 million" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-20">Nov 20, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/blackrock-ibit-record-541-million-outflow-nov-2026">BlackRock's bitcoin ETF has its biggest one-day outflow ever: $541.1 million</a></h3>
+          <p>BlackRock's iShares Bitcoin Trust (IBIT) lost a net $541.1 million on Thursday, Nov. 19, beating its previous one-day record of $528.3 million from January. All U.S. spot bitcoin ETFs lost $582.3 million that day and about $3.47 billion so far in November.</p>
+          <a class="read-more" href="/articles/blackrock-ibit-record-541-million-outflow-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026/thumb.webp" width="640" height="360" alt="Bitcoin drops below $62,000 to its lowest price since July as stocks slide" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-19">Nov 19, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026">Bitcoin drops below $62,000 to its lowest price since July as stocks slide</a></h3>
+          <p>Bitcoin slid to about $61,353 on Kraken on Thursday afternoon, below last weekend's low and its weakest price since July 6, as the Nasdaq and the Dow each fell about 2%. U.S. spot bitcoin ETFs have seen net withdrawals of about $2.89 billion in November.</p>
+          <a class="read-more" href="/articles/bitcoin-below-62000-lowest-since-july-etf-outflows-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026/thumb.webp" width="640" height="360" alt="Fed minutes point to more rate hikes as bitcoin slips below $63,000" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Market news</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-18">Nov 18, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026">Fed minutes point to more rate hikes as bitcoin slips below $63,000</a></h3>
+          <p>Minutes of the Fed's Oct. 27-28 meeting, released Wednesday, show almost all officials expect further rate hikes. Bitcoin fell below $63,000 earlier in the day after Governor Christopher Waller called for a half-point increase in December.</p>
+          <a class="read-more" href="/articles/fed-minutes-more-rate-hikes-bitcoin-below-63000-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/articles/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026/thumb.webp" width="640" height="360" alt="Russia lets ordinary investors buy bitcoin, ether and USDT, capped at 300,000 rubles a year" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Regulation</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-11-18">Nov 18, 2026</time><span class="sep" aria-hidden="true"> · </span><span>~5 min</span></div>
+          <h3><a href="/articles/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026">Russia lets ordinary investors buy bitcoin, ether and USDT, capped at 300,000 rubles a year</a></h3>
+          <p>A Bank of Russia rule that took effect Nov. 17 lets ordinary investors buy bitcoin, ether and USDT through licensed intermediaries, up to 300,000 rubles a year per intermediary after a knowledge test. Big brokers T-Bank and VTB are still testing.</p>
+          <a class="read-more" href="/articles/russia-retail-investors-bitcoin-ether-usdt-300000-ruble-cap-nov-2026" tabindex="-1" aria-hidden="true">Read article →</a>
+        </div>
+      </article>
+        </div>
+      </details>
+        </div>
+      </section>
+
+      <div class="price-prose">
+        <h2>What is Bitcoin?</h2>
+        <p>Bitcoin is the first cryptocurrency. It launched in 2009, created by the pseudonymous Satoshi Nakamoto, and runs without a company or bank in charge: a worldwide network of computers keeps the shared ledger, and miners secure it. Its code caps the supply at 21 million coins, which is why many holders see it as digital gold.</p>
+        <h2>Why is the price different on each exchange?</h2>
+        <p>Every exchange is its own market with its own buyers and sellers, so its price drifts a little away from the others. Traders who buy on the cheaper exchange and sell on the dearer one usually close the gap within seconds, which is why it normally stays below a few tenths of a percent. A much wider gap can mean that deposits or withdrawals are paused, or that an exchange is under stress.</p>
+        <h2>Questions and answers</h2>
+        <details class="faq-item">
+          <summary>What is the Bitcoin price today?</summary>
+          <p>The top of this page shows the live Bitcoin (BTC) price in US dollars, averaged across Binance, Coinbase, Kraken, OKX and Bybit, and the table shows the price on each exchange. The numbers update every second.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which exchange has the cheapest Bitcoin?</summary>
+          <p>The “vs. average” column shows how far each exchange is above or below the average right now. The differences are usually tiny and change every second. Trading fees and the spread between buy and sell prices often matter more than the quoted price.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where do these prices come from?</summary>
+          <p>From the public market-data feeds of each exchange. PlainBTC does not sell crypto, and no exchange pays for this page.</p>
+        </details>
+      </div>
+
+      <section class="price-section" aria-labelledby="other-h">
+        <h2 id="other-h">Other coins</h2>
+        <ul class="other-coins" data-prices>
+          <li><a href="/prices/ethereum"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Ethereum</span><span class="oc-sym">ETH</span><span class="num oc-price" data-p="ETH.price">—</span><span class="num oc-chg" data-p="ETH.change">—</span></a></li>
+          <li><a href="/prices/solana"><img class="coin-logo" src="/assets/img/coins/sol.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Solana</span><span class="oc-sym">SOL</span><span class="num oc-price" data-p="SOL.price">—</span><span class="num oc-chg" data-p="SOL.change">—</span></a></li>
+          <li><a href="/prices/xrp"><img class="coin-logo" src="/assets/img/coins/xrp.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">XRP</span><span class="oc-sym">XRP</span><span class="num oc-price" data-p="XRP.price">—</span><span class="num oc-chg" data-p="XRP.change">—</span></a></li>
+          <li><a href="/prices/bnb"><img class="coin-logo" src="/assets/img/coins/bnb.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">BNB</span><span class="oc-sym">BNB</span><span class="num oc-price" data-p="BNB.price">—</span><span class="num oc-chg" data-p="BNB.change">—</span></a></li>
+          <li><a href="/prices/dogecoin"><img class="coin-logo" src="/assets/img/coins/doge.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Dogecoin</span><span class="oc-sym">DOGE</span><span class="num oc-price" data-p="DOGE.price">—</span><span class="num oc-chg" data-p="DOGE.change">—</span></a></li>
+          <li><a href="/prices/cardano"><img class="coin-logo" src="/assets/img/coins/ada.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Cardano</span><span class="oc-sym">ADA</span><span class="num oc-price" data-p="ADA.price">—</span><span class="num oc-chg" data-p="ADA.change">—</span></a></li>
+          <li><a href="/prices/litecoin"><img class="coin-logo" src="/assets/img/coins/ltc.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span class="oc-name">Litecoin</span><span class="oc-sym">LTC</span><span class="num oc-price" data-p="LTC.price">—</span><span class="num oc-chg" data-p="LTC.change">—</span></a></li>
+        </ul>
+        <p class="price-more"><a href="/prices/">All prices →</a></p>
+      </section>
+
+      <aside class="disclosure price-disclosure"><strong>Not financial advice.</strong> Prices are for information only and may lag the market by a few seconds. Crypto prices are volatile and you can lose money.</aside>
+
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">Get new articles by email</h2>
+        <p>Plain-English Bitcoin and crypto news for beginners, in your inbox when we publish. No spam, unsubscribe anytime.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="Almost done: check your inbox and click the confirmation link." data-invalid="Please enter a valid email address." data-rate="Too many attempts. Please try again a bit later." data-error="Something went wrong. Please try again." data-sending="Sending…">
+          <input type="hidden" name="lang" value="en">
+          <input type="hidden" name="source" value="/prices/bitcoin">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">Email address</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">Subscribe</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">We only use your email to send PlainBTC article updates. Confirmation required. <a href="/disclosure">Privacy details</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · plain-English Bitcoin &amp; crypto news for beginners</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/prices/">Prices</a>
+        <a href="/about">About</a>
+        <a href="/disclosure">Disclosure</a>
+        <a href="/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="Community links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/prices/bitcoin" lang="en" hreflang="en">English</a> <a href="/es/prices/bitcoin" lang="es" hreflang="es">Español</a> <a href="/pt/prices/bitcoin" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/prices/bitcoin" lang="fr" hreflang="fr">Français</a> <a href="/de/prices/bitcoin" lang="de" hreflang="de">Deutsch</a> <a href="/ru/prices/bitcoin" lang="ru" hreflang="ru">Русский</a> <a href="/tr/prices/bitcoin" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/prices/bitcoin" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/prices/bitcoin" lang="ja" hreflang="ja">日本語</a> <a href="/ko/prices/bitcoin" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

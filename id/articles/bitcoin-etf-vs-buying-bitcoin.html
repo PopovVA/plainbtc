@@ -10,7 +10,7 @@
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
   <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.d7a61a8be7.css">
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -188,16 +188,26 @@
       <nav class="nav" aria-label="Primary">
         <a href="/id/#articles">Artikel</a>
         <a href="/id/#guides">Panduan</a>
+        <a href="/id/prices/">Harga</a>
         <a href="/id/about">Tentang</a>
         <a href="/id/disclosure">Keterbukaan</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Cari" title="Cari (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="Bahasa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">Bahasa Indonesia</span><span class="lang-code" aria-hidden="true">ID</span></summary><ul><li><a href="/articles/bitcoin-etf-vs-buying-bitcoin" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/bitcoin-etf-vs-buying-bitcoin" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/bitcoin-etf-vs-buying-bitcoin" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/bitcoin-etf-vs-buying-bitcoin" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/bitcoin-etf-vs-buying-bitcoin" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/bitcoin-etf-vs-buying-bitcoin" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/bitcoin-etf-vs-buying-bitcoin" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/bitcoin-etf-vs-buying-bitcoin" lang="id" hreflang="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="/ja/articles/bitcoin-etf-vs-buying-bitcoin" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/bitcoin-etf-vs-buying-bitcoin" lang="ko" hreflang="ko">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="Ganti antara tema terang dan gelap" title="Ganti antara tema terang dan gelap" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="Cari" data-index="/search-index/id.json" data-empty="Tidak ada hasil. Coba ticker seperti BTC atau kata seperti ETF." data-coins="Koin" data-articles="Artikel">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Cari koin dan artikel: BTC, ETH, ETF…" aria-label="Cari" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Tutup pencarian">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Cari"></div>
+    </dialog>
   </header>
 
   <main class="article-page" id="main" data-toc="Di halaman ini" data-nl="Dapatkan artikel baru lewat email" data-nl-cta="Berlangganan" data-close="Tutup">
@@ -210,6 +220,7 @@
         <div class="badge">Panduan pemula</div>
         <h1>Bitcoin ETF vs membeli bitcoin: mana yang masuk akal untuk pemula AS?</h1>
         <div class="meta">Terbit <time datetime="2026-11-09">9 November 2026</time> · PlainBTC · Amerika Serikat<span class="meta-read"> · ~9 menit baca</span></div>
+        <nav class="coin-chips" aria-label="Harga"><a class="coin-chip" href="/id/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">Harga Bitcoin hari ini</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
         <div class="share" role="group" aria-label="Bagikan">
           <span class="share-label">Bagikan</span>
           <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fid%2Farticles%2Fbitcoin-etf-vs-buying-bitcoin%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=Bitcoin%20ETF%20vs%20membeli%20bitcoin%3A%20mana%20yang%20masuk%20akal%20untuk%20pemula%20AS%3F" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -379,6 +390,7 @@
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/id/">Beranda</a>
+        <a href="/id/prices/">Harga</a>
         <a href="/id/about">Tentang</a>
         <a href="/id/disclosure">Keterbukaan</a>
         <a href="/id/feed.xml">RSS</a>
@@ -392,6 +404,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">Kembali ke atas <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.a911afff6c.js" defer></script>
+  <script src="/assets/site.66e0d36553.js" defer></script>
 </body>
 </html>

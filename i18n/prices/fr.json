@@ -1,0 +1,151 @@
+{
+  "nav": "Cours",
+  "hub_title": "Cours des cryptomonnaies aujourd'hui sur Binance, Coinbase, Kraken, OKX et Bybit",
+  "hub_og_title": "Cours des cryptos en direct sur 5 plateformes",
+  "hub_h1": "Cours des cryptomonnaies aujourd'hui",
+  "hub_desc": "Cours en direct du Bitcoin, d'Ethereum, de Solana, du XRP, du BNB, du Dogecoin, de Cardano et du Litecoin en dollars, comparés entre Binance, Coinbase, Kraken, OKX et Bybit. Mis à jour chaque seconde.",
+  "hub_lead": "Les cours en direct des huit cryptos les plus suivies, tirés directement des données publiques de cinq grandes plateformes et mis à jour chaque seconde. Des chiffres simples, rien à décoder.",
+  "hub_live": "BTC {BTC.price} ({BTC.change}) · ETH {ETH.price} ({ETH.change}) · SOL {SOL.price} · XRP {XRP.price}. Cours en direct sur 5 plateformes.",
+  "hub_h2_coins": "Cours par crypto",
+  "hub_h2_matrix": "La même crypto sur chaque plateforme",
+  "coin_title": "Cours {of} aujourd'hui ({sym} en USD), en direct sur 5 plateformes",
+  "coin_og_title": "Cours {of} ({sym}) aujourd'hui",
+  "coin_h1": "Cours {of} aujourd'hui",
+  "coin_desc": "Cours {of} ({sym}) en dollars en direct sur Binance, Coinbase, Kraken, OKX et Bybit, avec la variation sur 24 heures, le plus haut, le plus bas et l'écart entre plateformes. Mis à jour chaque seconde.",
+  "coin_live": "{name} {P.price} ({P.change} sur 24 heures). Cours {of} en direct sur Binance, Coinbase, Kraken, OKX et Bybit.",
+  "coin_lead": "Le cours {of} en dollars en temps réel, en moyenne sur cinq grandes plateformes. Plus bas : le prix sur chaque plateforme et l'écart entre elles.",
+  "h2_exchanges": "Cours {of} sur chaque plateforme",
+  "h2_about": "Qu'est-ce que {name} ?",
+  "h2_why": "Pourquoi le prix diffère-t-il d'une plateforme à l'autre ?",
+  "why": "Chaque plateforme est un marché à part, avec ses propres acheteurs et vendeurs : son prix s'écarte donc un peu de celui des autres. Les traders qui achètent sur la plateforme la moins chère et revendent sur la plus chère referment l'écart en quelques secondes, c'est pourquoi il reste en général sous quelques dixièmes de pour cent. Un écart bien plus large peut signaler que les dépôts ou les retraits sont suspendus, ou qu'une plateforme est en difficulté.",
+  "h2_faq": "Questions et réponses",
+  "faq": [
+    [
+      "Quel est le cours {of} aujourd'hui ?",
+      "Le haut de cette page affiche le cours {of} ({sym}) en dollars en temps réel, en moyenne sur Binance, Coinbase, Kraken, OKX et Bybit, et le tableau donne le prix sur chaque plateforme. Les chiffres sont mis à jour chaque seconde."
+    ],
+    [
+      "Quelle plateforme a {name} le moins cher ?",
+      "La colonne « vs moyenne » indique de combien chaque plateforme est au-dessus ou au-dessous de la moyenne en ce moment. Les écarts sont en général minimes et changent à chaque seconde. Les frais et l'écart entre prix d'achat et de vente comptent souvent davantage que le cours affiché."
+    ],
+    [
+      "D'où viennent ces prix ?",
+      "Des API publiques de données de marché de chaque plateforme. PlainBTC ne vend pas de cryptomonnaies et aucune plateforme ne paie pour cette page."
+    ]
+  ],
+  "h2_news": "Actualités : {name}",
+  "h2_other": "Autres cryptos",
+  "col_coin": "Crypto",
+  "col_price": "Prix",
+  "col_change": "24 h",
+  "col_range": "Bas / haut 24 h",
+  "col_volume": "Volume 24 h",
+  "col_chart": "Dernières 24 heures",
+  "col_exchange": "Plateforme",
+  "col_pair": "Paire",
+  "col_vs_avg": "vs moyenne",
+  "avg_label": "Moyenne des plateformes",
+  "change_label": "24 heures",
+  "high": "Plus haut 24 h",
+  "low": "Plus bas 24 h",
+  "volume": "Volume 24 h, les 5 plateformes",
+  "spread": "Écart entre plateformes",
+  "updated": "Mis à jour",
+  "live": "En direct",
+  "stale": "En différé",
+  "down": "pas de données",
+  "chart_alt": "Cours {of} sur les dernières 24 heures, par heure",
+  "usdt_note": "Binance, OKX et Bybit cotent en USDT, un stablecoin qui vaut normalement presque exactement un dollar américain ; Coinbase et Kraken cotent en dollars américains.",
+  "method": "Source : les API publiques de données de marché de Binance, Coinbase, Kraken, OKX et Bybit. La moyenne est la moyenne simple des plateformes qui ont répondu ; la variation, le plus haut et le plus bas sur 24 heures sont la médiane des chiffres glissants sur 24 heures des plateformes. Une plateforme qui ne répond pas est indiquée « pas de données ». Les cours en direct arrivent dans votre navigateur directement depuis les flux publics des plateformes : votre navigateur se connecte donc à ces plateformes tant que la page est ouverte.",
+  "not_advice": "<strong>Ceci n'est pas un conseil financier.</strong> Les prix sont donnés à titre d'information et peuvent avoir quelques secondes de retard sur le marché. Les cryptomonnaies sont volatiles et vous pouvez perdre de l'argent.",
+  "view": "Cours {of} →",
+  "all_prices": "Tous les cours →",
+  "card_avg": "Moyenne des plateformes",
+  "card_24h": "24 h",
+  "card_footer": "Cours en direct sur Binance · Coinbase · Kraken · OKX · Bybit",
+  "card_default": "Cours en direct sur 5 plateformes",
+  "card_hub": "Cours crypto en direct",
+  "post_up": "{name} grimpe de {change} en 24 heures, à {price}.",
+  "post_down": "{name} recule de {change} en 24 heures, à {price}.",
+  "post_tail": "Cours en direct sur 5 plateformes :",
+  "coins": {
+    "BTC": {
+      "name": "Bitcoin",
+      "of": "du Bitcoin",
+      "about": "Le Bitcoin est la première cryptomonnaie. Lancé en 2009 par une personne sous le pseudonyme de Satoshi Nakamoto, il fonctionne sans entreprise ni banque aux commandes : un réseau mondial d'ordinateurs tient le registre commun et les mineurs le sécurisent. Son code plafonne l'offre à 21 millions de bitcoins, d'où son surnom d'or numérique."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "of": "d'Ethereum",
+      "about": "Ethereum est une blockchain qui exécute des programmes appelés contrats intelligents, la base de nombreux stablecoins, plateformes d'échange décentralisées et NFT. Il a été lancé en 2015. Sa crypto, l'ether (ETH), paie les frais du réseau, et depuis 2022 le réseau est sécurisé par le staking plutôt que par le minage."
+    },
+    "SOL": {
+      "name": "Solana",
+      "of": "de Solana",
+      "about": "Solana est une blockchain rapide aux frais bas, lancée en 2020 et prisée des applications de trading, des paiements et des memecoins. Le SOL sert à payer les frais du réseau et est mis en staking pour le sécuriser."
+    },
+    "XRP": {
+      "name": "XRP",
+      "of": "du XRP",
+      "about": "Le XRP est la crypto du XRP Ledger, une blockchain lancée en 2012 pour des paiements rapides et bon marché. L'entreprise Ripple l'utilise pour les transferts internationaux. Le XRP n'est pas miné : tous les jetons ont été créés au lancement."
+    },
+    "BNB": {
+      "name": "BNB",
+      "of": "du BNB",
+      "about": "Le BNB est la crypto de BNB Chain, l'écosystème de blockchains lancé par la plateforme Binance en 2017. Il paie les frais de transaction sur BNB Chain et donne des réductions sur les frais de trading de Binance."
+    },
+    "DOGE": {
+      "name": "Dogecoin",
+      "of": "du Dogecoin",
+      "about": "Le Dogecoin est né en 2013 comme une blague inspirée du mème du chien Shiba Inu « Doge » et il est devenu l'une des cryptos les plus connues. Il est miné comme le Bitcoin, mais son offre n'a pas de plafond : de nouveaux jetons sont créés chaque minute."
+    },
+    "ADA": {
+      "name": "Cardano",
+      "of": "de Cardano",
+      "about": "Cardano est une blockchain à preuve d'enjeu (proof of stake) lancée en 2017 et dirigée par Charles Hoskinson, cofondateur d'Ethereum. Sa crypto ADA, qui doit son nom à la mathématicienne Ada Lovelace, paie les frais et est mise en staking pour sécuriser le réseau."
+    },
+    "LTC": {
+      "name": "Litecoin",
+      "of": "du Litecoin",
+      "about": "Le Litecoin a été créé en 2011 par Charlie Lee comme une version plus légère du Bitcoin. Il produit un bloc toutes les 2,5 minutes au lieu de 10 et plafonne l'offre à 84 millions de jetons. On l'utilise souvent pour des paiements rapides et bon marché."
+    }
+  },
+  "filter_placeholder": "Filtrer : nom ou ticker",
+  "filter_empty": "Aucune crypto ne correspond.",
+  "strip_label": "Cours",
+  "p_24h": "24 h",
+  "p_7d": "7 j",
+  "p_30d": "30 j",
+  "p_90d": "90 j",
+  "p_1y": "1 an",
+  "p_all": "Tout",
+  "per_24h": "24 heures",
+  "per_7d": "7 jours",
+  "per_30d": "30 jours",
+  "per_90d": "90 jours",
+  "per_1y": "1 an",
+  "per_all": "Tout l'historique",
+  "period_label": "Période",
+  "sum_tpl": "{period} : {change} ({abs})",
+  "min_label": "Bas",
+  "max_label": "Haut",
+  "loading": "Chargement…",
+  "load_error": "Impossible de charger les données. Réessayez.",
+  "h2_compare": "Comparer le cours {of} entre deux dates",
+  "compare_lead": "Choisissez deux jours pour voir comment le prix a évolué entre eux ; le graphique ci-dessus passe sur cette période. Les prix sont des clôtures quotidiennes en UTC ; l'historique commence le {first}.",
+  "compare_title": "Évolution du prix",
+  "from_label": "Du",
+  "to_label": "Au",
+  "compare_btn": "Comparer",
+  "day_title": "Cours {of} un jour donné",
+  "day_label": "Date",
+  "day_btn": "Voir le prix",
+  "out_change": "Variation",
+  "out_open": "Ouverture",
+  "out_close": "Clôture",
+  "out_high": "Plus haut",
+  "out_low": "Plus bas",
+  "out_note": "Le graphique ci-dessus affiche maintenant cette période.",
+  "out_today": "aujourd'hui, en direct",
+  "bad_dates": "Choisissez des dates entre le {first} et aujourd'hui."
+}

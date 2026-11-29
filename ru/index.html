@@ -11,7 +11,7 @@
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
   <link rel="preload" href="/assets/fonts/source-serif-4-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.d7a61a8be7.css">
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -173,19 +173,36 @@
       <nav class="nav" aria-label="Primary">
         <a href="/ru/#articles">Статьи</a>
         <a href="/ru/#guides">Руководства</a>
+        <a href="/ru/prices/">Курсы</a>
         <a href="/ru/about">О сайте</a>
         <a href="/ru/disclosure">Раскрытие информации</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Поиск" title="Поиск (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="Язык"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">Русский</span><span class="lang-code" aria-hidden="true">RU</span></summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/" lang="ru" hreflang="ru" aria-current="true">Русский</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="Переключить светлую и тёмную тему" title="Переключить светлую и тёмную тему" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="Поиск" data-index="/search-index/ru.json" data-empty="Ничего не найдено. Попробуйте тикер, например BTC, или слово, например ETF." data-coins="Монеты" data-articles="Статьи">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Поиск монет и статей: BTC, ETH, ETF…" aria-label="Поиск" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Закрыть поиск">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Поиск"></div>
+    </dialog>
   </header>
 
   <main id="main">
+    <section class="price-strip" data-prices aria-label="Курсы криптовалют онлайн на 5 биржах">
+      <div class="wrap price-strip-inner">
+        <a class="price-strip-label" href="/ru/prices/"><span class="live-dot" aria-hidden="true"></span>Курсы</a>
+        <ul class="price-strip-list"><li><a href="/ru/prices/bitcoin" title="Курс биткоина (BTC) сегодня"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">BTC</span><span class="ps-price" data-p="BTC.price">—</span><span class="ps-chg" data-p="BTC.change">—</span></a></li><li><a href="/ru/prices/ethereum" title="Курс эфириума (ETH) сегодня"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">ETH</span><span class="ps-price" data-p="ETH.price">—</span><span class="ps-chg" data-p="ETH.change">—</span></a></li><li><a href="/ru/prices/solana" title="Курс Solana (SOL) сегодня"><img class="coin-logo" src="/assets/img/coins/sol.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">SOL</span><span class="ps-price" data-p="SOL.price">—</span><span class="ps-chg" data-p="SOL.change">—</span></a></li><li><a href="/ru/prices/xrp" title="Курс XRP (XRP) сегодня"><img class="coin-logo" src="/assets/img/coins/xrp.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">XRP</span><span class="ps-price" data-p="XRP.price">—</span><span class="ps-chg" data-p="XRP.change">—</span></a></li><li><a href="/ru/prices/bnb" title="Курс BNB (BNB) сегодня"><img class="coin-logo" src="/assets/img/coins/bnb.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">BNB</span><span class="ps-price" data-p="BNB.price">—</span><span class="ps-chg" data-p="BNB.change">—</span></a></li><li><a href="/ru/prices/dogecoin" title="Курс догикоина (DOGE) сегодня"><img class="coin-logo" src="/assets/img/coins/doge.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">DOGE</span><span class="ps-price" data-p="DOGE.price">—</span><span class="ps-chg" data-p="DOGE.change">—</span></a></li><li><a href="/ru/prices/cardano" title="Курс Cardano (ADA) сегодня"><img class="coin-logo" src="/assets/img/coins/ada.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">ADA</span><span class="ps-price" data-p="ADA.price">—</span><span class="ps-chg" data-p="ADA.change">—</span></a></li><li><a href="/ru/prices/litecoin" title="Курс лайткоина (LTC) сегодня"><img class="coin-logo" src="/assets/img/coins/ltc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="ps-sym">LTC</span><span class="ps-price" data-p="LTC.price">—</span><span class="ps-chg" data-p="LTC.change">—</span></a></li></ul>
+        <a class="price-strip-all" href="/ru/prices/">Все курсы →</a>
+      </div>
+    </section>
     <div class="ticker" role="region" aria-label="Свежее">
       <span class="ticker-label">Свежее</span>
       <div class="ticker-viewport"><ul class="ticker-track"><li><a href="/ru/articles/trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026">В понедельник Trump Media могут предъявить требования на сумму до 883,5 млн долларов: что это значит для её 15 649 биткоинов</a></li><li><a href="/ru/articles/pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026">Pots Money потерял 5,7 млн долларов: привилегированный аккаунт выпустил 1 млрд токенов IBS и опустошил пул</a></li><li><a href="/ru/articles/bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026">Рекордные 11,1 млн биткоинов сейчас в убытке, а BTC держится около $59 000</a></li><li><a href="/ru/articles/telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026">Telegram и приложения, связанные с Binance, предупреждают владельцев iPhone со старой iOS: почему держателям криптовалюты стоит обновиться прямо сейчас</a></li><li><a href="/ru/articles/bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026">Биткоин-ETF потеряли рекордные $5,78 млрд в ноябре, а адреса китов добавили 121 000 BTC</a></li><li><a href="/ru/articles/bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026">BNB Chain планирует пилот платежей в стейблкоинах в Южную Корею вместе с Woori Bank</a></li><li><a href="/ru/articles/binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026">Binance получила предварительное одобрение в Бутане для нового азиатского хаба</a></li><li><a href="/ru/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026">Токен WLFI, связанный с семьёй Трампа, обвалился примерно на 50% до исторического минимума после продажи эфира на $20 млн</a></li></ul></div>
@@ -1645,6 +1662,7 @@
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/ru/">Главная</a>
+        <a href="/ru/prices/">Курсы</a>
         <a href="/ru/about">О сайте</a>
         <a href="/ru/disclosure">Раскрытие информации</a>
         <a href="/ru/feed.xml">RSS</a>
@@ -1658,6 +1676,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">Наверх <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.a911afff6c.js" defer></script>
+  <script src="/assets/site.66e0d36553.js" defer></script>
 </body>
 </html>

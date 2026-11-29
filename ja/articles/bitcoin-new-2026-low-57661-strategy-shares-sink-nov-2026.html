@@ -9,7 +9,7 @@
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
-  <link rel="stylesheet" href="/assets/styles.d7a61a8be7.css">
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
   <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
@@ -138,16 +138,26 @@
       <nav class="nav" aria-label="Primary">
         <a href="/ja/#articles">記事</a>
         <a href="/ja/#guides">ガイド</a>
+        <a href="/ja/prices/">価格</a>
         <a href="/ja/about">PlainBTCについて</a>
         <a href="/ja/disclosure">開示事項</a>
       </nav>
       <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="検索" title="検索 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <!-- i18n:langmenu -->
       <details class="lang-menu"><summary aria-label="言語"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">日本語</span><span class="lang-code" aria-hidden="true">JA</span></summary><ul><li><a href="/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="ja" hreflang="ja" aria-current="true">日本語</a></li><li><a href="/ko/articles/bitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026" lang="ko" hreflang="ko">한국어</a></li></ul></details>
       <!-- /i18n:langmenu -->
         <button class="theme-toggle" type="button" aria-label="ライト／ダークテーマを切り替える" title="ライト／ダークテーマを切り替える" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
       </div>
     </div>
+    <dialog class="search-dialog" aria-label="検索" data-index="/search-index/ja.json" data-empty="見つかりませんでした。BTCなどのティッカーやETFなどの言葉で試してください。" data-coins="銘柄" data-articles="記事">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="銘柄と記事を検索：BTC、ETH、ETF…" aria-label="検索" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="検索を閉じる">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="検索"></div>
+    </dialog>
   </header>
 
   <main class="article-page" id="main" data-toc="このページの内容" data-nl="新着記事をメールで受け取る" data-nl-cta="購読する" data-close="閉じる">
@@ -160,6 +170,7 @@
         <div class="badge">マーケット</div>
         <h1>ビットコイン、一時2026年の最安値を更新 5万7660ドル付近　ストラテジー株は10%近く急落</h1>
         <div class="meta">公開日：<time datetime="2026-11-20">2026年11月20日</time> · PlainBTC · 米国<span class="meta-read"> · 約5分で読めます</span></div>
+        <nav class="coin-chips" aria-label="価格"><a class="coin-chip" href="/ja/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">今日のビットコイン価格</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
         <div class="share" role="group" aria-label="共有">
           <span class="share-label">共有</span>
           <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fja%2Farticles%2Fbitcoin-new-2026-low-57661-strategy-shares-sink-nov-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%80%81%E4%B8%80%E6%99%822026%E5%B9%B4%E3%81%AE%E6%9C%80%E5%AE%89%E5%80%A4%E3%82%92%E6%9B%B4%E6%96%B0%205%E4%B8%877660%E3%83%89%E3%83%AB%E4%BB%98%E8%BF%91%20%E3%82%B9%E3%83%88%E3%83%A9%E3%83%86%E3%82%B8%E3%83%BC%E6%A0%AA%E3%81%AF10%25%E8%BF%91%E3%81%8F%E6%80%A5%E8%90%BD" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -305,6 +316,7 @@
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/ja/">ホーム</a>
+        <a href="/ja/prices/">価格</a>
         <a href="/ja/about">PlainBTCについて</a>
         <a href="/ja/disclosure">開示事項</a>
         <a href="/ja/feed.xml">RSS</a>
@@ -318,6 +330,6 @@
   <!-- /i18n:footerlangs -->
     <div class="wrap footer-base"><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div>
   </footer>
-  <script src="/assets/site.a911afff6c.js" defer></script>
+  <script src="/assets/site.66e0d36553.js" defer></script>
 </body>
 </html>
