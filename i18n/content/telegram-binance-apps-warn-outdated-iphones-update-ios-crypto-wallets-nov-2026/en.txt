@@ -1,0 +1,67 @@
+title: Telegram and Binance-linked apps warn iPhone users on old iOS: why crypto holders should update now
+page_title: Telegram and CZ warn outdated iPhones: update iOS to protect crypto
+description: Telegram now warns iPhone users on older iOS versions, and Binance-linked apps such as Trust Wallet will warn users on iOS 18.4 to 18.7. Here is what is known, what is not, and how to check your phone.
+og_description: Pavel Durov says iPhones on outdated iOS are being hacked at scale; CZ says Binance-linked apps will warn users on iOS 18.4 to 18.7. Known exploit kits target old iOS. Here is how to check and update.
+label: Security
+summary: Telegram founder Pavel Durov said on Nov. 27 that iPhones on outdated iOS are "being hacked on a massive scale," and CZ said on Nov. 28 that Trust Wallet and other Binance-linked apps will warn users on iOS 18.4 to 18.7. Neither named a new flaw. Known exploit kits that can reach wallet data only work on old iOS, so updating is the fix.
+===
+
+Two of the best-known names in crypto are telling iPhone owners the same thing this weekend: update your phone. Telegram founder Pavel Durov [wrote on X](L1) late on Nov. 27 that "iPhone users are being hacked on a massive scale" and that "just opening a website can be enough to get you hacked." Telegram is now showing a warning to its users on older iOS versions.
+
+Hours later, on Nov. 28, Binance founder Changpeng Zhao (CZ) [said](L2) that users on iOS 18.4 to 18.7 "will see this warning pop up across most of our ecosystem apps and websites where OS detection is possible," naming Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain and Binance Wallet. "I encourage all other crypto apps to do the same," he added.
+
+!takeaways
+- Telegram now warns iPhone users on older iOS versions; Durov says outdated iPhones are being hacked at scale.
+- CZ says Trust Wallet and other Binance-linked apps will warn users on iOS 18.4 to 18.7.
+- Neither named a new flaw or any victims. Apple has not published a new advisory since its Nov. 9 updates.
+- Two known exploit kits, Coruna and DarkSword, can reach wallet data on old iOS. Current iOS versions block them.
+
+!figure:fact
+
+## What exactly was said
+
+Durov did not name a vulnerability, a number of victims or the iOS version below which Telegram's alert appears, [9to5Mac](L7) noted. CZ gave a version range but did not say what those versions are exposed to.
+
+CZ's post quoted an earlier [Trust Wallet message](L3) from Nov. 6. It said security researchers had identified two exploit kits, Coruna and DarkSword, that "target devices on older iOS versions." The kits exploit flaws in iOS itself, not in any wallet app, "but once a device is compromised they can access wallet data stored on it," Trust Wallet wrote.
+
+## The two exploit kits behind the warnings
+
+An exploit kit is a ready-made set of attacks that criminals or spies can reuse. Both of these were documented by Google's Threat Intelligence Group (GTIG) earlier this year.
+
+<strong>Coruna</strong> targets iPhones running iOS 13.0 up to iOS 17.2.1, according to [Google's report](L5) from March 3. It contains five full exploit chains and 23 exploits. Google said it was later used in broad campaigns on fake finance and crypto websites, and that its payload can steal crypto wallet and financial data. Google said Coruna "is not effective against the latest version of iOS."
+
+<strong>DarkSword</strong> supports iOS 18.4 through 18.7 and uses six vulnerabilities, Google said in a [second report](L4) on March 18. That is exactly the range CZ named. All of its flaws were patched by iOS 26.3, according to Google.
+
+In both cases, the attack can start with simply visiting a booby-trapped web page. That matches Durov's warning. It is also why ordinary, legitimate sites can become a risk when hackers slip code into them, as happened in the [Optimizely script hijack](/articles/optimizely-hack-crypto-address-swap-178-sites-nov-2026) earlier this month.
+
+!figure:versions
+
+!mid_cta
+
+## What is not known
+
+No company has published a count of hacked iPhones linked to these warnings. Apple's [security releases page](L6) shows its latest iPhone updates, iOS 27.2.1, iOS 26.7.3 and iOS 18.7.12, all dated Nov. 9. Apple has not commented on the two warnings. The most likely reading is that Telegram and the Binance-linked apps are using in-app alerts to push people off versions that public exploit kits can still break. That is an inference, not something either company has confirmed.
+
+## What to do now
+
+The fix is the same no matter which warning you saw. Updating a wallet app does not patch the phone's operating system underneath it; only an iOS update does.
+
+- Open Settings, then General, then Software Update, and install what is offered. You can see your current version under Settings, General, About.
+- iPhone 11 and later can run iOS 26.7.3 or iOS 27.2.1. iPhone XS, XS Max and XR can run iOS 18.7.12, Apple's page shows.
+- If your phone cannot update, Google recommends turning on Lockdown Mode (Settings, Privacy and Security). Consider not using that phone for a crypto wallet at all.
+- Never keep a seed phrase (recovery phrase) in a notes app, a photo or a screenshot. Trust Wallet's advice says the same. Paper or metal, stored offline, is safer.
+- Be careful with links. Open crypto sites from bookmarks or addresses you type yourself.
+
+The same logic applies to exchange apps. Whether you hold coins in a self-custody wallet or in an exchange account such as [Coinbase](REF), the app is only as safe as the phone it runs on. Turning on app-based two-factor authentication helps too. Crypto carries risk, and this is not financial advice.
+
+## What to watch next
+
+- Whether Apple publishes a new security update or comments on the warnings.
+- Whether other wallet makers add similar in-app alerts, as CZ asked.
+- Any report from security firms that ties real losses to these kits this month.
+
+!soft: Learn the basics: [What is a crypto wallet? Custodial vs. self-custody](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

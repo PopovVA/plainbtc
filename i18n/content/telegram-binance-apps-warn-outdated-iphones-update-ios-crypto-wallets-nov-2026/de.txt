@@ -1,0 +1,67 @@
+title: Telegram und Binance-nahe Apps warnen iPhones mit altem iOS: Warum Krypto-Besitzer jetzt updaten sollten
+page_title: Telegram und CZ warnen veraltete iPhones: iOS updaten, um Krypto zu schützen
+description: Telegram warnt jetzt iPhone-Nutzer mit älteren iOS-Versionen, und Binance-nahe Apps wie Trust Wallet warnen Nutzer mit iOS 18.4 bis 18.7. Was bekannt ist, was nicht, und wie Sie Ihr Telefon prüfen.
+og_description: Pavel Durov sagt, iPhones mit veraltetem iOS würden massenhaft gehackt; CZ sagt, Binance-nahe Apps warnen Nutzer mit iOS 18.4 bis 18.7. Bekannte Exploit-Kits zielen auf altes iOS. So prüfen und aktualisieren Sie.
+label: Sicherheit
+summary: Telegram-Gründer Pavel Durov sagte am 27. November, iPhones mit veraltetem iOS würden „massenhaft gehackt“, und CZ sagte am 28. November, dass Trust Wallet und andere Binance-nahe Apps Nutzer mit iOS 18.4 bis 18.7 warnen. Keiner nannte eine neue Lücke. Bekannte Exploit-Kits, die an Wallet-Daten kommen, funktionieren nur auf altem iOS, ein Update ist also die Lösung.
+===
+
+Zwei der bekanntesten Namen der Kryptobranche sagen iPhone-Besitzern an diesem Wochenende dasselbe: Aktualisieren Sie Ihr Telefon. Telegram-Gründer Pavel Durov [schrieb auf X](L1) spät am 27. November, „iPhone-Nutzer werden massenhaft gehackt“ und „schon das Öffnen einer Website kann reichen, um gehackt zu werden“. Telegram zeigt Nutzern mit älteren iOS-Versionen jetzt eine Warnung.
+
+Stunden später, am 28. November, [sagte](L2) Binance-Gründer Changpeng Zhao (CZ), Nutzer mit iOS 18.4 bis 18.7 „werden diese Warnung in den meisten Apps und Websites unseres Ökosystems sehen, wo sich das Betriebssystem erkennen lässt“. Er nannte Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain und Binance Wallet. „Ich ermutige alle anderen Krypto-Apps, dasselbe zu tun“, fügte er hinzu.
+
+!takeaways
+- Telegram warnt jetzt iPhone-Nutzer mit älteren iOS-Versionen; Durov sagt, veraltete iPhones würden massenhaft gehackt.
+- CZ sagt, Trust Wallet und andere Binance-nahe Apps warnen Nutzer mit iOS 18.4 bis 18.7.
+- Keiner der beiden nannte eine neue Lücke oder Opfer. Apple hat seit seinen Updates vom 9. November keinen neuen Sicherheitshinweis veröffentlicht.
+- Zwei bekannte Exploit-Kits, Coruna und DarkSword, können auf altem iOS an Wallet-Daten gelangen. Aktuelle iOS-Versionen blockieren sie.
+
+!figure:fact
+
+## Was genau gesagt wurde
+
+Durov nannte weder eine Schwachstelle noch eine Opferzahl noch die iOS-Version, unterhalb derer die Telegram-Warnung erscheint, wie [9to5Mac](L7) anmerkte. CZ nannte einen Versionsbereich, sagte aber nicht, wofür diese Versionen anfällig sind.
+
+CZs Beitrag zitierte eine frühere [Nachricht von Trust Wallet](L3) vom 6. November. Darin hieß es, Sicherheitsforscher hätten zwei Exploit-Kits entdeckt, Coruna und DarkSword, die „Geräte mit älteren iOS-Versionen angreifen“. Die Kits nutzen Lücken in iOS selbst, nicht in einer Wallet-App, „aber sobald ein Gerät kompromittiert ist, können sie auf die dort gespeicherten Wallet-Daten zugreifen“, schrieb Trust Wallet.
+
+## Die zwei Exploit-Kits hinter den Warnungen
+
+Ein Exploit-Kit ist ein fertiges Paket von Angriffen, das Kriminelle oder Spione wiederverwenden können. Beide wurden Anfang des Jahres von Googles Threat Intelligence Group (GTIG) dokumentiert.
+
+<strong>Coruna</strong> zielt laut [Googles Bericht](L5) vom 3. März auf iPhones mit iOS 13.0 bis iOS 17.2.1. Es enthält fünf vollständige Exploit-Ketten und 23 Exploits. Google zufolge wurde es später in breiten Kampagnen auf gefälschten Finanz- und Krypto-Websites eingesetzt, und seine Schadsoftware kann Daten von Krypto-Wallets und Finanzdaten stehlen. Coruna sei „gegen die neueste iOS-Version nicht wirksam“, so Google.
+
+<strong>DarkSword</strong> funktioniert unter iOS 18.4 bis 18.7 und nutzt sechs Schwachstellen, schrieb Google in einem [zweiten Bericht](L4) am 18. März. Das ist genau der Bereich, den CZ nannte. Alle Lücken waren laut Google spätestens mit iOS 26.3 geschlossen.
+
+In beiden Fällen kann der Angriff schon mit dem Besuch einer präparierten Webseite beginnen. Das passt zu Durovs Warnung. Es erklärt auch, warum gewöhnliche, seriöse Websites zum Risiko werden können, wenn Hacker ihnen Code unterschieben, wie diesen Monat beim [Missbrauch von Optimizely-Skripten](/articles/optimizely-hack-crypto-address-swap-178-sites-nov-2026).
+
+!figure:versions
+
+!mid_cta
+
+## Was nicht bekannt ist
+
+Kein Unternehmen hat eine Zahl gehackter iPhones im Zusammenhang mit diesen Warnungen veröffentlicht. Apples [Seite mit Sicherheitsupdates](L6) zeigt die neuesten iPhone-Updates, iOS 27.2.1, iOS 26.7.3 und iOS 18.7.12, alle vom 9. November. Apple hat die beiden Warnungen nicht kommentiert. Am wahrscheinlichsten ist, dass Telegram und die Binance-nahen Apps In-App-Hinweise nutzen, um Nutzer von Versionen wegzubringen, die öffentliche Exploit-Kits noch knacken können. Das ist eine Schlussfolgerung, keine Bestätigung eines der Unternehmen.
+
+## Was Sie jetzt tun sollten
+
+Die Lösung ist dieselbe, egal welche Warnung Sie gesehen haben. Ein Update der Wallet-App behebt nicht das Betriebssystem darunter; das schafft nur ein iOS-Update.
+
+- Öffnen Sie Einstellungen, dann Allgemein, dann Softwareupdate, und installieren Sie, was angeboten wird. Ihre aktuelle Version sehen Sie unter Einstellungen, Allgemein, Info.
+- iPhone 11 und neuer können iOS 26.7.3 oder iOS 27.2.1 nutzen. iPhone XS, XS Max und XR können iOS 18.7.12 nutzen, wie Apples Seite zeigt.
+- Lässt sich Ihr Telefon nicht aktualisieren, empfiehlt Google den Blockierungsmodus (Einstellungen, Datenschutz & Sicherheit). Überlegen Sie, dieses Telefon gar nicht mehr für eine Krypto-Wallet zu verwenden.
+- Bewahren Sie eine Seed-Phrase (Wiederherstellungsphrase) nie in einer Notiz-App, einem Foto oder einem Screenshot auf. Trust Wallet rät dasselbe. Papier oder Metall, offline aufbewahrt, ist sicherer.
+- Seien Sie vorsichtig mit Links. Öffnen Sie Krypto-Seiten über Lesezeichen oder tippen Sie die Adresse selbst ein.
+
+Dieselbe Logik gilt für Börsen-Apps. Ob Sie Coins in einer eigenen Wallet oder in einem Börsenkonto wie [Coinbase](REF) halten: Die App ist nur so sicher wie das Telefon, auf dem sie läuft. Eine Zwei-Faktor-Authentifizierung per App hilft zusätzlich. Krypto ist riskant, und dies ist keine Finanzberatung.
+
+## Worauf man achten sollte
+
+- Ob Apple ein neues Sicherheitsupdate veröffentlicht oder die Warnungen kommentiert.
+- Ob andere Wallet-Anbieter ähnliche In-App-Warnungen einbauen, wie CZ es forderte.
+- Berichte von Sicherheitsfirmen, die in diesem Monat echte Verluste mit diesen Kits in Verbindung bringen.
+
+!soft: Die Grundlagen: [Was ist eine Krypto-Wallet? Verwahrt oder selbst verwahrt](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

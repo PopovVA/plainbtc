@@ -1,0 +1,67 @@
+title: Telegram e apps ligados à Binance alertam iPhones com iOS antigo: por que quem tem cripto deve atualizar agora
+page_title: Telegram e CZ alertam iPhones desatualizados: atualize o iOS para proteger suas cripto
+description: O Telegram agora alerta usuários de iPhone com versões antigas do iOS, e apps ligados à Binance, como a Trust Wallet, vão alertar quem usa iOS 18.4 a 18.7. O que se sabe, o que não se sabe e como verificar seu celular.
+og_description: Pavel Durov diz que iPhones com iOS desatualizado estão sendo hackeados em massa; CZ diz que apps ligados à Binance vão alertar quem usa iOS 18.4 a 18.7. Kits de exploits conhecidos miram iOS antigos. Veja como verificar e atualizar.
+label: Segurança
+summary: O fundador do Telegram, Pavel Durov, disse em 27 de novembro que iPhones com iOS desatualizado estão "sendo hackeados em massa", e CZ disse em 28 de novembro que a Trust Wallet e outros apps ligados à Binance vão alertar quem usa iOS 18.4 a 18.7. Nenhum dos dois apontou uma falha nova. Os kits de exploits conhecidos que chegam aos dados de carteiras só funcionam em iOS antigos, então atualizar resolve.
+===
+
+Dois dos nomes mais conhecidos do mundo cripto estão dizendo a mesma coisa aos donos de iPhone neste fim de semana: atualizem o celular. O fundador do Telegram, Pavel Durov, [escreveu no X](L1) no fim do dia 27 de novembro que "usuários de iPhone estão sendo hackeados em massa" e que "basta abrir um site para ser hackeado". O Telegram já mostra um alerta aos usuários com versões antigas do iOS.
+
+Horas depois, em 28 de novembro, o fundador da Binance, Changpeng Zhao (CZ), [disse](L2) que usuários com iOS 18.4 a 18.7 "verão este alerta na maioria dos apps e sites do nosso ecossistema onde é possível detectar o sistema", citando Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain e Binance Wallet. "Incentivo todos os outros apps de cripto a fazer o mesmo", acrescentou.
+
+!takeaways
+- O Telegram agora alerta usuários de iPhone com versões antigas do iOS; Durov diz que iPhones desatualizados estão sendo hackeados em massa.
+- CZ diz que a Trust Wallet e outros apps ligados à Binance vão alertar quem usa iOS 18.4 a 18.7.
+- Nenhum dos dois apontou uma falha nova ou vítimas. A Apple não publicou nenhum alerta novo desde as atualizações de 9 de novembro.
+- Dois kits de exploits conhecidos, Coruna e DarkSword, podem chegar aos dados de carteiras em iOS antigos. As versões atuais do iOS os bloqueiam.
+
+!figure:fact
+
+## O que foi dito exatamente
+
+Durov não citou nenhuma vulnerabilidade, número de vítimas nem a versão do iOS abaixo da qual o alerta do Telegram aparece, observou o [9to5Mac](L7). CZ deu uma faixa de versões, mas não disse a que elas estão expostas.
+
+O post de CZ citava uma [mensagem anterior da Trust Wallet](L3), de 6 de novembro. Ela dizia que pesquisadores de segurança tinham identificado dois kits de exploits, Coruna e DarkSword, que "miram aparelhos com versões antigas do iOS". Os kits exploram falhas do próprio iOS, não de um app de carteira, "mas, uma vez que o aparelho é comprometido, eles podem acessar os dados da carteira guardados nele", escreveu a Trust Wallet.
+
+## Os dois kits de exploits por trás dos alertas
+
+Um kit de exploits é um conjunto pronto de ataques que criminosos ou espiões podem reutilizar. Os dois foram documentados no início deste ano pelo Grupo de Inteligência de Ameaças do Google (GTIG).
+
+O <strong>Coruna</strong> mira iPhones com iOS 13.0 até o iOS 17.2.1, segundo o [relatório do Google](L5) de 3 de março. Ele reúne cinco cadeias completas de exploits e 23 exploits. O Google disse que depois ele foi usado em campanhas amplas em sites falsos de finanças e cripto, e que sua carga pode roubar dados de carteiras cripto e dados financeiros. Segundo o Google, o Coruna "não é eficaz contra a versão mais recente do iOS".
+
+O <strong>DarkSword</strong> funciona do iOS 18.4 ao 18.7 e usa seis vulnerabilidades, disse o Google em um [segundo relatório](L4), de 18 de março. É exatamente a faixa citada por CZ. Todas as suas falhas foram corrigidas até o iOS 26.3, segundo o Google.
+
+Nos dois casos, o ataque pode começar só com a visita a uma página armadilha. Isso bate com o alerta de Durov. Também explica por que sites comuns e legítimos podem virar um risco quando hackers inserem código neles, como aconteceu neste mês no [sequestro de scripts da Optimizely](/articles/optimizely-hack-crypto-address-swap-178-sites-nov-2026).
+
+!figure:versions
+
+!mid_cta
+
+## O que não se sabe
+
+Nenhuma empresa divulgou um número de iPhones hackeados ligado a esses alertas. A [página de atualizações de segurança](L6) da Apple mostra as atualizações mais recentes para iPhone, iOS 27.2.1, iOS 26.7.3 e iOS 18.7.12, todas de 9 de novembro. A Apple não comentou os dois alertas. A leitura mais provável é que o Telegram e os apps ligados à Binance estão usando alertas no app para tirar as pessoas de versões que kits de exploits públicos ainda conseguem quebrar. É uma dedução, não algo que alguma das empresas tenha confirmado.
+
+## O que fazer agora
+
+A solução é a mesma, seja qual for o alerta que você viu. Atualizar um app de carteira não corrige o sistema operacional por baixo dele; só uma atualização do iOS faz isso.
+
+- Abra Ajustes, depois Geral, depois Atualização de Software, e instale o que aparecer. Você vê a versão atual em Ajustes, Geral, Sobre.
+- iPhone 11 e posteriores podem rodar o iOS 26.7.3 ou o iOS 27.2.1. iPhone XS, XS Max e XR podem rodar o iOS 18.7.12, mostra a página da Apple.
+- Se o seu celular não puder ser atualizado, o Google recomenda ativar o Modo de Isolamento (Ajustes, Privacidade e Segurança). Considere não usar esse aparelho para uma carteira cripto.
+- Nunca guarde a frase semente (frase de recuperação) em um app de notas, em uma foto ou em uma captura de tela. A Trust Wallet recomenda o mesmo. Papel ou metal, guardados offline, é mais seguro.
+- Cuidado com links. Abra sites de cripto pelos favoritos ou digitando o endereço você mesmo.
+
+A mesma lógica vale para apps de corretoras. Seja em uma carteira própria ou em uma conta de corretora como a [Coinbase](REF), o app só é tão seguro quanto o celular em que roda. Ativar a verificação em duas etapas por app também ajuda. Cripto envolve risco, e isto não é aconselhamento financeiro.
+
+## O que acompanhar
+
+- Se a Apple publica uma nova atualização de segurança ou comenta os alertas.
+- Se outros fabricantes de carteiras adicionam alertas parecidos nos apps, como pediu CZ.
+- Qualquer relatório de empresas de segurança que ligue perdas reais a esses kits neste mês.
+
+!soft: Aprenda o básico: [O que é uma carteira cripto? Custodial ou autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

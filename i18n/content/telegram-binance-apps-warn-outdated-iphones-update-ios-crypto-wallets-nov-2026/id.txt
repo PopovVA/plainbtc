@@ -1,0 +1,67 @@
+title: Telegram dan aplikasi terkait Binance memperingatkan pengguna iPhone dengan iOS lama: mengapa pemilik kripto harus segera memperbarui
+page_title: Telegram dan CZ peringatkan iPhone usang: perbarui iOS untuk melindungi kripto Anda
+description: Telegram kini memperingatkan pengguna iPhone dengan versi iOS lama, dan aplikasi terkait Binance seperti Trust Wallet akan memperingatkan pengguna iOS 18.4 hingga 18.7. Apa yang diketahui, apa yang belum, dan cara memeriksa ponsel Anda.
+og_description: Pavel Durov mengatakan iPhone dengan iOS usang diretas secara massal; CZ mengatakan aplikasi terkait Binance akan memperingatkan pengguna iOS 18.4 hingga 18.7. Kit eksploit yang dikenal menyasar iOS lama. Cara memeriksa dan memperbarui.
+label: Keamanan
+summary: Pendiri Telegram Pavel Durov mengatakan pada 27 November bahwa iPhone dengan iOS usang "diretas secara massal", dan CZ mengatakan pada 28 November bahwa Trust Wallet dan aplikasi terkait Binance lainnya akan memperingatkan pengguna iOS 18.4 hingga 18.7. Keduanya tidak menyebut celah baru. Kit eksploit yang dikenal dan bisa menjangkau data dompet hanya bekerja di iOS lama, jadi memperbarui adalah solusinya.
+===
+
+Dua nama paling terkenal di dunia kripto menyampaikan hal yang sama kepada pemilik iPhone akhir pekan ini: perbarui ponsel Anda. Pendiri Telegram Pavel Durov [menulis di X](L1) pada larut malam 27 November bahwa "pengguna iPhone sedang diretas secara massal" dan bahwa "hanya membuka sebuah situs web bisa cukup untuk membuat Anda diretas". Telegram kini menampilkan peringatan kepada penggunanya yang memakai versi iOS lama.
+
+Beberapa jam kemudian, pada 28 November, pendiri Binance Changpeng Zhao (CZ) [mengatakan](L2) bahwa pengguna iOS 18.4 hingga 18.7 "akan melihat peringatan ini di sebagian besar aplikasi dan situs web ekosistem kami yang bisa mendeteksi sistem operasi", seraya menyebut Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain, dan Binance Wallet. "Saya mendorong semua aplikasi kripto lain untuk melakukan hal yang sama," tambahnya.
+
+!takeaways
+- Telegram kini memperingatkan pengguna iPhone dengan versi iOS lama; Durov mengatakan iPhone usang diretas secara massal.
+- CZ mengatakan Trust Wallet dan aplikasi terkait Binance lainnya akan memperingatkan pengguna iOS 18.4 hingga 18.7.
+- Keduanya tidak menyebut celah baru atau korban. Apple belum menerbitkan pemberitahuan baru sejak pembaruan 9 November.
+- Dua kit eksploit yang dikenal, Coruna dan DarkSword, bisa menjangkau data dompet di iOS lama. Versi iOS terbaru memblokirnya.
+
+!figure:fact
+
+## Apa persisnya yang dikatakan
+
+Durov tidak menyebut celah keamanan, jumlah korban, maupun versi iOS di bawah mana peringatan Telegram muncul, catat [9to5Mac](L7). CZ memberikan rentang versi, tetapi tidak mengatakan ancaman apa yang dihadapi versi tersebut.
+
+Unggahan CZ mengutip [pesan Trust Wallet](L3) sebelumnya tertanggal 6 November. Pesan itu menyebut peneliti keamanan telah mengidentifikasi dua kit eksploit, Coruna dan DarkSword, yang "menyasar perangkat dengan versi iOS lama". Kit ini memanfaatkan celah di iOS itu sendiri, bukan di aplikasi dompet, "tetapi begitu perangkat disusupi, kit ini bisa mengakses data dompet yang tersimpan di dalamnya," tulis Trust Wallet.
+
+## Dua kit eksploit di balik peringatan
+
+Kit eksploit adalah paket serangan siap pakai yang bisa digunakan ulang oleh penjahat atau mata-mata. Keduanya didokumentasikan awal tahun ini oleh Google Threat Intelligence Group (GTIG).
+
+<strong>Coruna</strong> menyasar iPhone dengan iOS 13.0 hingga iOS 17.2.1, menurut [laporan Google](L5) tanggal 3 Maret. Kit ini berisi lima rantai eksploit lengkap dan 23 eksploit. Google mengatakan kit ini kemudian dipakai dalam kampanye luas di situs keuangan dan kripto palsu, dan muatannya bisa mencuri data dompet kripto serta data keuangan. Menurut Google, Coruna "tidak efektif terhadap versi iOS terbaru".
+
+<strong>DarkSword</strong> bekerja di iOS 18.4 hingga 18.7 dan menggunakan enam celah, kata Google dalam [laporan kedua](L4) pada 18 Maret. Itu persis rentang yang disebut CZ. Semua celahnya sudah ditambal paling lambat di iOS 26.3, menurut Google.
+
+Dalam kedua kasus, serangan bisa dimulai hanya dengan mengunjungi halaman web jebakan. Itu sejalan dengan peringatan Durov. Ini juga menjelaskan mengapa situs biasa yang sah bisa menjadi berisiko saat peretas menyisipkan kode ke dalamnya, seperti yang terjadi bulan ini dalam [pembajakan skrip Optimizely](/articles/optimizely-hack-crypto-address-swap-178-sites-nov-2026).
+
+!figure:versions
+
+!mid_cta
+
+## Yang belum diketahui
+
+Belum ada perusahaan yang merilis jumlah iPhone yang diretas terkait peringatan ini. [Halaman pembaruan keamanan](L6) Apple menunjukkan pembaruan iPhone terbarunya, iOS 27.2.1, iOS 26.7.3, dan iOS 18.7.12, semuanya tertanggal 9 November. Apple belum mengomentari kedua peringatan itu. Kemungkinan besar, Telegram dan aplikasi terkait Binance memakai peringatan di dalam aplikasi untuk mendorong orang meninggalkan versi yang masih bisa dibobol kit eksploit publik. Itu kesimpulan, bukan sesuatu yang telah dikonfirmasi perusahaan mana pun.
+
+## Yang perlu dilakukan sekarang
+
+Solusinya sama, peringatan mana pun yang Anda lihat. Memperbarui aplikasi dompet tidak memperbaiki sistem operasi di bawahnya; hanya pembaruan iOS yang bisa.
+
+- Buka Pengaturan, lalu Umum, lalu Pembaruan Perangkat Lunak, dan instal yang tersedia. Versi Anda saat ini ada di Pengaturan, Umum, Mengenai.
+- iPhone 11 dan yang lebih baru bisa menjalankan iOS 26.7.3 atau iOS 27.2.1. iPhone XS, XS Max, dan XR bisa menjalankan iOS 18.7.12, menurut halaman Apple.
+- Jika ponsel Anda tidak bisa diperbarui, Google menyarankan menyalakan Mode Penguncian (Pengaturan, Privasi & Keamanan). Pertimbangkan untuk tidak memakai ponsel itu untuk dompet kripto sama sekali.
+- Jangan pernah menyimpan frasa pemulihan (seed phrase) di aplikasi catatan, foto, atau tangkapan layar. Trust Wallet memberi saran yang sama. Kertas atau logam yang disimpan secara offline lebih aman.
+- Hati-hati dengan tautan. Buka situs kripto dari bookmark atau dengan mengetik alamatnya sendiri.
+
+Logika yang sama berlaku untuk aplikasi bursa. Baik Anda menyimpan koin di dompet sendiri maupun di akun bursa seperti [Coinbase](REF), aplikasi hanya seaman ponsel tempatnya berjalan. Menyalakan autentikasi dua faktor berbasis aplikasi juga membantu. Kripto mengandung risiko, dan ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah Apple merilis pembaruan keamanan baru atau mengomentari peringatan tersebut.
+- Apakah pembuat dompet lain menambahkan peringatan serupa di aplikasinya, seperti diminta CZ.
+- Laporan dari perusahaan keamanan yang mengaitkan kerugian nyata dengan kit ini bulan ini.
+
+!soft: Pelajari dasarnya: [Apa itu dompet kripto? Kustodian vs. simpan sendiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

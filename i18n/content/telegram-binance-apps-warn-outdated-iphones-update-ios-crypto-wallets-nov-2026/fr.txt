@@ -1,0 +1,67 @@
+title: Telegram et les applis liées à Binance alertent les iPhone sous un vieil iOS : pourquoi les détenteurs de cryptos doivent mettre à jour
+page_title: Telegram et CZ alertent les iPhone pas à jour : mettez iOS à jour pour protéger vos cryptos
+description: Telegram avertit désormais les utilisateurs d'iPhone sous d'anciennes versions d'iOS, et des applis liées à Binance comme Trust Wallet alerteront ceux qui sont sous iOS 18.4 à 18.7. Ce que l'on sait, ce que l'on ignore et comment vérifier votre téléphone.
+og_description: Pavel Durov affirme que les iPhone sous un iOS pas à jour sont piratés à grande échelle ; CZ dit que les applis liées à Binance alerteront les utilisateurs sous iOS 18.4 à 18.7. Des kits d'exploits connus visent les vieux iOS. Comment vérifier et mettre à jour.
+label: Sécurité
+summary: Le fondateur de Telegram, Pavel Durov, a déclaré le 27 novembre que les iPhone sous un iOS pas à jour sont « piratés à grande échelle », et CZ a indiqué le 28 novembre que Trust Wallet et d'autres applis liées à Binance alerteront les utilisateurs sous iOS 18.4 à 18.7. Aucun des deux n'a cité de nouvelle faille. Les kits d'exploits connus capables d'atteindre les données des portefeuilles ne fonctionnent que sur d'anciens iOS : la mise à jour est la parade.
+===
+
+Deux des noms les plus connus de la crypto disent la même chose aux propriétaires d'iPhone ce week-end : mettez votre téléphone à jour. Le fondateur de Telegram, Pavel Durov, a [écrit sur X](L1) tard le 27 novembre que « les utilisateurs d'iPhone sont piratés à grande échelle » et que « il suffit parfois d'ouvrir un site web pour être piraté ». Telegram affiche désormais un avertissement à ses utilisateurs sous d'anciennes versions d'iOS.
+
+Quelques heures plus tard, le 28 novembre, le fondateur de Binance, Changpeng Zhao (CZ), a [indiqué](L2) que les utilisateurs sous iOS 18.4 à 18.7 « verront cet avertissement dans la plupart des applis et sites de notre écosystème où la détection du système est possible », citant Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain et Binance Wallet. « J'encourage toutes les autres applis crypto à faire de même », a-t-il ajouté.
+
+!takeaways
+- Telegram avertit désormais les utilisateurs d'iPhone sous d'anciennes versions d'iOS ; Durov affirme que les iPhone pas à jour sont piratés à grande échelle.
+- CZ dit que Trust Wallet et d'autres applis liées à Binance alerteront les utilisateurs sous iOS 18.4 à 18.7.
+- Aucun des deux n'a cité de nouvelle faille ni de victimes. Apple n'a publié aucun nouveau bulletin depuis ses mises à jour du 9 novembre.
+- Deux kits d'exploits connus, Coruna et DarkSword, peuvent atteindre les données des portefeuilles sur d'anciens iOS. Les versions actuelles d'iOS les bloquent.
+
+!figure:fact
+
+## Ce qui a été dit exactement
+
+Durov n'a cité ni vulnérabilité, ni nombre de victimes, ni la version d'iOS en dessous de laquelle l'alerte de Telegram apparaît, a relevé [9to5Mac](L7). CZ a donné une plage de versions, sans préciser à quoi elles sont exposées.
+
+Le message de CZ reprenait un [message antérieur de Trust Wallet](L3) du 6 novembre. Celui-ci indiquait que des chercheurs en sécurité avaient identifié deux kits d'exploits, Coruna et DarkSword, qui « ciblent les appareils sous d'anciennes versions d'iOS ». Les kits exploitent des failles d'iOS lui-même, pas d'une appli de portefeuille, « mais une fois l'appareil compromis, ils peuvent accéder aux données du portefeuille qui y sont stockées », écrivait Trust Wallet.
+
+## Les deux kits d'exploits derrière les alertes
+
+Un kit d'exploits est un ensemble d'attaques prêt à l'emploi que des criminels ou des espions peuvent réutiliser. Les deux ont été documentés plus tôt cette année par le groupe de renseignement sur les menaces de Google (GTIG).
+
+<strong>Coruna</strong> vise les iPhone sous iOS 13.0 jusqu'à iOS 17.2.1, selon le [rapport de Google](L5) du 3 mars. Il contient cinq chaînes d'exploits complètes et 23 exploits. Google a indiqué qu'il a ensuite servi dans de vastes campagnes sur de faux sites de finance et de crypto, et que sa charge peut voler des données de portefeuilles crypto et des données financières. Selon Google, Coruna « n'est pas efficace contre la dernière version d'iOS ».
+
+<strong>DarkSword</strong> fonctionne sous iOS 18.4 à 18.7 et utilise six vulnérabilités, a précisé Google dans un [second rapport](L4) le 18 mars. C'est exactement la plage citée par CZ. Toutes ses failles ont été corrigées au plus tard avec iOS 26.3, selon Google.
+
+Dans les deux cas, l'attaque peut commencer par la simple visite d'une page piégée. Cela concorde avec l'avertissement de Durov. C'est aussi pourquoi des sites ordinaires et légitimes peuvent devenir un risque quand des pirates y glissent du code, comme lors du [détournement de scripts Optimizely](/articles/optimizely-hack-crypto-address-swap-178-sites-nov-2026) ce mois-ci.
+
+!figure:versions
+
+!mid_cta
+
+## Ce que l'on ignore
+
+Aucune entreprise n'a publié de nombre d'iPhone piratés lié à ces alertes. La [page des mises à jour de sécurité](L6) d'Apple affiche ses dernières mises à jour pour iPhone, iOS 27.2.1, iOS 26.7.3 et iOS 18.7.12, toutes datées du 9 novembre. Apple n'a pas commenté les deux alertes. La lecture la plus probable : Telegram et les applis liées à Binance utilisent des alertes intégrées pour pousser les utilisateurs à quitter des versions que des kits d'exploits publics savent encore percer. C'est une déduction, pas une information confirmée par l'une ou l'autre entreprise.
+
+## Que faire maintenant
+
+La solution est la même, quel que soit l'avertissement que vous avez vu. Mettre à jour une appli de portefeuille ne corrige pas le système d'exploitation en dessous ; seule une mise à jour d'iOS le fait.
+
+- Ouvrez Réglages, puis Général, puis Mise à jour logicielle, et installez ce qui est proposé. Votre version actuelle figure dans Réglages, Général, Informations.
+- Les iPhone 11 et plus récents peuvent passer à iOS 26.7.3 ou iOS 27.2.1. Les iPhone XS, XS Max et XR peuvent passer à iOS 18.7.12, d'après la page d'Apple.
+- Si votre téléphone ne peut pas être mis à jour, Google recommande d'activer le mode Isolement (Réglages, Confidentialité et sécurité). Envisagez de ne plus utiliser ce téléphone pour un portefeuille crypto.
+- Ne gardez jamais une phrase de récupération (seed phrase) dans une appli de notes, une photo ou une capture d'écran. Trust Wallet donne le même conseil. Du papier ou du métal, conservés hors ligne, c'est plus sûr.
+- Méfiez-vous des liens. Ouvrez les sites crypto depuis vos favoris ou en tapant l'adresse vous-même.
+
+La même logique vaut pour les applis de plateformes d'échange. Que vous gardiez vos cryptos dans un portefeuille personnel ou sur un compte de plateforme comme [Coinbase](REF), l'appli n'est pas plus sûre que le téléphone qui la fait tourner. Activer la double authentification par appli aide aussi. Les cryptos comportent des risques, et ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si Apple publie une nouvelle mise à jour de sécurité ou commente les alertes.
+- Si d'autres éditeurs de portefeuilles ajoutent des alertes similaires dans leurs applis, comme l'a demandé CZ.
+- Tout rapport d'une société de sécurité qui relierait de vraies pertes à ces kits ce mois-ci.
+
+!soft: Les bases : [Qu'est-ce qu'un portefeuille crypto ? Dépositaire ou auto-garde](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -6960,7 +6960,116 @@ def build_woori_bnb_pilot():
     ]
 
 
+IOSWARN_SLUG = "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026"
+BTCLOSS_SLUG = "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026"
+
+
+def build_ios_warning():
+    d = OUT / IOSWARN_SLUG
+    fact = make_fact_card(
+        d / "fact-cz-ios-18-4-to-18-7-warning",
+        "CZ on X · Nov. 28, 2026",
+        "iOS 18.4 to 18.7",
+        "iPhones on these versions will see a warning in most Binance ecosystem apps, including Trust Wallet, CoinMarketCap, PancakeSwap and Binance Wallet",
+        footer="Source: Changpeng Zhao (@cz_binance) on X, Nov. 28, 2026",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-ios-exploit-kits-and-fixes",
+        "Old iOS is the target, updates are the fix",
+        "Targets",
+        "Fix",
+        [
+            ("Coruna", "iOS 13.0 to 17.2.1 (23 exploits)", "Not effective on the latest iOS"),
+            ("DarkSword", "iOS 18.4 to 18.7 (6 flaws)", "All six flaws patched by iOS 26.3"),
+            ("Latest", "iPhone XS, XS Max, XR: iOS 18.7.12", "iPhone 11 and later: iOS 26.7.3 or 27.2.1"),
+        ],
+        footer="Sources: Google GTIG (March 2026); Apple (Nov. 9, 2026)",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: CZ said on Nov. 28, 2026 that iPhones on iOS 18.4 to 18.7 will see a warning in most Binance ecosystem apps, including Trust Wallet, CoinMarketCap, PancakeSwap and Binance Wallet", {
+            "es": "Tarjeta: CZ dijo el 28 de noviembre de 2026 que los iPhone con iOS 18.4 a 18.7 verán un aviso en la mayoría de las apps del ecosistema de Binance, como Trust Wallet, CoinMarketCap, PancakeSwap y Binance Wallet",
+            "pt": "Cartão: CZ disse em 28 de novembro de 2026 que iPhones com iOS 18.4 a 18.7 verão um alerta na maioria dos apps do ecossistema da Binance, como Trust Wallet, CoinMarketCap, PancakeSwap e Binance Wallet",
+            "fr": "Fiche : CZ a indiqué le 28 novembre 2026 que les iPhone sous iOS 18.4 à 18.7 verront un avertissement dans la plupart des applications de l'écosystème Binance, dont Trust Wallet, CoinMarketCap, PancakeSwap et Binance Wallet",
+            "de": "Faktenkarte: CZ sagte am 28. November 2026, dass iPhones mit iOS 18.4 bis 18.7 in den meisten Apps des Binance-Ökosystems eine Warnung sehen, darunter Trust Wallet, CoinMarketCap, PancakeSwap und Binance Wallet",
+            "ru": "Карточка: CZ 28 ноября 2026 года сообщил, что владельцы iPhone с iOS от 18.4 до 18.7 увидят предупреждение в большинстве приложений экосистемы Binance, включая Trust Wallet, CoinMarketCap, PancakeSwap и Binance Wallet",
+            "tr": "Bilgi kartı: CZ, 28 Kasım 2026'da iOS 18.4 ile 18.7 arasındaki iPhone'ların Trust Wallet, CoinMarketCap, PancakeSwap ve Binance Wallet dahil Binance ekosistemindeki çoğu uygulamada uyarı göreceğini söyledi",
+            "id": "Kartu fakta: CZ mengatakan pada 28 November 2026 bahwa iPhone dengan iOS 18.4 hingga 18.7 akan melihat peringatan di sebagian besar aplikasi ekosistem Binance, termasuk Trust Wallet, CoinMarketCap, PancakeSwap, dan Binance Wallet",
+            "ja": "ファクトカード：CZは2026年11月28日、iOS 18.4〜18.7のiPhoneには、Trust Wallet、CoinMarketCap、PancakeSwap、Binance WalletなどBinance系の多くのアプリで警告が表示されると述べた",
+            "ko": "팩트 카드: CZ는 2026년 11월 28일 iOS 18.4~18.7 아이폰 사용자에게 트러스트월렛, 코인마켓캡, 팬케이크스왑, 바이낸스 월렛 등 바이낸스 생태계 앱 대부분에서 경고가 표시된다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Changpeng Zhao (@cz_binance) on X, Nov. 28, 2026")},
+        {"id": "versions", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: the Coruna exploit kit targets iOS 13.0 to 17.2.1 and is not effective on the latest iOS; DarkSword targets iOS 18.4 to 18.7 and all six of its flaws were patched by iOS 26.3; the latest updates of Nov. 9, 2026 are iOS 18.7.12 for iPhone XS, XS Max and XR, and iOS 26.7.3 or 27.2.1 for iPhone 11 and later", {
+            "es": "Comparativa: el kit de exploits Coruna ataca iOS 13.0 a 17.2.1 y no funciona en el iOS más reciente; DarkSword ataca iOS 18.4 a 18.7 y sus seis fallos quedaron corregidos en iOS 26.3; las últimas actualizaciones, del 9 de noviembre de 2026, son iOS 18.7.12 para iPhone XS, XS Max y XR, e iOS 26.7.3 o 27.2.1 para iPhone 11 y posteriores",
+            "pt": "Comparativo: o kit de exploits Coruna ataca o iOS 13.0 a 17.2.1 e não funciona no iOS mais recente; o DarkSword ataca o iOS 18.4 a 18.7 e todas as suas seis falhas foram corrigidas no iOS 26.3; as atualizações mais recentes, de 9 de novembro de 2026, são o iOS 18.7.12 para iPhone XS, XS Max e XR, e o iOS 26.7.3 ou 27.2.1 para iPhone 11 e posteriores",
+            "fr": "Comparatif : le kit d'exploits Coruna vise iOS 13.0 à 17.2.1 et reste inefficace sur le dernier iOS ; DarkSword vise iOS 18.4 à 18.7 et ses six failles ont toutes été corrigées dans iOS 26.3 ; les dernières mises à jour, du 9 novembre 2026, sont iOS 18.7.12 pour les iPhone XS, XS Max et XR, et iOS 26.7.3 ou 27.2.1 pour l'iPhone 11 et les modèles plus récents",
+            "de": "Vergleichskarte: Das Exploit-Kit Coruna zielt auf iOS 13.0 bis 17.2.1 und wirkt beim neuesten iOS nicht; DarkSword zielt auf iOS 18.4 bis 18.7, alle sechs Lücken sind seit iOS 26.3 geschlossen; die neuesten Updates vom 9. November 2026 sind iOS 18.7.12 für iPhone XS, XS Max und XR sowie iOS 26.7.3 oder 27.2.1 für iPhone 11 und neuer",
+            "ru": "Сравнение: набор эксплойтов Coruna нацелен на iOS от 13.0 до 17.2.1 и не работает на последней iOS; DarkSword нацелен на iOS от 18.4 до 18.7, все шесть его уязвимостей закрыты в iOS 26.3; последние обновления от 9 ноября 2026 года: iOS 18.7.12 для iPhone XS, XS Max и XR, iOS 26.7.3 или 27.2.1 для iPhone 11 и новее",
+            "tr": "Karşılaştırma kartı: Coruna istismar kiti iOS 13.0 ile 17.2.1'i hedefliyor ve en yeni iOS'ta işe yaramıyor; DarkSword iOS 18.4 ile 18.7'yi hedefliyor ve altı açığın tamamı iOS 26.3 ile kapatıldı; 9 Kasım 2026 tarihli en yeni güncellemeler iPhone XS, XS Max ve XR için iOS 18.7.12, iPhone 11 ve sonrası için iOS 26.7.3 veya 27.2.1",
+            "id": "Kartu perbandingan: kit eksploit Coruna menyasar iOS 13.0 hingga 17.2.1 dan tidak efektif di iOS terbaru; DarkSword menyasar iOS 18.4 hingga 18.7 dan keenam celahnya sudah ditambal di iOS 26.3; pembaruan terbaru tanggal 9 November 2026 adalah iOS 18.7.12 untuk iPhone XS, XS Max, dan XR, serta iOS 26.7.3 atau 27.2.1 untuk iPhone 11 dan yang lebih baru",
+            "ja": "比較カード：エクスプロイトキットCorunaはiOS 13.0〜17.2.1を狙い、最新のiOSには効かない。DarkSwordはiOS 18.4〜18.7を狙い、6件の脆弱性はすべてiOS 26.3までに修正済み。2026年11月9日の最新アップデートは、iPhone XS、XS Max、XR向けがiOS 18.7.12、iPhone 11以降向けがiOS 26.7.3または27.2.1",
+            "ko": "비교 카드: 익스플로잇 키트 코루나는 iOS 13.0~17.2.1을 노리며 최신 iOS에서는 통하지 않는다. 다크소드는 iOS 18.4~18.7을 노리며 6개 취약점이 모두 iOS 26.3에서 패치됐다. 2026년 11월 9일 최신 업데이트는 아이폰 XS, XS Max, XR용 iOS 18.7.12, 아이폰 11 이후 모델용 iOS 26.7.3 또는 27.2.1",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Google Threat Intelligence Group; Apple security releases")},
+    ]
+
+
+def build_btc_held_at_loss():
+    d = OUT / BTCLOSS_SLUG
+    data = json.loads((I18N / BTCLOSS_SLUG / "chart-data.json").read_text(encoding="utf-8"))
+    rows = data["daily"]
+    assert len(rows) == 61 and rows[-1][1] == 59665.3, rows[-1]
+    xs = np.array([r[0] for r in rows], dtype=float)
+    ys = np.array([r[1] for r in rows])
+    chart = make_line_chart(
+        d / "chart-btc-daily-closes-oct-nov-2026",
+        xs, ys,
+        title="Bitcoin daily closes on Kraken, Sept. 30 to Nov. 29, 2026 (UTC; Nov. 29 as of 14:10)",
+        hline=60000.0,
+        hlabel="$60,000",
+        date_fmt="%b %d",
+    )
+    fact = make_fact_card(
+        d / "fact-11-1-million-btc-at-a-loss",
+        "CryptoQuant data · Nov. 28, 2026",
+        "11.1M BTC at a loss",
+        "versus 9 million in profit: more bitcoin underwater than at any point in the 2022 bear market (count includes dormant and lost coins)",
+        footer="Source: Darkfost (CryptoQuant contributor) on X, Nov. 28, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 675, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's daily closing price on Kraken from Sept. 30 to Nov. 29, 2026: it trades between about $77,200 and $86,500 in October, slides through November to a close of $58,806 on Nov. 20, and sits near $59,665 on the morning of Nov. 29, below the $60,000 line", {
+            "es": "Gráfico de líneas del cierre diario de bitcoin en Kraken del 30 de septiembre al 29 de noviembre de 2026: cotiza entre unos 77.200 y 86.500 dólares en octubre, cae durante noviembre hasta un cierre de 58.806 el 20 de noviembre y está cerca de 59.665 la mañana del 29 de noviembre, por debajo de la línea de 60.000",
+            "pt": "Gráfico de linha do fechamento diário do bitcoin na Kraken de 30 de setembro a 29 de novembro de 2026: oscila entre cerca de US$ 77.200 e US$ 86.500 em outubro, cai ao longo de novembro até fechar em US$ 58.806 em 20 de novembro e está perto de US$ 59.665 na manhã de 29 de novembro, abaixo da linha de US$ 60.000",
+            "fr": "Courbe des clôtures quotidiennes du bitcoin sur Kraken du 30 septembre au 29 novembre 2026 : entre environ 77 200 $ et 86 500 $ en octobre, puis une baisse en novembre jusqu'à une clôture de 58 806 $ le 20 novembre, et environ 59 665 $ le matin du 29 novembre, sous la ligne des 60 000 $",
+            "de": "Liniendiagramm der täglichen Bitcoin-Schlusskurse bei Kraken vom 30. September bis 29. November 2026: im Oktober zwischen etwa 77.200 $ und 86.500 $, im November Abwärtstrend bis zu einem Schlusskurs von 58.806 $ am 20. November, am Morgen des 29. November bei rund 59.665 $, unter der 60.000-$-Linie",
+            "ru": "Линейный график дневных цен закрытия биткоина на Kraken с 30 сентября по 29 ноября 2026 года: в октябре около $77 200–86 500, в ноябре снижение до закрытия $58 806 20 ноября, утром 29 ноября около $59 665, ниже линии $60 000",
+            "tr": "Kraken'de 30 Eylül-29 Kasım 2026 arası bitcoin günlük kapanış fiyatı çizgi grafiği: ekimde yaklaşık 77.200 $ ile 86.500 $ arasında, kasımda düşüşle 20 Kasım'da 58.806 $ kapanış, 29 Kasım sabahı 60.000 $ çizgisinin altında yaklaşık 59.665 $",
+            "id": "Grafik garis harga penutupan harian bitcoin di Kraken dari 30 September hingga 29 November 2026: bergerak antara sekitar US$77.200 dan US$86.500 pada Oktober, turun sepanjang November hingga ditutup di US$58.806 pada 20 November, dan berada di sekitar US$59.665 pada pagi 29 November, di bawah garis US$60.000",
+            "ja": "2026年9月30日から11月29日までのKrakenにおけるビットコイン日次終値の折れ線グラフ：10月は約7万7200ドルから8万6500ドルで推移し、11月に下落して11月20日に5万8806ドルで引け、11月29日朝は6万ドルのラインを下回る約5万9665ドル",
+            "ko": "2026년 9월 30일부터 11월 29일까지 크라켄 비트코인 일간 종가 선 그래프: 10월에는 약 7만 7,200~8만 6,500달러에서 움직이다 11월 내내 하락해 11월 20일 5만 8,806달러로 마감했고, 11월 29일 아침에는 6만 달러 선 아래인 약 5만 9,665달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD daily closes (Nov. 29 partial)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: about 11.1 million bitcoin are held at a loss versus 9 million in profit, more bitcoin underwater than at any point in the 2022 bear market; the count includes dormant and lost coins", {
+            "es": "Tarjeta: unos 11,1 millones de bitcoins están en pérdidas frente a 9 millones en ganancias, más bitcoin bajo el agua que en cualquier momento del mercado bajista de 2022; el recuento incluye monedas inactivas y perdidas",
+            "pt": "Cartão: cerca de 11,1 milhões de bitcoins estão no prejuízo contra 9 milhões no lucro, mais bitcoin no vermelho do que em qualquer momento do mercado de baixa de 2022; a conta inclui moedas paradas e perdidas",
+            "fr": "Fiche : environ 11,1 millions de bitcoins sont en perte contre 9 millions en gain, plus que jamais pendant le marché baissier de 2022 ; le décompte inclut les pièces dormantes et perdues",
+            "de": "Faktenkarte: Rund 11,1 Millionen Bitcoin liegen im Verlust, 9 Millionen im Gewinn, mehr Bitcoin unter Wasser als zu jedem Zeitpunkt im Bärenmarkt 2022; mitgezählt sind ruhende und verlorene Coins",
+            "ru": "Карточка: около 11,1 млн биткоинов находятся в убытке против 9 млн в прибыли, это больше, чем в любой момент медвежьего рынка 2022 года; в подсчёт входят спящие и потерянные монеты",
+            "tr": "Bilgi kartı: yaklaşık 11,1 milyon bitcoin zararda, 9 milyonu kârda; 2022 ayı piyasasının hiçbir anında bu kadar bitcoin zararda olmamıştı; sayıma uyuyan ve kaybolmuş coinler de dahil",
+            "id": "Kartu fakta: sekitar 11,1 juta bitcoin dalam posisi rugi dibandingkan 9 juta yang untung, lebih banyak dari kapan pun selama pasar bearish 2022; hitungan ini mencakup koin tidur dan koin yang hilang",
+            "ja": "ファクトカード：含み損の状態にあるビットコインは約1110万BTC、含み益は900万BTC。2022年の弱気相場のどの時点よりも多い。休眠コインや紛失コインも含む",
+            "ko": "팩트 카드: 약 1,110만 BTC가 손실 상태로 수익 상태인 900만 BTC보다 많으며, 2022년 약세장 어느 시점보다도 많다. 휴면 코인과 분실 코인도 포함된 수치다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Darkfost (CryptoQuant contributor) on X, Nov. 28, 2026")},
+    ]
+
+
 BUILDERS = {
+    "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026": "ioswarn",
+    "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026": "btcloss",
     "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026": "etf578",
     "bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026": "wooribnb",
     "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026": "bnbbhutan",
@@ -7082,7 +7191,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "etf578":
+    if key == "ioswarn":
+        figs = build_ios_warning()
+    elif key == "btcloss":
+        figs = build_btc_held_at_loss()
+    elif key == "etf578":
         figs = build_etf_578_whales()
     elif key == "wooribnb":
         figs = build_woori_bnb_pilot()

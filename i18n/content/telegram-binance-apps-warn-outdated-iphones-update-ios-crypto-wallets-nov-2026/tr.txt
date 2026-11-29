@@ -1,0 +1,67 @@
+title: Telegram ve Binance bağlantılı uygulamalar eski iOS kullanan iPhone sahiplerini uyarıyor: kripto sahipleri neden hemen güncellemeli
+page_title: Telegram ve CZ eski iPhone'ları uyarıyor: kriptonuzu korumak için iOS'u güncelleyin
+description: Telegram artık eski iOS sürümlerini kullanan iPhone kullanıcılarını uyarıyor; Trust Wallet gibi Binance bağlantılı uygulamalar da iOS 18.4 ile 18.7 arasındaki kullanıcıları uyaracak. Neler biliniyor, neler bilinmiyor ve telefonunuzu nasıl kontrol edersiniz.
+og_description: Pavel Durov, güncel olmayan iOS kullanan iPhone'ların büyük ölçekte hacklendiğini söylüyor; CZ, Binance bağlantılı uygulamaların iOS 18.4 ile 18.7 kullanıcılarını uyaracağını söylüyor. Bilinen istismar kitleri eski iOS'u hedefliyor. Nasıl kontrol edip güncellersiniz.
+label: Güvenlik
+summary: Telegram'ın kurucusu Pavel Durov 27 Kasım'da güncel olmayan iOS kullanan iPhone'ların "büyük ölçekte hacklendiğini" söyledi; CZ ise 28 Kasım'da Trust Wallet ve diğer Binance bağlantılı uygulamaların iOS 18.4 ile 18.7 kullanıcılarını uyaracağını açıkladı. İkisi de yeni bir açık belirtmedi. Cüzdan verilerine ulaşabilen bilinen istismar kitleri yalnızca eski iOS'ta çalışıyor, yani çözüm güncellemek.
+===
+
+Kripto dünyasının en tanınan iki ismi bu hafta sonu iPhone sahiplerine aynı şeyi söylüyor: telefonunuzu güncelleyin. Telegram'ın kurucusu Pavel Durov 27 Kasım gecesi [X'te yazdığı](L1) mesajda "iPhone kullanıcıları büyük ölçekte hackleniyor" dedi ve "yalnızca bir web sitesini açmak bile hacklenmeniz için yeterli olabilir" diye ekledi. Telegram artık eski iOS sürümlerini kullananlara bir uyarı gösteriyor.
+
+Saatler sonra, 28 Kasım'da Binance'in kurucusu Changpeng Zhao (CZ), iOS 18.4 ile 18.7 kullananların "işletim sisteminin tespit edilebildiği ekosistemimizdeki uygulama ve sitelerin çoğunda bu uyarıyı göreceğini" [söyledi](L2). Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain ve Binance Wallet'ı saydı. "Diğer tüm kripto uygulamalarını da aynısını yapmaya davet ediyorum" diye ekledi.
+
+!takeaways
+- Telegram artık eski iOS sürümlerini kullanan iPhone kullanıcılarını uyarıyor; Durov güncel olmayan iPhone'ların büyük ölçekte hacklendiğini söylüyor.
+- CZ, Trust Wallet ve diğer Binance bağlantılı uygulamaların iOS 18.4 ile 18.7 kullanıcılarını uyaracağını söylüyor.
+- İkisi de yeni bir açık ya da mağdur belirtmedi. Apple, 9 Kasım güncellemelerinden bu yana yeni bir güvenlik bildirimi yayımlamadı.
+- Bilinen iki istismar kiti, Coruna ve DarkSword, eski iOS'ta cüzdan verilerine ulaşabiliyor. Güncel iOS sürümleri bunları engelliyor.
+
+!figure:fact
+
+## Tam olarak ne söylendi
+
+[9to5Mac](L7), Durov'un ne bir açık, ne mağdur sayısı, ne de Telegram uyarısının hangi iOS sürümünün altında çıktığını belirttiğini not etti. CZ bir sürüm aralığı verdi ama bu sürümlerin neye karşı savunmasız olduğunu söylemedi.
+
+CZ'nin paylaşımı, Trust Wallet'ın 6 Kasım tarihli daha önceki bir [mesajını](L3) alıntılıyordu. Mesajda güvenlik araştırmacılarının "eski iOS sürümlerindeki cihazları hedefleyen" iki istismar kiti, Coruna ve DarkSword'u tespit ettiği belirtiliyordu. Kitler bir cüzdan uygulamasındaki değil, iOS'un kendisindeki açıkları kullanıyor, "ancak cihaz ele geçirildiğinde üzerinde saklanan cüzdan verilerine erişebiliyorlar" diye yazdı Trust Wallet.
+
+## Uyarıların arkasındaki iki istismar kiti
+
+İstismar kiti, suçluların ya da casusların tekrar tekrar kullanabildiği hazır bir saldırı paketidir. İkisi de bu yılın başında Google Tehdit İstihbaratı Grubu (GTIG) tarafından belgelendi.
+
+<strong>Coruna</strong>, Google'ın 3 Mart tarihli [raporuna](L5) göre iOS 13.0'dan iOS 17.2.1'e kadar olan iPhone'ları hedefliyor. Beş tam istismar zinciri ve 23 istismar içeriyor. Google, kitin daha sonra sahte finans ve kripto sitelerinde geniş kampanyalarda kullanıldığını ve yükünün kripto cüzdan verilerini ve finansal verileri çalabildiğini söyledi. Google'a göre Coruna "iOS'un en son sürümüne karşı etkili değil".
+
+<strong>DarkSword</strong>, Google'ın 18 Mart tarihli [ikinci raporuna](L4) göre iOS 18.4 ile 18.7 arasında çalışıyor ve altı açık kullanıyor. Bu, CZ'nin verdiği aralığın ta kendisi. Google'a göre tüm açıkları iOS 26.3 ile kapatıldı.
+
+Her iki durumda da saldırı yalnızca tuzaklı bir web sayfasını ziyaret etmekle başlayabiliyor. Bu, Durov'un uyarısıyla örtüşüyor. Bu ay yaşanan [Optimizely betik ele geçirme olayında](/articles/optimizely-hack-crypto-address-swap-178-sites-nov-2026) olduğu gibi, hackerlar kod yerleştirdiğinde sıradan ve meşru sitelerin neden risk haline gelebildiğini de açıklıyor.
+
+!figure:versions
+
+!mid_cta
+
+## Neler bilinmiyor
+
+Hiçbir şirket bu uyarılarla bağlantılı hacklenmiş iPhone sayısı yayımlamadı. Apple'ın [güvenlik güncellemeleri sayfası](L6), en son iPhone güncellemeleri olarak iOS 27.2.1, iOS 26.7.3 ve iOS 18.7.12'yi gösteriyor; hepsi 9 Kasım tarihli. Apple iki uyarı hakkında yorum yapmadı. En olası yorum, Telegram ve Binance bağlantılı uygulamaların, herkese açık istismar kitlerinin hâlâ kırabildiği sürümlerden insanları uzaklaştırmak için uygulama içi uyarılar kullandığı yönünde. Bu bir çıkarım; şirketlerin hiçbiri bunu doğrulamadı.
+
+## Şimdi ne yapmalı
+
+Hangi uyarıyı görmüş olursanız olun çözüm aynı. Cüzdan uygulamasını güncellemek altındaki işletim sistemini düzeltmez; bunu yalnızca bir iOS güncellemesi yapar.
+
+- Ayarlar'ı, ardından Genel'i, ardından Yazılım Güncelleme'yi açın ve sunulanı yükleyin. Mevcut sürümünüzü Ayarlar, Genel, Hakkında bölümünde görebilirsiniz.
+- iPhone 11 ve sonrası iOS 26.7.3 ya da iOS 27.2.1 kullanabilir. Apple'ın sayfasına göre iPhone XS, XS Max ve XR iOS 18.7.12 kullanabilir.
+- Telefonunuz güncellenemiyorsa Google, Kilitleme Modu'nu (Ayarlar, Gizlilik ve Güvenlik) açmanızı öneriyor. O telefonu kripto cüzdanı için hiç kullanmamayı düşünün.
+- Kurtarma ifadenizi (seed phrase) asla bir not uygulamasında, fotoğrafta ya da ekran görüntüsünde saklamayın. Trust Wallet da aynısını öneriyor. Çevrimdışı saklanan kâğıt ya da metal daha güvenlidir.
+- Bağlantılara dikkat edin. Kripto sitelerini yer imlerinden ya da adresi kendiniz yazarak açın.
+
+Aynı mantık borsa uygulamaları için de geçerli. Coinlerinizi kendi cüzdanınızda da tutsanız, [Coinbase](REF) gibi bir borsa hesabında da tutsanız, uygulama ancak üzerinde çalıştığı telefon kadar güvenlidir. Uygulama tabanlı iki aşamalı doğrulamayı açmak da yardımcı olur. Kripto risk taşır ve bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neye bakmalı
+
+- Apple'ın yeni bir güvenlik güncellemesi yayımlayıp yayımlamayacağı ya da uyarılar hakkında yorum yapıp yapmayacağı.
+- CZ'nin çağrısı üzerine diğer cüzdan üreticilerinin uygulamalarına benzer uyarılar ekleyip eklemeyeceği.
+- Güvenlik şirketlerinden bu ay gerçek kayıpları bu kitlere bağlayan herhangi bir rapor.
+
+!soft: Temel bilgiler: [Kripto cüzdanı nedir? Emanetçi ve kendi saklama](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

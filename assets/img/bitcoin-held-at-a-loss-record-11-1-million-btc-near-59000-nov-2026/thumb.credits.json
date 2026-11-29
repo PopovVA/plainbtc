@@ -1,0 +1,33 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Kraken OHLC XBTUSD interval=1440 (frozen in chart-data.json)",
+      "license": "Kraken public API",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data",
+      "credit": "Daily BTC/USD closes, Sept. 30 to Nov. 29, 2026, from Kraken"
+    },
+    {
+      "file": "Darkfost post on X (2026-11-28)",
+      "license": "Facts cited",
+      "url": "https://x.com/Darkfost_Coc/status/2126675379209318535",
+      "credit": "Darkfost / CryptoQuant"
+    },
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    }
+  ],
+  "slug": "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026",
+  "generated": "2026-11-29T14:12Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

@@ -3617,7 +3617,115 @@ def thumb_woori_bnb_pilot():
     ], "note": "Editorial composite; logos for identification only; no endorsement by BNB Chain, Woori Bank or BPN implied."}
 
 
+def thumb_ios_update_warning():
+    """Light 'Software Update' board: a drawn iPhone settings screen listing Apple's Nov. 9, 2026 releases
+    (iOS 27.2.1, 26.7.3, 18.7.12, from Apple's security releases page) next to two warning chips: Telegram (logo from
+    Wikimedia Commons, public domain) for Durov's Nov. 27 alert and BNB (Wikimedia Commons, identification only) for
+    CZ's Nov. 28 iOS 18.4 to 18.7 warning; exploit kit ranges from Google Threat Intelligence Group. No Apple logo."""
+    tg = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg", CACHE/"telegram-logo.svg")).convert("RGBA")
+    bnb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/BNB%2C_native_cryptocurrency_for_the_Binance_Smart_Chain.svg", CACHE/"bnb-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(226, 236, 248), bottom=(200, 214, 232))
+    d = Draw(base)
+    ink, mute, blue, red, green = (15, 23, 42), (71, 85, 105), (37, 99, 235), (220, 38, 38), (22, 163, 74)
+    # phone
+    d.rounded_rectangle([34, 22, 244, 340], radius=30, fill=(17, 24, 39))
+    d.rounded_rectangle([44, 32, 234, 330], radius=22, fill=(248, 250, 252))
+    d.rounded_rectangle([112, 40, 166, 50], radius=5, fill=(17, 24, 39))
+    d.text((58, 62), "Software Update", font=font(FONT_B, 15), fill=ink)
+    d.text((58, 84), "Apple releases, Nov. 9, 2026", font=font(FONT_R, 9), fill=mute)
+    rows = [("iOS 27.2.1", "iPhone 11 and later"), ("iOS 26.7.3", "iPhone 11 and later"), ("iOS 18.7.12", "iPhone XS, XS Max, XR")]
+    for i, (v, dev) in enumerate(rows):
+        y = 106 + i * 56
+        d.rounded_rectangle([54, y, 224, y + 48], radius=9, fill=(255, 255, 255), outline=(203, 213, 225), width=1)
+        d.ellipse([62, y + 15, 80, y + 33], fill=green)
+        d.line([(66, y + 24), (70, y + 29), (77, y + 19)], fill=(255, 255, 255), width=2)
+        d.text((88, y + 8), v, font=font(FONT_B, 14), fill=ink)
+        d.text((88, y + 28), dev, font=font(FONT_R, 9), fill=mute)
+    d.rounded_rectangle([60, 284, 218, 312], radius=14, fill=blue)
+    tw = d.textlength("Update now", font=font(FONT_B, 12)); d.text((139 - tw / 2, 291), "Update now", font=font(FONT_B, 12), fill=(255, 255, 255))
+    # headline
+    d.text((272, 26), "OLD iOS + CRYPTO WALLETS", font=font(FONT_B, 13), fill=red)
+    d.text((272, 46), "Update your iPhone", font=font(FONT_B, 24), fill=ink)
+    # warning chips
+    chips = [(tg, "Telegram warns users", "on older iOS (Durov, Nov. 27)"),
+             (bnb, "Binance-linked apps warn", "iOS 18.4 to 18.7 (CZ, Nov. 28)")]
+    for i, (logo, t1, t2) in enumerate(chips):
+        y = 88 + i * 66
+        d.rounded_rectangle([272, y, 616, y + 56], radius=12, fill=(255, 255, 255), outline=(203, 213, 225), width=1)
+        paste_contain(base, logo, (282, y + 8, 40, 40), pad=0)
+        d = Draw(base)
+        d.text((334, y + 10), t1, font=font(FONT_B, 14), fill=ink)
+        d.text((334, y + 31), t2, font=font(FONT_R, 11), fill=mute)
+    # exploit kit ranges
+    d.rounded_rectangle([272, 226, 616, 318], radius=12, fill=(254, 242, 242), outline=(252, 165, 165), width=1)
+    d.text((286, 236), "Known exploit kits target old versions", font=font(FONT_B, 12), fill=red)
+    d.text((286, 260), "Coruna: iOS 13.0 to 17.2.1", font=font(FONT_R, 12), fill=ink)
+    d.text((286, 280), "DarkSword: iOS 18.4 to 18.7", font=font(FONT_R, 12), fill=ink)
+    d.text((286, 300), "Source: Google Threat Intelligence Group", font=font(FONT_R, 9), fill=mute)
+    d.text((272, 330), "Logos: Telegram, BNB (Wikimedia Commons), for identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Telegram_logo.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Telegram_logo.svg", "credit": "Telegram"},
+        {"file": "BNB, native cryptocurrency for the Binance Smart Chain.svg", "license": "CC BY-SA 4.0 (logo)", "url": "https://commons.wikimedia.org/wiki/File:BNB,_native_cryptocurrency_for_the_Binance_Smart_Chain.svg", "credit": "Binance"},
+        {"file": "Apple security releases", "license": "Facts cited", "url": "https://support.apple.com/en-us/100100", "credit": "Apple"},
+        {"file": "Google Threat Intelligence Group: Coruna and DarkSword", "license": "Facts cited", "url": "https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain/", "credit": "Google Threat Intelligence Group"},
+        {"file": "Durov and CZ posts on X (Nov. 27 and 28, 2026)", "license": "Facts cited", "url": "https://x.com/cz_binance/status/2126567714625880064", "credit": "Pavel Durov, Changpeng Zhao"},
+    ], "note": "Editorial composite; drawn phone screen, no Apple logo; logos for identification only; no endorsement implied."}
+
+
+def thumb_btc_held_at_loss():
+    """'Underwater' board: Kraken BTC/USD daily closes Sept. 30 to Nov. 29, 2026 (frozen in chart-data.json) above a
+    waterline, and a split bar of bitcoin supply in profit (9M) vs at a loss (11.1M) per CryptoQuant contributor
+    Darkfost (Nov. 28). Bitcoin logo from Wikimedia Commons (public domain)."""
+    slug = "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026"
+    data = json.loads((I18N / slug / "chart-data.json").read_text(encoding="utf-8"))
+    rows = data["daily"]; assert rows[-1][1] == 59665.3
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(8, 47, 73), bottom=(3, 18, 33))
+    d = Draw(base)
+    ink, mute, red, green, orange, water = (236, 246, 255), (148, 190, 214), (248, 113, 113), (74, 222, 128), (247, 147, 26), (14, 116, 144)
+    paste_contain(base, btc, (22, 16, 40, 40), pad=1)
+    d = Draw(base)
+    d.text((72, 18), "Record bitcoin held at a loss", font=font(FONT_B, 20), fill=ink)
+    d.text((72, 44), "BTC/USD daily closes on Kraken, Sept. 30 to Nov. 29, 2026", font=font(FONT_R, 11), fill=mute)
+    # sparkline
+    x0, x1, yt, yb = 30, 610, 72, 196
+    lo, hi = 55000, 88000
+    pts = []
+    for i, r in enumerate(rows):
+        x = x0 + (x1 - x0) * i / (len(rows) - 1)
+        y = yb - (r[1] - lo) / (hi - lo) * (yb - yt)
+        pts.append((x, y))
+    wl = yb - (60000 - lo) / (hi - lo) * (yb - yt)
+    d.rectangle([x0, wl, x1, yb + 4], fill=(12, 74, 110))
+    d.line([(x0, wl), (x1, wl)], fill=(56, 189, 248), width=2)
+    d.text((x0 + 4, wl - 15), "$60,000", font=font(FONT_B, 10), fill=(125, 211, 252))
+    d.line(pts, fill=orange, width=3)
+    lx, ly = pts[-1]
+    d.ellipse([lx - 4, ly - 4, lx + 4, ly + 4], fill=orange)
+    d.text((lx - 92, ly + 8), "$59,665 Sun.", font=font(FONT_B, 11), fill=orange)
+    d.text((pts[0][0] + 2, pts[0][1] + 6), "$83,565", font=font(FONT_B, 10), fill=ink)
+    # split bar
+    d.text((30, 214), "BITCOIN SUPPLY", font=font(FONT_B, 12), fill=mute)
+    bx0, bx1, by0, by1 = 30, 610, 234, 282
+    tot = 20.1; split = bx0 + (bx1 - bx0) * 9.0 / tot
+    d.rounded_rectangle([bx0, by0, split, by1], radius=8, fill=(22, 101, 52))
+    d.rounded_rectangle([split + 3, by0, bx1, by1], radius=8, fill=(153, 27, 27))
+    d.text((bx0 + 12, by0 + 6), "9M BTC", font=font(FONT_B, 18), fill=(220, 252, 231))
+    d.text((bx0 + 12, by0 + 30), "in profit", font=font(FONT_R, 10), fill=(187, 247, 208))
+    d.text((split + 16, by0 + 6), "11.1M BTC", font=font(FONT_B, 18), fill=(254, 226, 226))
+    d.text((split + 16, by0 + 30), "at a loss: more than any time in 2022", font=font(FONT_R, 10), fill=(254, 202, 202))
+    d.text((30, 296), "Data: Darkfost (CryptoQuant contributor), Nov. 28, 2026; count includes dormant and lost coins", font=font(FONT_R, 9), fill=mute)
+    d.text((30, 312), "Prices: Kraken public OHLC data · Bitcoin logo: Wikimedia Commons (public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Kraken OHLC XBTUSD interval=1440 (frozen in chart-data.json)", "license": "Kraken public API", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Daily BTC/USD closes, Sept. 30 to Nov. 29, 2026, from Kraken"},
+        {"file": "Darkfost post on X (2026-11-28)", "license": "Facts cited", "url": "https://x.com/Darkfost_Coc/status/2126675379209318535", "credit": "Darkfost / CryptoQuant"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+    ]}
+
+
 BUILDERS = {
+    "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026": thumb_ios_update_warning,
+    "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026": thumb_btc_held_at_loss,
     "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026": thumb_etf578_whales,
     "bnb-chain-woori-bank-bpn-stablecoin-payment-pilot-korea-nov-2026": thumb_woori_bnb_pilot,
     "binance-bhutan-gelephu-in-principle-approval-asia-hub-nov-2026": thumb_binance_bhutan,
