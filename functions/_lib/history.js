@@ -72,11 +72,22 @@ async function binancePages(sym, interval, start, end) {
 
 /* OKX: reachable from Cloudflare and generous with rate limits. history-candles pages backwards, 100 per page. */
 const OKX_BAR = { "5m": "5m", "1h": "1H", "4h": "4H", "1d": "1Dutc", "1w": "1Wutc" };
+const OKX_MS = { "5m": 300000, "1h": 3600000, "4h": 14400000, "1d": DAY, "1w": 7 * DAY };
 async function okx(sym, interval, start, end) {
   const out = [];
+  // A period that ends now and fits in 300 candles: one request to /market/candles (the recent-data endpoint,
+  // with a looser rate limit than history-candles, which matters on Cloudflare's shared IPs).
+  if (Date.now() - end < 120000 && (end - start) / OKX_MS[interval] <= 299) {
+    const j = await getJSON(`https://www.okx.com/api/v5/market/candles?instId=${sym}-USDT&bar=${OKX_BAR[interval]}&limit=300`, TIMEOUT, 1);
+    if (j && j.code && j.code !== "0") throw new Error("okx " + j.code + " " + (j.msg || ""));
+    for (const r of (j && j.data) || []) { const t = +r[0]; if (t >= start && t <= end) out.push([t, +r[1], +r[2], +r[3], +r[4]]); }
+    out.sort((a, b) => a[0] - b[0]);
+    return out;
+  }
   let after = end + 1;
   for (let page = 0; page < 8; page++) {
-    const j = await getJSON(`https://www.okx.com/api/v5/market/history-candles?instId=${sym}-USDT&bar=${OKX_BAR[interval]}&limit=100&after=${after}`, TIMEOUT, 0);
+    const j = await getJSON(`https://www.okx.com/api/v5/market/history-candles?instId=${sym}-USDT&bar=${OKX_BAR[interval]}&limit=100&after=${after}`, TIMEOUT, 1);
+    if (j && j.code && j.code !== "0") throw new Error("okx " + j.code + " " + (j.msg || ""));
     const rows = (j && j.data) || [];
     if (!rows.length) break;
     for (const r of rows) { const t = +r[0]; if (t >= start && t <= end) out.push([t, +r[1], +r[2], +r[3], +r[4]]); }
@@ -161,20 +172,27 @@ async function liveCandles(sym, start, end, pick) {
   if (end > bStart) {
     const from = Math.max(start, bStart);
     // Binance, else OKX, else Coinbase (Binance is blocked and Coinbase rate-limited at some Cloudflare locations)
+    const errs = [];
     try {
       main = await binance(sym, interval, from, end);
       if (main.length) sources.push("Binance");
-    } catch (_) { /* next */ }
+    } catch (e) { errs.push(String(e.message || e)); }
     if (!main.length) {
       try {
         main = await okx(sym, interval, from, end);
         if (main.length) sources.push("OKX");
-      } catch (_) { /* next */ }
+        else errs.push("okx empty");
+      } catch (e) { errs.push(String(e.message || e)); }
     }
     if (!main.length) {
-      const cb = await coinbase(sym, gran, from, end);
-      main = interval === "1w" ? weekly(cb) : cb;
-      if (main.length) sources.push("Coinbase");
+      try {
+        const cb = await coinbase(sym, gran, from, end);
+        main = interval === "1w" ? weekly(cb) : cb;
+        if (main.length) sources.push("Coinbase");
+      } catch (e) {
+        errs.push(String(e.message || e));
+        throw new Error(errs.join(" | ")); // every source failed: say why, for the 503 detail
+      }
     }
   }
   const all = early.concat(main.filter((c) => !early.length || c[0] > early[early.length - 1][0]));
