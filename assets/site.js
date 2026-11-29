@@ -82,7 +82,7 @@
       svg.setAttribute("viewBox", `0 0 ${w.toFixed(0)} ${h.toFixed(0)}`);
     };
     const draw = () => {
-      lens += (target - lens) * 0.07;
+      lens += (target - lens) * 0.135;
       const lx = lens * w, mid = h / 2, step = 7, reach = Math.max(180, w * 0.3);
       let d = "";
       for (let x = 0; x < lx; x += step) {
@@ -93,9 +93,15 @@
       d += `${d ? "L" : "M"}${lx.toFixed(1)} ${mid.toFixed(1)}`;
       noise.setAttribute("d", d);
       plain.setAttribute("d", `M${lx.toFixed(1)} ${mid.toFixed(1)}H${w.toFixed(1)}`);
-      art.style.setProperty("--lens", `${(lens * 100).toFixed(2)}%`);
+      const lv = (lens * 100).toFixed(1);
+      if (lv !== lastLens) { lastLens = lv; art.style.setProperty("--lens", lv + "%"); }
     };
-    const tick = () => { t += 0.011; draw(); raf = seen && !document.hidden ? requestAnimationFrame(tick) : 0; };
+    // 30 frames a second is plenty for a slow wave and halves the main-thread work
+    let lastLens = "", lastFrame = 0;
+    const tick = (now) => {
+      if (now - lastFrame >= 32) { lastFrame = now; t += 0.022; draw(); }
+      raf = seen && !document.hidden ? requestAnimationFrame(tick) : 0;
+    };
     const wake = () => { if (!raf && !reduce && seen && !document.hidden) raf = requestAnimationFrame(tick); };
     size(); draw();
     window.addEventListener("resize", () => { size(); draw(); }, { passive: true });
@@ -479,8 +485,9 @@
         el.textContent = txt;
         if (!reduce && /\.price$/.test(key) && Number.isFinite(v.raw) && Number.isFinite(last[key]) && v.raw !== last[key]) {
           el.classList.remove("flash-up", "flash-down");
-          void el.offsetWidth;
           el.classList.add(v.raw > last[key] ? "flash-up" : "flash-down");
+          clearTimeout(el._flash);
+          el._flash = setTimeout(() => el.classList.remove("flash-up", "flash-down"), 700);
         }
       }
       if (Number.isFinite(v.raw)) last[key] = v.raw;
@@ -551,6 +558,7 @@
       scale = sp;
       const first = ys[0], lastV = ys[ys.length - 1];
       svg.setAttribute("data-dir", lastV >= first ? "up" : "down");
+      box.setAttribute("data-dir", lastV >= first ? "up" : "down");
       hiEl.textContent = t.max_label + " " + usd(sp.hi);
       loEl.textContent = t.min_label + " " + usd(sp.lo);
       const ch = ((lastV - first) / first) * 100;
