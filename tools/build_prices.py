@@ -192,6 +192,29 @@ class Section:
     NEWS_VISIBLE = 6
     NEWS_MAX = 30
 
+    def coins_in_article(self, slug: str) -> list[dict]:
+        """Coins an article is about: its slug or English headline names them (same rule as the news on coin pages)."""
+        c = self.B.CONTENT.get(slug, {})
+        en_title = c["en"][0].get("title", "") if "en" in c else ""
+        toks = set(slug.split("-")) | set(re.findall(r"[a-z0-9]+", en_title.lower()))
+        return [coin for coin in COINS if toks & (set(coin["match"]) | {coin["slug"]})]
+
+    def article_coin_links(self, lang: str, slug: str, limit: int = 3) -> str:
+        """Links from an article to the price pages of the coins it covers, with the price filled in by site.js."""
+        if lang not in self.S:
+            return ""
+        coins = self.coins_in_article(slug)[:limit]
+        if not coins:
+            return ""
+        e, ea = self.B.esc, self.B.esc_attr
+        links = "".join(
+            f'<a class="coin-chip" href="{self.path(lang, c["slug"])}" data-chip="{c["sym"]}">{self.coin_badge(c, 20)}'
+            f'<span class="chip-text">{e(self.t(lang, "coin_h1", c))}</span>'
+            f'<span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span>'
+            f'<span class="chip-arrow" aria-hidden="true">→</span></a>'
+            for c in coins)
+        return f'        <nav class="coin-chips" aria-label="{ea(self.S[lang]["nav"])}">{links}</nav>\n'
+
     def related_news(self, lang: str, coin: dict, limit: int | None = None) -> list[str]:
         """Articles about a coin in this language, newest first: slug or English headline names the coin."""
         B = self.B

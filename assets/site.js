@@ -940,3 +940,30 @@
     }
   });
 })();
+
+/* ---------------------------------------------------------------------------------------------
+   Article -> coin price links: one snapshot from /api/prices fills in the price and 24 h change.
+   (No live exchange feeds on article pages; those only run on /prices and the home strip.)
+   --------------------------------------------------------------------------------------------- */
+(() => {
+  const chips = document.querySelectorAll("a[data-chip]");
+  if (!chips.length || !window.fetch) return;
+  const locale = document.documentElement.lang || "en";
+  const dec = (p) => (p >= 10 ? 2 : p >= 1 ? 3 : p >= 0.1 ? 4 : 5);
+  const fill = (d) => chips.forEach((a) => {
+    const c = d && d.coins && d.coins[a.getAttribute("data-chip")];
+    if (!c) return;
+    const n = dec(c.price);
+    a.querySelector("[data-chip-price]").textContent = new Intl.NumberFormat(locale, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", minimumFractionDigits: n, maximumFractionDigits: n }).format(c.price);
+    const ch = a.querySelector("[data-chip-chg]");
+    if (Number.isFinite(c.change)) {
+      ch.textContent = new Intl.NumberFormat(locale, { style: "percent", minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" }).format(c.change / 100);
+      ch.setAttribute("data-dir", c.change > 0.005 ? "up" : c.change < -0.005 ? "down" : "flat");
+    }
+  });
+  const load = () => fetch("/api/prices").then((r) => (r.ok ? r.json() : null)).then(fill).catch(() => {});
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); load(); } });
+    chips.forEach((c) => io.observe(c));
+  } else load();
+})();

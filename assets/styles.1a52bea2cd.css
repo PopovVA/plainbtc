@@ -1141,3 +1141,19 @@ tr.row-link:focus-within { background: color-mix(in srgb, var(--accent) 8%, tran
   .period-tabs { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
   .period-tabs button { padding: 0.42rem 0.55rem; white-space: nowrap; }
 }
+
+/* ------------------------------------------------------------------ article -> coin price links (tools/build_prices.py article_coin_links) */
+.coin-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1rem; }
+.coin-chip {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding: 0.4rem 0.85rem 0.4rem 0.45rem; border-radius: 999px;
+  border: 1px solid var(--line-2); background: var(--card); color: var(--ink); text-decoration: none !important;
+  font: 600 0.78rem/1.2 var(--mono); transition: border-color 0.2s, transform 0.35s var(--ease);
+}
+.content .coin-chip:hover, .coin-chip:hover { border-color: var(--accent); background: var(--card) !important; transform: translateY(-1px); }
+.coin-chip .coin-logo { width: 22px; height: 22px; }
+.chip-price:empty, .chip-chg:empty { display: none; }
+.chip-price { font-variant-numeric: tabular-nums; }
+.chip-chg { font-size: 0.72rem; }
+.chip-chg[data-dir="up"] { color: var(--ok); }
+.chip-chg[data-dir="down"] { color: var(--err); }
+.chip-arrow { color: var(--accent-ink); }

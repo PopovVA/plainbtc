@@ -1518,7 +1518,7 @@ def article_head_html(lang: str, slug: str, label: str, h1_html: str, meta_html:
         <div class="badge">{esc(label)}</div>
         <h1>{h1_html}</h1>
         <div class="meta">{meta_html}</div>
-{share_html(lang, url, strip_tags(h1_html))}      </header>
+{PRICES.article_coin_links(lang, slug)}{share_html(lang, url, strip_tags(h1_html))}      </header>
       <img class="og-hero" src="{og_rel(slug)}" width="1200" height="630" alt="{esc_attr(_html.unescape(strip_tags(h1_html)))}" loading="eager" fetchpriority="high" decoding="async">
       <!-- /i18n:arthead -->'''
 
