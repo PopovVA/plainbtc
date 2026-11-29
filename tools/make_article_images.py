@@ -7067,7 +7067,113 @@ def build_btc_held_at_loss():
     ]
 
 
+TMTG_SLUG = "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026"
+POTS_SLUG = "pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026"
+
+
+def build_tmtg_notes():
+    d = OUT / TMTG_SLUG
+    fact = make_fact_card(
+        d / "fact-883-5-million-notes-put-nov-30",
+        "Trump Media · Nov. 17, 2026",
+        "$883.5 million",
+        "Convertible notes still outstanding. Each holder can require Trump Media to buy them back for cash on Nov. 30, 2026",
+        footer="Source: Trump Media press release (GlobeNewswire), Nov. 17, 2026",
+    )
+    btc_val = 15649 * 60610 / 1e6
+    chart = make_bar_chart(
+        d / "chart-cash-vs-notes-vs-bitcoin",
+        ["Cash + short-term\ninvestments (Sept. 30)", "Notes that can be\nput for cash (Nov. 30)", "15,649 BTC at $60,610\n(Kraken, Nov. 29)"],
+        [393, 883.5, round(btc_val, 1)],
+        "Trump Media: cash vs. notes vs. bitcoin ($ millions)",
+        colors=["#60a5fa", "#f87171", "#f7931a"],
+        h=630,
+        value_fmt=lambda v: f"${v:,.1f}M" if v % 1 else f"${v:,.0f}M",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: about $883.5 million of Trump Media convertible notes remain outstanding, and each holder can require the company to buy them back for cash on Nov. 30, 2026", {
+            "es": "Tarjeta: siguen en circulación unos 883,5 millones de dólares en bonos convertibles de Trump Media, y cada tenedor puede exigir que la empresa los recompre en efectivo el 30 de noviembre de 2026",
+            "pt": "Cartão: cerca de US$ 883,5 milhões em notas conversíveis da Trump Media seguem em aberto, e cada detentor pode exigir que a empresa as recompre em dinheiro em 30 de novembro de 2026",
+            "fr": "Fiche : environ 883,5 millions de dollars d'obligations convertibles de Trump Media restent en circulation, et chaque porteur peut exiger leur rachat en numéraire le 30 novembre 2026",
+            "de": "Faktenkarte: Rund 883,5 Millionen US-Dollar an Wandelanleihen von Trump Media stehen noch aus; jeder Inhaber kann am 30. November 2026 den Rückkauf gegen Bargeld verlangen",
+            "ru": "Карточка: в обращении остаются конвертируемые облигации Trump Media примерно на 883,5 млн долларов, и каждый держатель может потребовать их выкупа за наличные 30 ноября 2026 года",
+            "tr": "Bilgi kartı: Trump Media'nın yaklaşık 883,5 milyon dolarlık dönüştürülebilir tahvili hâlâ dolaşımda ve her tahvil sahibi 30 Kasım 2026'da şirketten bunları nakit karşılığı geri almasını isteyebilir",
+            "id": "Kartu fakta: sekitar 883,5 juta dolar AS surat utang konversi Trump Media masih beredar, dan setiap pemegang dapat meminta perusahaan membelinya kembali secara tunai pada 30 November 2026",
+            "ja": "ファクトカード：トランプ・メディアの転換社債は約8億8350万ドルが残っており、各保有者は2026年11月30日に現金での買い戻しを会社に求めることができる",
+            "ko": "팩트 카드: 트럼프 미디어의 전환사채 약 8억 8,350만 달러가 남아 있으며, 각 보유자는 2026년 11월 30일 회사에 현금 상환(재매입)을 요구할 수 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Trump Media (GlobeNewswire), Nov. 17, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart: Trump Media had $393 million in cash and short-term investments on Sept. 30, 2026, versus $883.5 million of notes that can be put for cash on Nov. 30; its 15,649 bitcoin would be worth about $948.5 million at $60,610 per coin on Kraken on Nov. 29", {
+            "es": "Gráfico de barras: Trump Media tenía 393 millones de dólares en efectivo e inversiones a corto plazo el 30 de septiembre de 2026, frente a 883,5 millones en bonos que pueden exigirse en efectivo el 30 de noviembre; sus 15.649 bitcoins valdrían unos 948,5 millones a 60.610 dólares por moneda en Kraken el 29 de noviembre",
+            "pt": "Gráfico de barras: a Trump Media tinha US$ 393 milhões em caixa e investimentos de curto prazo em 30 de setembro de 2026, contra US$ 883,5 milhões em notas que podem ser resgatadas em dinheiro em 30 de novembro; seus 15.649 bitcoins valeriam cerca de US$ 948,5 milhões a US$ 60.610 por moeda na Kraken em 29 de novembro",
+            "fr": "Graphique en barres : Trump Media disposait de 393 millions de dollars de liquidités et placements à court terme au 30 septembre 2026, contre 883,5 millions d'obligations remboursables en numéraire le 30 novembre ; ses 15 649 bitcoins vaudraient environ 948,5 millions à 60 610 dollars l'unité sur Kraken le 29 novembre",
+            "de": "Balkendiagramm: Trump Media hatte am 30. September 2026 393 Millionen US-Dollar an Barmitteln und kurzfristigen Anlagen, dem stehen 883,5 Millionen an Anleihen gegenüber, die am 30. November gegen Bargeld zurückgegeben werden können; die 15.649 Bitcoin wären bei 60.610 US-Dollar je Coin auf Kraken am 29. November rund 948,5 Millionen wert",
+            "ru": "Столбчатая диаграмма: на 30 сентября 2026 года у Trump Media было 393 млн долларов денежных средств и краткосрочных вложений против 883,5 млн долларов облигаций, которые можно предъявить к выкупу 30 ноября; её 15 649 биткоинов стоили бы около 948,5 млн долларов по цене 60 610 долларов на Kraken 29 ноября",
+            "tr": "Çubuk grafik: Trump Media'nın 30 Eylül 2026'da 393 milyon dolar nakit ve kısa vadeli yatırımı vardı; 30 Kasım'da nakit iadesi istenebilecek tahviller 883,5 milyon dolar. Şirketin 15.649 bitcoini, 29 Kasım'da Kraken'deki 60.610 dolarlık fiyatla yaklaşık 948,5 milyon dolar ediyor",
+            "id": "Grafik batang: Trump Media memiliki kas dan investasi jangka pendek 393 juta dolar AS pada 30 September 2026, dibandingkan surat utang 883,5 juta dolar AS yang dapat ditukar tunai pada 30 November; 15.649 bitcoin miliknya bernilai sekitar 948,5 juta dolar AS pada harga 60.610 dolar AS per koin di Kraken pada 29 November",
+            "ja": "棒グラフ：トランプ・メディアの現金と短期投資は2026年9月30日時点で3億9300万ドル。11月30日に現金での買い戻しを求められる社債は8億8350万ドル。保有する1万5649BTCは、11月29日のKrakenの価格6万610ドルで約9億4850万ドルに相当する",
+            "ko": "막대 그래프: 트럼프 미디어의 현금 및 단기 투자는 2026년 9월 30일 기준 3억 9,300만 달러로, 11월 30일 현금 상환을 요구받을 수 있는 사채 8억 8,350만 달러에 못 미친다. 보유 비트코인 15,649개는 11월 29일 크라켄 가격 60,610달러 기준 약 9억 4,850만 달러다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Trump Media Q3 2026 earnings call (SEC Form 425), press release Nov. 17, 2026; Kraken BTC/USD, Nov. 29, 2026")},
+    ]
+
+
+def build_pots_exploit():
+    d = OUT / POTS_SLUG
+    fact = make_fact_card(
+        d / "fact-1-billion-ibs-minted-5-71-million-usdt",
+        "On-chain data · Nov. 29, 2026",
+        "1 billion IBS",
+        "Minted by a privileged governance account and sold into the IBS/USDT pool for 5,710,306 USDT in one transaction",
+        footer="Sources: Blockaid, PeckShield; on-chain reads via Bitcoin.com News, CryptoWatchDesk",
+    )
+    tl = make_timeline_card(
+        d / "timeline-pots-money-pool-drain",
+        "How the IBS/USDT pool was emptied (UTC, Nov. 29)",
+        [
+            ("04:47", "1 billion IBS minted and sold: 5,710,306 USDT out", (248, 113, 113)),
+            ("+62 sec", "About 100 billion IBS minted and sold: 14,213 USDT out", (251, 191, 36)),
+            ("After", "About 76 USDT left in the pool; IBS near $0.00000008", (148, 163, 184)),
+            ("04:59", "Blockaid alert: attack \"still ongoing\"", (96, 165, 250)),
+        ],
+        footer="Sources: Bitcoin.com News, CryptoWatchDesk, The Defiant, TokenPost",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: a privileged governance account minted 1 billion IBS tokens and sold them into the IBS/USDT pool for 5,710,306 USDT in one transaction on Nov. 29, 2026", {
+            "es": "Tarjeta: una cuenta de gobernanza con privilegios acuñó 1.000 millones de tokens IBS y los vendió en el pool IBS/USDT por 5.710.306 USDT en una sola transacción el 29 de noviembre de 2026",
+            "pt": "Cartão: uma conta de governança privilegiada cunhou 1 bilhão de tokens IBS e os vendeu no pool IBS/USDT por 5.710.306 USDT em uma única transação em 29 de novembro de 2026",
+            "fr": "Fiche : un compte de gouvernance privilégié a créé 1 milliard de jetons IBS et les a vendus dans le pool IBS/USDT contre 5 710 306 USDT en une seule transaction le 29 novembre 2026",
+            "de": "Faktenkarte: Ein privilegiertes Governance-Konto prägte am 29. November 2026 1 Milliarde IBS-Token und verkaufte sie in einer einzigen Transaktion für 5.710.306 USDT in den IBS/USDT-Pool",
+            "ru": "Карточка: привилегированный аккаунт управления выпустил 1 млрд токенов IBS и продал их в пул IBS/USDT за 5 710 306 USDT одной транзакцией 29 ноября 2026 года",
+            "tr": "Bilgi kartı: ayrıcalıklı bir yönetişim hesabı 29 Kasım 2026'da 1 milyar IBS token basıp tek bir işlemle IBS/USDT havuzuna 5.710.306 USDT karşılığında sattı",
+            "id": "Kartu fakta: sebuah akun tata kelola berhak istimewa mencetak 1 miliar token IBS dan menjualnya ke pool IBS/USDT seharga 5.710.306 USDT dalam satu transaksi pada 29 November 2026",
+            "ja": "ファクトカード：特権を持つガバナンスアカウントが2026年11月29日、IBSトークン10億枚を発行し、1回の取引でIBS/USDTプールに売却して5,710,306USDTを引き出した",
+            "ko": "팩트 카드: 특권 거버넌스 계정이 2026년 11월 29일 IBS 토큰 10억 개를 발행해 단 한 번의 거래로 IBS/USDT 풀에 팔아 5,710,306 USDT를 빼냈다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Blockaid, PeckShield; on-chain reads via Bitcoin.com News and CryptoWatchDesk, Nov. 29, 2026")},
+        {"id": "pool", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline, UTC on Nov. 29, 2026: at 04:47 1 billion IBS were minted and sold for 5,710,306 USDT; 62 seconds later about 100 billion IBS fetched 14,213 USDT; about 76 USDT was left in the pool and IBS fell near $0.00000008; at 04:59 Blockaid warned the attack was still ongoing", {
+            "es": "Cronología, hora UTC del 29 de noviembre de 2026: a las 04:47 se acuñaron y vendieron 1.000 millones de IBS por 5.710.306 USDT; 62 segundos después unos 100.000 millones de IBS dieron 14.213 USDT; quedaron unos 76 USDT en el pool y el IBS cayó cerca de 0,00000008 dólares; a las 04:59 Blockaid avisó de que el ataque seguía en curso",
+            "pt": "Linha do tempo, UTC de 29 de novembro de 2026: às 04:47, 1 bilhão de IBS foi cunhado e vendido por 5.710.306 USDT; 62 segundos depois, cerca de 100 bilhões de IBS renderam 14.213 USDT; restaram cerca de 76 USDT no pool e o IBS caiu para perto de US$ 0,00000008; às 04:59 a Blockaid alertou que o ataque ainda estava em andamento",
+            "fr": "Chronologie, heure UTC du 29 novembre 2026 : à 04:47, 1 milliard d'IBS ont été créés et vendus contre 5 710 306 USDT ; 62 secondes plus tard, environ 100 milliards d'IBS ont rapporté 14 213 USDT ; il restait environ 76 USDT dans le pool et l'IBS est tombé vers 0,00000008 dollar ; à 04:59, Blockaid a signalé que l'attaque était toujours en cours",
+            "de": "Zeitstrahl, UTC am 29. November 2026: Um 04:47 wurden 1 Milliarde IBS geprägt und für 5.710.306 USDT verkauft; 62 Sekunden später brachten rund 100 Milliarden IBS 14.213 USDT; im Pool blieben etwa 76 USDT, IBS fiel auf rund 0,00000008 US-Dollar; um 04:59 warnte Blockaid, der Angriff laufe noch",
+            "ru": "Хронология, UTC, 29 ноября 2026 года: в 04:47 выпущен и продан 1 млрд IBS за 5 710 306 USDT; через 62 секунды около 100 млрд IBS принесли 14 213 USDT; в пуле осталось около 76 USDT, а IBS упал примерно до 0,00000008 доллара; в 04:59 Blockaid предупредила, что атака продолжается",
+            "tr": "Zaman çizelgesi, 29 Kasım 2026 UTC: 04:47'de 1 milyar IBS basılıp 5.710.306 USDT'ye satıldı; 62 saniye sonra yaklaşık 100 milyar IBS 14.213 USDT getirdi; havuzda yaklaşık 76 USDT kaldı ve IBS 0,00000008 dolar civarına düştü; 04:59'da Blockaid saldırının sürdüğü uyarısını yaptı",
+            "id": "Linimasa, UTC 29 November 2026: pukul 04:47, 1 miliar IBS dicetak dan dijual seharga 5.710.306 USDT; 62 detik kemudian sekitar 100 miliar IBS menghasilkan 14.213 USDT; tersisa sekitar 76 USDT di pool dan IBS jatuh ke sekitar 0,00000008 dolar AS; pukul 04:59 Blockaid memperingatkan serangan masih berlangsung",
+            "ja": "時系列（2026年11月29日、UTC）：04:47にIBS10億枚が発行・売却され5,710,306USDTが流出。62秒後に約1000億枚のIBSで14,213USDT。プールには約76USDTが残り、IBSは約0.00000008ドルに下落。04:59にBlockaidが攻撃は「継続中」と警告した",
+            "ko": "타임라인(2026년 11월 29일, UTC): 04:47 IBS 10억 개가 발행·매도돼 5,710,306 USDT 유출, 62초 뒤 약 1,000억 개 IBS로 14,213 USDT 추가 유출, 풀에는 약 76 USDT만 남고 IBS는 약 0.00000008달러로 하락, 04:59 블록에이드가 공격이 \"진행 중\"이라고 경고",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Bitcoin.com News, CryptoWatchDesk, The Defiant, TokenPost, Nov. 29, 2026")},
+    ]
+
+
 BUILDERS = {
+    "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026": "tmtgnotes",
+    "pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026": "potsibs",
     "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026": "ioswarn",
     "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026": "btcloss",
     "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026": "etf578",
@@ -7191,7 +7297,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "ioswarn":
+    if key == "tmtgnotes":
+        figs = build_tmtg_notes()
+    elif key == "potsibs":
+        figs = build_pots_exploit()
+    elif key == "ioswarn":
         figs = build_ios_warning()
     elif key == "btcloss":
         figs = build_btc_held_at_loss()

@@ -3723,7 +3723,108 @@ def thumb_btc_held_at_loss():
     ]}
 
 
+def thumb_tmtg_note_deadline():
+    """Calendar page for the Nov. 30, 2026 put date beside horizontal bars of Trump Media's cash and short-term
+    investments ($393M, Sept. 30; SEC Form 425 earnings-call transcript), notes that can be put for cash ($883.5M;
+    Trump Media release, Nov. 17) and 15,649 BTC valued at $60,610 (Kraken ticker, Nov. 29, 2026 19:10 UTC).
+    Bitcoin logo from Wikimedia Commons (public domain). No Trump Media or Truth Social logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(54, 20, 28), bottom=(18, 10, 16))
+    d = Draw(base)
+    ink, mute, red, blue, orange = (255, 241, 242), (214, 178, 186), (248, 113, 113), (96, 165, 250), (247, 147, 26)
+    # calendar page
+    d.rounded_rectangle([28, 40, 208, 262], radius=16, fill=(255, 255, 255))
+    d.rounded_rectangle([28, 40, 208, 96], radius=16, fill=(220, 38, 38))
+    d.rectangle([28, 80, 208, 96], fill=(220, 38, 38))
+    for x in (70, 166):
+        d.rounded_rectangle([x - 5, 30, x + 5, 54], radius=4, fill=(68, 64, 60))
+    for t, y, f, c in (("NOV 2026", 58, font(FONT_B, 18), (255, 255, 255)),
+                       ("30", 110, font(FONT_B, 84), (24, 24, 27)),
+                       ("MONDAY", 214, font(FONT_B, 15), (82, 82, 91))):
+        tw = d.textlength(t, font=f); d.text((118 - tw / 2, y), t, font=f, fill=c)
+    d.text((28, 278), "Noteholders can demand", font=font(FONT_R, 12), fill=mute)
+    d.text((28, 296), "cash at face value", font=font(FONT_R, 12), fill=mute)
+    # header
+    d.text((240, 26), "TRUMP MEDIA CONVERTIBLE NOTES", font=font(FONT_B, 13), fill=red)
+    d.text((240, 46), "Cash vs. notes vs. bitcoin", font=font(FONT_B, 22), fill=ink)
+    rows = [("Cash + short-term investments", "Sept. 30", 393.0, blue, None),
+            ("Notes that can be put for cash", "Nov. 30", 883.5, red, None),
+            ("15,649 BTC at $60,610", "Kraken, Nov. 29", round(15649 * 60610 / 1e6, 1), orange, btc)]
+    x0, xmax = 240, 560
+    for i, (lab, when, v, col, logo) in enumerate(rows):
+        y = 96 + i * 72
+        d.text((x0, y), lab, font=font(FONT_B, 13), fill=ink)
+        d.text((x0 + d.textlength(lab, font=font(FONT_B, 13)) + 8, y + 2), when, font=font(FONT_R, 11), fill=mute)
+        bw = (xmax - x0) * v / 1000
+        d.rounded_rectangle([x0, y + 22, x0 + bw, y + 50], radius=7, fill=col)
+        txt = f"${v:,.1f}M" if v % 1 else f"${v:,.0f}M"
+        d.text((x0 + bw + 8, y + 26), txt, font=font(FONT_B, 15), fill=ink)
+        if logo is not None:
+            paste_contain(base, logo, (x0 + 4, y + 23, 26, 26), pad=0)
+            d = Draw(base)
+    d.text((240, 312), "Sources: Trump Media (SEC Form 425, Nov. 17 release); Kraken", font=font(FONT_R, 9), fill=mute)
+    d.text((240, 328), "Logo: Bitcoin (Wikimedia Commons, public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Trump Media Q3 2026 earnings call (Form 425)", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036171/djt20261109c_425.htm", "credit": "Trump Media & Technology Group"},
+        {"file": "Trump Media release, Nov. 17, 2026", "license": "Facts cited", "url": "https://www.globenewswire.com/news-release/2026/11/17/3404626/0/en/trump-media-repurchases-100-million-in-outstanding-convertible-notes.html", "credit": "Trump Media & Technology Group"},
+        {"file": "Kraken XBT/USD ticker", "license": "Public data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ticker-information", "credit": "Kraken, $60,610 at Nov. 29, 2026 19:10 UTC"},
+    ], "note": "Editorial graphic; no company logo; bitcoin value assumes holdings unchanged since Sept. 30."}
+
+
+def thumb_pots_pool_drain():
+    """Drained-pool diagram: a liquidity tank that held 5,724,595 USDT emptied to ~76 USDT by two mints of 1 billion and
+    ~100 billion IBS (on-chain reads via Bitcoin.com News, CryptoWatchDesk; The Defiant). BNB logo from Wikimedia
+    Commons for identification only. IBS price ~$4.40 to ~$0.00000008 per Bitcoin.com News."""
+    bnb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/BNB%2C_native_cryptocurrency_for_the_Binance_Smart_Chain.svg", CACHE/"bnb-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 40, 38), bottom=(4, 14, 18))
+    d = Draw(base)
+    ink, mute, teal, red, yel = (236, 253, 245), (153, 204, 190), (45, 212, 191), (248, 113, 113), (240, 185, 11)
+    # tank
+    tx0, ty0, tx1, ty1 = 40, 70, 230, 318
+    d.rounded_rectangle([tx0, ty0, tx1, ty1], radius=18, outline=(148, 190, 180), width=3)
+    d.rounded_rectangle([tx0 + 4, ty1 - 10, tx1 - 4, ty1 - 4], radius=4, fill=teal)
+    for k in range(1, 5):
+        y = ty0 + (ty1 - ty0) * k / 5
+        d.line([(tx0 + 6, y), (tx0 + 22, y)], fill=(90, 130, 124), width=1)
+    # dashed former level
+    for x in range(tx0 + 10, tx1 - 10, 14):
+        d.line([(x, ty0 + 18), (x + 7, ty0 + 18)], fill=(94, 234, 212), width=2)
+    d.text((tx0 + 30, ty0 + 26), "Before: ~5.72M USDT", font=font(FONT_B, 12), fill=(94, 234, 212))
+    d.text((tx0 + 30, ty1 - 34), "After: ~76 USDT", font=font(FONT_B, 12), fill=ink)
+    tw = d.textlength("IBS/USDT pool", font=font(FONT_B, 13)); d.text(((tx0 + tx1) / 2 - tw / 2, ty0 - 24), "IBS/USDT pool", font=font(FONT_B, 13), fill=ink)
+    # outflow arrow
+    d.line([(tx1, ty1 - 30), (300, ty1 - 30)], fill=red, width=6)
+    d.polygon([(310, ty1 - 30), (294, ty1 - 41), (294, ty1 - 19)], fill=red)
+    # right side
+    d.text((330, 24), "BNB CHAIN EXPLOIT · NOV. 29", font=font(FONT_B, 13), fill=yel)
+    paste_contain(base, bnb, (578, 14, 40, 40), pad=0)
+    d = Draw(base)
+    d.text((330, 46), "Pots Money (IBS)", font=font(FONT_B, 22), fill=ink)
+    mints = [("04:47 UTC", "+1,000,000,000 IBS minted", "5,710,306 USDT out"),
+             ("+62 seconds", "+100,000,000,000 IBS minted", "14,213 USDT out")]
+    for i, (t, m, o) in enumerate(mints):
+        y = 90 + i * 70
+        d.rounded_rectangle([330, y, 616, y + 60], radius=10, fill=(10, 52, 50), outline=(45, 120, 110), width=1)
+        d.text((342, y + 8), t, font=font(FONT_B, 11), fill=mute)
+        d.text((342, y + 23), m, font=font(FONT_B, 13), fill=ink)
+        d.text((342, y + 41), o, font=font(FONT_B, 12), fill=red)
+    d.rounded_rectangle([330, 236, 616, 290], radius=10, fill=(69, 10, 10), outline=(153, 27, 27), width=1)
+    d.text((342, 244), "IBS price", font=font(FONT_B, 11), fill=(254, 202, 202))
+    d.text((342, 262), "~$4.40  >  ~$0.00000008", font=font(FONT_B, 15), fill=ink)
+    d.text((330, 304), "Data: on-chain reads via Bitcoin.com News, CryptoWatchDesk", font=font(FONT_R, 9), fill=mute)
+    d.text((330, 320), "Logo: BNB (Wikimedia Commons), identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "BNB, native cryptocurrency for the Binance Smart Chain.svg", "license": "CC BY-SA 4.0 (logo)", "url": "https://commons.wikimedia.org/wiki/File:BNB,_native_cryptocurrency_for_the_Binance_Smart_Chain.svg", "credit": "BNB Chain"},
+        {"file": "Bitcoin.com News, Nov. 29, 2026", "license": "Facts cited", "url": "https://news.bitcoin.com/security/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit/", "credit": "Bitcoin.com News"},
+        {"file": "CryptoWatchDesk on-chain reads, Nov. 29, 2026", "license": "Facts cited", "url": "https://cryptowatchdesk.com/news/security-alert-pots-money-ibs-privileged-account-mints-1-billion-pancakeswap-pool-5-72-million-usdt", "credit": "CryptoWatchDesk"},
+        {"file": "The Defiant, Nov. 29, 2026", "license": "Facts cited", "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades", "credit": "The Defiant"},
+    ], "note": "Editorial diagram; pool level drawn schematically; logo for identification only."}
+
+
 BUILDERS = {
+    "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026": thumb_tmtg_note_deadline,
+    "pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026": thumb_pots_pool_drain,
     "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026": thumb_ios_update_warning,
     "bitcoin-held-at-a-loss-record-11-1-million-btc-near-59000-nov-2026": thumb_btc_held_at_loss,
     "bitcoin-etfs-record-5-78-billion-november-outflows-whales-add-121000-btc-nov-2026": thumb_etf578_whales,
