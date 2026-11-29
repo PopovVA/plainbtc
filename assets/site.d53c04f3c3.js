@@ -97,20 +97,25 @@
       if (lv !== lastLens) { lastLens = lv; art.style.setProperty("--lens", lv + "%"); }
     };
     // 30 frames a second is plenty for a slow wave and halves the main-thread work
-    let lastLens = "", lastFrame = 0;
+    // It also rests when nobody interacts: moving for 6 s after load, scroll or pointer, then still.
+    let lastLens = "", lastFrame = 0, awakeUntil = performance.now() + 6000;
     const tick = (now) => {
       if (now - lastFrame >= 32) { lastFrame = now; t += 0.022; draw(); }
-      raf = seen && !document.hidden ? requestAnimationFrame(tick) : 0;
+      const settled = Math.abs(target - lens) < 0.002;
+      raf = seen && !document.hidden && (now < awakeUntil || !settled) ? requestAnimationFrame(tick) : 0;
     };
-    const wake = () => { if (!raf && !reduce && seen && !document.hidden) raf = requestAnimationFrame(tick); };
+    const wake = () => {
+      awakeUntil = performance.now() + 6000;
+      if (!raf && !reduce && seen && !document.hidden) raf = requestAnimationFrame(tick);
+    };
     size(); draw();
     window.addEventListener("resize", () => { size(); draw(); }, { passive: true });
     if (!reduce) {
       if ("IntersectionObserver" in window) new IntersectionObserver((es) => { seen = es[0].isIntersecting; wake(); }).observe(art);
       document.addEventListener("visibilitychange", wake);
-      scrollJobs.push((y) => { base = 0.6 - clamp(y / (window.innerHeight * 0.75)) * 0.4; if (!hovering) target = base; });
+      scrollJobs.push((y) => { base = 0.6 - clamp(y / (window.innerHeight * 0.75)) * 0.4; if (!hovering) target = base; wake(); });
       if (fine) {
-        art.addEventListener("pointermove", (e) => { hovering = true; target = clamp((e.clientX - art.getBoundingClientRect().left) / w, 0.06, 0.94); });
+        art.addEventListener("pointermove", (e) => { hovering = true; target = clamp((e.clientX - art.getBoundingClientRect().left) / w, 0.06, 0.94); wake(); });
         art.addEventListener("pointerleave", () => { hovering = false; target = base; });
       }
       wake();
