@@ -34,14 +34,32 @@ const num = (v) => {
 };
 const pct = (last, open) => (last && open ? ((last - open) / open) * 100 : null);
 
-async function getJSON(url) {
-  const r = await fetch(url, {
-    headers: { Accept: "application/json", "User-Agent": "PlainBTC-prices/1.0 (+https://plainbtc.com/prices/)" },
-    signal: AbortSignal.timeout(TIMEOUT),
-    cf: { cacheTtl: 10, cacheEverything: true },
-  });
-  if (!r.ok) throw new Error(`${new URL(url).hostname} ${r.status}`);
-  return r.json();
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function getJSON(url, timeout = TIMEOUT, retries = 0) {
+  for (let i = 0; ; i++) {
+    const r = await fetch(url, {
+      headers: { Accept: "application/json", "User-Agent": "PlainBTC-prices/1.0 (+https://plainbtc.com/prices/)" },
+      signal: AbortSignal.timeout(timeout),
+      cf: { cacheTtl: 10, cacheEverything: true },
+    });
+    if (r.status === 429 && i < retries) { await sleep(600); continue; }
+    if (!r.ok) throw new Error(`${new URL(url).hostname} ${r.status}`);
+    return r.json();
+  }
+}
+
+// Binance blocks some regions, including Cloudflare locations that serve US readers: after a failure,
+// skip it for 10 minutes instead of waiting on it in every snapshot.
+let binanceDownUntil = 0;
+async function binanceJSON(url) {
+  if (Date.now() < binanceDownUntil) throw new Error("binance skipped");
+  try {
+    return await getJSON(url, 2500);
+  } catch (e) {
+    binanceDownUntil = Date.now() + 600000;
+    throw e;
+  }
 }
 
 /* Each fetcher returns { SYM: { price, change, high, low, vol, pair } } for the coins it has.
@@ -50,7 +68,7 @@ async function getJSON(url) {
 
 async function binance() {
   const syms = COINS.map((c) => `"${c.sym}USDT"`).join(",");
-  const rows = await getJSON(`https://data-api.binance.vision/api/v3/ticker/24hr?symbols=[${encodeURIComponent(syms)}]`);
+  const rows = await binanceJSON(`https://data-api.binance.vision/api/v3/ticker/24hr?symbols=[${encodeURIComponent(syms)}]`);
   const out = {};
   for (const r of rows) {
     const sym = r.symbol.replace(/USDT$/, "");
@@ -128,22 +146,49 @@ async function bybit() {
   return out;
 }
 
-/* Hourly closes for the last 24 hours (Binance, with Kraken as a fallback) for the sparklines. */
+/* Hourly closes for the last 24 hours for the sparklines: Binance, else Coinbase, else Kraken.
+   They change once an hour, so they are kept for 5 minutes apart from the 30-second price snapshot. */
+const SPARK_TTL = 300;
+const SPARK_KEY = "https://plainbtc.com/__cache/sparks-v2";
+let sparkMemo = null;
+
+async function sparkFor(c) {
+  try {
+    const k = await binanceJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${c.sym}USDT&interval=1h&limit=25`);
+    return k.map((r) => parseFloat(r[4])).filter(Number.isFinite);
+  } catch (_) { /* next source */ }
+  try {
+    const end = Date.now(), start = end - 25 * 3600000;
+    const rows = await getJSON(`https://api.exchange.coinbase.com/products/${c.sym}-USD/candles?granularity=3600&start=${new Date(start).toISOString()}&end=${new Date(end).toISOString()}`, TIMEOUT, 2);
+    if (Array.isArray(rows) && rows.length > 1) return rows.map((r) => r[4]).reverse();
+  } catch (_) { /* next source */ }
+  const since = Math.floor(Date.now() / 1000) - 25 * 3600;
+  const j = await getJSON(`https://api.kraken.com/0/public/OHLC?pair=${c.kraken}&interval=60&since=${since}`, TIMEOUT, 1);
+  const key = Object.keys(j.result || {}).find((x) => x !== "last");
+  return key ? j.result[key].map((r) => parseFloat(r[4])).filter(Number.isFinite).slice(-25) : [];
+}
+
 async function sparks() {
-  const out = {};
-  await Promise.all(COINS.map(async (c) => {
+  const now = Math.floor(Date.now() / 1000);
+  if (sparkMemo && now - sparkMemo.ts < SPARK_TTL) return sparkMemo.data;
+  const cache = typeof caches !== "undefined" ? caches.default : null;
+  if (cache) {
     try {
-      const k = await getJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${c.sym}USDT&interval=1h&limit=25`);
-      out[c.sym] = k.map((r) => parseFloat(r[4])).filter(Number.isFinite);
-    } catch (_) {
-      try {
-        const since = Math.floor(Date.now() / 1000) - 25 * 3600;
-        const j = await getJSON(`https://api.kraken.com/0/public/OHLC?pair=${c.kraken}&interval=60&since=${since}`);
-        const key = Object.keys(j.result || {}).find((x) => x !== "last");
-        if (key) out[c.sym] = j.result[key].map((r) => parseFloat(r[4])).filter(Number.isFinite).slice(-25);
-      } catch (_) { /* no sparkline */ }
-    }
-  }));
+      const hit = await cache.match(SPARK_KEY);
+      if (hit) { const d = await hit.json(); if (now - d.ts < SPARK_TTL) { sparkMemo = d; return d.data; } }
+    } catch (_) { /* refetch */ }
+  }
+  const out = {};
+  // three coins at a time: shared Cloudflare IPs run into the exchanges' rate limits with eight at once
+  for (let i = 0; i < COINS.length; i += 3) {
+    await Promise.all(COINS.slice(i, i + 3).map(async (c) => {
+      try { const s = await sparkFor(c); if (s.length > 1) out[c.sym] = s; } catch (_) { /* no sparkline */ }
+    }));
+  }
+  if (Object.keys(out).length === COINS.length) {
+    sparkMemo = { ts: now, data: out };
+    if (cache) cache.put(SPARK_KEY, new Response(JSON.stringify(sparkMemo), { headers: { "Cache-Control": `max-age=${SPARK_TTL}` } })).catch(() => {});
+  }
   return out;
 }
 

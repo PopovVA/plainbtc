@@ -28,21 +28,40 @@ const TIMEOUT = 5000;
 const dayMs = (iso) => Date.parse(iso + "T00:00:00Z");
 const isoDay = (ms) => new Date(ms).toISOString().slice(0, 10);
 
-async function getJSON(url) {
-  const r = await fetch(url, {
-    headers: { Accept: "application/json", "User-Agent": "PlainBTC-prices/1.0 (+https://plainbtc.com/prices/)" },
-    signal: AbortSignal.timeout(TIMEOUT),
-  });
-  if (!r.ok) throw new Error(`${new URL(url).hostname} ${r.status}`);
-  return r.json();
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function getJSON(url, timeout = TIMEOUT, retries = 1) {
+  for (let i = 0; ; i++) {
+    const r = await fetch(url, {
+      headers: { Accept: "application/json", "User-Agent": "PlainBTC-prices/1.0 (+https://plainbtc.com/prices/)" },
+      signal: AbortSignal.timeout(timeout),
+    });
+    if (r.status === 429 && i < retries) { await sleep(700); continue; } // shared Cloudflare IPs hit rate limits
+    if (!r.ok) throw new Error(`${new URL(url).hostname} ${r.status}`);
+    return r.json();
+  }
 }
+
+// Binance blocks some regions, including Cloudflare locations that serve US readers. After a failure we skip it
+// for 10 minutes instead of waiting for a timeout on every request.
+let binanceDownUntil = 0;
 
 /* candles: [openTimeMs, open, high, low, close] ascending */
 async function binance(sym, interval, start, end) {
+  if (Date.now() < binanceDownUntil) throw new Error("binance skipped");
+  try {
+    return await binancePages(sym, interval, start, end);
+  } catch (e) {
+    binanceDownUntil = Date.now() + 600000;
+    throw e;
+  }
+}
+
+async function binancePages(sym, interval, start, end) {
   const out = [];
   let from = start;
   for (let page = 0; page < 8 && from < end; page++) {
-    const k = await getJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${sym}USDT&interval=${interval}&startTime=${from}&endTime=${end}&limit=1000`);
+    const k = await getJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${sym}USDT&interval=${interval}&startTime=${from}&endTime=${end}&limit=1000`, 2500, 0);
     if (!k.length) break;
     for (const r of k) out.push([r[0], +r[1], +r[2], +r[3], +r[4]]);
     from = k[k.length - 1][0] + 1;
@@ -53,13 +72,21 @@ async function binance(sym, interval, start, end) {
 
 async function coinbase(sym, gran, start, end) {
   const out = [];
-  const step = gran * 1000 * 300; // Coinbase returns at most 300 candles per request
-  const jobs = [];
-  for (let a = start; a < end && jobs.length < 16; a += step) {
+  // At most 300 candles per request, and both ends count: ask for 299 intervals at a time.
+  const step = gran * 1000 * 299;
+  const urls = [];
+  for (let a = start; a < end && urls.length < 16; a += step + gran * 1000) {
     const b = Math.min(end, a + step);
-    jobs.push(getJSON(`https://api.exchange.coinbase.com/products/${sym}-USD/candles?granularity=${gran}&start=${new Date(a).toISOString()}&end=${new Date(b).toISOString()}`));
+    urls.push(`https://api.exchange.coinbase.com/products/${sym}-USD/candles?granularity=${gran}&start=${new Date(a).toISOString()}&end=${new Date(b).toISOString()}`);
   }
-  for (const rows of await Promise.all(jobs)) for (const r of rows) out.push([r[0] * 1000, r[3], r[2], r[1], r[4]]);
+  // three requests at a time keeps us under Coinbase's public rate limit
+  for (let i = 0; i < urls.length; i += 3) {
+    const pages = await Promise.all(urls.slice(i, i + 3).map((u) => getJSON(u, TIMEOUT, 2)));
+    for (const rows of pages) {
+      if (!Array.isArray(rows)) throw new Error("coinbase " + JSON.stringify(rows).slice(0, 80));
+      for (const r of rows) out.push([r[0] * 1000, r[3], r[2], r[1], r[4]]);
+    }
+  }
   out.sort((x, y) => x[0] - y[0]);
   return out.filter((c, i) => i === 0 || c[0] !== out[i - 1][0]);
 }
