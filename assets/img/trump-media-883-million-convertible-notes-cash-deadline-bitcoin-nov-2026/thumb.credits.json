@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain (logo)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "Trump Media Q3 2026 earnings call (Form 425)",
+      "license": "Facts cited",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036171/djt20261109c_425.htm",
+      "credit": "Trump Media & Technology Group"
+    },
+    {
+      "file": "Trump Media release, Nov. 17, 2026",
+      "license": "Facts cited",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3404626/0/en/trump-media-repurchases-100-million-in-outstanding-convertible-notes.html",
+      "credit": "Trump Media & Technology Group"
+    },
+    {
+      "file": "Kraken XBT/USD ticker",
+      "license": "Public data",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ticker-information",
+      "credit": "Kraken, $60,610 at Nov. 29, 2026 19:10 UTC"
+    }
+  ],
+  "note": "Editorial graphic; no company logo; bitcoin value assumes holdings unchanged since Sept. 30.",
+  "slug": "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026",
+  "generated": "2026-11-29T19:07Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}
