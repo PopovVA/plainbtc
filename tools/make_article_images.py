@@ -7170,8 +7170,115 @@ def build_pots_exploit():
          "caption": tr_map(CAPTION_SOURCE, src="Bitcoin.com News, CryptoWatchDesk, The Defiant, TokenPost, Nov. 29, 2026")},
     ]
 
+CIRG_SLUG = "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026"
+MAATM_SLUG = "massachusetts-crypto-atm-ban-faces-jan-5-deadline-fbi-389-million-nov-2026"
+
+
+def build_cirg_review_group():
+    d = OUT / CIRG_SLUG
+    fact = make_fact_card(
+        d / "fact-21-cryptographers-cirg",
+        "cirg.org · Nov. 29, 2026",
+        "21 cryptographers",
+        "Formed the Cryptography Incident Review Group to advise on how to disclose a break. Its first statement is still \"forthcoming\"",
+        footer="Source: Cryptography Incident Review Group website (cirg.org)",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-rsa-vs-bitcoin-signatures",
+        "RSA vs. the cryptography bitcoin uses",
+        "RSA",
+        "Bitcoin",
+        [
+            ("Hard problem", "Factoring huge numbers", "Elliptic-curve discrete log (ECDSA, Schnorr); SHA-256 for mining"),
+            ("Used for", "Websites, email, older systems", "Signing transactions and proof-of-work"),
+            ("Rumored AI factoring", "Would matter (unproven)", "Not directly affected"),
+        ],
+        footer="Sources: Coinbase (Nov. 28), CoinDesk (Nov. 29, 2026)",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: 21 cryptographers formed the Cryptography Incident Review Group to advise on how to disclose a cryptographic break; its first statement is still listed as forthcoming", {
+            "es": "Tarjeta: 21 criptógrafos formaron el Cryptography Incident Review Group para asesorar sobre cómo divulgar una ruptura criptográfica; su primera declaración sigue figurando como próxima",
+            "pt": "Cartão: 21 criptógrafos formaram o Cryptography Incident Review Group para orientar sobre como divulgar uma quebra criptográfica; sua primeira declaração ainda aparece como futura",
+            "fr": "Fiche : 21 cryptographes ont formé le Cryptography Incident Review Group pour conseiller sur la manière de divulguer une faille cryptographique ; sa première déclaration est toujours annoncée comme à venir",
+            "de": "Faktenkarte: 21 Kryptografen gründeten die Cryptography Incident Review Group, die berät, wie ein kryptografischer Bruch offengelegt werden soll; ihre erste Stellungnahme ist weiterhin nur angekündigt",
+            "ru": "Карточка: 21 криптограф создал Cryptography Incident Review Group, чтобы консультировать, как раскрывать взлом криптографии; первое заявление группы пока значится как готовящееся",
+            "tr": "Bilgi kartı: 21 kriptograf, bir kriptografik kırılmanın nasıl duyurulacağı konusunda tavsiye vermek için Cryptography Incident Review Group'u kurdu; ilk açıklaması hâlâ yakında olarak görünüyor",
+            "id": "Kartu fakta: 21 kriptografer membentuk Cryptography Incident Review Group untuk memberi saran cara mengungkap pembobolan kriptografi; pernyataan pertamanya masih tercantum akan datang",
+            "ja": "ファクトカード：21人の暗号学者が、暗号の破綻をどう公表すべきか助言するCryptography Incident Review Groupを結成。最初の声明はまだ「近日公開」のまま",
+            "ko": "팩트 카드: 암호학자 21명이 암호 체계 붕괴를 어떻게 공개할지 조언하는 Cryptography Incident Review Group을 결성했다. 첫 성명은 아직 '공개 예정'으로만 표시돼 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Cryptography Incident Review Group (cirg.org), Nov. 29, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: RSA relies on the difficulty of factoring huge numbers and secures websites and email; bitcoin relies on elliptic-curve signatures (ECDSA and Schnorr) and SHA-256 for mining, so a rumored AI factoring advance would not directly affect it", {
+            "es": "Tarjeta comparativa: RSA se basa en la dificultad de factorizar números enormes y protege webs y correo; bitcoin usa firmas de curva elíptica (ECDSA y Schnorr) y SHA-256 para la minería, así que un supuesto avance de la IA en factorización no lo afectaría directamente",
+            "pt": "Cartão comparativo: o RSA depende da dificuldade de fatorar números enormes e protege sites e e-mails; o bitcoin usa assinaturas de curva elíptica (ECDSA e Schnorr) e SHA-256 na mineração, então um suposto avanço da IA em fatoração não o afetaria diretamente",
+            "fr": "Fiche comparative : RSA repose sur la difficulté de factoriser de très grands nombres et protège sites web et e-mails ; le bitcoin repose sur des signatures à courbe elliptique (ECDSA et Schnorr) et sur SHA-256 pour le minage, donc une avancée supposée de l'IA en factorisation ne le toucherait pas directement",
+            "de": "Vergleichskarte: RSA beruht auf der Schwierigkeit, riesige Zahlen zu faktorisieren, und schützt Websites und E-Mails; Bitcoin nutzt Signaturen auf elliptischen Kurven (ECDSA und Schnorr) sowie SHA-256 beim Mining, ein angeblicher KI-Durchbruch beim Faktorisieren träfe es also nicht direkt",
+            "ru": "Сравнительная карточка: RSA опирается на сложность разложения огромных чисел на множители и защищает сайты и почту; биткоин использует подписи на эллиптических кривых (ECDSA и Schnorr) и SHA-256 для майнинга, поэтому слухи о прорыве ИИ в факторизации напрямую его не затрагивают",
+            "tr": "Karşılaştırma kartı: RSA dev sayıları çarpanlarına ayırmanın zorluğuna dayanır ve web sitelerini ile e-postayı korur; bitcoin eliptik eğri imzaları (ECDSA ve Schnorr) ile madencilikte SHA-256 kullanır, bu yüzden yapay zekânın çarpanlara ayırmada iddia edilen atılımı onu doğrudan etkilemez",
+            "id": "Kartu perbandingan: RSA bergantung pada sulitnya memfaktorkan bilangan sangat besar dan melindungi situs web serta email; bitcoin memakai tanda tangan kurva eliptik (ECDSA dan Schnorr) dan SHA-256 untuk penambangan, jadi rumor terobosan AI dalam faktorisasi tidak langsung memengaruhinya",
+            "ja": "比較カード：RSAは巨大な数の素因数分解の難しさに基づき、ウェブサイトやメールを守る。ビットコインは楕円曲線署名（ECDSAとSchnorr）とマイニング用のSHA-256を使うため、噂されるAIの素因数分解の進展は直接には影響しない",
+            "ko": "비교 카드: RSA는 거대한 수의 소인수분해가 어렵다는 점에 기대 웹사이트와 이메일을 보호한다. 비트코인은 타원곡선 서명(ECDSA, 슈노르)과 채굴용 SHA-256을 쓰므로, 소문으로 도는 AI의 소인수분해 진전은 비트코인에 직접 영향을 주지 않는다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026")},
+    ]
+
+
+def build_ma_atm_ban():
+    d = OUT / MAATM_SLUG
+    fact = make_fact_card(
+        d / "fact-388-9-million-kiosk-scam-losses-2025",
+        "FBI IC3 · 2025 data",
+        "$388,981,267",
+        "Reported U.S. losses in 13,460 complaints involving crypto kiosks in 2025, up 58% from 2024",
+        footer="Source: FBI Internet Crime Complaint Center, kiosk data by state (May 15, 2026)",
+    )
+    states = ["Texas", "Florida", "California", "Illinois", "New Jersey", "Massachusetts"]
+    vals = [56.802197, 32.765444, 24.017535, 20.077277, 17.873478, 6.834561]
+    chart = make_bar_chart(
+        d / "chart-fbi-kiosk-losses-by-state-2025",
+        states,
+        vals,
+        "Crypto kiosk scam losses reported to the FBI in 2025 ($ millions)",
+        colors=["#60a5fa"] * 5 + ["#f7931a"],
+        h=630,
+        value_fmt=lambda v: f"${v:,.1f}M",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Americans reported $388,981,267 in losses in 13,460 FBI complaints involving crypto kiosks in 2025, up 58% from 2024", {
+            "es": "Tarjeta: los estadounidenses denunciaron pérdidas de 388.981.267 dólares en 13.460 quejas al FBI relacionadas con cajeros de criptomonedas en 2025, un 58% más que en 2024",
+            "pt": "Cartão: americanos relataram perdas de US$ 388.981.267 em 13.460 queixas ao FBI envolvendo caixas eletrônicos de cripto em 2025, alta de 58% sobre 2024",
+            "fr": "Fiche : les Américains ont déclaré 388 981 267 dollars de pertes dans 13 460 plaintes au FBI liées aux distributeurs de cryptomonnaies en 2025, soit 58 % de plus qu'en 2024",
+            "de": "Faktenkarte: US-Bürger meldeten 2025 in 13.460 FBI-Beschwerden zu Krypto-Automaten Verluste von 388.981.267 US-Dollar, 58 % mehr als 2024",
+            "ru": "Карточка: в 2025 году американцы сообщили ФБР о потерях на 388 981 267 долларов в 13 460 жалобах, связанных с криптоматами, это на 58% больше, чем в 2024 году",
+            "tr": "Bilgi kartı: Amerikalılar 2025'te kripto ATM'leriyle ilgili 13.460 FBI şikâyetinde 388.981.267 dolar kayıp bildirdi; bu 2024'e göre %58 artış",
+            "id": "Kartu fakta: warga AS melaporkan kerugian 388.981.267 dolar dalam 13.460 pengaduan ke FBI terkait ATM kripto pada 2025, naik 58% dari 2024",
+            "ja": "ファクトカード：2025年、暗号資産ATMに関するFBIへの苦情は13,460件、報告された損失は3億8898万1267ドルで、2024年から58%増加",
+            "ko": "팩트 카드: 2025년 미국인들은 암호화폐 ATM 관련 FBI 신고 13,460건에서 3억 8,898만 1,267달러의 손실을 보고했으며, 이는 2024년보다 58% 늘어난 수치다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FBI Internet Crime Complaint Center, cryptocurrency kiosk data by state, May 15, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of 2025 crypto kiosk scam losses reported to the FBI: Texas $56.8 million, Florida $32.8 million, California $24.0 million, Illinois $20.1 million, New Jersey $17.9 million and Massachusetts $6.8 million", {
+            "es": "Gráfico de barras de las pérdidas por estafas con cajeros de cripto denunciadas al FBI en 2025: Texas 56,8 millones de dólares, Florida 32,8 millones, California 24,0 millones, Illinois 20,1 millones, Nueva Jersey 17,9 millones y Massachusetts 6,8 millones",
+            "pt": "Gráfico de barras das perdas com golpes em caixas de cripto relatadas ao FBI em 2025: Texas US$ 56,8 milhões, Flórida US$ 32,8 milhões, Califórnia US$ 24,0 milhões, Illinois US$ 20,1 milhões, Nova Jersey US$ 17,9 milhões e Massachusetts US$ 6,8 milhões",
+            "fr": "Graphique en barres des pertes liées aux arnaques par distributeurs de cryptos déclarées au FBI en 2025 : Texas 56,8 millions de dollars, Floride 32,8 millions, Californie 24,0 millions, Illinois 20,1 millions, New Jersey 17,9 millions et Massachusetts 6,8 millions",
+            "de": "Balkendiagramm der 2025 beim FBI gemeldeten Verluste durch Betrug über Krypto-Automaten: Texas 56,8 Mio. US-Dollar, Florida 32,8 Mio., Kalifornien 24,0 Mio., Illinois 20,1 Mio., New Jersey 17,9 Mio. und Massachusetts 6,8 Mio.",
+            "ru": "Столбчатая диаграмма потерь от мошенничества через криптоматы, о которых сообщили ФБР в 2025 году: Техас 56,8 млн долларов, Флорида 32,8 млн, Калифорния 24,0 млн, Иллинойс 20,1 млн, Нью-Джерси 17,9 млн и Массачусетс 6,8 млн",
+            "tr": "2025'te FBI'a bildirilen kripto ATM dolandırıcılığı kayıplarının çubuk grafiği: Teksas 56,8 milyon dolar, Florida 32,8 milyon, Kaliforniya 24,0 milyon, Illinois 20,1 milyon, New Jersey 17,9 milyon ve Massachusetts 6,8 milyon",
+            "id": "Grafik batang kerugian penipuan lewat ATM kripto yang dilaporkan ke FBI pada 2025: Texas 56,8 juta dolar, Florida 32,8 juta, California 24,0 juta, Illinois 20,1 juta, New Jersey 17,9 juta, dan Massachusetts 6,8 juta",
+            "ja": "2025年にFBIへ報告された暗号資産ATM詐欺の損失額の棒グラフ：テキサス5680万ドル、フロリダ3280万ドル、カリフォルニア2400万ドル、イリノイ2010万ドル、ニュージャージー1790万ドル、マサチューセッツ680万ドル",
+            "ko": "2025년 FBI에 보고된 암호화폐 ATM 사기 손실 막대그래프: 텍사스 5,680만 달러, 플로리다 3,280만 달러, 캘리포니아 2,400만 달러, 일리노이 2,010만 달러, 뉴저지 1,790만 달러, 매사추세츠 680만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="FBI Internet Crime Complaint Center, 2025 kiosk complaint data by state")},
+    ]
+
+
 
 BUILDERS = {
+    "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026": "cirg",
+    "massachusetts-crypto-atm-ban-faces-jan-5-deadline-fbi-389-million-nov-2026": "maatm",
     "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026": "tmtgnotes",
     "pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026": "potsibs",
     "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026": "ioswarn",
@@ -7299,6 +7406,10 @@ def build_slug(slug: str, btc=None):
     key = BUILDERS[slug]
     if key == "tmtgnotes":
         figs = build_tmtg_notes()
+    elif key == "cirg":
+        figs = build_cirg_review_group()
+    elif key == "maatm":
+        figs = build_ma_atm_ban()
     elif key == "potsibs":
         figs = build_pots_exploit()
     elif key == "ioswarn":

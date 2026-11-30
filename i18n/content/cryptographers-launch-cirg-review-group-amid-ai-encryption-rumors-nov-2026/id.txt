@@ -1,0 +1,63 @@
+title: Para kriptografer terkemuka membentuk kelompok peninjau di tengah rumor bahwa AI telah membobol enkripsi
+page_title: Kriptografer meluncurkan CIRG di tengah rumor AI dan enkripsi
+description: 21 kriptografer ternama meluncurkan Cryptography Incident Review Group untuk menangani pengungkapan kemajuan dalam pemecahan kode. Belum ada pembobolan yang ditunjukkan, dan Coinbase mengatakan tidak melihat ancaman langsung bagi tanda tangan bitcoin.
+og_description: 21 kriptografer dari Stanford, MIT, Johns Hopkins, dan kampus lain membentuk CIRG untuk memberi saran cara mengungkap pembobolan kriptografi. Pernyataan pertamanya masih tertunda. Coinbase mengatakan belum ada yang menunjukkan pembobolan praktis atas tanda tangan blockchain besar mana pun.
+label: Keamanan
+summary: Sekelompok 21 kriptografer terkemuka meluncurkan Cryptography Incident Review Group pada hari Minggu untuk memberi saran tentang cara mengungkap kemajuan dalam pemecahan kode, setelah berhari-hari beredar rumor di internet bahwa laboratorium AI telah membobol enkripsi yang banyak dipakai. Kelompok itu belum menyebut insiden apa pun, dan Coinbase mengatakan belum ada yang secara publik menunjukkan pembobolan praktis atas skema tanda tangan blockchain besar mana pun.
+===
+
+Dua puluh satu kriptografer ternama membentuk kelompok baru untuk meninjau kemajuan dalam pemecahan kode dan memberi saran tentang cara mengungkapkannya, sementara rumor menyebar di internet bahwa laboratorium kecerdasan buatan (AI) mungkin telah menemukan cara mengalahkan enkripsi yang banyak digunakan. Cryptography Incident Review Group, atau CIRG, menarik banyak perhatian pada Minggu, 29 November.
+
+[Situs web](L1) kelompok itu menyebut tujuannya adalah "meninjau dan membantu menavigasi kemajuan kriptanalitik". Situs itu menambahkan: "Kami memberi saran tentang cara mengungkap pembobolan, berkomunikasi dengan pihak yang terdampak, dan merencanakan ketahanan kriptografi." Kriptanalisis adalah studi tentang serangan terhadap kode, jadi kelompok ini bersiap menghadapi saat ditemukannya kelemahan serius.
+
+!takeaways
+- CIRG mencantumkan 21 anggota, termasuk Dan Boneh (Stanford), Matthew Green (Johns Hopkins), serta Yael Tauman Kalai dan Vinod Vaikuntanathan dari MIT.
+- Pernyataan pertamanya ditandai "akan datang". Situs itu tidak menyebut sistem yang dibobol, makalah, atau laboratorium AI mana pun.
+- Coinbase mengatakan pada 28 November bahwa belum ada yang secara publik menunjukkan pembobolan praktis atas skema tanda tangan blockchain besar mana pun.
+- Bitcoin tidak memakai enkripsi RSA, jadi cara yang lebih cepat untuk memfaktorkan bilangan besar tidak dengan sendirinya membuka dompet bitcoin.
+
+!figure:fact
+
+## Siapa saja anggotanya
+
+Daftar anggotanya bak daftar tokoh kriptografi modern. Selain Boneh, Green, Kalai, dan Vaikuntanathan, ada Nadia Heninger (UC San Diego dan Inria Saclay), Chris Peikert (University of Michigan), Ryan Williams (MIT), dan Vadim Lyubashevsky (IBM Research). Para anggota bergabung secara pribadi, dan afiliasi mereka dicantumkan hanya untuk identifikasi, menurut situs itu.
+
+Situs itu viral setelah Steve Weis, insinyur Anthropic yang menangani kriptografi dan keamanan, membagikannya di X. Ia kemudian menjelaskan bahwa "ini adalah kelompok peninjau independen untuk pekerjaan kriptografi, bukan kelompok Anthropic", lapor [CoinDesk](L2). [CyberScoop](L3) mencatat bahwa situs itu tidak menjelaskan bagaimana kelompok memilih insiden yang ditinjau atau apakah pekerjaannya terkait dengan perdebatan AI saat ini.
+
+## Dari mana rumor itu berasal
+
+Selama sekitar dua pekan, unggahan di media sosial mengklaim bahwa laboratorium AI menemukan cara baru untuk memecahkan soal matematika sulit yang melindungi data. Klaim paling ramai adalah bahwa sebuah laboratorium bisa memfaktorkan bilangan raksasa dengan cepat, yang akan mengancam RSA, sistem lama yang banyak dipakai untuk mengamankan situs web dan email. Kepala riset Galaxy Digital, Alex Thorn, menelusuri spekulasi itu hingga unggahan yang dimulai pada 15 November, menurut CoinDesk.
+
+Ilmuwan komputer Scott Aaronson dari University of Texas menambah panas suasana ketika menulis di blognya bahwa laboratorium akan segera merilis hasil besar dalam kriptanalisis teoretis. Ia juga menulis bahwa hasil itu tidak akan membuat sistem yang kini dipakai berada dalam bahaya langsung, dan mengatakan tidak punya informasi konkret yang mendukung rumor yang lebih liar.
+
+Vaikuntanathan, anggota CIRG, mengimbau kehati-hatian di X pada hari Minggu. "Belakangan ada arus spekulasi yang terus-menerus di media sosial tentang laboratorium AI yang membobol kriptografi. Sebagian dibesar-besarkan, sebagian lagi sepenuhnya keliru," tulisnya. Sarannya untuk bidang ini: "Siapkan Rencana B dan Rencana C sebelum Rencana A gagal."
+
+!figure:compare
+
+!mid_cta
+
+## Apa kata Coinbase
+
+Pada hari Sabtu, [Coinbase](L4) menerbitkan pernyataan untuk nasabahnya. "Saat ini kami tidak meyakini adanya terobosan AI yang menimbulkan ancaman langsung dan praktis bagi kriptografi yang menjadi sandaran sistem modern saat ini," tulis bursa itu. Coinbase mengatakan para peneliti yang memakai AI baru-baru ini menerbitkan "sedikit perbaikan dalam faktorisasi yang memengaruhi RSA (yang tidak digunakan dalam blockchain)".
+
+Coinbase mengatakan pihaknya menyimpan sekitar 12% dari seluruh bitcoin yang ada dan aset senilai 377 miliar dolar AS di platformnya pada akhir kuartal ketiga. Perusahaan itu sedang membangun sistem kustodi yang bisa beralih ke metode tanda tangan pascakuantum baru saat jaringan mengadopsinya, tetapi menegaskan bahwa setiap blockchain menentukan sendiri tanda tangan yang diterimanya, sehingga setiap perubahan memerlukan kesepakatan di seluruh jaringan.
+
+## Apa artinya bagi pemegang bitcoin
+
+Bitcoin mengesahkan pembayaran dengan tanda tangan digital kurva eliptik (ECDSA, ditambah tanda tangan Schnorr sejak pembaruan Taproot 2021), dan penambangan bergantung pada fungsi hash SHA-256. Keduanya bertumpu pada soal matematika yang berbeda dari RSA. Ancaman yang lebih serius menurut para ahli adalah komputer kuantum besar yang menjalankan algoritma Shor, yang secara teori dapat membobol kedua jenis sistem. Mesin seperti itu belum ada saat ini. Jika suatu saat dibuat, koin yang kunci publiknya sudah terlihat di blockchain akan paling rentan.
+
+CEO Blockstream Adam Back, yang rancangan Hashcash-nya mengilhami penambangan bitcoin, berpendapat di X bahwa kemajuan yang dibicarakan kecil kemungkinannya merusak SHA-256 atau kurva eliptik. "Langit kriptografi tidak runtuh!" tulisnya, seperti dilaporkan [Bitcoin.com News](L5).
+
+Bagi pemula, langkah praktisnya tidak berubah: perbarui perangkat lunak dompet, lindungi frasa pemulihan Anda, hindari memakai ulang alamat jika dompet Anda memungkinkan, dan waspadai siapa pun yang memakai judul berita menakutkan untuk mendesak Anda memindahkan koin. Jika Anda membeli bitcoin di bursa teregulasi seperti [Coinbase](REF), gunakan autentikasi dua faktor yang kuat. Bitcoin diperdagangkan di sekitar 59.880 dolar AS di Kraken pada Minggu malam waktu AS. Kripto berisiko, dan ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Pernyataan pertama CIRG, dan apakah pernyataan itu menjelaskan hasil tertentu.
+- Makalah apa pun dari laboratorium AI tentang faktorisasi atau kriptanalisis lain, serta penilaian para ahli independen.
+- Kemajuan usulan untuk menambahkan tanda tangan pascakuantum ke bitcoin.
+
+!soft: Pelajari dasarnya: [Apa itu dompet kripto? Kustodian vs. kustodi mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

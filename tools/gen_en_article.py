@@ -16,6 +16,9 @@ ROOT = Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location("build_i18n", ROOT / "tools" / "build_i18n.py")
 b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)
+sys.path.insert(0, str(ROOT / "tools"))
+import build_prices  # noqa: E402
+b.PRICES = build_prices.Section(b)   # build_i18n sets this in main(); article heads need it
 
 EN_OVERRIDES = {
     "banner_text": "Offer for new U.S. customers; not available in Washington state; terms on Coinbase’s site.",

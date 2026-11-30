@@ -3821,8 +3821,110 @@ def thumb_pots_pool_drain():
         {"file": "The Defiant, Nov. 29, 2026", "license": "Facts cited", "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades", "credit": "The Defiant"},
     ], "note": "Editorial diagram; pool level drawn schematically; logo for identification only."}
 
+def thumb_cirg_review_group():
+    """Editorial diagram: 21 dots for the 21 listed CIRG members (cirg.org, Nov. 29, 2026), a padlock with the
+    group's still-unpublished statement, and an RSA vs. bitcoin signature panel (Coinbase blog Nov. 28; CoinDesk
+    Nov. 29). Bitcoin logo from Wikimedia Commons (public domain). No AI-lab or CIRG logo used."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(38, 24, 74), bottom=(10, 8, 26))
+    d = Draw(base)
+    ink, mute, vio, orange, grn = (243, 240, 255), (190, 180, 225), (167, 139, 250), (247, 147, 26), (74, 222, 128)
+    d.text((28, 22), "CRYPTOGRAPHY INCIDENT REVIEW GROUP", font=font(FONT_B, 13), fill=vio)
+    d.text((28, 42), "21 cryptographers, one pending statement", font=font(FONT_B, 21), fill=ink)
+    # 21 member dots (7 x 3)
+    for i in range(21):
+        cx, cy = 52 + (i % 7) * 36, 100 + (i // 7) * 36
+        d.ellipse([cx - 13, cy - 13, cx + 13, cy + 13], fill=(76, 56, 140), outline=vio, width=2)
+        d.ellipse([cx - 5, cy - 9, cx + 5, cy + 1], fill=ink)
+        d.pieslice([cx - 9, cy + 1, cx + 9, cy + 17], 180, 360, fill=ink)
+    d.text((32, 200), "Members serve in a personal capacity", font=font(FONT_R, 11), fill=mute)
+    # padlock
+    lx, ly = 420, 86
+    d.arc([lx + 18, ly - 6, lx + 92, ly + 66], 180, 360, fill=(203, 213, 225), width=11)
+    d.rectangle([lx + 18, ly + 28, lx + 29, ly + 44], fill=(203, 213, 225))
+    d.rectangle([lx + 81, ly + 28, lx + 92, ly + 44], fill=(203, 213, 225))
+    d.rounded_rectangle([lx, ly + 40, lx + 110, ly + 130], radius=12, fill=(250, 204, 21))
+    d.ellipse([lx + 45, ly + 64, lx + 65, ly + 84], fill=(66, 32, 6))
+    d.rectangle([lx + 51, ly + 78, lx + 59, ly + 106], fill=(66, 32, 6))
+    d.rounded_rectangle([lx - 30, ly + 140, lx + 170, ly + 166], radius=8, fill=(30, 22, 60), outline=(120, 100, 190), width=1)
+    tw = d.textlength("Statement: \"forthcoming\"", font=font(FONT_B, 12))
+    d.text((lx + 70 - tw / 2, ly + 146), "Statement: \"forthcoming\"", font=font(FONT_B, 12), fill=ink)
+    # RSA vs bitcoin strip
+    y0 = 262
+    d.rounded_rectangle([28, y0, 300, y0 + 50], radius=10, fill=(40, 30, 70), outline=(110, 90, 170), width=1)
+    d.text((40, y0 + 8), "RSA", font=font(FONT_B, 14), fill=ink)
+    d.text((40, y0 + 28), "factoring: target of the rumors", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([316, y0, 612, y0 + 50], radius=10, fill=(60, 36, 8), outline=(160, 100, 30), width=1)
+    paste_contain(base, btc, (322, y0 + 9, 32, 32), pad=0)
+    d = Draw(base)
+    d.text((360, y0 + 8), "Bitcoin: ECDSA / Schnorr + SHA-256", font=font(FONT_B, 12), fill=ink)
+    d.text((360, y0 + 28), "no practical break shown (Coinbase)", font=font(FONT_R, 11), fill=(253, 230, 190))
+    d.text((28, 326), "Sources: cirg.org; Coinbase blog (Nov. 28); CoinDesk (Nov. 29, 2026) · Bitcoin logo: Wikimedia Commons (public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "cirg.org member list, Nov. 29, 2026", "license": "Facts cited", "url": "https://cirg.org/", "credit": "Cryptography Incident Review Group"},
+        {"file": "Coinbase blog, Nov. 28, 2026", "license": "Facts cited", "url": "https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets", "credit": "Coinbase"},
+        {"file": "CoinDesk, Nov. 29, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; member figures are generic icons; no organization logo."}
+
+
+def thumb_ma_atm_deadline():
+    """Drawn crypto kiosk beside a Jan. 5, 2027 calendar page (Boston Herald, Nov. 29, 2026) and FBI IC3 2025 kiosk
+    figures (13,460 complaints, $388,981,267 losses; Massachusetts 296 complaints, $6,834,561). Bitcoin logo from
+    Wikimedia Commons (public domain). No state seal or operator logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(64, 38, 10), bottom=(20, 12, 6))
+    d = Draw(base)
+    ink, mute, amber, red = (255, 247, 237), (230, 200, 160), (251, 191, 36), (248, 113, 113)
+    # kiosk
+    kx, ky = 36, 30
+    d.rounded_rectangle([kx, ky, kx + 150, ky + 282], radius=16, fill=(30, 41, 59), outline=(100, 116, 139), width=2)
+    d.rounded_rectangle([kx + 14, ky + 16, kx + 136, ky + 112], radius=8, fill=(14, 116, 144))
+    paste_contain(base, btc, (kx + 51, ky + 30, 48, 48), pad=0)
+    d = Draw(base)
+    tw = d.textlength("BUY BITCOIN", font=font(FONT_B, 11)); d.text((kx + 75 - tw / 2, ky + 88), "BUY BITCOIN", font=font(FONT_B, 11), fill=ink)
+    d.rounded_rectangle([kx + 30, ky + 128, kx + 120, ky + 140], radius=4, fill=(15, 23, 42))
+    d.text((kx + 42, ky + 146), "INSERT CASH", font=font(FONT_B, 9), fill=(148, 163, 184))
+    for i in range(3):
+        for j in range(3):
+            d.rounded_rectangle([kx + 40 + j * 26, ky + 172 + i * 22, kx + 60 + j * 26, ky + 188 + i * 22], radius=3, fill=(71, 85, 105))
+    d.rounded_rectangle([kx + 20, ky + 250, kx + 130, ky + 270], radius=6, fill=(51, 65, 85))
+    # X mark (proposed ban)
+    d.line([(kx - 6, ky + 2), (kx + 156, ky + 284)], fill=red, width=7)
+    # calendar
+    cx0, cy0 = 230, 44
+    d.rounded_rectangle([cx0, cy0, cx0 + 150, cy0 + 170], radius=14, fill=(255, 255, 255))
+    d.rounded_rectangle([cx0, cy0, cx0 + 150, cy0 + 46], radius=14, fill=(220, 38, 38))
+    d.rectangle([cx0, cy0 + 30, cx0 + 150, cy0 + 46], fill=(220, 38, 38))
+    for x in (cx0 + 38, cx0 + 112):
+        d.rounded_rectangle([x - 5, cy0 - 10, x + 5, cy0 + 12], radius=4, fill=(68, 64, 60))
+    for t, y, f, c in (("JAN 2027", cy0 + 13, font(FONT_B, 16), (255, 255, 255)),
+                       ("5", cy0 + 52, font(FONT_B, 80), (24, 24, 27)),
+                       ("DEADLINE", cy0 + 144, font(FONT_B, 13), (82, 82, 91))):
+        tw = d.textlength(t, font=f); d.text((cx0 + 75 - tw / 2, y), t, font=f, fill=c)
+    d.text((230, 226), "Pass and sign the ban,", font=font(FONT_R, 12), fill=mute)
+    d.text((230, 244), "or refile next session", font=font(FONT_R, 12), fill=mute)
+    # FBI numbers
+    d.text((404, 40), "FBI IC3 · 2025 KIOSK DATA", font=font(FONT_B, 12), fill=amber)
+    rows = [("U.S. complaints", "13,460"), ("U.S. losses", "$389M"), ("Massachusetts", "296 / $6.8M")]
+    for i, (lab, val) in enumerate(rows):
+        y = 66 + i * 68
+        d.rounded_rectangle([404, y, 612, y + 58], radius=10, fill=(54, 32, 12), outline=(146, 96, 40), width=1)
+        d.text((416, y + 8), lab, font=font(FONT_R, 11), fill=mute)
+        d.text((416, y + 26), val, font=font(FONT_B, 21), fill=ink)
+    d.text((404, 280), "Losses up 58% vs. 2024", font=font(FONT_B, 12), fill=red)
+    d.text((36, 324), "Sources: Boston Herald (Nov. 29, 2026); FBI IC3 kiosk data by state · Bitcoin logo: Wikimedia Commons (public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Boston Herald via ArcaMax, Nov. 29, 2026", "license": "Facts cited", "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4354368", "credit": "Boston Herald"},
+        {"file": "FBI IC3 PSA I-051526-PSA", "license": "U.S. government data", "url": "https://www.ic3.gov/PSA/2026/PSA260515-2", "credit": "FBI Internet Crime Complaint Center"},
+    ], "note": "Editorial illustration; kiosk drawn generically; no operator or state logo."}
+
+
 
 BUILDERS = {
+    "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026": thumb_cirg_review_group,
+    "massachusetts-crypto-atm-ban-faces-jan-5-deadline-fbi-389-million-nov-2026": thumb_ma_atm_deadline,
     "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026": thumb_tmtg_note_deadline,
     "pots-money-ibs-exploit-5-7-million-governance-mint-bnb-chain-nov-2026": thumb_pots_pool_drain,
     "telegram-binance-apps-warn-outdated-iphones-update-ios-crypto-wallets-nov-2026": thumb_ios_update_warning,

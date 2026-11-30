@@ -1,0 +1,63 @@
+title: Des cryptographes de premier plan forment un groupe d'examen alors que circulent des rumeurs selon lesquelles l'IA aurait cassé le chiffrement
+page_title: Des cryptographes lancent le CIRG face aux rumeurs sur l'IA
+description: 21 cryptographes renommés ont lancé le Cryptography Incident Review Group pour encadrer la divulgation des avancées en cryptanalyse. Aucune faille n'a été démontrée, et Coinbase dit ne voir aucune menace immédiate pour les signatures du bitcoin.
+og_description: 21 cryptographes de Stanford, du MIT, de Johns Hopkins et d'autres établissements ont formé le CIRG pour conseiller sur la divulgation des failles cryptographiques. Sa première déclaration se fait attendre. Selon Coinbase, personne n'a montré de faille pratique dans les signatures d'une grande blockchain.
+label: Sécurité
+summary: Un groupe de 21 cryptographes de premier plan a lancé dimanche le Cryptography Incident Review Group pour conseiller sur la manière de divulguer les avancées en cassage de codes, après des jours de rumeurs en ligne selon lesquelles des laboratoires d'IA auraient cassé un chiffrement très répandu. Le groupe n'a encore cité aucun incident, et Coinbase affirme que personne n'a démontré publiquement de faille pratique dans le schéma de signature d'une grande blockchain.
+===
+
+Vingt et un cryptographes renommés ont formé un nouveau groupe chargé d'examiner les avancées en cassage de codes et de conseiller sur leur divulgation, alors que se répandent en ligne des rumeurs selon lesquelles des laboratoires d'intelligence artificielle (IA) auraient trouvé des moyens de venir à bout d'un chiffrement très utilisé. Le Cryptography Incident Review Group, ou CIRG, a attiré beaucoup d'attention le dimanche 29 novembre.
+
+Le [site web](L1) du groupe indique qu'il vise à « examiner les avancées cryptanalytiques et aider à s'y retrouver ». Il ajoute : « Nous conseillons sur la manière de divulguer une faille, de communiquer avec les personnes concernées et de planifier la résilience cryptographique. » La cryptanalyse est l'étude des attaques contre les codes : le groupe se prépare donc au moment où une faiblesse grave serait découverte.
+
+!takeaways
+- Le CIRG compte 21 membres, dont Dan Boneh (Stanford), Matthew Green (Johns Hopkins) ainsi que Yael Tauman Kalai et Vinod Vaikuntanathan du MIT.
+- Sa première déclaration est annoncée comme « à venir ». Le site ne nomme aucun système cassé, aucun article ni aucun laboratoire d'IA.
+- Coinbase a déclaré le 28 novembre que personne n'avait démontré publiquement de faille pratique dans le schéma de signature d'une grande blockchain.
+- Le bitcoin n'utilise pas le chiffrement RSA : une méthode plus rapide pour factoriser de grands nombres ne suffirait donc pas à elle seule à ouvrir des portefeuilles bitcoin.
+
+!figure:fact
+
+## Qui fait partie du groupe
+
+La liste des membres ressemble à un bottin de la cryptographie moderne. Outre Boneh, Green, Kalai et Vaikuntanathan, elle comprend Nadia Heninger (UC San Diego et Inria Saclay), Chris Peikert (Université du Michigan), Ryan Williams (MIT) et Vadim Lyubashevsky (IBM Research). Les membres siègent à titre personnel et leurs affiliations ne sont mentionnées qu'à des fins d'identification, précise le site.
+
+Le site est devenu viral après que Steve Weis, ingénieur chez Anthropic spécialisé en cryptographie et en sécurité, l'a partagé sur X. Il a ensuite précisé qu'il s'agit « d'un groupe d'examen indépendant pour les travaux de cryptographie, pas d'un groupe d'Anthropic », a rapporté [CoinDesk](L2). [CyberScoop](L3) a noté que le site n'explique ni comment le groupe choisit les incidents qu'il examine, ni si ses travaux sont liés au débat actuel sur l'IA.
+
+## D'où viennent les rumeurs
+
+Depuis environ deux semaines, des publications sur les réseaux sociaux affirment que des laboratoires d'IA ont trouvé de nouvelles façons de résoudre les problèmes mathématiques difficiles qui protègent les données. L'affirmation la plus bruyante veut qu'un laboratoire sache factoriser rapidement d'énormes nombres, ce qui menacerait RSA, un système plus ancien très utilisé pour sécuriser les sites web et les e-mails. Le responsable de la recherche de Galaxy Digital, Alex Thorn, fait remonter la spéculation à des messages apparus le 15 novembre, selon CoinDesk.
+
+L'informaticien Scott Aaronson, de l'Université du Texas, a jeté de l'huile sur le feu en écrivant sur son blog que les laboratoires publieraient bientôt un résultat majeur en cryptanalyse théorique. Il a aussi écrit que cela ne mettrait en danger imminent aucun système actuellement déployé, et a dit ne disposer d'aucune information concrète étayant les rumeurs les plus folles.
+
+Vaikuntanathan, membre du CIRG, a appelé à la prudence sur X dimanche. « Il y a ces derniers temps un flot continu de spéculations sur les réseaux sociaux au sujet de laboratoires d'IA qui casseraient la cryptographie. Certaines sont exagérées, d'autres carrément fausses », a-t-il écrit. Son conseil à la profession : « Ayez un plan B et un plan C prêts avant que le plan A ne cède. »
+
+!figure:compare
+
+!mid_cta
+
+## Ce que dit Coinbase
+
+Samedi, [Coinbase](L4) a publié un communiqué à l'intention de ses clients. « Nous ne pensons pas actuellement qu'il existe une avancée de l'IA représentant une menace immédiate et pratique pour la cryptographie sur laquelle reposent aujourd'hui les systèmes modernes », a écrit la plateforme. Elle a indiqué que des chercheurs utilisant l'IA avaient récemment publié « une légère amélioration de la factorisation qui concerne RSA (qui n'est pas utilisé dans les blockchains) ».
+
+Coinbase a dit détenir environ 12 % de tous les bitcoins existants et 377 milliards de dollars d'actifs sur sa plateforme à la fin du troisième trimestre. Elle développe des systèmes de conservation capables de passer à de nouvelles méthodes de signature post-quantiques à mesure que les réseaux les adoptent, mais a souligné que chaque blockchain décide des signatures qu'elle accepte : tout changement exige donc un accord à l'échelle du réseau.
+
+## Ce que cela signifie pour les détenteurs de bitcoin
+
+Le bitcoin autorise les paiements avec des signatures numériques à courbe elliptique (ECDSA, plus les signatures Schnorr depuis la mise à niveau Taproot de 2021), et le minage repose sur la fonction de hachage SHA-256. Ces outils reposent sur des problèmes mathématiques différents de ceux de RSA. La menace que les experts prennent le plus au sérieux est un grand ordinateur quantique exécutant l'algorithme de Shor, qui pourrait en théorie casser les deux types de systèmes. Une telle machine n'existe pas aujourd'hui. Si elle voyait le jour, les pièces dont les clés publiques sont déjà visibles sur la blockchain seraient les plus exposées.
+
+Le PDG de Blockstream, Adam Back, dont le système Hashcash a inspiré le minage du bitcoin, a fait valoir sur X que les avancées évoquées avaient peu de chances d'affecter SHA-256 ou les courbes elliptiques. « Le ciel de la cryptographie ne nous tombe pas sur la tête ! », a-t-il écrit, selon [Bitcoin.com News](L5).
+
+Pour les débutants, les gestes pratiques n'ont pas changé : tenez à jour le logiciel de votre portefeuille, protégez votre phrase de récupération, évitez de réutiliser des adresses lorsque votre portefeuille le permet et méfiez-vous de quiconque se sert de titres alarmistes pour vous pousser à déplacer vos pièces. Si vous achetez du bitcoin sur une plateforme régulée comme [Coinbase](REF), activez une authentification à deux facteurs solide. Le bitcoin s'échangeait autour de 59 880 dollars sur Kraken dimanche soir, heure des États-Unis. Les cryptos sont risquées, et ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- La première déclaration du CIRG, et si elle décrit un résultat précis.
+- Tout article d'un laboratoire d'IA sur la factorisation ou une autre cryptanalyse, et l'avis d'experts indépendants.
+- L'avancée des propositions visant à ajouter des signatures post-quantiques au bitcoin.
+
+!soft: Les bases : [Qu'est-ce qu'un portefeuille crypto ? Dépositaire ou auto-conservation](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

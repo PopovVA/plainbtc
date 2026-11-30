@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fact",
+    "file": "fact-21-cryptographers-cirg.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: 21 cryptographers formed the Cryptography Incident Review Group to advise on how to disclose a cryptographic break; its first statement is still listed as forthcoming",
+      "es": "Tarjeta: 21 criptógrafos formaron el Cryptography Incident Review Group para asesorar sobre cómo divulgar una ruptura criptográfica; su primera declaración sigue figurando como próxima",
+      "pt": "Cartão: 21 criptógrafos formaram o Cryptography Incident Review Group para orientar sobre como divulgar uma quebra criptográfica; sua primeira declaração ainda aparece como futura",
+      "fr": "Fiche : 21 cryptographes ont formé le Cryptography Incident Review Group pour conseiller sur la manière de divulguer une faille cryptographique ; sa première déclaration est toujours annoncée comme à venir",
+      "de": "Faktenkarte: 21 Kryptografen gründeten die Cryptography Incident Review Group, die berät, wie ein kryptografischer Bruch offengelegt werden soll; ihre erste Stellungnahme ist weiterhin nur angekündigt",
+      "ru": "Карточка: 21 криптограф создал Cryptography Incident Review Group, чтобы консультировать, как раскрывать взлом криптографии; первое заявление группы пока значится как готовящееся",
+      "tr": "Bilgi kartı: 21 kriptograf, bir kriptografik kırılmanın nasıl duyurulacağı konusunda tavsiye vermek için Cryptography Incident Review Group'u kurdu; ilk açıklaması hâlâ yakında olarak görünüyor",
+      "id": "Kartu fakta: 21 kriptografer membentuk Cryptography Incident Review Group untuk memberi saran cara mengungkap pembobolan kriptografi; pernyataan pertamanya masih tercantum akan datang",
+      "ja": "ファクトカード：21人の暗号学者が、暗号の破綻をどう公表すべきか助言するCryptography Incident Review Groupを結成。最初の声明はまだ「近日公開」のまま",
+      "ko": "팩트 카드: 암호학자 21명이 암호 체계 붕괴를 어떻게 공개할지 조언하는 Cryptography Incident Review Group을 결성했다. 첫 성명은 아직 '공개 예정'으로만 표시돼 있다"
+    },
+    "caption": {
+      "en": "Source: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "es": "Fuente: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "pt": "Fonte: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "fr": "Source : Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "de": "Quelle: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "ru": "Источник: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "tr": "Kaynak: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "id": "Sumber: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "ja": "出典: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026",
+      "ko": "출처: Cryptography Incident Review Group (cirg.org), Nov. 29, 2026"
+    }
+  },
+  {
+    "id": "compare",
+    "file": "compare-rsa-vs-bitcoin-signatures.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Comparison card: RSA relies on the difficulty of factoring huge numbers and secures websites and email; bitcoin relies on elliptic-curve signatures (ECDSA and Schnorr) and SHA-256 for mining, so a rumored AI factoring advance would not directly affect it",
+      "es": "Tarjeta comparativa: RSA se basa en la dificultad de factorizar números enormes y protege webs y correo; bitcoin usa firmas de curva elíptica (ECDSA y Schnorr) y SHA-256 para la minería, así que un supuesto avance de la IA en factorización no lo afectaría directamente",
+      "pt": "Cartão comparativo: o RSA depende da dificuldade de fatorar números enormes e protege sites e e-mails; o bitcoin usa assinaturas de curva elíptica (ECDSA e Schnorr) e SHA-256 na mineração, então um suposto avanço da IA em fatoração não o afetaria diretamente",
+      "fr": "Fiche comparative : RSA repose sur la difficulté de factoriser de très grands nombres et protège sites web et e-mails ; le bitcoin repose sur des signatures à courbe elliptique (ECDSA et Schnorr) et sur SHA-256 pour le minage, donc une avancée supposée de l'IA en factorisation ne le toucherait pas directement",
+      "de": "Vergleichskarte: RSA beruht auf der Schwierigkeit, riesige Zahlen zu faktorisieren, und schützt Websites und E-Mails; Bitcoin nutzt Signaturen auf elliptischen Kurven (ECDSA und Schnorr) sowie SHA-256 beim Mining, ein angeblicher KI-Durchbruch beim Faktorisieren träfe es also nicht direkt",
+      "ru": "Сравнительная карточка: RSA опирается на сложность разложения огромных чисел на множители и защищает сайты и почту; биткоин использует подписи на эллиптических кривых (ECDSA и Schnorr) и SHA-256 для майнинга, поэтому слухи о прорыве ИИ в факторизации напрямую его не затрагивают",
+      "tr": "Karşılaştırma kartı: RSA dev sayıları çarpanlarına ayırmanın zorluğuna dayanır ve web sitelerini ile e-postayı korur; bitcoin eliptik eğri imzaları (ECDSA ve Schnorr) ile madencilikte SHA-256 kullanır, bu yüzden yapay zekânın çarpanlara ayırmada iddia edilen atılımı onu doğrudan etkilemez",
+      "id": "Kartu perbandingan: RSA bergantung pada sulitnya memfaktorkan bilangan sangat besar dan melindungi situs web serta email; bitcoin memakai tanda tangan kurva eliptik (ECDSA dan Schnorr) dan SHA-256 untuk penambangan, jadi rumor terobosan AI dalam faktorisasi tidak langsung memengaruhinya",
+      "ja": "比較カード：RSAは巨大な数の素因数分解の難しさに基づき、ウェブサイトやメールを守る。ビットコインは楕円曲線署名（ECDSAとSchnorr）とマイニング用のSHA-256を使うため、噂されるAIの素因数分解の進展は直接には影響しない",
+      "ko": "비교 카드: RSA는 거대한 수의 소인수분해가 어렵다는 점에 기대 웹사이트와 이메일을 보호한다. 비트코인은 타원곡선 서명(ECDSA, 슈노르)과 채굴용 SHA-256을 쓰므로, 소문으로 도는 AI의 소인수분해 진전은 비트코인에 직접 영향을 주지 않는다"
+    },
+    "caption": {
+      "en": "Source: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "es": "Fuente: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "pt": "Fonte: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "fr": "Source : Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "de": "Quelle: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "ru": "Источник: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "tr": "Kaynak: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "id": "Sumber: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "ja": "出典: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026",
+      "ko": "출처: Coinbase blog, Nov. 28, 2026; CoinDesk, Nov. 29, 2026"
+    }
+  }
+]

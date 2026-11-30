@@ -1,0 +1,63 @@
+title: Destacados criptógrafos forman un grupo de revisión mientras circulan rumores de que la IA ha roto el cifrado
+page_title: Criptógrafos lanzan el CIRG ante rumores sobre la IA y el cifrado
+description: 21 conocidos criptógrafos lanzaron el Cryptography Incident Review Group para gestionar la divulgación de avances en el descifrado de códigos. No se ha demostrado ninguna ruptura, y Coinbase dice que no ve una amenaza inmediata para las firmas de bitcoin.
+og_description: 21 criptógrafos de Stanford, el MIT, Johns Hopkins y otras universidades formaron el CIRG para asesorar sobre cómo divulgar rupturas criptográficas. Su primera declaración sigue pendiente. Coinbase dice que nadie ha mostrado una ruptura práctica de las firmas de ninguna blockchain importante.
+label: Seguridad
+summary: Un grupo de 21 destacados criptógrafos lanzó el domingo el Cryptography Incident Review Group para asesorar sobre cómo divulgar avances en el descifrado de códigos, tras días de rumores en internet de que laboratorios de IA habían roto un cifrado muy usado. El grupo aún no ha nombrado ningún incidente, y Coinbase afirma que nadie ha demostrado públicamente una ruptura práctica del esquema de firmas de ninguna blockchain importante.
+===
+
+Veintiún conocidos criptógrafos han formado un nuevo grupo para revisar los avances en el descifrado de códigos y asesorar sobre cómo divulgarlos, mientras se extienden en internet rumores de que laboratorios de inteligencia artificial (IA) podrían haber encontrado formas de vencer un cifrado muy utilizado. El Cryptography Incident Review Group, o CIRG, atrajo mucha atención el domingo 29 de noviembre.
+
+El [sitio web](L1) del grupo dice que su objetivo es "revisar y ayudar a navegar los avances criptoanalíticos". Y añade: "Asesoramos sobre cómo divulgar una ruptura, comunicarse con los afectados y planificar la resiliencia criptográfica". El criptoanálisis es el estudio de los ataques contra los códigos, así que el grupo se prepara para el momento en que se encuentre una debilidad grave.
+
+!takeaways
+- El CIRG enumera 21 miembros, entre ellos Dan Boneh (Stanford), Matthew Green (Johns Hopkins) y Yael Tauman Kalai y Vinod Vaikuntanathan, del MIT.
+- Su primera declaración figura como "próxima". El sitio no menciona ningún sistema roto, artículo ni laboratorio de IA.
+- Coinbase dijo el 28 de noviembre que nadie ha demostrado públicamente una ruptura práctica del esquema de firmas de ninguna blockchain importante.
+- Bitcoin no usa el cifrado RSA, así que una forma más rápida de factorizar números grandes no abriría por sí sola las carteras de bitcoin.
+
+!figure:fact
+
+## Quién forma parte del grupo
+
+La lista de miembros parece un quién es quién de la criptografía moderna. Además de Boneh, Green, Kalai y Vaikuntanathan, incluye a Nadia Heninger (UC San Diego e Inria Saclay), Chris Peikert (Universidad de Michigan), Ryan Williams (MIT) y Vadim Lyubashevsky (IBM Research). Los miembros participan a título personal, y sus afiliaciones se indican solo a efectos de identificación, según el sitio.
+
+El sitio se hizo viral después de que Steve Weis, ingeniero de Anthropic que trabaja en criptografía y seguridad, lo compartiera en X. Más tarde aclaró que "es un grupo de revisión independiente para trabajos de criptografía, no un grupo de Anthropic", informó [CoinDesk](L2). [CyberScoop](L3) señaló que el sitio no explica cómo elige el grupo los incidentes que revisa ni si su trabajo está ligado al debate actual sobre la IA.
+
+## De dónde salieron los rumores
+
+Durante unas dos semanas, publicaciones en redes sociales han afirmado que laboratorios de IA encontraron nuevas formas de resolver los difíciles problemas matemáticos que protegen los datos. La afirmación más sonada es que un laboratorio puede factorizar números enormes con rapidez, lo que amenazaría a RSA, un sistema más antiguo muy usado para proteger webs y correo electrónico. El jefe de investigación de Galaxy Digital, Alex Thorn, situó el origen de la especulación en publicaciones que empezaron el 15 de noviembre, según CoinDesk.
+
+Scott Aaronson, informático de la Universidad de Texas, avivó el fuego al escribir en su blog que los laboratorios pronto publicarían un resultado importante en criptoanálisis teórico. También escribió que no pondría en peligro inminente ningún sistema desplegado actualmente, y dijo que no tenía información concreta que respaldara los rumores más exagerados.
+
+Vaikuntanathan, miembro del CIRG, pidió cautela en X el domingo. "Últimamente ha habido un flujo constante de especulación en redes sociales sobre laboratorios de IA que rompen la criptografía. Algunas cosas están exageradas, otras son directamente falsas", escribió. Su consejo para el sector: "Tened listos el plan B y el plan C antes de que falle el plan A".
+
+!figure:compare
+
+!mid_cta
+
+## Qué dice Coinbase
+
+El sábado, [Coinbase](L4) publicó un comunicado para sus clientes. "Actualmente no creemos que exista un avance de la IA que suponga una amenaza inmediata y práctica para la criptografía en la que se apoyan los sistemas modernos", escribió el exchange. Dijo que investigadores que usan IA publicaron hace poco "una leve mejora en la factorización que afecta a RSA (que no se usa en las blockchains)".
+
+Coinbase dijo que custodiaba alrededor del 12% de todos los bitcoins existentes y 377.000 millones de dólares en activos en su plataforma al cierre del tercer trimestre. Está desarrollando sistemas de custodia capaces de pasar a nuevos métodos de firma poscuánticos a medida que las redes los adopten, pero subrayó que cada blockchain decide qué firmas acepta, por lo que cualquier cambio requiere acuerdo en toda esa red.
+
+## Qué significa para quienes tienen bitcoin
+
+Bitcoin autoriza los pagos con firmas digitales de curva elíptica (ECDSA, más las firmas Schnorr desde la actualización Taproot de 2021), y la minería se basa en la función hash SHA-256. Estas se apoyan en problemas matemáticos distintos de los de RSA. La amenaza que los expertos toman más en serio es un gran ordenador cuántico que ejecute el algoritmo de Shor, que en teoría podría romper ambos tipos de sistemas. Hoy no existe una máquina así. Si llega a construirse, las monedas cuyas claves públicas ya son visibles en la blockchain serían las más expuestas.
+
+El CEO de Blockstream, Adam Back, cuyo diseño Hashcash inspiró la minería de bitcoin, sostuvo en X que los avances de los que se habla difícilmente afectarían a SHA-256 o a las curvas elípticas. "¡El cielo de la criptografía no se está cayendo!", escribió, según [Bitcoin.com News](L5).
+
+Para los principiantes, los pasos prácticos no han cambiado: mantén actualizado el software de tu cartera, protege tu frase semilla, evita reutilizar direcciones cuando tu cartera lo permita y desconfía de quien use titulares alarmantes para presionarte a mover tus monedas. Si compras bitcoin en un exchange regulado como [Coinbase](REF), usa una autenticación en dos pasos sólida. Bitcoin cotizaba cerca de 59.880 dólares en Kraken el domingo por la noche, hora de EE. UU. Las criptomonedas son arriesgadas, y esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- La primera declaración del CIRG, y si describe un resultado concreto.
+- Cualquier artículo de un laboratorio de IA sobre factorización u otro criptoanálisis, y cómo lo valoran expertos independientes.
+- Los avances de las propuestas para añadir firmas poscuánticas a bitcoin.
+
+!soft: Aprende lo básico: [¿Qué es una cartera cripto? Custodia propia o de terceros](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

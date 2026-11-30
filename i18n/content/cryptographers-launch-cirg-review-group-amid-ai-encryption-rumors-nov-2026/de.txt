@@ -1,0 +1,63 @@
+title: Führende Kryptografen gründen Prüfgruppe, während Gerüchte kursieren, KI habe Verschlüsselung geknackt
+page_title: Kryptografen starten CIRG inmitten von KI-Verschlüsselungsgerüchten
+description: 21 bekannte Kryptografen haben die Cryptography Incident Review Group gegründet, die die Offenlegung von Fortschritten beim Codeknacken begleiten soll. Ein Bruch wurde nicht gezeigt, und Coinbase sieht keine unmittelbare Gefahr für Bitcoins Signaturen.
+og_description: 21 Kryptografen von Stanford, MIT, Johns Hopkins und anderen Hochschulen gründeten CIRG, um bei der Offenlegung kryptografischer Brüche zu beraten. Die erste Stellungnahme steht noch aus. Laut Coinbase hat niemand einen praktischen Bruch der Signaturen einer großen Blockchain gezeigt.
+label: Sicherheit
+summary: 21 führende Kryptografen haben am Sonntag die Cryptography Incident Review Group gestartet, die berät, wie Fortschritte beim Codeknacken offengelegt werden sollen. Vorausgegangen waren tagelange Online-Gerüchte, KI-Labore hätten eine weit verbreitete Verschlüsselung geknackt. Die Gruppe hat noch keinen Vorfall genannt, und Coinbase erklärt, niemand habe öffentlich einen praktischen Bruch des Signaturverfahrens einer großen Blockchain gezeigt.
+===
+
+21 bekannte Kryptografen haben eine neue Gruppe gegründet, die Fortschritte beim Codeknacken prüfen und bei deren Offenlegung beraten soll. Zugleich verbreiten sich online Gerüchte, Labore für künstliche Intelligenz (KI) könnten Wege gefunden haben, weit verbreitete Verschlüsselung auszuhebeln. Die Cryptography Incident Review Group, kurz CIRG, zog am Sonntag, 29. November, viel Aufmerksamkeit auf sich.
+
+Laut ihrer [Website](L1) will die Gruppe „kryptanalytische Fortschritte prüfen und bei der Einordnung helfen“. Weiter heißt es: „Wir beraten, wie man einen Bruch offenlegt, mit den Betroffenen kommuniziert und kryptografische Widerstandsfähigkeit plant.“ Kryptanalyse ist die Lehre von Angriffen auf Verschlüsselung, die Gruppe bereitet sich also auf den Moment vor, in dem eine ernste Schwachstelle gefunden wird.
+
+!takeaways
+- CIRG listet 21 Mitglieder, darunter Dan Boneh (Stanford), Matthew Green (Johns Hopkins) sowie Yael Tauman Kalai und Vinod Vaikuntanathan vom MIT.
+- Die erste Stellungnahme ist als „in Vorbereitung“ markiert. Die Seite nennt kein geknacktes System, kein Paper und kein KI-Labor.
+- Coinbase erklärte am 28. November, niemand habe öffentlich einen praktischen Bruch des Signaturverfahrens einer großen Blockchain gezeigt.
+- Bitcoin nutzt keine RSA-Verschlüsselung. Ein schnelleres Verfahren zum Faktorisieren großer Zahlen würde Bitcoin-Wallets daher nicht von selbst öffnen.
+
+!figure:fact
+
+## Wer zur Gruppe gehört
+
+Die Mitgliederliste liest sich wie ein Who's who der modernen Kryptografie. Neben Boneh, Green, Kalai und Vaikuntanathan gehören Nadia Heninger (UC San Diego und Inria Saclay), Chris Peikert (University of Michigan), Ryan Williams (MIT) und Vadim Lyubashevsky (IBM Research) dazu. Die Mitglieder wirken als Privatpersonen mit, ihre Institutionen sind laut Website nur zur Identifikation angegeben.
+
+Viral ging die Seite, nachdem Steve Weis, ein Anthropic-Ingenieur für Kryptografie und Sicherheit, sie auf X geteilt hatte. Später stellte er klar, es handle sich um „eine unabhängige Prüfgruppe für kryptografische Arbeiten, keine Anthropic-Gruppe“, berichtete [CoinDesk](L2). [CyberScoop](L3) merkte an, dass die Seite weder erklärt, wie die Gruppe Vorfälle zur Prüfung auswählt, noch, ob ihre Arbeit mit der aktuellen KI-Debatte zusammenhängt.
+
+## Woher die Gerüchte kommen
+
+Seit etwa zwei Wochen behaupten Beiträge in sozialen Medien, KI-Labore hätten neue Wege gefunden, die schweren mathematischen Probleme zu lösen, die Daten schützen. Die lauteste Behauptung lautet, ein Labor könne riesige Zahlen schnell faktorisieren. Das würde RSA bedrohen, ein älteres Verfahren, das viele Websites und E-Mails absichert. Galaxy-Digital-Forschungschef Alex Thorn führte die Spekulation laut CoinDesk auf Beiträge zurück, die am 15. November begannen.
+
+Der Informatiker Scott Aaronson von der University of Texas heizte die Debatte an, als er in seinem Blog schrieb, die Labore würden bald ein bedeutendes Ergebnis in der theoretischen Kryptanalyse veröffentlichen. Er schrieb aber auch, dass es kein derzeit eingesetztes System unmittelbar gefährden werde, und sagte, er habe keine belastbaren Informationen, die die wilderen Gerüchte stützten.
+
+CIRG-Mitglied Vaikuntanathan mahnte am Sonntag auf X zur Vorsicht. „In letzter Zeit gibt es einen stetigen Strom von Spekulationen in sozialen Medien darüber, dass KI-Labore Kryptografie knacken. Manches ist aufgebauscht, anderes schlicht falsch“, schrieb er. Sein Rat an die Branche: „Haltet Plan B und Plan C bereit, bevor Plan A bricht.“
+
+!figure:compare
+
+!mid_cta
+
+## Was Coinbase sagt
+
+Am Samstag veröffentlichte [Coinbase](L4) eine Erklärung für seine Kunden. „Wir glauben derzeit nicht, dass es einen KI-Durchbruch gibt, der eine unmittelbare und praktische Bedrohung für die Kryptografie darstellt, auf die moderne Systeme heute angewiesen sind“, schrieb die Börse. Forscher hätten mithilfe von KI kürzlich „eine leichte Verbesserung beim Faktorisieren veröffentlicht, die RSA betrifft (das in Blockchains nicht verwendet wird)“.
+
+Coinbase gab an, Ende des dritten Quartals rund 12 % aller existierenden Bitcoin und 377 Milliarden US-Dollar an Vermögenswerten auf seiner Plattform verwahrt zu haben. Das Unternehmen baut Verwahrsysteme, die auf neue, Post-Quanten-Signaturverfahren umstellen können, sobald Netzwerke sie übernehmen. Es betonte aber, dass jede Blockchain selbst entscheidet, welche Signaturen sie akzeptiert, sodass jede Änderung Einigkeit im gesamten Netzwerk erfordert.
+
+## Was das für Bitcoin-Besitzer bedeutet
+
+Bitcoin autorisiert Zahlungen mit digitalen Signaturen auf elliptischen Kurven (ECDSA, seit dem Taproot-Upgrade 2021 zusätzlich Schnorr-Signaturen), und das Mining beruht auf der Hashfunktion SHA-256. Diese stützen sich auf andere mathematische Probleme als RSA. Als ernstere Gefahr sehen Experten einen großen Quantencomputer mit dem Shor-Algorithmus, der theoretisch beide Arten von Systemen brechen könnte. Eine solche Maschine gibt es heute nicht. Würde sie gebaut, wären Coins, deren öffentliche Schlüssel bereits auf der Blockchain sichtbar sind, am stärksten gefährdet.
+
+Blockstream-Chef Adam Back, dessen Hashcash-Konzept das Bitcoin-Mining inspirierte, argumentierte auf X, die diskutierten Fortschritte würden SHA-256 oder elliptische Kurven kaum treffen. „Der Kryptografie-Himmel stürzt nicht ein!“, schrieb er laut [Bitcoin.com News](L5).
+
+Für Einsteiger ändert sich praktisch nichts: Halten Sie Ihre Wallet-Software aktuell, schützen Sie Ihre Seed-Phrase, verwenden Sie Adressen möglichst nicht mehrfach, wenn Ihre Wallet das erlaubt, und misstrauen Sie jedem, der Sie mit beängstigenden Schlagzeilen drängt, Ihre Coins zu verschieben. Wer Bitcoin über eine regulierte Börse wie [Coinbase](REF) kauft, sollte eine starke Zwei-Faktor-Authentifizierung nutzen. Bitcoin notierte am Sonntagabend US-Zeit auf Kraken bei rund 59.880 US-Dollar. Krypto ist riskant, und dies ist keine Finanzberatung.
+
+## Worauf jetzt zu achten ist
+
+- Die erste Stellungnahme von CIRG und ob sie ein konkretes Ergebnis beschreibt.
+- Jedes Paper eines KI-Labors zum Faktorisieren oder zu anderer Kryptanalyse und wie unabhängige Fachleute es bewerten.
+- Fortschritte bei Vorschlägen, Bitcoin um Post-Quanten-Signaturen zu ergänzen.
+
+!soft: Die Grundlagen: [Was ist eine Krypto-Wallet? Verwahrt oder selbst verwahrt](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

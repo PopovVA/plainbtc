@@ -1,0 +1,63 @@
+title: Top cryptographers form a review group as rumors swirl that AI has broken encryption
+page_title: Cryptographers launch CIRG amid AI encryption rumors
+description: 21 well-known cryptographers launched the Cryptography Incident Review Group to handle disclosure of code-breaking advances. No break has been shown, and Coinbase says it sees no immediate threat to bitcoin's signatures.
+og_description: 21 cryptographers from Stanford, MIT, Johns Hopkins and other schools formed CIRG to advise on disclosing cryptographic breaks. Its first statement is still pending. Coinbase says no one has shown a practical break of any major blockchain's signatures.
+label: Security
+summary: A group of 21 prominent cryptographers launched the Cryptography Incident Review Group on Sunday to advise on how to disclose code-breaking advances, after days of online rumors that AI labs had cracked widely used encryption. The group has named no incident yet, and Coinbase says no one has publicly shown a practical break of any major blockchain's signature scheme.
+===
+
+Twenty-one well-known cryptographers have formed a new group to review advances in code-breaking and advise on how to disclose them, as rumors spread online that artificial intelligence (AI) labs may have found ways to defeat widely used encryption. The Cryptography Incident Review Group, or CIRG, drew wide attention on Sunday, Nov. 29.
+
+The group's [website](L1) says it aims "to review and help navigate cryptanalytic advances." It adds: "We advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience." Cryptanalysis is the study of attacks on codes, so the group is preparing for the moment a serious weakness is found.
+
+!takeaways
+- CIRG lists 21 members, including Dan Boneh (Stanford), Matthew Green (Johns Hopkins) and MIT's Yael Tauman Kalai and Vinod Vaikuntanathan.
+- Its first statement is marked "forthcoming." The site names no broken system, paper or AI lab.
+- Coinbase said on Nov. 28 that no one has publicly demonstrated a practical break of any major blockchain's signature scheme.
+- Bitcoin does not use RSA encryption, so a faster way to factor large numbers would not by itself unlock bitcoin wallets.
+
+!figure:fact
+
+## Who is in the group
+
+The member list reads like a who's who of modern cryptography. Besides Boneh, Green, Kalai and Vaikuntanathan, it includes Nadia Heninger (UC San Diego and Inria Saclay), Chris Peikert (University of Michigan), Ryan Williams (MIT) and Vadim Lyubashevsky (IBM Research). Members serve in a personal capacity, and their affiliations are listed only for identification, the site says.
+
+The site went viral after Steve Weis, an Anthropic engineer who works on cryptography and security, shared it on X. He later clarified that "this is an independent review group for cryptography work, not an Anthropic group," [CoinDesk](L2) reported. [CyberScoop](L3) noted that the site does not explain how the group picks incidents to review or whether its work is tied to the current AI debate.
+
+## Where the rumors came from
+
+For about two weeks, social media posts have claimed that AI labs found new ways to solve the hard math problems that protect data. The loudest claim is that a lab can factor huge numbers quickly, which would threaten RSA, an older system widely used to secure websites and email. Galaxy Digital research head Alex Thorn traced the speculation to posts that began on Nov. 15, according to CoinDesk.
+
+University of Texas computer scientist Scott Aaronson added fuel when he wrote on his blog that the labs would soon release a major result in theoretical cryptanalysis. He also wrote that it would not put any currently deployed system in imminent danger, and said he had no actionable information backing the wilder rumors.
+
+Vaikuntanathan, a CIRG member, urged caution on X on Sunday. "There's lately been a steady stream of speculation on social media about AI labs breaking cryptography. Some are blown up, others flat out wrong," he wrote. His advice for the field: "Have Plan B and Plan C ready before Plan A breaks."
+
+!figure:compare
+
+!mid_cta
+
+## What Coinbase says
+
+On Saturday, [Coinbase](L4) published a statement for its customers. "We do not currently believe that there is an AI breakthrough that poses an immediate and practical threat to the cryptography that modern systems rely on today," the exchange wrote. It said researchers using AI recently published "a mild improvement to factoring that affects RSA (which is not used in blockchains)."
+
+Coinbase said it held about 12% of all bitcoin in existence and $377 billion in assets on its platform at the end of the third quarter. It is building custody systems that can switch to new, post-quantum signature methods as networks adopt them, but it stressed that each blockchain decides which signatures it accepts, so any change needs agreement across that network.
+
+## What this means for bitcoin holders
+
+Bitcoin authorizes payments with elliptic-curve digital signatures (ECDSA, plus Schnorr signatures since the 2021 Taproot upgrade), and mining relies on the SHA-256 hash function. These rest on different math problems than RSA. The threat experts take more seriously is a large quantum computer running Shor's algorithm, which in theory could break both kinds of systems. No such machine exists today. If one is built, coins whose public keys are already visible on the blockchain would be the most exposed.
+
+Blockstream CEO Adam Back, whose Hashcash design inspired bitcoin mining, argued on X that the advances being discussed were unlikely to hurt SHA-256 or elliptic curves. "The cryptography sky is not falling!" he wrote, as reported by [Bitcoin.com News](L5).
+
+For beginners, the practical steps have not changed: keep wallet software up to date, protect your seed phrase, avoid reusing addresses where your wallet allows it, and be wary of anyone using scary headlines to rush you into moving coins. If you buy bitcoin on a regulated exchange such as [Coinbase](REF), use strong two-factor authentication. Bitcoin traded near $59,880 on Kraken on Sunday evening, U.S. time. Crypto is risky, and this is not financial advice.
+
+## What to watch next
+
+- CIRG's first statement, and whether it describes a specific result.
+- Any paper from an AI lab on factoring or other cryptanalysis, and how independent experts rate it.
+- Progress on bitcoin proposals to add post-quantum signatures.
+
+!soft: Learn the basics: [What is a crypto wallet? Custodial vs. self-custody](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,63 @@
+title: Önde gelen kriptograflar, yapay zekânın şifrelemeyi kırdığı söylentileri yayılırken bir inceleme grubu kurdu
+page_title: Kriptograflar yapay zekâ şifreleme söylentileri ortasında CIRG'yi kurdu
+description: 21 tanınmış kriptograf, şifre kırma alanındaki ilerlemelerin nasıl duyurulacağını yönetmek için Cryptography Incident Review Group'u kurdu. Bir kırılma gösterilmedi ve Coinbase, bitcoin imzalarına yönelik acil bir tehdit görmediğini söylüyor.
+og_description: Stanford, MIT, Johns Hopkins ve diğer üniversitelerden 21 kriptograf, kriptografik kırılmaların nasıl duyurulacağı konusunda tavsiye vermek için CIRG'yi kurdu. İlk açıklama hâlâ bekleniyor. Coinbase, hiçbir büyük blokzincirin imzalarında pratik bir kırılma gösterilmediğini söylüyor.
+label: Güvenlik
+summary: 21 önde gelen kriptograftan oluşan bir grup, yapay zekâ laboratuvarlarının yaygın kullanılan şifrelemeyi kırdığına dair günlerdir süren internet söylentilerinin ardından, şifre kırma alanındaki ilerlemelerin nasıl duyurulacağı konusunda tavsiye vermek için pazar günü Cryptography Incident Review Group'u kurdu. Grup henüz bir olay adı vermedi; Coinbase ise hiçbir büyük blokzincirin imza şemasında pratik bir kırılmanın kamuya açık şekilde gösterilmediğini söylüyor.
+===
+
+Yirmi bir tanınmış kriptograf, şifre kırma alanındaki ilerlemeleri incelemek ve bunların nasıl duyurulacağı konusunda tavsiye vermek için yeni bir grup kurdu. Bu sırada internette, yapay zekâ (YZ) laboratuvarlarının yaygın kullanılan şifrelemeyi aşmanın yollarını bulmuş olabileceğine dair söylentiler yayılıyor. Cryptography Incident Review Group, kısaca CIRG, 29 Kasım pazar günü büyük ilgi gördü.
+
+Grubun [web sitesi](L1), amacının "kriptanalitik ilerlemeleri incelemek ve bunlarda yol bulmaya yardım etmek" olduğunu söylüyor. Şöyle devam ediyor: "Bir kırılmanın nasıl duyurulacağı, etkilenenlerle nasıl iletişim kurulacağı ve kriptografik dayanıklılığın nasıl planlanacağı konusunda tavsiye veriyoruz." Kriptanaliz şifrelere yönelik saldırıları inceleyen alandır; yani grup, ciddi bir zayıflığın bulunacağı ana hazırlanıyor.
+
+!takeaways
+- CIRG'nin listesinde 21 üye var; aralarında Dan Boneh (Stanford), Matthew Green (Johns Hopkins) ve MIT'den Yael Tauman Kalai ile Vinod Vaikuntanathan bulunuyor.
+- İlk açıklaması "yakında" olarak işaretli. Sitede kırılmış bir sistem, makale ya da YZ laboratuvarı adı geçmiyor.
+- Coinbase 28 Kasım'da, hiçbir büyük blokzincirin imza şemasında pratik bir kırılmanın kamuya açık şekilde gösterilmediğini söyledi.
+- Bitcoin RSA şifrelemesini kullanmıyor; bu yüzden büyük sayıları daha hızlı çarpanlarına ayırmanın bir yolu, tek başına bitcoin cüzdanlarını açmaz.
+
+!figure:fact
+
+## Grupta kimler var
+
+Üye listesi modern kriptografinin kim kimdir rehberi gibi. Boneh, Green, Kalai ve Vaikuntanathan'ın yanı sıra Nadia Heninger (UC San Diego ve Inria Saclay), Chris Peikert (Michigan Üniversitesi), Ryan Williams (MIT) ve Vadim Lyubashevsky (IBM Research) de listede. Siteye göre üyeler kişisel sıfatla yer alıyor ve kurumları yalnızca tanıtım amacıyla belirtiliyor.
+
+Site, Anthropic'te kriptografi ve güvenlik üzerine çalışan mühendis Steve Weis'in X'te paylaşmasının ardından viral oldu. Weis daha sonra bunun "kriptografi çalışmaları için bağımsız bir inceleme grubu olduğunu, bir Anthropic grubu olmadığını" açıkladı, diye aktardı [CoinDesk](L2). [CyberScoop](L3), sitenin grubun inceleyeceği olayları nasıl seçtiğini ya da çalışmalarının güncel YZ tartışmasıyla bağlantılı olup olmadığını açıklamadığını belirtti.
+
+## Söylentiler nereden çıktı
+
+Yaklaşık iki haftadır sosyal medyadaki paylaşımlar, YZ laboratuvarlarının verileri koruyan zor matematik problemlerini çözmenin yeni yollarını bulduğunu iddia ediyor. En gürültülü iddia, bir laboratuvarın dev sayıları hızla çarpanlarına ayırabildiği yönünde; bu, web sitelerini ve e-postayı korumak için yaygın kullanılan daha eski bir sistem olan RSA'yı tehdit eder. CoinDesk'e göre Galaxy Digital araştırma başkanı Alex Thorn, spekülasyonun 15 Kasım'da başlayan paylaşımlara dayandığını tespit etti.
+
+Texas Üniversitesi'nden bilgisayar bilimci Scott Aaronson, blogunda laboratuvarların yakında teorik kriptanalizde önemli bir sonuç yayımlayacağını yazarak ateşe benzin döktü. Aaronson bunun şu anda kullanımda olan hiçbir sistemi yakın bir tehlikeye sokmayacağını da yazdı ve daha uçuk söylentileri destekleyen somut bir bilgisi olmadığını söyledi.
+
+CIRG üyesi Vaikuntanathan pazar günü X'te temkinli olunması çağrısında bulundu. "Son zamanlarda sosyal medyada YZ laboratuvarlarının kriptografiyi kırdığına dair sürekli bir spekülasyon akışı var. Bazıları abartılmış, bazıları ise düpedüz yanlış" diye yazdı. Sektöre tavsiyesi: "A planı çökmeden önce B ve C planlarınızı hazır tutun."
+
+!figure:compare
+
+!mid_cta
+
+## Coinbase ne diyor
+
+[Coinbase](L4) cumartesi günü müşterilerine yönelik bir açıklama yayımladı. Borsa, "Şu anda modern sistemlerin bugün dayandığı kriptografiye acil ve pratik bir tehdit oluşturan bir YZ atılımı olduğuna inanmıyoruz" diye yazdı. YZ kullanan araştırmacıların yakın zamanda "RSA'yı etkileyen (blokzincirlerde kullanılmayan) küçük bir çarpanlara ayırma iyileştirmesi" yayımladığını belirtti.
+
+Coinbase, üçüncü çeyrek sonunda var olan tüm bitcoinlerin yaklaşık %12'sini ve platformunda 377 milyar dolarlık varlığı tuttuğunu söyledi. Şirket, ağlar benimsedikçe yeni, kuantum sonrası imza yöntemlerine geçebilecek saklama sistemleri geliştiriyor; ancak her blokzincirin hangi imzaları kabul edeceğine kendisinin karar verdiğini, dolayısıyla her değişikliğin tüm ağda uzlaşma gerektirdiğini vurguladı.
+
+## Bitcoin sahipleri için ne anlama geliyor
+
+Bitcoin ödemeleri eliptik eğri dijital imzalarıyla (ECDSA ve 2021 Taproot güncellemesinden bu yana Schnorr imzaları) onaylar, madencilik ise SHA-256 özet fonksiyonuna dayanır. Bunlar RSA'dan farklı matematik problemlerine dayanıyor. Uzmanların daha ciddiye aldığı tehdit, Shor algoritmasını çalıştıran büyük bir kuantum bilgisayar; bu, teoride her iki sistem türünü de kırabilir. Bugün böyle bir makine yok. İnşa edilirse, açık anahtarları blokzincirde zaten görünen coinler en savunmasız olanlar olur.
+
+Hashcash tasarımı bitcoin madenciliğine ilham veren Blockstream CEO'su Adam Back, X'te tartışılan ilerlemelerin SHA-256'ya ya da eliptik eğrilere zarar vermesinin pek olası olmadığını savundu. [Bitcoin.com News](L5)'in aktardığına göre "Kriptografinin gökyüzü çökmüyor!" diye yazdı.
+
+Yeni başlayanlar için pratik adımlar değişmedi: cüzdan yazılımınızı güncel tutun, kurtarma ifadenizi koruyun, cüzdanınız izin veriyorsa adresleri tekrar kullanmaktan kaçının ve korkutucu manşetlerle sizi coinlerinizi taşımaya zorlayan herkese karşı dikkatli olun. Bitcoini [Coinbase](REF) gibi düzenlemeye tabi bir borsadan alıyorsanız güçlü iki faktörlü kimlik doğrulama kullanın. Bitcoin, ABD saatiyle pazar akşamı Kraken'de 59.880 dolar civarında işlem görüyordu. Kripto risklidir ve bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra izlenecekler
+
+- CIRG'nin ilk açıklaması ve belirli bir sonucu tarif edip etmediği.
+- Bir YZ laboratuvarından çarpanlara ayırma ya da başka bir kriptanaliz üzerine çıkacak makaleler ve bağımsız uzmanların bunları nasıl değerlendirdiği.
+- Bitcoine kuantum sonrası imzalar eklemeye yönelik önerilerdeki ilerleme.
+
+!soft: Temel bilgiler: [Kripto cüzdan nedir? Saklamalı ve kendi kendine saklama](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
