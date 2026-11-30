@@ -1,0 +1,59 @@
+title: Pemberi pinjaman terjebak di pool USD1 senilai 105 juta dolar AS di Dolomite setelah WLFI anjlok
+page_title: Pool USD1 105 juta dolar di Dolomite mengering, pemberi pinjaman terjebak
+description: Pool senilai 105 juta dolar AS berisi USD1, stablecoin World Liberty, di aplikasi pinjaman Dolomite nyaris tak punya kas, sehingga pemberi pinjaman tak bisa menarik dana. Tiga peminjam, termasuk World Liberty, menanggung lebih dari 99%. WLFI cetak rekor terendah baru.
+og_description: Pool USD1 di Dolomite hanya memiliki 0,60 dolar AS yang tersedia dibandingkan simpanan 105,41 juta dolar pada Senin, kata Bitquery. World Liberty berutang 31,2 juta dolar dari pinjaman itu, dan WLFI jatuh ke rekor terendah sekitar 0,0127 dolar di Kraken.
+label: Pasar
+summary: Orang yang meminjamkan USD1, stablecoin milik World Liberty, di aplikasi pinjaman kripto Dolomite tidak bisa mengambil kembali sebagian besar uangnya. Pool senilai 105 juta dolar AS itu hanya memiliki 0,60 dolar yang tersedia pada Senin karena hampir semuanya sedang dipinjamkan, menurut Bitquery. World Liberty sendiri berutang 31,2 juta dolar, dan token WLFI-nya jatuh ke rekor terendah baru.
+===
+
+Orang yang meminjamkan USD1, stablecoin dolar milik World Liberty Financial yang didukung keluarga Trump, di aplikasi pinjaman kripto Dolomite kini terjebak. Pool USD1 di aplikasi itu berisi sekitar <strong>105 juta dolar AS</strong> simpanan, tetapi hampir semuanya sedang dipinjamkan sehingga pemberi pinjaman tidak bisa menarik dana, temuan firma analitik blockchain [Bitquery](L2). [CNBC](L1) memberitakan temuan itu pada Senin, 30 November.
+
+Pada Senin pukul 12.57 UTC (19.57 WIB), pool hanya memiliki <strong>0,60 dolar AS</strong> USD1 yang tersedia dibandingkan simpanan 105,41 juta dolar, kata Bitquery kepada [Cointelegraph](L4). Pemberi pinjaman baru mendapat uangnya kembali ketika peminjam melunasi pinjaman atau ada simpanan baru yang masuk.
+
+!takeaways
+- Pool USD1 di Dolomite berisi sekitar 105 juta dolar AS simpanan, tetapi kas yang bisa ditarik kurang dari 1 dolar.
+- Tiga peminjam menanggung lebih dari 99% pool, dan World Liberty sendiri berutang 31,2 juta dolar.
+- World Liberty menyatakan USD1 "tetap didukung penuh 1:1" dan pinjamannya "tidak membahayakan cadangan USD1".
+- WLFI, token World Liberty, jatuh ke rekor terendah sekitar 0,0127 dolar di Kraken pada Senin, sekitar 70% di bawah harga penutupan 26 November.
+
+!figure:fact
+
+## Bagaimana pool pinjaman bisa kering
+
+Dolomite bekerja mirip bank yang dijalankan oleh kode. Sebagian pengguna menyimpan koin untuk mendapat bunga, sebagian lain meminjam koin itu dengan menjaminkan kripto, dan semua pemberi pinjaman koin yang sama berbagi satu pool. Hanya koin yang tidak sedang dipinjam yang bisa ditarik.
+
+Kas itu lenyap dengan cepat. Pool masih memiliki 39,2 juta dolar yang tersedia pada 28 November pukul 04.52 UTC, lapor CNBC mengutip Bitquery, lalu kosong dalam hitungan jam ketika pemberi pinjaman berebut keluar saat WLFI anjlok. Sekitar 593.000 dolar masuk ke pool antara Minggu dan Senin, dan semuanya langsung ditarik lagi. Bitquery menyebut pool yang sama juga pernah kering pada April sebelum kasnya kembali.
+
+## Siapa yang meminjam uangnya
+
+Bitquery menelusuri hampir semua pinjaman ke tiga peminjam. Yang terbesar, sekitar 45,3 juta dolar, dijamin token yang mewakili bitcoin dan disalurkan lewat platform vault Concrete. World Liberty berutang 31,2 juta dolar lewat dua dompet. Pinjaman ketiga senilai 28,4 juta dolar, juga lewat Concrete, dijamin token WLFI yang dikaitkan Bitquery dengan AI Financial, perusahaan yang tercatat di Nasdaq. Kedua perusahaan belum mengonfirmasi kaitan itu, lapor Cointelegraph.
+
+!figure:chart
+
+Di sisi lain, dua dompet yang oleh Bitquery dilabeli milik bursa Gate memegang 91,9 juta dolar, atau sekitar 87% simpanan. Gate belum mengonfirmasi bahwa dompet itu miliknya, dan Bitquery menyebut buktinya lebih kuat untuk satu dompet dibanding yang lain. Gate menyatakan penarikan USD1 di bursanya sendiri berjalan normal, tetapi hal itu tidak berlaku untuk koin yang terkunci di Dolomite, catat CNBC.
+
+Bitquery juga menemukan bahwa pada 28 November World Liberty memakai sekitar 60 juta dolar dari simpanan USD1 miliknya sendiri di pool untuk menutup sebagian utangnya, pada saat pool tidak punya kas bagi pemberi pinjaman lain. Saling hapus antara simpanan dan pinjaman tidak memindahkan token, tetapi pemberi pinjaman yang tidak berutang tidak punya jalan keluar seperti itu. Dolomite didirikan bersama oleh Corey Caplan, yang juga tercatat sebagai kepala teknologi World Liberty.
+
+!mid_cta
+
+## Apa kata World Liberty
+
+World Liberty menyatakan di X bahwa USD1 "tetap didukung penuh 1:1 dan dapat ditukar dengan satu dolar AS", dan penurunan harga sementara di pasar sekunder tidak memengaruhi jaminannya. Perusahaan mengatakan telah menjual sebagian ether dan ether yang di-stake untuk melunasi utang, tidak menjual WLFI, dan posisi pinjamannya "tidak membahayakan cadangan USD1".
+
+USD1 sempat turun ke 94 sen pada Sabtu sebelum pulih ke sekitar 99,8 sen, menurut data CoinGecko yang dikutip CNBC. Bitquery mencatat cadangan USD1 disimpan di luar blockchain, di bank dan reksa dana pasar uang, sehingga data blockchain tidak bisa memastikannya, dan laporan KPMG per 31 Oktober menunjukkan aset sedikit lebih besar daripada jumlah koin. World Liberty dan Dolomite tidak menanggapi permintaan komentar CNBC.
+
+## Artinya bagi Anda
+
+Kasus ini mengingatkan bahwa stablecoin yang harganya stabil dan kemampuan Anda mengambil kembali uang adalah dua hal berbeda. Aplikasi pinjaman mengiklankan suku bunga, tetapi angka di layar tidak menunjukkan risiko bahwa hampir semua koin di pool sedang dipinjamkan saat Anda ingin keluar. Sebelum menyimpan dana di mana pun demi imbal hasil, periksa berapa bagian pool yang dipinjam dan siapa peminjam terbesarnya. Pemula yang hanya ingin memiliki kripto bisa menyimpannya di bursa teregulasi seperti [Coinbase](REF) atau di dompet sendiri alih-alih meminjamkannya. Kripto berisiko, dan ini bukan nasihat keuangan.
+
+## Yang perlu dicermati
+
+- Apakah peminjam melunasi cukup USD1 agar pemberi pinjaman di Dolomite bisa mulai menarik dana.
+- Pernyataan apa pun dari Dolomite, Gate, atau Concrete soal simpanan yang terkunci.
+- Apakah WLFI terus turun dan bagaimana World Liberty mengelola sisa pinjamannya.
+
+!soft: Awal mulanya: [Token WLFI anjlok sekitar 50% ke rekor terendah setelah penjualan ether senilai 20 juta dolar AS](/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026).
+
+!end_cta
+
+!disclosure

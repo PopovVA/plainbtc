@@ -1,0 +1,59 @@
+title: Des prêteurs bloqués dans un pool USD1 de 105 millions de dollars sur Dolomite après la chute du WLFI
+page_title: Le pool USD1 de 105 M$ sur Dolomite à sec, les prêteurs bloqués
+description: Un pool de 105 millions de dollars d'USD1, le stablecoin de World Liberty, sur l'application de prêt Dolomite n'a presque plus de liquidités : les prêteurs ne peuvent pas retirer. Trois emprunteurs, dont World Liberty, en doivent plus de 99 %. Le WLFI touche un nouveau plus bas.
+og_description: Le pool USD1 de Dolomite disposait de 0,60 dollar face à 105,41 millions de dollars de dépôts lundi, selon Bitquery. World Liberty doit 31,2 millions de ces prêts, et le WLFI est tombé à un plus bas historique vers 0,0127 dollar sur Kraken.
+label: Marchés
+summary: Les personnes qui ont prêté de l'USD1, le stablecoin de World Liberty, sur l'application de prêt crypto Dolomite ne peuvent pas récupérer l'essentiel de leur argent. Le pool de 105 millions de dollars n'avait que 0,60 dollar disponible lundi, car presque tout est prêté, selon Bitquery. World Liberty doit elle-même 31,2 millions, et son jeton WLFI a touché un nouveau plus bas historique.
+===
+
+Les personnes qui ont prêté de l'USD1, le stablecoin adossé au dollar de World Liberty Financial, société soutenue par la famille Trump, sur l'application de prêt crypto Dolomite sont coincées. Le pool USD1 de l'application compte environ <strong>105 millions de dollars</strong> de dépôts, mais presque tout est prêté, si bien que les prêteurs ne peuvent pas retirer leurs fonds, a constaté la société d'analyse blockchain [Bitquery](L2). [CNBC](L1) a relayé ces conclusions lundi 30 novembre.
+
+Lundi à 12 h 57 UTC (13 h 57 à Paris), le pool ne disposait que de <strong>0,60 dollar</strong> d'USD1 retirable pour 105,41 millions de dollars de dépôts, a indiqué Bitquery à [Cointelegraph](L4). Les prêteurs ne récupèrent de l'argent que lorsque les emprunteurs remboursent ou que de nouveaux dépôts arrivent.
+
+!takeaways
+- Le pool USD1 de Dolomite compte environ 105 millions de dollars de dépôts, mais moins de 1 dollar de liquidités disponibles pour les retraits.
+- Trois emprunteurs doivent plus de 99 % du pool, dont World Liberty elle-même pour 31,2 millions de dollars.
+- World Liberty affirme que l'USD1 « reste entièrement adossé 1:1 » et que ses prêts « ne mettent pas en danger les réserves de l'USD1 ».
+- Le WLFI, jeton de World Liberty, est tombé lundi à un plus bas historique vers 0,0127 dollar sur Kraken, environ 70 % sous sa clôture du 26 novembre.
+
+!figure:fact
+
+## Comment un pool de prêt se retrouve à sec
+
+Dolomite fonctionne un peu comme une banque gérée par du code. Certains utilisateurs déposent des jetons pour toucher des intérêts, d'autres les empruntent en apportant des cryptos en garantie, et tous les prêteurs d'un même jeton partagent un seul pool. Seuls les jetons que personne n'a empruntés peuvent être retirés.
+
+Ces liquidités ont fondu très vite. Le pool disposait de 39,2 millions de dollars le 28 novembre à 4 h 52 UTC, selon CNBC citant Bitquery, puis s'est vidé en quelques heures, les prêteurs se précipitant vers la sortie pendant la chute du WLFI. Environ 593 000 dollars sont entrés dans le pool entre dimanche et lundi, et tout a été retiré aussitôt. Selon Bitquery, le même pool s'était déjà retrouvé à sec en avril, avant que les liquidités ne reviennent.
+
+## Qui a emprunté l'argent
+
+Bitquery a relié presque tous les prêts à trois emprunteurs. Le plus gros, environ 45,3 millions de dollars, est garanti par un jeton représentant du bitcoin et passe par la plateforme de coffres Concrete. World Liberty doit 31,2 millions répartis sur deux portefeuilles. Un troisième prêt de 28,4 millions, lui aussi via Concrete, est garanti par des jetons WLFI que Bitquery attribue à AI Financial, société cotée au Nasdaq. Aucune des deux entreprises n'a confirmé ces liens, selon Cointelegraph.
+
+!figure:chart
+
+De l'autre côté, deux portefeuilles que Bitquery attribue à la plateforme Gate détiennent 91,9 millions de dollars, soit environ 87 % des dépôts. Gate n'a pas confirmé en être propriétaire, et Bitquery juge les indices plus solides pour l'un des portefeuilles que pour l'autre. Gate a assuré que les retraits d'USD1 fonctionnaient normalement sur sa propre plateforme, mais cela ne s'applique pas aux jetons bloqués dans Dolomite, a noté CNBC.
+
+Bitquery a aussi découvert que le 28 novembre, World Liberty a utilisé environ 60 millions de dollars de son propre dépôt d'USD1 dans le pool pour éteindre une partie de sa dette, à un moment où le pool n'avait plus de liquidités pour les autres prêteurs. Compenser un dépôt avec un prêt ne déplace aucun jeton, mais les prêteurs sans dette n'avaient pas cette porte de sortie. Dolomite a été cofondée par Corey Caplan, également présenté comme directeur technique de World Liberty.
+
+!mid_cta
+
+## Ce que dit World Liberty
+
+World Liberty a déclaré sur X que l'USD1 « reste entièrement adossé 1:1 et remboursable contre un dollar américain », et qu'une baisse temporaire du prix sur un marché secondaire n'affecte pas cette garantie. La société dit avoir vendu une partie de ses ethers et ethers stakés pour rembourser des dettes, n'avoir vendu aucun WLFI et que ses positions de prêt « ne mettent pas en danger les réserves de l'USD1 ».
+
+L'USD1 est brièvement tombé à 94 cents samedi avant de remonter vers 99,8 cents, selon des données de CoinGecko citées par CNBC. Bitquery souligne que les réserves de l'USD1 sont détenues hors chaîne, dans des banques et un fonds monétaire, si bien que les données de la blockchain ne peuvent pas les vérifier, et que le rapport de KPMG au 31 octobre montre un peu plus d'actifs que de jetons. World Liberty et Dolomite n'ont pas répondu aux demandes de commentaire de CNBC.
+
+## Ce que cela signifie pour vous
+
+C'est un rappel : qu'un stablecoin tienne son cours et que vous puissiez récupérer votre argent sont deux choses différentes. Les applications de prêt affichent des taux d'intérêt, mais ce taux ne montre pas le risque que presque tous les jetons du pool soient prêtés au moment où vous voulez sortir. Avant de déposer quelque part pour un rendement, vérifiez quelle part du pool est empruntée et qui sont les principaux emprunteurs. Les débutants qui veulent simplement détenir des cryptos peuvent les conserver sur une plateforme régulée comme [Coinbase](REF) ou dans leur propre portefeuille plutôt que de les prêter. Les cryptos sont risquées et ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si les emprunteurs remboursent assez d'USD1 pour que les prêteurs de Dolomite puissent recommencer à retirer.
+- Toute déclaration de Dolomite, Gate ou Concrete sur les dépôts bloqués.
+- Si le WLFI continue de baisser et comment World Liberty gère ses prêts restants.
+
+!soft: Le début de l'affaire : [Le jeton WLFI plonge d'environ 50 % à un plus bas historique après une vente d'ether de 20 millions de dollars](/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026).
+
+!end_cta
+
+!disclosure

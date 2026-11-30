@@ -3922,7 +3922,123 @@ def thumb_ma_atm_deadline():
 
 
 
+def thumb_mstr_1195_msci():
+    """Forest-green 'buying below cost' board from Strategy's Form 8-K filings (Oct. 19 to Nov. 30, 2026): weekly average
+    purchase prices stepping down from $82,900 to $59,842 under the flat $75,424 average-cost line; +1,195 BTC,
+    852,500 BTC total; MSCI exit after the Nov. 30 close (Crypto Briefing). Strategy logo (Wikimedia Commons)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/3/3e/Strategy_logo_%282025%29.svg", CACHE/"strategy-logo-2025.svg")).convert("RGBA")
+    base = gradient_bg(top=(10, 58, 42), bottom=(4, 26, 20))
+    d = Draw(base)
+    ink, mute, gold, mint = (236, 253, 245), (167, 214, 192), (250, 204, 21), (110, 231, 183)
+    d.rounded_rectangle([18, 16, 200, 64], radius=10, fill=(255, 255, 255))
+    paste_contain(base, logo, (24, 18, 170, 44), pad=3)
+    d = Draw(base)
+    d.text((214, 22), "Weekly average price paid per bitcoin", font=font(FONT_B, 14), fill=ink)
+    d.text((214, 42), "Form 8-K filings, Oct. 12 to Nov. 29, 2026", font=font(FONT_R, 11), fill=mute)
+    # chart area
+    x0, x1, y0, y1 = 40, 400, 92, 300
+    lo, hi = 55000, 86000
+    yv = lambda v: y1 - (v - lo) / (hi - lo) * (y1 - y0)
+    d.rounded_rectangle([20, 80, 420, 316], radius=14, fill=(6, 40, 30), outline=(34, 94, 70), width=1)
+    ycost = yv(75424)
+    for xx in range(x0, x1, 12):
+        d.line([(xx, ycost), (xx + 6, ycost)], fill=gold, width=2)
+    d.text((x0 + 2, ycost + 8), "Avg. cost of all coins: $75,424", font=font(FONT_B, 11), fill=gold)
+    pts = [("Oct 12", 82900), ("Oct 26", 80846), ("Nov 2", 79012), ("Nov 9", 68887), ("Nov 16", 64898), ("Nov 23", 59842)]
+    step = (x1 - x0 - 30) / (len(pts) - 1)
+    prev = None
+    for i, (lab, v) in enumerate(pts):
+        x = x0 + 15 + i * step; y = yv(v)
+        if prev: d.line([prev, (x, y)], fill=mint, width=3)
+        prev = (x, y)
+    for i, (lab, v) in enumerate(pts):
+        x = x0 + 15 + i * step; y = yv(v)
+        last = i == len(pts) - 1
+        r = 7 if last else 5
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(247, 147, 26) if last else mint)
+        t = f"${v/1000:.1f}k"
+        tw = d.textlength(t, font=font(FONT_B, 11))
+        d.text((x - tw / 2, y - 24) if i < 3 else ((x - tw - 12, y + 2) if i == len(pts) - 1 else (x + 8, y - 4)), t, font=font(FONT_B, 11), fill=ink)
+        tw = d.textlength(lab, font=font(FONT_R, 10))
+        d.text((x - tw / 2, 300), lab, font=font(FONT_R, 10), fill=mute)
+    # right panel
+    d.rounded_rectangle([436, 80, 622, 196], radius=14, fill=(247, 147, 26))
+    d.text((452, 92), "BOUGHT NOV. 23-29", font=font(FONT_B, 11), fill=(67, 20, 7))
+    d.text((450, 110), "+1,195", font=font(FONT_B, 40), fill=(255, 255, 255))
+    d.text((452, 160), "BTC for $71.5M", font=font(FONT_B, 14), fill=(67, 20, 7))
+    d.rounded_rectangle([436, 206, 622, 256], radius=12, fill=(6, 40, 30), outline=(34, 94, 70), width=1)
+    d.text((450, 214), "Now holds", font=font(FONT_R, 11), fill=mute)
+    d.text((450, 230), "852,500 BTC", font=font(FONT_B, 17), fill=ink)
+    d.rounded_rectangle([436, 264, 622, 316], radius=12, fill=(6, 40, 30), outline=(34, 94, 70), width=1)
+    d.text((450, 272), "MSCI index exit", font=font(FONT_R, 11), fill=mute)
+    d.text((450, 288), "after Nov. 30 close", font=font(FONT_B, 15), fill=ink)
+    d.text((20, 328), "Sources: Strategy Inc Form 8-K filings (SEC); Crypto Briefing (Nov. 30, 2026) · Logo: Strategy via Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Strategy_logo_(2025).svg", "license": "Public domain (logo, text only)", "url": "https://commons.wikimedia.org/wiki/File:Strategy_logo_(2025).svg", "credit": "Strategy logo via Wikimedia Commons"},
+        {"file": "Strategy Form 8-K, Nov. 30, 2026", "license": "U.S. SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm", "credit": "Strategy Inc"},
+        {"file": "Crypto Briefing, Nov. 30, 2026", "license": "Facts cited", "url": "https://cryptobriefing.com/strategy-buys-1195-bitcoin-ahead-of-msci-index-exclusion/", "credit": "Crypto Briefing"},
+    ], "note": "Editorial chart from company filings; logo for identification only, no endorsement implied."}
+
+
+def thumb_dolomite_usd1_pool():
+    """Light 'empty pool' gauge: Dolomite USD1 pool deposits $105.41M vs $0.60 withdrawable (Bitquery via Cointelegraph,
+    Nov. 30, 2026 12:57 UTC), plus WLFI daily closes on Kraken Nov. 25 to Nov. 30, 2026 (public OHLC, frozen below).
+    No logos."""
+    base = gradient_bg(top=(239, 246, 255), bottom=(219, 234, 254))
+    d = Draw(base)
+    ink, mute, blue, red, green = (15, 23, 42), (71, 85, 105), (37, 99, 235), (220, 38, 38), (22, 163, 74)
+    d.text((22, 18), "Dolomite's USD1 lending pool", font=font(FONT_B, 20), fill=ink)
+    d.text((22, 46), "Lenders want out, but the cash is lent out", font=font(FONT_R, 13), fill=mute)
+    # tank: deposits vs cash
+    tx, ty, tw_, th = 40, 84, 150, 220
+    d.rounded_rectangle([tx, ty, tx + tw_, ty + th], radius=14, fill=(255, 255, 255), outline=(148, 163, 184), width=3)
+    # lent-out part (hatched)
+    d.rounded_rectangle([tx + 6, ty + 6, tx + tw_ - 6, ty + th - 10], radius=10, fill=(191, 219, 254))
+    for yy in range(ty + 16, ty + th - 14, 12):
+        d.line([(tx + 12, yy), (tx + tw_ - 12, yy)], fill=(147, 197, 253), width=2)
+    d.rectangle([tx + 6, ty + th - 10, tx + tw_ - 6, ty + th - 6], fill=red)
+    d.rounded_rectangle([tx + 12, ty + 74, tx + tw_ - 12, ty + 122], radius=8, fill=(255, 255, 255))
+    d.text((tx + 18, ty + 80), "LENT OUT", font=font(FONT_B, 15), fill=(30, 64, 175))
+    d.text((tx + 18, ty + 100), "to borrowers", font=font(FONT_R, 12), fill=(30, 64, 175))
+    # labels
+    d.text((212, 88), "Deposits", font=font(FONT_R, 12), fill=mute)
+    d.text((212, 104), "$105.41M", font=font(FONT_B, 28), fill=ink)
+    d.text((212, 170), "Cash you can withdraw", font=font(FONT_R, 12), fill=mute)
+    d.text((212, 186), "$0.60", font=font(FONT_B, 34), fill=red)
+    d.text((tx + 8, ty + th + 6), "red line = cash left", font=font(FONT_R, 10), fill=red)
+    d.text((212, 236), "Nov. 30, 12:57 UTC (Bitquery)", font=font(FONT_R, 11), fill=mute)
+    # WLFI mini chart (Kraken daily closes)
+    days = ["Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29", "Nov 30"]
+    closes = [0.0425, 0.0423, 0.0358, 0.0170, 0.0155, 0.0128]
+    cx0, cy0, cx1, cy1 = 420, 92, 610, 250
+    d.rounded_rectangle([404, 76, 624, 304], radius=14, fill=(255, 255, 255), outline=(191, 219, 254), width=2)
+    d.text((418, 84), "WLFI on Kraken (daily close)", font=font(FONT_B, 11), fill=ink)
+    lo, hi = 0.010, 0.045
+    yv = lambda v: cy1 - (v - lo) / (hi - lo) * (cy1 - cy0 - 18)
+    stepx = (cx1 - cx0 - 10) / (len(closes) - 1)
+    pts = [(cx0 + 5 + i * stepx, yv(v)) for i, v in enumerate(closes)]
+    d.polygon(pts + [(pts[-1][0], cy1), (pts[0][0], cy1)], fill=(254, 226, 226))
+    d.line(pts, fill=red, width=3)
+    for (x, y), v in zip(pts, closes):
+        d.ellipse([x - 3, y - 3, x + 3, y + 3], fill=red)
+    d.text((pts[0][0] - 4, pts[0][1] - 18), "$0.0425", font=font(FONT_B, 10), fill=ink)
+    d.text((pts[-1][0] - 40, pts[-1][1] - 20), "$0.0128", font=font(FONT_B, 10), fill=red)
+    for i, lab in enumerate(days):
+        if i % 1 == 0:
+            tw = d.textlength(lab[4:], font=font(FONT_R, 9)); d.text((pts[i][0] - tw / 2, cy1 + 4), lab[4:], font=font(FONT_R, 9), fill=mute)
+    d.text((418, 270), "Record low on Kraken, about", font=font(FONT_R, 11), fill=mute)
+    d.text((418, 284), "-70% since Nov. 26", font=font(FONT_B, 12), fill=red)
+    d.text((22, 328), "Sources: Bitquery via Cointelegraph and CNBC (Nov. 30, 2026); Kraken WLFI/USD daily OHLC (Nov. 30 close as of 14:00 UTC)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitquery investigation", "license": "Facts cited", "url": "https://bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders", "credit": "Bitquery"},
+        {"file": "Cointelegraph, Nov. 30, 2026", "license": "Facts cited", "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite", "credit": "Cointelegraph"},
+        {"file": "Kraken public OHLC API WLFIUSD 1d", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=WLFIUSD&interval=1440", "credit": "Kraken"},
+    ], "note": "Editorial illustration; no project or exchange logo."}
+
+
 BUILDERS = {
+    "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": thumb_mstr_1195_msci,
+    "dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026": thumb_dolomite_usd1_pool,
     "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026": thumb_cirg_review_group,
     "massachusetts-crypto-atm-ban-faces-jan-5-deadline-fbi-389-million-nov-2026": thumb_ma_atm_deadline,
     "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026": thumb_tmtg_note_deadline,

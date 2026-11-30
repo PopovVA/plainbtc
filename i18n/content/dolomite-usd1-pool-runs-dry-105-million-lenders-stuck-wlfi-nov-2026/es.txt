@@ -1,0 +1,59 @@
+title: Prestamistas atrapados en un fondo de USD1 de 105 millones de dólares en Dolomite tras el desplome de WLFI
+page_title: Se seca el fondo de USD1 de 105 millones en Dolomite
+description: Un fondo de 105 millones de dólares de USD1, la stablecoin de World Liberty, en la app de préstamos Dolomite casi no tiene efectivo, así que los prestamistas no pueden retirar. Tres prestatarios, entre ellos World Liberty, deben más del 99%. WLFI marcó un nuevo mínimo.
+og_description: El fondo de USD1 de Dolomite tenía 0,60 dólares disponibles frente a 105,41 millones en depósitos el lunes, según Bitquery. World Liberty debe 31,2 millones de los préstamos, y WLFI cayó a un mínimo histórico cerca de 0,0127 dólares en Kraken.
+label: Mercados
+summary: Quienes prestaron USD1, la stablecoin de World Liberty, en la app de préstamos cripto Dolomite no pueden recuperar la mayor parte de su dinero. El fondo de 105 millones de dólares tenía apenas 0,60 dólares disponibles el lunes porque casi todo está prestado, según Bitquery. La propia World Liberty debe 31,2 millones, y su token WLFI cayó a un nuevo mínimo histórico.
+===
+
+Quienes prestaron USD1, la stablecoin en dólares de World Liberty Financial, la empresa respaldada por la familia Trump, en la app de préstamos cripto Dolomite están atrapados. El fondo de USD1 de la app tiene unos <strong>105 millones de dólares</strong> en depósitos, pero casi todo está prestado, así que los prestamistas no pueden retirar, según la firma de análisis blockchain [Bitquery](L2). [CNBC](L1) publicó los hallazgos el lunes 30 de noviembre.
+
+A las 12:57 UTC del lunes (6:57 a. m., hora del centro de EE. UU.), el fondo tenía apenas <strong>0,60 dólares</strong> de USD1 disponibles frente a 105,41 millones en depósitos, dijo Bitquery a [Cointelegraph](L4). Los prestamistas solo recuperan dinero cuando los prestatarios devuelven sus préstamos o entran nuevos depósitos.
+
+!takeaways
+- El fondo de USD1 de Dolomite tiene unos 105 millones de dólares en depósitos, pero menos de 1 dólar en efectivo disponible para retiros.
+- Tres prestatarios deben más del 99% del fondo, y la propia World Liberty debe 31,2 millones de dólares.
+- World Liberty afirma que USD1 "sigue totalmente respaldada 1:1" y que sus préstamos "no ponen en riesgo las reservas de USD1".
+- WLFI, el token de World Liberty, cayó el lunes a un mínimo histórico cerca de 0,0127 dólares en Kraken, alrededor de un 70% por debajo de su cierre del 26 de noviembre.
+
+!figure:fact
+
+## Cómo se queda sin dinero un fondo de préstamos
+
+Dolomite funciona un poco como un banco manejado por código. Algunos usuarios depositan monedas para ganar intereses, otros las piden prestadas dejando cripto como garantía, y todos los que prestan la misma moneda comparten un mismo fondo. Solo se pueden retirar las monedas que nadie ha pedido prestadas.
+
+Ese efectivo desapareció rápido. El fondo tenía 39,2 millones de dólares disponibles a las 4:52 UTC del 28 de noviembre, informó CNBC citando a Bitquery, y se vació en cuestión de horas cuando los prestamistas corrieron a salir durante la caída de WLFI. Entre el domingo y el lunes entraron unos 593.000 dólares al fondo, y todo volvió a retirarse. Bitquery dijo que el mismo fondo ya se había secado en abril, antes de que el efectivo regresara.
+
+## Quién pidió el dinero
+
+Bitquery rastreó casi todos los préstamos hasta tres prestatarios. El mayor, de unos 45,3 millones de dólares, está respaldado por un token que representa bitcoin y pasa por la plataforma de bóvedas Concrete. World Liberty debe 31,2 millones repartidos en dos carteras. Un tercer préstamo de 28,4 millones, también vía Concrete, está respaldado por tokens WLFI que Bitquery vinculó con AI Financial, empresa que cotiza en el Nasdaq. Ninguna de las dos compañías ha confirmado esos vínculos, informó Cointelegraph.
+
+!figure:chart
+
+Del otro lado, dos carteras que Bitquery atribuye al exchange Gate tienen 91,9 millones de dólares, cerca del 87% de los depósitos. Gate no ha confirmado que sean suyas, y Bitquery dijo que la evidencia es más sólida para una cartera que para la otra. Gate aseguró que los retiros de USD1 en su propio exchange funcionaban con normalidad, pero eso no aplica a las monedas bloqueadas dentro de Dolomite, señaló CNBC.
+
+Bitquery también descubrió que el 28 de noviembre World Liberty usó unos 60 millones de dólares de su propio depósito de USD1 en el fondo para cancelar parte de su deuda, en un momento en que el fondo no tenía efectivo para otros prestamistas. Compensar un depósito con un préstamo no mueve tokens, pero los prestamistas que no debían nada no tenían esa salida. Dolomite fue cofundada por Corey Caplan, que también figura como director de tecnología de World Liberty.
+
+!mid_cta
+
+## Qué dice World Liberty
+
+World Liberty dijo en X que USD1 "sigue totalmente respaldada 1:1 y canjeable por un dólar estadounidense", y que una caída temporal del precio en un mercado secundario no afecta su respaldo. Afirmó que vendió parte de su ether y ether en staking para pagar deudas, que no vendió WLFI y que sus posiciones de préstamo "no ponen en riesgo las reservas de USD1".
+
+USD1 cayó brevemente a 94 centavos el sábado antes de recuperarse a unos 99,8 centavos, según datos de CoinGecko citados por CNBC. Bitquery señaló que las reservas de USD1 están fuera de la cadena, en bancos y en un fondo del mercado monetario, por lo que los datos de blockchain no pueden confirmarlas, y que el informe de KPMG al 31 de octubre muestra algo más de activos que monedas. World Liberty y Dolomite no respondieron a las solicitudes de comentarios de CNBC.
+
+## Qué significa para ti
+
+Es un recordatorio de que una stablecoin que mantiene su precio y poder recuperar tu dinero son dos cosas distintas. Las apps de préstamos anuncian tasas de interés, pero la tasa en pantalla no muestra el riesgo de que casi todas las monedas del fondo estén prestadas cuando quieras salir. Antes de depositar en cualquier lugar para obtener rendimiento, revisa qué parte del fondo está prestada y quiénes son los mayores prestatarios. Los principiantes que solo quieren tener cripto pueden guardarla en un exchange regulado como [Coinbase](REF) o en su propia cartera en lugar de prestarla. Las criptomonedas son riesgosas y esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Si los prestatarios devuelven suficiente USD1 para que los prestamistas de Dolomite empiecen a retirar.
+- Cualquier declaración de Dolomite, Gate o Concrete sobre los depósitos bloqueados.
+- Si WLFI sigue cayendo y cómo gestiona World Liberty sus préstamos restantes.
+
+!soft: Cómo empezó: [El token WLFI se desploma cerca de un 50% hasta un mínimo histórico tras una venta de ether por 20 millones de dólares](/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026).
+
+!end_cta
+
+!disclosure

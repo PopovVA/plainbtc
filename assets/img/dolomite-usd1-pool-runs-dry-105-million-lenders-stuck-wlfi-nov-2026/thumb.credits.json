@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Bitquery investigation",
+      "license": "Facts cited",
+      "url": "https://bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders",
+      "credit": "Bitquery"
+    },
+    {
+      "file": "Cointelegraph, Nov. 30, 2026",
+      "license": "Facts cited",
+      "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite",
+      "credit": "Cointelegraph"
+    },
+    {
+      "file": "Kraken public OHLC API WLFIUSD 1d",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=WLFIUSD&interval=1440",
+      "credit": "Kraken"
+    }
+  ],
+  "note": "Editorial illustration; no project or exchange logo.",
+  "slug": "dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026",
+  "generated": "2026-11-30T14:08Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

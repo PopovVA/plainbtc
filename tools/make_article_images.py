@@ -7276,7 +7276,134 @@ def build_ma_atm_ban():
 
 
 
+MSTR1195_SLUG = "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026"
+DOLO_SLUG = "dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026"
+
+
+def build_mstr_1195():
+    """Weekly purchases from Strategy's Form 8-K filings (Oct. 19 to Nov. 30, 2026) + fact card."""
+    d = OUT / MSTR1195_SLUG
+    weeks = ["Oct 12-18", "Oct 19-25", "Oct 26-Nov 1", "Nov 2-8", "Nov 9-15", "Nov 16-22", "Nov 23-29"]
+    btc = [267, 0, 811, 1036, 485, 457, 1195]
+    avg = [82900, None, 80846, 79012, 68887, 64898, 59842]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Strategy's weekly bitcoin purchases and average price paid (Form 8-K filings)")
+    ax.set_axisbelow(True)
+    cols = ["#60a5fa"] * 6 + ["#f7931a"]
+    bars = ax.bar(weeks, btc, color=cols, width=0.58, edgecolor="#0b1630")
+    for b_, v, a in zip(bars, btc, avg):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + 25, f"{v:,} BTC" if v else "none", ha="center", va="bottom", color="#e2e8f0", fontsize=12, fontweight="bold")
+        if a:
+            ax.text(x, max(v, 0) + 105, f"avg ${a:,}", ha="center", va="bottom", color="#94a3b8", fontsize=10)
+    ax.set_ylim(0, 1450)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_ylabel("BTC bought per week", color="#94a3b8")
+    ax.tick_params(axis="x", labelsize=10, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-strategy-weekly-btc-buys-oct-nov-2026")
+    fact = make_fact_card(
+        d / "fact-strategy-852500-btc",
+        "Strategy Form 8-K · Nov. 30, 2026",
+        "852,500 BTC",
+        "Total holdings after buying 1,195 BTC at $59,842 each. Average cost of all coins: $75,424",
+        footer="Source: Strategy Inc, Form 8-K filed with the SEC, Nov. 30, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Strategy's weekly bitcoin purchases from its SEC filings: 267 BTC at an average of $82,900 in Oct. 12-18, none in Oct. 19-25, 811 BTC at $80,846, 1,036 BTC at $79,012, 485 BTC at $68,887, 457 BTC at $64,898 and 1,195 BTC at $59,842 in Nov. 23-29", {
+            "es": "Gráfico de barras de las compras semanales de bitcoin de Strategy según sus informes a la SEC: 267 BTC a un promedio de 82.900 dólares del 12 al 18 de octubre, ninguna del 19 al 25 de octubre, 811 BTC a 80.846, 1.036 BTC a 79.012, 485 BTC a 68.887, 457 BTC a 64.898 y 1.195 BTC a 59.842 dólares del 23 al 29 de noviembre",
+            "pt": "Gráfico de barras das compras semanais de bitcoin da Strategy segundo seus registros na SEC: 267 BTC a uma média de US$ 82.900 de 12 a 18 de outubro, nenhuma de 19 a 25 de outubro, 811 BTC a US$ 80.846, 1.036 BTC a US$ 79.012, 485 BTC a US$ 68.887, 457 BTC a US$ 64.898 e 1.195 BTC a US$ 59.842 de 23 a 29 de novembro",
+            "fr": "Graphique en barres des achats hebdomadaires de bitcoins de Strategy d'après ses dépôts auprès de la SEC : 267 BTC à 82 900 dollars en moyenne du 12 au 18 octobre, aucun du 19 au 25 octobre, 811 BTC à 80 846, 1 036 BTC à 79 012, 485 BTC à 68 887, 457 BTC à 64 898 et 1 195 BTC à 59 842 dollars du 23 au 29 novembre",
+            "de": "Balkendiagramm der wöchentlichen Bitcoin-Käufe von Strategy laut SEC-Meldungen: 267 BTC zu durchschnittlich 82.900 US-Dollar vom 12. bis 18. Oktober, keine vom 19. bis 25. Oktober, 811 BTC zu 80.846, 1.036 BTC zu 79.012, 485 BTC zu 68.887, 457 BTC zu 64.898 und 1.195 BTC zu 59.842 US-Dollar vom 23. bis 29. November",
+            "ru": "Столбчатая диаграмма еженедельных покупок биткоина компанией Strategy по её отчётам в SEC: 267 BTC по средней цене 82 900 долларов 12–18 октября, ни одной покупки 19–25 октября, 811 BTC по 80 846, 1036 BTC по 79 012, 485 BTC по 68 887, 457 BTC по 64 898 и 1195 BTC по 59 842 доллара 23–29 ноября",
+            "tr": "Strategy'nin SEC bildirimlerine göre haftalık bitcoin alımlarını gösteren çubuk grafik: 12-18 Ekim'de ortalama 82.900 dolardan 267 BTC, 19-25 Ekim'de alım yok, 80.846 dolardan 811 BTC, 79.012 dolardan 1.036 BTC, 68.887 dolardan 485 BTC, 64.898 dolardan 457 BTC ve 23-29 Kasım'da 59.842 dolardan 1.195 BTC",
+            "id": "Grafik batang pembelian bitcoin mingguan Strategy menurut laporannya ke SEC: 267 BTC dengan rata-rata 82.900 dolar AS pada 12-18 Oktober, tidak ada pembelian pada 19-25 Oktober, 811 BTC di 80.846, 1.036 BTC di 79.012, 485 BTC di 68.887, 457 BTC di 64.898, dan 1.195 BTC di 59.842 dolar AS pada 23-29 November",
+            "ja": "SEC提出書類に基づくStrategyの週ごとのビットコイン購入の棒グラフ：10月12〜18日は平均8万2900ドルで267BTC、10月19〜25日は購入なし、8万846ドルで811BTC、7万9012ドルで1,036BTC、6万8887ドルで485BTC、6万4898ドルで457BTC、11月23〜29日は5万9842ドルで1,195BTC",
+            "ko": "SEC 공시에 따른 Strategy의 주간 비트코인 매수 막대그래프: 10월 12~18일 평균 8만 2,900달러에 267 BTC, 10월 19~25일 매수 없음, 8만 846달러에 811 BTC, 7만 9,012달러에 1,036 BTC, 6만 8,887달러에 485 BTC, 6만 4,898달러에 457 BTC, 11월 23~29일 5만 9,842달러에 1,195 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Strategy Inc Form 8-K filings, Oct. 19 to Nov. 30, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Strategy holds 852,500 bitcoin after buying 1,195 BTC at $59,842 each; the average cost of all its coins is $75,424", {
+            "es": "Tarjeta: Strategy tiene 852.500 bitcoins tras comprar 1.195 BTC a 59.842 dólares cada uno; el costo medio de todas sus monedas es de 75.424 dólares",
+            "pt": "Cartão: a Strategy detém 852.500 bitcoins após comprar 1.195 BTC a US$ 59.842 cada; o custo médio de todas as suas moedas é de US$ 75.424",
+            "fr": "Fiche : Strategy détient 852 500 bitcoins après avoir acheté 1 195 BTC à 59 842 dollars pièce ; le coût moyen de l'ensemble de ses bitcoins est de 75 424 dollars",
+            "de": "Faktenkarte: Strategy hält 852.500 Bitcoin, nachdem das Unternehmen 1.195 BTC zu je 59.842 US-Dollar gekauft hat; der Durchschnittspreis aller Coins liegt bei 75.424 US-Dollar",
+            "ru": "Карточка: после покупки 1195 BTC по 59 842 доллара Strategy владеет 852 500 биткоинами; средняя цена покупки всех монет составляет 75 424 доллара",
+            "tr": "Bilgi kartı: Strategy, tanesi 59.842 dolardan 1.195 BTC aldıktan sonra 852.500 bitcoine sahip; tüm coinlerinin ortalama maliyeti 75.424 dolar",
+            "id": "Kartu fakta: Strategy memegang 852.500 bitcoin setelah membeli 1.195 BTC seharga 59.842 dolar AS per koin; biaya rata-rata seluruh koinnya 75.424 dolar AS",
+            "ja": "ファクトカード：Strategyは1枚5万9842ドルで1,195BTCを購入し、保有量は85万2500BTCに。全保有分の平均取得価格は7万5424ドル",
+            "ko": "팩트 카드: Strategy는 개당 5만 9,842달러에 1,195 BTC를 사들여 비트코인 85만 2,500개를 보유하게 됐다. 전체 보유분의 평균 매입가는 7만 5,424달러다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Strategy Inc, Form 8-K, Nov. 30, 2026")},
+    ]
+
+
+def build_dolomite_pool():
+    """Bitquery's borrower breakdown of Dolomite's USD1 pool (Nov. 29, 2026) + fact card ($0.60 vs $105.41M)."""
+    d = OUT / DOLO_SLUG
+    labels = ["Bitcoin-backed loan\n(via Concrete)", "World Liberty\n(two wallets)", "AI Financial-backed\nloan (via Concrete)", "Everyone else"]
+    vals = [45.3, 31.2, 28.4, 0.5]
+    shares = ["43%", "30%", "27%", "under 1%"]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Who owes the USD1 in Dolomite's pool ($ millions, Nov. 29, 2026)")
+    ax.set_axisbelow(True)
+    y = list(range(len(vals)))[::-1]
+    ax.barh(y, vals, color=["#38bdf8", "#f7931a", "#a78bfa", "#64748b"], height=0.55, edgecolor="#0b1630")
+    for yy, v, s in zip(y, vals, shares):
+        ax.text(v + 0.8, yy, f"${v:,.1f}M  ({s})", va="center", ha="left", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.set_yticks(y, labels)
+    ax.tick_params(axis="y", labelsize=12, colors="#e2e8f0")
+    ax.set_xlim(0, 60)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}M")
+    ax.grid(True, axis="x"); ax.grid(False, axis="y")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-dolomite-usd1-borrowers")
+    fact = make_fact_card(
+        d / "fact-dolomite-usd1-pool-60-cents",
+        "Bitquery · Nov. 30, 2026, 12:57 UTC",
+        "$0.60 left",
+        "Cash available to withdraw from Dolomite's USD1 pool, against $105.41 million of lender deposits",
+        footer="Source: Bitquery via Cointelegraph, Nov. 30, 2026",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Dolomite's USD1 pool had $0.60 available to withdraw against $105.41 million of lender deposits at 12:57 UTC on Nov. 30, 2026", {
+            "es": "Tarjeta: el fondo de USD1 de Dolomite tenía 0,60 dólares disponibles para retirar frente a 105,41 millones de dólares en depósitos de prestamistas a las 12:57 UTC del 30 de noviembre de 2026",
+            "pt": "Cartão: o pool de USD1 da Dolomite tinha US$ 0,60 disponíveis para saque contra US$ 105,41 milhões em depósitos de credores às 12h57 UTC de 30 de novembro de 2026",
+            "fr": "Fiche : le pool USD1 de Dolomite disposait de 0,60 dollar retirable face à 105,41 millions de dollars de dépôts des prêteurs, le 30 novembre 2026 à 12 h 57 UTC",
+            "de": "Faktenkarte: Im USD1-Pool von Dolomite standen am 30. November 2026 um 12:57 Uhr UTC 0,60 US-Dollar zur Auszahlung bereit, bei Einlagen der Kreditgeber von 105,41 Millionen US-Dollar",
+            "ru": "Карточка: в пуле USD1 на Dolomite 30 ноября 2026 года в 12:57 UTC для вывода было доступно 0,60 доллара при депозитах кредиторов на 105,41 млн долларов",
+            "tr": "Bilgi kartı: Dolomite'in USD1 havuzunda 30 Kasım 2026 saat 12:57 UTC'de, borç verenlerin 105,41 milyon dolarlık mevduatına karşı çekilebilir yalnızca 0,60 dolar vardı",
+            "id": "Kartu fakta: pool USD1 di Dolomite hanya memiliki 0,60 dolar AS yang bisa ditarik, dibandingkan simpanan pemberi pinjaman 105,41 juta dolar AS, pada 30 November 2026 pukul 12.57 UTC",
+            "ja": "ファクトカード：2026年11月30日12時57分（UTC）時点で、DolomiteのUSD1プールで引き出せる資金は0.60ドル。貸し手の預け入れは1億541万ドル",
+            "ko": "팩트 카드: 2026년 11월 30일 12시 57분(UTC) 기준 Dolomite의 USD1 풀에서 인출 가능한 금액은 0.60달러였고, 대출자 예치금은 1억 541만 달러였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Bitquery via Cointelegraph, Nov. 30, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of USD1 owed to Dolomite's pool on Nov. 29, 2026: a bitcoin-backed loan via Concrete $45.3 million (43%), World Liberty $31.2 million (30%), an AI Financial-backed loan via Concrete $28.4 million (27%), everyone else $0.5 million", {
+            "es": "Gráfico de barras de los USD1 adeudados al fondo de Dolomite el 29 de noviembre de 2026: un préstamo respaldado por bitcoin vía Concrete, 45,3 millones de dólares (43%); World Liberty, 31,2 millones (30%); un préstamo respaldado por tokens de AI Financial vía Concrete, 28,4 millones (27%); el resto, 0,5 millones",
+            "pt": "Gráfico de barras dos USD1 devidos ao pool da Dolomite em 29 de novembro de 2026: empréstimo lastreado em bitcoin via Concrete, US$ 45,3 milhões (43%); World Liberty, US$ 31,2 milhões (30%); empréstimo lastreado em tokens da AI Financial via Concrete, US$ 28,4 milhões (27%); demais, US$ 0,5 milhão",
+            "fr": "Graphique en barres des USD1 dus au pool de Dolomite le 29 novembre 2026 : un prêt adossé à du bitcoin via Concrete, 45,3 millions de dollars (43 %) ; World Liberty, 31,2 millions (30 %) ; un prêt adossé à des jetons d'AI Financial via Concrete, 28,4 millions (27 %) ; tous les autres, 0,5 million",
+            "de": "Balkendiagramm der USD1-Schulden gegenüber dem Dolomite-Pool am 29. November 2026: ein bitcoinbesicherter Kredit über Concrete 45,3 Millionen US-Dollar (43 %), World Liberty 31,2 Millionen (30 %), ein mit AI-Financial-Token besicherter Kredit über Concrete 28,4 Millionen (27 %), alle anderen 0,5 Millionen",
+            "ru": "Столбчатая диаграмма долга в USD1 перед пулом Dolomite на 29 ноября 2026 года: кредит под залог биткоина через Concrete: 45,3 млн долларов (43%), World Liberty: 31,2 млн (30%), кредит под токены AI Financial через Concrete: 28,4 млн (27%), все остальные: 0,5 млн",
+            "tr": "29 Kasım 2026'da Dolomite havuzuna borçlu olunan USD1'i gösteren çubuk grafik: Concrete üzerinden bitcoin teminatlı kredi 45,3 milyon dolar (%43), World Liberty 31,2 milyon (%30), Concrete üzerinden AI Financial token teminatlı kredi 28,4 milyon (%27), diğer herkes 0,5 milyon",
+            "id": "Grafik batang USD1 yang terutang ke pool Dolomite pada 29 November 2026: pinjaman berjaminan bitcoin lewat Concrete 45,3 juta dolar AS (43%), World Liberty 31,2 juta (30%), pinjaman berjaminan token AI Financial lewat Concrete 28,4 juta (27%), pihak lain 0,5 juta",
+            "ja": "2026年11月29日時点でDolomiteのUSD1プールに対する借入額の棒グラフ：Concrete経由のビットコイン担保ローン4530万ドル（43%）、World Liberty 3120万ドル（30%）、Concrete経由のAI Financialトークン担保ローン2840万ドル（27%）、その他50万ドル",
+            "ko": "2026년 11월 29일 Dolomite USD1 풀에 대한 차입 규모 막대그래프: Concrete를 통한 비트코인 담보 대출 4,530만 달러(43%), World Liberty 3,120만 달러(30%), Concrete를 통한 AI Financial 토큰 담보 대출 2,840만 달러(27%), 기타 50만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Bitquery investigation, Nov. 29, 2026")},
+    ]
+
+
 BUILDERS = {
+    "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": "mstr1195",
+    "dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026": "dolousd1",
     "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026": "cirg",
     "massachusetts-crypto-atm-ban-faces-jan-5-deadline-fbi-389-million-nov-2026": "maatm",
     "trump-media-883-million-convertible-notes-cash-deadline-bitcoin-nov-2026": "tmtgnotes",
@@ -7404,7 +7531,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "tmtgnotes":
+    if key == "mstr1195":
+        figs = build_mstr_1195()
+    elif key == "dolousd1":
+        figs = build_dolomite_pool()
+    elif key == "tmtgnotes":
         figs = build_tmtg_notes()
     elif key == "cirg":
         figs = build_cirg_review_group()

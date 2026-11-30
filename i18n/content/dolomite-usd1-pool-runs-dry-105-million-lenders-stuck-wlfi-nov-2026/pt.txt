@@ -1,0 +1,59 @@
+title: Credores presos em pool de US$ 105 milhões em USD1 na Dolomite após o colapso do WLFI
+page_title: Pool de US$ 105 mi em USD1 na Dolomite seca e credores ficam presos
+description: Um pool de US$ 105 milhões em USD1, a stablecoin da World Liberty, no app de empréstimos Dolomite quase não tem caixa, e os credores não conseguem sacar. Três tomadores, incluindo a própria World Liberty, devem mais de 99%. O WLFI renovou a mínima.
+og_description: O pool de USD1 da Dolomite tinha US$ 0,60 disponíveis contra US$ 105,41 milhões em depósitos na segunda-feira, segundo a Bitquery. A World Liberty deve US$ 31,2 milhões dos empréstimos, e o WLFI caiu à mínima histórica perto de US$ 0,0127 na Kraken.
+label: Mercados
+summary: Quem emprestou USD1, a stablecoin da World Liberty, no app de empréstimos cripto Dolomite não consegue recuperar a maior parte do dinheiro. O pool de US$ 105 milhões tinha só US$ 0,60 disponíveis na segunda-feira porque quase tudo está emprestado, segundo a Bitquery. A própria World Liberty deve US$ 31,2 milhões, e seu token WLFI caiu a uma nova mínima histórica.
+===
+
+Quem emprestou USD1, a stablecoin em dólar da World Liberty Financial, empresa apoiada pela família Trump, no app de empréstimos cripto Dolomite está preso. O pool de USD1 do app tem cerca de <strong>US$ 105 milhões</strong> em depósitos, mas quase tudo está emprestado, então os credores não conseguem sacar, segundo a empresa de análise de blockchain [Bitquery](L2). A [CNBC](L1) divulgou as descobertas na segunda-feira, 30 de novembro.
+
+Às 12h57 UTC de segunda-feira (9h57 no horário de Brasília), o pool tinha só <strong>US$ 0,60</strong> em USD1 disponíveis contra US$ 105,41 milhões em depósitos, disse a Bitquery ao [Cointelegraph](L4). Os credores só recebem dinheiro de volta quando os tomadores pagam os empréstimos ou entram novos depósitos.
+
+!takeaways
+- O pool de USD1 da Dolomite tem cerca de US$ 105 milhões em depósitos, mas menos de US$ 1 em caixa disponível para saques.
+- Três tomadores devem mais de 99% do pool, e a própria World Liberty deve US$ 31,2 milhões.
+- A World Liberty diz que o USD1 "continua totalmente lastreado 1:1" e que seus empréstimos "não colocam as reservas do USD1 em risco".
+- O WLFI, token da World Liberty, caiu na segunda-feira à mínima histórica perto de US$ 0,0127 na Kraken, cerca de 70% abaixo do fechamento de 26 de novembro.
+
+!figure:fact
+
+## Como um pool de empréstimos fica sem dinheiro
+
+A Dolomite funciona um pouco como um banco operado por código. Alguns usuários depositam moedas para ganhar juros, outros pegam essas moedas emprestadas dando cripto como garantia, e todos que emprestam a mesma moeda dividem um único pool. Só dá para sacar as moedas que ninguém pegou emprestado.
+
+Esse caixa sumiu rápido. O pool tinha US$ 39,2 milhões disponíveis às 4h52 UTC de 28 de novembro, informou a CNBC citando a Bitquery, e esvaziou em poucas horas, quando os credores correram para sair durante a queda do WLFI. Entre domingo e segunda entraram cerca de US$ 593.000 no pool, e tudo foi sacado de novo. A Bitquery disse que o mesmo pool já tinha secado em abril, antes de o caixa voltar.
+
+## Quem pegou o dinheiro emprestado
+
+A Bitquery rastreou quase todos os empréstimos até três tomadores. O maior, de cerca de US$ 45,3 milhões, é garantido por um token que representa bitcoin e passa pela plataforma de cofres Concrete. A World Liberty deve US$ 31,2 milhões em duas carteiras. Um terceiro empréstimo, de US$ 28,4 milhões, também via Concrete, é garantido por tokens WLFI que a Bitquery ligou à AI Financial, empresa listada na Nasdaq. Nenhuma das duas empresas confirmou essas ligações, informou o Cointelegraph.
+
+!figure:chart
+
+Do outro lado, duas carteiras que a Bitquery atribui à exchange Gate detêm US$ 91,9 milhões, ou cerca de 87% dos depósitos. A Gate não confirmou que as carteiras são dela, e a Bitquery disse que as evidências são mais fortes para uma carteira do que para a outra. A Gate afirmou que os saques de USD1 na própria exchange funcionavam normalmente, mas isso não vale para moedas presas dentro da Dolomite, observou a CNBC.
+
+A Bitquery também descobriu que, em 28 de novembro, a World Liberty usou cerca de US$ 60 milhões do próprio depósito de USD1 no pool para quitar parte de sua dívida, num momento em que o pool não tinha caixa para outros credores. Compensar um depósito com um empréstimo não move tokens, mas credores sem dívida não tinham essa saída. A Dolomite foi cofundada por Corey Caplan, que também aparece como diretor de tecnologia da World Liberty.
+
+!mid_cta
+
+## O que diz a World Liberty
+
+A World Liberty disse no X que o USD1 "continua totalmente lastreado 1:1 e resgatável por um dólar americano" e que uma queda temporária de preço em mercado secundário não afeta o lastro. Afirmou que vendeu parte de seu ether e ether em staking para pagar dívidas, que não vendeu WLFI e que suas posições de empréstimo "não colocam as reservas do USD1 em risco".
+
+O USD1 caiu brevemente para 94 centavos no sábado antes de voltar a cerca de 99,8 centavos, segundo dados da CoinGecko citados pela CNBC. A Bitquery observou que as reservas do USD1 ficam fora da blockchain, em bancos e num fundo do mercado monetário, então os dados on-chain não conseguem confirmá-las, e que o relatório da KPMG de 31 de outubro mostra um pouco mais de ativos do que moedas. World Liberty e Dolomite não responderam aos pedidos de comentário da CNBC.
+
+## O que isso significa para você
+
+É um lembrete de que uma stablecoin manter o preço e você conseguir seu dinheiro de volta são coisas diferentes. Apps de empréstimo anunciam taxas de juros, mas a taxa na tela não mostra o risco de quase todas as moedas do pool estarem emprestadas quando você quiser sair. Antes de depositar em qualquer lugar em busca de rendimento, veja quanto do pool está emprestado e quem são os maiores tomadores. Iniciantes que só querem ter cripto podem mantê-la em uma exchange regulada como a [Coinbase](REF) ou na própria carteira em vez de emprestá-la. Cripto é arriscado, e isto não é recomendação financeira.
+
+## O que acompanhar
+
+- Se os tomadores devolvem USD1 suficiente para os credores da Dolomite voltarem a sacar.
+- Qualquer declaração da Dolomite, da Gate ou da Concrete sobre os depósitos presos.
+- Se o WLFI continua caindo e como a World Liberty administra os empréstimos restantes.
+
+!soft: Como começou: [Token WLFI despenca cerca de 50% até a mínima histórica após venda de US$ 20 milhões em ether](/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026).
+
+!end_cta
+
+!disclosure

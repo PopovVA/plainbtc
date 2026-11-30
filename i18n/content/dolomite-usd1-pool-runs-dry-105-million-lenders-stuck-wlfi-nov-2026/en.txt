@@ -1,0 +1,59 @@
+title: Lenders stuck in a $105 million USD1 pool on Dolomite after the WLFI crash
+page_title: $105M USD1 pool on Dolomite runs dry, lenders stuck
+description: A $105 million pool of World Liberty's USD1 stablecoin on the lending app Dolomite has almost no cash left, so lenders cannot withdraw. Three borrowers, including World Liberty, owe over 99% of it. WLFI hit a new low.
+og_description: Dolomite's USD1 pool held $0.60 against $105.41 million of deposits on Monday, Bitquery said. World Liberty owes $31.2 million of the loans, and WLFI fell to a record low near $0.0127 on Kraken.
+label: Markets
+summary: People who lent World Liberty's USD1 stablecoin on the crypto lending app Dolomite cannot get most of their money back. The $105 million pool had just $0.60 available on Monday because nearly all of it is out on loan, according to Bitquery. World Liberty itself owes $31.2 million, and its WLFI token slid to a new record low.
+===
+
+People who lent USD1, the dollar stablecoin of Trump-backed World Liberty Financial, on the crypto lending app Dolomite are stuck. The app's USD1 pool holds about <strong>$105 million</strong> in deposits, but almost all of it is out on loan, so lenders cannot withdraw, blockchain analytics firm [Bitquery](L2) found. [CNBC](L1) reported the findings on Monday, Nov. 30.
+
+At 12:57 p.m. UTC on Monday (6:57 a.m. Central time), the pool held just <strong>$0.60</strong> of available USD1 against $105.41 million of deposits, Bitquery told [Cointelegraph](L4). Lenders get money back only when borrowers repay or new lenders put money in.
+
+!takeaways
+- Dolomite's USD1 pool has about $105 million of deposits but less than $1 of cash left for withdrawals.
+- Three borrowers owe more than 99% of the pool, and World Liberty itself owes $31.2 million.
+- World Liberty says USD1 "remains fully backed 1:1" and its loans "do not put USD1's reserves at risk."
+- WLFI, World Liberty's token, fell to a record low near $0.0127 on Kraken on Monday, about 70% below its Nov. 26 close.
+
+!figure:fact
+
+## How a lending pool runs dry
+
+Dolomite works a little like a bank run by code. Some users deposit coins to earn interest, others borrow those coins by pledging crypto as collateral, and every lender of the same coin shares one pool. Only the coins nobody has borrowed can be withdrawn.
+
+That cash disappeared fast. The pool had $39.2 million available at 4:52 a.m. UTC on Nov. 28, CNBC reported, citing Bitquery, and was emptied within hours as lenders rushed out during the WLFI sell-off. About $593,000 came into the pool between Sunday and Monday, and all of it was withdrawn again. Bitquery said the same pool also ran dry in April, before the cash came back.
+
+## Who borrowed the money
+
+Bitquery traced nearly all the loans to three borrowers. The largest, about $45.3 million, is backed by a token representing bitcoin and runs through the vault platform Concrete. World Liberty owes $31.2 million across two wallets. A third loan of $28.4 million, also via Concrete, is backed by WLFI tokens that Bitquery linked to Nasdaq-listed AI Financial. Neither company has confirmed those links, Cointelegraph reported.
+
+!figure:chart
+
+On the other side, two wallets that Bitquery labels as belonging to the exchange Gate hold $91.9 million, or about 87% of the deposits. Gate has not confirmed it owns them, and Bitquery said the evidence is stronger for one wallet than the other. Gate said USD1 withdrawals on its own exchange were working normally, but that does not apply to coins locked inside Dolomite, CNBC noted.
+
+Bitquery also found that on Nov. 28 World Liberty used about $60 million of its own USD1 deposit in the pool to cancel out part of its debt, at a time when the pool had no cash for other lenders. Setting a deposit against a loan moves no tokens, but lenders who owed nothing had no such way out. Dolomite was co-founded by Corey Caplan, who is also listed as World Liberty's chief technology officer.
+
+!mid_cta
+
+## What World Liberty says
+
+World Liberty said on X that USD1 "remains fully backed 1:1 and redeemable for one U.S. dollar," and that a temporary price drop on a secondary market does not affect its backing. It said it sold some ether and staked ether to repay debt, sold no WLFI, and that its lending positions "do not put USD1's reserves at risk."
+
+USD1 briefly fell to 94 cents on Saturday before recovering to about 99.8 cents, according to CoinGecko data cited by CNBC. Bitquery noted that USD1's reserves are held off-chain at banks and in a money market fund, so blockchain data cannot confirm them, and that KPMG's report for Oct. 31 shows slightly more assets than coins. World Liberty and Dolomite did not respond to CNBC's requests for comment.
+
+## What it means for you
+
+This is a reminder that a stablecoin holding its price and getting your money back are two different things. Lending apps advertise interest rates, but the rate on the screen does not show the risk that nearly every coin in the pool is lent out when you want to leave. Before depositing anywhere for yield, check how much of the pool is borrowed and who the biggest borrowers are. Beginners who simply want to own crypto can hold it on a regulated exchange such as [Coinbase](REF) or in their own wallet rather than lending it out. Crypto is risky, and this is not financial advice.
+
+## What to watch next
+
+- Whether borrowers repay enough USD1 for Dolomite lenders to start withdrawing.
+- Any statement from Dolomite, Gate or Concrete on the stuck deposits.
+- Whether WLFI keeps falling and how World Liberty manages its remaining loans.
+
+!soft: How it started: [WLFI token plunges about 50% to a record low after a $20 million ether sale](/articles/wlfi-token-plunges-50-percent-record-low-eth-sale-usd1-depeg-nov-2026).
+
+!end_cta
+
+!disclosure
