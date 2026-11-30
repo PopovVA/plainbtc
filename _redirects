@@ -15,3 +15,9 @@
 /articles/river-referral-bonus-guide   /articles/river-referral-bonus       301
 /gemini-referral-bonus-guide           /articles/gemini-referral-bonus      301
 /river-referral-bonus-guide            /articles/river-referral-bonus       301
+
+# Article index guesses (no listing page): send to the home page article list.
+/articles                            /                               301
+/articles/                           /                               301
+/:lang/articles                      /:lang/                         301
+/:lang/articles/                     /:lang/                         301
