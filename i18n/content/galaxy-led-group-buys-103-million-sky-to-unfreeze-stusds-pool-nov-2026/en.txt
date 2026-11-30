@@ -1,0 +1,65 @@
+title: Galaxy-led group agrees to buy $103 million of SKY to help unfreeze Sky's stUSDS pool
+page_title: Galaxy leads $103M SKY deal to unfreeze Sky's stUSDS pool
+description: A Galaxy Digital-led group will buy about 3.227 billion SKY tokens for $103 million. About $69 million repays the biggest loan in Sky's stUSDS pool, held by co-founder Rune Christensen's company, so stuck savers can withdraw.
+og_description: Galaxy Digital and co-investors agreed on Nov. 30, 2026 to buy about 14% of SKY's supply for $103 million. About $69 million repays a 75 million USDS loan that helped freeze withdrawals from Sky's stUSDS pool.
+label: DeFi
+summary: Savers stuck in Sky's stUSDS lending pool may soon get their money out. A group led by Galaxy Digital agreed to buy about 3.227 billion SKY tokens for $103 million, and about $69 million of that will repay the pool's largest loan, owed by a company of Sky co-founder Rune Christensen. Settlement started Monday.
+===
+
+A group of investors led by Nasdaq-listed Galaxy Digital has agreed to buy about <strong>3.227 billion SKY tokens</strong>, roughly 14% of the supply, for about <strong>$103 million</strong>, the [Sky Frontier Foundation](L1) announced on Monday, Nov. 30. Most of the money will repay the biggest loan in Sky's stUSDS lending pool, where savers have been unable to withdraw for weeks.
+
+Sky, formerly called MakerDAO, is one of the oldest projects in decentralized finance (DeFi) and issues the USDS stablecoin. The deal is meant to put cash back into its stUSDS pool so depositors can start getting their money out again.
+
+!takeaways
+- A Galaxy Digital-led group will pay about $103 million for about 3.227 billion SKY, roughly $0.032 per token.
+- About $69 million repays most of the stUSDS pool's largest loan, about 75 million USDS owed by co-founder Rune Christensen's company Calteram.
+- The other $34 million repays a separate Sky Frontier Foundation loan to Calteram in full.
+- Buyers cannot sell their SKY until Aug. 31, 2027. Settlement started Monday and is expected to finish this week.
+
+!figure:fact
+
+## Why savers got stuck
+
+stUSDS is an opt-in, higher-risk savings product. Depositors put in USDS, a dollar stablecoin, and that money is lent to borrowers who pledge staked SKY tokens as collateral. Only the USDS that is not lent out can be withdrawn.
+
+By mid-November, the roughly $159 million pool was almost fully borrowed, [Bankless](L5) reported. On Nov. 23, Sky's dashboard showed $0 available to withdraw and a depositor interest rate above 50%, up from about 6% earlier in the month, according to [The Block](L4). The high rate is designed to push borrowers to repay.
+
+That day, Christensen admitted on X that his own borrowing was a big part of the problem. "This is on me," he wrote, calling it "a big mistake" and saying he still owed "about 77M" USDS. He said he was exploring a sale of part of his SKY to institutional investors to repay it.
+
+## How the deal works
+
+Galaxy organized the purchase with hermeneutic Research and other investors, the foundation said. They will pay in USDC, another dollar stablecoin. At settlement:
+
+- About <strong>$69 million</strong> repays Calteram's stUSDS borrowing, which now stands at about 75 million USDS and makes up about 47% of the pool's loans.
+- About <strong>$34 million</strong> repays a loan the Sky Frontier Foundation made to Calteram, in full.
+- Calteram keeps about 351 million SKY.
+
+The foundation said it is not selling any SKY of its own, the deal creates no new tokens, and it takes no fee. Christensen, a director of the foundation, took no part in its decision, it said. The foundation also stressed that USDS and Sky's main savings token, sUSDS, are separate from stUSDS and were not affected by the crunch.
+
+!mid_cta
+
+Settlement happens in several on-chain steps that use flash loans. In each step, the payment, the loan repayments and the token transfers either all go through or all reverse. The deal is still subject to closing conditions and "may not take place," the foundation warned.
+
+!figure:timeline
+
+## A steep discount, with a long lock
+
+At about $0.0319 per token, the buyers pay roughly 35% less than SKY's market price of about $0.049 on Monday, [CoinDesk](L2) calculated. In return, they agreed to a long lock: the tokens cannot be sold until Aug. 31, 2027, and then unlock in six equal monthly parts from Sept. 1, 2027 to Feb. 1, 2028. Galaxy also agreed to keep its SKY staked and delegated until then.
+
+"Galaxy put this transaction together because we have conviction in what Sky is building," said Jason Urban, Galaxy's global co-head of digital assets.
+
+## What it means for you
+
+The repayment should free up USDS for stUSDS savers to withdraw, [The Block](L3) noted, but the pool still has other borrowers, so not everyone may get out at once. The bigger lesson: a high advertised yield often comes with a catch. Here, savers could not reach their money because it was lent out, partly to a project founder. Beginners who just want to own crypto can keep it simple on a regulated exchange such as [Coinbase](REF) rather than chasing yield in DeFi pools. This is not financial advice.
+
+## What to watch next
+
+- Whether all settlement steps complete this week, as the foundation expects.
+- How much USDS becomes available to withdraw from stUSDS afterward.
+- Whether Sky governance changes the rules for stUSDS borrowing.
+
+!soft: A similar story this week: [lenders got stuck in a $105 million USD1 pool on Dolomite](/articles/dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026).
+
+!end_cta
+
+!disclosure

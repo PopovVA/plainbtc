@@ -4036,7 +4036,100 @@ def thumb_dolomite_usd1_pool():
     ], "note": "Editorial illustration; no project or exchange logo."}
 
 
+def thumb_btc_worst_month_2022():
+    """Dark-red 'November slide' board: BTC/USD daily closes on Kraken from the Oct. 31 close ($77,437) to Nov. 30,
+    19:06 UTC ($58,316), frozen below (public OHLC); -24.7% month to date; Bloomberg: worst month since June 2022,
+    $350B+ of value lost; record $5.78B ETF outflows (Farside). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(58, 12, 18), bottom=(20, 6, 10))
+    d = Draw(base)
+    ink, mute, red, soft = (254, 242, 242), (252, 165, 165), (248, 113, 113), (127, 29, 29)
+    paste_contain(base, logo, (18, 14, 44, 44), pad=2)
+    d = Draw(base)
+    d.text((70, 18), "Bitcoin in November 2026", font=font(FONT_B, 20), fill=ink)
+    d.text((70, 44), "Daily closes on Kraken, BTC/USD", font=font(FONT_R, 12), fill=mute)
+    closes = [77437.0, 78239.2, 76675.8, 77331.7, 80440.8, 75979.9, 75741.6, 75753.9, 74737.9, 75253.1, 73700.3,
+              73928.4, 71370.7, 68235.9, 64115.1, 65314.6, 64810.6, 64877.0, 62984.6, 61913.5, 58806.3, 60088.6,
+              61170.1, 61214.3, 59741.2, 60368.6, 60499.2, 59863.7, 59323.2, 59953.9, 58315.7]
+    x0, x1, y0, y1 = 36, 392, 96, 296
+    lo, hi = 55000, 82000
+    d.rounded_rectangle([20, 78, 408, 318], radius=14, fill=(40, 8, 14), outline=(110, 30, 40), width=1)
+    yv = lambda v: y1 - (v - lo) / (hi - lo) * (y1 - y0)
+    xs = [x0 + i * (x1 - x0) / (len(closes) - 1) for i in range(len(closes))]
+    pts = list(zip(xs, [yv(v) for v in closes]))
+    d.polygon(pts + [(x1, y1), (x0, y1)], fill=soft)
+    d.line(pts, fill=red, width=3)
+    d.ellipse([pts[0][0] - 5, pts[0][1] - 5, pts[0][0] + 5, pts[0][1] + 5], fill=ink)
+    d.ellipse([pts[-1][0] - 6, pts[-1][1] - 6, pts[-1][0] + 6, pts[-1][1] + 6], fill=(247, 147, 26))
+    d.text((pts[0][0] + 4, pts[0][1] + 62), "$77,437 (Oct. 31 close)", font=font(FONT_B, 11), fill=ink)
+    d.text((pts[-1][0] - 66, pts[-1][1] + 10), "$58,316", font=font(FONT_B, 12), fill=(253, 186, 116))
+    for lab, i in (("Nov 1", 1), ("Nov 15", 15), ("Nov 30", 30)):
+        tw = d.textlength(lab, font=font(FONT_R, 10)); d.text((xs[i] - tw / 2, 300), lab, font=font(FONT_R, 10), fill=mute)
+    # right column
+    d.rounded_rectangle([424, 78, 622, 176], radius=14, fill=(220, 38, 38))
+    d.text((440, 88), "NOVEMBER SO FAR", font=font(FONT_B, 11), fill=(254, 226, 226))
+    d.text((438, 106), "-24.7%", font=font(FONT_B, 40), fill=(255, 255, 255))
+    d.text((440, 154), "worst month since June 2022", font=font(FONT_B, 10), fill=(254, 226, 226))
+    d.rounded_rectangle([424, 186, 622, 248], radius=12, fill=(40, 8, 14), outline=(110, 30, 40), width=1)
+    d.text((438, 194), "Market value lost", font=font(FONT_R, 11), fill=mute)
+    d.text((438, 212), "$350B+", font=font(FONT_B, 24), fill=ink)
+    d.rounded_rectangle([424, 256, 622, 318], radius=12, fill=(40, 8, 14), outline=(110, 30, 40), width=1)
+    d.text((438, 264), "Spot ETF outflows (record)", font=font(FONT_R, 11), fill=mute)
+    d.text((438, 282), "$5.78B", font=font(FONT_B, 24), fill=ink)
+    d.text((20, 326), "Data: Kraken XBT/USD daily OHLC (Nov. 30 to 19:06 UTC); Bloomberg; Farside Investors · Bitcoin logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Kraken public OHLC API XBTUSD 1d", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440", "credit": "Kraken"},
+        {"file": "Bloomberg, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout", "credit": "Bloomberg"},
+        {"file": "Farside Investors", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+    ], "note": "Editorial chart from public market data; Bitcoin logo for identification."}
+
+
+def thumb_sky_galaxy_deal():
+    """Cream 'where the $103M goes' flow: Galaxy-led group pays ~$103M USDC for ~3.227B SKY (~14% of supply);
+    ~$69M repays Calteram's stUSDS borrowing (~75M USDS, ~47% of pool loans), ~$34M repays SFF's loan to Calteram;
+    lock to Aug. 31, 2027 (Sky Frontier Foundation, Nov. 30, 2026). Galaxy logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/7/7f/Galaxy-Digital.svg", CACHE/"galaxy-digital-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(250, 247, 240), bottom=(238, 232, 220))
+    d = Draw(base)
+    ink, mute, teal, amber, violet = (17, 24, 39), (87, 83, 78), (13, 148, 136), (217, 119, 6), (109, 40, 217)
+    d.rounded_rectangle([20, 18, 196, 66], radius=10, fill=(255, 255, 255), outline=(214, 211, 209), width=1)
+    paste_contain(base, logo, (26, 20, 164, 44), pad=4)
+    d = Draw(base)
+    d.text((212, 20), "Where the $103 million goes", font=font(FONT_B, 20), fill=ink)
+    d.text((212, 46), "Galaxy-led group buys SKY to unfreeze stUSDS", font=font(FONT_R, 12), fill=mute)
+    # source box
+    d.rounded_rectangle([24, 94, 214, 250], radius=14, fill=(17, 24, 39))
+    d.text((40, 106), "INVESTORS PAY", font=font(FONT_B, 11), fill=(203, 213, 225))
+    d.text((38, 124), "$103M", font=font(FONT_B, 40), fill=(255, 255, 255))
+    d.text((40, 176), "in USDC for about", font=font(FONT_R, 12), fill=(203, 213, 225))
+    d.text((40, 194), "3.227B SKY", font=font(FONT_B, 20), fill=(250, 204, 21))
+    d.text((40, 222), "about 14% of supply", font=font(FONT_R, 12), fill=(203, 213, 225))
+    # arrows
+    for yy in (138, 222):
+        d.line([(218, 172), (262, 172), (262, yy), (298, yy)], fill=(120, 113, 108), width=3)
+        d.polygon([(298, yy - 7), (298, yy + 7), (308, yy)], fill=(120, 113, 108))
+    d.rounded_rectangle([312, 96, 622, 180], radius=14, fill=(255, 255, 255), outline=teal, width=3)
+    d.text((328, 104), "$69M", font=font(FONT_B, 30), fill=teal)
+    d.text((432, 112), "repays most of a", font=font(FONT_B, 13), fill=ink)
+    d.text((432, 130), "75M USDS stUSDS loan", font=font(FONT_R, 12), fill=mute)
+    d.text((328, 150), "Calteram: about 47% of the pool's loans", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([312, 188, 622, 256], radius=14, fill=(255, 255, 255), outline=amber, width=3)
+    d.text((328, 198), "$34M", font=font(FONT_B, 30), fill=amber)
+    d.text((432, 204), "repays foundation's", font=font(FONT_B, 13), fill=ink)
+    d.text((432, 222), "loan to Calteram in full", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([24, 270, 622, 314], radius=12, fill=(237, 233, 254))
+    d.text((40, 282), "Buyers' SKY locked until Aug. 31, 2027, then 6 monthly unlocks", font=font(FONT_B, 14), fill=violet)
+    d.text((20, 326), "Source: Sky Frontier Foundation announcement, Nov. 30, 2026 · Galaxy logo: Wikimedia Commons (public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Galaxy-Digital.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Galaxy-Digital.svg", "credit": "Galaxy Digital logo via Wikimedia Commons"},
+        {"file": "Sky Frontier Foundation, Nov. 30, 2026", "license": "Facts cited", "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital", "credit": "Sky Frontier Foundation"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": thumb_btc_worst_month_2022,
+    "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026": thumb_sky_galaxy_deal,
     "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": thumb_mstr_1195_msci,
     "dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026": thumb_dolomite_usd1_pool,
     "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026": thumb_cirg_review_group,

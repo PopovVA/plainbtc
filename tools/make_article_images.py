@@ -7401,7 +7401,127 @@ def build_dolomite_pool():
     ]
 
 
+BTCMONTH_SLUG = "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026"
+SKYGLX_SLUG = "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026"
+
+
+def build_btc_worst_month():
+    """Monthly BTC/USD change in 2026 from Kraken public daily OHLC (frozen Nov. 30, 2026 19:06 UTC) + ETF fact card."""
+    d = OUT / BTCMONTH_SLUG
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov*"]
+    pct = [-10.1, -14.8, 1.8, 11.9, -3.6, -20.4, 7.3, 25.1, 6.4, -7.3, -24.7]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin's monthly price change in 2026 (Kraken BTC/USD, month open to close)")
+    ax.set_axisbelow(True)
+    cols = ["#34d399" if v >= 0 else "#f87171" for v in pct]
+    cols[-1] = "#f7931a"
+    bars = ax.bar(months, pct, color=cols, width=0.62, edgecolor="#0b1630")
+    for b_, v in zip(bars, pct):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + (1.0 if v >= 0 else -1.0), f"{v:+.1f}%", ha="center", va="bottom" if v >= 0 else "top",
+                color="#e2e8f0", fontsize=12, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(-31, 31)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:+.0f}%")
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "*November through Nov. 30, 19:06 UTC", color="#94a3b8", ha="left", fontsize=10)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-monthly-change-2026")
+    fact = make_fact_card(
+        d / "fact-bitcoin-etf-5-78-billion-november-outflows",
+        "U.S. spot bitcoin ETFs · November 2026",
+        "-$5.78 billion",
+        "Net outflows in November through Nov. 27, a monthly record. The previous record was $4.51 billion in June",
+        footer="Sources: Farside Investors; SoSoValue via Cointelegraph, Nov. 30, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of bitcoin's monthly price change in 2026 on Kraken: January -10.1%, February -14.8%, March +1.8%, April +11.9%, May -3.6%, June -20.4%, July +7.3%, August +25.1%, September +6.4%, October -7.3% and November -24.7% through Nov. 30", {
+            "es": "Gráfico de barras de la variación mensual del precio de bitcoin en 2026 en Kraken: enero -10,1%, febrero -14,8%, marzo +1,8%, abril +11,9%, mayo -3,6%, junio -20,4%, julio +7,3%, agosto +25,1%, septiembre +6,4%, octubre -7,3% y noviembre -24,7% hasta el 30 de noviembre",
+            "pt": "Gráfico de barras da variação mensal do preço do bitcoin em 2026 na Kraken: janeiro -10,1%, fevereiro -14,8%, março +1,8%, abril +11,9%, maio -3,6%, junho -20,4%, julho +7,3%, agosto +25,1%, setembro +6,4%, outubro -7,3% e novembro -24,7% até 30 de novembro",
+            "fr": "Graphique en barres de la variation mensuelle du prix du bitcoin en 2026 sur Kraken : janvier -10,1 %, février -14,8 %, mars +1,8 %, avril +11,9 %, mai -3,6 %, juin -20,4 %, juillet +7,3 %, août +25,1 %, septembre +6,4 %, octobre -7,3 % et novembre -24,7 % au 30 novembre",
+            "de": "Balkendiagramm der monatlichen Bitcoin-Kursveränderung 2026 bei Kraken: Januar -10,1 %, Februar -14,8 %, März +1,8 %, April +11,9 %, Mai -3,6 %, Juni -20,4 %, Juli +7,3 %, August +25,1 %, September +6,4 %, Oktober -7,3 % und November -24,7 % bis zum 30. November",
+            "ru": "Столбчатая диаграмма месячного изменения цены биткоина в 2026 году на Kraken: январь -10,1%, февраль -14,8%, март +1,8%, апрель +11,9%, май -3,6%, июнь -20,4%, июль +7,3%, август +25,1%, сентябрь +6,4%, октябрь -7,3% и ноябрь -24,7% по состоянию на 30 ноября",
+            "tr": "Bitcoin'in 2026'daki aylık fiyat değişimini gösteren çubuk grafik (Kraken): ocak -%10,1, şubat -%14,8, mart +%1,8, nisan +%11,9, mayıs -%3,6, haziran -%20,4, temmuz +%7,3, ağustos +%25,1, eylül +%6,4, ekim -%7,3 ve 30 Kasım itibarıyla kasım -%24,7",
+            "id": "Grafik batang perubahan harga bulanan bitcoin pada 2026 di Kraken: Januari -10,1%, Februari -14,8%, Maret +1,8%, April +11,9%, Mei -3,6%, Juni -20,4%, Juli +7,3%, Agustus +25,1%, September +6,4%, Oktober -7,3%, dan November -24,7% hingga 30 November",
+            "ja": "Krakenでのビットコインの2026年の月間騰落率の棒グラフ：1月-10.1%、2月-14.8%、3月+1.8%、4月+11.9%、5月-3.6%、6月-20.4%、7月+7.3%、8月+25.1%、9月+6.4%、10月-7.3%、11月は11月30日時点で-24.7%",
+            "ko": "크라켄 기준 2026년 비트코인 월간 가격 변동률 막대그래프: 1월 -10.1%, 2월 -14.8%, 3월 +1.8%, 4월 +11.9%, 5월 -3.6%, 6월 -20.4%, 7월 +7.3%, 8월 +25.1%, 9월 +6.4%, 10월 -7.3%, 11월은 11월 30일 기준 -24.7%",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD daily OHLC, read Nov. 30, 2026, 19:06 UTC")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: U.S. spot bitcoin ETFs had net outflows of $5.78 billion in November 2026 through Nov. 27, a monthly record; the previous record was $4.51 billion in June", {
+            "es": "Tarjeta: los ETF de bitcoin al contado de EE. UU. registraron salidas netas de 5.780 millones de dólares en noviembre de 2026 hasta el día 27, un récord mensual; el récord anterior era de 4.510 millones en junio",
+            "pt": "Cartão: os ETFs de bitcoin à vista dos EUA tiveram saídas líquidas de US$ 5,78 bilhões em novembro de 2026 até o dia 27, um recorde mensal; o recorde anterior era de US$ 4,51 bilhões em junho",
+            "fr": "Fiche : les ETF bitcoin au comptant américains ont enregistré des sorties nettes de 5,78 milliards de dollars en novembre 2026 jusqu'au 27, un record mensuel ; le précédent record était de 4,51 milliards en juin",
+            "de": "Faktenkarte: US-Spot-Bitcoin-ETFs verzeichneten im November 2026 bis zum 27. Nettoabflüsse von 5,78 Milliarden US-Dollar, ein Monatsrekord; der bisherige Rekord lag bei 4,51 Milliarden im Juni",
+            "ru": "Карточка: чистый отток из американских спотовых биткоин-ETF в ноябре 2026 года по 27-е число составил 5,78 млрд долларов, это месячный рекорд; прежний рекорд, 4,51 млрд, был в июне",
+            "tr": "Bilgi kartı: ABD spot bitcoin ETF'lerinden Kasım 2026'da 27 Kasım'a kadar 5,78 milyar dolar net çıkış oldu, bu aylık bir rekor; önceki rekor haziranda 4,51 milyar dolardı",
+            "id": "Kartu fakta: ETF bitcoin spot AS mencatat arus keluar bersih 5,78 miliar dolar AS pada November 2026 hingga tanggal 27, rekor bulanan; rekor sebelumnya 4,51 miliar dolar AS pada Juni",
+            "ja": "ファクトカード：米国の現物ビットコインETFからの純流出額は2026年11月（27日まで）に57億8000万ドルと月間で過去最大。これまでの最大は6月の45億1000万ドル",
+            "ko": "팩트 카드: 미국 현물 비트코인 ETF의 2026년 11월(27일까지) 순유출액은 57억 8,000만 달러로 월간 최대치였다. 종전 최대치는 6월의 45억 1,000만 달러였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Farside Investors; SoSoValue via Cointelegraph, Nov. 30, 2026")},
+    ]
+
+
+def build_sky_galaxy_deal():
+    """Fact card ($103M for ~3.227B SKY) + timeline of the stUSDS crunch and the lock-up (Sky Frontier Foundation, The Block, Bankless)."""
+    d = OUT / SKYGLX_SLUG
+    fact = make_fact_card(
+        d / "fact-galaxy-103-million-3-227-billion-sky",
+        "Sky Frontier Foundation · Nov. 30, 2026",
+        "$103 million",
+        "Paid by a Galaxy Digital-led group for about 3.227 billion SKY (about 14% of supply). About $69 million repays the stUSDS pool's largest loan",
+        footer="Source: Sky Frontier Foundation announcement, Nov. 30, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-sky-stusds-galaxy-deal",
+        "From frozen pool to rescue deal",
+        [
+            ("Mid-Nov.", "stUSDS pool (about $159M) almost fully borrowed", (248, 113, 113)),
+            ("Nov. 23", "Christensen: \"This is on me\"; still owes about 77M USDS", (251, 191, 36)),
+            ("Nov. 30", "Galaxy-led group agrees to buy 3.227B SKY for $103M", (52, 211, 153)),
+            ("Aug. 31, 2027", "Lock ends; six monthly unlocks follow through Feb. 2028", (96, 165, 250)),
+        ],
+        footer="Sources: Sky Frontier Foundation, The Block, Bankless",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: a Galaxy Digital-led group pays $103 million for about 3.227 billion SKY tokens, about 14% of supply; about $69 million repays the largest loan in Sky's stUSDS pool", {
+            "es": "Tarjeta: un grupo liderado por Galaxy Digital paga 103 millones de dólares por unos 3.227 millones de tokens SKY, cerca del 14% del suministro; unos 69 millones pagan el mayor préstamo del fondo stUSDS de Sky",
+            "pt": "Cartão: um grupo liderado pela Galaxy Digital paga US$ 103 milhões por cerca de 3,227 bilhões de tokens SKY, cerca de 14% da oferta; cerca de US$ 69 milhões quitam o maior empréstimo do pool stUSDS da Sky",
+            "fr": "Fiche : un groupe mené par Galaxy Digital paie 103 millions de dollars pour environ 3,227 milliards de jetons SKY, soit environ 14 % de l'offre ; environ 69 millions remboursent le plus gros prêt du pool stUSDS de Sky",
+            "de": "Faktenkarte: Eine von Galaxy Digital geführte Gruppe zahlt 103 Millionen US-Dollar für rund 3,227 Milliarden SKY-Token, etwa 14 % des Angebots; rund 69 Millionen tilgen den größten Kredit im stUSDS-Pool von Sky",
+            "ru": "Карточка: группа во главе с Galaxy Digital платит 103 млн долларов примерно за 3,227 млрд токенов SKY, около 14% предложения; около 69 млн идут на погашение крупнейшего кредита в пуле stUSDS проекта Sky",
+            "tr": "Bilgi kartı: Galaxy Digital liderliğindeki bir grup, arzın yaklaşık %14'ü olan yaklaşık 3,227 milyar SKY token için 103 milyon dolar ödüyor; yaklaşık 69 milyon dolar Sky'ın stUSDS havuzundaki en büyük krediyi kapatıyor",
+            "id": "Kartu fakta: grup yang dipimpin Galaxy Digital membayar 103 juta dolar AS untuk sekitar 3,227 miliar token SKY, sekitar 14% pasokan; sekitar 69 juta dolar AS melunasi pinjaman terbesar di pool stUSDS milik Sky",
+            "ja": "ファクトカード：Galaxy Digital率いるグループが約32億2700万SKY（供給量の約14%）を1億300万ドルで取得。うち約6900万ドルでSkyのstUSDSプール最大の借り入れを返済",
+            "ko": "팩트 카드: 갤럭시 디지털이 이끄는 그룹이 SKY 토큰 약 32억 2,700만 개(공급량의 약 14%)를 1억 300만 달러에 매입하며, 이 중 약 6,900만 달러로 Sky stUSDS 풀의 최대 대출을 상환한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Sky Frontier Foundation, Nov. 30, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: by mid-November Sky's roughly $159 million stUSDS pool was almost fully borrowed; on Nov. 23 Rune Christensen said \"This is on me\" and that he still owed about 77 million USDS; on Nov. 30 a Galaxy-led group agreed to buy 3.227 billion SKY for $103 million; the buyers' SKY is locked until Aug. 31, 2027, then unlocks in six monthly parts from September 2027 to February 2028", {
+            "es": "Cronología: a mediados de noviembre el fondo stUSDS de Sky, de unos 159 millones de dólares, estaba casi totalmente prestado; el 23 de noviembre Rune Christensen dijo \"Esto es culpa mía\" y que aún debía unos 77 millones de USDS; el 30 de noviembre un grupo liderado por Galaxy acordó comprar 3.227 millones de SKY por 103 millones de dólares; los SKY de los compradores quedan bloqueados hasta el 31 de agosto de 2027 y luego se liberan en seis partes mensuales de septiembre de 2027 a febrero de 2028",
+            "pt": "Linha do tempo: em meados de novembro, o pool stUSDS da Sky, de cerca de US$ 159 milhões, estava quase todo emprestado; em 23 de novembro Rune Christensen disse \"A culpa é minha\" e que ainda devia cerca de 77 milhões de USDS; em 30 de novembro um grupo liderado pela Galaxy aceitou comprar 3,227 bilhões de SKY por US$ 103 milhões; os SKY dos compradores ficam bloqueados até 31 de agosto de 2027 e depois são liberados em seis parcelas mensais de setembro de 2027 a fevereiro de 2028",
+            "fr": "Chronologie : à la mi-novembre, le pool stUSDS de Sky, d'environ 159 millions de dollars, était presque entièrement prêté ; le 23 novembre, Rune Christensen a déclaré « C'est ma faute » et qu'il devait encore environ 77 millions d'USDS ; le 30 novembre, un groupe mené par Galaxy a accepté d'acheter 3,227 milliards de SKY pour 103 millions de dollars ; les SKY des acheteurs sont bloqués jusqu'au 31 août 2027, puis débloqués en six tranches mensuelles de septembre 2027 à février 2028",
+            "de": "Zeitstrahl: Mitte November war der rund 159 Millionen US-Dollar schwere stUSDS-Pool von Sky fast vollständig verliehen; am 23. November sagte Rune Christensen „Das geht auf mich“ und er schulde noch rund 77 Millionen USDS; am 30. November vereinbarte eine von Galaxy geführte Gruppe den Kauf von 3,227 Milliarden SKY für 103 Millionen US-Dollar; die SKY der Käufer sind bis 31. August 2027 gesperrt und werden dann von September 2027 bis Februar 2028 in sechs Monatsraten freigegeben",
+            "ru": "Хронология: к середине ноября пул stUSDS проекта Sky объёмом около 159 млн долларов был почти полностью выдан в кредит; 23 ноября Руне Кристенсен написал «Это моя вина» и сообщил, что всё ещё должен около 77 млн USDS; 30 ноября группа во главе с Galaxy договорилась купить 3,227 млрд SKY за 103 млн долларов; SKY покупателей заблокированы до 31 августа 2027 года, затем разблокируются шестью ежемесячными частями с сентября 2027 по февраль 2028 года",
+            "tr": "Zaman çizelgesi: kasım ortasına gelindiğinde Sky'ın yaklaşık 159 milyon dolarlık stUSDS havuzu neredeyse tamamen borç olarak verilmişti; 23 Kasım'da Rune Christensen \"Bu benim hatam\" dedi ve hâlâ yaklaşık 77 milyon USDS borcu olduğunu söyledi; 30 Kasım'da Galaxy liderliğindeki bir grup 3,227 milyar SKY'ı 103 milyon dolara almayı kabul etti; alıcıların SKY'ı 31 Ağustos 2027'ye kadar kilitli kalacak, ardından Eylül 2027'den Şubat 2028'e kadar altı eşit aylık parça hâlinde serbest kalacak",
+            "id": "Linimasa: pada pertengahan November pool stUSDS milik Sky senilai sekitar 159 juta dolar AS hampir seluruhnya dipinjamkan; pada 23 November Rune Christensen menulis \"Ini salah saya\" dan mengatakan masih berutang sekitar 77 juta USDS; pada 30 November grup yang dipimpin Galaxy setuju membeli 3,227 miliar SKY seharga 103 juta dolar AS; SKY milik pembeli dikunci hingga 31 Agustus 2027, lalu dibuka dalam enam bagian bulanan dari September 2027 hingga Februari 2028",
+            "ja": "時系列：11月中旬までにSkyのstUSDSプール（約1億5900万ドル）はほぼ全額が貸し出され、11月23日にRune Christensen氏が「これは私の責任だ」と述べ、まだ約7700万USDSを借りていると明かした。11月30日、Galaxy率いるグループが32億2700万SKYを1億300万ドルで買うことで合意。買い手のSKYは2027年8月31日までロックされ、2027年9月から2028年2月まで6回の月次分割で解除される",
+            "ko": "타임라인: 11월 중순 Sky의 약 1억 5,900만 달러 규모 stUSDS 풀은 거의 전액이 대출된 상태였다. 11월 23일 루네 크리스텐센은 \"내 책임\"이라며 아직 약 7,700만 USDS를 빚지고 있다고 밝혔다. 11월 30일 갤럭시가 이끄는 그룹이 SKY 32억 2,700만 개를 1억 300만 달러에 사기로 합의했다. 매수자의 SKY는 2027년 8월 31일까지 잠기고, 이후 2027년 9월부터 2028년 2월까지 6번의 월별 분할로 풀린다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Sky Frontier Foundation, The Block, Bankless, Nov. 23 to Nov. 30, 2026")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": "btcworstmonth",
+    "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026": "skygalaxy",
     "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": "mstr1195",
     "dolomite-usd1-pool-runs-dry-105-million-lenders-stuck-wlfi-nov-2026": "dolousd1",
     "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026": "cirg",
@@ -7531,7 +7651,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "mstr1195":
+    if key == "btcworstmonth":
+        figs = build_btc_worst_month()
+    elif key == "skygalaxy":
+        figs = build_sky_galaxy_deal()
+    elif key == "mstr1195":
         figs = build_mstr_1195()
     elif key == "dolousd1":
         figs = build_dolomite_pool()

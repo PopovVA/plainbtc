@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain (logo)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "Kraken public OHLC API XBTUSD 1d",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+      "credit": "Kraken"
+    },
+    {
+      "file": "Bloomberg, Nov. 30, 2026",
+      "license": "Facts cited",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+      "credit": "Bloomberg"
+    },
+    {
+      "file": "Farside Investors",
+      "license": "Facts cited",
+      "url": "https://farside.co.uk/btc/",
+      "credit": "Farside Investors"
+    }
+  ],
+  "note": "Editorial chart from public market data; Bitcoin logo for identification.",
+  "slug": "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026",
+  "generated": "2026-11-30T19:10Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}
