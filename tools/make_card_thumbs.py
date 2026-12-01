@@ -4324,7 +4324,100 @@ def thumb_cftc_seats_senate_vote():
     ], "note": "Editorial diagram; seal for identification only; no endorsement by the U.S. Senate or the CFTC implied."}
 
 
+def thumb_hut8_ai_lease():
+    """Hut 8 site swap diagram: about 200 MW site goes to an unnamed frontier AI tenant on an 18-year, $7.2B lease
+    (Hut 8 release, Dec. 1, 2026), and American Bitcoin's ~14.9 EH/s of miners move out for up to ~$460M
+    (American Bitcoin release / Form 8-K, Dec. 1, 2026). Hut 8 logo: Wikimedia Commons (CC BY 4.0, Hut 8 Mining Corp)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/ea/Hut_8_Logo.png", CACHE/"hut8-logo.png")).convert("RGBA")
+    base = gradient_bg(top=(240, 253, 250), bottom=(204, 251, 241))
+    d = Draw(base)
+    ink, mute, teal, orange, slate = (15, 23, 42), (71, 85, 105), (13, 148, 136), (234, 88, 12), (100, 116, 139)
+    d.rounded_rectangle([20, 16, 196, 74], radius=12, fill=(255, 255, 255))
+    paste_contain(base, logo, (28, 20, 160, 50), pad=0)
+    d = Draw(base)
+    d.text((214, 22), "Bitcoin mining power goes to AI", font=font(FONT_B, 20), fill=ink)
+    d.text((214, 50), "Dec. 1, 2026 · one site, two deals", font=font(FONT_R, 12), fill=mute)
+    # center site
+    d.rounded_rectangle([238, 112, 402, 252], radius=16, fill=(15, 23, 42))
+    d.text((256, 124), "HUT 8 SITES", font=font(FONT_B, 12), fill=(94, 234, 212))
+    d.text((254, 148), "~200 MW", font=font(FONT_B, 25), fill=(255, 255, 255))
+    d.text((256, 190), "of power already", font=font(FONT_R, 12), fill=(203, 213, 225))
+    d.text((256, 208), "connected", font=font(FONT_R, 12), fill=(203, 213, 225))
+    # left: miners out
+    d.rounded_rectangle([20, 104, 210, 262], radius=14, fill=(255, 255, 255), outline=orange, width=3)
+    d.text((34, 114), "AMERICAN BITCOIN", font=font(FONT_B, 12), fill=orange)
+    d.text((34, 134), "~14.9 EH/s", font=font(FONT_B, 24), fill=ink)
+    d.text((34, 166), "of miners move out", font=font(FONT_R, 12), fill=mute)
+    d.text((34, 192), "gets up to", font=font(FONT_R, 12), fill=mute)
+    d.text((34, 208), "~$460M", font=font(FONT_B, 28), fill=orange)
+    d.line([(234, 182), (214, 182)], fill=slate, width=3)
+    d.polygon([(214, 175), (214, 189), (204, 182)], fill=slate)
+    # right: AI tenant in
+    d.rounded_rectangle([430, 104, 620, 262], radius=14, fill=(255, 255, 255), outline=teal, width=3)
+    d.text((444, 114), "AI MODEL DEVELOPER", font=font(FONT_B, 12), fill=teal)
+    d.text((444, 134), "$7.2B", font=font(FONT_B, 30), fill=ink)
+    d.text((444, 172), "18-year lease", font=font(FONT_B, 14), fill=ink)
+    d.text((444, 194), "~$400M a year avg.", font=font(FONT_R, 12), fill=mute)
+    d.text((444, 212), "net operating income", font=font(FONT_R, 12), fill=mute)
+    d.text((444, 234), "build-out: Q2 2027", font=font(FONT_R, 12), fill=mute)
+    d.line([(406, 182), (420, 182)], fill=slate, width=3)
+    d.polygon([(420, 175), (420, 189), (430, 182)], fill=slate)
+    d.rounded_rectangle([20, 276, 620, 312], radius=10, fill=(19, 78, 74))
+    d.text((34, 285), "Tenant not named · ~$25M of American Bitcoin's payment is unconditional", font=font(FONT_B, 13), fill=(240, 253, 250))
+    d.text((20, 326), "Sources: Hut 8 and American Bitcoin releases, Form 8-K (Dec. 1, 2026) · Hut 8 logo: Wikimedia Commons, CC BY 4.0", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Hut_8_Logo.png", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Hut_8_Logo.png", "credit": "Hut 8 Mining Corp, via Wikimedia Commons (CC BY 4.0)"},
+        {"file": "Hut 8 press release, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its", "credit": "Hut 8"},
+        {"file": "American Bitcoin EX-99.1, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex99_1.htm", "credit": "American Bitcoin"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+def thumb_wlfi_debt_repaid():
+    """Purple 'debt down, pool still empty' board: World Liberty's Dolomite debt ~$31.3M (Nov. 29) to $7.4M (Dec. 1,
+    15:53 UTC), ~4.99B WLFI collateral returned, ~$24M repaid in nine payments, ~$82M of USD1 still stuck (Bitquery,
+    Dec. 1, 2026); WLFI Kraken record low $0.01229 (Nov. 30) and Dec. 1 high $0.01677 (public OHLC, read 19:05 UTC).
+    No logos."""
+    base = gradient_bg(top=(46, 16, 101), bottom=(17, 8, 38))
+    d = Draw(base)
+    ink, mute, lil, grn, red, amber = (250, 245, 255), (196, 181, 253), (167, 139, 250), (74, 222, 128), (248, 113, 113), (251, 191, 36)
+    d.text((24, 20), "WORLD LIBERTY ON DOLOMITE · DEC. 1, 2026", font=font(FONT_B, 13), fill=lil)
+    d.text((24, 42), "Its debt is down. The pool is still empty.", font=font(FONT_B, 21), fill=ink)
+    # debt bars
+    d.text((24, 88), "World Liberty's USD1 debt", font=font(FONT_R, 12), fill=mute)
+    x0, maxw = 24, 330
+    d.rounded_rectangle([x0, 108, x0 + maxw, 146], radius=10, fill=(91, 33, 182))
+    d.text((x0 + 12, 116), "~$31.3M · Nov. 29", font=font(FONT_B, 16), fill=ink)
+    w2 = maxw * 7.4 / 31.3
+    d.rounded_rectangle([x0, 156, x0 + w2, 194], radius=10, fill=grn)
+    d.text((x0 + w2 + 10, 164), "$7.4M · Dec. 1", font=font(FONT_B, 16), fill=grn)
+    d.text((24, 206), "~$24M repaid in 9 payments · 4.99B WLFI collateral returned", font=font(FONT_R, 11), fill=mute)
+    # stuck pool tile
+    d.rounded_rectangle([382, 86, 620, 222], radius=14, fill=(30, 10, 60), outline=red, width=3)
+    d.text((398, 98), "LENDERS' USD1 STILL STUCK", font=font(FONT_B, 11), fill=red)
+    d.text((398, 120), "~$82M", font=font(FONT_B, 42), fill=ink)
+    d.text((398, 176), "repaid coins left the pool", font=font(FONT_R, 12), fill=mute)
+    d.text((398, 194), "within about a minute", font=font(FONT_R, 12), fill=mute)
+    # WLFI price strip
+    d.rounded_rectangle([24, 236, 620, 306], radius=12, fill=(30, 10, 60))
+    d.text((40, 246), "WLFI on Kraken", font=font(FONT_B, 12), fill=lil)
+    d.text((40, 268), "record low", font=font(FONT_R, 11), fill=mute)
+    d.text((40, 282), "$0.01229 (Nov. 30)", font=font(FONT_B, 14), fill=red)
+    d.text((236, 268), "after the news", font=font(FONT_R, 11), fill=mute)
+    d.text((236, 282), "high $0.01677 (Dec. 1)", font=font(FONT_B, 14), fill=grn)
+    d.text((452, 268), "before the crash", font=font(FONT_R, 11), fill=mute)
+    d.text((452, 282), "~$0.042 (Nov. 27)", font=font(FONT_B, 14), fill=amber)
+    d.text((24, 326), "Sources: Bitquery on-chain analysis; World Liberty via CoinDesk (Dec. 1, 2026); Kraken WLFI/USD hourly OHLC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitquery investigation, Dec. 1, 2026", "license": "Facts cited", "url": "https://bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders", "credit": "Bitquery"},
+        {"file": "CoinDesk, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool", "credit": "CoinDesk"},
+        {"file": "Kraken public OHLC API WLFIUSD 1h", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=WLFIUSD&interval=60", "credit": "Kraken"},
+    ], "note": "Editorial illustration; no project or exchange logo."}
+
+
+
 BUILDERS = {
+    "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": thumb_hut8_ai_lease,
+    "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": thumb_wlfi_debt_repaid,
     "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": thumb_btc_rebound_etf_calendar,
     "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026": thumb_cftc_seats_senate_vote,
     "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": thumb_tmtg_paid_off,

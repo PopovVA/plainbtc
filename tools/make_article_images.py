@@ -7789,7 +7789,146 @@ def build_cftc_senate_ag_vote():
     ]
 
 
+HUT8AI_SLUG = "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026"
+WLFIDOLO_SLUG = "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026"
+
+
+def build_hut8_ai_lease():
+    """Fact card: Hut 8's $7.2B, 18-year AI lease (Hut 8 release, Dec. 1, 2026) + bar chart of American Bitcoin's
+    up to ~$460M consideration (American Bitcoin release / Form 8-K, Dec. 1, 2026)."""
+    d = OUT / HUT8AI_SLUG
+    fact = make_fact_card(
+        d / "fact-hut-8-7-2-billion-18-year-ai-lease",
+        "Hut 8 · AI data center lease · Dec. 1, 2026",
+        "$7.2 billion",
+        "18-year lease with an unnamed frontier AI model developer on about 200 MW of power; about $400 million a year in expected average net operating income",
+        footer="Source: Hut 8 press release (Dec. 1, 2026)",
+    )
+    parts = [("Upfront\nby Dec. 2, 2026", 5, "#34d399"), ("Upfront\nJan. 15, 2027", 20, "#34d399"),
+             ("On vacating sites\n(up to)", 25, "#60a5fa"), ("Monthly over 36 months\nafter vacating (up to)", 410, "#f7931a")]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "What American Bitcoin can receive from Hut 8 (US$ million, approximate)")
+    ax.set_axisbelow(True)
+    xs = range(len(parts))
+    ax.bar(xs, [p[1] for p in parts], color=[p[2] for p in parts], width=0.62, edgecolor="#0b1630")
+    for i, (_lab, v, _c) in enumerate(parts):
+        ax.text(i, v + 8, f"~${v}M", ha="center", va="bottom", color="#e2e8f0", fontsize=15, fontweight="bold")
+    ax.set_xticks(list(xs)); ax.set_xticklabels([p[0] for p in parts], fontsize=11, color="#e2e8f0")
+    ax.set_ylim(0, 470)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}M")
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "Total: up to ~\\$460 million; ~\\$25 million is unconditional. Green: paid regardless of any move.", color="#e2e8f0", ha="left", fontsize=11)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    pay = save_image(Image.open(buf).convert("RGB"), d / "chart-american-bitcoin-hut-8-payments-460-million")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Hut 8 signed a $7.2 billion, 18-year lease with an unnamed frontier AI model developer on about 200 MW of power, expecting about $400 million a year in average net operating income", {
+            "es": "Tarjeta: Hut 8 firmó un arrendamiento de 7.200 millones de dólares a 18 años con un desarrollador de modelos de IA de frontera no identificado, sobre unos 200 MW de potencia, y espera unos 400 millones de dólares anuales de ingreso operativo neto medio",
+            "pt": "Cartão: a Hut 8 assinou um contrato de locação de US$ 7,2 bilhões por 18 anos com um desenvolvedor de modelos de IA de fronteira não identificado, com cerca de 200 MW de energia, e espera cerca de US$ 400 milhões por ano de receita operacional líquida média",
+            "fr": "Fiche : Hut 8 a signé un bail de 7,2 milliards de dollars sur 18 ans avec un développeur de modèles d'IA de pointe non nommé, sur environ 200 MW de puissance, et attend environ 400 millions de dollars par an de résultat d'exploitation net moyen",
+            "de": "Faktenkarte: Hut 8 hat einen 18-jährigen Mietvertrag über 7,2 Milliarden US-Dollar mit einem nicht genannten Entwickler von KI-Spitzenmodellen auf rund 200 MW Leistung unterzeichnet und erwartet im Schnitt etwa 400 Millionen US-Dollar Nettobetriebsergebnis pro Jahr",
+            "ru": "Карточка: Hut 8 подписала договор аренды на 7,2 млрд долларов сроком 18 лет с неназванным разработчиком передовых ИИ-моделей на мощности около 200 МВт и ожидает в среднем около 400 млн долларов чистого операционного дохода в год",
+            "tr": "Bilgi kartı: Hut 8, adı açıklanmayan bir öncü yapay zekâ modeli geliştiricisiyle yaklaşık 200 MW güç üzerinde 18 yıllık, 7,2 milyar dolarlık bir kira sözleşmesi imzaladı ve yılda ortalama yaklaşık 400 milyon dolar net faaliyet geliri bekliyor",
+            "id": "Kartu fakta: Hut 8 menandatangani sewa 18 tahun senilai 7,2 miliar dolar AS dengan pengembang model AI terdepan yang tidak disebutkan namanya, di atas daya sekitar 200 MW, dan memperkirakan pendapatan operasional bersih rata-rata sekitar 400 juta dolar AS per tahun",
+            "ja": "ファクトカード：Hut 8は名前非公表の最先端AIモデル開発企業と、約200MWの電力を使う18年間・72億ドルのリース契約を締結。年平均約4億ドルの純営業利益を見込む",
+            "ko": "팩트 카드: Hut 8은 이름이 공개되지 않은 최첨단 AI 모델 개발사와 약 200MW 전력 기반의 18년, 72억 달러 규모 임대 계약을 맺었으며 연평균 약 4억 달러의 순영업이익을 예상한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Hut 8 press release, Dec. 1, 2026")},
+        {"id": "payments", "file": pay.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of what American Bitcoin can receive from Hut 8: about $5 million by Dec. 2, 2026 and about $20 million on Jan. 15, 2027 regardless of any move, up to about $25 million when sites are vacated, and up to about $410 million in monthly payments over 36 months, for a total of up to about $460 million", {
+            "es": "Gráfico de barras de lo que American Bitcoin puede recibir de Hut 8: unos 5 millones de dólares antes del 2 de diciembre de 2026 y unos 20 millones el 15 de enero de 2027 pase lo que pase, hasta unos 25 millones al dejar los sitios y hasta unos 410 millones en pagos mensuales durante 36 meses, en total hasta unos 460 millones",
+            "pt": "Gráfico de barras do que a American Bitcoin pode receber da Hut 8: cerca de US$ 5 milhões até 2 de dezembro de 2026 e cerca de US$ 20 milhões em 15 de janeiro de 2027 em qualquer caso, até cerca de US$ 25 milhões ao desocupar os locais e até cerca de US$ 410 milhões em parcelas mensais por 36 meses, num total de até cerca de US$ 460 milhões",
+            "fr": "Graphique en barres de ce qu'American Bitcoin peut recevoir de Hut 8 : environ 5 millions de dollars d'ici le 2 décembre 2026 et environ 20 millions le 15 janvier 2027 quoi qu'il arrive, jusqu'à environ 25 millions à la libération des sites et jusqu'à environ 410 millions en versements mensuels sur 36 mois, soit au total jusqu'à environ 460 millions",
+            "de": "Balkendiagramm dessen, was American Bitcoin von Hut 8 erhalten kann: etwa 5 Millionen US-Dollar bis 2. Dezember 2026 und etwa 20 Millionen am 15. Januar 2027 in jedem Fall, bis zu etwa 25 Millionen bei Räumung der Standorte und bis zu etwa 410 Millionen in Monatsraten über 36 Monate, insgesamt bis zu etwa 460 Millionen",
+            "ru": "Столбчатая диаграмма выплат, которые American Bitcoin может получить от Hut 8: около 5 млн долларов до 2 декабря 2026 года и около 20 млн 15 января 2027 года в любом случае, до 25 млн при освобождении площадок и до 410 млн ежемесячными платежами в течение 36 месяцев, всего до 460 млн",
+            "tr": "American Bitcoin'in Hut 8'den alabileceği tutarları gösteren çubuk grafik: her durumda 2 Aralık 2026'ya kadar yaklaşık 5 milyon dolar ve 15 Ocak 2027'de yaklaşık 20 milyon dolar, sahalar boşaltılınca 25 milyon dolara kadar ve 36 ay boyunca aylık ödemelerle 410 milyon dolara kadar, toplamda yaklaşık 460 milyon dolara kadar",
+            "id": "Grafik batang tentang apa yang bisa diterima American Bitcoin dari Hut 8: sekitar 5 juta dolar AS paling lambat 2 Desember 2026 dan sekitar 20 juta dolar AS pada 15 Januari 2027 apa pun yang terjadi, hingga sekitar 25 juta dolar AS saat lokasi dikosongkan, dan hingga sekitar 410 juta dolar AS dalam cicilan bulanan selama 36 bulan, total hingga sekitar 460 juta dolar AS",
+            "ja": "American BitcoinがHut 8から受け取れる金額の棒グラフ：移転の有無にかかわらず2026年12月2日までに約500万ドル、2027年1月15日に約2000万ドル、拠点明け渡し時に最大約2500万ドル、その後36カ月の月払いで最大約4億1000万ドル、合計で最大約4億6000万ドル",
+            "ko": "American Bitcoin이 Hut 8로부터 받을 수 있는 금액 막대 그래프: 이전 여부와 관계없이 2026년 12월 2일까지 약 500만 달러, 2027년 1월 15일 약 2,000만 달러, 부지를 비울 때 최대 약 2,500만 달러, 이후 36개월 월별 지급으로 최대 약 4억 1,000만 달러, 총 최대 약 4억 6,000만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="American Bitcoin press release and Form 8-K, Dec. 1, 2026")},
+    ]
+
+
+# Kraken WLFI/USD hourly closes, Nov. 27 00:00 UTC to Dec. 1 19:00 UTC (candle in progress), read Dec. 1, 2026 19:05 UTC
+WLFI_HOURLY = [0.0424, 0.042, 0.0421, 0.042, 0.0418, 0.0419, 0.0418, 0.0415, 0.0414, 0.0412, 0.041, 0.0412, 0.0403, 0.0403, 0.0391,
+               0.0386, 0.0382, 0.0378, 0.0374, 0.0362, 0.0363, 0.0366, 0.0368, 0.0358, 0.0349, 0.0348, 0.0352, 0.0346, 0.0258, 0.0204,
+               0.0193, 0.0193, 0.0206, 0.0199, 0.0191, 0.0196, 0.0195, 0.0193, 0.0186, 0.0178, 0.0177, 0.0162, 0.017, 0.0169, 0.0171,
+               0.0167, 0.0172, 0.017, 0.0162, 0.0185, 0.017, 0.0169, 0.0174, 0.0171, 0.0172, 0.0175, 0.0172, 0.0169, 0.0165, 0.0167,
+               0.0166, 0.0167, 0.0164, 0.0164, 0.0164, 0.0163, 0.0159, 0.016, 0.0158, 0.0162, 0.0161, 0.0155, 0.0139, 0.0134, 0.0133,
+               0.0132, 0.0136, 0.0137, 0.014, 0.014, 0.0134, 0.0138, 0.0136, 0.0136, 0.0133, 0.0128, 0.0127, 0.01245, 0.01255, 0.01293,
+               0.01289, 0.01299, 0.01328, 0.01319, 0.0132, 0.01312, 0.013, 0.01385, 0.0149, 0.01485, 0.01411, 0.0137, 0.01376, 0.01338,
+               0.01331, 0.01321, 0.01365, 0.01351, 0.01383, 0.01372, 0.01413, 0.01538, 0.0152, 0.01472, 0.01431, 0.0143]
+
+
+def build_wlfi_dolomite_repaid():
+    """Kraken WLFI hourly line (Nov. 27 to Dec. 1 19:00 UTC) + fact card ($82M of USD1 still stuck, Bitquery)."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / WLFIDOLO_SLUG
+    t0 = datetime(2026, 11, 27, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(WLFI_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "WLFI price on Kraken, Nov. 27 to Dec. 1, 2026 (WLFI/USD hourly closes, UTC)")
+    ax.plot(xs, WLFI_HOURLY, color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, WLFI_HOURLY, 0.010, color="#f7931a", alpha=0.12)
+    ax.set_ylim(0.010, 0.046)
+    ax.annotate("Record low \\$0.01229\n(Nov. 30, hourly low)", (xs[87], 0.01245), xytext=(xs[66], 0.0225),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Repayment news Dec. 1:\nhigh \\$0.01677, then ~\\$0.0143", (xs[111], 0.01538), xytext=(xs[80], 0.026),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("About \\$0.042 before\nthe crash (Nov. 27)", (xs[2], 0.0421), xytext=(xs[12], 0.030),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:.3f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+    ax.xaxis.set_major_locator(mdates.DayLocator())
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-wlfi-kraken-hourly-nov-27-dec-1")
+    fact = make_fact_card(
+        d / "fact-usd1-dolomite-82-million-still-stuck",
+        "Dolomite USD1 pool · Dec. 1, 2026",
+        "$82 million",
+        "of lenders' USD1 still stuck after World Liberty repaid about $24 million in nine payments; nearly all of each payment was withdrawn within a minute",
+        footer="Source: Bitquery on-chain analysis (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of WLFI's hourly price on Kraken from Nov. 27 to Dec. 1, 2026: about $0.042 on Nov. 27, a crash on Nov. 28, a record low of $0.01229 on Nov. 30, then a jump to a high of $0.01677 on Dec. 1 after World Liberty's repayment news before easing to about $0.0143", {
+            "es": "Gráfico de líneas del precio horario de WLFI en Kraken del 27 de noviembre al 1 de diciembre de 2026: unos 0,042 dólares el 27 de noviembre, un desplome el 28, un mínimo histórico de 0,01229 el 30 de noviembre y luego un salto hasta un máximo de 0,01677 el 1 de diciembre tras el anuncio de World Liberty, antes de bajar a unos 0,0143",
+            "pt": "Gráfico de linhas do preço por hora do WLFI na Kraken de 27 de novembro a 1º de dezembro de 2026: cerca de US$ 0,042 em 27 de novembro, um tombo em 28, mínima histórica de US$ 0,01229 em 30 de novembro e depois um salto até a máxima de US$ 0,01677 em 1º de dezembro após o anúncio da World Liberty, antes de recuar para cerca de US$ 0,0143",
+            "fr": "Graphique linéaire du cours horaire du WLFI sur Kraken du 27 novembre au 1er décembre 2026 : environ 0,042 dollar le 27 novembre, une chute le 28, un plus bas historique de 0,01229 le 30 novembre, puis un bond jusqu'à 0,01677 le 1er décembre après l'annonce de World Liberty, avant un repli vers 0,0143 environ",
+            "de": "Liniendiagramm des stündlichen WLFI-Kurses bei Kraken vom 27. November bis 1. Dezember 2026: rund 0,042 US-Dollar am 27. November, ein Absturz am 28., ein Rekordtief von 0,01229 am 30. November, dann ein Sprung auf ein Hoch von 0,01677 am 1. Dezember nach der Meldung von World Liberty, bevor der Kurs auf etwa 0,0143 nachgab",
+            "ru": "Линейный график почасовой цены WLFI на Kraken с 27 ноября по 1 декабря 2026 года: около 0,042 доллара 27 ноября, обвал 28 ноября, исторический минимум 0,01229 30 ноября, затем скачок до максимума 0,01677 1 декабря после заявления World Liberty и откат примерно к 0,0143",
+            "tr": "Kraken'de 27 Kasım ile 1 Aralık 2026 arasındaki saatlik WLFI fiyatını gösteren çizgi grafik: 27 Kasım'da yaklaşık 0,042 dolar, 28 Kasım'da sert düşüş, 30 Kasım'da 0,01229 dolarla rekor dip, ardından World Liberty'nin açıklamasıyla 1 Aralık'ta 0,01677 dolara sıçrama ve yaklaşık 0,0143 dolara geri çekilme",
+            "id": "Grafik garis harga WLFI per jam di Kraken dari 27 November hingga 1 Desember 2026: sekitar 0,042 dolar AS pada 27 November, anjlok pada 28 November, terendah sepanjang masa 0,01229 pada 30 November, lalu melonjak ke tertinggi 0,01677 pada 1 Desember setelah pengumuman World Liberty sebelum turun ke sekitar 0,0143",
+            "ja": "Krakenでの WLFI 1時間足の折れ線グラフ（2026年11月27日〜12月1日）：11月27日は約0.042ドル、28日に急落、11月30日に過去最安値0.01229ドル、12月1日にWorld Libertyの返済発表で最高0.01677ドルまで急伸し、その後約0.0143ドルに反落",
+            "ko": "2026년 11월 27일부터 12월 1일까지 크라켄의 WLFI 시간별 가격 선 그래프: 11월 27일 약 0.042달러, 28일 폭락, 11월 30일 사상 최저 0.01229달러, 12월 1일 World Liberty 상환 발표 후 최고 0.01677달러까지 급등한 뒤 약 0.0143달러로 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken WLFI/USD hourly OHLC, read Dec. 1, 2026, 19:05 UTC")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: about $82 million of lenders' USD1 is still stuck in Dolomite's pool after World Liberty repaid about $24 million in nine payments, nearly all of which was withdrawn within a minute each time, according to Bitquery", {
+            "es": "Tarjeta: unos 82 millones de dólares en USD1 de los prestamistas siguen atrapados en el fondo de Dolomite después de que World Liberty devolviera unos 24 millones en nueve pagos, casi todos retirados en menos de un minuto cada vez, según Bitquery",
+            "pt": "Cartão: cerca de US$ 82 milhões em USD1 dos credores continuam presos no pool da Dolomite depois que a World Liberty pagou cerca de US$ 24 milhões em nove parcelas, quase todas sacadas em menos de um minuto a cada vez, segundo a Bitquery",
+            "fr": "Fiche : environ 82 millions de dollars d'USD1 des prêteurs restent bloqués dans le pool de Dolomite après que World Liberty a remboursé environ 24 millions en neuf versements, presque entièrement retirés en moins d'une minute à chaque fois, selon Bitquery",
+            "de": "Faktenkarte: Rund 82 Millionen US-Dollar an USD1 der Kreditgeber stecken weiter im Dolomite-Pool fest, nachdem World Liberty etwa 24 Millionen in neun Zahlungen zurückgezahlt hat, die laut Bitquery jeweils fast vollständig binnen einer Minute abgezogen wurden",
+            "ru": "Карточка: около 82 млн долларов в USD1 кредиторов по-прежнему заблокированы в пуле Dolomite после того, как World Liberty вернула около 24 млн девятью платежами, почти каждый из которых был выведен в течение минуты, по данным Bitquery",
+            "tr": "Bilgi kartı: Bitquery'ye göre World Liberty dokuz ödemeyle yaklaşık 24 milyon dolar geri ödedikten sonra, her seferinde neredeyse tamamı bir dakika içinde çekildi ve borç verenlerin yaklaşık 82 milyon dolarlık USD1'i Dolomite havuzunda hâlâ sıkışmış durumda",
+            "id": "Kartu fakta: sekitar 82 juta dolar AS USD1 milik pemberi pinjaman masih tertahan di pool Dolomite setelah World Liberty membayar sekitar 24 juta dolar AS dalam sembilan pembayaran, yang hampir seluruhnya ditarik dalam satu menit setiap kali, menurut Bitquery",
+            "ja": "ファクトカード：Bitqueryによると、World Libertyが9回で約2400万ドルを返済したものの毎回ほぼ全額が1分以内に引き出され、Dolomiteのプールには貸し手のUSD1約8200万ドルが今も引き出せないまま残る",
+            "ko": "팩트 카드: Bitquery에 따르면 World Liberty가 9차례에 걸쳐 약 2,400만 달러를 상환했지만 매번 거의 전액이 1분 안에 인출됐고, 대출자들의 USD1 약 8,200만 달러가 여전히 Dolomite 풀에 묶여 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Bitquery, Dec. 1, 2026")},
+    ]
+
+
+
 BUILDERS = {
+    "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": "hut8ai",
+    "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": "wlfidolo",
     "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": "btcreb1201",
     "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026": "cftcsen",
     "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": "tmtgpaid",
@@ -7925,7 +8064,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcreb1201":
+    if key == "hut8ai":
+        figs = build_hut8_ai_lease()
+    elif key == "wlfidolo":
+        figs = build_wlfi_dolomite_repaid()
+    elif key == "btcreb1201":
         figs = build_btc_rebound_dec1()
     elif key == "cftcsen":
         figs = build_cftc_senate_ag_vote()
