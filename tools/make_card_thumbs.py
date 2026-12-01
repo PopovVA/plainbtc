@@ -4127,7 +4127,98 @@ def thumb_sky_galaxy_deal():
     ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
 
 
+def thumb_tmtg_paid_off():
+    """Stacked bar of how Trump Media repaid its $883.5M of notes on Nov. 30, 2026: about $450M of new
+    bitcoin-secured financing plus the rest (about $433.5M) from cash, incl. sales of bitcoin-related securities
+    (Trump Media release / Form 8-K, Nov. 30, 2026), and a "notes outstanding: $0" tile. Bitcoin logo from
+    Wikimedia Commons (public domain). No Trump Media or Truth Social logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(8, 52, 44), bottom=(6, 18, 18))
+    d = Draw(base)
+    ink, mute, grn, orange, blue = (236, 253, 245), (167, 214, 196), (52, 211, 153), (247, 147, 26), (96, 165, 250)
+    d.text((28, 24), "TRUMP MEDIA CONVERTIBLE NOTES · NOV. 30, 2026", font=font(FONT_B, 13), fill=grn)
+    d.text((28, 44), "$883.5 million repaid in full", font=font(FONT_B, 24), fill=ink)
+    # stacked bar
+    x0, x1, y0, y1 = 28, 612, 104, 170
+    split = x0 + (x1 - x0) * 450 / 883.5
+    d.rounded_rectangle([x0, y0, x1, y1], radius=14, fill=blue)
+    d.rounded_rectangle([x0, y0, split + 14, y1], radius=14, fill=orange)
+    d.rectangle([split, y0, split + 2, y1], fill=(6, 18, 18))
+    paste_contain(base, btc, (x0 + 12, y0 + 13, 40, 40), pad=0)
+    d = Draw(base)
+    d.text((x0 + 62, y0 + 12), "~$450M", font=font(FONT_B, 22), fill=(40, 20, 0))
+    d.text((x0 + 62, y0 + 40), "new bitcoin-secured loan", font=font(FONT_B, 11), fill=(60, 30, 0))
+    d.text((split + 16, y0 + 12), "~$433.5M", font=font(FONT_B, 22), fill=(8, 24, 52))
+    d.text((split + 16, y0 + 40), "cash on hand, incl. securities sales", font=font(FONT_B, 10), fill=(10, 30, 66))
+    # tiles
+    d.rounded_rectangle([28, 196, 300, 300], radius=14, fill=(255, 255, 255))
+    d.text((44, 208), "NOTES OUTSTANDING", font=font(FONT_B, 12), fill=(20, 83, 45))
+    d.text((44, 228), "$0", font=font(FONT_B, 50), fill=(21, 128, 61))
+    d.rounded_rectangle([316, 196, 612, 300], radius=14, fill=(12, 40, 36), outline=grn, width=2)
+    d.text((332, 208), "NEXT", font=font(FONT_B, 12), fill=grn)
+    for i, line in enumerate(["Seek to convert unencumbered", "bitcoin to cash after the TAE", "Technologies merger closes", "(expected next month)"]):
+        d.text((332, 228 + i * 17), line, font=font(FONT_R, 12), fill=ink)
+    d.text((28, 318), "Source: Trump Media press release and Form 8-K, Nov. 30, 2026", font=font(FONT_R, 9), fill=mute)
+    d.text((28, 333), "Logo: Bitcoin (Wikimedia Commons, public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Trump Media release, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.globenewswire.com/news-release/2026/11/30/3412470/0/en/trump-media-completes-repurchase-of-all-883-5-million-in-outstanding-convertible-notes.html", "credit": "Trump Media & Technology Group"},
+        {"file": "Trump Media Form 8-K, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/djt20261130_8k.htm", "credit": "SEC EDGAR"},
+    ], "note": "Editorial graphic; no company logo; the cash portion is the remainder of $883.5M after the approximately $450M loan."}
+
+
+def thumb_anthropic_lattice():
+    """Editorial diagram: a drawn lattice of points (structured lattices behind NIST ML-KEM / ML-DSA) tagged with the
+    CIRG's "galactic" cost verdict (cirg.org, Nov. 30, 2026), next to a bitcoin panel listing ECDSA / Schnorr on
+    secp256k1 and SHA-256 marked "not affected" (Bitcoin Magazine, CoinDesk, Nov. 30, 2026). Bitcoin logo from
+    Wikimedia Commons (public domain). No Anthropic or CIRG logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(12, 44, 64), bottom=(6, 14, 24))
+    d = Draw(base)
+    ink, mute, cyan, amber, grn = (236, 248, 255), (160, 196, 214), (103, 232, 249), (251, 191, 36), (74, 222, 128)
+    d.text((28, 22), "LATTICE CRYPTOGRAPHY · NOV. 30, 2026", font=font(FONT_B, 13), fill=cyan)
+    d.text((28, 42), "A theoretical quantum attack", font=font(FONT_B, 21), fill=ink)
+    # skewed lattice of points
+    pts = {}
+    for i in range(6):
+        for j in range(5):
+            pts[(i, j)] = (48 + i * 42 + j * 14, 96 + j * 30)
+    for (i, j), (x, y) in pts.items():
+        if (i + 1, j) in pts:
+            d.line([x, y, *pts[(i + 1, j)]], fill=(40, 110, 140), width=2)
+        if (i, j + 1) in pts:
+            d.line([x, y, *pts[(i, j + 1)]], fill=(40, 110, 140), width=2)
+    for (i, j), (x, y) in pts.items():
+        d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=cyan)
+    d.text((40, 236), "ML-KEM · ML-DSA (NIST post-quantum)", font=font(FONT_B, 12), fill=ink)
+    d.rounded_rectangle([36, 258, 330, 300], radius=10, fill=(66, 46, 6), outline=amber, width=2)
+    d.text((48, 264), "Cost: \"galactic\", far from practical", font=font(FONT_B, 12), fill=amber)
+    d.text((48, 282), "Needs a large quantum computer", font=font(FONT_R, 11), fill=(253, 230, 170))
+    # bitcoin panel
+    px = 360
+    d.rounded_rectangle([px, 90, 612, 300], radius=16, fill=(16, 32, 26), outline=grn, width=2)
+    paste_contain(base, btc, (px + 96, 102, 60, 60), pad=0)
+    d = Draw(base)
+    for k, (t, f, c) in enumerate((("Bitcoin today", font(FONT_B, 16), ink),
+                                   ("ECDSA + Schnorr (secp256k1)", font(FONT_R, 12), mute),
+                                   ("SHA-256 for mining", font(FONT_R, 12), mute))):
+        tw = d.textlength(t, font=f); d.text((px + 126 - tw / 2, 172 + k * 22), t, font=f, fill=c)
+    d.rounded_rectangle([px + 46, 246, px + 206, 280], radius=17, fill=grn)
+    tw = d.textlength("NOT AFFECTED", font=font(FONT_B, 15))
+    d.text((px + 126 - tw / 2, 254), "NOT AFFECTED", font=font(FONT_B, 15), fill=(6, 40, 20))
+    d.text((28, 314), "Sources: CIRG assessment (cirg.org); Bitcoin Magazine; CoinDesk (Nov. 30, 2026)", font=font(FONT_R, 9), fill=mute)
+    d.text((28, 328), "Logo: Bitcoin (Wikimedia Commons, public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "CIRG statement, Nov. 30, 2026", "license": "Facts cited", "url": "https://cirg.org/statements/1/", "credit": "Cryptography Incident Review Group"},
+        {"file": "Bitcoin Magazine, Nov. 30, 2026", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result", "credit": "Bitcoin Magazine"},
+        {"file": "CoinDesk, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; lattice drawing is illustrative; no organization logo."}
+
+
 BUILDERS = {
+    "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": thumb_tmtg_paid_off,
+    "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026": thumb_anthropic_lattice,
     "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": thumb_btc_worst_month_2022,
     "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026": thumb_sky_galaxy_deal,
     "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": thumb_mstr_1195_msci,

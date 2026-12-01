@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.1a52bea2cd.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (日本語)" href="/ja/feed.xml">
+  <title>Anthropicの格子暗号論文：ビットコインにとっての意味 | PlainBTC</title>
+  <meta name="description" content="Anthropicは11月30日、格子ベースの耐量子暗号に対する理論上の量子攻撃を説明する論文を公開した。暗号学者はそのコストを「天文学的」と評し、ビットコインの署名は別の数学に基づくため影響を受けないとしている。">
+  <link rel="canonical" href="https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」">
+  <meta property="og:description" content="Anthropicは11月30日、格子暗号に関する理論論文を公開した。一流の暗号学者グループは攻撃が実用からほど遠いとし、ビットコイン開発者はECDSAやSchnorr署名に影響はないと話している。">
+  <meta property="og:url" content="https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-11-30">
+  <meta property="article:modified_time" content="2026-11-30">
+  <meta property="article:section" content="セキュリティ">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lean_redfield">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026-v2.jpg">
+  <meta name="twitter:title" content="AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」">
+  <meta name="twitter:description" content="Anthropicは11月30日、格子暗号に関する理論論文を公開した。一流の暗号学者グループは攻撃が実用からほど遠いとし、ビットコイン開発者はECDSAやSchnorr署名に影響はないと話している。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」",
+    "name": "Anthropicの格子暗号論文：ビットコインにとっての意味 | PlainBTC",
+    "description": "Anthropicは11月30日、格子ベースの耐量子暗号に対する理論上の量子攻撃を説明する論文を公開した。暗号学者はそのコストを「天文学的」と評し、ビットコインの署名は別の数学に基づくため影響を受けないとしている。",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/lean_redfield"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026"
+    },
+    "url": "https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "セキュリティ",
+    "isAccessibleForFree": true,
+    "inLanguage": "ja"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ホーム",
+        "item": "https://plainbtc.com/ja/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」",
+        "item": "https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ja/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="メニュー">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ja/#articles">記事</a>
+        <a href="/ja/#guides">ガイド</a>
+        <a href="/ja/prices/">価格</a>
+        <a href="/ja/about">PlainBTCについて</a>
+        <a href="/ja/disclosure">開示事項</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="検索" title="検索 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="言語"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">日本語</span><span class="lang-code" aria-hidden="true">JA</span></summary><ul><li><a href="/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="ja" hreflang="ja" aria-current="true">日本語</a></li><li><a href="/ko/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="ko" hreflang="ko">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="ライト／ダークテーマを切り替える" title="ライト／ダークテーマを切り替える" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="検索" data-index="/search-index/ja.json" data-empty="見つかりませんでした。BTCなどのティッカーやETFなどの言葉で試してください。" data-coins="銘柄" data-articles="記事">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="銘柄と記事を検索：BTC、ETH、ETF…" aria-label="検索" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="検索を閉じる">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="検索"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="このページの内容" data-nl="新着記事をメールで受け取る" data-nl-cta="購読する" data-close="閉じる">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ja/#articles">記事</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">セキュリティ</div>
+        <h1>AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」</h1>
+        <div class="meta">公開日：<time datetime="2026-11-30">2026年11月30日</time> · PlainBTC · 米国<span class="meta-read"> · 約5分で読めます</span></div>
+        <nav class="coin-chips" aria-label="価格"><a class="coin-chip" href="/ja/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">今日のビットコイン価格</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="共有">
+          <span class="share-label">共有</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fja%2Farticles%2Fanthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=AI%E3%81%A7%E8%A6%8B%E3%81%A4%E3%81%8B%E3%81%A3%E3%81%9FAnthropic%E3%81%AE%E8%80%90%E9%87%8F%E5%AD%90%E6%9A%97%E5%8F%B7%E3%81%B8%E3%81%AE%E6%94%BB%E6%92%83%E3%81%AF%E6%9C%AC%E7%89%A9%E3%80%81%E3%81%9F%E3%81%A0%E3%81%97%E5%B0%82%E9%96%80%E5%AE%B6%E3%80%8C%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%AB%E5%BD%B1%E9%9F%BF%E3%81%AA%E3%81%97%E3%80%8D" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fja%2Farticles%2Fanthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" data-copied="リンクをコピーしました" aria-label="リンクをコピー" title="リンクをコピー" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026-v2.jpg" width="1200" height="630" alt="AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>人工知能（AI）が暗号を破ったというネット上のうわさが2週間続いた後、AI企業Anthropicは11月30日（月）に研究成果を公開した。論文が扱うのは<strong>格子ベースの暗号</strong>への理論上の攻撃で、格子暗号は新しい「耐量子」セキュリティ規格を支える数学的問題の一群だ。現在ビットコインを守っている暗号を破るものではない。</p>
+      <p><a href="https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/" target="_blank" rel="noopener">WIRED</a>によると、AnthropicはXへの投稿で「この結果は、現在のセキュリティシステムに実用的・現実的な影響を及ぼさない」と書いた。同社は、この研究が自社モデルの評価と、暗号セキュリティを攻撃されにくくする取り組みの一環だと説明した。</p>
+
+      <div class="takeaways">
+        <h2>この記事のポイント</h2>
+        <ul>
+          <li>Anthropicの論文は、NISTの規格ML-KEMとML-DSAで使われる一部の構造化格子問題を攻撃する量子アルゴリズムを説明している。</li>
+          <li>一流の暗号学者による独立グループは、攻撃のコストは「天文学的」で実用とはかけ離れているとし、耐量子暗号への移行を続けるよう勧めている。</li>
+          <li>ビットコインは格子ではなく、楕円曲線上のECDSAとSchnorr署名で取引に署名し、マイニングにはSHA-256を使う。</li>
+          <li>ビットコイン開発者は、今回の結果はビットコインに「影響ゼロ」だと述べる。耐量子化の有力案はハッシュベース署名を使う。</li>
+        </ul>
+      </div>
+
+      <figure class="article-figure">
+        <img src="/assets/img/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026/fact-cirg-2-1000-quantum-operations.webp" width="1200" height="630" alt="ファクトカード：Cryptography Incident Review Groupによると、2の1000乗回の量子演算でさえ、NISTの格子暗号規格の最小パラメータ（ML-KEM-512、ML-DSA-44）に対するAnthropicの攻撃コストを大きく下回る" loading="lazy" decoding="async">
+        <figcaption>出典: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026</figcaption>
+      </figure>
+
+      <h2>Anthropicが見つけたもの</h2>
+      <p>研究の対象は、将来の量子コンピューターに対しても安全であるよう設計された格子暗号だ。日曜日に<a href="/ja/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026">発足した</a>著名な暗号学者のグループ、Cryptography Incident Review Group（CIRG）の<a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">初期評価</a>によると、Anthropicは11月16日にまず数人の専門家に結果を共有した。</p>
+      <p>中心となる成果は、Ring-LWEとModule-LWEの一部のバージョンを、専門家が可能だと考えていたよりも理論上はるかに速く攻撃する量子アルゴリズムだ。これらの問題は、各国政府やテック企業が採用し始めた米国立標準技術研究所（NIST）の2つの規格、ML-KEMとML-DSAの土台になっている。</p>
+      <p>ただし、この攻撃は大規模な量子コンピューターでしか動かず、コストは膨大だ。CIRGによると、NIST規格の最小パラメータに対しては、すでに手の届かなかった従来の攻撃よりも「桁違いに多くの計算」が必要になる。2の1000乗回の量子演算でさえ「そのコストを大きく下回る」という。Anthropicは、通常のコンピューターによる攻撃には改善が見つからなかったとしている。</p>
+      <h2>ビットコインが影響を受けない理由</h2>
+      <p>ビットコインは格子暗号をまったく使っていない。<a href="https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result" target="_blank" rel="noopener">Bitcoin Magazine</a>の説明によると、取引はECDSAと、2021年のTaprootアップグレード以降はsecp256k1という楕円曲線上のSchnorr署名で署名され、マイニングにはハッシュ関数SHA-256が使われる。</p>
+      <p>Bitcoin Coreの貢献者でカストディ企業AnchorWatchのCEO、ロブ・ハミルトン氏は<a href="https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe" target="_blank" rel="noopener">CoinDesk</a>に「この論文はBitcoinに影響ゼロだ」と語った。量子対策を検討するビットコイン開発者は、ビットコインがすでにマイニングで使っているのと同じ種類の数学に基づくハッシュベース署名に注力してきたと指摘した。</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026/compare-lattice-pqc-vs-bitcoin-cryptography.webp" width="1200" height="630" alt="比較カード：Anthropicの成果は、NISTの耐量子規格ML-KEMとML-DSAの土台である構造化格子問題（Ring-LWE、Module-LWE）に関するもので、天文学的なコストがかかる理論上の量子攻撃。ビットコインは現在、楕円曲線secp256k1上のECDSAとSchnorr署名、マイニングにSHA-256を使っており影響はなく、耐量子化の案ではハッシュベース署名が有力" loading="lazy" decoding="async">
+        <figcaption>出典: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026</figcaption>
+      </figure>
+
+      <p>ビットコインにとっての長期的な量子の問題は変わっていない。Zcashの暗号学者デブ・オジャ氏はCoinDeskに対し、十分に強力な量子コンピューターは理論上、楕円曲線署名を破れるが、それは格子システムが破られるより先に起こると述べた。「楕円曲線のほうが先に破られる」と同氏。「128ビットの格子暗号は長期的には安全性が足りないというだけのことだ」。そのような量子コンピューターは現在、存在が知られていない。</p>
+      <h2>一部の計画には打撃、あなたのウォレットには影響なし</h2>
+      <p>今回の結果が最も重要なのは耐量子への移行だ。CIRGは攻撃が改良されると予想するのは妥当だとし、NIST規格の利用者に、可能な限り高いセキュリティレベルを選ぶこと、異なる数学に基づく方式を組み合わせる（「ハイブリッド」）こと、方式をすぐ入れ替えられるシステムを作ることを促した。それでも移行は続けるべきだとしている。現在のシステムは、この新しい攻撃よりはるかに少ない量子リソースで破れるからだ。</p>
+      <p>ロンドン大学キングス・カレッジで暗号学を教えるマーティン・アルブレヒト教授はWIREDに「一般の人がすぐに心配すべきことは何もない」と語った。</p>
+      <h2>あなたにとっての意味</h2>
+      <p>公開された研究結果には、ビットコイン保有者にコインの移動を求める内容は何もない。Coinbaseのような取引所に預けていても、自分のウォレットで保管していても同じだ。こうしたニュースを口実に、暗号資産を「安全な」新アドレスへ急いで送らせようとする相手には注意してほしい。よくある詐欺の手口だ。うわさは不安なムードに拍車をかけた。ビットコインは11月に約24%下落した後、月曜日夜のKrakenで約59,350ドル近辺で取引されていた。暗号資産は値動きが大きく、これは投資助言ではない。</p>
+      <h2>今後の注目点</h2>
+      <ul>
+        <li>Anthropicの論文に対する専門家の検証と、攻撃の改良版が出るかどうか。</li>
+        <li>CIRGの要請どおり、NISTが別の数学に基づく耐量子方式の標準化を急ぐかどうか。</li>
+        <li>ハッシュベース署名を重視するビットコインの耐量子化提案の進展。</li>
+      </ul>
+
+      <p class="soft-guide">セルフカストディは初めて？<a href="/ja/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">暗号資産ウォレットとは：カストディアル型とセルフカストディ型</a>を読む</p>
+
+      <div class="cta">
+        <h2>初心者向けのガイドをもっと読む</h2>
+        <p>このページのニュースレターに登録するか、下のPlainBTCコミュニティに参加してください。関連記事はその下にあります。</p>
+      </div>
+
+      <div class="disclosure">
+        <strong>投資助言ではありません。</strong>この記事は情報提供と教育のみを目的としています。投資・取引・法律・税務に関する助言ではありません。暗号資産は価格変動が大きく、資金を失う可能性があります。ご自身で調べたうえで、金融に関する判断をする前に、必要に応じて資格のある専門家にご相談ください。
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="PlainBTCを支援する">
+        <p>役に立ちましたか？PlainBTCは無料で独立したメディアです。課金壁もなく、誇張もありません。応援していただけるなら、コーヒーをおごっていただけます。</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ コーヒーをおごる</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="コミュニティリンク">
+        <h2>コミュニティに参加</h2>
+        <p>ニュース、初心者向けQ&amp;A、アンケート：PlainBTCをDiscord・Facebook・Xでフォロー。</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">新着記事をメールで受け取る</h2>
+        <p>初心者向けにやさしい言葉で書いたビットコイン・暗号資産ニュースを、公開のたびにメールでお届けします。スパムなし、いつでも配信停止できます。</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="あと少しです。受信トレイを確認し、確認リンクをクリックしてください。" data-invalid="有効なメールアドレスを入力してください。" data-rate="試行回数が多すぎます。しばらくしてからもう一度お試しください。" data-error="問題が発生しました。もう一度お試しください。" data-sending="送信中…">
+          <input type="hidden" name="lang" value="ja">
+          <input type="hidden" name="source" value="/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">メールアドレス</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">購読する</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">メールアドレスは PlainBTC の記事更新の配信のみに使用します。確認が必要です。 <a href="/ja/disclosure">プライバシーの詳細</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="関連記事">
+        <h2>関連記事</h2>
+        <ul>
+          <li><a href="/ja/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026">「AIが暗号を破った」との噂が広がる中、著名な暗号学者がレビューグループを結成</a></li>
+          <li><a href="/ja/articles/bitcoin-core-node-stall-bug-ai-found-fix-nov-2026">Bitcoin Core、AIが見つけたノード停止の不具合を修正　公開ノードの約40％はなお影響を受ける版を使用</a></li>
+          <li><a href="/ja/articles/bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026">ビットコイン、2022年以来最悪の月へ　11月は約24%下落</a></li>
+          <li><a href="/ja/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">暗号資産ウォレットとは？カストディアルとセルフカストディを初心者向けに解説</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="出典">
+        <h2>出典</h2>
+        <ol>
+          <li><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Cryptography Incident Review Group: Initial assessment of Anthropic's findings on lattice cryptography</a> (2026年11月30日)</li>
+          <li><a href="https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/" target="_blank" rel="noopener">WIRED: Relax, Anthropic probably didn't break encryption. But it could pose a post-quantum threat</a> (2026年11月30日)</li>
+          <li><a href="https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe" target="_blank" rel="noopener">CoinDesk: Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe</a> (2026年11月30日)</li>
+          <li><a href="https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result" target="_blank" rel="noopener">Bitcoin Magazine: Cryptographer says Anthropic result does not affect Bitcoin</a> (2026年11月30日)</li>
+        </ol>
+        <p class="sources-note">出典のタイトルは原文の言語のまま表示しています。</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ja/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 初心者向けに、やさしい言葉でお届けするビットコイン＆暗号資産ニュース</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ja/">ホーム</a>
+        <a href="/ja/prices/">価格</a>
+        <a href="/ja/about">PlainBTCについて</a>
+        <a href="/ja/disclosure">開示事項</a>
+        <a href="/ja/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="コミュニティリンク"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

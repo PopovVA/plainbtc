@@ -1,0 +1,61 @@
+title: Serangan Anthropic terhadap enkripsi pascakuantum yang ditemukan AI memang nyata, tetapi para ahli menyebut bitcoin tidak terdampak
+page_title: Makalah kriptografi lattice Anthropic: apa artinya bagi bitcoin
+description: Anthropic merilis makalah pada 30 November yang menggambarkan serangan kuantum teoretis terhadap enkripsi pascakuantum berbasis lattice. Para kriptografer menyebut biayanya "astronomis" dan mengatakan tanda tangan bitcoin memakai matematika berbeda sehingga tidak terdampak.
+og_description: Anthropic menerbitkan makalah teoretis tentang kriptografi lattice pada 30 November. Kelompok kriptografer terkemuka menyebut serangan itu jauh dari praktis, dan pengembang bitcoin mengatakan serangan itu tidak berdampak pada tanda tangan ECDSA dan Schnorr bitcoin.
+label: Keamanan
+summary: Setelah dua minggu rumor bahwa AI telah membobol enkripsi, Anthropic merilis temuannya pada Senin. Temuan itu menggambarkan serangan kuantum teoretis terhadap kriptografi lattice, matematika di balik standar pascakuantum baru. Kriptografer terkemuka mengatakan serangan itu masih sangat jauh dari praktis, dan pengembang bitcoin menyebut serangan itu tidak menyentuh tanda tangan yang melindungi bitcoin.
+===
+
+Setelah dua minggu rumor di internet bahwa kecerdasan buatan (AI) telah membobol enkripsi, perusahaan AI Anthropic merilis temuannya pada Senin, 30 November. Makalah-makalah itu menggambarkan serangan teoretis terhadap <strong>kriptografi berbasis lattice</strong>, keluarga masalah matematika di balik standar keamanan "pascakuantum" yang baru. Makalah itu tidak membobol kriptografi yang melindungi bitcoin saat ini.
+
+"Hasil ini tidak memiliki konsekuensi praktis di dunia nyata bagi sistem keamanan saat ini," tulis Anthropic dalam unggahan di X, seperti dilaporkan [WIRED](L2). Perusahaan mengatakan pekerjaan ini bagian dari upaya mengevaluasi modelnya dan membuat keamanan kriptografi lebih sulit diserang.
+
+!takeaways
+- Makalah Anthropic menggambarkan algoritma kuantum yang menyerang sejumlah masalah lattice terstruktur yang dipakai dalam standar NIST ML-KEM dan ML-DSA.
+- Kelompok independen berisi kriptografer terkemuka menyebut biaya serangan itu "astronomis", jauh di luar jangkauan praktis, dan menyarankan transisi ke kriptografi pascakuantum tetap dilanjutkan.
+- Bitcoin menandatangani transaksi dengan tanda tangan ECDSA dan Schnorr pada kurva eliptik, bukan lattice, dan menambang dengan SHA-256.
+- Pengembang bitcoin mengatakan hasil ini berdampak "nol" bagi bitcoin; gagasan pascakuantum utamanya justru memakai tanda tangan berbasis hash.
+
+!figure:fact
+
+## Apa yang ditemukan Anthropic
+
+Pekerjaan ini menyasar kriptografi lattice, yang dirancang tetap aman bahkan terhadap komputer kuantum masa depan. Anthropic pertama kali membagikan hasilnya kepada beberapa ahli pada 16 November, menurut [penilaian awal](L1) Cryptography Incident Review Group (CIRG), kelompok kriptografer ternama yang [dibentuk pada Minggu](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026).
+
+Hasil utamanya adalah algoritma kuantum yang secara teori menyerang beberapa versi masalah Ring-LWE dan Module-LWE jauh lebih cepat daripada yang dikira mungkin oleh para ahli. Masalah-masalah itu menjadi dasar ML-KEM dan ML-DSA, dua standar dari Institut Standar dan Teknologi Nasional AS (NIST) yang mulai diadopsi pemerintah dan perusahaan teknologi.
+
+Namun serangan itu hanya bekerja pada komputer kuantum besar, dan biayanya sangat besar. Terhadap pengaturan terkecil standar NIST, serangan ini butuh "komputasi yang jauh lebih banyak" daripada serangan lama yang memang sudah di luar jangkauan, tulis CIRG. Bahkan 2 pangkat 1.000 operasi kuantum masih "jauh di bawah biayanya", kata kelompok itu. Anthropic menyatakan tidak menemukan peningkatan pada serangan yang memakai komputer biasa.
+
+## Mengapa bitcoin tidak terdampak
+
+Bitcoin sama sekali tidak memakai kriptografi lattice. Transaksi ditandatangani dengan ECDSA dan, sejak pembaruan Taproot pada 2021, dengan tanda tangan Schnorr pada kurva eliptik bernama secp256k1, sedangkan penambangan memakai fungsi hash SHA-256, jelas [Bitcoin Magazine](L4).
+
+"Makalah ini berdampak nol bagi Bitcoin," kata Rob Hamilton, kontributor Bitcoin Core dan CEO perusahaan kustodian AnchorWatch, kepada [CoinDesk](L3). Ia mencatat bahwa pengembang bitcoin yang meneliti pertahanan kuantum berfokus pada tanda tangan berbasis hash, yang bertumpu pada jenis matematika yang sama dengan yang sudah dipakai bitcoin untuk penambangan.
+
+!mid_cta
+
+!figure:compare
+
+Pertanyaan kuantum jangka panjang bagi bitcoin tidak berubah. Komputer kuantum yang cukup kuat secara teori bisa membobol tanda tangan kurva eliptik, dan itu akan terjadi sebelum sistem lattice runtuh, kata kriptografer Zcash Dev Ojha kepada CoinDesk. "Kurva eliptik akan jebol lebih dulu," katanya. "Ini hanya berarti enkripsi lattice 128-bit tidak cukup aman untuk jangka panjang." Saat ini tidak diketahui ada komputer kuantum seperti itu.
+
+## Pukulan bagi sebagian rencana, bukan bagi dompet Anda
+
+Hasil ini paling penting bagi transisi pascakuantum. CIRG menilai wajar untuk memperkirakan serangan ini akan membaik, dan mendesak pengguna standar NIST memilih tingkat keamanan tertinggi yang bisa didukung, menggabungkan skema berbasis matematika berbeda ("hibrida"), dan membangun sistem yang bisa mengganti skema dengan cepat. Kelompok itu tetap menyarankan transisi dilanjutkan, karena sistem saat ini bisa dibobol dengan sumber daya kuantum yang jauh lebih sedikit daripada yang dibutuhkan serangan baru ini.
+
+"Bagi orang awam, tidak ada yang perlu langsung dikhawatirkan," kata Martin Albrecht, profesor kriptografi di King's College London, kepada WIRED.
+
+## Apa artinya bagi Anda
+
+Tidak ada dalam temuan yang dipublikasikan yang mengharuskan pemegang bitcoin memindahkan koinnya, baik Anda menyimpannya di bursa seperti [Coinbase](REF) maupun di dompet sendiri. Waspadai siapa pun yang memakai berita seperti ini untuk mendesak Anda mengirim kripto ke alamat baru yang "aman"; itu pola penipuan yang umum. Rumor ini memang menambah suasana gelisah: bitcoin diperdagangkan di sekitar 59.350 dolar AS di Kraken pada Senin malam setelah turun sekitar 24% sepanjang November. Kripto itu volatil, dan ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Tinjauan para ahli atas makalah Anthropic dan kemungkinan versi serangan yang lebih baik.
+- Apakah NIST mempercepat standardisasi skema pascakuantum berbasis jenis matematika lain, seperti desakan CIRG.
+- Kemajuan usulan pascakuantum bitcoin, yang lebih memilih tanda tangan berbasis hash.
+
+!soft: Baru mengenal penyimpanan mandiri? Baca [apa itu dompet kripto: kustodian vs. penyimpanan mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

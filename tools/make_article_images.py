@@ -7519,7 +7519,117 @@ def build_sky_galaxy_deal():
     ]
 
 
+TMTGPAID_SLUG = "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026"
+ANTHLAT_SLUG = "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026"
+
+
+def build_tmtg_paid_off():
+    """Fact card ($883.5M repaid, ~$450M bitcoin-secured loan) + timeline of the notes (Trump Media releases, The Block)."""
+    d = OUT / TMTGPAID_SLUG
+    fact = make_fact_card(
+        d / "fact-883-5-million-notes-repaid-450-million-bitcoin-loan",
+        "Trump Media · Nov. 30, 2026",
+        "$883.5 million",
+        "Convertible notes repaid in full. About $450 million came from new bitcoin-secured financing, the rest from cash. No notes remain",
+        footer="Source: Trump Media press release (GlobeNewswire) and Form 8-K, Nov. 30, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-trump-media-convertible-notes",
+        "Trump Media's $1 billion of notes",
+        [
+            ("May 2025", "Sells $1 billion of 0% convertible notes to fund bitcoin buys", (96, 165, 250)),
+            ("Nov. 16, 2026", "Buys back $100 million; $883.5 million left", (251, 191, 36)),
+            ("Nov. 30, 2026", "Repays all $883.5 million: ~$450M bitcoin-backed loan + cash", (52, 211, 153)),
+            ("Next month", "Merger with TAE Technologies expected to close", (167, 139, 250)),
+        ],
+        footer="Sources: Trump Media releases (Nov. 17 and Nov. 30, 2026); The Block",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Trump Media repaid all $883.5 million of its convertible notes on Nov. 30, 2026; about $450 million came from new bitcoin-secured financing and the rest from cash, and no notes remain outstanding", {
+            "es": "Tarjeta: Trump Media pagó el 30 de noviembre de 2026 la totalidad de sus 883,5 millones de dólares en bonos convertibles; unos 450 millones procedieron de una nueva financiación garantizada con bitcoin y el resto de efectivo, y ya no quedan bonos pendientes",
+            "pt": "Cartão: a Trump Media quitou em 30 de novembro de 2026 todos os US$ 883,5 milhões de suas notas conversíveis; cerca de US$ 450 milhões vieram de um novo financiamento garantido por bitcoin e o restante de caixa, e não resta nenhuma nota em aberto",
+            "fr": "Fiche : Trump Media a remboursé le 30 novembre 2026 la totalité de ses 883,5 millions de dollars d'obligations convertibles ; environ 450 millions provenaient d'un nouveau financement garanti par du bitcoin et le reste de sa trésorerie, et plus aucune obligation n'est en circulation",
+            "de": "Faktenkarte: Trump Media hat am 30. November 2026 alle 883,5 Millionen US-Dollar seiner Wandelanleihen zurückgezahlt; rund 450 Millionen stammten aus einer neuen bitcoinbesicherten Finanzierung, der Rest aus Barmitteln, und es stehen keine Anleihen mehr aus",
+            "ru": "Карточка: 30 ноября 2026 года Trump Media полностью погасила конвертируемые облигации на 883,5 млн долларов; около 450 млн пришлись на новое финансирование под залог биткоина, остальное на собственные денежные средства, непогашенных облигаций не осталось",
+            "tr": "Bilgi kartı: Trump Media, 30 Kasım 2026'da 883,5 milyon dolarlık dönüştürülebilir tahvillerinin tamamını geri ödedi; yaklaşık 450 milyon dolar bitcoin teminatlı yeni finansmandan, kalanı nakitten geldi ve geriye hiç tahvil kalmadı",
+            "id": "Kartu fakta: Trump Media melunasi seluruh surat utang konversi senilai 883,5 juta dolar AS pada 30 November 2026; sekitar 450 juta dolar AS berasal dari pembiayaan baru berjaminan bitcoin dan sisanya dari kas, dan tidak ada surat utang yang tersisa",
+            "ja": "ファクトカード：Trump Mediaは2026年11月30日、転換社債8億8350万ドルを全額返済。約4億5000万ドルはビットコインを担保にした新たな借り入れ、残りは手元資金で、未償還の社債は残っていない",
+            "ko": "팩트 카드: 트럼프 미디어는 2026년 11월 30일 전환사채 8억 8,350만 달러를 전액 상환했다. 약 4억 5,000만 달러는 비트코인을 담보로 한 신규 차입, 나머지는 보유 현금이며, 남은 사채는 없다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Trump Media (GlobeNewswire, Form 8-K), Nov. 30, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: in May 2025 Trump Media sold $1 billion of 0% convertible notes to fund bitcoin purchases; on Nov. 16, 2026 it bought back $100 million, leaving $883.5 million; on Nov. 30, 2026 it repaid all $883.5 million with about $450 million of bitcoin-backed financing plus cash; its merger with TAE Technologies is expected to close next month", {
+            "es": "Cronología: en mayo de 2025 Trump Media vendió 1.000 millones de dólares en bonos convertibles al 0% para comprar bitcoin; el 16 de noviembre de 2026 recompró 100 millones y quedaron 883,5 millones; el 30 de noviembre de 2026 pagó los 883,5 millones con unos 450 millones de financiación respaldada por bitcoin más efectivo; su fusión con TAE Technologies debería cerrarse el próximo mes",
+            "pt": "Linha do tempo: em maio de 2025 a Trump Media vendeu US$ 1 bilhão em notas conversíveis a 0% para comprar bitcoin; em 16 de novembro de 2026 recomprou US$ 100 milhões, restando US$ 883,5 milhões; em 30 de novembro de 2026 quitou os US$ 883,5 milhões com cerca de US$ 450 milhões de financiamento lastreado em bitcoin mais caixa; a fusão com a TAE Technologies deve ser concluída no próximo mês",
+            "fr": "Chronologie : en mai 2025, Trump Media a émis 1 milliard de dollars d'obligations convertibles à 0 % pour acheter du bitcoin ; le 16 novembre 2026, elle en a racheté 100 millions, laissant 883,5 millions ; le 30 novembre 2026, elle a remboursé ces 883,5 millions avec environ 450 millions de financement adossé au bitcoin et de la trésorerie ; sa fusion avec TAE Technologies doit être finalisée le mois prochain",
+            "de": "Zeitleiste: Im Mai 2025 verkaufte Trump Media Wandelanleihen mit 0 % Zins über 1 Milliarde US-Dollar, um Bitcoin zu kaufen; am 16. November 2026 kaufte es 100 Millionen zurück, 883,5 Millionen blieben; am 30. November 2026 zahlte es alle 883,5 Millionen mit rund 450 Millionen bitcoinbesicherter Finanzierung plus Barmitteln zurück; die Fusion mit TAE Technologies soll im nächsten Monat abgeschlossen werden",
+            "ru": "Хронология: в мае 2025 года Trump Media выпустила конвертируемые облигации с нулевым купоном на 1 млрд долларов для покупки биткоина; 16 ноября 2026 года выкупила 100 млн, осталось 883,5 млн; 30 ноября 2026 года погасила все 883,5 млн за счет примерно 450 млн финансирования под залог биткоина и собственных средств; слияние с TAE Technologies ожидается в следующем месяце",
+            "tr": "Zaman çizelgesi: Mayıs 2025'te Trump Media bitcoin almak için %0 faizli 1 milyar dolarlık dönüştürülebilir tahvil sattı; 16 Kasım 2026'da 100 milyon dolarını geri aldı ve 883,5 milyon dolar kaldı; 30 Kasım 2026'da 883,5 milyon doların tamamını yaklaşık 450 milyon dolarlık bitcoin teminatlı finansman ve nakitle ödedi; TAE Technologies ile birleşmenin gelecek ay tamamlanması bekleniyor",
+            "id": "Linimasa: pada Mei 2025 Trump Media menjual surat utang konversi berbunga 0% senilai 1 miliar dolar AS untuk membeli bitcoin; pada 16 November 2026 membeli kembali 100 juta dolar AS sehingga tersisa 883,5 juta dolar AS; pada 30 November 2026 melunasi seluruh 883,5 juta dolar AS dengan sekitar 450 juta dolar AS pembiayaan berjaminan bitcoin ditambah kas; merger dengan TAE Technologies diperkirakan rampung bulan depan",
+            "ja": "年表：2025年5月、Trump Mediaはビットコイン購入資金として利率0%の転換社債10億ドルを発行。2026年11月16日に1億ドルを買い戻し、残りは8億8350万ドルに。2026年11月30日、ビットコイン担保の借り入れ約4億5000万ドルと手元資金で8億8350万ドルを全額返済。TAE Technologiesとの合併は来月完了の見込み",
+            "ko": "타임라인: 2025년 5월 트럼프 미디어는 비트코인 매입 자금으로 0% 전환사채 10억 달러를 발행했다. 2026년 11월 16일 1억 달러를 되사 8억 8,350만 달러가 남았고, 2026년 11월 30일 비트코인 담보 차입 약 4억 5,000만 달러와 현금으로 8억 8,350만 달러를 모두 상환했다. TAE 테크놀로지스와의 합병은 다음 달 마무리될 예정이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Trump Media releases, Nov. 17 and Nov. 30, 2026; The Block, Nov. 30, 2026")},
+    ]
+
+
+def build_anthropic_lattice():
+    """Fact card (CIRG: even 2^1000 quantum operations far below the attack's cost) + comparison of lattice PQC vs. bitcoin's cryptography."""
+    d = OUT / ANTHLAT_SLUG
+    fact = make_fact_card(
+        d / "fact-cirg-2-1000-quantum-operations",
+        "Cryptography Incident Review Group · Nov. 30, 2026",
+        "2\u00b9\u2070\u2070\u2070 operations",
+        "Even that many quantum operations would be \"far below\" the cost of Anthropic's attack on the smallest NIST lattice settings (ML-KEM-512, ML-DSA-44)",
+        footer="Source: CIRG initial assessment of Anthropic's findings, Nov. 30, 2026",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-lattice-pqc-vs-bitcoin-cryptography",
+        "What the result touches vs. what bitcoin uses",
+        "Lattice standards",
+        "Bitcoin today",
+        [
+            ("Math", "Structured lattices (Ring-LWE, Module-LWE)", "Elliptic curve secp256k1; SHA-256 hashing"),
+            ("Examples", "ML-KEM, ML-DSA (NIST post-quantum)", "ECDSA and Schnorr signatures; mining"),
+            ("Anthropic result", "Theoretical quantum attack, \"galactic\" cost", "Not affected; post-quantum ideas favor hash-based signatures"),
+        ],
+        footer="Sources: CIRG; Bitcoin Magazine; CoinDesk (Nov. 30, 2026)",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Cryptography Incident Review Group says even 2 to the power of 1,000 quantum operations would be far below the cost of Anthropic's attack on the smallest NIST lattice settings, ML-KEM-512 and ML-DSA-44", {
+            "es": "Tarjeta: el Cryptography Incident Review Group afirma que incluso 2 elevado a 1.000 operaciones cuánticas quedarían muy por debajo del coste del ataque de Anthropic contra los parámetros más pequeños de los estándares de retículos del NIST, ML-KEM-512 y ML-DSA-44",
+            "pt": "Cartão: o Cryptography Incident Review Group diz que até 2 elevado a 1.000 operações quânticas ficariam muito abaixo do custo do ataque da Anthropic contra os parâmetros menores dos padrões de reticulados do NIST, ML-KEM-512 e ML-DSA-44",
+            "fr": "Fiche : selon le Cryptography Incident Review Group, même 2 puissance 1 000 opérations quantiques resteraient très en dessous du coût de l'attaque d'Anthropic contre les plus petits paramètres des normes à réseaux euclidiens du NIST, ML-KEM-512 et ML-DSA-44",
+            "de": "Faktenkarte: Laut der Cryptography Incident Review Group lägen selbst 2 hoch 1.000 Quantenoperationen weit unter den Kosten des Anthropic-Angriffs auf die kleinsten Parameter der NIST-Gitterstandards, ML-KEM-512 und ML-DSA-44",
+            "ru": "Карточка: по оценке Cryptography Incident Review Group, даже 2 в степени 1000 квантовых операций было бы намного меньше стоимости атаки Anthropic на минимальные параметры решеточных стандартов NIST, ML-KEM-512 и ML-DSA-44",
+            "tr": "Bilgi kartı: Cryptography Incident Review Group'a göre 2 üzeri 1.000 kuantum işlemi bile Anthropic'in saldırısının NIST kafes standartlarının en küçük ayarlarındaki (ML-KEM-512 ve ML-DSA-44) maliyetinin çok altında kalır",
+            "id": "Kartu fakta: menurut Cryptography Incident Review Group, bahkan 2 pangkat 1.000 operasi kuantum masih jauh di bawah biaya serangan Anthropic terhadap pengaturan terkecil standar lattice NIST, ML-KEM-512 dan ML-DSA-44",
+            "ja": "ファクトカード：Cryptography Incident Review Groupによると、2の1000乗回の量子演算でさえ、NISTの格子暗号規格の最小パラメータ（ML-KEM-512、ML-DSA-44）に対するAnthropicの攻撃コストを大きく下回る",
+            "ko": "팩트 카드: 암호 사고 검토 그룹(CIRG)에 따르면 2의 1,000제곱 번의 양자 연산조차 NIST 격자 표준의 가장 작은 설정(ML-KEM-512, ML-DSA-44)에 대한 앤트로픽 공격 비용에 한참 못 미친다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Cryptography Incident Review Group (cirg.org), Nov. 30, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: Anthropic's result concerns structured lattice problems (Ring-LWE, Module-LWE) behind the NIST post-quantum standards ML-KEM and ML-DSA, with a theoretical quantum attack of galactic cost; bitcoin today uses ECDSA and Schnorr signatures on the secp256k1 elliptic curve and SHA-256 for mining, is not affected, and its post-quantum ideas favor hash-based signatures", {
+            "es": "Tarjeta comparativa: el resultado de Anthropic afecta a problemas de retículos estructurados (Ring-LWE, Module-LWE) en los que se basan los estándares poscuánticos ML-KEM y ML-DSA del NIST, con un ataque cuántico teórico de coste astronómico; bitcoin usa hoy firmas ECDSA y Schnorr sobre la curva elíptica secp256k1 y SHA-256 para la minería, no se ve afectado y sus propuestas poscuánticas prefieren firmas basadas en hash",
+            "pt": "Cartão comparativo: o resultado da Anthropic diz respeito a problemas de reticulados estruturados (Ring-LWE, Module-LWE) que sustentam os padrões pós-quânticos ML-KEM e ML-DSA do NIST, com um ataque quântico teórico de custo astronômico; o bitcoin usa hoje assinaturas ECDSA e Schnorr na curva elíptica secp256k1 e SHA-256 na mineração, não é afetado e suas propostas pós-quânticas preferem assinaturas baseadas em hash",
+            "fr": "Fiche comparative : le résultat d'Anthropic porte sur des problèmes de réseaux structurés (Ring-LWE, Module-LWE) à la base des normes post-quantiques ML-KEM et ML-DSA du NIST, avec une attaque quantique théorique au coût astronomique ; le bitcoin utilise aujourd'hui des signatures ECDSA et Schnorr sur la courbe elliptique secp256k1 et SHA-256 pour le minage, n'est pas concerné, et ses pistes post-quantiques privilégient les signatures à base de hachage",
+            "de": "Vergleichskarte: Das Anthropic-Ergebnis betrifft strukturierte Gitterprobleme (Ring-LWE, Module-LWE) hinter den NIST-Post-Quanten-Standards ML-KEM und ML-DSA, mit einem theoretischen Quantenangriff zu astronomischen Kosten; Bitcoin nutzt heute ECDSA- und Schnorr-Signaturen auf der elliptischen Kurve secp256k1 und SHA-256 beim Mining, ist nicht betroffen, und seine Post-Quanten-Ideen setzen auf hashbasierte Signaturen",
+            "ru": "Сравнительная карточка: результат Anthropic касается структурированных решеточных задач (Ring-LWE, Module-LWE), на которых построены постквантовые стандарты NIST ML-KEM и ML-DSA, и описывает теоретическую квантовую атаку астрономической стоимости; биткоин сегодня использует подписи ECDSA и Schnorr на эллиптической кривой secp256k1 и SHA-256 для майнинга, не затронут, а его постквантовые идеи опираются на подписи на основе хеш-функций",
+            "tr": "Karşılaştırma kartı: Anthropic'in sonucu, NIST'in kuantum sonrası standartları ML-KEM ve ML-DSA'nın dayandığı yapılandırılmış kafes problemlerini (Ring-LWE, Module-LWE) ilgilendiriyor ve astronomik maliyetli teorik bir kuantum saldırısı tarif ediyor; bitcoin bugün secp256k1 eliptik eğrisi üzerinde ECDSA ve Schnorr imzaları ile madencilikte SHA-256 kullanıyor, etkilenmiyor ve kuantum sonrası fikirleri hash tabanlı imzaları tercih ediyor",
+            "id": "Kartu perbandingan: hasil Anthropic menyangkut masalah lattice terstruktur (Ring-LWE, Module-LWE) yang mendasari standar pascakuantum NIST ML-KEM dan ML-DSA, dengan serangan kuantum teoretis berbiaya sangat besar; bitcoin saat ini memakai tanda tangan ECDSA dan Schnorr pada kurva eliptik secp256k1 serta SHA-256 untuk penambangan, tidak terdampak, dan gagasan pascakuantumnya lebih memilih tanda tangan berbasis hash",
+            "ja": "比較カード：Anthropicの成果は、NISTの耐量子規格ML-KEMとML-DSAの土台である構造化格子問題（Ring-LWE、Module-LWE）に関するもので、天文学的なコストがかかる理論上の量子攻撃。ビットコインは現在、楕円曲線secp256k1上のECDSAとSchnorr署名、マイニングにSHA-256を使っており影響はなく、耐量子化の案ではハッシュベース署名が有力",
+            "ko": "비교 카드: 앤트로픽의 결과는 NIST 양자내성 표준 ML-KEM과 ML-DSA의 기반인 구조화 격자 문제(Ring-LWE, Module-LWE)에 관한 것으로, 천문학적 비용이 드는 이론적 양자 공격이다. 비트코인은 현재 secp256k1 타원곡선 기반 ECDSA와 슈노르 서명, 채굴에는 SHA-256을 쓰며 영향을 받지 않고, 양자내성 방안으로는 해시 기반 서명이 유력하다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026")},
+    ]
+
+
 BUILDERS = {
+    "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": "tmtgpaid",
+    "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026": "anthlat",
     "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": "btcworstmonth",
     "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026": "skygalaxy",
     "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": "mstr1195",
@@ -7651,7 +7761,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcworstmonth":
+    if key == "tmtgpaid":
+        figs = build_tmtg_paid_off()
+    elif key == "anthlat":
+        figs = build_anthropic_lattice()
+    elif key == "btcworstmonth":
         figs = build_btc_worst_month()
     elif key == "skygalaxy":
         figs = build_sky_galaxy_deal()

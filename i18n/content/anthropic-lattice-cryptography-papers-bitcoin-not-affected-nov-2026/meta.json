@@ -1,0 +1,19 @@
+{
+ "slug": "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026",
+ "date": "2026-11-30",
+ "readtime": 5,
+ "primary_partner": "coinbase",
+ "related": [
+  "cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026",
+  "bitcoin-core-node-stall-bug-ai-found-fix-nov-2026",
+  "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026",
+  "what-is-a-crypto-wallet-custodial-vs-self-custody"
+ ],
+ "sources": [
+  {"url": "https://cirg.org/statements/1/", "title": "Cryptography Incident Review Group: Initial assessment of Anthropic's findings on lattice cryptography", "date": "Nov 30, 2026"},
+  {"url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/", "title": "WIRED: Relax, Anthropic probably didn't break encryption. But it could pose a post-quantum threat", "date": "Nov 30, 2026"},
+  {"url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe", "title": "CoinDesk: Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe", "date": "Nov 30, 2026"},
+  {"url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result", "title": "Bitcoin Magazine: Cryptographer says Anthropic result does not affect Bitcoin", "date": "Nov 30, 2026"}
+ ],
+ "disclosure_variant": "std"
+}

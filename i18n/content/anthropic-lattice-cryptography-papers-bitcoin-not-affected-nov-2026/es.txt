@@ -1,0 +1,61 @@
+title: El ataque de Anthropic contra el cifrado poscuántico hallado con IA es real, pero los expertos dicen que bitcoin no se ve afectado
+page_title: Los artículos de Anthropic sobre retículos: qué significan para bitcoin
+description: Anthropic publicó el 30 de noviembre artículos que describen un ataque cuántico teórico contra el cifrado poscuántico basado en retículos. Los criptógrafos califican su coste de "galáctico" y dicen que las firmas de bitcoin usan otras matemáticas y no se ven afectadas.
+og_description: Anthropic publicó el 30 de noviembre artículos teóricos sobre criptografía de retículos. Un grupo de criptógrafos de primer nivel dice que el ataque está lejos de ser práctico, y desarrolladores de bitcoin afirman que no afecta a sus firmas ECDSA y Schnorr.
+label: Seguridad
+summary: Tras dos semanas de rumores de que la IA había roto el cifrado, Anthropic publicó el lunes sus hallazgos. Describen un ataque cuántico teórico contra la criptografía de retículos, las matemáticas detrás de los nuevos estándares poscuánticos. Criptógrafos destacados dicen que el ataque está muy lejos de ser práctico, y desarrolladores de bitcoin aseguran que no toca las firmas que protegen bitcoin.
+===
+
+Tras dos semanas de rumores en internet de que la inteligencia artificial (IA) había roto el cifrado, la empresa de IA Anthropic publicó sus hallazgos el lunes 30 de noviembre. Los artículos describen un ataque teórico contra la <strong>criptografía basada en retículos</strong>, una familia de problemas matemáticos en la que se apoyan los nuevos estándares de seguridad "poscuánticos". No rompen la criptografía que protege hoy a bitcoin.
+
+"Los resultados no tienen consecuencias prácticas en el mundo real para los sistemas de seguridad actuales", escribió Anthropic en una publicación en X, según recogió [WIRED](L2). La empresa dijo que el trabajo forma parte de su esfuerzo por evaluar sus modelos y hacer que la seguridad criptográfica sea más difícil de atacar.
+
+!takeaways
+- Los artículos de Anthropic describen un algoritmo cuántico que ataca ciertos problemas de retículos estructurados usados en los estándares ML-KEM y ML-DSA del NIST.
+- Un grupo independiente de criptógrafos de primer nivel dice que el coste del ataque es "galáctico", muy lejos de cualquier cosa práctica, y recomienda seguir con la transición a la criptografía poscuántica.
+- Bitcoin firma las transacciones con firmas ECDSA y Schnorr sobre curvas elípticas, no con retículos, y mina con SHA-256.
+- Desarrolladores de bitcoin dicen que el resultado tiene "cero impacto" en bitcoin; sus principales ideas poscuánticas usan firmas basadas en hash.
+
+!figure:fact
+
+## Qué encontró Anthropic
+
+El trabajo apunta a la criptografía de retículos, pensada para seguir siendo segura incluso frente a futuros ordenadores cuánticos. Anthropic compartió primero los resultados con varios expertos el 16 de noviembre, según una [evaluación inicial](L1) del Cryptography Incident Review Group (CIRG), un grupo de criptógrafos reconocidos que [se formó el domingo](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026).
+
+El resultado principal es un algoritmo cuántico que ataca algunas versiones de los problemas Ring-LWE y Module-LWE mucho más rápido, en teoría, de lo que los expertos creían posible. Esos problemas sostienen ML-KEM y ML-DSA, dos estándares del Instituto Nacional de Estándares y Tecnología de EE. UU. (NIST) que gobiernos y empresas tecnológicas han empezado a adoptar.
+
+Pero el ataque solo funciona en un gran ordenador cuántico y su coste es enorme. Contra los parámetros más pequeños de los estándares del NIST, necesita "muchísima más computación" que ataques anteriores que ya estaban fuera de alcance, escribió el CIRG. Incluso 2 elevado a 1.000 operaciones cuánticas quedarían "muy por debajo de su coste", dijo el grupo. Anthropic afirmó que no encontró ninguna mejora en los ataques con ordenadores convencionales.
+
+## Por qué bitcoin no se ve afectado
+
+Bitcoin no usa criptografía de retículos en absoluto. Las transacciones se firman con ECDSA y, desde la actualización Taproot de 2021, con firmas Schnorr sobre una curva elíptica llamada secp256k1, mientras que la minería usa la función hash SHA-256, explicó [Bitcoin Magazine](L4).
+
+"Este artículo tiene cero impacto en Bitcoin", dijo a [CoinDesk](L3) Rob Hamilton, colaborador de Bitcoin Core y CEO de la firma de custodia AnchorWatch. Señaló que los desarrolladores de bitcoin que estudian defensas cuánticas se han centrado en firmas basadas en hash, que se apoyan en el mismo tipo de matemáticas que bitcoin ya usa para la minería.
+
+!mid_cta
+
+!figure:compare
+
+La pregunta cuántica de largo plazo para bitcoin no ha cambiado. Un ordenador cuántico lo bastante potente podría, en teoría, romper las firmas de curva elíptica, y eso ocurriría antes de que cayeran los sistemas de retículos, dijo a CoinDesk Dev Ojha, criptógrafo de Zcash. "Las curvas elípticas caerán primero", afirmó. "Solo significa que el cifrado de retículos de 128 bits no es lo bastante seguro a largo plazo". No se conoce hoy ningún ordenador cuántico así.
+
+## Un golpe para algunos planes, no para tu cartera
+
+El resultado importa sobre todo para la transición poscuántica. El CIRG dijo que es razonable esperar que el ataque mejore, e instó a quienes usan los estándares del NIST a elegir el nivel de seguridad más alto posible, a combinar esquemas basados en matemáticas distintas ("híbridos") y a construir sistemas que permitan cambiar un esquema rápidamente. Aun así, recomendó seguir con el cambio, porque los sistemas actuales pueden romperse con muchos menos recursos cuánticos de los que necesita este nuevo ataque.
+
+"Para una persona de a pie, no hay nada de lo que deba preocuparse de inmediato", dijo a WIRED Martin Albrecht, profesor de criptografía en el King's College de Londres.
+
+## Qué significa para ti
+
+Nada en los hallazgos publicados exige que quienes tienen bitcoin muevan sus monedas, ya las guardes en un exchange como [Coinbase](REF) o en tu propia cartera. Desconfía de cualquiera que use titulares como estos para presionarte a enviar cripto a una nueva dirección "segura": es un patrón de estafa habitual. Los rumores sí contribuyeron a un ambiente nervioso: bitcoin cotizaba cerca de 59.350 dólares en Kraken el lunes por la tarde, tras una caída de alrededor del 24% en noviembre. Las criptomonedas son volátiles y esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Revisiones de expertos de los artículos de Anthropic y posibles versiones mejoradas del ataque.
+- Si el NIST acelera la estandarización de esquemas poscuánticos basados en otros tipos de matemáticas, como pidió el CIRG.
+- Avances en las propuestas poscuánticas de bitcoin, que favorecen las firmas basadas en hash.
+
+!soft: ¿Nuevo en la autocustodia? Lee [qué es una cartera cripto: custodia frente a autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,61 @@
+title: Anthropics mit KI gefundener Angriff auf Post-Quanten-Verschlüsselung ist echt, doch laut Experten ist Bitcoin nicht betroffen
+page_title: Anthropics Gitter-Kryptografie-Papiere: Was sie für Bitcoin bedeuten
+description: Anthropic hat am 30. November Papiere veröffentlicht, die einen theoretischen Quantenangriff auf gitterbasierte Post-Quanten-Verschlüsselung beschreiben. Kryptografen nennen die Kosten „astronomisch“ und sagen, dass Bitcoins Signaturen auf anderer Mathematik beruhen und nicht betroffen sind.
+og_description: Anthropic hat am 30. November theoretische Papiere zur Gitter-Kryptografie veröffentlicht. Eine Gruppe führender Kryptografen hält den Angriff für weit entfernt von praktisch, und Bitcoin-Entwickler sagen, dass er Bitcoins ECDSA- und Schnorr-Signaturen nicht berührt.
+label: Sicherheit
+summary: Nach zwei Wochen voller Gerüchte, KI habe Verschlüsselung geknackt, hat Anthropic am Montag seine Ergebnisse veröffentlicht. Sie beschreiben einen theoretischen Quantenangriff auf gitterbasierte Kryptografie, die Mathematik hinter neuen Post-Quanten-Standards. Führende Kryptografen halten den Angriff für weit von der Praxis entfernt, und Bitcoin-Entwickler sagen, dass er die Signaturen, die Bitcoin schützen, nicht berührt.
+===
+
+Nach zwei Wochen voller Online-Gerüchte, künstliche Intelligenz (KI) habe Verschlüsselung geknackt, hat das KI-Unternehmen Anthropic am Montag, 30. November, seine Ergebnisse veröffentlicht. Die Papiere beschreiben einen theoretischen Angriff auf <strong>gitterbasierte Kryptografie</strong>, eine Familie mathematischer Probleme, auf der neue „Post-Quanten“-Sicherheitsstandards aufbauen. Die Kryptografie, die Bitcoin heute schützt, knacken sie nicht.
+
+„Die Ergebnisse haben keine praktischen, realen Folgen für heutige Sicherheitssysteme“, schrieb Anthropic in einem Beitrag auf X, wie [WIRED](L2) berichtete. Das Unternehmen erklärte, die Arbeit sei Teil seiner Bemühungen, seine Modelle zu bewerten und kryptografische Sicherheit schwerer angreifbar zu machen.
+
+!takeaways
+- Anthropics Papiere beschreiben einen Quantenalgorithmus, der bestimmte strukturierte Gitterprobleme angreift, die in den NIST-Standards ML-KEM und ML-DSA verwendet werden.
+- Eine unabhängige Gruppe führender Kryptografen nennt die Kosten des Angriffs „astronomisch“, weit jenseits jeder praktischen Anwendung, und empfiehlt, den Umstieg auf Post-Quanten-Kryptografie fortzusetzen.
+- Bitcoin signiert Transaktionen mit ECDSA- und Schnorr-Signaturen auf elliptischen Kurven, nicht mit Gittern, und schürft mit SHA-256.
+- Bitcoin-Entwickler sprechen von „null Auswirkung“ auf Bitcoin; die wichtigsten Post-Quanten-Ideen setzen stattdessen auf hashbasierte Signaturen.
+
+!figure:fact
+
+## Was Anthropic gefunden hat
+
+Die Arbeit zielt auf Gitter-Kryptografie, die selbst gegen künftige Quantencomputer sicher bleiben soll. Anthropic teilte die Ergebnisse am 16. November zunächst mit mehreren Fachleuten, so eine [erste Einschätzung](L1) der Cryptography Incident Review Group (CIRG), einer Gruppe bekannter Kryptografen, die sich [am Sonntag gegründet hat](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026).
+
+Das Hauptergebnis ist ein Quantenalgorithmus, der einige Varianten der Probleme Ring-LWE und Module-LWE theoretisch viel schneller angreift, als Fachleute für möglich hielten. Diese Probleme liegen ML-KEM und ML-DSA zugrunde, zwei Standards des US-amerikanischen National Institute of Standards and Technology (NIST), die Regierungen und Technologiekonzerne einzuführen begonnen haben.
+
+Der Angriff funktioniert aber nur auf einem großen Quantencomputer, und seine Kosten sind enorm. Gegen die kleinsten Einstellungen der NIST-Standards braucht er „ungleich mehr Rechenaufwand“ als frühere Angriffe, die schon außer Reichweite lagen, schrieb die CIRG. Selbst 2 hoch 1.000 Quantenoperationen lägen „weit unter seinen Kosten“, so die Gruppe. Anthropic erklärte, keine Verbesserung bei Angriffen mit gewöhnlichen Computern gefunden zu haben.
+
+## Warum Bitcoin nicht betroffen ist
+
+Bitcoin nutzt überhaupt keine Gitter-Kryptografie. Transaktionen werden mit ECDSA und seit dem Taproot-Upgrade von 2021 mit Schnorr-Signaturen auf einer elliptischen Kurve namens secp256k1 signiert, das Mining nutzt die Hashfunktion SHA-256, erklärte [Bitcoin Magazine](L4).
+
+„Dieses Papier hat null Auswirkung auf Bitcoin“, sagte Rob Hamilton, Bitcoin-Core-Mitwirkender und CEO der Verwahrfirma AnchorWatch, zu [CoinDesk](L3). Er wies darauf hin, dass sich Bitcoin-Entwickler, die an Quantenabwehr arbeiten, auf hashbasierte Signaturen konzentrieren, die auf derselben Art von Mathematik beruhen, die Bitcoin schon beim Mining nutzt.
+
+!mid_cta
+
+!figure:compare
+
+Die langfristige Quantenfrage für Bitcoin bleibt dieselbe. Ein ausreichend starker Quantencomputer könnte theoretisch Signaturen auf elliptischen Kurven brechen, und das würde passieren, bevor Gittersysteme fallen, sagte Zcash-Kryptograf Dev Ojha zu CoinDesk. „Die elliptischen Kurven fallen zuerst“, sagte er. „Es bedeutet nur, dass 128-Bit-Gitterverschlüsselung langfristig nicht sicher genug ist.“ Ein solcher Quantencomputer ist heute nicht bekannt.
+
+## Ein Rückschlag für manche Pläne, nicht für deine Wallet
+
+Das Ergebnis betrifft vor allem den Umstieg auf Post-Quanten-Verfahren. Die CIRG hält es für plausibel, dass der Angriff verbessert wird, und rät Nutzern der NIST-Standards, die höchstmögliche Sicherheitsstufe zu wählen, Verfahren mit unterschiedlicher Mathematik zu kombinieren („Hybride“) und Systeme so zu bauen, dass sich ein Verfahren schnell austauschen lässt. Den Umstieg empfiehlt sie dennoch weiter, weil heutige Systeme mit weit weniger Quantenressourcen zu brechen sind, als dieser neue Angriff braucht.
+
+„Für Laien gibt es nichts, worüber sie sich sofort Sorgen machen müssen“, sagte Martin Albrecht, Kryptografie-Professor am King's College London, zu WIRED.
+
+## Was das für dich bedeutet
+
+Nichts in den veröffentlichten Ergebnissen verlangt, dass Bitcoin-Besitzer ihre Coins bewegen, ob du sie bei einer Börse wie [Coinbase](REF) oder in deiner eigenen Wallet aufbewahrst. Sei misstrauisch, wenn jemand solche Schlagzeilen nutzt, um dich zu drängen, Krypto an eine neue „sichere“ Adresse zu senden: Das ist eine gängige Betrugsmasche. Die Gerüchte trugen aber zur nervösen Stimmung bei: Bitcoin notierte am Montagabend auf Kraken bei rund 59.350 US-Dollar, nach einem Minus von etwa 24 % im November. Krypto ist volatil, und dies ist keine Finanzberatung.
+
+## Worauf jetzt zu achten ist
+
+- Fachliche Prüfungen von Anthropics Papieren und mögliche verbesserte Versionen des Angriffs.
+- Ob das NIST die Standardisierung von Post-Quanten-Verfahren auf Basis anderer Mathematik beschleunigt, wie die CIRG fordert.
+- Fortschritte bei Bitcoins Post-Quanten-Vorschlägen, die hashbasierte Signaturen bevorzugen.
+
+!soft: Neu bei der Selbstverwahrung? Lies [was eine Krypto-Wallet ist: verwahrt oder selbst verwahrt](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

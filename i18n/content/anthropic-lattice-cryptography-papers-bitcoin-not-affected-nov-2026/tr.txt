@@ -1,0 +1,61 @@
+title: Anthropic'in yapay zekâyla bulduğu kuantum sonrası şifreleme saldırısı gerçek, ancak uzmanlara göre bitcoin etkilenmiyor
+page_title: Anthropic'in kafes kriptografisi makaleleri: bitcoin için ne anlama geliyor
+description: Anthropic 30 Kasım'da kafes tabanlı kuantum sonrası şifrelemeye yönelik teorik bir kuantum saldırısını anlatan makaleler yayımladı. Kriptograflar maliyetini "astronomik" olarak nitelendiriyor ve bitcoin imzalarının farklı bir matematiğe dayandığını, etkilenmediğini söylüyor.
+og_description: Anthropic 30 Kasım'da kafes kriptografisi üzerine teorik makaleler yayımladı. Önde gelen kriptograflardan oluşan bir grup saldırının pratik olmaktan çok uzak olduğunu söylüyor; bitcoin geliştiricileri de saldırının ECDSA ve Schnorr imzalarını etkilemediğini belirtiyor.
+label: Güvenlik
+summary: Yapay zekânın şifrelemeyi kırdığına dair iki haftalık söylentilerin ardından Anthropic bulgularını pazartesi günü yayımladı. Bulgular, yeni kuantum sonrası standartların arkasındaki matematik olan kafes kriptografisine yönelik teorik bir kuantum saldırısını anlatıyor. Önde gelen kriptograflar saldırının pratik olmaktan çok uzak olduğunu, bitcoin geliştiricileri ise bitcoini koruyan imzalara dokunmadığını söylüyor.
+===
+
+Yapay zekânın şifrelemeyi kırdığına dair iki haftalık internet söylentilerinin ardından yapay zekâ şirketi Anthropic, bulgularını 30 Kasım pazartesi günü yayımladı. Makaleler, yeni "kuantum sonrası" güvenlik standartlarının dayandığı bir matematik problemleri ailesi olan <strong>kafes tabanlı kriptografiye</strong> yönelik teorik bir saldırıyı anlatıyor. Bugün bitcoini koruyan kriptografiyi kırmıyorlar.
+
+[WIRED](L2)'ın aktardığına göre Anthropic X'teki paylaşımında "Sonuçların bugünün güvenlik sistemleri için pratik, gerçek dünyada bir sonucu yok" diye yazdı. Şirket, çalışmanın modellerini değerlendirme ve kriptografik güvenliği saldırıya karşı daha dayanıklı hâle getirme çabasının parçası olduğunu söyledi.
+
+!takeaways
+- Anthropic'in makaleleri, NIST'in ML-KEM ve ML-DSA standartlarında kullanılan bazı yapılandırılmış kafes problemlerine saldıran bir kuantum algoritmasını anlatıyor.
+- Önde gelen kriptograflardan oluşan bağımsız bir grup, saldırının maliyetinin "astronomik" olduğunu, pratik olan her şeyin çok ötesinde kaldığını söylüyor ve kuantum sonrası kriptografiye geçişin sürmesini öneriyor.
+- Bitcoin işlemleri kafeslerle değil, eliptik eğriler üzerindeki ECDSA ve Schnorr imzalarıyla imzalıyor; madencilikte SHA-256 kullanıyor.
+- Bitcoin geliştiricileri sonucun bitcoin üzerinde "sıfır etkisi" olduğunu söylüyor; bitcoinin önde gelen kuantum sonrası fikirleri bunun yerine hash tabanlı imzaları kullanıyor.
+
+!figure:fact
+
+## Anthropic ne buldu
+
+Çalışma, gelecekteki kuantum bilgisayarlara karşı bile güvenli kalması amaçlanan kafes kriptografisini hedefliyor. Pazar günü [kurulan](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026) tanınmış kriptograflardan oluşan Cryptography Incident Review Group'un (CIRG) [ilk değerlendirmesine](L1) göre Anthropic sonuçları 16 Kasım'da önce birkaç uzmanla paylaştı.
+
+Ana sonuç, Ring-LWE ve Module-LWE problemlerinin bazı sürümlerine teoride uzmanların mümkün sandığından çok daha hızlı saldıran bir kuantum algoritması. Bu problemler, hükümetlerin ve teknoloji şirketlerinin benimsemeye başladığı ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün (NIST) iki standardı ML-KEM ve ML-DSA'nın temelinde yer alıyor.
+
+Ancak saldırı yalnızca büyük bir kuantum bilgisayarda işe yarıyor ve maliyeti devasa. CIRG'ye göre NIST standartlarının en küçük ayarlarına karşı, zaten ulaşılamaz olan eski saldırılardan "çok daha fazla hesaplama" gerektiriyor. Grup, 2 üzeri 1.000 kuantum işleminin bile "maliyetinin çok altında" kalacağını söyledi. Anthropic, sıradan bilgisayarlarla yapılan saldırılarda bir iyileşme bulmadığını belirtti.
+
+## Bitcoin neden etkilenmiyor
+
+Bitcoin kafes kriptografisini hiç kullanmıyor. [Bitcoin Magazine](L4)'in açıkladığına göre işlemler ECDSA ile ve 2021'deki Taproot güncellemesinden bu yana secp256k1 adlı eliptik eğri üzerindeki Schnorr imzalarıyla imzalanıyor, madencilik ise SHA-256 hash fonksiyonunu kullanıyor.
+
+Bitcoin Core katkıcısı ve saklama şirketi AnchorWatch'ın CEO'su Rob Hamilton, [CoinDesk](L3)'e "Bu makalenin Bitcoin üzerinde sıfır etkisi var" dedi. Kuantum savunmaları üzerinde çalışan bitcoin geliştiricilerinin, bitcoinin zaten madencilikte kullandığı türden matematiğe dayanan hash tabanlı imzalara odaklandığını belirtti.
+
+!mid_cta
+
+!figure:compare
+
+Bitcoin için uzun vadeli kuantum sorusu değişmedi. Zcash kriptografı Dev Ojha CoinDesk'e, yeterince güçlü bir kuantum bilgisayarın teoride eliptik eğri imzalarını kırabileceğini ve bunun kafes sistemleri düşmeden önce olacağını söyledi. "Önce eliptik eğriler kırılır" dedi. "Bu sadece 128 bitlik kafes şifrelemenin uzun vadede yeterince güvenli olmadığı anlamına geliyor." Bugün böyle bir kuantum bilgisayarın var olduğu bilinmiyor.
+
+## Bazı planlara darbe, cüzdanınıza değil
+
+Sonuç en çok kuantum sonrası geçiş için önemli. CIRG, saldırının gelişmesini beklemenin makul olduğunu söyledi ve NIST standartlarını kullananları mümkün olan en yüksek güvenlik seviyesini seçmeye, farklı matematiğe dayanan şemaları birleştirmeye ("hibritler") ve bir şemayı hızla değiştirebilen sistemler kurmaya çağırdı. Yine de geçişin sürmesini önerdi, çünkü bugünkü sistemler bu yeni saldırının gerektirdiğinden çok daha az kuantum kaynağıyla kırılabiliyor.
+
+King's College London'da kriptografi profesörü Martin Albrecht WIRED'a "Sıradan bir insanın hemen endişelenmesi gereken bir şey yok" dedi.
+
+## Sizin için ne anlama geliyor
+
+Yayımlanan bulgularda bitcoin sahiplerinin coinlerini taşımasını gerektiren hiçbir şey yok; ister [Coinbase](REF) gibi bir borsada ister kendi cüzdanınızda tutun. Bu tür başlıkları kullanarak sizi kriptonuzu yeni ve "güvenli" bir adrese göndermeye zorlayanlara karşı dikkatli olun: bu yaygın bir dolandırıcılık kalıbıdır. Söylentiler yine de gergin havaya katkıda bulundu: bitcoin, kasımda yaklaşık %24'lük düşüşün ardından pazartesi akşamı Kraken'de 59.350 dolar civarında işlem görüyordu. Kripto oynaktır ve bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- Anthropic'in makalelerine yönelik uzman incelemeleri ve saldırının olası geliştirilmiş sürümleri.
+- NIST'in, CIRG'nin çağrısı doğrultusunda farklı matematiğe dayanan kuantum sonrası şemaların standartlaştırılmasını hızlandırıp hızlandırmayacağı.
+- Hash tabanlı imzaları tercih eden bitcoin kuantum sonrası önerilerindeki ilerleme.
+
+!soft: Kendi kendine saklamada yeni misiniz? [Kripto cüzdan nedir: emanetçi ve kendi kendine saklama](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) yazımızı okuyun.
+
+!end_cta
+
+!disclosure
