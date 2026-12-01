@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain (logo)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "CIRG statement, Nov. 30, 2026",
+      "license": "Facts cited",
+      "url": "https://cirg.org/statements/1/",
+      "credit": "Cryptography Incident Review Group"
+    },
+    {
+      "file": "Bitcoin Magazine, Nov. 30, 2026",
+      "license": "Facts cited",
+      "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+      "credit": "Bitcoin Magazine"
+    },
+    {
+      "file": "CoinDesk, Nov. 30, 2026",
+      "license": "Facts cited",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "credit": "CoinDesk"
+    }
+  ],
+  "note": "Editorial diagram; lattice drawing is illustrative; no organization logo.",
+  "slug": "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026",
+  "generated": "2026-12-01T00:09Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

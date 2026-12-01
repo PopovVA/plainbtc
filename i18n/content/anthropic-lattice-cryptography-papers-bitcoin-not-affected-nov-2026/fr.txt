@@ -1,0 +1,61 @@
+title: L'attaque d'Anthropic contre le chiffrement post-quantique, trouvée grâce à l'IA, est réelle, mais selon les experts le bitcoin n'est pas concerné
+page_title: Les travaux d'Anthropic sur les réseaux euclidiens : ce que cela change pour le bitcoin
+description: Anthropic a publié le 30 novembre des articles décrivant une attaque quantique théorique contre le chiffrement post-quantique à base de réseaux euclidiens. Les cryptographes jugent son coût « astronomique » et estiment que les signatures du bitcoin reposent sur d'autres mathématiques et ne sont pas touchées.
+og_description: Anthropic a publié le 30 novembre des articles théoriques sur la cryptographie à base de réseaux. Un groupe de cryptographes de premier plan juge l'attaque loin d'être pratique, et des développeurs bitcoin affirment qu'elle n'affecte pas ses signatures ECDSA et Schnorr.
+label: Sécurité
+summary: Après deux semaines de rumeurs selon lesquelles l'IA aurait cassé le chiffrement, Anthropic a publié ses résultats lundi. Ils décrivent une attaque quantique théorique contre la cryptographie à base de réseaux, les mathématiques des nouvelles normes post-quantiques. Des cryptographes de renom jugent l'attaque très loin d'être pratique, et des développeurs bitcoin affirment qu'elle ne touche pas les signatures qui protègent le bitcoin.
+===
+
+Après deux semaines de rumeurs en ligne affirmant que l'intelligence artificielle (IA) avait cassé le chiffrement, l'entreprise d'IA Anthropic a publié ses résultats le lundi 30 novembre. Ses articles décrivent une attaque théorique contre la <strong>cryptographie à base de réseaux euclidiens</strong>, une famille de problèmes mathématiques sur laquelle reposent de nouvelles normes de sécurité « post-quantiques ». Ils ne cassent pas la cryptographie qui protège aujourd'hui le bitcoin.
+
+« Les résultats n'ont pas de conséquences pratiques et concrètes pour les systèmes de sécurité actuels », a écrit Anthropic dans une publication sur X, rapportée par [WIRED](L2). L'entreprise a indiqué que ces travaux s'inscrivent dans son effort pour évaluer ses modèles et rendre la sécurité cryptographique plus difficile à attaquer.
+
+!takeaways
+- Les articles d'Anthropic décrivent un algorithme quantique qui attaque certains problèmes de réseaux structurés utilisés dans les normes ML-KEM et ML-DSA du NIST.
+- Un groupe indépendant de cryptographes de premier plan juge le coût de l'attaque « astronomique », bien au-delà de tout usage pratique, et recommande de poursuivre la transition vers la cryptographie post-quantique.
+- Le bitcoin signe ses transactions avec des signatures ECDSA et Schnorr sur courbes elliptiques, pas avec des réseaux, et son minage utilise SHA-256.
+- Des développeurs bitcoin parlent d'un impact « nul » sur le bitcoin ; ses principales pistes post-quantiques reposent sur des signatures à base de hachage.
+
+!figure:fact
+
+## Ce qu'Anthropic a trouvé
+
+Les travaux visent la cryptographie à base de réseaux, conçue pour rester sûre même face à de futurs ordinateurs quantiques. Anthropic a d'abord partagé ses résultats avec plusieurs experts le 16 novembre, selon une [évaluation initiale](L1) du Cryptography Incident Review Group (CIRG), un groupe de cryptographes reconnus [créé dimanche](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026).
+
+Le résultat phare est un algorithme quantique qui attaque certaines versions des problèmes Ring-LWE et Module-LWE beaucoup plus vite, en théorie, que ce que les experts jugeaient possible. Ces problèmes sous-tendent ML-KEM et ML-DSA, deux normes de l'Institut national des normes et de la technologie américain (NIST) que des gouvernements et des entreprises technologiques ont commencé à adopter.
+
+Mais l'attaque ne fonctionne que sur un grand ordinateur quantique, et son coût est énorme. Contre les plus petits paramètres des normes du NIST, elle exige « énormément plus de calcul » que des attaques antérieures déjà hors de portée, a écrit le CIRG. Même 2 puissance 1 000 opérations quantiques resteraient « très en dessous de son coût », selon le groupe. Anthropic a indiqué n'avoir trouvé aucune amélioration des attaques menées avec des ordinateurs classiques.
+
+## Pourquoi le bitcoin n'est pas concerné
+
+Le bitcoin n'utilise pas du tout la cryptographie à base de réseaux. Les transactions sont signées avec ECDSA et, depuis la mise à jour Taproot de 2021, avec des signatures Schnorr sur une courbe elliptique appelée secp256k1, tandis que le minage utilise la fonction de hachage SHA-256, a expliqué [Bitcoin Magazine](L4).
+
+« Cet article n'a aucun impact sur Bitcoin », a déclaré à [CoinDesk](L3) Rob Hamilton, contributeur de Bitcoin Core et directeur général de la société de conservation AnchorWatch. Il a rappelé que les développeurs bitcoin qui étudient des défenses quantiques se concentrent sur des signatures à base de hachage, qui reposent sur le même type de mathématiques que celles déjà utilisées par le bitcoin pour le minage.
+
+!mid_cta
+
+!figure:compare
+
+La question quantique à long terme pour le bitcoin n'a pas changé. Un ordinateur quantique assez puissant pourrait en théorie casser les signatures sur courbes elliptiques, et cela arriverait avant que les systèmes à base de réseaux ne tombent, a expliqué à CoinDesk Dev Ojha, cryptographe de Zcash. « Les courbes elliptiques tomberont en premier », a-t-il dit. « Cela signifie seulement que le chiffrement à base de réseaux de 128 bits n'est pas assez sûr à long terme. » Aucun ordinateur quantique de ce type n'est connu aujourd'hui.
+
+## Un coup pour certains projets, pas pour votre portefeuille
+
+Le résultat compte surtout pour la transition post-quantique. Le CIRG estime raisonnable de s'attendre à ce que l'attaque s'améliore et invite les utilisateurs des normes du NIST à choisir le niveau de sécurité le plus élevé possible, à combiner des schémas fondés sur des mathématiques différentes (« hybrides ») et à concevoir des systèmes capables de remplacer rapidement un schéma. Il recommande néanmoins de poursuivre la transition, car les systèmes actuels peuvent être cassés avec bien moins de ressources quantiques que cette nouvelle attaque.
+
+« Pour le grand public, il n'y a rien dont il faille s'inquiéter dans l'immédiat », a déclaré à WIRED Martin Albrecht, professeur de cryptographie au King's College de Londres.
+
+## Ce que cela signifie pour vous
+
+Rien dans les résultats publiés n'impose aux détenteurs de bitcoin de déplacer leurs fonds, que vous les gardiez sur une plateforme comme [Coinbase](REF) ou dans votre propre portefeuille. Méfiez-vous de quiconque utilise ce genre de titres pour vous pousser à envoyer vos cryptos vers une nouvelle adresse « sûre » : c'est un schéma d'arnaque courant. Les rumeurs ont toutefois alimenté la nervosité : le bitcoin s'échangeait autour de 59 350 dollars sur Kraken lundi soir, après une baisse d'environ 24 % en novembre. Les cryptos sont volatiles, et ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Les analyses d'experts sur les articles d'Anthropic et d'éventuelles versions améliorées de l'attaque.
+- Si le NIST accélère la normalisation de schémas post-quantiques fondés sur d'autres mathématiques, comme le demande le CIRG.
+- Les avancées des propositions post-quantiques pour le bitcoin, qui privilégient les signatures à base de hachage.
+
+!soft: Débutant en auto-conservation ? Lisez [ce qu'est un portefeuille crypto : conservé ou en auto-conservation](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

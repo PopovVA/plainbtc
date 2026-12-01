@@ -1,0 +1,61 @@
+title: O ataque da Anthropic à criptografia pós-quântica encontrado com IA é real, mas especialistas dizem que o bitcoin não é afetado
+page_title: Os artigos da Anthropic sobre reticulados: o que significam para o bitcoin
+description: A Anthropic publicou em 30 de novembro artigos que descrevem um ataque quântico teórico contra a criptografia pós-quântica baseada em reticulados. Criptógrafos chamam o custo de "galáctico" e dizem que as assinaturas do bitcoin usam outra matemática e não são afetadas.
+og_description: A Anthropic publicou em 30 de novembro artigos teóricos sobre criptografia de reticulados. Um grupo de criptógrafos de ponta diz que o ataque está longe de ser prático, e desenvolvedores do bitcoin afirmam que ele não afeta as assinaturas ECDSA e Schnorr da rede.
+label: Segurança
+summary: Depois de duas semanas de rumores de que a IA tinha quebrado a criptografia, a Anthropic divulgou suas descobertas na segunda-feira. Elas descrevem um ataque quântico teórico à criptografia de reticulados, a matemática por trás dos novos padrões pós-quânticos. Criptógrafos renomados dizem que o ataque está muito longe de ser prático, e desenvolvedores do bitcoin afirmam que ele não atinge as assinaturas que protegem o bitcoin.
+===
+
+Depois de duas semanas de rumores na internet de que a inteligência artificial (IA) tinha quebrado a criptografia, a empresa de IA Anthropic divulgou suas descobertas na segunda-feira, 30 de novembro. Os artigos descrevem um ataque teórico à <strong>criptografia baseada em reticulados</strong>, uma família de problemas matemáticos por trás dos novos padrões de segurança "pós-quânticos". Eles não quebram a criptografia que protege o bitcoin hoje.
+
+"Os resultados não têm consequências práticas no mundo real para os sistemas de segurança atuais", escreveu a Anthropic em uma publicação no X, segundo a [WIRED](L2). A empresa disse que o trabalho faz parte do esforço para avaliar seus modelos e tornar a segurança criptográfica mais difícil de atacar.
+
+!takeaways
+- Os artigos da Anthropic descrevem um algoritmo quântico que ataca certos problemas de reticulados estruturados usados nos padrões ML-KEM e ML-DSA do NIST.
+- Um grupo independente de criptógrafos de ponta diz que o custo do ataque é "galáctico", muito além de qualquer coisa prática, e recomenda continuar a migração para a criptografia pós-quântica.
+- O bitcoin assina transações com assinaturas ECDSA e Schnorr em curvas elípticas, não com reticulados, e minera com SHA-256.
+- Desenvolvedores do bitcoin dizem que o resultado tem "impacto zero" no bitcoin; suas principais ideias pós-quânticas usam assinaturas baseadas em hash.
+
+!figure:fact
+
+## O que a Anthropic encontrou
+
+O trabalho mira a criptografia de reticulados, criada para continuar segura mesmo contra futuros computadores quânticos. A Anthropic compartilhou os resultados primeiro com vários especialistas em 16 de novembro, segundo uma [avaliação inicial](L1) do Cryptography Incident Review Group (CIRG), um grupo de criptógrafos conhecidos que [foi criado no domingo](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026).
+
+O resultado principal é um algoritmo quântico que ataca algumas versões dos problemas Ring-LWE e Module-LWE muito mais rápido, em teoria, do que os especialistas achavam possível. Esses problemas sustentam o ML-KEM e o ML-DSA, dois padrões do Instituto Nacional de Padrões e Tecnologia dos EUA (NIST) que governos e empresas de tecnologia começaram a adotar.
+
+Mas o ataque só funciona em um grande computador quântico, e seu custo é enorme. Contra as configurações menores dos padrões do NIST, ele exige "muito mais computação" do que ataques anteriores que já estavam fora de alcance, escreveu o CIRG. Até 2 elevado a 1.000 operações quânticas ficariam "muito abaixo do seu custo", disse o grupo. A Anthropic afirmou não ter encontrado melhora nos ataques com computadores comuns.
+
+## Por que o bitcoin não é afetado
+
+O bitcoin não usa criptografia de reticulados. As transações são assinadas com ECDSA e, desde a atualização Taproot de 2021, com assinaturas Schnorr em uma curva elíptica chamada secp256k1, enquanto a mineração usa a função hash SHA-256, explicou a [Bitcoin Magazine](L4).
+
+"Este artigo tem impacto zero no Bitcoin", disse ao [CoinDesk](L3) Rob Hamilton, colaborador do Bitcoin Core e CEO da empresa de custódia AnchorWatch. Ele observou que os desenvolvedores do bitcoin que estudam defesas quânticas têm se concentrado em assinaturas baseadas em hash, que se apoiam no mesmo tipo de matemática que o bitcoin já usa na mineração.
+
+!mid_cta
+
+!figure:compare
+
+A questão quântica de longo prazo para o bitcoin não mudou. Um computador quântico poderoso o bastante poderia, em teoria, quebrar assinaturas de curva elíptica, e isso aconteceria antes de os sistemas de reticulados caírem, disse ao CoinDesk Dev Ojha, criptógrafo da Zcash. "As curvas elípticas vão cair primeiro", afirmou. "Só significa que a criptografia de reticulados de 128 bits não é segura o suficiente no longo prazo." Não se conhece hoje nenhum computador quântico assim.
+
+## Um golpe em alguns planos, não na sua carteira
+
+O resultado importa sobretudo para a transição pós-quântica. O CIRG disse ser razoável esperar que o ataque melhore e pediu a quem usa os padrões do NIST que escolha o nível de segurança mais alto possível, combine esquemas baseados em matemáticas diferentes ("híbridos") e construa sistemas capazes de trocar um esquema rapidamente. Ainda assim, recomendou continuar a migração, porque os sistemas atuais podem ser quebrados com muito menos recursos quânticos do que esse novo ataque exige.
+
+"Para um leigo, não há nada com que precise se preocupar de imediato", disse à WIRED Martin Albrecht, professor de criptografia do King's College de Londres.
+
+## O que isso significa para você
+
+Nada nas descobertas publicadas exige que quem tem bitcoin mova suas moedas, seja em uma corretora como a [Coinbase](REF) ou em sua própria carteira. Desconfie de quem usa manchetes assim para apressar você a enviar cripto para um novo endereço "seguro": é um padrão comum de golpe. Os rumores ajudaram a deixar o clima tenso: o bitcoin era negociado perto de US$ 59.350 na Kraken na noite de segunda-feira, após uma queda de cerca de 24% em novembro. Cripto é volátil, e isto não é recomendação financeira.
+
+## O que observar a seguir
+
+- Análises de especialistas sobre os artigos da Anthropic e eventuais versões aprimoradas do ataque.
+- Se o NIST vai acelerar a padronização de esquemas pós-quânticos baseados em outros tipos de matemática, como pediu o CIRG.
+- Avanços nas propostas pós-quânticas do bitcoin, que preferem assinaturas baseadas em hash.
+
+!soft: Novo na autocustódia? Leia [o que é uma carteira cripto: custodial ou autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fact",
+    "file": "fact-cirg-2-1000-quantum-operations.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: the Cryptography Incident Review Group says even 2 to the power of 1,000 quantum operations would be far below the cost of Anthropic's attack on the smallest NIST lattice settings, ML-KEM-512 and ML-DSA-44",
+      "es": "Tarjeta: el Cryptography Incident Review Group afirma que incluso 2 elevado a 1.000 operaciones cuánticas quedarían muy por debajo del coste del ataque de Anthropic contra los parámetros más pequeños de los estándares de retículos del NIST, ML-KEM-512 y ML-DSA-44",
+      "pt": "Cartão: o Cryptography Incident Review Group diz que até 2 elevado a 1.000 operações quânticas ficariam muito abaixo do custo do ataque da Anthropic contra os parâmetros menores dos padrões de reticulados do NIST, ML-KEM-512 e ML-DSA-44",
+      "fr": "Fiche : selon le Cryptography Incident Review Group, même 2 puissance 1 000 opérations quantiques resteraient très en dessous du coût de l'attaque d'Anthropic contre les plus petits paramètres des normes à réseaux euclidiens du NIST, ML-KEM-512 et ML-DSA-44",
+      "de": "Faktenkarte: Laut der Cryptography Incident Review Group lägen selbst 2 hoch 1.000 Quantenoperationen weit unter den Kosten des Anthropic-Angriffs auf die kleinsten Parameter der NIST-Gitterstandards, ML-KEM-512 und ML-DSA-44",
+      "ru": "Карточка: по оценке Cryptography Incident Review Group, даже 2 в степени 1000 квантовых операций было бы намного меньше стоимости атаки Anthropic на минимальные параметры решеточных стандартов NIST, ML-KEM-512 и ML-DSA-44",
+      "tr": "Bilgi kartı: Cryptography Incident Review Group'a göre 2 üzeri 1.000 kuantum işlemi bile Anthropic'in saldırısının NIST kafes standartlarının en küçük ayarlarındaki (ML-KEM-512 ve ML-DSA-44) maliyetinin çok altında kalır",
+      "id": "Kartu fakta: menurut Cryptography Incident Review Group, bahkan 2 pangkat 1.000 operasi kuantum masih jauh di bawah biaya serangan Anthropic terhadap pengaturan terkecil standar lattice NIST, ML-KEM-512 dan ML-DSA-44",
+      "ja": "ファクトカード：Cryptography Incident Review Groupによると、2の1000乗回の量子演算でさえ、NISTの格子暗号規格の最小パラメータ（ML-KEM-512、ML-DSA-44）に対するAnthropicの攻撃コストを大きく下回る",
+      "ko": "팩트 카드: 암호 사고 검토 그룹(CIRG)에 따르면 2의 1,000제곱 번의 양자 연산조차 NIST 격자 표준의 가장 작은 설정(ML-KEM-512, ML-DSA-44)에 대한 앤트로픽 공격 비용에 한참 못 미친다"
+    },
+    "caption": {
+      "en": "Source: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "es": "Fuente: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "pt": "Fonte: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "fr": "Source : Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "de": "Quelle: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "ru": "Источник: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "tr": "Kaynak: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "id": "Sumber: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "ja": "出典: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026",
+      "ko": "출처: Cryptography Incident Review Group (cirg.org), Nov. 30, 2026"
+    }
+  },
+  {
+    "id": "compare",
+    "file": "compare-lattice-pqc-vs-bitcoin-cryptography.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Comparison card: Anthropic's result concerns structured lattice problems (Ring-LWE, Module-LWE) behind the NIST post-quantum standards ML-KEM and ML-DSA, with a theoretical quantum attack of galactic cost; bitcoin today uses ECDSA and Schnorr signatures on the secp256k1 elliptic curve and SHA-256 for mining, is not affected, and its post-quantum ideas favor hash-based signatures",
+      "es": "Tarjeta comparativa: el resultado de Anthropic afecta a problemas de retículos estructurados (Ring-LWE, Module-LWE) en los que se basan los estándares poscuánticos ML-KEM y ML-DSA del NIST, con un ataque cuántico teórico de coste astronómico; bitcoin usa hoy firmas ECDSA y Schnorr sobre la curva elíptica secp256k1 y SHA-256 para la minería, no se ve afectado y sus propuestas poscuánticas prefieren firmas basadas en hash",
+      "pt": "Cartão comparativo: o resultado da Anthropic diz respeito a problemas de reticulados estruturados (Ring-LWE, Module-LWE) que sustentam os padrões pós-quânticos ML-KEM e ML-DSA do NIST, com um ataque quântico teórico de custo astronômico; o bitcoin usa hoje assinaturas ECDSA e Schnorr na curva elíptica secp256k1 e SHA-256 na mineração, não é afetado e suas propostas pós-quânticas preferem assinaturas baseadas em hash",
+      "fr": "Fiche comparative : le résultat d'Anthropic porte sur des problèmes de réseaux structurés (Ring-LWE, Module-LWE) à la base des normes post-quantiques ML-KEM et ML-DSA du NIST, avec une attaque quantique théorique au coût astronomique ; le bitcoin utilise aujourd'hui des signatures ECDSA et Schnorr sur la courbe elliptique secp256k1 et SHA-256 pour le minage, n'est pas concerné, et ses pistes post-quantiques privilégient les signatures à base de hachage",
+      "de": "Vergleichskarte: Das Anthropic-Ergebnis betrifft strukturierte Gitterprobleme (Ring-LWE, Module-LWE) hinter den NIST-Post-Quanten-Standards ML-KEM und ML-DSA, mit einem theoretischen Quantenangriff zu astronomischen Kosten; Bitcoin nutzt heute ECDSA- und Schnorr-Signaturen auf der elliptischen Kurve secp256k1 und SHA-256 beim Mining, ist nicht betroffen, und seine Post-Quanten-Ideen setzen auf hashbasierte Signaturen",
+      "ru": "Сравнительная карточка: результат Anthropic касается структурированных решеточных задач (Ring-LWE, Module-LWE), на которых построены постквантовые стандарты NIST ML-KEM и ML-DSA, и описывает теоретическую квантовую атаку астрономической стоимости; биткоин сегодня использует подписи ECDSA и Schnorr на эллиптической кривой secp256k1 и SHA-256 для майнинга, не затронут, а его постквантовые идеи опираются на подписи на основе хеш-функций",
+      "tr": "Karşılaştırma kartı: Anthropic'in sonucu, NIST'in kuantum sonrası standartları ML-KEM ve ML-DSA'nın dayandığı yapılandırılmış kafes problemlerini (Ring-LWE, Module-LWE) ilgilendiriyor ve astronomik maliyetli teorik bir kuantum saldırısı tarif ediyor; bitcoin bugün secp256k1 eliptik eğrisi üzerinde ECDSA ve Schnorr imzaları ile madencilikte SHA-256 kullanıyor, etkilenmiyor ve kuantum sonrası fikirleri hash tabanlı imzaları tercih ediyor",
+      "id": "Kartu perbandingan: hasil Anthropic menyangkut masalah lattice terstruktur (Ring-LWE, Module-LWE) yang mendasari standar pascakuantum NIST ML-KEM dan ML-DSA, dengan serangan kuantum teoretis berbiaya sangat besar; bitcoin saat ini memakai tanda tangan ECDSA dan Schnorr pada kurva eliptik secp256k1 serta SHA-256 untuk penambangan, tidak terdampak, dan gagasan pascakuantumnya lebih memilih tanda tangan berbasis hash",
+      "ja": "比較カード：Anthropicの成果は、NISTの耐量子規格ML-KEMとML-DSAの土台である構造化格子問題（Ring-LWE、Module-LWE）に関するもので、天文学的なコストがかかる理論上の量子攻撃。ビットコインは現在、楕円曲線secp256k1上のECDSAとSchnorr署名、マイニングにSHA-256を使っており影響はなく、耐量子化の案ではハッシュベース署名が有力",
+      "ko": "비교 카드: 앤트로픽의 결과는 NIST 양자내성 표준 ML-KEM과 ML-DSA의 기반인 구조화 격자 문제(Ring-LWE, Module-LWE)에 관한 것으로, 천문학적 비용이 드는 이론적 양자 공격이다. 비트코인은 현재 secp256k1 타원곡선 기반 ECDSA와 슈노르 서명, 채굴에는 SHA-256을 쓰며 영향을 받지 않고, 양자내성 방안으로는 해시 기반 서명이 유력하다"
+    },
+    "caption": {
+      "en": "Source: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "es": "Fuente: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "pt": "Fonte: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "fr": "Source : CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "de": "Quelle: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "ru": "Источник: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "tr": "Kaynak: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "id": "Sumber: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "ja": "出典: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026",
+      "ko": "출처: CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026"
+    }
+  }
+]

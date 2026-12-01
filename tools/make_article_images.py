@@ -7519,7 +7519,420 @@ def build_sky_galaxy_deal():
     ]
 
 
+TMTGPAID_SLUG = "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026"
+ANTHLAT_SLUG = "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026"
+
+
+def build_tmtg_paid_off():
+    """Fact card ($883.5M repaid, ~$450M bitcoin-secured loan) + timeline of the notes (Trump Media releases, The Block)."""
+    d = OUT / TMTGPAID_SLUG
+    fact = make_fact_card(
+        d / "fact-883-5-million-notes-repaid-450-million-bitcoin-loan",
+        "Trump Media · Nov. 30, 2026",
+        "$883.5 million",
+        "Convertible notes repaid in full. About $450 million came from new bitcoin-secured financing, the rest from cash. No notes remain",
+        footer="Source: Trump Media press release (GlobeNewswire) and Form 8-K, Nov. 30, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-trump-media-convertible-notes",
+        "Trump Media's $1 billion of notes",
+        [
+            ("May 2025", "Sells $1 billion of 0% convertible notes to fund bitcoin buys", (96, 165, 250)),
+            ("Nov. 16, 2026", "Buys back $100 million; $883.5 million left", (251, 191, 36)),
+            ("Nov. 30, 2026", "Repays all $883.5 million: ~$450M bitcoin-backed loan + cash", (52, 211, 153)),
+            ("Next month", "Merger with TAE Technologies expected to close", (167, 139, 250)),
+        ],
+        footer="Sources: Trump Media releases (Nov. 17 and Nov. 30, 2026); The Block",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Trump Media repaid all $883.5 million of its convertible notes on Nov. 30, 2026; about $450 million came from new bitcoin-secured financing and the rest from cash, and no notes remain outstanding", {
+            "es": "Tarjeta: Trump Media pagó el 30 de noviembre de 2026 la totalidad de sus 883,5 millones de dólares en bonos convertibles; unos 450 millones procedieron de una nueva financiación garantizada con bitcoin y el resto de efectivo, y ya no quedan bonos pendientes",
+            "pt": "Cartão: a Trump Media quitou em 30 de novembro de 2026 todos os US$ 883,5 milhões de suas notas conversíveis; cerca de US$ 450 milhões vieram de um novo financiamento garantido por bitcoin e o restante de caixa, e não resta nenhuma nota em aberto",
+            "fr": "Fiche : Trump Media a remboursé le 30 novembre 2026 la totalité de ses 883,5 millions de dollars d'obligations convertibles ; environ 450 millions provenaient d'un nouveau financement garanti par du bitcoin et le reste de sa trésorerie, et plus aucune obligation n'est en circulation",
+            "de": "Faktenkarte: Trump Media hat am 30. November 2026 alle 883,5 Millionen US-Dollar seiner Wandelanleihen zurückgezahlt; rund 450 Millionen stammten aus einer neuen bitcoinbesicherten Finanzierung, der Rest aus Barmitteln, und es stehen keine Anleihen mehr aus",
+            "ru": "Карточка: 30 ноября 2026 года Trump Media полностью погасила конвертируемые облигации на 883,5 млн долларов; около 450 млн пришлись на новое финансирование под залог биткоина, остальное на собственные денежные средства, непогашенных облигаций не осталось",
+            "tr": "Bilgi kartı: Trump Media, 30 Kasım 2026'da 883,5 milyon dolarlık dönüştürülebilir tahvillerinin tamamını geri ödedi; yaklaşık 450 milyon dolar bitcoin teminatlı yeni finansmandan, kalanı nakitten geldi ve geriye hiç tahvil kalmadı",
+            "id": "Kartu fakta: Trump Media melunasi seluruh surat utang konversi senilai 883,5 juta dolar AS pada 30 November 2026; sekitar 450 juta dolar AS berasal dari pembiayaan baru berjaminan bitcoin dan sisanya dari kas, dan tidak ada surat utang yang tersisa",
+            "ja": "ファクトカード：Trump Mediaは2026年11月30日、転換社債8億8350万ドルを全額返済。約4億5000万ドルはビットコインを担保にした新たな借り入れ、残りは手元資金で、未償還の社債は残っていない",
+            "ko": "팩트 카드: 트럼프 미디어는 2026년 11월 30일 전환사채 8억 8,350만 달러를 전액 상환했다. 약 4억 5,000만 달러는 비트코인을 담보로 한 신규 차입, 나머지는 보유 현금이며, 남은 사채는 없다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Trump Media (GlobeNewswire, Form 8-K), Nov. 30, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: in May 2025 Trump Media sold $1 billion of 0% convertible notes to fund bitcoin purchases; on Nov. 16, 2026 it bought back $100 million, leaving $883.5 million; on Nov. 30, 2026 it repaid all $883.5 million with about $450 million of bitcoin-backed financing plus cash; its merger with TAE Technologies is expected to close next month", {
+            "es": "Cronología: en mayo de 2025 Trump Media vendió 1.000 millones de dólares en bonos convertibles al 0% para comprar bitcoin; el 16 de noviembre de 2026 recompró 100 millones y quedaron 883,5 millones; el 30 de noviembre de 2026 pagó los 883,5 millones con unos 450 millones de financiación respaldada por bitcoin más efectivo; su fusión con TAE Technologies debería cerrarse el próximo mes",
+            "pt": "Linha do tempo: em maio de 2025 a Trump Media vendeu US$ 1 bilhão em notas conversíveis a 0% para comprar bitcoin; em 16 de novembro de 2026 recomprou US$ 100 milhões, restando US$ 883,5 milhões; em 30 de novembro de 2026 quitou os US$ 883,5 milhões com cerca de US$ 450 milhões de financiamento lastreado em bitcoin mais caixa; a fusão com a TAE Technologies deve ser concluída no próximo mês",
+            "fr": "Chronologie : en mai 2025, Trump Media a émis 1 milliard de dollars d'obligations convertibles à 0 % pour acheter du bitcoin ; le 16 novembre 2026, elle en a racheté 100 millions, laissant 883,5 millions ; le 30 novembre 2026, elle a remboursé ces 883,5 millions avec environ 450 millions de financement adossé au bitcoin et de la trésorerie ; sa fusion avec TAE Technologies doit être finalisée le mois prochain",
+            "de": "Zeitleiste: Im Mai 2025 verkaufte Trump Media Wandelanleihen mit 0 % Zins über 1 Milliarde US-Dollar, um Bitcoin zu kaufen; am 16. November 2026 kaufte es 100 Millionen zurück, 883,5 Millionen blieben; am 30. November 2026 zahlte es alle 883,5 Millionen mit rund 450 Millionen bitcoinbesicherter Finanzierung plus Barmitteln zurück; die Fusion mit TAE Technologies soll im nächsten Monat abgeschlossen werden",
+            "ru": "Хронология: в мае 2025 года Trump Media выпустила конвертируемые облигации с нулевым купоном на 1 млрд долларов для покупки биткоина; 16 ноября 2026 года выкупила 100 млн, осталось 883,5 млн; 30 ноября 2026 года погасила все 883,5 млн за счет примерно 450 млн финансирования под залог биткоина и собственных средств; слияние с TAE Technologies ожидается в следующем месяце",
+            "tr": "Zaman çizelgesi: Mayıs 2025'te Trump Media bitcoin almak için %0 faizli 1 milyar dolarlık dönüştürülebilir tahvil sattı; 16 Kasım 2026'da 100 milyon dolarını geri aldı ve 883,5 milyon dolar kaldı; 30 Kasım 2026'da 883,5 milyon doların tamamını yaklaşık 450 milyon dolarlık bitcoin teminatlı finansman ve nakitle ödedi; TAE Technologies ile birleşmenin gelecek ay tamamlanması bekleniyor",
+            "id": "Linimasa: pada Mei 2025 Trump Media menjual surat utang konversi berbunga 0% senilai 1 miliar dolar AS untuk membeli bitcoin; pada 16 November 2026 membeli kembali 100 juta dolar AS sehingga tersisa 883,5 juta dolar AS; pada 30 November 2026 melunasi seluruh 883,5 juta dolar AS dengan sekitar 450 juta dolar AS pembiayaan berjaminan bitcoin ditambah kas; merger dengan TAE Technologies diperkirakan rampung bulan depan",
+            "ja": "年表：2025年5月、Trump Mediaはビットコイン購入資金として利率0%の転換社債10億ドルを発行。2026年11月16日に1億ドルを買い戻し、残りは8億8350万ドルに。2026年11月30日、ビットコイン担保の借り入れ約4億5000万ドルと手元資金で8億8350万ドルを全額返済。TAE Technologiesとの合併は来月完了の見込み",
+            "ko": "타임라인: 2025년 5월 트럼프 미디어는 비트코인 매입 자금으로 0% 전환사채 10억 달러를 발행했다. 2026년 11월 16일 1억 달러를 되사 8억 8,350만 달러가 남았고, 2026년 11월 30일 비트코인 담보 차입 약 4억 5,000만 달러와 현금으로 8억 8,350만 달러를 모두 상환했다. TAE 테크놀로지스와의 합병은 다음 달 마무리될 예정이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Trump Media releases, Nov. 17 and Nov. 30, 2026; The Block, Nov. 30, 2026")},
+    ]
+
+
+def build_anthropic_lattice():
+    """Fact card (CIRG: even 2^1000 quantum operations far below the attack's cost) + comparison of lattice PQC vs. bitcoin's cryptography."""
+    d = OUT / ANTHLAT_SLUG
+    fact = make_fact_card(
+        d / "fact-cirg-2-1000-quantum-operations",
+        "Cryptography Incident Review Group · Nov. 30, 2026",
+        "2\u00b9\u2070\u2070\u2070 operations",
+        "Even that many quantum operations would be \"far below\" the cost of Anthropic's attack on the smallest NIST lattice settings (ML-KEM-512, ML-DSA-44)",
+        footer="Source: CIRG initial assessment of Anthropic's findings, Nov. 30, 2026",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-lattice-pqc-vs-bitcoin-cryptography",
+        "What the result touches vs. what bitcoin uses",
+        "Lattice standards",
+        "Bitcoin today",
+        [
+            ("Math", "Structured lattices (Ring-LWE, Module-LWE)", "Elliptic curve secp256k1; SHA-256 hashing"),
+            ("Examples", "ML-KEM, ML-DSA (NIST post-quantum)", "ECDSA and Schnorr signatures; mining"),
+            ("Anthropic result", "Theoretical quantum attack, \"galactic\" cost", "Not affected; post-quantum ideas favor hash-based signatures"),
+        ],
+        footer="Sources: CIRG; Bitcoin Magazine; CoinDesk (Nov. 30, 2026)",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Cryptography Incident Review Group says even 2 to the power of 1,000 quantum operations would be far below the cost of Anthropic's attack on the smallest NIST lattice settings, ML-KEM-512 and ML-DSA-44", {
+            "es": "Tarjeta: el Cryptography Incident Review Group afirma que incluso 2 elevado a 1.000 operaciones cuánticas quedarían muy por debajo del coste del ataque de Anthropic contra los parámetros más pequeños de los estándares de retículos del NIST, ML-KEM-512 y ML-DSA-44",
+            "pt": "Cartão: o Cryptography Incident Review Group diz que até 2 elevado a 1.000 operações quânticas ficariam muito abaixo do custo do ataque da Anthropic contra os parâmetros menores dos padrões de reticulados do NIST, ML-KEM-512 e ML-DSA-44",
+            "fr": "Fiche : selon le Cryptography Incident Review Group, même 2 puissance 1 000 opérations quantiques resteraient très en dessous du coût de l'attaque d'Anthropic contre les plus petits paramètres des normes à réseaux euclidiens du NIST, ML-KEM-512 et ML-DSA-44",
+            "de": "Faktenkarte: Laut der Cryptography Incident Review Group lägen selbst 2 hoch 1.000 Quantenoperationen weit unter den Kosten des Anthropic-Angriffs auf die kleinsten Parameter der NIST-Gitterstandards, ML-KEM-512 und ML-DSA-44",
+            "ru": "Карточка: по оценке Cryptography Incident Review Group, даже 2 в степени 1000 квантовых операций было бы намного меньше стоимости атаки Anthropic на минимальные параметры решеточных стандартов NIST, ML-KEM-512 и ML-DSA-44",
+            "tr": "Bilgi kartı: Cryptography Incident Review Group'a göre 2 üzeri 1.000 kuantum işlemi bile Anthropic'in saldırısının NIST kafes standartlarının en küçük ayarlarındaki (ML-KEM-512 ve ML-DSA-44) maliyetinin çok altında kalır",
+            "id": "Kartu fakta: menurut Cryptography Incident Review Group, bahkan 2 pangkat 1.000 operasi kuantum masih jauh di bawah biaya serangan Anthropic terhadap pengaturan terkecil standar lattice NIST, ML-KEM-512 dan ML-DSA-44",
+            "ja": "ファクトカード：Cryptography Incident Review Groupによると、2の1000乗回の量子演算でさえ、NISTの格子暗号規格の最小パラメータ（ML-KEM-512、ML-DSA-44）に対するAnthropicの攻撃コストを大きく下回る",
+            "ko": "팩트 카드: 암호 사고 검토 그룹(CIRG)에 따르면 2의 1,000제곱 번의 양자 연산조차 NIST 격자 표준의 가장 작은 설정(ML-KEM-512, ML-DSA-44)에 대한 앤트로픽 공격 비용에 한참 못 미친다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Cryptography Incident Review Group (cirg.org), Nov. 30, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: Anthropic's result concerns structured lattice problems (Ring-LWE, Module-LWE) behind the NIST post-quantum standards ML-KEM and ML-DSA, with a theoretical quantum attack of galactic cost; bitcoin today uses ECDSA and Schnorr signatures on the secp256k1 elliptic curve and SHA-256 for mining, is not affected, and its post-quantum ideas favor hash-based signatures", {
+            "es": "Tarjeta comparativa: el resultado de Anthropic afecta a problemas de retículos estructurados (Ring-LWE, Module-LWE) en los que se basan los estándares poscuánticos ML-KEM y ML-DSA del NIST, con un ataque cuántico teórico de coste astronómico; bitcoin usa hoy firmas ECDSA y Schnorr sobre la curva elíptica secp256k1 y SHA-256 para la minería, no se ve afectado y sus propuestas poscuánticas prefieren firmas basadas en hash",
+            "pt": "Cartão comparativo: o resultado da Anthropic diz respeito a problemas de reticulados estruturados (Ring-LWE, Module-LWE) que sustentam os padrões pós-quânticos ML-KEM e ML-DSA do NIST, com um ataque quântico teórico de custo astronômico; o bitcoin usa hoje assinaturas ECDSA e Schnorr na curva elíptica secp256k1 e SHA-256 na mineração, não é afetado e suas propostas pós-quânticas preferem assinaturas baseadas em hash",
+            "fr": "Fiche comparative : le résultat d'Anthropic porte sur des problèmes de réseaux structurés (Ring-LWE, Module-LWE) à la base des normes post-quantiques ML-KEM et ML-DSA du NIST, avec une attaque quantique théorique au coût astronomique ; le bitcoin utilise aujourd'hui des signatures ECDSA et Schnorr sur la courbe elliptique secp256k1 et SHA-256 pour le minage, n'est pas concerné, et ses pistes post-quantiques privilégient les signatures à base de hachage",
+            "de": "Vergleichskarte: Das Anthropic-Ergebnis betrifft strukturierte Gitterprobleme (Ring-LWE, Module-LWE) hinter den NIST-Post-Quanten-Standards ML-KEM und ML-DSA, mit einem theoretischen Quantenangriff zu astronomischen Kosten; Bitcoin nutzt heute ECDSA- und Schnorr-Signaturen auf der elliptischen Kurve secp256k1 und SHA-256 beim Mining, ist nicht betroffen, und seine Post-Quanten-Ideen setzen auf hashbasierte Signaturen",
+            "ru": "Сравнительная карточка: результат Anthropic касается структурированных решеточных задач (Ring-LWE, Module-LWE), на которых построены постквантовые стандарты NIST ML-KEM и ML-DSA, и описывает теоретическую квантовую атаку астрономической стоимости; биткоин сегодня использует подписи ECDSA и Schnorr на эллиптической кривой secp256k1 и SHA-256 для майнинга, не затронут, а его постквантовые идеи опираются на подписи на основе хеш-функций",
+            "tr": "Karşılaştırma kartı: Anthropic'in sonucu, NIST'in kuantum sonrası standartları ML-KEM ve ML-DSA'nın dayandığı yapılandırılmış kafes problemlerini (Ring-LWE, Module-LWE) ilgilendiriyor ve astronomik maliyetli teorik bir kuantum saldırısı tarif ediyor; bitcoin bugün secp256k1 eliptik eğrisi üzerinde ECDSA ve Schnorr imzaları ile madencilikte SHA-256 kullanıyor, etkilenmiyor ve kuantum sonrası fikirleri hash tabanlı imzaları tercih ediyor",
+            "id": "Kartu perbandingan: hasil Anthropic menyangkut masalah lattice terstruktur (Ring-LWE, Module-LWE) yang mendasari standar pascakuantum NIST ML-KEM dan ML-DSA, dengan serangan kuantum teoretis berbiaya sangat besar; bitcoin saat ini memakai tanda tangan ECDSA dan Schnorr pada kurva eliptik secp256k1 serta SHA-256 untuk penambangan, tidak terdampak, dan gagasan pascakuantumnya lebih memilih tanda tangan berbasis hash",
+            "ja": "比較カード：Anthropicの成果は、NISTの耐量子規格ML-KEMとML-DSAの土台である構造化格子問題（Ring-LWE、Module-LWE）に関するもので、天文学的なコストがかかる理論上の量子攻撃。ビットコインは現在、楕円曲線secp256k1上のECDSAとSchnorr署名、マイニングにSHA-256を使っており影響はなく、耐量子化の案ではハッシュベース署名が有力",
+            "ko": "비교 카드: 앤트로픽의 결과는 NIST 양자내성 표준 ML-KEM과 ML-DSA의 기반인 구조화 격자 문제(Ring-LWE, Module-LWE)에 관한 것으로, 천문학적 비용이 드는 이론적 양자 공격이다. 비트코인은 현재 secp256k1 타원곡선 기반 ECDSA와 슈노르 서명, 채굴에는 SHA-256을 쓰며 영향을 받지 않고, 양자내성 방안으로는 해시 기반 서명이 유력하다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CIRG; Bitcoin Magazine; CoinDesk, Nov. 30, 2026")},
+    ]
+
+
+BTCREB_SLUG = "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026"
+CFTCSEN_SLUG = "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026"
+
+# Kraken XBT/USD hourly closes, Nov. 30 00:00 UTC to Dec. 1 14:00 UTC (candle in progress), read Dec. 1, 2026 14:06 UTC
+BTCREB_HOURLY = [60126.6, 59855.5, 60351.1, 60365.7, 60268.3, 60040.2, 60008.8, 59635.8, 59492.2, 59205.4, 59622.5, 59311.9,
+                 59543.9, 59097.8, 59035.7, 58832.0, 58889.7, 58862.3, 58225.3, 58030.9, 58258.6, 58947.0, 59244.5, 59538.0,
+                 59452.7, 59324.4, 60143.5, 60490.8, 60473.8, 60375.9, 60502.5, 60626.9, 60829.8, 60888.6, 61234.1, 61155.9,
+                 61142.9, 60586.4, 60555.7]
+# Farside Investors, U.S. spot bitcoin ETF total daily net flows, November 2026 (US$ million), read Dec. 1, 2026
+NOV_FLOWS = [("Nov 2", -398.6), ("Nov 3", -115.6), ("Nov 4", 74.6), ("Nov 5", -430.2), ("Nov 6", -411.9), ("Nov 9", -201.0),
+             ("Nov 10", -95.0), ("Nov 11", -299.8), ("Nov 12", -284.1), ("Nov 13", -185.4), ("Nov 16", 7.9), ("Nov 17", -239.9),
+             ("Nov 18", -306.5), ("Nov 19", -582.3), ("Nov 20", -669.2), ("Nov 23", -569.7), ("Nov 24", -231.4), ("Nov 25", -453.0),
+             ("Nov 27", -389.0), ("Nov 30", -423.5)]
+
+
+def build_btc_rebound_dec1():
+    """Kraken hourly line (Nov. 30 to Dec. 1 14:00 UTC) + Farside November daily ETF flows bars + $6.2B fact card."""
+    from datetime import datetime, timedelta, timezone
+    d = OUT / BTCREB_SLUG
+    t0 = datetime(2026, 11, 30, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(BTCREB_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin price on Kraken, Nov. 30 to Dec. 1, 2026 (BTC/USD hourly closes, UTC)")
+    ax.plot(xs, BTCREB_HOURLY, color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, BTCREB_HOURLY, 57000, color="#f7931a", alpha=0.12)
+    ax.set_ylim(57000, 62000)
+    lo_i = BTCREB_HOURLY.index(min(BTCREB_HOURLY))
+    ax.annotate("Monday low area\n(hourly low $57,756)", (xs[lo_i], BTCREB_HOURLY[lo_i]), xytext=(xs[lo_i] - timedelta(hours=9), 57450),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Peak hour Tuesday\n(hourly high $61,457)", (xs[35], 61155.9), xytext=(xs[22], 61450),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    import matplotlib.dates as mdates
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-nov-30-dec-1")
+
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs: daily net flows in November 2026 (US$ million)")
+    ax.set_axisbelow(True)
+    labels = [a for a, _ in NOV_FLOWS]; vals = [v for _, v in NOV_FLOWS]
+    cols = ["#34d399" if v >= 0 else "#f87171" for v in vals]
+    ax.bar(range(len(vals)), vals, color=cols, width=0.7, edgecolor="#0b1630")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_xticks(range(len(vals))); ax.set_xticklabels(labels, rotation=60, fontsize=10, color="#e2e8f0")
+    for i in (2, 10):
+        ax.text(i, vals[i] + 18, f"+{vals[i]:.1f}", ha="center", va="bottom", color="#34d399", fontsize=10, fontweight="bold")
+    for i in (14, 19):
+        ax.text(i, vals[i] - 18, f"{vals[i]:.1f}", ha="center", va="top", color="#fecaca", fontsize=10, fontweight="bold")
+    ax.set_ylim(-760, 140)
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "Month total: -$6,203.6 million; 2 inflow days out of 20", color="#e2e8f0", ha="left", fontsize=11)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    flows = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-etf-daily-flows-november-2026")
+
+    fact = make_fact_card(
+        d / "fact-bitcoin-etf-6-2-billion-november-record",
+        "U.S. spot bitcoin ETFs · November 2026",
+        "-$6.2 billion",
+        "Net outflows for the month, the largest since the funds launched in January 2024. The previous record was $4.51 billion in June 2026",
+        footer="Sources: SoSoValue via The Block; Farside Investors (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken from Nov. 30 to Dec. 1, 2026: about $60,100 at the start of Monday, a low near $57,760 on Monday afternoon, then a climb to a high near $61,460 early Tuesday before easing to about $60,550", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken del 30 de noviembre al 1 de diciembre de 2026: unos 60.100 dólares al inicio del lunes, un mínimo cerca de 57.760 el lunes por la tarde y luego una subida hasta un máximo cercano a 61.460 el martes temprano antes de bajar a unos 60.550",
+            "pt": "Gráfico de linhas do preço por hora do bitcoin na Kraken de 30 de novembro a 1º de dezembro de 2026: cerca de US$ 60.100 no início da segunda-feira, mínima perto de US$ 57.760 na tarde de segunda e depois alta até uma máxima perto de US$ 61.460 no início de terça, antes de recuar para cerca de US$ 60.550",
+            "fr": "Graphique linéaire du cours horaire du bitcoin sur Kraken du 30 novembre au 1er décembre 2026 : environ 60 100 dollars au début de lundi, un plus bas proche de 57 760 lundi après-midi, puis une hausse jusqu'à un plus haut proche de 61 460 tôt mardi avant un repli vers 60 550 environ",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses bei Kraken vom 30. November bis 1. Dezember 2026: rund 60.100 US-Dollar zu Beginn des Montags, ein Tief nahe 57.760 am Montagnachmittag, dann ein Anstieg auf ein Hoch nahe 61.460 am frühen Dienstag, bevor der Kurs auf etwa 60.550 nachgab",
+            "ru": "Линейный график почасовой цены биткоина на Kraken с 30 ноября по 1 декабря 2026 года: около 60 100 долларов в начале понедельника, минимум около 57 760 в понедельник днём, затем рост до максимума около 61 460 рано утром во вторник и откат примерно к 60 550",
+            "tr": "Kraken'de 30 Kasım ile 1 Aralık 2026 arasındaki saatlik bitcoin fiyatını gösteren çizgi grafik: pazartesi başında yaklaşık 60.100 dolar, pazartesi öğleden sonra 57.760 dolar civarında dip, ardından salı sabahı erken saatlerde 61.460 dolar civarında zirve ve yaklaşık 60.550 dolara geri çekilme",
+            "id": "Grafik garis harga bitcoin per jam di Kraken dari 30 November hingga 1 Desember 2026: sekitar 60.100 dolar AS di awal Senin, terendah dekat 57.760 pada Senin sore, lalu naik ke tertinggi dekat 61.460 pada Selasa dini hari sebelum turun ke sekitar 60.550",
+            "ja": "Krakenでのビットコイン1時間足の折れ線グラフ（2026年11月30日〜12月1日）：月曜の初めは約6万100ドル、月曜午後に約5万7760ドルの安値、その後火曜早朝に約6万1460ドルの高値まで上昇し、約6万550ドルに小反落",
+            "ko": "2026년 11월 30일부터 12월 1일까지 크라켄의 비트코인 시간별 가격 선 그래프: 월요일 초 약 60,100달러, 월요일 오후 약 57,760달러 저점, 이후 화요일 이른 시간 약 61,460달러 고점까지 오른 뒤 약 60,550달러로 소폭 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD hourly OHLC, read Dec. 1, 2026, 14:06 UTC")},
+        {"id": "flows", "file": flows.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows for U.S. spot bitcoin ETFs in November 2026: 18 of 20 trading days had outflows, the only inflows were +$74.6 million on Nov. 4 and +$7.9 million on Nov. 16, the largest outflow was $669.2 million on Nov. 20, and the month totaled -$6,203.6 million", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. en noviembre de 2026: 18 de 20 sesiones tuvieron salidas, las únicas entradas fueron +74,6 millones de dólares el 4 de noviembre y +7,9 millones el 16, la mayor salida fue de 669,2 millones el 20 y el mes sumó -6.203,6 millones",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA em novembro de 2026: 18 de 20 pregões tiveram saídas, as únicas entradas foram +US$ 74,6 milhões em 4 de novembro e +US$ 7,9 milhões no dia 16, a maior saída foi de US$ 669,2 milhões no dia 20 e o mês somou -US$ 6.203,6 milhões",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains en novembre 2026 : 18 séances sur 20 en sorties, seules entrées +74,6 millions de dollars le 4 novembre et +7,9 millions le 16, plus forte sortie 669,2 millions le 20, total du mois -6 203,6 millions",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs im November 2026: an 18 von 20 Handelstagen Abflüsse, die einzigen Zuflüsse waren +74,6 Millionen US-Dollar am 4. November und +7,9 Millionen am 16., der größte Abfluss 669,2 Millionen am 20., Monatssumme -6.203,6 Millionen",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF в ноябре 2026 года: отток в 18 из 20 торговых дней, притоки только 4 ноября (+74,6 млн долларов) и 16 ноября (+7,9 млн), крупнейший отток 669,2 млн 20 ноября, итог месяца -6203,6 млн",
+            "tr": "ABD spot bitcoin ETF'lerinin Kasım 2026'daki günlük net akışlarını gösteren çubuk grafik: 20 işlem gününün 18'inde çıkış oldu, yalnızca 4 Kasım'da +74,6 milyon dolar ve 16 Kasım'da +7,9 milyon dolar giriş görüldü, en büyük çıkış 20 Kasım'da 669,2 milyon dolar, ay toplamı -6.203,6 milyon dolar",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS pada November 2026: 18 dari 20 hari perdagangan mencatat arus keluar, arus masuk hanya +74,6 juta dolar AS pada 4 November dan +7,9 juta pada 16 November, arus keluar terbesar 669,2 juta pada 20 November, total bulan -6.203,6 juta",
+            "ja": "2026年11月の米国現物ビットコインETFの日次純フロー棒グラフ：20営業日中18日が流出。流入は11月4日の+7460万ドルと16日の+790万ドルのみ。最大の流出は20日の6億6920万ドルで、月間合計は-62億360万ドル",
+            "ko": "2026년 11월 미국 현물 비트코인 ETF 일별 순유출입 막대그래프: 20거래일 중 18일이 순유출이었고, 순유입은 11월 4일 +7,460만 달러와 16일 +790만 달러뿐이었다. 최대 유출은 20일 6억 6,920만 달러, 월간 합계는 -62억 360만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors, read Dec. 1, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: U.S. spot bitcoin ETFs had about $6.2 billion of net outflows in November 2026, the largest month since they launched in January 2024; the previous record was $4.51 billion in June 2026", {
+            "es": "Tarjeta: los ETF de bitcoin al contado de EE. UU. registraron unos 6.200 millones de dólares de salidas netas en noviembre de 2026, el peor mes desde su lanzamiento en enero de 2024; el récord anterior era de 4.510 millones en junio de 2026",
+            "pt": "Cartão: os ETFs de bitcoin à vista dos EUA tiveram cerca de US$ 6,2 bilhões em saídas líquidas em novembro de 2026, o pior mês desde o lançamento em janeiro de 2024; o recorde anterior era de US$ 4,51 bilhões em junho de 2026",
+            "fr": "Fiche : les ETF bitcoin au comptant américains ont enregistré environ 6,2 milliards de dollars de sorties nettes en novembre 2026, le pire mois depuis leur lancement en janvier 2024 ; le précédent record était de 4,51 milliards en juin 2026",
+            "de": "Faktenkarte: US-Spot-Bitcoin-ETFs verzeichneten im November 2026 Nettoabflüsse von rund 6,2 Milliarden US-Dollar, der größte Monatswert seit ihrem Start im Januar 2024; der bisherige Rekord lag bei 4,51 Milliarden im Juni 2026",
+            "ru": "Карточка: чистый отток из американских спотовых биткоин-ETF в ноябре 2026 года составил около 6,2 млрд долларов, это худший месяц с их запуска в январе 2024 года; прежний рекорд, 4,51 млрд, был в июне 2026 года",
+            "tr": "Bilgi kartı: ABD spot bitcoin ETF'lerinden Kasım 2026'da yaklaşık 6,2 milyar dolar net çıkış oldu, bu Ocak 2024'teki lansmanlarından bu yana en kötü ay; önceki rekor Haziran 2026'da 4,51 milyar dolardı",
+            "id": "Kartu fakta: ETF bitcoin spot AS mencatat arus keluar bersih sekitar 6,2 miliar dolar AS pada November 2026, bulan terburuk sejak diluncurkan pada Januari 2024; rekor sebelumnya 4,51 miliar dolar AS pada Juni 2026",
+            "ja": "ファクトカード：米国の現物ビットコインETFからの純流出額は2026年11月に約62億ドルと、2024年1月の上場以来で最大の月に。これまでの最大は2026年6月の45億1000万ドル",
+            "ko": "팩트 카드: 미국 현물 비트코인 ETF의 2026년 11월 순유출액은 약 62억 달러로 2024년 1월 출시 이후 최대였다. 종전 최대치는 2026년 6월의 45억 1,000만 달러였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SoSoValue via The Block; Farside Investors, Dec. 1, 2026")},
+    ]
+
+
+def build_cftc_senate_ag_vote():
+    """Fact card (23-0 committee votes) + timeline of the CFTC nominations (White House, CoinDesk, Senate Ag Committee, The Block)."""
+    d = OUT / CFTCSEN_SLUG
+    fact = make_fact_card(
+        d / "fact-cftc-nominees-23-0-senate-agriculture-committee",
+        "Senate Agriculture Committee · Nov. 30, 2026",
+        "23-0",
+        "Committee vote on each CFTC nominee, Nathan Anonick (R) and Matthew Rowland (D). Next: a vote of the full Senate",
+        footer="Sources: Senate Agriculture Committee; The Block (Nov. 30, 2026)",
+    )
+    tl = make_timeline_card(
+        d / "timeline-cftc-nominations-anonick-rowland",
+        "From nomination to the Senate floor",
+        [
+            ("Nov. 12", "White House sends Anonick and Rowland to the Senate", (96, 165, 250)),
+            ("Nov. 17", "Hearing: prediction markets and staffing dominate", (251, 191, 36)),
+            ("Nov. 30", "Committee advances both nominees, 23-0 each", (52, 211, 153)),
+            ("Next", "Full Senate vote; new Congress begins in January", (247, 147, 26)),
+        ],
+        footer="Sources: White House, CoinDesk, Senate Agriculture Committee, The Block",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Senate Agriculture Committee voted 23-0 on each CFTC nominee, Republican Nathan Anonick and Democrat Matthew Rowland, on Nov. 30, 2026; next is a vote of the full Senate", {
+            "es": "Tarjeta: la Comisión de Agricultura del Senado votó 23 a 0 por cada candidato a la CFTC, el republicano Nathan Anonick y el demócrata Matthew Rowland, el 30 de noviembre de 2026; el siguiente paso es la votación del pleno del Senado",
+            "pt": "Cartão: a Comissão de Agricultura do Senado votou 23 a 0 em cada indicado à CFTC, o republicano Nathan Anonick e o democrata Matthew Rowland, em 30 de novembro de 2026; o próximo passo é a votação no plenário do Senado",
+            "fr": "Fiche : la commission de l'Agriculture du Sénat a voté à 23 voix contre 0 pour chacun des candidats à la CFTC, le républicain Nathan Anonick et le démocrate Matthew Rowland, le 30 novembre 2026 ; prochaine étape : le vote du Sénat en séance plénière",
+            "de": "Faktenkarte: Der Agrarausschuss des Senats stimmte am 30. November 2026 mit 23 zu 0 für jeden der CFTC-Kandidaten, den Republikaner Nathan Anonick und den Demokraten Matthew Rowland; als Nächstes stimmt der gesamte Senat ab",
+            "ru": "Карточка: 30 ноября 2026 года сельскохозяйственный комитет Сената проголосовал 23 голосами против 0 за каждого кандидата в CFTC, республиканца Натана Аноника и демократа Мэтью Роуленда; следующий шаг: голосование всего Сената",
+            "tr": "Bilgi kartı: Senato Tarım Komitesi 30 Kasım 2026'da CFTC adaylarının her biri, Cumhuriyetçi Nathan Anonick ve Demokrat Matthew Rowland için 23'e 0 oy verdi; sıradaki adım Senato genel kurulundaki oylama",
+            "id": "Kartu fakta: Komite Pertanian Senat memberikan suara 23-0 untuk masing-masing calon CFTC, Nathan Anonick dari Partai Republik dan Matthew Rowland dari Partai Demokrat, pada 30 November 2026; berikutnya pemungutan suara di sidang penuh Senat",
+            "ja": "ファクトカード：上院農業委員会は2026年11月30日、CFTC委員候補の共和党ネイサン・アノニック氏と民主党マシュー・ローランド氏をそれぞれ23対0で承認。次は上院本会議での採決",
+            "ko": "팩트 카드: 상원 농업위원회는 2026년 11월 30일 CFTC 위원 후보인 공화당 네이선 아노닉과 민주당 매슈 롤런드를 각각 23대 0으로 통과시켰다. 다음 단계는 상원 본회의 표결이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Senate Agriculture Committee; The Block, Nov. 30, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: on Nov. 12 the White House sent the Anonick and Rowland nominations to the Senate; on Nov. 17 the Senate Agriculture Committee held a hearing where prediction markets and staffing came up; on Nov. 30 the committee advanced both nominees 23-0; next comes a full Senate vote before a new Congress begins in January", {
+            "es": "Cronología: el 12 de noviembre la Casa Blanca envió al Senado las nominaciones de Anonick y Rowland; el 17 de noviembre la Comisión de Agricultura del Senado celebró una audiencia centrada en los mercados de predicción y el personal; el 30 de noviembre la comisión aprobó a ambos por 23 a 0; después viene la votación del pleno antes de que comience un nuevo Congreso en enero",
+            "pt": "Linha do tempo: em 12 de novembro a Casa Branca enviou ao Senado as indicações de Anonick e Rowland; em 17 de novembro a Comissão de Agricultura do Senado fez uma audiência dominada por mercados de previsão e falta de pessoal; em 30 de novembro a comissão aprovou os dois por 23 a 0; depois vem a votação no plenário antes do início de um novo Congresso em janeiro",
+            "fr": "Chronologie : le 12 novembre, la Maison Blanche a transmis au Sénat les nominations d'Anonick et de Rowland ; le 17 novembre, la commission de l'Agriculture a tenu une audition dominée par les marchés prédictifs et les effectifs ; le 30 novembre, elle a approuvé les deux candidats à 23 contre 0 ; vient ensuite le vote du Sénat en plénière avant l'arrivée d'un nouveau Congrès en janvier",
+            "de": "Zeitstrahl: Am 12. November übermittelte das Weiße Haus die Nominierungen von Anonick und Rowland an den Senat; am 17. November hielt der Agrarausschuss eine Anhörung ab, in der Prognosemärkte und Personal im Mittelpunkt standen; am 30. November billigte der Ausschuss beide mit 23 zu 0; als Nächstes folgt die Abstimmung im gesamten Senat, bevor im Januar ein neuer Kongress beginnt",
+            "ru": "Хронология: 12 ноября Белый дом направил в Сенат кандидатуры Аноника и Роуленда; 17 ноября сельскохозяйственный комитет провёл слушания, где обсуждали рынки прогнозов и нехватку персонала; 30 ноября комитет одобрил обоих 23 голосами против 0; далее голосование всего Сената до начала работы нового Конгресса в январе",
+            "tr": "Zaman çizelgesi: 12 Kasım'da Beyaz Saray, Anonick ve Rowland adaylıklarını Senato'ya gönderdi; 17 Kasım'da Senato Tarım Komitesi tahmin piyasaları ve personel konularının öne çıktığı bir oturum yaptı; 30 Kasım'da komite iki adayı da 23'e 0 ile onayladı; sırada ocakta yeni Kongre başlamadan önce Senato genel kurulu oylaması var",
+            "id": "Linimasa: pada 12 November Gedung Putih mengirim nominasi Anonick dan Rowland ke Senat; pada 17 November Komite Pertanian Senat menggelar dengar pendapat yang didominasi isu pasar prediksi dan staf; pada 30 November komite meloloskan keduanya 23-0; berikutnya pemungutan suara sidang penuh Senat sebelum Kongres baru dimulai pada Januari",
+            "ja": "時系列：11月12日にホワイトハウスがアノニック氏とローランド氏の指名を上院に送付。11月17日の上院農業委員会の公聴会では予測市場と人員が焦点に。11月30日に委員会が両氏をそれぞれ23対0で承認。次は1月に新議会が始まる前の上院本会議採決",
+            "ko": "타임라인: 11월 12일 백악관이 아노닉과 롤런드 지명안을 상원에 보냈고, 11월 17일 상원 농업위원회 청문회에서는 예측시장과 인력 문제가 주로 다뤄졌다. 11월 30일 위원회는 두 후보를 각각 23대 0으로 통과시켰으며, 다음은 1월 새 의회 출범 전 상원 본회의 표결이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="White House; CoinDesk; Senate Agriculture Committee; The Block, Nov. 12 to Nov. 30, 2026")},
+    ]
+
+
+HUT8AI_SLUG = "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026"
+WLFIDOLO_SLUG = "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026"
+
+
+def build_hut8_ai_lease():
+    """Fact card: Hut 8's $7.2B, 18-year AI lease (Hut 8 release, Dec. 1, 2026) + bar chart of American Bitcoin's
+    up to ~$460M consideration (American Bitcoin release / Form 8-K, Dec. 1, 2026)."""
+    d = OUT / HUT8AI_SLUG
+    fact = make_fact_card(
+        d / "fact-hut-8-7-2-billion-18-year-ai-lease",
+        "Hut 8 · AI data center lease · Dec. 1, 2026",
+        "$7.2 billion",
+        "18-year lease with an unnamed frontier AI model developer on about 200 MW of power; about $400 million a year in expected average net operating income",
+        footer="Source: Hut 8 press release (Dec. 1, 2026)",
+    )
+    parts = [("Upfront\nby Dec. 2, 2026", 5, "#34d399"), ("Upfront\nJan. 15, 2027", 20, "#34d399"),
+             ("On vacating sites\n(up to)", 25, "#60a5fa"), ("Monthly over 36 months\nafter vacating (up to)", 410, "#f7931a")]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "What American Bitcoin can receive from Hut 8 (US$ million, approximate)")
+    ax.set_axisbelow(True)
+    xs = range(len(parts))
+    ax.bar(xs, [p[1] for p in parts], color=[p[2] for p in parts], width=0.62, edgecolor="#0b1630")
+    for i, (_lab, v, _c) in enumerate(parts):
+        ax.text(i, v + 8, f"~${v}M", ha="center", va="bottom", color="#e2e8f0", fontsize=15, fontweight="bold")
+    ax.set_xticks(list(xs)); ax.set_xticklabels([p[0] for p in parts], fontsize=11, color="#e2e8f0")
+    ax.set_ylim(0, 470)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}M")
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "Total: up to ~\\$460 million; ~\\$25 million is unconditional. Green: paid regardless of any move.", color="#e2e8f0", ha="left", fontsize=11)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    pay = save_image(Image.open(buf).convert("RGB"), d / "chart-american-bitcoin-hut-8-payments-460-million")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Hut 8 signed a $7.2 billion, 18-year lease with an unnamed frontier AI model developer on about 200 MW of power, expecting about $400 million a year in average net operating income", {
+            "es": "Tarjeta: Hut 8 firmó un arrendamiento de 7.200 millones de dólares a 18 años con un desarrollador de modelos de IA de frontera no identificado, sobre unos 200 MW de potencia, y espera unos 400 millones de dólares anuales de ingreso operativo neto medio",
+            "pt": "Cartão: a Hut 8 assinou um contrato de locação de US$ 7,2 bilhões por 18 anos com um desenvolvedor de modelos de IA de fronteira não identificado, com cerca de 200 MW de energia, e espera cerca de US$ 400 milhões por ano de receita operacional líquida média",
+            "fr": "Fiche : Hut 8 a signé un bail de 7,2 milliards de dollars sur 18 ans avec un développeur de modèles d'IA de pointe non nommé, sur environ 200 MW de puissance, et attend environ 400 millions de dollars par an de résultat d'exploitation net moyen",
+            "de": "Faktenkarte: Hut 8 hat einen 18-jährigen Mietvertrag über 7,2 Milliarden US-Dollar mit einem nicht genannten Entwickler von KI-Spitzenmodellen auf rund 200 MW Leistung unterzeichnet und erwartet im Schnitt etwa 400 Millionen US-Dollar Nettobetriebsergebnis pro Jahr",
+            "ru": "Карточка: Hut 8 подписала договор аренды на 7,2 млрд долларов сроком 18 лет с неназванным разработчиком передовых ИИ-моделей на мощности около 200 МВт и ожидает в среднем около 400 млн долларов чистого операционного дохода в год",
+            "tr": "Bilgi kartı: Hut 8, adı açıklanmayan bir öncü yapay zekâ modeli geliştiricisiyle yaklaşık 200 MW güç üzerinde 18 yıllık, 7,2 milyar dolarlık bir kira sözleşmesi imzaladı ve yılda ortalama yaklaşık 400 milyon dolar net faaliyet geliri bekliyor",
+            "id": "Kartu fakta: Hut 8 menandatangani sewa 18 tahun senilai 7,2 miliar dolar AS dengan pengembang model AI terdepan yang tidak disebutkan namanya, di atas daya sekitar 200 MW, dan memperkirakan pendapatan operasional bersih rata-rata sekitar 400 juta dolar AS per tahun",
+            "ja": "ファクトカード：Hut 8は名前非公表の最先端AIモデル開発企業と、約200MWの電力を使う18年間・72億ドルのリース契約を締結。年平均約4億ドルの純営業利益を見込む",
+            "ko": "팩트 카드: Hut 8은 이름이 공개되지 않은 최첨단 AI 모델 개발사와 약 200MW 전력 기반의 18년, 72억 달러 규모 임대 계약을 맺었으며 연평균 약 4억 달러의 순영업이익을 예상한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Hut 8 press release, Dec. 1, 2026")},
+        {"id": "payments", "file": pay.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of what American Bitcoin can receive from Hut 8: about $5 million by Dec. 2, 2026 and about $20 million on Jan. 15, 2027 regardless of any move, up to about $25 million when sites are vacated, and up to about $410 million in monthly payments over 36 months, for a total of up to about $460 million", {
+            "es": "Gráfico de barras de lo que American Bitcoin puede recibir de Hut 8: unos 5 millones de dólares antes del 2 de diciembre de 2026 y unos 20 millones el 15 de enero de 2027 pase lo que pase, hasta unos 25 millones al dejar los sitios y hasta unos 410 millones en pagos mensuales durante 36 meses, en total hasta unos 460 millones",
+            "pt": "Gráfico de barras do que a American Bitcoin pode receber da Hut 8: cerca de US$ 5 milhões até 2 de dezembro de 2026 e cerca de US$ 20 milhões em 15 de janeiro de 2027 em qualquer caso, até cerca de US$ 25 milhões ao desocupar os locais e até cerca de US$ 410 milhões em parcelas mensais por 36 meses, num total de até cerca de US$ 460 milhões",
+            "fr": "Graphique en barres de ce qu'American Bitcoin peut recevoir de Hut 8 : environ 5 millions de dollars d'ici le 2 décembre 2026 et environ 20 millions le 15 janvier 2027 quoi qu'il arrive, jusqu'à environ 25 millions à la libération des sites et jusqu'à environ 410 millions en versements mensuels sur 36 mois, soit au total jusqu'à environ 460 millions",
+            "de": "Balkendiagramm dessen, was American Bitcoin von Hut 8 erhalten kann: etwa 5 Millionen US-Dollar bis 2. Dezember 2026 und etwa 20 Millionen am 15. Januar 2027 in jedem Fall, bis zu etwa 25 Millionen bei Räumung der Standorte und bis zu etwa 410 Millionen in Monatsraten über 36 Monate, insgesamt bis zu etwa 460 Millionen",
+            "ru": "Столбчатая диаграмма выплат, которые American Bitcoin может получить от Hut 8: около 5 млн долларов до 2 декабря 2026 года и около 20 млн 15 января 2027 года в любом случае, до 25 млн при освобождении площадок и до 410 млн ежемесячными платежами в течение 36 месяцев, всего до 460 млн",
+            "tr": "American Bitcoin'in Hut 8'den alabileceği tutarları gösteren çubuk grafik: her durumda 2 Aralık 2026'ya kadar yaklaşık 5 milyon dolar ve 15 Ocak 2027'de yaklaşık 20 milyon dolar, sahalar boşaltılınca 25 milyon dolara kadar ve 36 ay boyunca aylık ödemelerle 410 milyon dolara kadar, toplamda yaklaşık 460 milyon dolara kadar",
+            "id": "Grafik batang tentang apa yang bisa diterima American Bitcoin dari Hut 8: sekitar 5 juta dolar AS paling lambat 2 Desember 2026 dan sekitar 20 juta dolar AS pada 15 Januari 2027 apa pun yang terjadi, hingga sekitar 25 juta dolar AS saat lokasi dikosongkan, dan hingga sekitar 410 juta dolar AS dalam cicilan bulanan selama 36 bulan, total hingga sekitar 460 juta dolar AS",
+            "ja": "American BitcoinがHut 8から受け取れる金額の棒グラフ：移転の有無にかかわらず2026年12月2日までに約500万ドル、2027年1月15日に約2000万ドル、拠点明け渡し時に最大約2500万ドル、その後36カ月の月払いで最大約4億1000万ドル、合計で最大約4億6000万ドル",
+            "ko": "American Bitcoin이 Hut 8로부터 받을 수 있는 금액 막대 그래프: 이전 여부와 관계없이 2026년 12월 2일까지 약 500만 달러, 2027년 1월 15일 약 2,000만 달러, 부지를 비울 때 최대 약 2,500만 달러, 이후 36개월 월별 지급으로 최대 약 4억 1,000만 달러, 총 최대 약 4억 6,000만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="American Bitcoin press release and Form 8-K, Dec. 1, 2026")},
+    ]
+
+
+# Kraken WLFI/USD hourly closes, Nov. 27 00:00 UTC to Dec. 1 19:00 UTC (candle in progress), read Dec. 1, 2026 19:05 UTC
+WLFI_HOURLY = [0.0424, 0.042, 0.0421, 0.042, 0.0418, 0.0419, 0.0418, 0.0415, 0.0414, 0.0412, 0.041, 0.0412, 0.0403, 0.0403, 0.0391,
+               0.0386, 0.0382, 0.0378, 0.0374, 0.0362, 0.0363, 0.0366, 0.0368, 0.0358, 0.0349, 0.0348, 0.0352, 0.0346, 0.0258, 0.0204,
+               0.0193, 0.0193, 0.0206, 0.0199, 0.0191, 0.0196, 0.0195, 0.0193, 0.0186, 0.0178, 0.0177, 0.0162, 0.017, 0.0169, 0.0171,
+               0.0167, 0.0172, 0.017, 0.0162, 0.0185, 0.017, 0.0169, 0.0174, 0.0171, 0.0172, 0.0175, 0.0172, 0.0169, 0.0165, 0.0167,
+               0.0166, 0.0167, 0.0164, 0.0164, 0.0164, 0.0163, 0.0159, 0.016, 0.0158, 0.0162, 0.0161, 0.0155, 0.0139, 0.0134, 0.0133,
+               0.0132, 0.0136, 0.0137, 0.014, 0.014, 0.0134, 0.0138, 0.0136, 0.0136, 0.0133, 0.0128, 0.0127, 0.01245, 0.01255, 0.01293,
+               0.01289, 0.01299, 0.01328, 0.01319, 0.0132, 0.01312, 0.013, 0.01385, 0.0149, 0.01485, 0.01411, 0.0137, 0.01376, 0.01338,
+               0.01331, 0.01321, 0.01365, 0.01351, 0.01383, 0.01372, 0.01413, 0.01538, 0.0152, 0.01472, 0.01431, 0.0143]
+
+
+def build_wlfi_dolomite_repaid():
+    """Kraken WLFI hourly line (Nov. 27 to Dec. 1 19:00 UTC) + fact card ($82M of USD1 still stuck, Bitquery)."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / WLFIDOLO_SLUG
+    t0 = datetime(2026, 11, 27, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(WLFI_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "WLFI price on Kraken, Nov. 27 to Dec. 1, 2026 (WLFI/USD hourly closes, UTC)")
+    ax.plot(xs, WLFI_HOURLY, color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, WLFI_HOURLY, 0.010, color="#f7931a", alpha=0.12)
+    ax.set_ylim(0.010, 0.046)
+    ax.annotate("Record low \\$0.01229\n(Nov. 30, hourly low)", (xs[87], 0.01245), xytext=(xs[66], 0.0225),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Repayment news Dec. 1:\nhigh \\$0.01677, then ~\\$0.0143", (xs[111], 0.01538), xytext=(xs[80], 0.026),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("About \\$0.042 before\nthe crash (Nov. 27)", (xs[2], 0.0421), xytext=(xs[12], 0.030),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:.3f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+    ax.xaxis.set_major_locator(mdates.DayLocator())
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-wlfi-kraken-hourly-nov-27-dec-1")
+    fact = make_fact_card(
+        d / "fact-usd1-dolomite-82-million-still-stuck",
+        "Dolomite USD1 pool · Dec. 1, 2026",
+        "$82 million",
+        "of lenders' USD1 still stuck after World Liberty repaid about $24 million in nine payments; nearly all of each payment was withdrawn within a minute",
+        footer="Source: Bitquery on-chain analysis (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of WLFI's hourly price on Kraken from Nov. 27 to Dec. 1, 2026: about $0.042 on Nov. 27, a crash on Nov. 28, a record low of $0.01229 on Nov. 30, then a jump to a high of $0.01677 on Dec. 1 after World Liberty's repayment news before easing to about $0.0143", {
+            "es": "Gráfico de líneas del precio horario de WLFI en Kraken del 27 de noviembre al 1 de diciembre de 2026: unos 0,042 dólares el 27 de noviembre, un desplome el 28, un mínimo histórico de 0,01229 el 30 de noviembre y luego un salto hasta un máximo de 0,01677 el 1 de diciembre tras el anuncio de World Liberty, antes de bajar a unos 0,0143",
+            "pt": "Gráfico de linhas do preço por hora do WLFI na Kraken de 27 de novembro a 1º de dezembro de 2026: cerca de US$ 0,042 em 27 de novembro, um tombo em 28, mínima histórica de US$ 0,01229 em 30 de novembro e depois um salto até a máxima de US$ 0,01677 em 1º de dezembro após o anúncio da World Liberty, antes de recuar para cerca de US$ 0,0143",
+            "fr": "Graphique linéaire du cours horaire du WLFI sur Kraken du 27 novembre au 1er décembre 2026 : environ 0,042 dollar le 27 novembre, une chute le 28, un plus bas historique de 0,01229 le 30 novembre, puis un bond jusqu'à 0,01677 le 1er décembre après l'annonce de World Liberty, avant un repli vers 0,0143 environ",
+            "de": "Liniendiagramm des stündlichen WLFI-Kurses bei Kraken vom 27. November bis 1. Dezember 2026: rund 0,042 US-Dollar am 27. November, ein Absturz am 28., ein Rekordtief von 0,01229 am 30. November, dann ein Sprung auf ein Hoch von 0,01677 am 1. Dezember nach der Meldung von World Liberty, bevor der Kurs auf etwa 0,0143 nachgab",
+            "ru": "Линейный график почасовой цены WLFI на Kraken с 27 ноября по 1 декабря 2026 года: около 0,042 доллара 27 ноября, обвал 28 ноября, исторический минимум 0,01229 30 ноября, затем скачок до максимума 0,01677 1 декабря после заявления World Liberty и откат примерно к 0,0143",
+            "tr": "Kraken'de 27 Kasım ile 1 Aralık 2026 arasındaki saatlik WLFI fiyatını gösteren çizgi grafik: 27 Kasım'da yaklaşık 0,042 dolar, 28 Kasım'da sert düşüş, 30 Kasım'da 0,01229 dolarla rekor dip, ardından World Liberty'nin açıklamasıyla 1 Aralık'ta 0,01677 dolara sıçrama ve yaklaşık 0,0143 dolara geri çekilme",
+            "id": "Grafik garis harga WLFI per jam di Kraken dari 27 November hingga 1 Desember 2026: sekitar 0,042 dolar AS pada 27 November, anjlok pada 28 November, terendah sepanjang masa 0,01229 pada 30 November, lalu melonjak ke tertinggi 0,01677 pada 1 Desember setelah pengumuman World Liberty sebelum turun ke sekitar 0,0143",
+            "ja": "Krakenでの WLFI 1時間足の折れ線グラフ（2026年11月27日〜12月1日）：11月27日は約0.042ドル、28日に急落、11月30日に過去最安値0.01229ドル、12月1日にWorld Libertyの返済発表で最高0.01677ドルまで急伸し、その後約0.0143ドルに反落",
+            "ko": "2026년 11월 27일부터 12월 1일까지 크라켄의 WLFI 시간별 가격 선 그래프: 11월 27일 약 0.042달러, 28일 폭락, 11월 30일 사상 최저 0.01229달러, 12월 1일 World Liberty 상환 발표 후 최고 0.01677달러까지 급등한 뒤 약 0.0143달러로 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken WLFI/USD hourly OHLC, read Dec. 1, 2026, 19:05 UTC")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: about $82 million of lenders' USD1 is still stuck in Dolomite's pool after World Liberty repaid about $24 million in nine payments, nearly all of which was withdrawn within a minute each time, according to Bitquery", {
+            "es": "Tarjeta: unos 82 millones de dólares en USD1 de los prestamistas siguen atrapados en el fondo de Dolomite después de que World Liberty devolviera unos 24 millones en nueve pagos, casi todos retirados en menos de un minuto cada vez, según Bitquery",
+            "pt": "Cartão: cerca de US$ 82 milhões em USD1 dos credores continuam presos no pool da Dolomite depois que a World Liberty pagou cerca de US$ 24 milhões em nove parcelas, quase todas sacadas em menos de um minuto a cada vez, segundo a Bitquery",
+            "fr": "Fiche : environ 82 millions de dollars d'USD1 des prêteurs restent bloqués dans le pool de Dolomite après que World Liberty a remboursé environ 24 millions en neuf versements, presque entièrement retirés en moins d'une minute à chaque fois, selon Bitquery",
+            "de": "Faktenkarte: Rund 82 Millionen US-Dollar an USD1 der Kreditgeber stecken weiter im Dolomite-Pool fest, nachdem World Liberty etwa 24 Millionen in neun Zahlungen zurückgezahlt hat, die laut Bitquery jeweils fast vollständig binnen einer Minute abgezogen wurden",
+            "ru": "Карточка: около 82 млн долларов в USD1 кредиторов по-прежнему заблокированы в пуле Dolomite после того, как World Liberty вернула около 24 млн девятью платежами, почти каждый из которых был выведен в течение минуты, по данным Bitquery",
+            "tr": "Bilgi kartı: Bitquery'ye göre World Liberty dokuz ödemeyle yaklaşık 24 milyon dolar geri ödedikten sonra, her seferinde neredeyse tamamı bir dakika içinde çekildi ve borç verenlerin yaklaşık 82 milyon dolarlık USD1'i Dolomite havuzunda hâlâ sıkışmış durumda",
+            "id": "Kartu fakta: sekitar 82 juta dolar AS USD1 milik pemberi pinjaman masih tertahan di pool Dolomite setelah World Liberty membayar sekitar 24 juta dolar AS dalam sembilan pembayaran, yang hampir seluruhnya ditarik dalam satu menit setiap kali, menurut Bitquery",
+            "ja": "ファクトカード：Bitqueryによると、World Libertyが9回で約2400万ドルを返済したものの毎回ほぼ全額が1分以内に引き出され、Dolomiteのプールには貸し手のUSD1約8200万ドルが今も引き出せないまま残る",
+            "ko": "팩트 카드: Bitquery에 따르면 World Liberty가 9차례에 걸쳐 약 2,400만 달러를 상환했지만 매번 거의 전액이 1분 안에 인출됐고, 대출자들의 USD1 약 8,200만 달러가 여전히 Dolomite 풀에 묶여 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Bitquery, Dec. 1, 2026")},
+    ]
+
+
+
 BUILDERS = {
+    "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": "hut8ai",
+    "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": "wlfidolo",
+    "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": "btcreb1201",
+    "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026": "cftcsen",
+    "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": "tmtgpaid",
+    "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026": "anthlat",
     "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": "btcworstmonth",
     "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026": "skygalaxy",
     "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": "mstr1195",
@@ -7651,7 +8064,19 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcworstmonth":
+    if key == "hut8ai":
+        figs = build_hut8_ai_lease()
+    elif key == "wlfidolo":
+        figs = build_wlfi_dolomite_repaid()
+    elif key == "btcreb1201":
+        figs = build_btc_rebound_dec1()
+    elif key == "cftcsen":
+        figs = build_cftc_senate_ag_vote()
+    elif key == "tmtgpaid":
+        figs = build_tmtg_paid_off()
+    elif key == "anthlat":
+        figs = build_anthropic_lattice()
+    elif key == "btcworstmonth":
         figs = build_btc_worst_month()
     elif key == "skygalaxy":
         figs = build_sky_galaxy_deal()

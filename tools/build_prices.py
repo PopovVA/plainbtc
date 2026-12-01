@@ -71,7 +71,7 @@ class Section:
             errs.append(f"[prices] coins.json order {[c['sym'] for c in COINS]} differs from functions/_lib/prices.js {js_syms}")
         base = self.S.get(self.B.DEFAULT, {})
         for code, s in self.S.items():
-            miss = sorted(set(base) - set(s))
+            miss = sorted(set(base) - set(s) - {"h2_guides"})  # h2_guides is optional (no guides block without it)
             if miss:
                 errs.append(f"[prices/{code}] missing keys: {miss}")
             for c in COINS:
@@ -188,6 +188,31 @@ class Section:
         e = self.B.esc
         return (f'      <p class="price-note">{e(s["usdt_note"])}</p>\n'
                 f'      <p class="price-note">{e(s["method"])}</p>\n')
+
+    # Beginner guides linked from every coin page ("New to crypto?"). A language shows the block only when
+    # i18n/prices/<lang>.json has "h2_guides"; each guide is listed only if the article exists in that language.
+    GUIDES = {
+        "en": ["how-to-buy-first-bitcoin-coinbase", "gemini-referral-bonus", "river-referral-bonus",
+               "how-to-cash-out-bitcoin-coinbase-to-bank"],
+        "*": ["how-to-buy-first-bitcoin-coinbase", "how-much-bitcoin-should-a-beginner-buy-dca",
+              "is-coinbase-safe-for-beginners"],
+    }
+
+    def guides_html(self, lang: str) -> str:
+        B = self.B
+        h2 = self.S[lang].get("h2_guides")
+        if not h2:
+            return ""
+        slugs = [x for x in self.GUIDES.get(lang, self.GUIDES["*"]) if B.has_page(lang, "article", x)]
+        if not slugs:
+            return ""
+        items = []
+        for x in slugs:
+            href, title = B.related_href_title(lang, x)
+            items.append(f'          <li><a href="{B.esc_attr(href)}">{B.esc(title)}</a></li>')
+        return (f'      <section class="related price-guides" aria-labelledby="guides-h">\n'
+                f'        <h2 id="guides-h">{B.esc(h2)}</h2>\n'
+                f'        <ul>\n' + "\n".join(items) + '\n        </ul>\n      </section>\n\n')
 
     NEWS_VISIBLE = 6
     NEWS_MAX = 30
@@ -358,7 +383,7 @@ class Section:
         <h2 id="ex-h">{e(self.t(lang, "h2_exchanges", coin))}</h2>
 {self.exchange_table(lang, coin)}{self.notes_html(lang)}      </section>
 
-{self.news_html(lang, coin)}
+{self.guides_html(lang)}{self.news_html(lang, coin)}
       <div class="price-prose">
         <h2>{e(self.t(lang, "h2_about", coin))}</h2>
         <p>{e(s["coins"][sym]["about"])}</p>

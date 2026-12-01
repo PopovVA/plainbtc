@@ -4127,7 +4127,301 @@ def thumb_sky_galaxy_deal():
     ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
 
 
+def thumb_tmtg_paid_off():
+    """Stacked bar of how Trump Media repaid its $883.5M of notes on Nov. 30, 2026: about $450M of new
+    bitcoin-secured financing plus the rest (about $433.5M) from cash, incl. sales of bitcoin-related securities
+    (Trump Media release / Form 8-K, Nov. 30, 2026), and a "notes outstanding: $0" tile. Bitcoin logo from
+    Wikimedia Commons (public domain). No Trump Media or Truth Social logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(8, 52, 44), bottom=(6, 18, 18))
+    d = Draw(base)
+    ink, mute, grn, orange, blue = (236, 253, 245), (167, 214, 196), (52, 211, 153), (247, 147, 26), (96, 165, 250)
+    d.text((28, 24), "TRUMP MEDIA CONVERTIBLE NOTES · NOV. 30, 2026", font=font(FONT_B, 13), fill=grn)
+    d.text((28, 44), "$883.5 million repaid in full", font=font(FONT_B, 24), fill=ink)
+    # stacked bar
+    x0, x1, y0, y1 = 28, 612, 104, 170
+    split = x0 + (x1 - x0) * 450 / 883.5
+    d.rounded_rectangle([x0, y0, x1, y1], radius=14, fill=blue)
+    d.rounded_rectangle([x0, y0, split + 14, y1], radius=14, fill=orange)
+    d.rectangle([split, y0, split + 2, y1], fill=(6, 18, 18))
+    paste_contain(base, btc, (x0 + 12, y0 + 13, 40, 40), pad=0)
+    d = Draw(base)
+    d.text((x0 + 62, y0 + 12), "~$450M", font=font(FONT_B, 22), fill=(40, 20, 0))
+    d.text((x0 + 62, y0 + 40), "new bitcoin-secured loan", font=font(FONT_B, 11), fill=(60, 30, 0))
+    d.text((split + 16, y0 + 12), "~$433.5M", font=font(FONT_B, 22), fill=(8, 24, 52))
+    d.text((split + 16, y0 + 40), "cash on hand, incl. securities sales", font=font(FONT_B, 10), fill=(10, 30, 66))
+    # tiles
+    d.rounded_rectangle([28, 196, 300, 300], radius=14, fill=(255, 255, 255))
+    d.text((44, 208), "NOTES OUTSTANDING", font=font(FONT_B, 12), fill=(20, 83, 45))
+    d.text((44, 228), "$0", font=font(FONT_B, 50), fill=(21, 128, 61))
+    d.rounded_rectangle([316, 196, 612, 300], radius=14, fill=(12, 40, 36), outline=grn, width=2)
+    d.text((332, 208), "NEXT", font=font(FONT_B, 12), fill=grn)
+    for i, line in enumerate(["Seek to convert unencumbered", "bitcoin to cash after the TAE", "Technologies merger closes", "(expected next month)"]):
+        d.text((332, 228 + i * 17), line, font=font(FONT_R, 12), fill=ink)
+    d.text((28, 318), "Source: Trump Media press release and Form 8-K, Nov. 30, 2026", font=font(FONT_R, 9), fill=mute)
+    d.text((28, 333), "Logo: Bitcoin (Wikimedia Commons, public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Trump Media release, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.globenewswire.com/news-release/2026/11/30/3412470/0/en/trump-media-completes-repurchase-of-all-883-5-million-in-outstanding-convertible-notes.html", "credit": "Trump Media & Technology Group"},
+        {"file": "Trump Media Form 8-K, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/djt20261130_8k.htm", "credit": "SEC EDGAR"},
+    ], "note": "Editorial graphic; no company logo; the cash portion is the remainder of $883.5M after the approximately $450M loan."}
+
+
+def thumb_anthropic_lattice():
+    """Editorial diagram: a drawn lattice of points (structured lattices behind NIST ML-KEM / ML-DSA) tagged with the
+    CIRG's "galactic" cost verdict (cirg.org, Nov. 30, 2026), next to a bitcoin panel listing ECDSA / Schnorr on
+    secp256k1 and SHA-256 marked "not affected" (Bitcoin Magazine, CoinDesk, Nov. 30, 2026). Bitcoin logo from
+    Wikimedia Commons (public domain). No Anthropic or CIRG logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(12, 44, 64), bottom=(6, 14, 24))
+    d = Draw(base)
+    ink, mute, cyan, amber, grn = (236, 248, 255), (160, 196, 214), (103, 232, 249), (251, 191, 36), (74, 222, 128)
+    d.text((28, 22), "LATTICE CRYPTOGRAPHY · NOV. 30, 2026", font=font(FONT_B, 13), fill=cyan)
+    d.text((28, 42), "A theoretical quantum attack", font=font(FONT_B, 21), fill=ink)
+    # skewed lattice of points
+    pts = {}
+    for i in range(6):
+        for j in range(5):
+            pts[(i, j)] = (48 + i * 42 + j * 14, 96 + j * 30)
+    for (i, j), (x, y) in pts.items():
+        if (i + 1, j) in pts:
+            d.line([x, y, *pts[(i + 1, j)]], fill=(40, 110, 140), width=2)
+        if (i, j + 1) in pts:
+            d.line([x, y, *pts[(i, j + 1)]], fill=(40, 110, 140), width=2)
+    for (i, j), (x, y) in pts.items():
+        d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=cyan)
+    d.text((40, 236), "ML-KEM · ML-DSA (NIST post-quantum)", font=font(FONT_B, 12), fill=ink)
+    d.rounded_rectangle([36, 258, 330, 300], radius=10, fill=(66, 46, 6), outline=amber, width=2)
+    d.text((48, 264), "Cost: \"galactic\", far from practical", font=font(FONT_B, 12), fill=amber)
+    d.text((48, 282), "Needs a large quantum computer", font=font(FONT_R, 11), fill=(253, 230, 170))
+    # bitcoin panel
+    px = 360
+    d.rounded_rectangle([px, 90, 612, 300], radius=16, fill=(16, 32, 26), outline=grn, width=2)
+    paste_contain(base, btc, (px + 96, 102, 60, 60), pad=0)
+    d = Draw(base)
+    for k, (t, f, c) in enumerate((("Bitcoin today", font(FONT_B, 16), ink),
+                                   ("ECDSA + Schnorr (secp256k1)", font(FONT_R, 12), mute),
+                                   ("SHA-256 for mining", font(FONT_R, 12), mute))):
+        tw = d.textlength(t, font=f); d.text((px + 126 - tw / 2, 172 + k * 22), t, font=f, fill=c)
+    d.rounded_rectangle([px + 46, 246, px + 206, 280], radius=17, fill=grn)
+    tw = d.textlength("NOT AFFECTED", font=font(FONT_B, 15))
+    d.text((px + 126 - tw / 2, 254), "NOT AFFECTED", font=font(FONT_B, 15), fill=(6, 40, 20))
+    d.text((28, 314), "Sources: CIRG assessment (cirg.org); Bitcoin Magazine; CoinDesk (Nov. 30, 2026)", font=font(FONT_R, 9), fill=mute)
+    d.text((28, 328), "Logo: Bitcoin (Wikimedia Commons, public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "CIRG statement, Nov. 30, 2026", "license": "Facts cited", "url": "https://cirg.org/statements/1/", "credit": "Cryptography Incident Review Group"},
+        {"file": "Bitcoin Magazine, Nov. 30, 2026", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result", "credit": "Bitcoin Magazine"},
+        {"file": "CoinDesk, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; lattice drawing is illustrative; no organization logo."}
+
+
+def thumb_btc_rebound_etf_calendar():
+    """Light 'paper' calendar of November 2026 spot bitcoin ETF flows: one tile per trading day, shaded by the Farside
+    daily total (US$ million), month total -$6,203.6M (SoSoValue via The Block: ~$6.2B, record), plus the Dec. 1 bounce
+    (Kraken XBT/USD hourly: low $57,756 Nov. 30, high $61,457 Dec. 1). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    paper, ink, mute = (250, 246, 238), (28, 25, 23), (120, 113, 108)
+    base = Image.new("RGB", sz((W, H)), paper)
+    d = Draw(base)
+    d.rectangle([0, 0, W, 6], fill=(247, 147, 26))
+    d.text((22, 20), "SPOT BITCOIN ETF FLOWS · NOVEMBER 2026", font=font(FONT_B, 13), fill=(194, 65, 12))
+    d.text((22, 40), "Daily net flows, US$ million (Farside Investors)", font=font(FONT_R, 11), fill=mute)
+    flows = {2: -398.6, 3: -115.6, 4: 74.6, 5: -430.2, 6: -411.9, 9: -201.0, 10: -95.0, 11: -299.8, 12: -284.1, 13: -185.4,
+             16: 7.9, 17: -239.9, 18: -306.5, 19: -582.3, 20: -669.2, 23: -569.7, 24: -231.4, 25: -453.0, 26: None, 27: -389.0, 30: -423.5}
+    weeks = [[2, 3, 4, 5, 6], [9, 10, 11, 12, 13], [16, 17, 18, 19, 20], [23, 24, 25, 26, 27], [30]]
+    gx, gy, cw, ch, gap = 22, 82, 70, 40, 5
+    for k, wd in enumerate(("Mon", "Tue", "Wed", "Thu", "Fri")):
+        d.text((gx + k * (cw + gap) + 4, 64), wd, font=font(FONT_B, 10), fill=mute)
+    for r, wk in enumerate(weeks):
+        for c, day in enumerate(wk):
+            x, y = gx + c * (cw + gap), gy + r * (ch + gap)
+            v = flows[day]
+            if v is None:
+                d.rounded_rectangle([x, y, x + cw, y + ch], radius=7, fill=(231, 229, 228))
+                d.text((x + 6, y + 4), f"{day}", font=font(FONT_B, 10), fill=mute)
+                d.text((x + 6, y + 21), "closed", font=font(FONT_R, 10), fill=mute)
+                continue
+            if v >= 0:
+                fill, txt = (22, 163, 74), (255, 255, 255)
+            else:
+                t = min(1.0, -v / 670)
+                fill = (int(254 - t * (254 - 185)), int(226 - t * (226 - 28)), int(226 - t * (226 - 28)))
+                txt = (255, 255, 255) if t > 0.45 else (127, 29, 29)
+            d.rounded_rectangle([x, y, x + cw, y + ch], radius=7, fill=fill)
+            d.text((x + 6, y + 4), f"{day}", font=font(FONT_B, 10), fill=txt)
+            s = f"+{v:.1f}" if v >= 0 else f"{v:.1f}"
+            d.text((x + 6, y + 19), s, font=font(FONT_B, 13), fill=txt)
+    # right column
+    rx = 418
+    d.rounded_rectangle([rx, 20, 618, 150], radius=14, fill=(28, 25, 23))
+    d.text((rx + 14, 30), "NOVEMBER TOTAL", font=font(FONT_B, 11), fill=(253, 186, 116))
+    d.text((rx + 12, 50), "-$6.2B", font=font(FONT_B, 40), fill=(255, 255, 255))
+    d.text((rx + 14, 100), "Record monthly outflow", font=font(FONT_B, 11), fill=(231, 229, 228))
+    d.text((rx + 14, 118), "18 of 20 trading days red", font=font(FONT_R, 11), fill=(214, 211, 209))
+    d.rounded_rectangle([rx, 162, 618, 300], radius=14, fill=(255, 255, 255), outline=(231, 222, 205), width=1)
+    paste_contain(base, logo, (rx + 12, 172, 34, 34), pad=0)
+    d = Draw(base)
+    d.text((rx + 54, 176), "Dec. 1 bounce", font=font(FONT_B, 14), fill=ink)
+    d.text((rx + 54, 194), "Kraken BTC/USD, hourly", font=font(FONT_R, 10), fill=mute)
+    d.text((rx + 14, 218), "Low (Nov. 30)", font=font(FONT_R, 11), fill=mute)
+    d.text((rx + 108, 214), "$57,756", font=font(FONT_B, 17), fill=(185, 28, 28))
+    d.text((rx + 14, 252), "High (Dec. 1)", font=font(FONT_R, 11), fill=mute)
+    d.text((rx + 108, 248), "$61,457", font=font(FONT_B, 17), fill=(21, 128, 61))
+    d.text((22, 326), "Data: Farside Investors (Nov. 2026 daily totals); SoSoValue via The Block; Kraken OHLC · Bitcoin logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Farside Investors bitcoin ETF daily flows, Nov. 2026", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "The Block, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656", "credit": "The Block"},
+        {"file": "Kraken public OHLC API XBTUSD 1h", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60", "credit": "Kraken"},
+    ], "note": "Editorial data graphic; numbers frozen Dec. 1, 2026, 14:06 UTC."}
+
+
+def thumb_cftc_seats_senate_vote():
+    """Light 'seat board' of the five-member CFTC: Chairman Selig (R) seated, nominees Anonick (R) and Rowland (D)
+    advanced 23-0 each by the Senate Agriculture Committee on Nov. 30, 2026, two seats vacant. U.S. Senate seal
+    (Wikimedia Commons, CC BY-SA 2.5, identification only)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/f/f0/Seal_of_the_United_States_Senate.svg", CACHE/"us-senate-seal.svg")).convert("RGBA")
+    bg, ink, mute = (241, 245, 249), (15, 23, 42), (100, 116, 139)
+    base = Image.new("RGB", sz((W, H)), bg)
+    d = Draw(base)
+    d.rectangle([0, 0, W, 64], fill=(30, 41, 59))
+    paste_contain(base, seal, (14, 6, 54, 54), pad=1)
+    d = Draw(base)
+    d.text((78, 14), "CFTC: 5 seats, 1 filled today", font=font(FONT_B, 19), fill=(255, 255, 255))
+    d.text((78, 40), "Senate Agriculture Committee vote, Nov. 30, 2026", font=font(FONT_R, 11), fill=(203, 213, 225))
+    red, blue, grey = (220, 38, 38), (37, 99, 235), (203, 213, 225)
+    seats = [("Selig", "Chairman (R)", "seated", red), ("Anonick", "Nominee (R)", "23-0", red),
+             ("Rowland", "Nominee (D)", "23-0", blue), ("Vacant", "", "", grey), ("Vacant", "", "", grey)]
+    cx0, cy, step, r = 72, 158, 124, 42
+    for i, (name, role, tag, col) in enumerate(seats):
+        cx = cx0 + i * step
+        if name == "Selig":
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
+        elif name == "Vacant":
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(148, 163, 184), width=3, fill=(248, 250, 252))
+        else:
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255), outline=col, width=6)
+            d.ellipse([cx - r + 14, cy - r + 14, cx + r - 14, cy + r - 14], fill=col)
+        f = font(FONT_B, 14); tw = d.textlength(name, font=f)
+        d.text((cx - tw / 2, cy + r + 10), name, font=f, fill=ink if name != "Vacant" else mute)
+        if role:
+            f2 = font(FONT_R, 11); tw = d.textlength(role, font=f2)
+            d.text((cx - tw / 2, cy + r + 30), role, font=f2, fill=mute)
+        if tag == "23-0":
+            d.rounded_rectangle([cx - 30, cy - r - 26, cx + 30, cy - r - 4], radius=11, fill=(22, 163, 74))
+            f3 = font(FONT_B, 13); tw = d.textlength(tag, font=f3)
+            d.text((cx - tw / 2, cy - r - 23), tag, font=f3, fill=(255, 255, 255))
+    d.rounded_rectangle([22, 268, 618, 312], radius=12, fill=(255, 255, 255), outline=(203, 213, 225), width=1)
+    d.text((36, 274), "Next step: full Senate vote", font=font(FONT_B, 14), fill=ink)
+    d.text((36, 294), "Nominations generally must be resent if not confirmed before the new Congress in January", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 326), "Sources: Senate Agriculture Committee; The Block; CoinDesk · Seal: U.S. Senate (Wikimedia Commons, CC BY-SA 2.5)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Senate.svg", "license": "CC BY-SA 2.5", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Senate.svg", "credit": "U.S. Senate seal, Wikimedia Commons"},
+        {"file": "Senate Agriculture Committee release, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.agriculture.senate.gov/newsroom/rep/press/release/senate-ag-committee-advances-cftc-nominees", "credit": "Senate Agriculture Committee"},
+        {"file": "The Block, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148", "credit": "The Block"},
+        {"file": "CoinDesk, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; seal for identification only; no endorsement by the U.S. Senate or the CFTC implied."}
+
+
+def thumb_hut8_ai_lease():
+    """Hut 8 site swap diagram: about 200 MW site goes to an unnamed frontier AI tenant on an 18-year, $7.2B lease
+    (Hut 8 release, Dec. 1, 2026), and American Bitcoin's ~14.9 EH/s of miners move out for up to ~$460M
+    (American Bitcoin release / Form 8-K, Dec. 1, 2026). Hut 8 logo: Wikimedia Commons (CC BY 4.0, Hut 8 Mining Corp)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/ea/Hut_8_Logo.png", CACHE/"hut8-logo.png")).convert("RGBA")
+    base = gradient_bg(top=(240, 253, 250), bottom=(204, 251, 241))
+    d = Draw(base)
+    ink, mute, teal, orange, slate = (15, 23, 42), (71, 85, 105), (13, 148, 136), (234, 88, 12), (100, 116, 139)
+    d.rounded_rectangle([20, 16, 196, 74], radius=12, fill=(255, 255, 255))
+    paste_contain(base, logo, (28, 20, 160, 50), pad=0)
+    d = Draw(base)
+    d.text((214, 22), "Bitcoin mining power goes to AI", font=font(FONT_B, 20), fill=ink)
+    d.text((214, 50), "Dec. 1, 2026 · one site, two deals", font=font(FONT_R, 12), fill=mute)
+    # center site
+    d.rounded_rectangle([238, 112, 402, 252], radius=16, fill=(15, 23, 42))
+    d.text((256, 124), "HUT 8 SITES", font=font(FONT_B, 12), fill=(94, 234, 212))
+    d.text((254, 148), "~200 MW", font=font(FONT_B, 25), fill=(255, 255, 255))
+    d.text((256, 190), "of power already", font=font(FONT_R, 12), fill=(203, 213, 225))
+    d.text((256, 208), "connected", font=font(FONT_R, 12), fill=(203, 213, 225))
+    # left: miners out
+    d.rounded_rectangle([20, 104, 210, 262], radius=14, fill=(255, 255, 255), outline=orange, width=3)
+    d.text((34, 114), "AMERICAN BITCOIN", font=font(FONT_B, 12), fill=orange)
+    d.text((34, 134), "~14.9 EH/s", font=font(FONT_B, 24), fill=ink)
+    d.text((34, 166), "of miners move out", font=font(FONT_R, 12), fill=mute)
+    d.text((34, 192), "gets up to", font=font(FONT_R, 12), fill=mute)
+    d.text((34, 208), "~$460M", font=font(FONT_B, 28), fill=orange)
+    d.line([(234, 182), (214, 182)], fill=slate, width=3)
+    d.polygon([(214, 175), (214, 189), (204, 182)], fill=slate)
+    # right: AI tenant in
+    d.rounded_rectangle([430, 104, 620, 262], radius=14, fill=(255, 255, 255), outline=teal, width=3)
+    d.text((444, 114), "AI MODEL DEVELOPER", font=font(FONT_B, 12), fill=teal)
+    d.text((444, 134), "$7.2B", font=font(FONT_B, 30), fill=ink)
+    d.text((444, 172), "18-year lease", font=font(FONT_B, 14), fill=ink)
+    d.text((444, 194), "~$400M a year avg.", font=font(FONT_R, 12), fill=mute)
+    d.text((444, 212), "net operating income", font=font(FONT_R, 12), fill=mute)
+    d.text((444, 234), "build-out: Q2 2027", font=font(FONT_R, 12), fill=mute)
+    d.line([(406, 182), (420, 182)], fill=slate, width=3)
+    d.polygon([(420, 175), (420, 189), (430, 182)], fill=slate)
+    d.rounded_rectangle([20, 276, 620, 312], radius=10, fill=(19, 78, 74))
+    d.text((34, 285), "Tenant not named · ~$25M of American Bitcoin's payment is unconditional", font=font(FONT_B, 13), fill=(240, 253, 250))
+    d.text((20, 326), "Sources: Hut 8 and American Bitcoin releases, Form 8-K (Dec. 1, 2026) · Hut 8 logo: Wikimedia Commons, CC BY 4.0", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Hut_8_Logo.png", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Hut_8_Logo.png", "credit": "Hut 8 Mining Corp, via Wikimedia Commons (CC BY 4.0)"},
+        {"file": "Hut 8 press release, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its", "credit": "Hut 8"},
+        {"file": "American Bitcoin EX-99.1, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex99_1.htm", "credit": "American Bitcoin"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+def thumb_wlfi_debt_repaid():
+    """Purple 'debt down, pool still empty' board: World Liberty's Dolomite debt ~$31.3M (Nov. 29) to $7.4M (Dec. 1,
+    15:53 UTC), ~4.99B WLFI collateral returned, ~$24M repaid in nine payments, ~$82M of USD1 still stuck (Bitquery,
+    Dec. 1, 2026); WLFI Kraken record low $0.01229 (Nov. 30) and Dec. 1 high $0.01677 (public OHLC, read 19:05 UTC).
+    No logos."""
+    base = gradient_bg(top=(46, 16, 101), bottom=(17, 8, 38))
+    d = Draw(base)
+    ink, mute, lil, grn, red, amber = (250, 245, 255), (196, 181, 253), (167, 139, 250), (74, 222, 128), (248, 113, 113), (251, 191, 36)
+    d.text((24, 20), "WORLD LIBERTY ON DOLOMITE · DEC. 1, 2026", font=font(FONT_B, 13), fill=lil)
+    d.text((24, 42), "Its debt is down. The pool is still empty.", font=font(FONT_B, 21), fill=ink)
+    # debt bars
+    d.text((24, 88), "World Liberty's USD1 debt", font=font(FONT_R, 12), fill=mute)
+    x0, maxw = 24, 330
+    d.rounded_rectangle([x0, 108, x0 + maxw, 146], radius=10, fill=(91, 33, 182))
+    d.text((x0 + 12, 116), "~$31.3M · Nov. 29", font=font(FONT_B, 16), fill=ink)
+    w2 = maxw * 7.4 / 31.3
+    d.rounded_rectangle([x0, 156, x0 + w2, 194], radius=10, fill=grn)
+    d.text((x0 + w2 + 10, 164), "$7.4M · Dec. 1", font=font(FONT_B, 16), fill=grn)
+    d.text((24, 206), "~$24M repaid in 9 payments · 4.99B WLFI collateral returned", font=font(FONT_R, 11), fill=mute)
+    # stuck pool tile
+    d.rounded_rectangle([382, 86, 620, 222], radius=14, fill=(30, 10, 60), outline=red, width=3)
+    d.text((398, 98), "LENDERS' USD1 STILL STUCK", font=font(FONT_B, 11), fill=red)
+    d.text((398, 120), "~$82M", font=font(FONT_B, 42), fill=ink)
+    d.text((398, 176), "repaid coins left the pool", font=font(FONT_R, 12), fill=mute)
+    d.text((398, 194), "within about a minute", font=font(FONT_R, 12), fill=mute)
+    # WLFI price strip
+    d.rounded_rectangle([24, 236, 620, 306], radius=12, fill=(30, 10, 60))
+    d.text((40, 246), "WLFI on Kraken", font=font(FONT_B, 12), fill=lil)
+    d.text((40, 268), "record low", font=font(FONT_R, 11), fill=mute)
+    d.text((40, 282), "$0.01229 (Nov. 30)", font=font(FONT_B, 14), fill=red)
+    d.text((236, 268), "after the news", font=font(FONT_R, 11), fill=mute)
+    d.text((236, 282), "high $0.01677 (Dec. 1)", font=font(FONT_B, 14), fill=grn)
+    d.text((452, 268), "before the crash", font=font(FONT_R, 11), fill=mute)
+    d.text((452, 282), "~$0.042 (Nov. 27)", font=font(FONT_B, 14), fill=amber)
+    d.text((24, 326), "Sources: Bitquery on-chain analysis; World Liberty via CoinDesk (Dec. 1, 2026); Kraken WLFI/USD hourly OHLC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitquery investigation, Dec. 1, 2026", "license": "Facts cited", "url": "https://bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders", "credit": "Bitquery"},
+        {"file": "CoinDesk, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool", "credit": "CoinDesk"},
+        {"file": "Kraken public OHLC API WLFIUSD 1h", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=WLFIUSD&interval=60", "credit": "Kraken"},
+    ], "note": "Editorial illustration; no project or exchange logo."}
+
+
+
 BUILDERS = {
+    "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": thumb_hut8_ai_lease,
+    "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": thumb_wlfi_debt_repaid,
+    "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": thumb_btc_rebound_etf_calendar,
+    "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026": thumb_cftc_seats_senate_vote,
+    "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": thumb_tmtg_paid_off,
+    "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026": thumb_anthropic_lattice,
     "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": thumb_btc_worst_month_2022,
     "galaxy-led-group-buys-103-million-sky-to-unfreeze-stusds-pool-nov-2026": thumb_sky_galaxy_deal,
     "strategy-buys-1195-bitcoin-71-5-million-msci-exit-nov-2026": thumb_mstr_1195_msci,

@@ -1,0 +1,61 @@
+title: Anthropic's AI-found attack on post-quantum encryption is real, but experts say bitcoin is not affected
+page_title: Anthropic's lattice crypto papers: what it means for bitcoin
+description: Anthropic released papers on Nov. 30 describing a theoretical quantum attack on lattice-based post-quantum encryption. Cryptographers call its cost "galactic" and say bitcoin's signatures use different math and are not affected.
+og_description: Anthropic published theoretical papers on lattice cryptography on Nov. 30. A review group of top cryptographers says the attack is far from practical, and bitcoin developers say it has no impact on bitcoin's ECDSA and Schnorr signatures.
+label: Security
+summary: After two weeks of rumors that AI had broken encryption, Anthropic released its findings on Monday. They describe a theoretical quantum attack on lattice-based cryptography, the math behind new post-quantum standards. Leading cryptographers say the attack is far beyond practical reach, and bitcoin developers say it does not touch the signatures that protect bitcoin.
+===
+
+After two weeks of online rumors that artificial intelligence (AI) had cracked encryption, AI company Anthropic released its findings on Monday, Nov. 30. The papers describe a theoretical attack on <strong>lattice-based cryptography</strong>, a family of math problems behind new "post-quantum" security standards. They do not break the cryptography that protects bitcoin today.
+
+"The results do not have practical, real-world consequences for today's security systems," Anthropic wrote in a post on X, as reported by [WIRED](L2). The company said the work was part of its effort to evaluate its models and make cryptographic security harder to attack.
+
+!takeaways
+- Anthropic's papers describe a quantum algorithm that attacks certain structured lattice problems used in the NIST standards ML-KEM and ML-DSA.
+- An independent group of top cryptographers says the attack's cost is "galactic," far beyond anything practical, and recommends continuing the move to post-quantum cryptography.
+- Bitcoin signs transactions with ECDSA and Schnorr signatures on elliptic curves, not lattices, and mines with SHA-256.
+- Bitcoin developers say the result has "zero impact" on bitcoin; its leading post-quantum ideas use hash-based signatures instead.
+
+!figure:fact
+
+## What Anthropic found
+
+The work targets lattice cryptography, which is meant to stay secure even against future quantum computers. Anthropic first shared the results with several experts on Nov. 16, according to an [initial assessment](L1) by the Cryptography Incident Review Group (CIRG), a group of well-known cryptographers that [formed on Sunday](/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026).
+
+The headline result is a quantum algorithm that attacks some versions of the Ring-LWE and Module-LWE problems much faster, in theory, than experts believed possible. Those problems sit under ML-KEM and ML-DSA, two standards from the U.S. National Institute of Standards and Technology (NIST) that governments and tech companies have started to adopt.
+
+But the attack only works on a large quantum computer, and its cost is enormous. Against the smallest settings of the NIST standards, it needs "vastly more computation" than older attacks that were already out of reach, the CIRG wrote. Even 2 to the power of 1,000 quantum operations would be "far below its cost," the group said. Anthropic said it found no improvement in attacks using ordinary computers.
+
+## Why bitcoin is not affected
+
+Bitcoin does not use lattice cryptography at all. Transactions are signed with ECDSA and, since the 2021 Taproot upgrade, Schnorr signatures on an elliptic curve called secp256k1, while mining uses the SHA-256 hash function, [Bitcoin Magazine](L4) explained.
+
+"This paper has zero impact to Bitcoin," Rob Hamilton, a Bitcoin Core contributor and CEO of custody firm AnchorWatch, told [CoinDesk](L3). He noted that bitcoin developers exploring quantum defenses have focused on hash-based signatures, which rely on the same kind of math bitcoin already uses for mining.
+
+!mid_cta
+
+!figure:compare
+
+The long-term quantum question for bitcoin has not changed. A powerful enough quantum computer could in theory break elliptic-curve signatures, and that would happen before lattice systems fell, Zcash cryptographer Dev Ojha told CoinDesk. "The elliptic curves will break first," he said. "It just means that 128-bit lattice encryption isn't secure enough for long-term safety." No such quantum computer is known to exist today.
+
+## A blow to some plans, not to your wallet
+
+The result matters most for the post-quantum transition. The CIRG said it is reasonable to expect the attack to improve, and it urged users of the NIST standards to pick the highest security level they can, to combine schemes based on different math ("hybrids"), and to build systems that can swap out a scheme quickly. It still recommended continuing the switch, because today's systems can be broken with far fewer quantum resources than this new attack needs.
+
+"For a lay person, there's nothing they need to immediately worry about," Martin Albrecht, a cryptography professor at King's College London, told WIRED.
+
+## What it means for you
+
+Nothing in the published findings calls for bitcoin holders to move their coins, whether you keep them on an exchange such as [Coinbase](REF) or in your own wallet. Be wary of anyone who uses headlines like these to rush you into sending crypto to a "safe" new address; that is a common scam pattern. The rumors did add to a nervous mood: bitcoin traded near $59,350 on Kraken on Monday evening after a November slide of about 24%. Crypto is volatile, and this is not financial advice.
+
+## What to watch next
+
+- Expert reviews of Anthropic's papers and any improved versions of the attack.
+- Whether NIST speeds up standardizing post-quantum schemes based on other kinds of math, as the CIRG urged.
+- Progress on bitcoin's post-quantum proposals, which favor hash-based signatures.
+
+!soft: New to self-custody? Read [what a crypto wallet is: custodial vs. self-custody](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
