@@ -275,6 +275,27 @@ def default_card(coin: dict | None):
     finish(im, OUT / f"{coin['slug'] if coin else 'index'}.jpg")
 
 
+def portfolio_card():
+    """Preview of /portfolio (assets/og/portfolio.jpg): no numbers, so it never goes stale."""
+    im = canvas()
+    d = ImageDraw.Draw(im, "RGBA")
+    brand(d)
+    d.text((W * S - 64 * S, 60 * S), "PLAINBTC.COM/PORTFOLIO", font=font(MONO_B, 17), fill=MUTED, anchor="ra")
+    d.text((64 * S, 140 * S), "Crypto portfolio", font=font(SERIF, 84, 800), fill=CREAM)
+    d.text((64 * S, 236 * S), "tracker", font=font(SERIF, 84, 800), fill=ORANGE)
+    d.text((64 * S, 360 * S), "Profit & loss · 400 coins · live prices", font=font(SANS_B, 30), fill=CREAM)
+    d.text((64 * S, 404 * S), "Import from Coinbase and CoinMarketCap", font=font(SANS, 26), fill=MUTED)
+    x = 92
+    for c in COINS:
+        coin_mark(im, c, x, 520, 28)
+        x += 80
+    d = ImageDraw.Draw(im, "RGBA")
+    # a rising line on the right, the brand motif resolving upward
+    pts = [(760, 330), (800, 300), (840, 316), (880, 270), (920, 285), (960, 230), (1000, 245), (1040, 190), (1136, 150)]
+    d.line([(x0 * S, y0 * S) for x0, y0 in pts], fill=UP, width=5 * S, joint="curve")
+    finish(im, ROOT / "assets/og/portfolio.jpg")
+
+
 def live_card(coin: dict, data: dict, lang: str) -> Path:
     s = strings(lang)
     im = canvas()
@@ -344,10 +365,13 @@ def main():
     ap.add_argument("coin", nargs="?", help="coin slug or symbol, e.g. bitcoin or btc")
     ap.add_argument("--lang", default="en", choices=sorted(LANGS))
     ap.add_argument("--defaults", action="store_true", help="render the evergreen preview of every price page")
+    ap.add_argument("--portfolio", action="store_true", help="render the preview of /portfolio")
     ap.add_argument("--movers", action="store_true", help="cards for every coin that moved at least --threshold %% in 24 h")
     ap.add_argument("--threshold", type=float, default=5.0)
     a = ap.parse_args()
-    if a.defaults:
+    if a.portfolio:
+        portfolio_card()
+    elif a.defaults:
         default_card(None)
         for c in COINS:
             default_card(c)

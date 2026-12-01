@@ -1157,3 +1157,137 @@ tr.row-link:focus-within { background: color-mix(in srgb, var(--accent) 8%, tran
 .chip-chg[data-dir="up"] { color: var(--ok); }
 .chip-chg[data-dir="down"] { color: var(--err); }
 .chip-arrow { color: var(--accent-ink); }
+
+/* ------------------------------------------------------------------ /portfolio (assets/portfolio.js) */
+.pf-hero h1 { margin: 0 0 0.6rem; font-size: clamp(2rem, 4.8vw, 3.2rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.028em; }
+:lang(ja) .pf-hero h1, :lang(ko) .pf-hero h1 { line-height: 1.25; letter-spacing: -0.01em; }
+.pf-app { margin-top: clamp(18px, 3vw, 32px); min-height: 320px; }
+.pf-app[aria-busy="true"] { opacity: 0.6; }
+.card-like { background: var(--card); border: 1px solid var(--line); border-radius: calc(var(--radius) + 4px); box-shadow: var(--shadow); }
+.pf-muted { color: var(--muted); }
+.pf-login { max-width: 480px; padding: clamp(22px, 3vw, 34px); }
+.pf-login h2 { margin: 0 0 0.4rem; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+.pf-form { display: flex; flex-direction: column; gap: 0.9rem; margin-top: 1rem; }
+.pf-field { display: flex; flex-direction: column; gap: 0.35rem; position: relative; }
+.pf-field > span { font: 600 0.66rem/1 var(--mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.pf-field input, .pf-field select {
+  min-height: 44px; padding: 0.55rem 0.8rem; border: 1px solid var(--line-2); border-radius: 10px; background: var(--paper);
+  color: var(--ink); font: 500 0.98rem var(--mono); color-scheme: inherit; width: 100%;
+}
+.pf-field input:focus, .pf-field select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.pf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; }
+.pf-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+.pf-grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; margin-top: 0.8rem; }
+.pf-link { border: 0; background: none; padding: 0.2rem 0; color: var(--accent-ink); font: 700 0.74rem/1.2 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; text-align: left; }
+.pf-link:hover { text-decoration: underline; }
+.pf-danger { color: var(--err); }
+.pf-msg { min-height: 1.2em; margin: 0; color: var(--err); font-size: 0.92rem; }
+.pf-msg:empty { min-height: 0; }
+.pf-note { margin: 0.6rem 0 0; font-size: 0.82rem; color: var(--muted); }
+.pf-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(16px, 2.6vw, 32px); align-items: start; }
+.pf-side { position: sticky; top: calc(var(--header-h) + 16px); display: flex; flex-direction: column; gap: 6px; }
+.pf-side-head { margin: 0 0 4px; font: 700 0.66rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.pf-side-list { display: flex; flex-direction: column; gap: 4px; }
+.pf-side-item {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; width: 100%; padding: 0.7rem 0.85rem; border-radius: 12px;
+  border: 1px solid transparent; background: transparent; color: var(--ink); cursor: pointer; text-align: left; font: inherit;
+}
+.pf-side-item:hover { background: var(--paper-2); }
+.pf-side-item[aria-current="true"] { background: var(--card); border-color: var(--line); box-shadow: var(--shadow); }
+.pf-side-name { font-weight: 700; }
+.pf-side-val { font: 600 0.8rem/1 var(--mono); color: var(--muted); }
+.pf-account { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.85rem; overflow-wrap: anywhere; }
+.pf-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; }
+.pf-kicker { margin: 0; font: 700 0.7rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.pf-balance { margin: 0.35rem 0 0.2rem; font: 800 clamp(2.2rem, 5.4vw, 3.6rem)/1 var(--mono); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.pf-change { margin: 0; font: 700 0.95rem/1.3 var(--mono); }
+.pf-change small { color: var(--muted); font-weight: 600; }
+.pf-app [data-dir="up"] { color: var(--ok); }
+.pf-app [data-dir="down"] { color: var(--err); }
+.pf-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pf-buttons .btn { padding: 0.7rem 1rem; font-size: 0.72rem; }
+.pf-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 1.4rem; }
+.pf-card { display: flex; flex-direction: column; gap: 0.35rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); min-width: 0; }
+.pf-card > span { font: 600 0.64rem/1.3 var(--mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.pf-card strong { display: flex; align-items: center; gap: 0.4rem; font: 800 1.15rem/1.2 var(--mono); overflow-wrap: anywhere; }
+.pf-card small { font: 600 0.78rem/1.2 var(--mono); color: var(--muted); }
+.pf-charts { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 12px; margin-top: 12px; }
+.pf-chart, .pf-alloc { margin: 0; padding: 1rem 1.1rem; }
+.pf-chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.pf-chart figcaption, .pf-alloc figcaption { font: 700 0.7rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.pf-chart .period-tabs { margin: 0; }
+.pf-chart-box { position: relative; height: 200px; margin-top: 0.6rem; cursor: crosshair; touch-action: pan-y; --spark: var(--muted); }
+.pf-chart-box[data-dir="up"] { --spark: var(--up, var(--ok)); }
+.pf-chart-box[data-dir="down"] { --spark: var(--down, var(--err)); }
+.pf-chart-box svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.pf-line { fill: none; stroke: var(--spark); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.pf-area { fill: var(--spark); opacity: 0.12; }
+.pf-chart[aria-busy="true"] .pf-chart-box { opacity: 0.5; }
+.pf-chart-box::before, .pf-chart-box::after { content: ""; position: absolute; pointer-events: none; opacity: 0; }
+.pf-chart-box::before { top: 0; bottom: 0; left: var(--cx, 0); width: 1px; background: var(--line-2); }
+.pf-chart-box::after { left: var(--cx, 0); top: var(--cy, 0); width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--spark); box-shadow: 0 0 0 3px var(--card); }
+.pf-chart-box.hovering::before, .pf-chart-box.hovering::after { opacity: 1; }
+.pf-chart-empty { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; text-align: center; }
+.pf-donut { display: flex; align-items: center; gap: 1rem; margin-top: 0.8rem; flex-wrap: wrap; }
+.pf-donut svg { flex: none; }
+.pf-donut ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; min-width: 120px; }
+.pf-donut li { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 0.5rem; font: 600 0.8rem/1.2 var(--mono); }
+.pf-donut i { width: 10px; height: 10px; border-radius: 3px; }
+.pf-table-head h2 { margin: clamp(26px, 4vw, 40px) 0 0.8rem; font-size: clamp(1.4rem, 2.6vw, 1.8rem); font-weight: 750; }
+.pf-table td small, .pf-table th small, .pf-tx-table small { display: block; margin-top: 0.15rem; font: 500 0.74rem/1.3 var(--mono); color: var(--muted); }
+.pf-table td.num strong { font-weight: 700; }
+.pf-coin { display: inline-flex; align-items: center; gap: 0.65rem; border: 0; background: none; padding: 0; color: inherit; font: inherit; cursor: pointer; text-align: left; }
+.pf-coin strong { display: block; }
+.pf-logo { flex: none; display: inline-grid; place-items: center; border-radius: 50%; object-fit: contain; vertical-align: middle; }
+.pf-logo-letter { background: hsl(var(--h) 55% 45%); color: #fff; font: 800 0.8rem/1 var(--mono); }
+.pf-actions { white-space: nowrap; text-align: right; }
+.pf-icon { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; font: 700 1rem/1 var(--mono); }
+.pf-icon:hover { border-color: var(--accent); }
+.pf-empty { padding: 1.6rem; text-align: center; }
+.pf-empty .pf-buttons { justify-content: center; }
+.pf-dialog {
+  width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 40px); margin: auto; padding: clamp(18px, 3vw, 28px); overflow-y: auto;
+  border: 1px solid var(--line-2); border-radius: calc(var(--radius) + 6px); background: var(--paper); color: var(--ink); box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.45);
+}
+.pf-dialog.pf-wide { width: min(820px, calc(100vw - 24px)); }
+.pf-dialog::backdrop { background: rgba(8, 14, 29, 0.55); backdrop-filter: blur(3px); }
+.pf-dialog h2 { margin: 0 2rem 0.8rem 0; font-size: 1.4rem; font-weight: 800; }
+.pf-dialog-coin { display: flex; align-items: center; gap: 0.6rem; }
+.pf-dialog-coin small { font: 600 0.8rem var(--mono); color: var(--muted); }
+.pf-close { position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.pf-tabs { display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: var(--paper-2); }
+.pf-tabs button { flex: 1; border: 0; background: transparent; padding: 0.6rem; border-radius: 9px; color: var(--muted); font: 700 0.78rem/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }
+.pf-tabs button[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(11, 22, 48, 0.12); }
+.pf-coin-list { position: absolute; z-index: 5; top: 100%; left: 0; right: 0; margin: 4px 0 0; padding: 4px; list-style: none; background: var(--card); border: 1px solid var(--line-2); border-radius: 12px; box-shadow: var(--shadow); max-height: 280px; overflow-y: auto; }
+.pf-coin-list button { display: flex; align-items: center; gap: 0.6rem; width: 100%; padding: 0.5rem 0.6rem; border: 0; border-radius: 8px; background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.pf-coin-list button:hover { background: var(--paper-2); }
+.pf-coin-list small { margin-left: auto; font: 600 0.72rem var(--mono); color: var(--muted); }
+.pf-total { display: flex; justify-content: space-between; margin: 0; padding-top: 0.6rem; border-top: 1px dashed var(--line); font-family: var(--mono); }
+.pf-howto { margin: 0.6rem 0 1rem; padding-left: 1.1rem; font-size: 0.92rem; color: var(--ink-2); }
+.pf-howto li { margin-bottom: 0.3rem; }
+.pf-drop { display: grid; place-items: center; min-height: 110px; padding: 1rem; border: 2px dashed var(--line-2); border-radius: var(--radius); background: var(--card); color: var(--ink-2); font-weight: 700; text-align: center; cursor: pointer; transition: border-color 0.2s, background-color 0.2s; }
+.pf-drop:hover, .pf-drop.over { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--card)); }
+.pf-detected { margin: 1rem 0 0.4rem; font: 700 0.85rem var(--mono); }
+.pf-mapping summary { cursor: pointer; font: 700 0.74rem var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); }
+.pf-summary { margin: 1rem 0; padding: 0.9rem 1rem; list-style: none; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.92rem; }
+.pf-warn { color: var(--accent-ink); }
+.pf-toast { position: fixed; z-index: 50; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 0.8rem 1.1rem; border-radius: 12px; background: var(--ink); color: var(--paper); font-weight: 600; box-shadow: var(--shadow); max-width: calc(100vw - 32px); }
+.pf-feature-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.pf-feature-list li { display: flex; flex-direction: column; gap: 0.35rem; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.pf-feature-list span { color: var(--ink-2); font-size: 0.95rem; }
+.pf-how { padding-left: 1.3rem; }
+.pf-how li { margin-bottom: 0.7rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 900px) {
+  .pf-layout { grid-template-columns: minmax(0, 1fr); }
+  .pf-side { position: static; }
+  .pf-side-list { flex-direction: row; overflow-x: auto; scrollbar-width: none; }
+  .pf-side-item { flex: none; width: auto; min-width: 150px; }
+  .pf-account { flex-direction: row; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.4rem; padding-top: 0.6rem; }
+  .pf-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pf-charts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .pf-grid2, .pf-grid3 { grid-template-columns: minmax(0, 1fr); }
+  .pf-buttons .btn { flex: 1 1 auto; }
+}

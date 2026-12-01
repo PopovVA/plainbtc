@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.07fa066ca3.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (한국어)" href="/ko/feed.xml">
+  <title>무료 암호화폐 포트폴리오 트래커: 손익 계산, 코인베이스·코인마켓캡에서 가져오기 | PlainBTC</title>
+  <meta name="description" content="암호화폐 포트폴리오를 무료로 관리하세요. 약 400개 코인의 실시간 시세, 손익, 평균 매수가, 비중, 추이를 보여 주며 코인베이스나 코인마켓캡 CSV에서 거래를 한 번에 가져올 수 있습니다.">
+  <link rel="canonical" href="https://plainbtc.com/ko/portfolio/">
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/portfolio/">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/portfolio/">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/portfolio/">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/portfolio/">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/portfolio/">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/portfolio/">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/portfolio/">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/portfolio/">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/portfolio/">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/portfolio/">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/portfolio/">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="무료 암호화폐 포트폴리오 트래커">
+  <meta property="og:description" content="암호화폐 포트폴리오를 무료로 관리하세요. 약 400개 코인의 실시간 시세, 손익, 평균 매수가, 비중, 추이를 보여 주며 코인베이스나 코인마켓캡 CSV에서 거래를 한 번에 가져올 수 있습니다.">
+  <meta property="og:url" content="https://plainbtc.com/ko/portfolio/">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/portfolio.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="무료 암호화폐 포트폴리오 트래커">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lean_redfield">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/portfolio.jpg">
+  <meta name="twitter:title" content="무료 암호화폐 포트폴리오 트래커">
+  <meta name="twitter:description" content="암호화폐 포트폴리오를 무료로 관리하세요. 약 400개 코인의 실시간 시세, 손익, 평균 매수가, 비중, 추이를 보여 주며 코인베이스나 코인마켓캡 CSV에서 거래를 한 번에 가져올 수 있습니다.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "무료 암호화폐 포트폴리오 트래커",
+    "url": "https://plainbtc.com/ko/portfolio/",
+    "description": "암호화폐 포트폴리오를 무료로 관리하세요. 약 400개 코인의 실시간 시세, 손익, 평균 매수가, 비중, 추이를 보여 주며 코인베이스나 코인마켓캡 CSV에서 거래를 한 번에 가져올 수 있습니다.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "ko",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/lean_redfield"
+      ]
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PlainBTC",
+        "item": "https://plainbtc.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "포트폴리오",
+        "item": "https://plainbtc.com/ko/portfolio/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ko",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "포트폴리오 트래커는 무료인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 유료 요금제나 광고가 없습니다. 로그인에는 이메일 주소만 있으면 됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "거래소 계정에 접근해야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. API 키나 비밀번호를 줄 필요가 없습니다. 거래를 직접 입력하거나 내려받은 CSV를 올리면 됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "손익은 어떻게 계산하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "코인마켓캡과 같은 평균 단가 방식입니다. 매수할 때마다 평균 매수가가 바뀌고, 매도하면 매도가와 평균 매수가의 차이를 실현 손익으로 기록하며, 남은 보유분은 현재 시세로 평가합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "시세는 어디서 가져오나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "코인베이스 공개 시장 데이터에서 30초마다 가져옵니다. 차트는 OKX, 바이낸스, 코인베이스의 일봉과 시간봉을 사용합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "데이터는 어떻게 삭제하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "로그인한 뒤 '계정 삭제'를 누르면 계정, 포트폴리오, 모든 거래가 영구 삭제됩니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="메뉴">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ko/#articles">기사</a>
+        <a href="/ko/#guides">가이드</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/" aria-current="page">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/portfolio/" lang="en" hreflang="en">English</a></li><li><a href="/es/portfolio/" lang="es" hreflang="es">Español</a></li><li><a href="/pt/portfolio/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/portfolio/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/portfolio/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/portfolio/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/portfolio/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/portfolio/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/portfolio/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/portfolio/" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
+  </header>
+
+  <main class="prices-page portfolio-page" id="main">
+    <div class="wrap">
+      <!-- i18n:crumbs -->
+      <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">포트폴리오</span></nav>
+      <!-- /i18n:crumbs -->
+      <header class="pf-hero">
+        <h1>암호화폐 포트폴리오 트래커</h1>
+        <p class="price-lead">매수, 매도, 이체를 직접 입력하거나 코인베이스·코인마켓캡에서 가져오면, 지금 평가액과 매수에 쓴 금액, 수익과 손실을 한눈에 볼 수 있습니다.</p>
+      </header>
+      <div id="pf-app" class="pf-app" aria-live="polite"><p class="pf-muted pf-loading">…</p></div>
+      <noscript><p class="disclosure">JavaScript is required for the portfolio tracker.</p></noscript>
+      <script type="application/json" id="pf-strings">{"login_title": "포트폴리오 로그인", "login_text": "비밀번호 없이 6자리 코드를 이메일로 보내 드립니다. 처음 로그인하면 계정이 만들어집니다.", "email": "이메일", "send_code": "코드 받기", "sending": "보내는 중…", "code": "이메일로 받은 코드", "code_sent": "{email}(으)로 코드를 보냈습니다. 10분 동안 유효하며, 메일이 없으면 스팸함을 확인하세요.", "sign_in": "로그인", "other_email": "다른 이메일 사용", "login_note": "로그인하면 90일 동안 로그인 상태를 유지하는 쿠키 하나가 저장됩니다. 그 밖에는 추적하지 않습니다.", "default_portfolio": "내 포트폴리오", "my_portfolios": "내 포트폴리오", "all_portfolios": "전체 포트폴리오", "create_portfolio": "포트폴리오 만들기", "edit_portfolio": "포트폴리오 편집", "delete_portfolio": "포트폴리오 삭제", "portfolio": "포트폴리오", "portfolio_name": "포트폴리오 이름", "new_portfolio": "새 포트폴리오", "create": "만들기", "save": "저장", "delete": "삭제", "edit": "편집", "close": "닫기", "sign_out": "로그아웃", "delete_account": "계정 삭제", "delete_word": "삭제", "confirm_delete_account": "계정, 모든 포트폴리오, 모든 거래가 영구 삭제됩니다. 확인하려면 {word}을(를) 입력하세요.", "account_deleted": "계정과 모든 데이터가 삭제되었습니다.", "h24": "24시간", "total_pl": "누적 손익", "invested": "총 투자금", "realized": "실현 손익", "best": "최고 수익 코인", "worst": "최저 수익 코인", "history": "포트폴리오 가치", "allocation": "비중", "other": "기타", "chart_empty": "거래를 추가하면 차트가 나타납니다.", "p_24h": "24시간", "p_7d": "7일", "p_30d": "30일", "p_90d": "90일", "p_1y": "1년", "assets": "보유 자산", "col_name": "이름", "col_price": "가격", "col_holdings": "보유량", "col_avg": "평균 매수가", "col_pl": "손익", "col_actions": "작업", "col_type": "유형", "no_price": "이 코인은 실시간 시세가 없습니다", "empty": "포트폴리오가 비어 있습니다. 첫 거래를 추가하거나 코인베이스·코인마켓캡 CSV를 가져오세요.", "add_transaction": "거래 추가", "edit_transaction": "거래 편집", "view_transactions": "거래 내역", "remove_coin": "포트폴리오에서 코인 제거", "type_buy": "매수", "type_sell": "매도", "type_transfer": "이체", "type_transfer_in": "입금 이체", "type_transfer_out": "출금 이체", "transfer_in": "입금", "transfer_out": "출금", "direction": "방향", "coin": "코인", "search_coin": "검색: BTC, 이더, 솔라나…", "quantity": "수량", "price_per_coin": "코인당 가격(USD)", "price_optional": "코인당 취득가(USD, 선택)", "date": "날짜와 시간", "fee": "수수료(USD)", "note": "메모", "total": "합계", "confirm_delete_tx": "이 거래를 삭제할까요?", "confirm_remove_coin": "{coin}과(와) 모든 거래를 이 포트폴리오에서 제거할까요?", "confirm_delete_portfolio": "'{name}' 포트폴리오와 모든 거래를 삭제할까요?", "import": "가져오기", "import_title": "거래 가져오기", "import_text": "CSV 파일을 올려 주세요. 파일은 브라우저에서 읽고 거래 정보만 보냅니다.", "howto_coinbase": "프로필 > Statements 또는 Reports > Transaction history > CSV.", "howto_cmc": "포트폴리오 > 내보내기 > CSV.", "howto_other": "코인, 날짜, 수량 열이 있는 CSV면 됩니다. 아래에서 열을 맞출 수 있습니다.", "other_csv": "기타 CSV", "choose_file": "CSV 파일을 선택하거나 여기에 끌어다 놓으세요", "detected": "형식: {source}, {rows}행.", "columns": "열", "map_sym": "코인", "map_type": "유형", "map_qty": "수량", "map_price": "코인당 가격", "map_total": "합계", "map_fee": "수수료", "map_date": "날짜", "map_note": "메모", "will_import": "건의 거래를 가져옵니다", "coins_found": "코인", "unknown_coins": "실시간 시세가 없는 코인: {coins}. 가져오기는 되지만 코인베이스에 상장되기 전까지 평가액은 0으로 표시됩니다.", "skipped_rows": "{n}행을 건너뜁니다(법정화폐 입금, 알 수 없는 유형, 데이터 누락).", "details": "자세히", "row": "행", "skip_convert": "메모에 수량이 없는 전환", "skip_type": "알 수 없는 유형 '{type}'", "skip_fiat": "{coin}은(는) 법정화폐이며 코인이 아닙니다", "skip_qty": "수량 없음", "skip_date": "날짜를 읽을 수 없음", "import_into": "가져올 포트폴리오", "imported": "가져온 거래", "import_n": "{n}건 가져오기", "importing": "가져오는 중… {done} / {n}", "imported_n": "{n}건의 거래를 가져왔습니다.", "duplicates": "{n}건은 이미 있어서 건너뛰었습니다.", "export": "내보내기", "export_title": "내보내기", "export_text": "이 포트폴리오를 CSV로 내려받습니다. 거래 파일은 여기로 다시 가져올 수 있습니다.", "export_tx_csv": "거래(CSV)", "export_holdings_csv": "보유 자산(CSV)", "err_email": "올바른 이메일 주소를 입력하세요.", "err_invalid_email": "올바른 이메일 주소를 입력하세요.", "err_invalid_code": "코드가 맞지 않습니다. 가장 최근 메일을 확인하세요.", "err_expired": "코드가 만료되었습니다. 새 코드를 요청하세요.", "err_too_many_attempts": "틀린 코드를 너무 많이 입력했습니다. 새 코드를 요청하세요.", "err_too_soon": "방금 코드를 보냈습니다. 1분 뒤에 다시 요청하세요.", "err_rate_limited": "요청이 너무 많습니다. 1시간 뒤에 다시 시도하세요.", "err_mail_not_configured": "로그인 메일이 아직 켜지지 않았습니다. 잠시 뒤에 다시 시도하세요.", "err_mail_failed": "메일을 보내지 못했습니다. 다시 시도하세요.", "err_storage": "포트폴리오 서비스를 지금 사용할 수 없습니다. 잠시 뒤에 다시 시도하세요.", "err_storage_unavailable": "포트폴리오 서비스를 지금 사용할 수 없습니다. 잠시 뒤에 다시 시도하세요.", "err_name_required": "이름을 입력하세요.", "err_too_many_portfolios": "포트폴리오는 20개까지 만들 수 있습니다.", "err_too_many_transactions": "거래는 20,000건까지 저장할 수 있습니다.", "err_generic": "문제가 발생했습니다. 다시 시도하세요.", "err_coin": "코인을 선택하세요.", "err_number": "숫자를 확인하세요.", "err_price": "코인당 가격을 입력하세요.", "err_csv": "거래 CSV가 아닌 것 같습니다.", "err_mapping": "최소한 코인, 수량, 날짜 열을 선택하세요."}</script>
+      <section class="price-section pf-features" aria-label="무료 암호화폐 포트폴리오 트래커">
+        <ul class="pf-feature-list">
+          <li><strong>약 400개 코인 실시간 시세</strong><span>코인베이스에서 달러로 거래되는 모든 코인, 비트코인·이더부터 신규 상장까지 30초마다 업데이트합니다.</span></li>
+          <li><strong>정확한 손익 계산</strong><span>평균 매수가, 매도로 확정된 실현 손익, 보유분의 미실현 손익을 코인별로, 포트폴리오 전체로 보여 줍니다.</span></li>
+          <li><strong>코인베이스·코인마켓캡에서 가져오기</strong><span>코인베이스에서 내려받은 CSV나 코인마켓캡에서 내보낸 CSV를 올리세요. 다른 CSV도 열만 맞추면 됩니다.</span></li>
+          <li><strong>여러 포트폴리오</strong><span>거래소, 지갑, 전략별로 나누고 한꺼번에 볼 수 있습니다.</span></li>
+          <li><strong>언제든 내보내기</strong><span>거래와 보유 자산을 CSV로 내려받으세요. 데이터는 여러분의 것이며 계정은 클릭 한 번으로 삭제할 수 있습니다.</span></li>
+        </ul>
+      </section>
+      <div class="price-prose">
+        <h2>거래 가져오는 방법</h2>
+        <ol class="pf-how">
+          <li>코인베이스: coinbase.com에서 프로필 메뉴를 열고 Statements 또는 Reports(일부 지역은 Taxes &gt; Documents)에서 Transaction history를 CSV 형식으로 골라 내려받습니다.</li>
+          <li>코인마켓캡: 포트폴리오를 열고 내보내기 기능에서 CSV를 골라 내려받습니다.</li>
+          <li>이 페이지: 로그인한 뒤 '가져오기'를 누르고 파일을 골라 미리보기를 확인합니다. 같은 파일을 다시 가져오면 중복은 건너뜁니다.</li>
+        </ol>
+        <h2>자주 묻는 질문</h2>
+        <details class="faq-item">
+          <summary>포트폴리오 트래커는 무료인가요?</summary>
+          <p>네. 유료 요금제나 광고가 없습니다. 로그인에는 이메일 주소만 있으면 됩니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>거래소 계정에 접근해야 하나요?</summary>
+          <p>아니요. API 키나 비밀번호를 줄 필요가 없습니다. 거래를 직접 입력하거나 내려받은 CSV를 올리면 됩니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>손익은 어떻게 계산하나요?</summary>
+          <p>코인마켓캡과 같은 평균 단가 방식입니다. 매수할 때마다 평균 매수가가 바뀌고, 매도하면 매도가와 평균 매수가의 차이를 실현 손익으로 기록하며, 남은 보유분은 현재 시세로 평가합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>시세는 어디서 가져오나요?</summary>
+          <p>코인베이스 공개 시장 데이터에서 30초마다 가져옵니다. 차트는 OKX, 바이낸스, 코인베이스의 일봉과 시간봉을 사용합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>데이터는 어떻게 삭제하나요?</summary>
+          <p>로그인한 뒤 '계정 삭제'를 누르면 계정, 포트폴리오, 모든 거래가 영구 삭제됩니다.</p>
+        </details>
+      </div>
+      <aside class="disclosure price-disclosure"><strong>투자·세무 조언이 아닙니다.</strong> 수치는 입력한 거래와 지연될 수 있는 시장 가격을 바탕으로 한 추정치입니다. 중요한 금액은 거래소 내역과 대조하세요.</aside>
+    </div>
+  </main>
+  <script src="/assets/portfolio.d69df345a7.js" defer></script>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ko/">홈</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+        <a href="/ko/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="커뮤니티 링크"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/portfolio/" lang="en" hreflang="en">English</a> <a href="/es/portfolio/" lang="es" hreflang="es">Español</a> <a href="/pt/portfolio/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/portfolio/" lang="fr" hreflang="fr">Français</a> <a href="/de/portfolio/" lang="de" hreflang="de">Deutsch</a> <a href="/ru/portfolio/" lang="ru" hreflang="ru">Русский</a> <a href="/tr/portfolio/" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/portfolio/" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/portfolio/" lang="ja" hreflang="ja">日本語</a> <a href="/ko/portfolio/" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

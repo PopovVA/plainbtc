@@ -99,9 +99,9 @@ def file_for(url_path: str) -> Path | None:
 
 def pages() -> list[Path]:
     out = [ROOT / "index.html", ROOT / "about.html", ROOT / "disclosure.html"]
-    out += sorted((ROOT / "articles").glob("*.html")) + sorted((ROOT / "prices").glob("*.html"))
+    out += sorted((ROOT / "articles").glob("*.html")) + sorted((ROOT / "prices").glob("*.html")) + sorted((ROOT / "portfolio").glob("*.html"))
     for l in LANGS[1:]:
-        out += sorted((ROOT / l).glob("*.html")) + sorted((ROOT / l / "articles").glob("*.html")) + sorted((ROOT / l / "prices").glob("*.html"))
+        out += sorted((ROOT / l).glob("*.html")) + sorted((ROOT / l / "articles").glob("*.html")) + sorted((ROOT / l / "prices").glob("*.html")) + sorted((ROOT / l / "portfolio").glob("*.html"))
     return [p for p in out if p.exists()]
 
 
@@ -197,6 +197,9 @@ def main() -> int:
         if "/articles/" in url:
             if not ({"NewsArticle", "Article"} & set(types)) or "BreadcrumbList" not in types:
                 err(f"article needs (News)Article + BreadcrumbList JSON-LD, has {types}")
+        elif "/portfolio/" in url:
+            if "WebApplication" not in types or "BreadcrumbList" not in types:
+                err(f"portfolio page needs WebApplication + BreadcrumbList JSON-LD, has {types}")
         elif "/prices/" in url:
             if "BreadcrumbList" not in types or not ({"WebPage", "CollectionPage"} & set(types)):
                 err(f"price page needs WebPage/CollectionPage + BreadcrumbList JSON-LD, has {types}")

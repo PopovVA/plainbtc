@@ -13,6 +13,10 @@ const BINANCE_START = { BTC: "2017-08-17", ETH: "2017-08-17", SOL: "2020-08-11",
                         DOGE: "2019-07-05", ADA: "2018-04-17", LTC: "2017-12-13" };
 const COINBASE_START = { BTC: "2015-07-20", ETH: "2016-05-18", LTC: "2016-08-17" };
 export const FIRST_DAY = Object.fromEntries(Object.keys(BINANCE_START).map((s) => [s, COINBASE_START[s] || BINANCE_START[s]]));
+// Any other coin (portfolio tracker): Binance, else OKX, else Coinbase, from Coinbase's first day; sources
+// simply return what they have.
+const ANY_FIRST = "2015-07-20";
+const firstDay = (sym) => FIRST_DAY[sym] || ANY_FIRST;
 
 const DAY = 86400000;
 const PRESETS = { "24h": DAY, "7d": 7 * DAY, "30d": 30 * DAY, "90d": 90 * DAY, "1y": 365 * DAY };
@@ -161,7 +165,7 @@ async function candles(sym, start, end, pick, loadDaily) {
 
 async function liveCandles(sym, start, end, pick) {
   const [, interval, , gran] = pick;
-  const bStart = dayMs(BINANCE_START[sym]);
+  const bStart = BINANCE_START[sym] ? dayMs(BINANCE_START[sym]) : 0;
   const sources = [];
   let early = [], main = [];
   if (start < bStart && COINBASE_START[sym]) {
@@ -222,14 +226,14 @@ function summary(sym, all, sources, extra) {
 
 export function parseQuery(params, now = Date.now()) {
   const sym = (params.get("sym") || "").toUpperCase();
-  if (!BINANCE_START[sym]) return { error: "unknown sym" };
-  const first = dayMs(FIRST_DAY[sym]);
+  if (!/^[A-Z0-9]{1,12}$/.test(sym)) return { error: "unknown sym" };
+  const first = dayMs(firstDay(sym));
   const re = /^\d{4}-\d{2}-\d{2}$/;
   const day = params.get("day");
   if (day) {
     if (!re.test(day)) return { error: "bad day" };
     const s = dayMs(day);
-    if (!(s >= first) || s > now) return { error: "day out of range", first: FIRST_DAY[sym] };
+    if (!(s >= first) || s > now) return { error: "day out of range", first: firstDay(sym) };
     return { sym, kind: "day", start: s, end: Math.min(s + DAY - 1, now), key: `day=${day}`, closed: s + DAY < now };
   }
   const from = params.get("from"), to = params.get("to");
@@ -239,7 +243,7 @@ export function parseQuery(params, now = Date.now()) {
     if (s > e) [s, e] = [dayMs(to), dayMs(from) + DAY - 1];
     s = Math.max(s, first);
     e = Math.min(e, now);
-    if (s >= e) return { error: "range out of range", first: FIRST_DAY[sym] };
+    if (s >= e) return { error: "range out of range", first: firstDay(sym) };
     return { sym, kind: "range", start: s, end: e, key: `from=${isoDay(s)}&to=${isoDay(e)}`, closed: e + DAY < now };
   }
   const range = params.get("range") || "24h";
@@ -256,12 +260,12 @@ export async function history(q, loadDaily) {
     const c = all.find((x) => x[0] >= q.start - 1 && x[0] <= q.end) || all[0];
     if (!c) return null;
     return { sym: q.sym, day: isoDay(q.start), open: c[1], high: c[2], low: c[3], close: c[4],
-             change: ((c[4] - c[1]) / c[1]) * 100, complete: q.closed, sources, first: FIRST_DAY[q.sym] };
+             change: ((c[4] - c[1]) / c[1]) * 100, complete: q.closed, sources, first: firstDay(q.sym) };
   }
   const pick = INTERVALS.find((i) => q.end - q.start <= i[0]);
   const { all, sources } = await candles(q.sym, q.start, q.end, pick, loadDaily);
   return summary(q.sym, all, sources, { interval: pick[1], from: isoDay(q.start), to: isoDay(q.end), range: q.range || null,
-                                        first: FIRST_DAY[q.sym] });
+                                        first: firstDay(q.sym) });
 }
 
 export function ttl(q) {

@@ -83,6 +83,16 @@ A search button in the header (also `/` or Ctrl/Cmd+K) opens a dialog that searc
 A live card is used only on its own link `.../prices/bitcoin?card=<YYYYMMDD-HHMM>` (the middleware swaps `og:image`; the canonical stays clean, and X caches previews per URL). **Commit and push the card and wait for the deploy before posting the link.**
 
 
+## Portfolio tracker (`/portfolio`)
+
+A free portfolio tracker (holdings, average buy price, realised and unrealised profit/loss, allocation, value history, several portfolios) in all 10 languages, with CSV import from Coinbase, CoinMarketCap or any CSV (columns can be matched by hand) and CSV export.
+
+* **Page**: `tools/build_portfolio.py` (called by `build_i18n.py`) writes `/portfolio/` and `/<lang>/portfolio/`: indexable landing text, features, how to import, FAQ, JSON-LD (`WebApplication`, `BreadcrumbList`, `FAQPage`). Text in `i18n/portfolio/<lang>.json` (`app` = interface strings, embedded for the script). Preview image: `python3 tools/make_price_card.py --portfolio`.
+* **App**: `assets/portfolio.js` (published as `assets/portfolio.<hash>.js`, loaded only on that page). CSV files are parsed in the browser; only transactions are sent.
+* **Accounts and data**: Cloudflare D1 database `plainbtc-portfolio`, bound as `DB` in `wrangler.toml` (which therefore is the source of truth for the Pages project's bindings; schema in `d1/0001_portfolio.sql`). Sign-in is an e-mailed 6-digit code (`functions/api/auth/*`), sessions are an HttpOnly cookie `pb_session` (90 days); only hashes of codes and tokens are stored. **The secret `RESEND_API_KEY` must be set in Cloudflare** (Workers & Pages > plainbtc > Settings > Variables and Secrets) or sign-in answers `mail_not_configured`.
+* **API**: `functions/api/portfolio/[[path]].js` (portfolios, transactions, batch import with duplicate skipping, remove a coin, delete the account), `functions/api/quotes.js` (prices of every Coinbase USD market in one request, cached ~30 s), `/api/history` (now any coin; Binance, else OKX, else Coinbase).
+* **Coins and logos**: `python3 tools/update_coin_list.py` writes `assets/portfolio/coins.json` (about 400 Coinbase USD coins with names) and logos in `assets/img/coins/cc/` (cryptocurrency-icons CC0, then @web3icons/core MIT); run it now and then for new listings.
+
 ## Mid-article images
 
 Every news/guide article should show the hero/OG image at the top **and two more images in the middle of the body** (after ~paragraph 2–3 and again around the mid-CTA). Prefer:
