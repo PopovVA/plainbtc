@@ -4216,7 +4216,117 @@ def thumb_anthropic_lattice():
     ], "note": "Editorial diagram; lattice drawing is illustrative; no organization logo."}
 
 
+def thumb_btc_rebound_etf_calendar():
+    """Light 'paper' calendar of November 2026 spot bitcoin ETF flows: one tile per trading day, shaded by the Farside
+    daily total (US$ million), month total -$6,203.6M (SoSoValue via The Block: ~$6.2B, record), plus the Dec. 1 bounce
+    (Kraken XBT/USD hourly: low $57,756 Nov. 30, high $61,457 Dec. 1). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    paper, ink, mute = (250, 246, 238), (28, 25, 23), (120, 113, 108)
+    base = Image.new("RGB", sz((W, H)), paper)
+    d = Draw(base)
+    d.rectangle([0, 0, W, 6], fill=(247, 147, 26))
+    d.text((22, 20), "SPOT BITCOIN ETF FLOWS · NOVEMBER 2026", font=font(FONT_B, 13), fill=(194, 65, 12))
+    d.text((22, 40), "Daily net flows, US$ million (Farside Investors)", font=font(FONT_R, 11), fill=mute)
+    flows = {2: -398.6, 3: -115.6, 4: 74.6, 5: -430.2, 6: -411.9, 9: -201.0, 10: -95.0, 11: -299.8, 12: -284.1, 13: -185.4,
+             16: 7.9, 17: -239.9, 18: -306.5, 19: -582.3, 20: -669.2, 23: -569.7, 24: -231.4, 25: -453.0, 26: None, 27: -389.0, 30: -423.5}
+    weeks = [[2, 3, 4, 5, 6], [9, 10, 11, 12, 13], [16, 17, 18, 19, 20], [23, 24, 25, 26, 27], [30]]
+    gx, gy, cw, ch, gap = 22, 82, 70, 40, 5
+    for k, wd in enumerate(("Mon", "Tue", "Wed", "Thu", "Fri")):
+        d.text((gx + k * (cw + gap) + 4, 64), wd, font=font(FONT_B, 10), fill=mute)
+    for r, wk in enumerate(weeks):
+        for c, day in enumerate(wk):
+            x, y = gx + c * (cw + gap), gy + r * (ch + gap)
+            v = flows[day]
+            if v is None:
+                d.rounded_rectangle([x, y, x + cw, y + ch], radius=7, fill=(231, 229, 228))
+                d.text((x + 6, y + 4), f"{day}", font=font(FONT_B, 10), fill=mute)
+                d.text((x + 6, y + 21), "closed", font=font(FONT_R, 10), fill=mute)
+                continue
+            if v >= 0:
+                fill, txt = (22, 163, 74), (255, 255, 255)
+            else:
+                t = min(1.0, -v / 670)
+                fill = (int(254 - t * (254 - 185)), int(226 - t * (226 - 28)), int(226 - t * (226 - 28)))
+                txt = (255, 255, 255) if t > 0.45 else (127, 29, 29)
+            d.rounded_rectangle([x, y, x + cw, y + ch], radius=7, fill=fill)
+            d.text((x + 6, y + 4), f"{day}", font=font(FONT_B, 10), fill=txt)
+            s = f"+{v:.1f}" if v >= 0 else f"{v:.1f}"
+            d.text((x + 6, y + 19), s, font=font(FONT_B, 13), fill=txt)
+    # right column
+    rx = 418
+    d.rounded_rectangle([rx, 20, 618, 150], radius=14, fill=(28, 25, 23))
+    d.text((rx + 14, 30), "NOVEMBER TOTAL", font=font(FONT_B, 11), fill=(253, 186, 116))
+    d.text((rx + 12, 50), "-$6.2B", font=font(FONT_B, 40), fill=(255, 255, 255))
+    d.text((rx + 14, 100), "Record monthly outflow", font=font(FONT_B, 11), fill=(231, 229, 228))
+    d.text((rx + 14, 118), "18 of 20 trading days red", font=font(FONT_R, 11), fill=(214, 211, 209))
+    d.rounded_rectangle([rx, 162, 618, 300], radius=14, fill=(255, 255, 255), outline=(231, 222, 205), width=1)
+    paste_contain(base, logo, (rx + 12, 172, 34, 34), pad=0)
+    d = Draw(base)
+    d.text((rx + 54, 176), "Dec. 1 bounce", font=font(FONT_B, 14), fill=ink)
+    d.text((rx + 54, 194), "Kraken BTC/USD, hourly", font=font(FONT_R, 10), fill=mute)
+    d.text((rx + 14, 218), "Low (Nov. 30)", font=font(FONT_R, 11), fill=mute)
+    d.text((rx + 108, 214), "$57,756", font=font(FONT_B, 17), fill=(185, 28, 28))
+    d.text((rx + 14, 252), "High (Dec. 1)", font=font(FONT_R, 11), fill=mute)
+    d.text((rx + 108, 248), "$61,457", font=font(FONT_B, 17), fill=(21, 128, 61))
+    d.text((22, 326), "Data: Farside Investors (Nov. 2026 daily totals); SoSoValue via The Block; Kraken OHLC · Bitcoin logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Farside Investors bitcoin ETF daily flows, Nov. 2026", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "The Block, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656", "credit": "The Block"},
+        {"file": "Kraken public OHLC API XBTUSD 1h", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60", "credit": "Kraken"},
+    ], "note": "Editorial data graphic; numbers frozen Dec. 1, 2026, 14:06 UTC."}
+
+
+def thumb_cftc_seats_senate_vote():
+    """Light 'seat board' of the five-member CFTC: Chairman Selig (R) seated, nominees Anonick (R) and Rowland (D)
+    advanced 23-0 each by the Senate Agriculture Committee on Nov. 30, 2026, two seats vacant. U.S. Senate seal
+    (Wikimedia Commons, CC BY-SA 2.5, identification only)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/f/f0/Seal_of_the_United_States_Senate.svg", CACHE/"us-senate-seal.svg")).convert("RGBA")
+    bg, ink, mute = (241, 245, 249), (15, 23, 42), (100, 116, 139)
+    base = Image.new("RGB", sz((W, H)), bg)
+    d = Draw(base)
+    d.rectangle([0, 0, W, 64], fill=(30, 41, 59))
+    paste_contain(base, seal, (14, 6, 54, 54), pad=1)
+    d = Draw(base)
+    d.text((78, 14), "CFTC: 5 seats, 1 filled today", font=font(FONT_B, 19), fill=(255, 255, 255))
+    d.text((78, 40), "Senate Agriculture Committee vote, Nov. 30, 2026", font=font(FONT_R, 11), fill=(203, 213, 225))
+    red, blue, grey = (220, 38, 38), (37, 99, 235), (203, 213, 225)
+    seats = [("Selig", "Chairman (R)", "seated", red), ("Anonick", "Nominee (R)", "23-0", red),
+             ("Rowland", "Nominee (D)", "23-0", blue), ("Vacant", "", "", grey), ("Vacant", "", "", grey)]
+    cx0, cy, step, r = 72, 158, 124, 42
+    for i, (name, role, tag, col) in enumerate(seats):
+        cx = cx0 + i * step
+        if name == "Selig":
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
+        elif name == "Vacant":
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(148, 163, 184), width=3, fill=(248, 250, 252))
+        else:
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255), outline=col, width=6)
+            d.ellipse([cx - r + 14, cy - r + 14, cx + r - 14, cy + r - 14], fill=col)
+        f = font(FONT_B, 14); tw = d.textlength(name, font=f)
+        d.text((cx - tw / 2, cy + r + 10), name, font=f, fill=ink if name != "Vacant" else mute)
+        if role:
+            f2 = font(FONT_R, 11); tw = d.textlength(role, font=f2)
+            d.text((cx - tw / 2, cy + r + 30), role, font=f2, fill=mute)
+        if tag == "23-0":
+            d.rounded_rectangle([cx - 30, cy - r - 26, cx + 30, cy - r - 4], radius=11, fill=(22, 163, 74))
+            f3 = font(FONT_B, 13); tw = d.textlength(tag, font=f3)
+            d.text((cx - tw / 2, cy - r - 23), tag, font=f3, fill=(255, 255, 255))
+    d.rounded_rectangle([22, 268, 618, 312], radius=12, fill=(255, 255, 255), outline=(203, 213, 225), width=1)
+    d.text((36, 274), "Next step: full Senate vote", font=font(FONT_B, 14), fill=ink)
+    d.text((36, 294), "Nominations generally must be resent if not confirmed before the new Congress in January", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 326), "Sources: Senate Agriculture Committee; The Block; CoinDesk · Seal: U.S. Senate (Wikimedia Commons, CC BY-SA 2.5)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Senate.svg", "license": "CC BY-SA 2.5", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Senate.svg", "credit": "U.S. Senate seal, Wikimedia Commons"},
+        {"file": "Senate Agriculture Committee release, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.agriculture.senate.gov/newsroom/rep/press/release/senate-ag-committee-advances-cftc-nominees", "credit": "Senate Agriculture Committee"},
+        {"file": "The Block, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148", "credit": "The Block"},
+        {"file": "CoinDesk, Nov. 30, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; seal for identification only; no endorsement by the U.S. Senate or the CFTC implied."}
+
+
 BUILDERS = {
+    "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": thumb_btc_rebound_etf_calendar,
+    "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026": thumb_cftc_seats_senate_vote,
     "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": thumb_tmtg_paid_off,
     "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026": thumb_anthropic_lattice,
     "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": thumb_btc_worst_month_2022,

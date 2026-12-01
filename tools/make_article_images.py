@@ -7627,7 +7627,171 @@ def build_anthropic_lattice():
     ]
 
 
+BTCREB_SLUG = "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026"
+CFTCSEN_SLUG = "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026"
+
+# Kraken XBT/USD hourly closes, Nov. 30 00:00 UTC to Dec. 1 14:00 UTC (candle in progress), read Dec. 1, 2026 14:06 UTC
+BTCREB_HOURLY = [60126.6, 59855.5, 60351.1, 60365.7, 60268.3, 60040.2, 60008.8, 59635.8, 59492.2, 59205.4, 59622.5, 59311.9,
+                 59543.9, 59097.8, 59035.7, 58832.0, 58889.7, 58862.3, 58225.3, 58030.9, 58258.6, 58947.0, 59244.5, 59538.0,
+                 59452.7, 59324.4, 60143.5, 60490.8, 60473.8, 60375.9, 60502.5, 60626.9, 60829.8, 60888.6, 61234.1, 61155.9,
+                 61142.9, 60586.4, 60555.7]
+# Farside Investors, U.S. spot bitcoin ETF total daily net flows, November 2026 (US$ million), read Dec. 1, 2026
+NOV_FLOWS = [("Nov 2", -398.6), ("Nov 3", -115.6), ("Nov 4", 74.6), ("Nov 5", -430.2), ("Nov 6", -411.9), ("Nov 9", -201.0),
+             ("Nov 10", -95.0), ("Nov 11", -299.8), ("Nov 12", -284.1), ("Nov 13", -185.4), ("Nov 16", 7.9), ("Nov 17", -239.9),
+             ("Nov 18", -306.5), ("Nov 19", -582.3), ("Nov 20", -669.2), ("Nov 23", -569.7), ("Nov 24", -231.4), ("Nov 25", -453.0),
+             ("Nov 27", -389.0), ("Nov 30", -423.5)]
+
+
+def build_btc_rebound_dec1():
+    """Kraken hourly line (Nov. 30 to Dec. 1 14:00 UTC) + Farside November daily ETF flows bars + $6.2B fact card."""
+    from datetime import datetime, timedelta, timezone
+    d = OUT / BTCREB_SLUG
+    t0 = datetime(2026, 11, 30, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(BTCREB_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin price on Kraken, Nov. 30 to Dec. 1, 2026 (BTC/USD hourly closes, UTC)")
+    ax.plot(xs, BTCREB_HOURLY, color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, BTCREB_HOURLY, 57000, color="#f7931a", alpha=0.12)
+    ax.set_ylim(57000, 62000)
+    lo_i = BTCREB_HOURLY.index(min(BTCREB_HOURLY))
+    ax.annotate("Monday low area\n(hourly low $57,756)", (xs[lo_i], BTCREB_HOURLY[lo_i]), xytext=(xs[lo_i] - timedelta(hours=9), 57450),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Peak hour Tuesday\n(hourly high $61,457)", (xs[35], 61155.9), xytext=(xs[22], 61450),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    import matplotlib.dates as mdates
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-nov-30-dec-1")
+
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs: daily net flows in November 2026 (US$ million)")
+    ax.set_axisbelow(True)
+    labels = [a for a, _ in NOV_FLOWS]; vals = [v for _, v in NOV_FLOWS]
+    cols = ["#34d399" if v >= 0 else "#f87171" for v in vals]
+    ax.bar(range(len(vals)), vals, color=cols, width=0.7, edgecolor="#0b1630")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_xticks(range(len(vals))); ax.set_xticklabels(labels, rotation=60, fontsize=10, color="#e2e8f0")
+    for i in (2, 10):
+        ax.text(i, vals[i] + 18, f"+{vals[i]:.1f}", ha="center", va="bottom", color="#34d399", fontsize=10, fontweight="bold")
+    for i in (14, 19):
+        ax.text(i, vals[i] - 18, f"{vals[i]:.1f}", ha="center", va="top", color="#fecaca", fontsize=10, fontweight="bold")
+    ax.set_ylim(-760, 140)
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "Month total: -$6,203.6 million; 2 inflow days out of 20", color="#e2e8f0", ha="left", fontsize=11)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    flows = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-etf-daily-flows-november-2026")
+
+    fact = make_fact_card(
+        d / "fact-bitcoin-etf-6-2-billion-november-record",
+        "U.S. spot bitcoin ETFs · November 2026",
+        "-$6.2 billion",
+        "Net outflows for the month, the largest since the funds launched in January 2024. The previous record was $4.51 billion in June 2026",
+        footer="Sources: SoSoValue via The Block; Farside Investors (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken from Nov. 30 to Dec. 1, 2026: about $60,100 at the start of Monday, a low near $57,760 on Monday afternoon, then a climb to a high near $61,460 early Tuesday before easing to about $60,550", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken del 30 de noviembre al 1 de diciembre de 2026: unos 60.100 dólares al inicio del lunes, un mínimo cerca de 57.760 el lunes por la tarde y luego una subida hasta un máximo cercano a 61.460 el martes temprano antes de bajar a unos 60.550",
+            "pt": "Gráfico de linhas do preço por hora do bitcoin na Kraken de 30 de novembro a 1º de dezembro de 2026: cerca de US$ 60.100 no início da segunda-feira, mínima perto de US$ 57.760 na tarde de segunda e depois alta até uma máxima perto de US$ 61.460 no início de terça, antes de recuar para cerca de US$ 60.550",
+            "fr": "Graphique linéaire du cours horaire du bitcoin sur Kraken du 30 novembre au 1er décembre 2026 : environ 60 100 dollars au début de lundi, un plus bas proche de 57 760 lundi après-midi, puis une hausse jusqu'à un plus haut proche de 61 460 tôt mardi avant un repli vers 60 550 environ",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses bei Kraken vom 30. November bis 1. Dezember 2026: rund 60.100 US-Dollar zu Beginn des Montags, ein Tief nahe 57.760 am Montagnachmittag, dann ein Anstieg auf ein Hoch nahe 61.460 am frühen Dienstag, bevor der Kurs auf etwa 60.550 nachgab",
+            "ru": "Линейный график почасовой цены биткоина на Kraken с 30 ноября по 1 декабря 2026 года: около 60 100 долларов в начале понедельника, минимум около 57 760 в понедельник днём, затем рост до максимума около 61 460 рано утром во вторник и откат примерно к 60 550",
+            "tr": "Kraken'de 30 Kasım ile 1 Aralık 2026 arasındaki saatlik bitcoin fiyatını gösteren çizgi grafik: pazartesi başında yaklaşık 60.100 dolar, pazartesi öğleden sonra 57.760 dolar civarında dip, ardından salı sabahı erken saatlerde 61.460 dolar civarında zirve ve yaklaşık 60.550 dolara geri çekilme",
+            "id": "Grafik garis harga bitcoin per jam di Kraken dari 30 November hingga 1 Desember 2026: sekitar 60.100 dolar AS di awal Senin, terendah dekat 57.760 pada Senin sore, lalu naik ke tertinggi dekat 61.460 pada Selasa dini hari sebelum turun ke sekitar 60.550",
+            "ja": "Krakenでのビットコイン1時間足の折れ線グラフ（2026年11月30日〜12月1日）：月曜の初めは約6万100ドル、月曜午後に約5万7760ドルの安値、その後火曜早朝に約6万1460ドルの高値まで上昇し、約6万550ドルに小反落",
+            "ko": "2026년 11월 30일부터 12월 1일까지 크라켄의 비트코인 시간별 가격 선 그래프: 월요일 초 약 60,100달러, 월요일 오후 약 57,760달러 저점, 이후 화요일 이른 시간 약 61,460달러 고점까지 오른 뒤 약 60,550달러로 소폭 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD hourly OHLC, read Dec. 1, 2026, 14:06 UTC")},
+        {"id": "flows", "file": flows.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows for U.S. spot bitcoin ETFs in November 2026: 18 of 20 trading days had outflows, the only inflows were +$74.6 million on Nov. 4 and +$7.9 million on Nov. 16, the largest outflow was $669.2 million on Nov. 20, and the month totaled -$6,203.6 million", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. en noviembre de 2026: 18 de 20 sesiones tuvieron salidas, las únicas entradas fueron +74,6 millones de dólares el 4 de noviembre y +7,9 millones el 16, la mayor salida fue de 669,2 millones el 20 y el mes sumó -6.203,6 millones",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA em novembro de 2026: 18 de 20 pregões tiveram saídas, as únicas entradas foram +US$ 74,6 milhões em 4 de novembro e +US$ 7,9 milhões no dia 16, a maior saída foi de US$ 669,2 milhões no dia 20 e o mês somou -US$ 6.203,6 milhões",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains en novembre 2026 : 18 séances sur 20 en sorties, seules entrées +74,6 millions de dollars le 4 novembre et +7,9 millions le 16, plus forte sortie 669,2 millions le 20, total du mois -6 203,6 millions",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs im November 2026: an 18 von 20 Handelstagen Abflüsse, die einzigen Zuflüsse waren +74,6 Millionen US-Dollar am 4. November und +7,9 Millionen am 16., der größte Abfluss 669,2 Millionen am 20., Monatssumme -6.203,6 Millionen",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF в ноябре 2026 года: отток в 18 из 20 торговых дней, притоки только 4 ноября (+74,6 млн долларов) и 16 ноября (+7,9 млн), крупнейший отток 669,2 млн 20 ноября, итог месяца -6203,6 млн",
+            "tr": "ABD spot bitcoin ETF'lerinin Kasım 2026'daki günlük net akışlarını gösteren çubuk grafik: 20 işlem gününün 18'inde çıkış oldu, yalnızca 4 Kasım'da +74,6 milyon dolar ve 16 Kasım'da +7,9 milyon dolar giriş görüldü, en büyük çıkış 20 Kasım'da 669,2 milyon dolar, ay toplamı -6.203,6 milyon dolar",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS pada November 2026: 18 dari 20 hari perdagangan mencatat arus keluar, arus masuk hanya +74,6 juta dolar AS pada 4 November dan +7,9 juta pada 16 November, arus keluar terbesar 669,2 juta pada 20 November, total bulan -6.203,6 juta",
+            "ja": "2026年11月の米国現物ビットコインETFの日次純フロー棒グラフ：20営業日中18日が流出。流入は11月4日の+7460万ドルと16日の+790万ドルのみ。最大の流出は20日の6億6920万ドルで、月間合計は-62億360万ドル",
+            "ko": "2026년 11월 미국 현물 비트코인 ETF 일별 순유출입 막대그래프: 20거래일 중 18일이 순유출이었고, 순유입은 11월 4일 +7,460만 달러와 16일 +790만 달러뿐이었다. 최대 유출은 20일 6억 6,920만 달러, 월간 합계는 -62억 360만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors, read Dec. 1, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: U.S. spot bitcoin ETFs had about $6.2 billion of net outflows in November 2026, the largest month since they launched in January 2024; the previous record was $4.51 billion in June 2026", {
+            "es": "Tarjeta: los ETF de bitcoin al contado de EE. UU. registraron unos 6.200 millones de dólares de salidas netas en noviembre de 2026, el peor mes desde su lanzamiento en enero de 2024; el récord anterior era de 4.510 millones en junio de 2026",
+            "pt": "Cartão: os ETFs de bitcoin à vista dos EUA tiveram cerca de US$ 6,2 bilhões em saídas líquidas em novembro de 2026, o pior mês desde o lançamento em janeiro de 2024; o recorde anterior era de US$ 4,51 bilhões em junho de 2026",
+            "fr": "Fiche : les ETF bitcoin au comptant américains ont enregistré environ 6,2 milliards de dollars de sorties nettes en novembre 2026, le pire mois depuis leur lancement en janvier 2024 ; le précédent record était de 4,51 milliards en juin 2026",
+            "de": "Faktenkarte: US-Spot-Bitcoin-ETFs verzeichneten im November 2026 Nettoabflüsse von rund 6,2 Milliarden US-Dollar, der größte Monatswert seit ihrem Start im Januar 2024; der bisherige Rekord lag bei 4,51 Milliarden im Juni 2026",
+            "ru": "Карточка: чистый отток из американских спотовых биткоин-ETF в ноябре 2026 года составил около 6,2 млрд долларов, это худший месяц с их запуска в январе 2024 года; прежний рекорд, 4,51 млрд, был в июне 2026 года",
+            "tr": "Bilgi kartı: ABD spot bitcoin ETF'lerinden Kasım 2026'da yaklaşık 6,2 milyar dolar net çıkış oldu, bu Ocak 2024'teki lansmanlarından bu yana en kötü ay; önceki rekor Haziran 2026'da 4,51 milyar dolardı",
+            "id": "Kartu fakta: ETF bitcoin spot AS mencatat arus keluar bersih sekitar 6,2 miliar dolar AS pada November 2026, bulan terburuk sejak diluncurkan pada Januari 2024; rekor sebelumnya 4,51 miliar dolar AS pada Juni 2026",
+            "ja": "ファクトカード：米国の現物ビットコインETFからの純流出額は2026年11月に約62億ドルと、2024年1月の上場以来で最大の月に。これまでの最大は2026年6月の45億1000万ドル",
+            "ko": "팩트 카드: 미국 현물 비트코인 ETF의 2026년 11월 순유출액은 약 62억 달러로 2024년 1월 출시 이후 최대였다. 종전 최대치는 2026년 6월의 45억 1,000만 달러였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SoSoValue via The Block; Farside Investors, Dec. 1, 2026")},
+    ]
+
+
+def build_cftc_senate_ag_vote():
+    """Fact card (23-0 committee votes) + timeline of the CFTC nominations (White House, CoinDesk, Senate Ag Committee, The Block)."""
+    d = OUT / CFTCSEN_SLUG
+    fact = make_fact_card(
+        d / "fact-cftc-nominees-23-0-senate-agriculture-committee",
+        "Senate Agriculture Committee · Nov. 30, 2026",
+        "23-0",
+        "Committee vote on each CFTC nominee, Nathan Anonick (R) and Matthew Rowland (D). Next: a vote of the full Senate",
+        footer="Sources: Senate Agriculture Committee; The Block (Nov. 30, 2026)",
+    )
+    tl = make_timeline_card(
+        d / "timeline-cftc-nominations-anonick-rowland",
+        "From nomination to the Senate floor",
+        [
+            ("Nov. 12", "White House sends Anonick and Rowland to the Senate", (96, 165, 250)),
+            ("Nov. 17", "Hearing: prediction markets and staffing dominate", (251, 191, 36)),
+            ("Nov. 30", "Committee advances both nominees, 23-0 each", (52, 211, 153)),
+            ("Next", "Full Senate vote; new Congress begins in January", (247, 147, 26)),
+        ],
+        footer="Sources: White House, CoinDesk, Senate Agriculture Committee, The Block",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Senate Agriculture Committee voted 23-0 on each CFTC nominee, Republican Nathan Anonick and Democrat Matthew Rowland, on Nov. 30, 2026; next is a vote of the full Senate", {
+            "es": "Tarjeta: la Comisión de Agricultura del Senado votó 23 a 0 por cada candidato a la CFTC, el republicano Nathan Anonick y el demócrata Matthew Rowland, el 30 de noviembre de 2026; el siguiente paso es la votación del pleno del Senado",
+            "pt": "Cartão: a Comissão de Agricultura do Senado votou 23 a 0 em cada indicado à CFTC, o republicano Nathan Anonick e o democrata Matthew Rowland, em 30 de novembro de 2026; o próximo passo é a votação no plenário do Senado",
+            "fr": "Fiche : la commission de l'Agriculture du Sénat a voté à 23 voix contre 0 pour chacun des candidats à la CFTC, le républicain Nathan Anonick et le démocrate Matthew Rowland, le 30 novembre 2026 ; prochaine étape : le vote du Sénat en séance plénière",
+            "de": "Faktenkarte: Der Agrarausschuss des Senats stimmte am 30. November 2026 mit 23 zu 0 für jeden der CFTC-Kandidaten, den Republikaner Nathan Anonick und den Demokraten Matthew Rowland; als Nächstes stimmt der gesamte Senat ab",
+            "ru": "Карточка: 30 ноября 2026 года сельскохозяйственный комитет Сената проголосовал 23 голосами против 0 за каждого кандидата в CFTC, республиканца Натана Аноника и демократа Мэтью Роуленда; следующий шаг: голосование всего Сената",
+            "tr": "Bilgi kartı: Senato Tarım Komitesi 30 Kasım 2026'da CFTC adaylarının her biri, Cumhuriyetçi Nathan Anonick ve Demokrat Matthew Rowland için 23'e 0 oy verdi; sıradaki adım Senato genel kurulundaki oylama",
+            "id": "Kartu fakta: Komite Pertanian Senat memberikan suara 23-0 untuk masing-masing calon CFTC, Nathan Anonick dari Partai Republik dan Matthew Rowland dari Partai Demokrat, pada 30 November 2026; berikutnya pemungutan suara di sidang penuh Senat",
+            "ja": "ファクトカード：上院農業委員会は2026年11月30日、CFTC委員候補の共和党ネイサン・アノニック氏と民主党マシュー・ローランド氏をそれぞれ23対0で承認。次は上院本会議での採決",
+            "ko": "팩트 카드: 상원 농업위원회는 2026년 11월 30일 CFTC 위원 후보인 공화당 네이선 아노닉과 민주당 매슈 롤런드를 각각 23대 0으로 통과시켰다. 다음 단계는 상원 본회의 표결이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Senate Agriculture Committee; The Block, Nov. 30, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: on Nov. 12 the White House sent the Anonick and Rowland nominations to the Senate; on Nov. 17 the Senate Agriculture Committee held a hearing where prediction markets and staffing came up; on Nov. 30 the committee advanced both nominees 23-0; next comes a full Senate vote before a new Congress begins in January", {
+            "es": "Cronología: el 12 de noviembre la Casa Blanca envió al Senado las nominaciones de Anonick y Rowland; el 17 de noviembre la Comisión de Agricultura del Senado celebró una audiencia centrada en los mercados de predicción y el personal; el 30 de noviembre la comisión aprobó a ambos por 23 a 0; después viene la votación del pleno antes de que comience un nuevo Congreso en enero",
+            "pt": "Linha do tempo: em 12 de novembro a Casa Branca enviou ao Senado as indicações de Anonick e Rowland; em 17 de novembro a Comissão de Agricultura do Senado fez uma audiência dominada por mercados de previsão e falta de pessoal; em 30 de novembro a comissão aprovou os dois por 23 a 0; depois vem a votação no plenário antes do início de um novo Congresso em janeiro",
+            "fr": "Chronologie : le 12 novembre, la Maison Blanche a transmis au Sénat les nominations d'Anonick et de Rowland ; le 17 novembre, la commission de l'Agriculture a tenu une audition dominée par les marchés prédictifs et les effectifs ; le 30 novembre, elle a approuvé les deux candidats à 23 contre 0 ; vient ensuite le vote du Sénat en plénière avant l'arrivée d'un nouveau Congrès en janvier",
+            "de": "Zeitstrahl: Am 12. November übermittelte das Weiße Haus die Nominierungen von Anonick und Rowland an den Senat; am 17. November hielt der Agrarausschuss eine Anhörung ab, in der Prognosemärkte und Personal im Mittelpunkt standen; am 30. November billigte der Ausschuss beide mit 23 zu 0; als Nächstes folgt die Abstimmung im gesamten Senat, bevor im Januar ein neuer Kongress beginnt",
+            "ru": "Хронология: 12 ноября Белый дом направил в Сенат кандидатуры Аноника и Роуленда; 17 ноября сельскохозяйственный комитет провёл слушания, где обсуждали рынки прогнозов и нехватку персонала; 30 ноября комитет одобрил обоих 23 голосами против 0; далее голосование всего Сената до начала работы нового Конгресса в январе",
+            "tr": "Zaman çizelgesi: 12 Kasım'da Beyaz Saray, Anonick ve Rowland adaylıklarını Senato'ya gönderdi; 17 Kasım'da Senato Tarım Komitesi tahmin piyasaları ve personel konularının öne çıktığı bir oturum yaptı; 30 Kasım'da komite iki adayı da 23'e 0 ile onayladı; sırada ocakta yeni Kongre başlamadan önce Senato genel kurulu oylaması var",
+            "id": "Linimasa: pada 12 November Gedung Putih mengirim nominasi Anonick dan Rowland ke Senat; pada 17 November Komite Pertanian Senat menggelar dengar pendapat yang didominasi isu pasar prediksi dan staf; pada 30 November komite meloloskan keduanya 23-0; berikutnya pemungutan suara sidang penuh Senat sebelum Kongres baru dimulai pada Januari",
+            "ja": "時系列：11月12日にホワイトハウスがアノニック氏とローランド氏の指名を上院に送付。11月17日の上院農業委員会の公聴会では予測市場と人員が焦点に。11月30日に委員会が両氏をそれぞれ23対0で承認。次は1月に新議会が始まる前の上院本会議採決",
+            "ko": "타임라인: 11월 12일 백악관이 아노닉과 롤런드 지명안을 상원에 보냈고, 11월 17일 상원 농업위원회 청문회에서는 예측시장과 인력 문제가 주로 다뤄졌다. 11월 30일 위원회는 두 후보를 각각 23대 0으로 통과시켰으며, 다음은 1월 새 의회 출범 전 상원 본회의 표결이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="White House; CoinDesk; Senate Agriculture Committee; The Block, Nov. 12 to Nov. 30, 2026")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": "btcreb1201",
+    "cftc-nominees-anonick-rowland-clear-senate-committee-23-0-dec-2026": "cftcsen",
     "trump-media-pays-off-883-million-notes-450-million-bitcoin-loan-nov-2026": "tmtgpaid",
     "anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026": "anthlat",
     "bitcoin-worst-month-since-2022-november-down-24-percent-nov-2026": "btcworstmonth",
@@ -7761,7 +7925,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "tmtgpaid":
+    if key == "btcreb1201":
+        figs = build_btc_rebound_dec1()
+    elif key == "cftcsen":
+        figs = build_cftc_senate_ag_vote()
+    elif key == "tmtgpaid":
         figs = build_tmtg_paid_off()
     elif key == "anthlat":
         figs = build_anthropic_lattice()
