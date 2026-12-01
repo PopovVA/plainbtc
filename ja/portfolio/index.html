@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.07fa066ca3.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (日本語)" href="/ja/feed.xml">
+  <title>無料の暗号資産ポートフォリオ管理：損益計算、CoinbaseとCoinMarketCapから取り込み | PlainBTC</title>
+  <meta name="description" content="暗号資産のポートフォリオを無料で管理：約400銘柄のリアルタイム価格、損益、平均取得単価、配分、推移。CoinbaseやCoinMarketCapのCSVから取引をワンクリックで取り込めます。">
+  <link rel="canonical" href="https://plainbtc.com/ja/portfolio/">
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/portfolio/">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/portfolio/">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/portfolio/">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/portfolio/">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/portfolio/">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/portfolio/">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/portfolio/">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/portfolio/">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/portfolio/">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/portfolio/">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/portfolio/">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="無料の暗号資産ポートフォリオ管理">
+  <meta property="og:description" content="暗号資産のポートフォリオを無料で管理：約400銘柄のリアルタイム価格、損益、平均取得単価、配分、推移。CoinbaseやCoinMarketCapのCSVから取引をワンクリックで取り込めます。">
+  <meta property="og:url" content="https://plainbtc.com/ja/portfolio/">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/portfolio.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="無料の暗号資産ポートフォリオ管理">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lean_redfield">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/portfolio.jpg">
+  <meta name="twitter:title" content="無料の暗号資産ポートフォリオ管理">
+  <meta name="twitter:description" content="暗号資産のポートフォリオを無料で管理：約400銘柄のリアルタイム価格、損益、平均取得単価、配分、推移。CoinbaseやCoinMarketCapのCSVから取引をワンクリックで取り込めます。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "無料の暗号資産ポートフォリオ管理",
+    "url": "https://plainbtc.com/ja/portfolio/",
+    "description": "暗号資産のポートフォリオを無料で管理：約400銘柄のリアルタイム価格、損益、平均取得単価、配分、推移。CoinbaseやCoinMarketCapのCSVから取引をワンクリックで取り込めます。",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "ja",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/lean_redfield"
+      ]
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PlainBTC",
+        "item": "https://plainbtc.com/ja/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ポートフォリオ",
+        "item": "https://plainbtc.com/ja/portfolio/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ja",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ポートフォリオ管理は無料ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "はい。有料プランも広告もありません。ログインに必要なのはメールアドレスだけです。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "取引所アカウントへのアクセスは必要ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "いいえ。APIキーやパスワードは一切不要です。取引を自分で入力するか、ダウンロードしたCSVをアップロードします。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "損益はどう計算していますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CoinMarketCapと同じ平均取得単価方式です。購入のたびに平均取得単価が更新され、売却時は売却価格と平均単価の差を実現損益として記録し、残りの保有分は現在価格で評価します。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "価格はどこから取得していますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Coinbaseの公開マーケットデータから30秒ごとに取得します。チャートはOKX、Binance、Coinbaseの日足・時間足を使います。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "データを削除するには？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ログインして「アカウントを削除」を押すと、アカウント、ポートフォリオ、すべての取引が完全に削除されます。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ja/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="メニュー">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ja/#articles">記事</a>
+        <a href="/ja/#guides">ガイド</a>
+        <a href="/ja/prices/">価格</a>
+        <a href="/ja/portfolio/" aria-current="page">ポートフォリオ</a>
+        <a href="/ja/about">PlainBTCについて</a>
+        <a href="/ja/disclosure">開示事項</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="検索" title="検索 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="言語"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">日本語</span><span class="lang-code" aria-hidden="true">JA</span></summary><ul><li><a href="/portfolio/" lang="en" hreflang="en">English</a></li><li><a href="/es/portfolio/" lang="es" hreflang="es">Español</a></li><li><a href="/pt/portfolio/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/portfolio/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/portfolio/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/portfolio/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/portfolio/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/portfolio/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/portfolio/" lang="ja" hreflang="ja" aria-current="true">日本語</a></li><li><a href="/ko/portfolio/" lang="ko" hreflang="ko">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="ライト／ダークテーマを切り替える" title="ライト／ダークテーマを切り替える" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="検索" data-index="/search-index/ja.json" data-empty="見つかりませんでした。BTCなどのティッカーやETFなどの言葉で試してください。" data-coins="銘柄" data-articles="記事">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="銘柄と記事を検索：BTC、ETH、ETF…" aria-label="検索" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="検索を閉じる">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="検索"></div>
+    </dialog>
+  </header>
+
+  <main class="prices-page portfolio-page" id="main">
+    <div class="wrap">
+      <!-- i18n:crumbs -->
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">ポートフォリオ</span></nav>
+      <!-- /i18n:crumbs -->
+      <header class="pf-hero">
+        <h1>暗号資産ポートフォリオ管理</h1>
+        <p class="price-lead">購入・売却・送金を入力するか、CoinbaseやCoinMarketCapから取り込むだけで、いまの評価額、取得にかかった金額、損益がひと目でわかります。</p>
+      </header>
+      <div id="pf-app" class="pf-app" aria-live="polite"><p class="pf-muted pf-loading">…</p></div>
+      <noscript><p class="disclosure">JavaScript is required for the portfolio tracker.</p></noscript>
+      <script type="application/json" id="pf-strings">{"login_title": "ポートフォリオにログイン", "login_text": "パスワードは不要です。6桁のコードをメールでお送りします。初回ログイン時にアカウントが作成されます。", "email": "メールアドレス", "send_code": "コードを送信", "sending": "送信中…", "code": "メールに届いたコード", "code_sent": "{email} にコードを送りました。有効期限は10分です。届かない場合は迷惑メールフォルダを確認してください。", "sign_in": "ログイン", "other_email": "別のメールアドレスを使う", "login_note": "ログインすると、90日間ログイン状態を保つCookieを1つ保存します。それ以外の追跡はしません。", "default_portfolio": "マイポートフォリオ", "my_portfolios": "マイポートフォリオ", "all_portfolios": "すべてのポートフォリオ", "create_portfolio": "ポートフォリオを作成", "edit_portfolio": "ポートフォリオを編集", "delete_portfolio": "ポートフォリオを削除", "portfolio": "ポートフォリオ", "portfolio_name": "ポートフォリオ名", "new_portfolio": "新しいポートフォリオ", "create": "作成", "save": "保存", "delete": "削除", "edit": "編集", "close": "閉じる", "sign_out": "ログアウト", "delete_account": "アカウントを削除", "delete_word": "削除", "confirm_delete_account": "アカウント、すべてのポートフォリオ、すべての取引が完全に削除されます。確認のため {word} と入力してください。", "account_deleted": "アカウントとすべてのデータを削除しました。", "h24": "24時間", "total_pl": "通算損益", "invested": "投資総額", "realized": "実現損益", "best": "最も好調", "worst": "最も不調", "history": "ポートフォリオの評価額", "allocation": "配分", "other": "その他", "chart_empty": "取引を追加するとチャートが表示されます。", "p_24h": "24時間", "p_7d": "7日", "p_30d": "30日", "p_90d": "90日", "p_1y": "1年", "assets": "保有資産", "col_name": "銘柄", "col_price": "価格", "col_holdings": "保有", "col_avg": "平均取得単価", "col_pl": "損益", "col_actions": "操作", "col_type": "種類", "no_price": "この銘柄のリアルタイム価格はありません", "empty": "このポートフォリオは空です。最初の取引を追加するか、CoinbaseやCoinMarketCapのCSVを取り込んでください。", "add_transaction": "取引を追加", "edit_transaction": "取引を編集", "view_transactions": "取引一覧", "remove_coin": "この銘柄をポートフォリオから外す", "type_buy": "購入", "type_sell": "売却", "type_transfer": "送金", "type_transfer_in": "入金（送金受取）", "type_transfer_out": "出金（送金）", "transfer_in": "受取", "transfer_out": "送出", "direction": "方向", "coin": "銘柄", "search_coin": "検索：BTC、イーサ、ソラナ…", "quantity": "数量", "price_per_coin": "1枚あたりの価格（USD）", "price_optional": "1枚あたりの取得額（USD・任意）", "date": "日時", "fee": "手数料（USD）", "note": "メモ", "total": "合計", "confirm_delete_tx": "この取引を削除しますか？", "confirm_remove_coin": "{coin} とその取引をすべてこのポートフォリオから外しますか？", "confirm_delete_portfolio": "ポートフォリオ「{name}」とすべての取引を削除しますか？", "import": "取り込み", "import_title": "取引の取り込み", "import_text": "CSVファイルをアップロードしてください。ファイルはブラウザ内で読み込み、取引データだけを送信します。", "howto_coinbase": "プロフィール > Statements または Reports > Transaction history > CSV。", "howto_cmc": "ポートフォリオ > エクスポート > CSV。", "howto_other": "銘柄・日付・数量の列があるCSVなら使えます。列は下で対応づけられます。", "other_csv": "その他のCSV", "choose_file": "CSVファイルを選ぶか、ここにドロップ", "detected": "形式：{source}、{rows}行。", "columns": "列", "map_sym": "銘柄", "map_type": "種類", "map_qty": "数量", "map_price": "1枚あたりの価格", "map_total": "合計", "map_fee": "手数料", "map_date": "日付", "map_note": "メモ", "will_import": "件の取引を取り込みます", "coins_found": "銘柄", "unknown_coins": "リアルタイム価格がない銘柄：{coins}。取り込みはしますが、Coinbaseに上場するまで評価額は0になります。", "skipped_rows": "{n}行をスキップします（法定通貨の入金、不明な種類、データ不足）。", "details": "詳細", "row": "行", "skip_convert": "メモに数量がない交換", "skip_type": "不明な種類「{type}」", "skip_fiat": "{coin} は法定通貨で、暗号資産ではありません", "skip_qty": "数量がありません", "skip_date": "日付を読み取れません", "import_into": "取り込み先", "imported": "取り込み", "import_n": "{n}件を取り込む", "importing": "取り込み中… {done} / {n}", "imported_n": "{n}件の取引を取り込みました。", "duplicates": "{n}件は既にあったためスキップしました。", "export": "エクスポート", "export_title": "エクスポート", "export_text": "このポートフォリオをCSVでダウンロードします。取引ファイルはここに再度取り込めます。", "export_tx_csv": "取引（CSV）", "export_holdings_csv": "保有資産（CSV）", "err_email": "正しいメールアドレスを入力してください。", "err_invalid_email": "正しいメールアドレスを入力してください。", "err_invalid_code": "コードが正しくありません。最新のメールを確認してください。", "err_expired": "コードの有効期限が切れました。もう一度リクエストしてください。", "err_too_many_attempts": "誤ったコードが多すぎます。新しいコードをリクエストしてください。", "err_too_soon": "コードを送ったばかりです。1分ほど待ってから再度お試しください。", "err_rate_limited": "リクエストが多すぎます。1時間後にお試しください。", "err_mail_not_configured": "ログイン用メールはまだ有効になっていません。しばらくしてからお試しください。", "err_mail_failed": "メールを送信できませんでした。もう一度お試しください。", "err_storage": "ポートフォリオ機能は現在利用できません。しばらくしてからお試しください。", "err_storage_unavailable": "ポートフォリオ機能は現在利用できません。しばらくしてからお試しください。", "err_name_required": "名前を入力してください。", "err_too_many_portfolios": "ポートフォリオは20個まで作成できます。", "err_too_many_transactions": "取引は20,000件まで保存できます。", "err_generic": "問題が発生しました。もう一度お試しください。", "err_coin": "銘柄を選んでください。", "err_number": "数値を確認してください。", "err_price": "1枚あたりの価格を入力してください。", "err_csv": "取引のCSVではないようです。", "err_mapping": "少なくとも銘柄・数量・日付の列を選んでください。"}</script>
+      <section class="price-section pf-features" aria-label="無料の暗号資産ポートフォリオ管理">
+        <ul class="pf-feature-list">
+          <li><strong>約400銘柄のリアルタイム価格</strong><span>Coinbaseで米ドル建て取引されている全銘柄。ビットコインやイーサから新規上場まで、30秒ごとに更新します。</span></li>
+          <li><strong>正確な損益計算</strong><span>平均取得単価、売却による実現損益、保有分の含み損益を、銘柄ごとにもポートフォリオ全体でも表示します。</span></li>
+          <li><strong>CoinbaseとCoinMarketCapから取り込み</strong><span>CoinbaseでダウンロードしたCSVやCoinMarketCapからエクスポートしたCSVをアップロード。他のCSVも列を対応づければ使えます。</span></li>
+          <li><strong>複数のポートフォリオ</strong><span>取引所・ウォレット・戦略ごとに分けて、まとめて確認できます。</span></li>
+          <li><strong>いつでもエクスポート</strong><span>取引と保有資産をCSVでダウンロード。データはあなたのもので、アカウントはワンクリックで削除できます。</span></li>
+        </ul>
+      </section>
+      <div class="price-prose">
+        <h2>取引の取り込み方</h2>
+        <ol class="pf-how">
+          <li>Coinbase：coinbase.comでプロフィールメニューを開き、Statements または Reports（地域によっては Taxes &gt; Documents）から Transaction history をCSV形式で選んでダウンロードします。</li>
+          <li>CoinMarketCap：ポートフォリオを開き、エクスポート機能でCSVを選んでダウンロードします。</li>
+          <li>このページ：ログインして「取り込み」を押し、ファイルを選んでプレビューを確認します。同じファイルを再度取り込んでも重複はスキップされます。</li>
+        </ol>
+        <h2>よくある質問</h2>
+        <details class="faq-item">
+          <summary>ポートフォリオ管理は無料ですか？</summary>
+          <p>はい。有料プランも広告もありません。ログインに必要なのはメールアドレスだけです。</p>
+        </details>
+        <details class="faq-item">
+          <summary>取引所アカウントへのアクセスは必要ですか？</summary>
+          <p>いいえ。APIキーやパスワードは一切不要です。取引を自分で入力するか、ダウンロードしたCSVをアップロードします。</p>
+        </details>
+        <details class="faq-item">
+          <summary>損益はどう計算していますか？</summary>
+          <p>CoinMarketCapと同じ平均取得単価方式です。購入のたびに平均取得単価が更新され、売却時は売却価格と平均単価の差を実現損益として記録し、残りの保有分は現在価格で評価します。</p>
+        </details>
+        <details class="faq-item">
+          <summary>価格はどこから取得していますか？</summary>
+          <p>Coinbaseの公開マーケットデータから30秒ごとに取得します。チャートはOKX、Binance、Coinbaseの日足・時間足を使います。</p>
+        </details>
+        <details class="faq-item">
+          <summary>データを削除するには？</summary>
+          <p>ログインして「アカウントを削除」を押すと、アカウント、ポートフォリオ、すべての取引が完全に削除されます。</p>
+        </details>
+      </div>
+      <aside class="disclosure price-disclosure"><strong>投資助言・税務助言ではありません。</strong>数字は入力された取引と、遅れることがある市場価格にもとづく推計です。重要な金額は取引所の明細と照合してください。</aside>
+    </div>
+  </main>
+  <script src="/assets/portfolio.d69df345a7.js" defer></script>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ja/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 初心者向けに、やさしい言葉でお届けするビットコイン＆暗号資産ニュース</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ja/">ホーム</a>
+        <a href="/ja/prices/">価格</a>
+        <a href="/ja/portfolio/">ポートフォリオ</a>
+        <a href="/ja/about">PlainBTCについて</a>
+        <a href="/ja/disclosure">開示事項</a>
+        <a href="/ja/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="コミュニティリンク"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/portfolio/" lang="en" hreflang="en">English</a> <a href="/es/portfolio/" lang="es" hreflang="es">Español</a> <a href="/pt/portfolio/" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/portfolio/" lang="fr" hreflang="fr">Français</a> <a href="/de/portfolio/" lang="de" hreflang="de">Deutsch</a> <a href="/ru/portfolio/" lang="ru" hreflang="ru">Русский</a> <a href="/tr/portfolio/" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/portfolio/" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/portfolio/" lang="ja" hreflang="ja">日本語</a> <a href="/ko/portfolio/" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

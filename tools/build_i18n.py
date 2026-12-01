@@ -48,11 +48,12 @@ def _asset_url(name: str) -> str:
 # Edit assets/styles.css and assets/site.js; the build publishes hashed copies and points every page at them.
 STYLES_CSS = _asset_url("styles.css")
 SITE_JS = _asset_url("site.js")
+PORTFOLIO_JS = _asset_url("portfolio.js")   # only loaded on /portfolio (tools/build_portfolio.py)
 
 
 def sync_assets() -> None:
     """Write the hashed copies of styles.css / site.js and delete stale ones."""
-    for name, url in (("styles.css", STYLES_CSS), ("site.js", SITE_JS)):
+    for name, url in (("styles.css", STYLES_CSS), ("site.js", SITE_JS), ("portfolio.js", PORTFOLIO_JS)):
         dst = ROOT / url.lstrip("/")
         if not dst.exists():
             shutil.copyfile(ASSET_DIR / name, dst)
@@ -1146,6 +1147,8 @@ def load_content():
 def has_page(lang: str, kind: str, slug: str = "") -> bool:
     if kind == "prices":
         return lang in PRICES_NAV
+    if kind == "portfolio":
+        return lang in PORTFOLIO_NAV
     if lang == DEFAULT:
         return True if kind != "article" else (ROOT / "articles" / f"{slug}.html").exists()
     if lang not in STR:
@@ -1165,6 +1168,8 @@ def path_for(lang: str, kind: str, slug: str = "") -> str:
         return f"{pre}/articles/{slug}"
     if kind == "prices":
         return f"{pre}/prices/{slug}"
+    if kind == "portfolio":
+        return f"{pre}/portfolio/"
     return f"{pre}/{kind}"
 
 
@@ -1373,10 +1378,16 @@ def head_html(lang, kind, slug, title, desc, og_title, og_desc, typ, image, ld, 
 PRICES_NAV = {f.stem: json.loads(f.read_text(encoding="utf-8"))["nav"] for f in (ROOT / "i18n/prices").glob("*.json") if f.stem != "coins"}
 
 
-def prices_nav(lang: str, current: str = "", indent: int = 8) -> str:
+PORTFOLIO_NAV = {f.stem: json.loads(f.read_text(encoding="utf-8"))["nav"] for f in (ROOT / "i18n/portfolio").glob("*.json")}
+
+
+def prices_nav(lang: str, current: str = "", indent: int = 8, portfolio_current: str = "") -> str:
     if lang not in PRICES_NAV:
         return ""
-    return f'\n{" " * indent}<a href="{pre(lang)}/prices/"{current}>{esc(PRICES_NAV[lang])}</a>'
+    out = f'\n{" " * indent}<a href="{pre(lang)}/prices/"{current}>{esc(PRICES_NAV[lang])}</a>'
+    if lang in PORTFOLIO_NAV:
+        out += f'\n{" " * indent}<a href="{pre(lang)}/portfolio/"{portfolio_current}>{esc(PORTFOLIO_NAV[lang])}</a>'
+    return out
 
 
 ICON_SEARCH = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
@@ -1421,7 +1432,7 @@ def site_header_html(lang, kind, slug) -> str:
       <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
       <nav class="nav" aria-label="Primary">
         <a href="{p}/#articles">{esc(s['nav_articles'])}</a>
-        <a href="{p}/#guides">{esc(s['nav_guides'])}</a>{prices_nav(lang, cur('prices'))}
+        <a href="{p}/#guides">{esc(s['nav_guides'])}</a>{prices_nav(lang, cur('prices'), portfolio_current=cur('portfolio'))}
         <a href="{p}/about"{cur('about')}>{esc(s['nav_about'])}</a>
         <a href="{p}/disclosure"{cur('disclosure')}>{esc(s['nav_disclosure'])}</a>
       </nav>
@@ -2049,6 +2060,7 @@ def build_sitemap():
                 loc = abs_url(path_for(l["code"], kind, slug))
                 urls.append(f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>{alt_xml}\n  </url>")
     urls += PRICES.sitemap_urls(date.today().isoformat())
+    urls += PORTFOLIO.sitemap_urls(date.today().isoformat())
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
             + "\n".join(urls) + "\n</urlset>\n")
@@ -2388,6 +2400,7 @@ def build_llms_txt() -> str:
                 desc = head.get("description") or head.get("og_description") or ""
                 lines.append(_llms_item(title, abs_url(path_for(code, kind)), desc))
         lines += PRICES.llms_lines(code, _llms_item)
+        lines += PORTFOLIO.llms_lines(code, _llms_item)
         for slug in SLUGS:
             if slug in CONTENT and code in CONTENT[slug]:
                 head = CONTENT[slug][code][0]
@@ -2398,9 +2411,10 @@ def build_llms_txt() -> str:
 
 
 def main():
-    global PRICES
-    import build_prices
+    global PRICES, PORTFOLIO
+    import build_prices, build_portfolio
     PRICES = build_prices.Section(sys.modules[__name__])
+    PORTFOLIO = build_portfolio.Portfolio(sys.modules[__name__])
     check_only = "--check" in sys.argv
     load_content()
     validate_strings()
@@ -2408,6 +2422,7 @@ def main():
     validate_partners()
     validate()
     errors.extend(PRICES.validate())
+    errors.extend(PORTFOLIO.validate())
     if errors:
         print("\n".join("ERROR " + e for e in errors)); sys.exit(1)
     print(format_cta_distribution())
@@ -2435,7 +2450,7 @@ def main():
     for slug in SLUGS:
         patch_en(ROOT / "articles" / f"{slug}.html", "article", slug)
     patch_404()
-    n_prices = PRICES.build()
+    n_prices = PRICES.build() + PORTFOLIO.build()
     for l in LANGS:
         if l["code"] in STR:
             write(ROOT / "search-index" / f"{l['code']}.json", build_search_index(l["code"]))

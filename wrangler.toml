@@ -1,0 +1,12 @@
+# Cloudflare Pages configuration for plainbtc.com (source of truth for bindings once deployed).
+# Secrets are not here: set RESEND_API_KEY in the dashboard (Workers & Pages > plainbtc > Settings >
+# Variables and Secrets). It sends the portfolio sign-in codes.
+name = "plainbtc"
+pages_build_output_dir = "."
+compatibility_date = "2024-09-23"
+
+# Portfolio tracker: accounts, portfolios, transactions (schema in d1/0001_portfolio.sql)
+[[d1_databases]]
+binding = "DB"
+database_name = "plainbtc-portfolio"
+database_id = "44ef93a3-6a0e-4997-8e84-caf0f37d699a"
