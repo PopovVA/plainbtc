@@ -8052,7 +8052,163 @@ def build_fireblocks_pqb():
 
 
 
+
+BTCSTREAK_SLUG = "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026"
+OCCUSD1_SLUG = "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026"
+# Kraken XBT/USD hourly closes, Dec. 1 00:00 UTC to Dec. 2 14:00 UTC (last hour partial; read Dec. 2, 14:06 UTC)
+BTCSTREAK_HOURLY = [59452.7, 59324.4, 60143.5, 60490.8, 60473.8, 60375.9, 60502.5, 60626.9, 60829.8, 60888.6, 61234.1,
+                    61155.9, 61142.9, 60586.4, 61035.2, 60972.8, 60659.6, 60450.4, 60708.6, 60599.0, 60427.8, 60335.7,
+                    59804.6, 59636.3, 59802.6, 59643.7, 59725.6, 59787.3, 60073.8, 59850.5, 59815.7, 60120.4, 60010.7,
+                    59636.5, 59573.0, 59960.1, 59962.1, 59775.6, 59644.7]
+
+
+def build_btc_etf_streak_dec2():
+    """Kraken hourly line Dec. 1-2 with the $60,000 line (hourly high $61,457.4 Dec. 1 11:00 UTC; $60,682.3 Dec. 2 08:00 UTC)
+    + fact card: 10 straight outflow days = $4,178.9M (sum of Farside daily totals Nov. 17 to Dec. 1, read Dec. 2, 2026)."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTCSTREAK_SLUG
+    t0 = datetime(2026, 12, 1, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(BTCSTREAK_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin price on Kraken, Dec. 1 to Dec. 2, 2026 (BTC/USD hourly closes, UTC)")
+    ax.plot(xs, BTCSTREAK_HOURLY, color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, BTCSTREAK_HOURLY, 58800, color="#f7931a", alpha=0.12)
+    ax.axhline(60000, color="#e2e8f0", linewidth=1.2, linestyle="--", alpha=0.7)
+    ax.text(xs[0], 60035, "$60,000", color="#e2e8f0", fontsize=11, va="bottom")
+    ax.set_ylim(58800, 61900)
+    ax.annotate("Tuesday peak hour\n(hourly high $61,457)", (xs[10], 61234.1), xytext=(xs[1], 61500),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Back under $60,000\nTuesday evening", (xs[22], 59804.6), xytext=(xs[14], 59150),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Overnight push\n(hourly high $60,682)", (xs[31], 60120.4), xytext=(xs[27], 61050),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-1-dec-2")
+    fact = make_fact_card(
+        d / "fact-bitcoin-etf-10-day-outflow-streak-4-18-billion",
+        "U.S. spot bitcoin ETFs · Nov. 17 to Dec. 1, 2026",
+        "-$4.18 billion",
+        "Net outflows over 10 straight trading days, including $314.4 million on Dec. 1. June's record run: about $4.4 billion in 13 days",
+        footer="Sources: Farside Investors daily totals; SoSoValue via CoinDesk (Dec. 2, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken on Dec. 1 and 2, 2026: a climb to a high near $61,460 early Tuesday, a drop back under $60,000 on Tuesday evening, a brief overnight push to about $60,680, and about $59,650 on Wednesday morning", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken el 1 y 2 de diciembre de 2026: una subida hasta un máximo cercano a 61.460 dólares el martes temprano, una caída por debajo de 60.000 el martes por la noche, un breve repunte nocturno hasta unos 60.680 y unos 59.650 el miércoles por la mañana",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken em 1 e 2 de dezembro de 2026: alta até perto de US$ 61.460 no início de terça, queda abaixo de US$ 60.000 na noite de terça, breve avanço de madrugada até cerca de US$ 60.680 e cerca de US$ 59.650 na manhã de quarta",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken les 1er et 2 décembre 2026 : une hausse jusqu'à un sommet proche de 61 460 dollars mardi matin, un retour sous 60 000 dollars mardi soir, une brève poussée nocturne vers 60 680 dollars et environ 59 650 dollars mercredi matin",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses bei Kraken am 1. und 2. Dezember 2026: Anstieg auf ein Hoch nahe 61.460 US-Dollar am frühen Dienstag, Rückfall unter 60.000 US-Dollar am Dienstagabend, kurzer nächtlicher Vorstoß auf etwa 60.680 US-Dollar und rund 59.650 US-Dollar am Mittwochmorgen",
+            "ru": "Линейный график почасовой цены биткоина на Kraken 1 и 2 декабря 2026 года: рост до максимума около 61 460 долларов рано утром во вторник, падение ниже 60 000 долларов во вторник вечером, короткий ночной рывок примерно до 60 680 долларов и около 59 650 долларов в среду утром",
+            "tr": "Bitcoin'in 1 ve 2 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: salı sabahı erken saatlerde 61.460 dolar civarında zirve, salı akşamı 60.000 doların altına dönüş, gece kısa süreli 60.680 dolar civarına yükseliş ve çarşamba sabahı yaklaşık 59.650 dolar",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 1 dan 2 Desember 2026: naik ke puncak dekat 61.460 dolar AS pada Selasa dini hari, turun lagi di bawah 60.000 dolar AS pada Selasa malam, sempat naik singkat ke sekitar 60.680 dolar AS pada malam hari, dan sekitar 59.650 dolar AS pada Rabu pagi",
+            "ja": "2026年12月1日と2日のKrakenにおけるビットコインの1時間ごとの価格を示す折れ線グラフ。火曜日早朝に約61,460ドルの高値まで上昇し、火曜日夜に60,000ドルを割り込み、夜間に一時約60,680ドルまで戻した後、水曜日朝は約59,650ドル",
+            "ko": "2026년 12월 1일과 2일 크라켄의 비트코인 시간별 가격 선 그래프: 화요일 이른 아침 약 61,460달러 고점까지 오른 뒤 화요일 저녁 60,000달러 아래로 내려갔고, 밤사이 잠시 약 60,680달러까지 반등했다가 수요일 아침 약 59,650달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD hourly OHLC, read Dec. 2, 2026, 14:06 UTC")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: U.S. spot bitcoin ETFs had net outflows of $4.18 billion over 10 straight trading days from Nov. 17 to Dec. 1, 2026, including $314.4 million on Dec. 1; June's record run was about $4.4 billion in 13 days", {
+            "es": "Tarjeta: los ETF de bitcoin al contado de EE. UU. registraron salidas netas de 4.180 millones de dólares en 10 sesiones seguidas del 17 de noviembre al 1 de diciembre de 2026, incluidos 314,4 millones el 1 de diciembre; la racha récord de junio fue de unos 4.400 millones en 13 días",
+            "pt": "Cartão: os ETFs de bitcoin à vista dos EUA tiveram saídas líquidas de US$ 4,18 bilhões em 10 pregões seguidos de 17 de novembro a 1º de dezembro de 2026, incluindo US$ 314,4 milhões em 1º de dezembro; a sequência recorde de junho foi de cerca de US$ 4,4 bilhões em 13 dias",
+            "fr": "Fiche : les ETF bitcoin au comptant américains ont enregistré 4,18 milliards de dollars de sorties nettes sur 10 séances d'affilée du 17 novembre au 1er décembre 2026, dont 314,4 millions le 1er décembre ; la série record de juin atteignait environ 4,4 milliards en 13 jours",
+            "de": "Faktenkarte: US-Spot-Bitcoin-ETFs verzeichneten vom 17. November bis 1. Dezember 2026 an 10 Handelstagen in Folge Nettoabflüsse von 4,18 Milliarden US-Dollar, davon 314,4 Millionen am 1. Dezember; die Rekordserie im Juni lag bei etwa 4,4 Milliarden in 13 Tagen",
+            "ru": "Карточка: американские спотовые биткоин-ETF потеряли 4,18 млрд долларов чистого оттока за 10 торговых дней подряд с 17 ноября по 1 декабря 2026 года, включая 314,4 млн долларов 1 декабря; рекордная серия в июне составила около 4,4 млрд долларов за 13 дней",
+            "tr": "Bilgi kartı: ABD spot bitcoin ETF'leri 17 Kasım ile 1 Aralık 2026 arasında üst üste 10 işlem gününde 4,18 milyar dolar net çıkış yaşadı; bunun 314,4 milyon doları 1 Aralık'taydı. Haziran'daki rekor seri 13 günde yaklaşık 4,4 milyar dolardı",
+            "id": "Kartu fakta: ETF bitcoin spot AS mencatat arus keluar bersih 4,18 miliar dolar AS selama 10 hari perdagangan berturut-turut dari 17 November hingga 1 Desember 2026, termasuk 314,4 juta dolar AS pada 1 Desember; rekor beruntun Juni sekitar 4,4 miliar dolar AS dalam 13 hari",
+            "ja": "ファクトカード：米国の現物ビットコインETFは2026年11月17日から12月1日まで10営業日連続で計41億8000万ドルの純流出となり、12月1日だけで3億1440万ドルだった。6月の記録的な連続流出は13日間で約44億ドル",
+            "ko": "팩트 카드: 미국 현물 비트코인 ETF는 2026년 11월 17일부터 12월 1일까지 10거래일 연속 총 41억 8천만 달러의 순유출을 기록했으며, 12월 1일에만 3억 1,440만 달러가 빠져나갔다. 6월의 기록적인 연속 유출은 13일간 약 44억 달러였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Farside Investors; SoSoValue via CoinDesk, Dec. 2, 2026")},
+    ]
+
+
+def make_quote_card(path: Path, label: str, quote: str, who: str, footer: str, w=1200, h=630) -> Path:
+    """Navy quote card in the fact-card brand (orange accent, big opening quote mark)."""
+    img = gradient_bg(w, h)
+    draw = ImageDraw.Draw(img)
+    draw.rectangle([0, 0, 10, h], fill=ORANGE)
+    lf = load_font(FONT_BOLD, 28)
+    draw.text((56, 48), label.upper(), font=lf, fill=ORANGE)
+    lw = draw.textlength(label.upper(), font=lf)
+    draw.rectangle([56, 86, 56 + max(48, int(lw * 0.4)), 90], fill=ORANGE)
+    draw.text((50, 100), "\u201c", font=load_font(FONT_BOLD, 150), fill=ORANGE)
+    size = 40
+    while size > 26:
+        qf = load_font(FONT_BOLD, size)
+        lines = wrap(draw, quote, qf, w - 200, max_lines=8)
+        if len(lines) * (size + 14) <= 300 and "".join(lines).replace(" ", "").rstrip("…") == quote.replace(" ", ""):
+            break
+        size -= 2
+    qf = load_font(FONT_BOLD, size)
+    lines = wrap(draw, quote, qf, w - 200, max_lines=8)
+    for i, line in enumerate(lines):
+        draw.text((140, 170 + i * (size + 14)), line, font=qf, fill=WHITE)
+    for j, wl in enumerate(who.split("\n")):
+        draw.text((140, 170 + len(lines) * (size + 14) + 18 + j * 38), wl, font=load_font(FONT_REG, 28), fill=GRAY)
+    draw.text((56, h - 56), footer, font=load_font(FONT_REG, 22), fill=MUTED)
+    brand = load_font(FONT_BOLD, 24)
+    draw.text((w - 210, h - 56), "Plain", font=brand, fill=WHITE)
+    pw = draw.textlength("Plain", font=brand)
+    draw.text((w - 210 + pw, h - 56), "BTC", font=brand, fill=ORANGE)
+    return save_image(img, path)
+
+
+def build_occ_usd1_fdic():
+    """Fact card: USD1 low about $0.94 (Rep. Liccardo at the Dec. 1 hearing, via The Block / Cointelegraph), OCC to look into it
+    + quote card from FDIC Chairman Travis Hill's written testimony (House Financial Services, Dec. 1, 2026)."""
+    d = OUT / OCCUSD1_SLUG
+    fact = make_fact_card(
+        d / "fact-usd1-low-0-94-occ-to-look-into-depeg",
+        "World Liberty's USD1 stablecoin · Nov. 28-29, 2026",
+        "~$0.94",
+        "USD1's low over the weekend, as cited at the Dec. 1 House hearing. The OCC plans to look into the \"six-cent loss of peg\"",
+        footer="Sources: Dec. 1 House hearing via The Block, Cointelegraph",
+    )
+    quote = make_quote_card(
+        d / "quote-fdic-hill-dif-not-available-stablecoin-resolution",
+        "FDIC on failed stablecoin issuers · Dec. 1, 2026",
+        "It is critical that the DIF is not available to fund such a resolution.",
+        "Travis Hill, FDIC Chairman\nDIF = Deposit Insurance Fund, paid for by insured banks",
+        footer="Source: FDIC Chairman Travis Hill, written testimony (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: World Liberty's USD1 stablecoin fell to about $0.94 over the weekend of Nov. 28 and 29, 2026, as cited at a Dec. 1 House hearing; the OCC plans to look into the six-cent loss of peg", {
+            "es": "Tarjeta: la stablecoin USD1 de World Liberty cayó a unos 0,94 dólares el fin de semana del 28 y 29 de noviembre de 2026, según se citó en una audiencia de la Cámara el 1 de diciembre; la OCC planea examinar esa pérdida de seis centavos de la paridad",
+            "pt": "Cartão: a stablecoin USD1 da World Liberty caiu para cerca de US$ 0,94 no fim de semana de 28 e 29 de novembro de 2026, conforme citado em uma audiência da Câmara em 1º de dezembro; o OCC planeja examinar a perda de seis centavos da paridade",
+            "fr": "Fiche : le stablecoin USD1 de World Liberty est tombé à environ 0,94 dollar le week-end des 28 et 29 novembre 2026, selon les chiffres cités lors d'une audition à la Chambre le 1er décembre ; l'OCC compte examiner cette perte de six cents de l'ancrage",
+            "de": "Faktenkarte: World Libertys Stablecoin USD1 fiel am Wochenende des 28. und 29. November 2026 auf etwa 0,94 US-Dollar, wie bei einer Anhörung im Repräsentantenhaus am 1. Dezember genannt wurde; die OCC will den Verlust der Kopplung um sechs Cent prüfen",
+            "ru": "Карточка: стейблкоин USD1 проекта World Liberty в выходные 28 и 29 ноября 2026 года опускался примерно до 0,94 доллара, как прозвучало на слушаниях в Палате представителей 1 декабря; OCC намерено разобраться в этой потере привязки на шесть центов",
+            "tr": "Bilgi kartı: World Liberty'nin USD1 stablecoin'i 28 ve 29 Kasım 2026 hafta sonunda yaklaşık 0,94 dolara düştü; bu rakam 1 Aralık'taki Temsilciler Meclisi oturumunda dile getirildi. OCC, sabitlemedeki altı sentlik kaybı incelemeyi planlıyor",
+            "id": "Kartu fakta: stablecoin USD1 milik World Liberty turun ke sekitar 0,94 dolar AS pada akhir pekan 28 dan 29 November 2026, seperti disebut dalam sidang DPR AS pada 1 Desember; OCC berencana menyelidiki kehilangan patokan enam sen tersebut",
+            "ja": "ファクトカード：World LibertyのステーブルコインUSD1は2026年11月28日と29日の週末に約0.94ドルまで下落したと12月1日の下院公聴会で指摘された。OCCはこの6セントのペッグ割れを調べる方針",
+            "ko": "팩트 카드: World Liberty의 스테이블코인 USD1은 2026년 11월 28~29일 주말 약 0.94달러까지 떨어졌다고 12월 1일 하원 청문회에서 언급됐다. OCC는 이 6센트 페그 이탈을 들여다볼 계획이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="House Financial Services hearing via The Block and Cointelegraph, Dec. 2, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Quote card: FDIC Chairman Travis Hill, in written testimony on Dec. 1, 2026: it is critical that the Deposit Insurance Fund is not available to fund the resolution of a failed uninsured bank that issues stablecoins", {
+            "es": "Tarjeta con cita: el presidente de la FDIC, Travis Hill, en su testimonio escrito del 1 de diciembre de 2026: es fundamental que el Fondo de Seguro de Depósitos no esté disponible para financiar la resolución de un banco no asegurado que emite stablecoins y quiebra",
+            "pt": "Cartão com citação: o presidente do FDIC, Travis Hill, em depoimento escrito de 1º de dezembro de 2026: é fundamental que o Fundo de Seguro de Depósitos não esteja disponível para financiar a resolução de um banco não segurado emissor de stablecoins que quebre",
+            "fr": "Citation : le président de la FDIC, Travis Hill, dans son témoignage écrit du 1er décembre 2026 : il est essentiel que le fonds d'assurance des dépôts ne puisse pas financer la résolution d'une banque non assurée émettrice de stablecoins en faillite",
+            "de": "Zitatkarte: FDIC-Chef Travis Hill in seiner schriftlichen Aussage vom 1. Dezember 2026: Es sei entscheidend, dass der Einlagensicherungsfonds nicht zur Finanzierung der Abwicklung einer gescheiterten, nicht versicherten Stablecoin-Bank zur Verfügung steht",
+            "ru": "Карточка с цитатой: председатель FDIC Трэвис Хилл в письменных показаниях 1 декабря 2026 года: крайне важно, чтобы Фонд страхования вкладов не мог использоваться для финансирования ликвидации обанкротившегося незастрахованного банка, выпускающего стейблкоины",
+            "tr": "Alıntı kartı: FDIC Başkanı Travis Hill, 1 Aralık 2026 tarihli yazılı ifadesinde: Mevduat Sigorta Fonu'nun, stablecoin ihraç eden sigortasız bir bankanın batışının çözümlenmesini finanse etmek için kullanılamaması kritik önemde",
+            "id": "Kartu kutipan: Ketua FDIC Travis Hill dalam kesaksian tertulis 1 Desember 2026: sangat penting agar Dana Asuransi Simpanan tidak dapat dipakai untuk membiayai resolusi bank tanpa asuransi penerbit stablecoin yang gagal",
+            "ja": "引用カード：FDICのトラビス・ヒル議長は2026年12月1日の書面証言で、ステーブルコインを発行する無保険銀行が破綻した際の処理費用に預金保険基金を使えないようにすることが極めて重要だと述べた",
+            "ko": "인용 카드: 트래비스 힐 FDIC 의장은 2026년 12월 1일 서면 증언에서 스테이블코인을 발행하는 무보험 은행이 파산할 경우 그 정리 비용에 예금보험기금을 쓸 수 없도록 하는 것이 매우 중요하다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FDIC Chairman Travis Hill, written testimony to the House Financial Services Committee, Dec. 1, 2026")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": "btcstreak1202",
+    "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026": "occusd1",
     "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": "bnbdust",
     "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026": "fbpqb",
     "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": "hut8ai",
@@ -8192,7 +8348,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "bnbdust":
+    if key == "btcstreak1202":
+        figs = build_btc_etf_streak_dec2()
+    elif key == "occusd1":
+        figs = build_occ_usd1_fdic()
+    elif key == "bnbdust":
         figs = build_binance_dust_notices()
     elif key == "fbpqb":
         figs = build_fireblocks_pqb()

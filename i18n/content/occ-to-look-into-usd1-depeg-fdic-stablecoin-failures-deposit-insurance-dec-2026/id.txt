@@ -1,0 +1,63 @@
+title: Regulator bank AS, OCC, akan menyelidiki lepasnya patokan USD1 milik World Liberty, dan FDIC ingin kegagalan penerbit stablecoin tidak ditanggung dana asuransi simpanan
+page_title: OCC selidiki lepasnya patokan USD1; FDIC tolak tanggung kegagalan stablecoin
+description: Dalam sidang DPR AS pada 1 Desember 2026, Comptroller Jonathan Gould mengatakan OCC akan menyelidiki turunnya USD1 ke sekitar 0,94 dolar pada akhir pekan, dan Ketua FDIC Travis Hill mengatakan dana asuransi simpanan tidak boleh membayar bank penerbit stablecoin yang gagal.
+og_description: Dua regulator bank AS menyoroti stablecoin dalam sidang DPR: OCC akan menyelidiki mengapa USD1 milik World Liberty kehilangan patokan 1 dolar (titik terendah sekitar 0,94 dolar), dan Ketua FDIC mengatakan dana asuransi simpanan tidak boleh menanggung penerbit stablecoin yang gagal.
+label: Regulasi
+summary: Dalam sidang Komite Jasa Keuangan DPR AS pada Selasa, Comptroller of the Currency Jonathan Gould mengatakan lembaganya berencana menyelidiki mengapa stablecoin USD1 milik World Liberty sempat turun ke sekitar 0,94 dolar. Dalam sidang yang sama, Ketua FDIC Travis Hill meminta Kongres menegaskan bahwa dana asuransi simpanan tidak akan membayar kegagalan bank tanpa asuransi yang menerbitkan stablecoin.
+===
+
+Stablecoin, token kripto yang dirancang agar selalu bernilai satu dolar, mendapat perhatian yang tidak biasa dari para regulator bank utama di Washington pekan ini. Dalam sidang Komite Jasa Keuangan DPR AS pada Selasa, 1 Desember, kepala Office of the Comptroller of the Currency (OCC) mengatakan lembaganya akan menyelidiki mengapa stablecoin <strong>USD1</strong> milik World Liberty Financial turun di bawah 1 dolar akhir pekan lalu, lapor [The Block](L1).
+
+Dalam sidang yang sama, ketua Federal Deposit Insurance Corporation (FDIC) mengatakan kepada anggota parlemen bahwa dana yang melindungi simpanan bank biasa tidak boleh dipakai untuk membereskan penerbit stablecoin yang gagal.
+
+!takeaways
+- Comptroller Jonathan Gould mengatakan OCC berencana menyelidiki lepasnya patokan 1 dolar USD1 secara singkat; seorang anggota parlemen mengatakan token itu sempat diperdagangkan di sekitar 0,94 dolar.
+- USD1 diterbitkan untuk World Liberty lewat "pengaturan white label" oleh perusahaan yang diawasi OCC: BitGo Bank & Trust.
+- Ketua FDIC Travis Hill mengatakan Dana Asuransi Simpanan tidak boleh membiayai resolusi bank tanpa asuransi penerbit stablecoin yang gagal.
+- Hill meminta Kongres memperbaiki bagian yang tidak jelas dalam GENIUS Act, undang-undang stablecoin yang berlaku mulai Januari 2027.
+
+!figure:fact
+
+## OCC dan USD1
+
+USD1 adalah stablecoin dolar milik World Liberty Financial, proyek kripto yang didukung keluarga Trump. Pada akhir pekan 28 dan 29 November, token ini sempat kehilangan patokannya. Anggota DPR Sam Liccardo (Demokrat, California) mengatakan dalam sidang bahwa token itu sempat diperdagangkan hingga sekitar 0,94 dolar, lalu menanyakan hal itu kepada Gould. Liccardo juga menyinggung kekhawatiran pemberi pinjaman soal hubungan World Liberty dengan Dolomite, platform pinjaman yang salah satu pendirinya adalah penasihat proyek tersebut.
+
+"Itu adalah sesuatu yang kami rencanakan untuk diselidiki agar lebih memahami fakta seputar hilangnya patokan enam sen yang Anda sebutkan," kata Gould, menurut [Cointelegraph](L2).
+
+Gould menjelaskan bahwa USD1 berjalan dengan "pengaturan white label": World Liberty memasang mereknya pada token, tetapi yang benar-benar menerbitkannya adalah perusahaan lain yang diawasi OCC. Ia tidak menyebut nama perusahaan itu. Surat persetujuan OCC pada Agustus menyebut BitGo, perusahaan kustodi kripto, sebagai penerbit dan kustodian eksklusif USD1, lapor Cointelegraph, dan The Block mengidentifikasi penerbitnya sebagai BitGo Bank & Trust, bank trust nasional berlisensi OCC.
+
+Penurunan itu terjadi pada pekan yang berat bagi World Liberty. Token WLFI anjlok lebih dari 50% setelah dompet yang terkait dengan proyek itu menjual ether dengan rugi untuk melindungi pinjaman besar di Dolomite yang dijamin token WLFI. Pada Selasa, World Liberty mengatakan telah melunasi seluruh utang berjaminan WLFI tersebut, dan token itu naik lebih dari 33%, menurut The Block.
+
+World Liberty juga ingin memiliki bank sendiri. Gould membenarkan bahwa OCC memberikan persetujuan bersyarat awal untuk bank trust nasional yang diusulkan World Liberty pada Agustus dan bahwa persetujuan akhir belum diberikan. Rencananya, bank itu akan mengambil alih penerbitan dan cadangan USD1 dari BitGo. OCC masih dapat mengubah, menangguhkan, atau mencabut persetujuan awal sebelum menjadi final.
+
+!mid_cta
+
+## FDIC: jangan libatkan asuransi simpanan
+
+FDIC menjamin simpanan bank hingga 250.000 dolar per nasabah per bank, dan membiayai perlindungan itu melalui Dana Asuransi Simpanan (DIF) yang diisi oleh premi bank-bank peserta asuransi.
+
+GENIUS Act, undang-undang stablecoin AS yang ditandatangani pada Juli 2025, menetapkan bahwa sebagian besar penerbit stablecoin yang gagal akan melalui proses kepailitan biasa. Namun satu bagian, 11(g), mengisyaratkan bahwa penerbit yang berupa bank nasional tanpa asuransi akan dibereskan oleh FDIC. Dalam [kesaksian tertulisnya](L3), Hill mengatakan undang-undang itu "menyisakan banyak pertanyaan tentang bagaimana resolusi semacam itu akan dijalankan dan bagaimana biayanya akan didanai".
+
+"Yang penting, menurut saya, sangat krusial bahwa DIF tidak tersedia untuk mendanai resolusi semacam itu, karena DIF dibayar oleh lembaga penyimpanan yang diasuransikan dan bukan oleh lembaga yang tidak diasuransikan," tulis Hill. Ia meminta Kongres mempertimbangkan "amandemen teknis" pada bagian itu dan mengatakan FDIC sedang mempertimbangkan aturan yang menjelaskan bagaimana lembaganya akan menangani kegagalan seperti itu.
+
+!figure:quote
+
+## Aturan sebelum Januari
+
+Kedua lembaga mengatakan kepada anggota parlemen bahwa mereka berharap sebagian besar aturan GENIUS Act sudah siap sebelum tenggat undang-undang pada 18 Januari 2027, lapor [ABA Banking Journal](L4). Sejauh ini FDIC telah mengusulkan empat aturan, mencakup permohonan izin, cadangan dan modal, pemeriksaan antipencucian uang, serta identifikasi nasabah, menurut [The Block](L5). Usulan itu mewajibkan penerbit yang diawasinya menyimpan cadangan satu banding satu dalam aset yang sangat likuid dan memenuhi ketentuan penebusan.
+
+## Apa artinya bagi Anda
+
+Sebuah stablecoin hanya sebaik cadangan di belakangnya dan perusahaan yang menerbitkannya. Sidang ini mengingatkan bahwa stablecoin bukan simpanan bank: koin di dompet Anda tidak dilindungi asuransi FDIC, dan ketua FDIC meminta Kongres mempertahankannya begitu, bahkan untuk penerbit yang berupa bank. Sebelum menyimpan uang di stablecoin apa pun, periksa siapa penerbitnya dan bagaimana stablecoin itu diatur. Jika Anda memakai bursa seperti [Coinbase](REF), halaman bantuannya menjelaskan saldo mana, jika ada, yang diasuransikan. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau berikutnya
+
+- Apa temuan tinjauan OCC atas lepasnya patokan USD1 akhir pekan lalu, dan apakah itu memengaruhi izin bank World Liberty.
+- Apakah Kongres menanggapi permintaan Hill untuk mengubah bagian 11(g) GENIUS Act.
+- Aturan final GENIUS Act dari FDIC dan OCC sebelum 18 Januari 2027.
+
+!soft: Latar belakang: [World Liberty melunasi utang berjaminan WLFI di Dolomite](/articles/world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026).
+
+!end_cta
+
+!disclosure

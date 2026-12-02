@@ -4415,6 +4415,78 @@ def thumb_wlfi_debt_repaid():
 
 
 
+def thumb_btc_etf_streak_board():
+    """Charcoal/crimson 'streak counter': 10 straight days of U.S. spot bitcoin ETF net outflows (Farside daily totals,
+    Nov. 17 to Dec. 1, 2026, read Dec. 2) as bars, with the running total reaching -$4,178.9M, against June's record
+    run of about $4.4B in 13 days (SoSoValue via CoinDesk, Dec. 2). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(38, 12, 16), bottom=(14, 10, 12))
+    d = Draw(base)
+    ink, mute, red, pink, amber = (255, 241, 242), (214, 180, 184), (239, 68, 68), (252, 165, 165), (251, 191, 36)
+    days = [("Nov 17", 239.9), ("18", 306.5), ("19", 582.3), ("20", 669.2), ("23", 569.7), ("24", 231.4),
+            ("25", 453.0), ("27", 389.0), ("30", 423.5), ("Dec 1", 314.4)]
+    d.text((24, 18), "SPOT BITCOIN ETF OUTFLOW STREAK", font=font(FONT_B, 13), fill=pink)
+    d.text((24, 38), "10 straight days of net outflows", font=font(FONT_B, 22), fill=ink)
+    paste_contain(base, logo, (566, 14, 56, 56), pad=2)
+    # bars hang down from a zero line
+    x0, y0, bw, gap, scale = 28, 96, 34, 9, 150 / 670
+    d.line([(x0 - 6, y0), (x0 + 10 * (bw + gap), y0)], fill=(120, 90, 94), width=1)
+    run = 0.0
+    for i, (lab, v) in enumerate(days):
+        x = x0 + i * (bw + gap); run += v
+        d.rounded_rectangle([x, y0, x + bw, y0 + v * scale], radius=4, fill=red)
+        d.text((x + bw / 2, y0 + v * scale + 4), f"{v:.0f}", font=font(FONT_B, 10), fill=pink, anchor="ma")
+        d.text((x + bw / 2, 284), lab, font=font(FONT_R, 9), fill=mute, anchor="ma")
+    d.text((x0, 300), "daily net outflow, US$ million (Farside Investors)", font=font(FONT_R, 10), fill=mute)
+    # running total tile
+    d.rounded_rectangle([462, 92, 616, 222], radius=14, fill=(24, 8, 10), outline=red, width=3)
+    d.text((476, 104), "10-DAY TOTAL", font=font(FONT_B, 11), fill=pink)
+    d.text((476, 126), "-$4.18B", font=font(FONT_B, 29), fill=ink)
+    d.text((476, 170), "incl. -$314.4M", font=font(FONT_R, 12), fill=mute)
+    d.text((476, 188), "on Dec. 1", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([462, 232, 616, 300], radius=12, fill=(40, 26, 8))
+    d.text((476, 242), "JUNE RECORD RUN", font=font(FONT_B, 10), fill=amber)
+    d.text((476, 260), "~$4.4B", font=font(FONT_B, 20), fill=amber)
+    d.text((476, 284), "in 13 days", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 326), "Sources: Farside Investors daily totals (read Dec. 2, 2026); SoSoValue via CoinDesk", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Farside Investors Bitcoin ETF flow table", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades", "credit": "CoinDesk (SoSoValue data)"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ]}
+
+
+def thumb_occ_fdic_stablecoin_hearing():
+    """Cream 'hearing board': OCC seal + FDIC seal (Wikimedia Commons, U.S. government works, public domain) with what
+    each regulator said at the House Financial Services hearing on Dec. 1, 2026 (The Block, Cointelegraph; Hill's
+    written testimony). USD1 low about $0.94 as cited by Rep. Liccardo."""
+    occ = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/a/a0/Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", CACHE/"occ-seal.svg")).convert("RGBA")
+    fdic = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/b/bd/Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", CACHE/"fdic-seal.svg")).convert("RGBA")
+    paper, ink, mute, navy, green = (247, 244, 236), (24, 24, 27), (100, 96, 90), (30, 58, 138), (185, 28, 28)
+    base = Image.new("RGB", sz((W, H)), paper)
+    d = Draw(base)
+    d.rectangle([0, 10, W, 14], fill=navy)
+    d.text((24, 24), "HOUSE FINANCIAL SERVICES HEARING · DEC. 1, 2026", font=font(FONT_B, 13), fill=navy)
+    d.text((24, 44), "Two bank regulators on stablecoins", font=font(FONT_B, 21), fill=ink)
+    for i, (seal, who, l1, l2, l3) in enumerate([
+            (occ, "OCC", "plans to look into USD1's", "weekend loss of its $1 peg", "(low about $0.94)"),
+            (fdic, "FDIC", "deposit insurance fund should", "not pay for a failed", "stablecoin-issuing bank")]):
+        x = 24 + i * 304
+        d.rounded_rectangle([x, 84, x + 288, 300], radius=16, fill=(255, 255, 255), outline=(214, 208, 196), width=2)
+        paste_contain(base, seal, (x + 84, 92, 120, 120), pad=2)
+        d.text((x + 144, 216), who, font=font(FONT_B, 18), fill=navy, anchor="ma")
+        for j, ln in enumerate((l1, l2, l3)):
+            d.text((x + 144, 242 + j * 17), ln, font=font(FONT_R if j < 2 or i == 1 else FONT_B, 13), fill=ink if j < 2 or i == 1 else green, anchor="ma")
+    d.text((24, 316), "Sources: The Block, Cointelegraph (Dec. 2, 2026); FDIC Chairman Travis Hill written testimony. Seals: public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "credit": "OCC"},
+        {"file": "Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", "credit": "FDIC"},
+        {"file": "The Block, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986", "credit": "The Block"},
+        {"file": "FDIC Chairman Travis Hill written testimony, Dec. 1, 2026", "license": "Public record", "url": "https://financialservices.house.gov/uploadedfiles/hhrg-119-ba00-wstate-hillt-20261201.pdf", "credit": "House Financial Services Committee"},
+    ], "note": "Official seals used for identification only."}
+
+
+
 def thumb_binance_dust_notices():
     """On-chain court notice diagram: dust transactions with an OP_RETURN "Please see" link to the ADGM freezing order
     went to 23,444 hack-linked addresses holding 21,543 BTC, ~85% in 19 FBI-flagged addresses (Galaxy Research via
@@ -4514,6 +4586,8 @@ def thumb_fireblocks_pqb():
 
 
 BUILDERS = {
+    "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": thumb_btc_etf_streak_board,
+    "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026": thumb_occ_fdic_stablecoin_hearing,
     "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": thumb_binance_dust_notices,
     "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026": thumb_fireblocks_pqb,
     "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": thumb_hut8_ai_lease,
