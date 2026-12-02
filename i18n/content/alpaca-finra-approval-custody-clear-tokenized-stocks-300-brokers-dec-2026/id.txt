@@ -1,0 +1,61 @@
+title: Alpaca raih persetujuan FINRA untuk menyimpan dan mengkliring saham tokenisasi, membuka jalan bagi lebih dari 300 broker mitranya
+page_title: Alpaca raih persetujuan FINRA untuk kustodi dan kliring saham tokenisasi
+description: Pada 2 Desember 2026, perusahaan infrastruktur pialang Alpaca mengumumkan FINRA menyetujui perusahaan kliringnya untuk menyimpan dan mengkliring efek aset digital, sehingga saham tokenisasi dan saham di baliknya bisa berada dalam satu kerangka teregulasi di AS.
+og_description: Alpaca, yang mengaku menyimpan saham di balik lebih dari 90% saham tokenisasi, mendapat persetujuan FINRA untuk menyimpan dan mengkliring tokennya juga. Lebih dari 300 broker mitranya kini bisa menawarkan saham tokenisasi lewat infrastruktur yang sama, sesuai aturan.
+label: Bisnis
+summary: Alpaca mengumumkan pada Rabu bahwa FINRA menyetujui Alpaca Clearing untuk menyimpan, mengkliring, dan memperdagangkan efek aset digital, termasuk saham tokenisasi. Selama ini Alpaca hanya menyimpan saham asli di balik token yang diterbitkan platform seperti xStocks milik Kraken, Ondo, dan Binance, sementara tokennya disimpan di tempat lain. Kini keduanya bisa berada dalam satu kerangka pialang teregulasi di AS.
+===
+
+Saham tokenisasi, yaitu token di blockchain yang mengikuti harga saham seperti Apple atau Tesla, baru saja selangkah lebih dekat ke rekening efek biasa di AS. Pada Rabu, 2 Desember 2026, perusahaan infrastruktur pialang Alpaca mengumumkan bahwa Financial Industry Regulatory Authority (FINRA) menyetujui perusahaan kliringnya untuk menyimpan, mengkliring, dan memperdagangkan efek aset digital, termasuk saham tokenisasi ([Alpaca](L1)).
+
+FINRA adalah organisasi regulator mandiri yang mengawasi perusahaan pialang AS di bawah pengawasan Securities and Exchange Commission (SEC). Persetujuannya berarti Alpaca Clearing bisa memperlakukan saham tokenisasi sama seperti saham biasa, opsi, kripto, dan obligasi di platformnya.
+
+!takeaways
+- FINRA menyetujui permohonan keanggotaan lanjutan Alpaca Clearing, sehingga perusahaan itu bisa menyimpan, mengkliring, dan memperdagangkan efek aset digital seperti saham tokenisasi.
+- Alpaca mengaku sudah menyimpan saham dasar di balik lebih dari 90% saham tokenisasi, senilai lebih dari 4 miliar dolar AS per November 2026.
+- Lebih dari 300 broker mitranya kini bisa menawarkan saham tokenisasi lewat sistem yang sama dengan saham biasa, dengan tunduk pada ketentuan regulasi.
+- Persetujuan ini mengatur cara token disimpan dan dikliring, bukan hak apa yang diberikan kepada pemegangnya.
+
+!figure:compare
+
+## Apa yang berubah
+
+Saat ini sebagian besar saham tokenisasi bekerja seperti tanda terima. Sebuah perusahaan membeli dan menyimpan saham asli di kustodian, lalu menerbitkan token di blockchain yang mengikuti harga saham tersebut. Alpaca menjadi kustodian bagi banyak di antaranya: perusahaan itu mengaku menyediakan layanan kustodi, kliring, dan penyelesaian saham dasar bagi penerbit seperti Binance, Bitget, Coinbase, Crypto.com, Gate, Ondo, dan xStocks milik Kraken.
+
+Namun selama ini tokennya sendiri harus disimpan di tempat lain. Akibatnya, perusahaan yang menawarkan saham tokenisasi harus mengelola dua sisi dari satu produk di sistem terpisah, lapor [CoinDesk](L2). Dengan persetujuan ini, Alpaca bisa menyimpan token sekaligus saham yang diwakilinya dalam satu kerangka pialang teregulasi.
+
+"Ini berarti saham tokenisasi dan saham dasarnya kini bisa berada dalam satu kerangka pialang teregulasi," kata CEO dan salah satu pendiri Alpaca, Yoshi Yokokawa, kepada CoinDesk. Menurutnya, perubahan ini bisa menekan biaya operasional dan risiko penyelesaian.
+
+Menurut CoinDesk, FINRA menyetujui Alpaca menangani efek digital dengan tiga model kliring: untuk nasabahnya sendiri, untuk broker lain, dan untuk platform yang menggabungkan aset nasabah dalam rekening bersama.
+
+!mid_cta
+
+## Angka di baliknya
+
+Alpaca bukan nama yang akrab bagi publik, tetapi perusahaan ini bekerja di balik banyak aplikasi trading. Perusahaan menyebut lebih dari 300 broker mitra memakai Broker API-nya. Alpaca juga menyatakan Instant Tokenization Network, yang diluncurkan pada 2025 agar market maker dan penerbit bisa menukar token dengan saham asli, telah melampaui 10 miliar dolar AS dalam volume kumulatif pencetakan dan penebusan per November 2026, dan bahwa pihaknya menyimpan lebih dari 4 miliar dolar AS saham yang menopang saham tokenisasi.
+
+Seluruh pasar saham tokenisasi bernilai sekitar 5 miliar dolar AS, menurut data Token Terminal yang dikutip CoinDesk. Jadi nilai kustodi Alpaca mencakup sebagian besarnya, sejalan dengan klaim bahwa Alpaca menopang lebih dari 90% saham tokenisasi.
+
+!figure:fact
+
+Persetujuan ini menyusul keputusan FINRA pada Mei yang mengizinkan Securitize menyimpan efek tokenisasi, lapor [The Block](L3). SEC juga memperkenalkan "pengecualian inovasi" pada September yang memberikan keringanan sementara dan bersyarat bagi sejumlah tempat perdagangan berizin untuk perdagangan on-chain saham AS yang ditokenisasi.
+
+## Artinya bagi Anda
+
+Untuk saat ini tidak ada yang berubah di rekening Anda. Alpaca mengatakan aplikasi mitra dan Trading API-nya akan memungkinkan pengguna memegang dan memperdagangkan saham tokenisasi "dengan tunduk pada ketentuan regulasi yang berlaku", dan sebagian layanan mungkin tidak tersedia di semua tempat. Namun jika broker atau aplikasi keuangan Anda berjalan di atas Alpaca, saham tokenisasi suatu saat bisa muncul di samping saham biasa.
+
+Sebelum membeli, baca ketentuannya. Pernyataan Alpaca sendiri menyebut aset tokenisasi umumnya memberi eksposur ekonomi terhadap saham, bukan kepemilikan langsung, sehingga pemegangnya mungkin tidak mendapat hak suara, dividen, atau klaim atas aset perusahaan. "Persetujuan ini menyangkut cara kami menangani efek aset digital ini, bukan cara mereka ditokenisasi atau hak apa yang mereka berikan," kata Yokokawa.
+
+Jika Anda baru mulai, saham tokenisasi tidak sama dengan bitcoin ataupun saham biasa. Jika ingin membeli kripto itu sendiri, bursa teregulasi di AS seperti [Coinbase](REF) adalah langkah awal yang umum. Mulailah dari jumlah kecil dan investasikan hanya uang yang siap Anda relakan. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Broker mitra Alpaca mana yang mulai menawarkan saham tokenisasi, dan untuk nasabah mana.
+- Apakah token dari penerbit berbeda bisa saling ditukar, hal yang menurut Alpaca ingin dipermudahnya.
+- Persetujuan baru dari FINRA dan SEC untuk efek tokenisasi.
+
+!soft: Latar belakang: [DTCC berencana membawa saham, ETF, dan obligasi Treasury tokenisasi ke Solana pada 2027](/articles/dtcc-tokenized-stocks-solana-2027-nov-2026).
+
+!end_cta
+
+!disclosure

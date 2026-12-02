@@ -1,0 +1,61 @@
+title: Alpaca, tokenize hisseleri saklama ve takas için FINRA onayı aldı, 300'den fazla iş ortağı aracı kuruma kapı açtı
+page_title: Alpaca, tokenize hisseleri saklama ve takas için FINRA onayı aldı
+description: Aracılık altyapısı şirketi Alpaca, 2 Aralık 2026'da FINRA'nın takas şirketine dijital varlık menkul kıymetlerini saklama ve takas etme onayı verdiğini açıkladı. Böylece tokenize hisseler ve arkalarındaki hisseler ABD'de tek bir düzenlenmiş çerçevede tutulabilecek.
+og_description: Tokenize hisselerin %90'ından fazlasının arkasındaki hisseleri sakladığını söyleyen Alpaca, tokenların kendisini de saklayıp takas etmek için FINRA onayı aldı. 300'den fazla iş ortağı aracı kurum artık kurallar çerçevesinde aynı altyapı üzerinden tokenize hisse sunabilecek.
+label: İş dünyası
+summary: Alpaca çarşamba günü FINRA'nın Alpaca Clearing'e tokenize hisseler dahil dijital varlık menkul kıymetlerini saklama, takas etme ve alıp satma onayı verdiğini açıkladı. Şimdiye kadar Alpaca yalnızca Kraken'in xStocks'u, Ondo ve Binance gibi platformların çıkardığı tokenların arkasındaki gerçek hisseleri saklıyordu, tokenların kendisi ise başka yerde tutuluyordu. Artık ikisi de ABD'de tek bir düzenlenmiş aracılık çerçevesinde tutulabilecek.
+===
+
+Apple ya da Tesla gibi hisselerin fiyatını izleyen blokzincir tokenları olan tokenize hisseler, ABD'deki sıradan aracılık hesaplarına bir adım daha yaklaştı. Aracılık altyapısı şirketi Alpaca, 2 Aralık 2026 çarşamba günü Finansal Sektör Düzenleme Kurumu'nun (FINRA) takas şirketine tokenize hisseler dahil dijital varlık menkul kıymetlerini saklama, takas etme ve alıp satma onayı verdiğini açıkladı ([Alpaca](L1)).
+
+FINRA, ABD'deki aracı kurumları Menkul Kıymetler ve Borsa Komisyonu'nun (SEC) gözetiminde denetleyen öz düzenleyici kuruluş. Onay, Alpaca Clearing'in tokenize hisselere de platformunda normal hisselere, opsiyonlara, kriptoya ve tahvillere davrandığı gibi davranabileceği anlamına geliyor.
+
+!takeaways
+- FINRA, Alpaca Clearing'in üyeliğin sürdürülmesi başvurusunu onayladı; şirket artık tokenize hisseler gibi dijital varlık menkul kıymetlerini saklayabilir, takas edebilir ve alıp satabilir.
+- Alpaca, Kasım 2026 itibarıyla tokenize hisselerin %90'ından fazlasının dayanağı olan ve değeri 4 milyar doları aşan hisseleri zaten sakladığını söylüyor.
+- 300'den fazla iş ortağı aracı kurum, düzenleyici şartlara bağlı olarak tokenize hisseleri normal hisseler için kullandıkları sistem üzerinden sunabilecek.
+- Onay, tokenların nasıl saklanıp takas edildiğini kapsıyor; sahiplerine hangi hakları verdiğini değil.
+
+!figure:compare
+
+## Ne değişti
+
+Bugün tokenize hisselerin çoğu bir makbuz gibi çalışıyor. Bir şirket gerçek hisseleri satın alıp bir saklama kuruluşunda tutuyor, ardından bu hisselerin fiyatını izleyen tokenları bir blokzincirde çıkarıyor. Alpaca bunların birçoğunun saklayıcısı oldu: şirket, aralarında Binance, Bitget, Coinbase, Crypto.com, Gate, Ondo ve Kraken'in xStocks'unun bulunduğu ihraççılar için dayanak hisselerin saklama, takas ve mutabakat hizmetlerini verdiğini söylüyor.
+
+Ancak şimdiye kadar tokenların kendisinin başka bir yerde tutulması gerekiyordu. [CoinDesk](L2)'in aktardığına göre bu yüzden tokenize hisse sunan şirketler tek bir ürünün iki tarafını ayrı sistemlerde yönetmek zorundaydı. Onayla birlikte Alpaca hem tokenı hem de temsil ettiği hisseyi tek bir düzenlenmiş aracılık çerçevesinde tutabilecek.
+
+Alpaca CEO'su ve kurucu ortağı Yoshi Yokokawa CoinDesk'e "Bu, tokenize hisselerin ve dayanak hisselerinin artık tek bir düzenlenmiş aracılık çerçevesinde durabileceği anlamına geliyor" dedi. Yokokawa'ya göre değişiklik işletme maliyetlerini ve takas riskini azaltabilir.
+
+CoinDesk'e göre FINRA, Alpaca'nın dijital menkul kıymetleri üç takas modeliyle ele almasını onayladı: kendi müşterileri için, diğer aracı kurumlar için ve müşteri varlıklarını ortak hesaplarda toplayan platformlar için.
+
+!mid_cta
+
+## Rakamların arkasında
+
+Alpaca geniş kitlelerce bilinen bir isim değil ama birçok yatırım uygulamasının arka planında çalışıyor. Şirket, 300'den fazla iş ortağı aracı kurumun Broker API'sini kullandığını söylüyor. Ayrıca piyasa yapıcıların ve ihraççıların tokenları gerçek hisselerle değiştirmesi için 2025'te başlattığı Instant Tokenization Network'ün Kasım 2026 itibarıyla 10 milyar doları aşan kümülatif basım ve itfa hacmine ulaştığını, tokenize hisselerin dayanağı olan 4 milyar doları aşkın hisseyi sakladığını belirtiyor.
+
+CoinDesk'in aktardığı Token Terminal verilerine göre tokenize hisse piyasasının tamamı yaklaşık 5 milyar dolar. Yani Alpaca'nın sakladığı tutar piyasanın büyük kısmını karşılıyor; bu da tokenize hisselerin %90'ından fazlasının dayanağını sağladığı iddiasıyla uyumlu.
+
+!figure:fact
+
+[The Block](L3)'un aktardığına göre onay, FINRA'nın mayıs ayında Securitize'ın tokenize menkul kıymetleri saklamasına izin veren kararının ardından geldi. SEC de eylül ayında, bazı izinli platformlara tokenize ABD hisselerinin zincir üstünde işlem görmesi için geçici ve koşullu muafiyet sağlayan bir "inovasyon muafiyeti" getirdi.
+
+## Sizin için ne anlama geliyor
+
+Şimdilik hesabınızda hiçbir şey değişmiyor. Alpaca, iş ortağı uygulamaların ve Trading API'sinin kullanıcıların tokenize hisseleri "geçerli düzenleyici şartlara bağlı olarak" tutup alıp satmasına imkân vereceğini, bazı hizmetlerin her yerde sunulmayabileceğini söylüyor. Ama aracı kurumunuz ya da finans uygulamanız Alpaca altyapısını kullanıyorsa, tokenize hisseler bir noktada normal hisselerin yanında görünebilir.
+
+Satın almadan önce ayrıntıları okuyun. Alpaca'nın kendi açıklamasına göre tokenize varlıklar genellikle hisseye doğrudan sahiplik değil, ekonomik maruziyet sağlıyor; bu nedenle sahipleri oy hakkı, temettü ya da şirket varlıkları üzerinde hak elde etmeyebilir. Yokokawa, "Bu onay, bu dijital varlık menkul kıymetlerini nasıl ele alabileceğimizle ilgili; nasıl tokenize edildikleri ya da hangi hakları sağladıklarıyla değil" dedi.
+
+Yeni başlıyorsanız, tokenize bir hisse ne bitcoin ile ne de normal bir hisseyle aynı şeydir. Kriptonun kendisini almak istiyorsanız [Coinbase](REF) gibi ABD'de düzenlenen bir borsa yaygın bir ilk adımdır. Küçük başlayın ve yalnızca kaybetmeyi göze alabileceğiniz kadar yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra ne izlenmeli
+
+- Alpaca'nın hangi iş ortağı aracı kurumlarının tokenize hisse sunmaya başlayacağı ve hangi müşterilere.
+- Farklı ihraççıların tokenlarının birbiriyle değiştirilebilir hale gelip gelmeyeceği; Alpaca bunu kolaylaştırmak istediğini söylüyor.
+- FINRA ve SEC'ten tokenize menkul kıymetler için yeni onaylar.
+
+!soft: Arka plan: [DTCC, tokenize hisseleri, ETF'leri ve ABD Hazine tahvillerini 2027'de Solana'ya getirmeyi planlıyor](/articles/dtcc-tokenized-stocks-solana-2027-nov-2026).
+
+!end_cta
+
+!disclosure

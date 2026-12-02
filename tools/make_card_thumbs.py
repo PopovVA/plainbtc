@@ -4585,7 +4585,118 @@ def thumb_fireblocks_pqb():
 
 
 
+
+def thumb_fbi_fake_vc_collateral():
+    """Dark 'inbox to drained wallet' diagram: FBI seal (Wikimedia Commons, public domain U.S. government insignia), a
+    fake investor email, the Amsterdam / Barcelona meeting and the request to prove crypto worth 10%+ of the deal
+    (FBI IC3 PSA I-120126-PSA, Dec. 1, 2026)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/d/da/Seal_of_the_Federal_Bureau_of_Investigation.svg", CACHE/"fbi-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(40, 10, 14), bottom=(14, 10, 20))
+    d = Draw(base)
+    red, amber, white, mute, card = (239, 68, 68), (251, 191, 36), (255, 255, 255), (203, 190, 190), (255, 251, 245)
+    paste_contain(base, seal, (16, 14, 96, 96), pad=2)
+    d = Draw(base)
+    d.text((120, 26), "FBI WARNING · DEC. 1, 2026", font=font(FONT_B, 13), fill=amber)
+    d.text((120, 46), "Fake European \"investors\"", font=font(FONT_B, 24), fill=white)
+    d.text((120, 78), "target U.S. startups for their crypto", font=font(FONT_R, 15), fill=mute)
+    # email card
+    d.rounded_rectangle([20, 124, 236, 300], radius=12, fill=card)
+    d.rectangle([20, 124, 236, 150], fill=(226, 232, 240))
+    d.text((32, 130), "INBOX", font=font(FONT_B, 12), fill=(71, 85, 105))
+    d.text((32, 160), "From: \"European VC\"", font=font(FONT_B, 12), fill=(30, 41, 59))
+    d.text((32, 180), "Re: investment terms", font=font(FONT_R, 12), fill=(30, 41, 59))
+    for i, w_ in enumerate((180, 160, 172, 120)):
+        d.rounded_rectangle([32, 204 + i * 14, 32 + w_, 212 + i * 14], radius=3, fill=(203, 213, 225))
+    d.text((32, 266), "months of talks, NDAs", font=font(FONT_R, 11), fill=(100, 116, 139))
+    d.text((32, 281), "letters of intent", font=font(FONT_R, 11), fill=(100, 116, 139))
+    # arrow 1
+    d.line([(242, 212), (270, 212)], fill=amber, width=3)
+    d.polygon([(270, 205), (280, 212), (270, 219)], fill=amber)
+    # meeting pin + request
+    d.rounded_rectangle([286, 124, 452, 300], radius=12, fill=(60, 18, 24), outline=amber, width=2)
+    d.ellipse([351, 136, 387, 172], fill=amber)
+    d.ellipse([363, 148, 375, 160], fill=(60, 18, 24))
+    d.polygon([(355, 164), (383, 164), (369, 186)], fill=amber)
+    d.text((369, 194), "Amsterdam", font=font(FONT_B, 13), fill=white, anchor="ma")
+    d.text((369, 212), "or Barcelona", font=font(FONT_B, 13), fill=white, anchor="ma")
+    d.text((369, 240), "\"Prove crypto", font=font(FONT_R, 13), fill=mute, anchor="ma")
+    d.text((369, 258), "collateral of", font=font(FONT_R, 13), fill=mute, anchor="ma")
+    d.text((369, 274), "10% or more\"", font=font(FONT_B, 15), fill=amber, anchor="ma")
+    # arrow 2
+    d.line([(458, 212), (486, 212)], fill=red, width=3)
+    d.polygon([(486, 205), (496, 212), (486, 219)], fill=red)
+    # drained wallet
+    d.rounded_rectangle([502, 150, 620, 250], radius=14, fill=(30, 20, 26), outline=red, width=3)
+    d.rounded_rectangle([580, 184, 620, 216], radius=6, fill=red)
+    d.ellipse([590, 194, 602, 206], fill=(30, 20, 26))
+    d.text((540, 166), "0.00", font=font(FONT_B, 20), fill=red, anchor="ma")
+    d.text((540, 196), "wallet", font=font(FONT_R, 12), fill=mute, anchor="ma")
+    d.text((540, 212), "drained", font=font(FONT_B, 12), fill=red, anchor="ma")
+    d.text((561, 262), "keys, transfer", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((561, 278), "or wallet link", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((20, 322), "Source: FBI IC3 alert I-120126-PSA (Dec. 1, 2026). FBI seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=(150, 130, 130))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_Federal_Bureau_of_Investigation.svg", "license": "Public domain (U.S. government insignia)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Federal_Bureau_of_Investigation.svg", "credit": "FBI"},
+        {"file": "FBI IC3 PSA I-120126-PSA, Dec. 1, 2026", "license": "U.S. government publication", "url": "https://www.ic3.gov/PSA/2026/PSA261201", "credit": "FBI Internet Crime Complaint Center"},
+    ], "note": "Editorial diagram; seal used for identification only, no endorsement by the FBI implied."}
+
+
+def thumb_alpaca_finra_tokenized():
+    """Light 'one roof' diagram: FINRA logo (Wikimedia Commons, public domain) over an Alpaca Clearing box holding both
+    the real share and the token, fed by 300+ broker partners (Alpaca blog; CoinDesk, Dec. 2, 2026)."""
+    finra = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/9/95/FINRA_logo.svg", CACHE/"finra-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(236, 253, 245), bottom=(209, 250, 229))
+    d = Draw(base)
+    ink, mute, green, teal, gold = (6, 40, 32), (55, 90, 80), (5, 150, 105), (15, 118, 110), (202, 138, 4)
+    d.rounded_rectangle([20, 18, 176, 70], radius=10, fill=(255, 255, 255))
+    paste_contain(base, finra, (28, 22, 140, 44), pad=2)
+    d = Draw(base)
+    d.text((194, 20), "APPROVAL ANNOUNCED DEC. 2, 2026", font=font(FONT_B, 13), fill=green)
+    d.text((194, 40), "Tokenized stocks under one roof", font=font(FONT_B, 21), fill=ink)
+    # brokers column
+    for i in range(5):
+        y = 102 + i * 40
+        d.rounded_rectangle([24, y, 50, y + 32], radius=5, fill=(255, 255, 255), outline=teal, width=2)
+        d.rectangle([29, y + 6, 45, y + 22], fill=(204, 251, 241))
+        d.line([(52, y + 16), (150, 196)], fill=(110, 170, 150), width=1)
+    d.text((22, 306), "300+ broker", font=font(FONT_B, 12), fill=ink)
+    d.text((22, 322), "partners", font=font(FONT_B, 12), fill=ink)
+    # roof + box
+    d.polygon([(150, 128), (390, 88), (630, 128)], fill=green)
+    d.text((390, 106), "ALPACA CLEARING", font=font(FONT_B, 13), fill=(255, 255, 255), anchor="ma")
+    d.rounded_rectangle([160, 132, 620, 300], radius=14, fill=(255, 255, 255), outline=green, width=3)
+    # share certificate
+    d.rounded_rectangle([186, 154, 336, 260], radius=8, fill=(254, 249, 231), outline=gold, width=2)
+    d.rectangle([196, 164, 326, 250], outline=(234, 179, 8), width=1)
+    d.text((261, 174), "REAL SHARE", font=font(FONT_B, 13), fill=(120, 80, 5), anchor="ma")
+    for i, w_ in enumerate((96, 80, 88)):
+        d.rounded_rectangle([261 - w_ // 2, 200 + i * 12, 261 + w_ // 2, 205 + i * 12], radius=2, fill=(234, 210, 150))
+    d.ellipse([247, 234, 275, 248], fill=(234, 179, 8))
+    # swap arrows
+    d.line([(350, 196), (430, 196)], fill=teal, width=3)
+    d.polygon([(430, 189), (440, 196), (430, 203)], fill=teal)
+    d.line([(360, 220), (440, 220)], fill=teal, width=3)
+    d.polygon([(360, 213), (350, 220), (360, 227)], fill=teal)
+    d.text((395, 232), "mint / redeem", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # token hexagon
+    cx, cy, r = 530, 206, 54
+    import math
+    pts = [(cx + r * math.cos(math.radians(60 * k - 30)), cy + r * math.sin(math.radians(60 * k - 30))) for k in range(6)]
+    d.polygon(pts, fill=teal)
+    d.text((cx, cy - 16), "TOKEN", font=font(FONT_B, 15), fill=(255, 255, 255), anchor="ma")
+    d.text((cx, cy + 6), "on-chain", font=font(FONT_R, 12), fill=(204, 251, 241), anchor="ma")
+    d.text((390, 272), "Shares behind 90%+ of tokenized stocks · $4B+ in custody", font=font(FONT_B, 12), fill=ink, anchor="ma")
+    d.text((160, 322), "Sources: Alpaca blog; CoinDesk (Dec. 2, 2026). FINRA logo: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "FINRA_logo.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:FINRA_logo.svg", "credit": "Financial Industry Regulatory Authority"},
+        {"file": "Alpaca blog, Dec. 2, 2026", "license": "Facts cited", "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/", "credit": "Alpaca"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; logo used for identification only, no endorsement by FINRA implied."}
+
+
 BUILDERS = {
+    "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": thumb_fbi_fake_vc_collateral,
+    "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026": thumb_alpaca_finra_tokenized,
     "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": thumb_btc_etf_streak_board,
     "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026": thumb_occ_fdic_stablecoin_hearing,
     "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": thumb_binance_dust_notices,

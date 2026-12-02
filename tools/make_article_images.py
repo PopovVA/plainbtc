@@ -8206,7 +8206,116 @@ def build_occ_usd1_fdic():
     ]
 
 
+
+FBIVC_SLUG = "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026"
+ALPACA_SLUG = "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026"
+
+
+def build_fbi_fake_vc():
+    """Timeline of the scheme as described in FBI IC3 PSA I-120126-PSA (Dec. 1, 2026) + fact card: crypto 'collateral'
+    of at least 10% of the investment."""
+    d = OUT / FBIVC_SLUG
+    tl = make_timeline_card(
+        d / "timeline-fbi-fake-european-vc-crypto-scam-steps",
+        "How the fake investor scam works (FBI, Dec. 1, 2026)",
+        [("1", "Unsolicited email offering to invest", (59, 130, 246)),
+         ("2", "Months of talks, NDAs, letters of intent", (100, 116, 139)),
+         ("3", "Meeting in Amsterdam or Barcelona", (234, 179, 8)),
+         ("4", "Prove crypto worth 10% or more", ORANGE),
+         ("5", "Keys, transfer or wallet link: funds stolen", (220, 38, 38))],
+        footer="Source: FBI IC3 public service announcement I-120126-PSA",
+        margin=150, wrap_w=200,
+    )
+    fact = make_fact_card(
+        d / "fact-fbi-crypto-collateral-10-percent-of-investment",
+        "FBI warning · fake European venture capitalists",
+        "10% or more",
+        "Crypto \"collateral\" the fake investors usually ask startups to prove, as a share of the promised investment",
+        footer="Source: FBI IC3 alert I-120126-PSA (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of the scam described by the FBI: an unsolicited email offering to invest, months of talks with nondisclosure agreements and letters of intent, a meeting in Amsterdam or Barcelona, a request to prove crypto worth at least 10% of the investment, and finally private keys, a transfer or a wallet connection that lets the scammers steal the funds", {
+            "es": "Cronología de la estafa descrita por el FBI: un correo no solicitado con una oferta de inversión, meses de negociación con acuerdos de confidencialidad y cartas de intención, una reunión en Ámsterdam o Barcelona, la petición de demostrar criptomonedas por al menos el 10% de la inversión y, por último, claves privadas, una transferencia o la conexión de una billetera que permite a los estafadores robar los fondos",
+            "pt": "Linha do tempo do golpe descrito pelo FBI: um e-mail não solicitado oferecendo investimento, meses de negociação com acordos de confidencialidade e cartas de intenção, uma reunião em Amsterdã ou Barcelona, o pedido para comprovar cripto de pelo menos 10% do investimento e, por fim, chaves privadas, uma transferência ou a conexão de uma carteira que permite aos golpistas roubar os fundos",
+            "fr": "Chronologie de l'arnaque décrite par le FBI : un e-mail non sollicité proposant d'investir, des mois de négociation avec accords de confidentialité et lettres d'intention, une rencontre à Amsterdam ou Barcelone, la demande de prouver des cryptos valant au moins 10 % de l'investissement, puis des clés privées, un transfert ou la connexion d'un portefeuille qui permet aux escrocs de voler les fonds",
+            "de": "Zeitstrahl des vom FBI beschriebenen Betrugs: eine unaufgeforderte E-Mail mit einem Investitionsangebot, monatelange Verhandlungen mit Geheimhaltungsvereinbarungen und Absichtserklärungen, ein Treffen in Amsterdam oder Barcelona, die Aufforderung, Krypto im Wert von mindestens 10 % der Investition nachzuweisen, und schließlich private Schlüssel, eine Überweisung oder eine Wallet-Verbindung, über die die Betrüger das Geld stehlen",
+            "ru": "Хронология схемы, описанной ФБР: непрошеное письмо с предложением инвестиций, месяцы переговоров с соглашениями о неразглашении и письмами о намерениях, встреча в Амстердаме или Барселоне, требование подтвердить наличие криптовалюты минимум на 10% от суммы инвестиций и, наконец, приватные ключи, перевод или подключение кошелька, после чего мошенники крадут средства",
+            "tr": "FBI'ın anlattığı dolandırıcılığın zaman çizelgesi: yatırım teklif eden istenmeyen bir e-posta, gizlilik sözleşmeleri ve niyet mektuplarıyla aylarca süren görüşmeler, Amsterdam ya da Barselona'da bir toplantı, yatırımın en az %10'u değerinde kripto kanıtlama talebi ve son olarak dolandırıcıların fonları çalmasını sağlayan özel anahtarlar, transfer ya da cüzdan bağlantısı",
+            "id": "Linimasa penipuan yang dijelaskan FBI: email tanpa diminta yang menawarkan investasi, negosiasi berbulan-bulan dengan perjanjian kerahasiaan dan surat minat, pertemuan di Amsterdam atau Barcelona, permintaan membuktikan kripto senilai minimal 10% dari investasi, lalu kunci privat, transfer, atau koneksi dompet yang membuat penipu bisa mencuri dana",
+            "ja": "FBIが説明した詐欺の流れ：投資を持ちかける一方的なメール、秘密保持契約や基本合意書を交わす数カ月の交渉、アムステルダムまたはバルセロナでの面会、投資額の10%以上の暗号資産を証明するよう求める要求、そして秘密鍵の提供、送金、ウォレット接続により資金が盗まれる",
+            "ko": "FBI가 설명한 사기 과정 타임라인: 투자를 제안하는 원치 않는 이메일, 비밀유지계약과 투자의향서를 주고받는 몇 달간의 협상, 암스테르담 또는 바르셀로나에서의 만남, 투자금의 10% 이상에 해당하는 암호화폐를 증명하라는 요구, 그리고 개인 키 제공, 송금, 지갑 연결로 사기범이 자금을 훔침",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FBI Internet Crime Complaint Center, alert I-120126-PSA, Dec. 1, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the fake investors usually ask startups to prove crypto collateral worth at least 10% of the promised investment, according to the FBI's Dec. 1, 2026 alert", {
+            "es": "Tarjeta: según la alerta del FBI del 1 de diciembre de 2026, los falsos inversores suelen pedir a las startups que demuestren una garantía en criptomonedas de al menos el 10% de la inversión prometida",
+            "pt": "Cartão: segundo o alerta do FBI de 1º de dezembro de 2026, os falsos investidores costumam pedir às startups que comprovem uma garantia em cripto de pelo menos 10% do investimento prometido",
+            "fr": "Fiche : selon l'alerte du FBI du 1er décembre 2026, les faux investisseurs demandent généralement aux start-up de prouver une garantie en cryptos d'au moins 10 % de l'investissement promis",
+            "de": "Faktenkarte: Laut der FBI-Warnung vom 1. Dezember 2026 verlangen die falschen Investoren von Start-ups meist den Nachweis von Krypto-Sicherheiten in Höhe von mindestens 10 % der versprochenen Investition",
+            "ru": "Карточка: по данным предупреждения ФБР от 1 декабря 2026 года, фальшивые инвесторы обычно просят стартапы подтвердить криптовалютный залог минимум на 10% от обещанной суммы инвестиций",
+            "tr": "Bilgi kartı: FBI'ın 1 Aralık 2026 tarihli uyarısına göre sahte yatırımcılar genellikle girişimlerden vaat edilen yatırımın en az %10'u değerinde kripto teminat kanıtlamalarını istiyor",
+            "id": "Kartu fakta: menurut peringatan FBI 1 Desember 2026, investor palsu biasanya meminta startup membuktikan jaminan kripto senilai minimal 10% dari investasi yang dijanjikan",
+            "ja": "ファクトカード：FBIの2026年12月1日の警告によると、偽の投資家は通常、約束した投資額の10%以上に相当する暗号資産の担保を証明するようスタートアップに求める",
+            "ko": "팩트 카드: FBI의 2026년 12월 1일 경고에 따르면 가짜 투자자들은 보통 스타트업에 약속한 투자금의 10% 이상에 해당하는 암호화폐 담보를 증명하라고 요구한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FBI Internet Crime Complaint Center, alert I-120126-PSA, Dec. 1, 2026")},
+    ]
+
+
+def build_alpaca_finra():
+    """Before/after card (Alpaca blog, CoinDesk, Dec. 2, 2026) + fact card: >90% of tokenized stocks, >$4B shares in
+    custody as of November 2026 (Alpaca)."""
+    d = OUT / ALPACA_SLUG
+    cmp_ = make_compare_card(
+        d / "compare-alpaca-tokenized-stocks-before-after-finra",
+        "Alpaca and tokenized stocks: before and after FINRA",
+        "Before", "Now (Dec. 2026)",
+        [("Real shares", "Held at Alpaca Clearing", "Held at Alpaca Clearing"),
+         ("Tokens", "Held somewhere else", "Can be held at Alpaca too"),
+         ("Brokers", "Two systems for one product", "300+ partners, one system")],
+        footer="Sources: Alpaca blog; CoinDesk (Dec. 2, 2026)",
+    )
+    fact = make_fact_card(
+        d / "fact-alpaca-90-percent-tokenized-stocks-4-billion",
+        "Alpaca Clearing · as of November 2026",
+        "90%+ · $4B+",
+        "Share of tokenized stocks whose underlying shares Alpaca says it holds, and the value of those shares in custody",
+        footer="Source: Alpaca (Dec. 2, 2026)",
+    )
+    return [
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "compare",
+         "alt": alts("Comparison card: before the FINRA approval, Alpaca Clearing held the real shares behind tokenized stocks while the tokens were held elsewhere, so brokers ran two systems for one product; now the tokens can be held at Alpaca too, and its 300+ broker partners can use one system", {
+            "es": "Tarjeta comparativa: antes de la aprobación de FINRA, Alpaca Clearing custodiaba las acciones reales detrás de las acciones tokenizadas mientras los tokens estaban en otro lugar, así que los brókeres usaban dos sistemas para un solo producto; ahora los tokens también pueden estar en Alpaca y sus más de 300 brókeres socios pueden usar un solo sistema",
+            "pt": "Cartão comparativo: antes da aprovação da FINRA, a Alpaca Clearing guardava as ações reais por trás das ações tokenizadas enquanto os tokens ficavam em outro lugar, então as corretoras usavam dois sistemas para um produto; agora os tokens também podem ficar na Alpaca e suas mais de 300 corretoras parceiras podem usar um só sistema",
+            "fr": "Fiche comparative : avant le feu vert de la FINRA, Alpaca Clearing conservait les vraies actions derrière les actions tokenisées tandis que les jetons étaient détenus ailleurs, si bien que les courtiers géraient deux systèmes pour un seul produit ; désormais les jetons peuvent aussi être détenus chez Alpaca et ses plus de 300 courtiers partenaires peuvent utiliser un seul système",
+            "de": "Vergleichskarte: Vor der FINRA-Genehmigung verwahrte Alpaca Clearing die echten Aktien hinter tokenisierten Aktien, während die Token woanders lagen, sodass Broker zwei Systeme für ein Produkt brauchten; jetzt können auch die Token bei Alpaca liegen und die mehr als 300 Partnerbroker ein einziges System nutzen",
+            "ru": "Карточка сравнения: до одобрения FINRA компания Alpaca Clearing хранила реальные акции, стоящие за токенизированными акциями, а сами токены хранились в другом месте, поэтому брокерам приходилось вести две системы для одного продукта; теперь токены тоже могут храниться в Alpaca, а более 300 брокеров-партнёров могут пользоваться одной системой",
+            "tr": "Karşılaştırma kartı: FINRA onayından önce Alpaca Clearing tokenize hisselerin arkasındaki gerçek hisseleri saklıyor, tokenlar ise başka yerde tutuluyordu; bu yüzden aracı kurumlar tek ürün için iki sistem kullanıyordu. Artık tokenlar da Alpaca'da tutulabiliyor ve 300'den fazla iş ortağı aracı kurum tek sistem kullanabiliyor",
+            "id": "Kartu perbandingan: sebelum persetujuan FINRA, Alpaca Clearing menyimpan saham asli di balik saham tokenisasi sementara tokennya disimpan di tempat lain, sehingga broker memakai dua sistem untuk satu produk; kini token juga bisa disimpan di Alpaca dan lebih dari 300 broker mitranya bisa memakai satu sistem",
+            "ja": "比較カード：FINRAの承認前、Alpaca Clearingはトークン化株式の裏付けとなる実際の株式を保管し、トークン自体は別の場所で保管されていたため、ブローカーは1つの商品に2つのシステムを使っていた。現在はトークンもAlpacaで保管でき、300社超のパートナーブローカーが1つのシステムを使える",
+            "ko": "비교 카드: FINRA 승인 전에는 Alpaca Clearing이 토큰화 주식의 기초가 되는 실제 주식을 보관하고 토큰은 다른 곳에 보관돼 브로커들이 한 상품에 두 시스템을 써야 했다. 이제는 토큰도 Alpaca에 보관할 수 있고 300곳이 넘는 파트너 브로커가 하나의 시스템을 쓸 수 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Alpaca blog and CoinDesk, Dec. 2, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Alpaca says it holds the underlying shares behind more than 90% of tokenized stocks, worth more than $4 billion as of November 2026", {
+            "es": "Tarjeta: Alpaca afirma que custodia las acciones subyacentes de más del 90% de las acciones tokenizadas, por un valor superior a 4.000 millones de dólares a noviembre de 2026",
+            "pt": "Cartão: a Alpaca diz que guarda as ações subjacentes de mais de 90% das ações tokenizadas, com valor acima de US$ 4 bilhões em novembro de 2026",
+            "fr": "Fiche : Alpaca affirme conserver les actions sous-jacentes de plus de 90 % des actions tokenisées, pour plus de 4 milliards de dollars en novembre 2026",
+            "de": "Faktenkarte: Alpaca verwahrt nach eigenen Angaben die zugrunde liegenden Aktien von mehr als 90 % der tokenisierten Aktien, im Wert von mehr als 4 Milliarden US-Dollar (Stand November 2026)",
+            "ru": "Карточка: Alpaca сообщает, что хранит базовые акции более чем 90% токенизированных акций стоимостью свыше 4 млрд долларов по состоянию на ноябрь 2026 года",
+            "tr": "Bilgi kartı: Alpaca, Kasım 2026 itibarıyla tokenize hisselerin %90'ından fazlasının dayanağı olan ve değeri 4 milyar doları aşan hisseleri sakladığını söylüyor",
+            "id": "Kartu fakta: Alpaca menyatakan menyimpan saham dasar di balik lebih dari 90% saham tokenisasi, senilai lebih dari 4 miliar dolar AS per November 2026",
+            "ja": "ファクトカード：Alpacaによると、同社はトークン化株式の90%超の裏付けとなる株式を保管しており、2026年11月時点でその価値は40億ドルを超える",
+            "ko": "팩트 카드: Alpaca는 토큰화 주식의 90% 이상을 뒷받침하는 기초 주식을 보관하고 있으며 2026년 11월 기준 그 가치가 40억 달러를 넘는다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Alpaca, Dec. 2, 2026")},
+    ]
+
+
 BUILDERS = {
+    "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": "fbivc",
+    "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026": "alpacafinra",
     "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": "btcstreak1202",
     "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026": "occusd1",
     "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": "bnbdust",
@@ -8348,7 +8457,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcstreak1202":
+    if key == "fbivc":
+        figs = build_fbi_fake_vc()
+    elif key == "alpacafinra":
+        figs = build_alpaca_finra()
+    elif key == "btcstreak1202":
         figs = build_btc_etf_streak_dec2()
     elif key == "occusd1":
         figs = build_occ_usd1_fdic()
