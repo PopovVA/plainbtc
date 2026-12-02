@@ -1,0 +1,59 @@
+title: Binance stellt 23.444 Bitcoin-Adressen aus seinem 6,3-Milliarden-Dollar-Hack einen Gerichtsbeschluss aus Abu Dhabi zu
+page_title: Binance stellt Einfrierungsverfügung auf der Blockchain an 23.444 Bitcoin-Adressen zu
+description: Am 1. Dezember 2026 schickte Binances Verwahrer in Abu Dhabi winzige Bitcoin-Zahlungen mit einem Gerichtshinweis an 23.444 Adressen aus dem Oktober-Hack. Sie hielten 21.543 BTC, meist in 19 Wallets, die das FBI markiert hatte.
+og_description: Binance nutzte die Bitcoin-Blockchain selbst, um eine Einfrierungsverfügung aus Abu Dhabi über 6,5 Milliarden US-Dollar zuzustellen: Kleinstzahlungen mit Link gingen an 23.444 Adressen mit 21.543 BTC. Ein Richter hielt an einer Frist von sechs Wochen für die Rückgabe fest.
+label: Sicherheit
+summary: Binances Verwahrtochter in Abu Dhabi schickte winzige Bitcoin-Zahlungen mit einem kurzen Gerichtshinweis an 23.444 Adressen, die mit dem Rekord-Hack vom Oktober verbunden sind. Diese Adressen hielten 21.543 BTC, rund 85 % davon in 19 vom FBI markierten Wallets. Am selben Tag hielt ein Richter an einer Sechs-Wochen-Frist für die Rückgabe fest.
+===
+
+Binance hat einen neuen Weg gefunden, die Besitzer der beim Rekord-Hack im Oktober gestohlenen Bitcoin zu erreichen: die Bitcoin-Blockchain selbst. Am Dienstag, 1. Dezember, schickte die Verwahrtochter der Börse in Abu Dhabi winzige Bitcoin-Zahlungen an 23.444 Adressen, die mit dem Diebstahl verbunden sind. Jede trug eine kurze Nachricht, die auf eine Einfrierungsverfügung eines Gerichts in Abu Dhabi verweist, so Galaxy-Research-Chef Alex Thorn laut [CryptoSlate](L1).
+
+Diese Adressen hielten vor dem Eintreffen der Hinweise zusammen 21.543 BTC, zu Kursen vom Dienstag rund 1,3 Milliarden US-Dollar. Etwa 85 % davon liegen auf nur 19 Adressen, die das FBI bereits als Halter von Geldern aus dem Hack markiert hatte.
+
+!takeaways
+- Nest Clearing and Custody, Binances Verwahrer in Abu Dhabi, schickte Hinweise auf der Blockchain an 23.444 Bitcoin-Adressen aus dem Hack vom 29. Oktober.
+- Die Hinweise verlinken auf eine weltweite Einfrierungsverfügung über bis zu 6,5 Milliarden US-Dollar, die die Gerichte des Abu Dhabi Global Market (ADGM) am 18. November erlassen haben.
+- Die Adressen hielten insgesamt 21.543 BTC, und 22.122 von ihnen waren bereits leer.
+- Bei einer Anhörung am selben Tag hielt der Richter an einer Frist von sechs Wochen fest, in der die Beklagten Vermögen aus dem Hack zurückgeben sollen.
+
+!figure:fact
+
+## Was Binance tatsächlich verschickt hat
+
+Jeder Hinweis ist eine sogenannte Dust-Zahlung: ein so kleiner Bitcoin-Betrag, dass er weit unter einem Dollar wert ist, verschickt nur, damit eine Nachricht mitreisen kann. Bitcoin erlaubt es, einer Transaktion eine kurze Notiz in einem Feld namens OP_RETURN mitzugeben. Hier lautet die Notiz "Please see" ("siehe") auf Englisch, Chinesisch und Koreanisch, gefolgt von einem kurzen Link zu den Gerichtsunterlagen auf einem Binance-Server, wie [Onchain Beat](L2) nach Prüfung der Transaktionen feststellte.
+
+Laut Thorn erreichte ein erster Test um 03:03 UTC am Dienstag (21:03 Uhr am Montag, US-Zentralzeit) 20 Adressen, und etwa zwei Stunden und 40 Minuten später erreichten 12 weitere Transaktionen die übrigen 23.424 Adressen. Onchain Beat zählte zwischen 294 und 546 Satoshi pro Adresse und rund 0,095 BTC für die ganze Aktion einschließlich Gebühren. (Ein Satoshi ist ein Hundertmillionstel Bitcoin.) Der als Mononaut bekannte Entwickler, der am Block-Explorer mempool.space arbeitet, entdeckte die Transaktionen, berichtete [Bitcoin.com News](L3).
+
+Ein PR-Gag war das nicht. Der Gerichtsbeschluss selbst erlaubt es dem Antragsteller, die unbekannten Antragsgegner zu erreichen, indem er jeder gelisteten Adresse eine Transaktion mit einem Hinweis in den drei Sprachen und einem Link zu den Unterlagen schickt.
+
+## Gegen wen sich der Beschluss richtet
+
+Geführt wird das Verfahren von Nest Clearing and Custody Limited, Binances regulierter Verwahrgesellschaft in Abu Dhabi, gegen die unbekannten Personen, die am oder um den 29. Oktober Vermögen aus ihren Hot Wallets abgezogen haben. Das FBI macht die nordkoreanische Gruppe TraderTraitor für den Diebstahl von rund 6,3 Milliarden US-Dollar verantwortlich, den größten Krypto-Hack aller Zeiten. Am 18. November erließ Richter William Stone eine weltweite Einfrierungsverfügung über bis zu 6,5 Milliarden US-Dollar, wie PlainBTC damals berichtete.
+
+!mid_cta
+
+Die Aufschlüsselung von Galaxy zeigt, wie verstreut die gestohlenen Bitcoin bereits sind. Rund 18.270 BTC liegen auf den 19 vom FBI gelisteten Adressen. Die übrigen 3.273 BTC verteilen sich auf 1.303 Adressen mit Guthaben, zu einem großen Teil gekauft, indem gestohlene Ether und andere Token über den Cross-Chain-Dienst THORChain getauscht wurden. Die restlichen 22.122 Adressen, die einen Hinweis erhielten, waren bereits leer. Weitere 6.165 Adressen auf der Liste des Antragstellers hatten noch keinen Hinweis bekommen, und 342 davon hielten 1.535,72 BTC.
+
+!figure:chart
+
+## Eine Frist für die Mittelsleute
+
+Bei einer Anhörung in Abu Dhabi am selben Tag hielt Richter Stone an einem Zeitfenster von sechs Wochen fest, in dem die Beklagten Vermögen aus dem Hack an Binance herausgeben müssen, berichtete [Crypto Briefing](L4). Dieser Teil des Verfahrens betrifft Herausgabeanordnungen gegen 11 Beklagte. Binances Anwälte sagten, mehrere arbeiteten an Rückgabevereinbarungen, das Verfahren gegen einen von ihnen, Resolv, sei nach der Rückgabe seiner Vermögenswerte eingestellt worden, und inzwischen seien rund 26.000 Adressen auf der Blockchain zugestellt. Der Beschluss legt außerdem 18 Unternehmen und Stiftungen, darunter Circle und BitGo, Einfrierungspflichten auf, wobei das Gericht festhielt, dass ihnen kein Fehlverhalten vorgeworfen wird.
+
+Bisher wurden rund 2,85 Milliarden US-Dollar des gestohlenen Vermögens eingefroren oder abgefangen, vor allem Stablecoins, deren Herausgeber Wallets sperren können. Bitcoin ist anders: Kein Unternehmen kann eine Bitcoin-Adresse einfrieren, wer die Schlüssel hat, kann die Coins also weiter bewegen. Die Hinweise schaffen vor allem eine dauerhafte öffentliche Spur. Eine Börse oder ein Broker, der diese Coins später erhält, wird kaum behaupten können, von dem Gerichtsbeschluss nichts gewusst zu haben. Ein Sprecher der Kanzlei Gibson Dunn, die Binance vertritt, sagte [The Block](L5), Binance werde sich voraussichtlich "in Kürze" öffentlich äußern.
+
+## Was das für Sie bedeutet
+
+Wenn in Ihrer Wallet einmal eine winzige, unerwartete Bitcoin-Zahlung mit einem Link auftaucht, seien Sie vorsichtig: Dusting ist auch ein verbreiteter Betrugstrick, und solche Links können auf Phishing-Seiten führen. Dieser Fall ist eine seltene, gerichtlich erlaubte Ausnahme. Für normale Nutzer bleibt die Lehre aus dem Binance-Hack dieselbe: Jede Börse kann angegriffen werden. Viele Einsteiger beginnen bei einer großen, regulierten Börse wie [Coinbase](REF) und legen langfristige Ersparnisse in eine Wallet, die sie selbst kontrollieren. Krypto ist riskant, und dies ist keine Anlageberatung.
+
+## Worauf man jetzt achten sollte
+
+- Ob jemand hinter den 19 vom FBI gelisteten Adressen auf die Hinweise reagiert oder Coins bewegt.
+- Rückgabevereinbarungen mit den Beklagten, bevor die Sechs-Wochen-Frist abläuft.
+- Ob Gerichte außerhalb von Abu Dhabi die Einfrierungsverfügung anerkennen.
+
+!soft: Hintergrund: [Binance meldet Gerichtsbeschluss aus Abu Dhabi zur Rückholung eingefrorener Hack-Gelder](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

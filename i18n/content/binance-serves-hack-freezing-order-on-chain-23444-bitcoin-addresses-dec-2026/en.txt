@@ -1,0 +1,59 @@
+title: Binance serves an Abu Dhabi court order on 23,444 bitcoin addresses tied to its $6.3 billion hack
+page_title: Binance serves hack freezing order on chain to 23,444 bitcoin addresses
+description: On Dec. 1, 2026 Binance's Abu Dhabi custodian sent tiny bitcoin payments carrying a court notice to 23,444 addresses linked to the October hack. They held 21,543 BTC, mostly in 19 wallets the FBI had flagged.
+og_description: Binance used the Bitcoin blockchain itself to serve a $6.5 billion Abu Dhabi freezing order: dust payments with a link went to 23,444 hack-linked addresses holding 21,543 BTC. A judge kept a six-week deadline to return assets.
+label: Security
+summary: Binance's Abu Dhabi custody arm sent tiny bitcoin payments with a short court notice to 23,444 addresses linked to its record October hack. Those addresses held 21,543 BTC, about 85% of it in 19 wallets the FBI had flagged. The same day, a judge kept a six-week deadline for companies to hand back hack-linked assets.
+===
+
+Binance has found a new way to reach whoever holds the bitcoin stolen in its record October hack: the Bitcoin blockchain itself. On Tuesday, Dec. 1, the exchange's Abu Dhabi custody arm sent tiny bitcoin payments to 23,444 addresses linked to the theft, each carrying a short message that points to an Abu Dhabi court's freezing order, according to Galaxy Research head Alex Thorn, as reported by [CryptoSlate](L1).
+
+Those addresses held a combined 21,543 BTC before the notices arrived, worth roughly $1.3 billion at Tuesday's prices. About 85% of it sits in just 19 addresses that the FBI had already flagged as holding funds from the hack.
+
+!takeaways
+- Nest Clearing and Custody, Binance's custodian in Abu Dhabi, sent on-chain notices to 23,444 bitcoin addresses tied to the Oct. 29 hack.
+- The notices link to a worldwide freezing order of up to $6.5 billion issued by the Abu Dhabi Global Market (ADGM) Courts on Nov. 18.
+- The addresses held 21,543 BTC in total, and 22,122 of them were already empty.
+- At a hearing the same day, the judge kept a six-week deadline for defendants to hand back hack-linked assets.
+
+!figure:fact
+
+## What Binance actually sent
+
+Each notice is a "dust" payment: an amount of bitcoin so small it is worth well under a dollar, sent only so that a message can ride along with it. Bitcoin lets a transaction carry a short note in a field called OP_RETURN. Here the note says "Please see" in English, Chinese and Korean, followed by a short link to the court papers on a Binance server, [Onchain Beat](L2) found after reviewing the transactions.
+
+According to Thorn, a first test reached 20 addresses at 03:03 UTC on Tuesday (9:03 p.m. Central time on Monday), and 12 more transactions reached the other 23,424 addresses about two hours and 40 minutes later. Onchain Beat counted between 294 and 546 satoshis per address, and about 0.095 BTC for the whole batch including fees. (A satoshi is one hundred-millionth of a bitcoin.) The developer known as Mononaut, who works on the block explorer mempool.space, identified the transactions, [Bitcoin.com News](L3) reported.
+
+This was not a stunt. The court order itself allows the claimant to reach the unknown respondents by sending each listed address a transaction with a notice in the three languages and a link to the documents.
+
+## Who the order targets
+
+The case is brought by Nest Clearing and Custody Limited, Binance's regulated custody company in Abu Dhabi, against the unknown people who moved assets out of its hot wallets on or about Oct. 29. The FBI has blamed the theft of about $6.3 billion, the largest crypto hack on record, on North Korea's TraderTraitor group. On Nov. 18, Justice William Stone granted a worldwide freezing injunction of up to $6.5 billion, as PlainBTC reported at the time.
+
+!mid_cta
+
+Galaxy's breakdown shows how scattered the stolen bitcoin already is. About 18,270 BTC sits in the 19 FBI-listed addresses. The other 3,273 BTC is spread across 1,303 funded addresses, much of it bought by swapping stolen ether and other tokens through the cross-chain service THORChain. The remaining 22,122 addresses that got a notice were already empty. Another 6,165 addresses on the claimant's list had not yet received a notice, and 342 of them held 1,535.72 BTC.
+
+!figure:chart
+
+## A deadline for the middlemen
+
+At a hearing in Abu Dhabi the same day, Justice Stone kept a six-week window for defendants to deliver hack-linked assets back to Binance, [Crypto Briefing](L4) reported. That part of the case concerns delivery-up orders against 11 defendants. Binance's lawyers said several are working on return agreements, that proceedings against one of them, Resolv, were dropped after its assets came back, and that around 26,000 addresses have now been served on chain. The order also places freeze duties on 18 companies and foundations, including Circle and BitGo, and the court recorded no allegation of wrongdoing against them.
+
+So far about $2.85 billion of the stolen assets has been frozen or intercepted, mostly stablecoins, whose issuers can block wallets. Bitcoin is different: no company can freeze a bitcoin address, so whoever holds the keys can keep moving the coins. What the notices do is create a permanent public record. An exchange or broker that later receives those coins will find it hard to say it never knew about the court order. A spokesperson for Gibson Dunn, Binance's law firm, told [The Block](L5) that Binance was expected to make a public statement "shortly."
+
+## What it means for you
+
+If a tiny, unexpected bitcoin payment with a link ever shows up in your own wallet, be careful: dusting is also a common scam trick, and such links can lead to phishing sites. This case is a rare, court-approved use. For everyday users, the lesson of the Binance hack has not changed: any exchange can be attacked. Many beginners start on a large, regulated exchange such as [Coinbase](REF) and move long-term savings to a wallet they control. Crypto is risky, and this is not financial advice.
+
+## What to watch next
+
+- Whether anyone behind the 19 FBI-listed addresses responds to the notices or moves coins.
+- Return agreements with the defendants before the six-week deadline runs out.
+- Whether courts outside Abu Dhabi recognize the freezing order.
+
+!soft: Background: [Binance says it has an Abu Dhabi court order to recover frozen hack funds](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

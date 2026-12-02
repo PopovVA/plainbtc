@@ -7926,7 +7926,135 @@ def build_wlfi_dolomite_repaid():
 
 
 
+BNBDUST_SLUG = "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026"
+FBPQB_SLUG = "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026"
+
+
+def build_binance_dust_notices():
+    """Fact card: 23,444 addresses served on chain (Galaxy Research via CryptoSlate; Onchain Beat, Dec. 1, 2026)
+    + bar chart of BTC held by the notified addresses (Galaxy Research via CryptoSlate, Dec. 1, 2026).
+    19 FBI-listed addresses = 21,543 - 3,273 = 18,270 BTC (derived from the two sourced figures)."""
+    d = OUT / BNBDUST_SLUG
+    fact = make_fact_card(
+        d / "fact-binance-23444-bitcoin-addresses-served-on-chain",
+        "Binance hack · on-chain court notice · Dec. 1, 2026",
+        "23,444 addresses",
+        "received a tiny bitcoin payment with a link to the Abu Dhabi court's freezing order of up to $6.5 billion; together they held 21,543 BTC",
+        footer="Source: Galaxy Research via CryptoSlate; Onchain Beat (Dec. 1, 2026)",
+    )
+    groups = [("19 addresses\nflagged by the FBI", 18270, "#f7931a", "~18,270 BTC"),
+              ("1,303 other\nfunded addresses", 3273, "#60a5fa", "3,273 BTC"),
+              ("22,122 addresses\nalready empty", 0, "#64748b", "0 BTC"),
+              ("342 funded addresses\nnot yet served", 1535.72, "#a78bfa", "1,535.72 BTC")]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin held by hack-linked addresses Binance served on Dec. 1, 2026 (BTC)")
+    ax.set_axisbelow(True)
+    xs = range(len(groups))
+    ax.bar(xs, [g[1] for g in groups], color=[g[2] for g in groups], width=0.62, edgecolor="#0b1630")
+    for i, g in enumerate(groups):
+        ax.text(i, g[1] + 350, g[3], ha="center", va="bottom", color="#e2e8f0", fontsize=15, fontweight="bold")
+    ax.set_xticks(list(xs)); ax.set_xticklabels([g[0] for g in groups], fontsize=11, color="#e2e8f0")
+    ax.set_ylim(0, 21000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "First three bars: the 23,444 served addresses (21,543 BTC in total). Last bar: listed addresses still waiting for a notice.", color="#e2e8f0", ha="left", fontsize=10.5)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-binance-hack-addresses-btc-held-dec-1")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: 23,444 bitcoin addresses linked to the Binance hack received a tiny bitcoin payment with a link to the Abu Dhabi court's freezing order of up to $6.5 billion; together they held 21,543 BTC", {
+            "es": "Tarjeta: 23.444 direcciones de bitcoin vinculadas al hackeo de Binance recibieron un pago diminuto en bitcoin con un enlace a la orden de congelamiento del tribunal de Abu Dabi por hasta 6.500 millones de dólares; en conjunto tenían 21.543 BTC",
+            "pt": "Cartão: 23.444 endereços de bitcoin ligados ao hack da Binance receberam um pagamento minúsculo em bitcoin com um link para a ordem de congelamento do tribunal de Abu Dhabi de até US$ 6,5 bilhões; juntos, eles guardavam 21.543 BTC",
+            "fr": "Fiche : 23 444 adresses bitcoin liées au piratage de Binance ont reçu un minuscule paiement en bitcoin avec un lien vers l'ordonnance de gel du tribunal d'Abou Dabi, portant sur jusqu'à 6,5 milliards de dollars ; ensemble, elles détenaient 21 543 BTC",
+            "de": "Faktenkarte: 23.444 Bitcoin-Adressen, die mit dem Binance-Hack in Verbindung stehen, erhielten eine winzige Bitcoin-Zahlung mit einem Link zur Einfrierungsverfügung des Gerichts in Abu Dhabi über bis zu 6,5 Milliarden US-Dollar; zusammen hielten sie 21.543 BTC",
+            "ru": "Карточка: 23 444 биткоин-адреса, связанные со взломом Binance, получили крошечный платёж в биткоинах со ссылкой на постановление суда Абу-Даби о заморозке активов на сумму до 6,5 млрд долларов; вместе на них было 21 543 BTC",
+            "tr": "Bilgi kartı: Binance saldırısıyla bağlantılı 23.444 bitcoin adresi, Abu Dabi mahkemesinin 6,5 milyar dolara kadar dondurma kararına bağlantı içeren çok küçük bir bitcoin ödemesi aldı; bu adreslerde toplam 21.543 BTC vardı",
+            "id": "Kartu fakta: 23.444 alamat bitcoin yang terkait peretasan Binance menerima pembayaran bitcoin sangat kecil berisi tautan ke perintah pembekuan pengadilan Abu Dhabi senilai hingga 6,5 miliar dolar AS; totalnya alamat-alamat itu menyimpan 21.543 BTC",
+            "ja": "ファクトカード：Binanceハッキングに関連する2万3444のビットコインアドレスに、最大65億ドルを対象とするアブダビの裁判所の凍結命令へのリンク付きの極少額のビットコインが送られた。これらのアドレスの保有額は合計2万1543BTC",
+            "ko": "팩트 카드: 바이낸스 해킹과 연결된 비트코인 주소 23,444개가 최대 65억 달러 규모의 아부다비 법원 동결 명령 링크가 담긴 극소액 비트코인을 받았다. 이 주소들의 보유량은 합계 21,543 BTC다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Galaxy Research via CryptoSlate; Onchain Beat, Dec. 1, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of bitcoin held by hack-linked addresses Binance served on Dec. 1, 2026: about 18,270 BTC in 19 addresses flagged by the FBI, 3,273 BTC in 1,303 other funded addresses, 22,122 addresses already empty, and 1,535.72 BTC in 342 funded addresses not yet served", {
+            "es": "Gráfico de barras del bitcoin en direcciones vinculadas al hackeo que Binance notificó el 1 de diciembre de 2026: unos 18.270 BTC en 19 direcciones señaladas por el FBI, 3.273 BTC en otras 1.303 direcciones con saldo, 22.122 direcciones ya vacías y 1.535,72 BTC en 342 direcciones con saldo aún sin notificar",
+            "pt": "Gráfico de barras do bitcoin em endereços ligados ao hack que a Binance notificou em 1º de dezembro de 2026: cerca de 18.270 BTC em 19 endereços apontados pelo FBI, 3.273 BTC em outros 1.303 endereços com saldo, 22.122 endereços já vazios e 1.535,72 BTC em 342 endereços com saldo ainda não notificados",
+            "fr": "Graphique en barres des bitcoins détenus par les adresses liées au piratage que Binance a notifiées le 1er décembre 2026 : environ 18 270 BTC sur 19 adresses signalées par le FBI, 3 273 BTC sur 1 303 autres adresses approvisionnées, 22 122 adresses déjà vides et 1 535,72 BTC sur 342 adresses approvisionnées pas encore notifiées",
+            "de": "Balkendiagramm der Bitcoin auf den mit dem Hack verbundenen Adressen, denen Binance am 1. Dezember 2026 zugestellt hat: rund 18.270 BTC auf 19 vom FBI markierten Adressen, 3.273 BTC auf 1.303 weiteren Adressen mit Guthaben, 22.122 bereits leere Adressen und 1.535,72 BTC auf 342 Adressen mit Guthaben, denen noch nicht zugestellt wurde",
+            "ru": "Столбчатая диаграмма биткоинов на связанных со взломом адресах, которым Binance вручила уведомления 1 декабря 2026 года: около 18 270 BTC на 19 адресах, отмеченных ФБР, 3273 BTC на 1303 других адресах с балансом, 22 122 уже пустых адреса и 1535,72 BTC на 342 адресах с балансом, которые ещё не получили уведомление",
+            "tr": "Binance'in 1 Aralık 2026'da bildirim gönderdiği, saldırıyla bağlantılı adreslerdeki bitcoini gösteren çubuk grafik: FBI'ın işaretlediği 19 adreste yaklaşık 18.270 BTC, bakiyesi olan diğer 1.303 adreste 3.273 BTC, zaten boş olan 22.122 adres ve henüz bildirim almamış bakiyeli 342 adreste 1.535,72 BTC",
+            "id": "Grafik batang bitcoin di alamat terkait peretasan yang dikirimi pemberitahuan oleh Binance pada 1 Desember 2026: sekitar 18.270 BTC di 19 alamat yang ditandai FBI, 3.273 BTC di 1.303 alamat bersaldo lainnya, 22.122 alamat yang sudah kosong, dan 1.535,72 BTC di 342 alamat bersaldo yang belum menerima pemberitahuan",
+            "ja": "2026年12月1日にBinanceが通知を送ったハッキング関連アドレスのビットコイン保有量の棒グラフ：FBIが特定した19アドレスに約1万8270BTC、残高のあるその他1303アドレスに3273BTC、すでに空の2万2122アドレス、まだ通知を受けていない残高のある342アドレスに1535.72BTC",
+            "ko": "바이낸스가 2026년 12월 1일 통지를 보낸 해킹 관련 주소의 비트코인 보유량 막대그래프: FBI가 지목한 주소 19개에 약 18,270 BTC, 잔액이 있는 다른 주소 1,303개에 3,273 BTC, 이미 비어 있는 주소 22,122개, 아직 통지를 받지 않은 잔액 있는 주소 342개에 1,535.72 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Galaxy Research (Alex Thorn) via CryptoSlate, Dec. 1, 2026")},
+    ]
+
+
+def build_fireblocks_pqb():
+    """Bar charts: PQB vs StarkWare QSB spend grinding cost ($3 vs $59) and locking script size (4,696 vs 9,923 bytes)
+    (Fireblocks blog, Dec. 1, 2026) + fact card: Glassnode's >6 million BTC with exposed public keys (Fireblocks release)."""
+    d = OUT / FBPQB_SLUG
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 6.3), dpi=100)
+    style_axes(ax1, "GPU cost per spend (US$, approx.)")
+    style_axes(ax2, "Locking script size (bytes)")
+    names = ["Quantum-Safe\nBitcoin (QSB)", "Post-Quantum\nBitcoin (PQB)"]
+    for ax, vals, labels, ymax in ((ax1, [59, 3], ["~$59", "~$3"], 70), (ax2, [9923, 4696], ["9,923", "4,696"], 11800)):
+        ax.set_axisbelow(True)
+        ax.bar([0, 1], vals, color=["#64748b", "#f7931a"], width=0.58, edgecolor="#0b1630")
+        for i, (v, lab) in enumerate(zip(vals, labels)):
+            ax.text(i, v + ymax * 0.02, lab, ha="center", va="bottom", color="#e2e8f0", fontsize=17, fontweight="bold")
+        ax.set_xticks([0, 1]); ax.set_xticklabels(names, fontsize=12, color="#e2e8f0")
+        ax.set_ylim(0, ymax); ax.grid(False, axis="x")
+    ax1.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax2.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    fig.text(0.01, 0.01, "QSB: StarkWare's earlier format. Figures as stated by Fireblocks; code is unaudited research.", color="#e2e8f0", ha="left", fontsize=10.5)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-pqb-vs-qsb-cost-and-script-size")
+    fact = make_fact_card(
+        d / "fact-6-million-btc-exposed-public-keys-glassnode",
+        "Quantum risk · Glassnode estimate",
+        "6 million+ BTC",
+        "about 30% of the circulating supply sits in outputs whose public keys are already exposed and could become vulnerable to future quantum attacks",
+        footer="Source: Glassnode estimate cited by Fireblocks (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Two bar charts comparing StarkWare's Quantum-Safe Bitcoin with Fireblocks' Post-Quantum Bitcoin: GPU cost per spend about $59 versus about $3, and locking script size 9,923 bytes versus 4,696 bytes", {
+            "es": "Dos gráficos de barras que comparan Quantum-Safe Bitcoin de StarkWare con Post-Quantum Bitcoin de Fireblocks: costo de GPU por gasto de unos 59 dólares frente a unos 3, y tamaño del script de bloqueo de 9.923 bytes frente a 4.696",
+            "pt": "Dois gráficos de barras comparando o Quantum-Safe Bitcoin da StarkWare com o Post-Quantum Bitcoin da Fireblocks: custo de GPU por gasto de cerca de US$ 59 contra cerca de US$ 3, e tamanho do script de bloqueio de 9.923 bytes contra 4.696",
+            "fr": "Deux graphiques en barres comparant Quantum-Safe Bitcoin de StarkWare et Post-Quantum Bitcoin de Fireblocks : coût GPU par dépense d'environ 59 dollars contre environ 3, et taille du script de verrouillage de 9 923 octets contre 4 696",
+            "de": "Zwei Balkendiagramme, die Quantum-Safe Bitcoin von StarkWare mit Post-Quantum Bitcoin von Fireblocks vergleichen: GPU-Kosten pro Ausgabe rund 59 US-Dollar gegenüber rund 3, Größe des Sperrskripts 9.923 Byte gegenüber 4.696",
+            "ru": "Две столбчатые диаграммы, сравнивающие Quantum-Safe Bitcoin от StarkWare и Post-Quantum Bitcoin от Fireblocks: стоимость вычислений на GPU для одной траты около 59 долларов против около 3, размер блокирующего скрипта 9923 байта против 4696",
+            "tr": "StarkWare'in Quantum-Safe Bitcoin'i ile Fireblocks'un Post-Quantum Bitcoin'ini karşılaştıran iki çubuk grafik: harcama başına GPU maliyeti yaklaşık 59 dolara karşı yaklaşık 3 dolar, kilitleme betiği boyutu 9.923 bayta karşı 4.696 bayt",
+            "id": "Dua grafik batang yang membandingkan Quantum-Safe Bitcoin dari StarkWare dengan Post-Quantum Bitcoin dari Fireblocks: biaya GPU per pembelanjaan sekitar 59 dolar AS berbanding sekitar 3 dolar, dan ukuran skrip penguncian 9.923 byte berbanding 4.696 byte",
+            "ja": "StarkWareのQuantum-Safe BitcoinとFireblocksのPost-Quantum Bitcoinを比べた2つの棒グラフ：1回の支出にかかるGPUコストは約59ドル対約3ドル、ロック用スクリプトのサイズは9923バイト対4696バイト",
+            "ko": "StarkWare의 Quantum-Safe Bitcoin과 Fireblocks의 Post-Quantum Bitcoin을 비교한 막대그래프 두 개: 1회 지출당 GPU 비용 약 59달러 대 약 3달러, 잠금 스크립트 크기 9,923바이트 대 4,696바이트",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Fireblocks blog (Oren Yomtov), Dec. 1, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: more than 6 million BTC, about 30% of the circulating supply, sits in outputs whose public keys are already exposed, according to a Glassnode estimate cited by Fireblocks", {
+            "es": "Tarjeta: más de 6 millones de BTC, cerca del 30% del suministro en circulación, están en salidas cuyas claves públicas ya están expuestas, según una estimación de Glassnode citada por Fireblocks",
+            "pt": "Cartão: mais de 6 milhões de BTC, cerca de 30% da oferta em circulação, estão em saídas cujas chaves públicas já estão expostas, segundo uma estimativa da Glassnode citada pela Fireblocks",
+            "fr": "Fiche : plus de 6 millions de BTC, environ 30 % de l'offre en circulation, se trouvent dans des sorties dont la clé publique est déjà exposée, selon une estimation de Glassnode citée par Fireblocks",
+            "de": "Faktenkarte: Mehr als 6 Millionen BTC, etwa 30 % des umlaufenden Angebots, liegen in Outputs, deren öffentliche Schlüssel bereits offenliegen, laut einer von Fireblocks zitierten Schätzung von Glassnode",
+            "ru": "Карточка: более 6 млн BTC, около 30% находящегося в обращении предложения, лежат на выходах с уже раскрытыми публичными ключами, по оценке Glassnode, которую приводит Fireblocks",
+            "tr": "Bilgi kartı: Fireblocks'un aktardığı Glassnode tahminine göre dolaşımdaki arzın yaklaşık %30'u olan 6 milyondan fazla BTC, açık anahtarı zaten görünür olan çıktılarda duruyor",
+            "id": "Kartu fakta: lebih dari 6 juta BTC, sekitar 30% dari pasokan yang beredar, berada di output yang kunci publiknya sudah terekspos, menurut perkiraan Glassnode yang dikutip Fireblocks",
+            "ja": "ファクトカード：Fireblocksが引用したGlassnodeの推計によると、流通量の約30%にあたる600万BTC超が、公開鍵がすでに露出しているアウトプットにある",
+            "ko": "팩트 카드: Fireblocks가 인용한 Glassnode 추정에 따르면 유통량의 약 30%인 600만 BTC 이상이 공개키가 이미 노출된 출력에 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Glassnode estimate cited by Fireblocks, Dec. 1, 2026")},
+    ]
+
+
+
 BUILDERS = {
+    "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": "bnbdust",
+    "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026": "fbpqb",
     "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": "hut8ai",
     "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": "wlfidolo",
     "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": "btcreb1201",
@@ -8064,7 +8192,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "hut8ai":
+    if key == "bnbdust":
+        figs = build_binance_dust_notices()
+    elif key == "fbpqb":
+        figs = build_fireblocks_pqb()
+    elif key == "hut8ai":
         figs = build_hut8_ai_lease()
     elif key == "wlfidolo":
         figs = build_wlfi_dolomite_repaid()

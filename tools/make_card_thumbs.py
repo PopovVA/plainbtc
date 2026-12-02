@@ -4415,7 +4415,107 @@ def thumb_wlfi_debt_repaid():
 
 
 
+def thumb_binance_dust_notices():
+    """On-chain court notice diagram: dust transactions with an OP_RETURN "Please see" link to the ADGM freezing order
+    went to 23,444 hack-linked addresses holding 21,543 BTC, ~85% in 19 FBI-flagged addresses (Galaxy Research via
+    CryptoSlate; Onchain Beat, Dec. 1, 2026). Binance logo: Wikimedia Commons (identification only)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(252, 248, 238), bottom=(238, 228, 206))
+    d = Draw(base)
+    ink, mute, red, gold, slate = (28, 25, 23), (87, 83, 78), (185, 28, 28), (202, 138, 4), (120, 113, 108)
+    d.rounded_rectangle([20, 16, 190, 70], radius=12, fill=(24, 26, 32))
+    paste_contain(base, logo, (28, 20, 154, 46), pad=2)
+    d = Draw(base)
+    d.text((208, 20), "A court notice, sent on the blockchain", font=font(FONT_B, 19), fill=ink)
+    d.text((208, 48), "Dec. 1, 2026 · Abu Dhabi (ADGM) freezing order, up to $6.5B", font=font(FONT_R, 12), fill=mute)
+    # transaction card
+    d.rounded_rectangle([20, 92, 250, 290], radius=14, fill=(28, 25, 23))
+    d.text((36, 104), "BITCOIN TRANSACTION", font=font(FONT_B, 12), fill=(250, 204, 21))
+    d.text((36, 128), "OP_RETURN note:", font=font(FONT_R, 12), fill=(214, 211, 209))
+    d.rounded_rectangle([34, 148, 236, 184], radius=8, fill=(68, 64, 60))
+    d.text((44, 156), "\"Please see\" + link", font=font(FONT_B, 15), fill=(255, 255, 255))
+    d.text((36, 196), "English · Chinese · Korean", font=font(FONT_R, 12), fill=(214, 211, 209))
+    d.text((36, 222), "294 to 546 sats", font=font(FONT_B, 15), fill=(250, 204, 21))
+    d.text((36, 244), "per address (dust)", font=font(FONT_R, 12), fill=(214, 211, 209))
+    d.text((36, 264), "batch cost ~0.095 BTC", font=font(FONT_R, 12), fill=(214, 211, 209))
+    # address grid: fan of lines then dots
+    gx0, gy0, cols, rows, step = 352, 100, 12, 8, 22
+    for r in range(rows):
+        d.line([(250, 190), (gx0 - 4, gy0 + r * step + 5)], fill=(214, 200, 170), width=1)
+    k = 0
+    for r in range(rows):
+        for c in range(cols):
+            x, y = gx0 + c * step, gy0 + r * step
+            funded = (k % 17 == 3)
+            big = k in (5, 30, 61)
+            col = red if big else (gold if funded else (190, 180, 160))
+            rad = 7 if big else 5
+            d.ellipse([x - rad + 5, y - rad + 5, x + rad + 5, y + rad + 5], fill=col)
+            k += 1
+    d.rounded_rectangle([352, 282, 620, 312], radius=8, fill=(255, 255, 255))
+    d.ellipse([362, 291, 374, 303], fill=red); d.text((378, 289), "FBI-flagged", font=font(FONT_R, 11), fill=ink)
+    d.ellipse([456, 291, 468, 303], fill=gold); d.text((472, 289), "funded", font=font(FONT_R, 11), fill=ink)
+    d.ellipse([528, 291, 540, 303], fill=(190, 180, 160)); d.text((544, 289), "empty", font=font(FONT_R, 11), fill=ink)
+    d.text((262, 92), "23,444", font=font(FONT_B, 13), fill=ink)
+    d.text((262, 108), "addresses", font=font(FONT_R, 10), fill=mute)
+    d.text((262, 232), "21,543 BTC", font=font(FONT_B, 11), fill=red)
+    d.text((262, 246), "held; ~85% in", font=font(FONT_R, 10), fill=mute)
+    d.text((262, 258), "19 wallets", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 326), "Sources: Galaxy Research via CryptoSlate; Onchain Beat (Dec. 1, 2026). Dots are illustrative. Binance logo: Wikimedia Commons", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance, via Wikimedia Commons"},
+        {"file": "CryptoSlate, Dec. 1, 2026", "license": "Facts cited", "url": "https://cryptoslate.com/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order/", "credit": "CryptoSlate / Galaxy Research"},
+        {"file": "Onchain Beat, Dec. 1, 2026", "license": "Facts cited", "url": "https://onchainbeat.com/news/2026/12/binance-served-a-court-order-on-23-444-bitcoin-addresses/", "credit": "Onchain Beat"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+def thumb_fireblocks_pqb():
+    """Hash-lock table diagram for Fireblocks' Post-Quantum Bitcoin: a table of hashed one-time secrets, some revealed
+    per spend; ~$3 GPU cost per spend vs ~$59 (QSB); 4,696 vs 9,923-byte lock; no soft fork; via MARA Slipstream
+    (Fireblocks blog, Dec. 1, 2026). Fireblocks logo: Wikimedia Commons, CC BY-SA 4.0."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/54/Fireblocks.png", CACHE/"fireblocks-logo.png")).convert("RGBA")
+    bb = logo.getbbox(); logo = logo.crop(bb) if bb else logo
+    base = gradient_bg(top=(248, 250, 252), bottom=(226, 232, 240))
+    d = Draw(base)
+    ink, mute, orange, slate, blue = (15, 23, 42), (71, 85, 105), (234, 88, 12), (100, 116, 139), (30, 64, 175)
+    d.rounded_rectangle([20, 16, 200, 70], radius=12, fill=(255, 255, 255), outline=(203, 213, 225), width=1)
+    paste_contain(base, logo, (30, 22, 160, 42), pad=2)
+    d = Draw(base)
+    d.text((218, 20), "Post-Quantum Bitcoin (PQB)", font=font(FONT_B, 20), fill=ink)
+    d.text((218, 48), "Dec. 1, 2026 · open source · no soft fork", font=font(FONT_R, 12), fill=mute)
+    # hash table
+    d.rounded_rectangle([20, 88, 330, 300], radius=14, fill=(15, 23, 42))
+    d.text((36, 98), "LOCK: TABLE OF HASHED SECRETS", font=font(FONT_B, 11), fill=(148, 163, 184))
+    lit = {(0, 2), (1, 5), (2, 1), (3, 6), (4, 3), (5, 0), (1, 8), (4, 9), (2, 7)}
+    for r in range(6):
+        for c in range(10):
+            x, y = 36 + c * 28, 120 + r * 28
+            on = (r, c) in lit
+            d.rounded_rectangle([x, y, x + 22, y + 22], radius=4, fill=(249, 115, 22) if on else (51, 65, 85))
+    d.text((36, 290 - 6), "lit = secrets revealed by one spend", font=font(FONT_R, 10), fill=(203, 213, 225))
+    # right stats
+    d.rounded_rectangle([346, 88, 620, 176], radius=14, fill=(255, 255, 255), outline=orange, width=2)
+    d.text((360, 96), "GPU COST PER SPEND", font=font(FONT_B, 11), fill=orange)
+    d.text((360, 114), "~$3", font=font(FONT_B, 36), fill=ink)
+    d.text((452, 122), "vs ~$59 for", font=font(FONT_R, 12), fill=mute)
+    d.text((452, 140), "the earlier QSB", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([346, 186, 620, 240], radius=14, fill=(255, 255, 255), outline=blue, width=2)
+    d.text((360, 194), "LOCKING SCRIPT", font=font(FONT_B, 11), fill=blue)
+    d.text((360, 212), "4,696 bytes vs 9,923", font=font(FONT_B, 16), fill=ink)
+    d.rounded_rectangle([346, 250, 620, 300], radius=14, fill=(15, 23, 42))
+    d.text((360, 258), "Nodes won't relay it:", font=font(FONT_B, 12), fill=(255, 255, 255))
+    d.text((360, 278), "sent straight to miners (MARA)", font=font(FONT_R, 12), fill=(203, 213, 225))
+    d.text((20, 326), "Source: Fireblocks blog (Dec. 1, 2026); unaudited research code. Fireblocks logo: Wikimedia Commons, CC BY-SA 4.0", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Fireblocks.png", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Fireblocks.png", "credit": "Fireblocks, via Wikimedia Commons (CC BY-SA 4.0)"},
+        {"file": "Fireblocks blog, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch", "credit": "Fireblocks"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+
 BUILDERS = {
+    "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": thumb_binance_dust_notices,
+    "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026": thumb_fireblocks_pqb,
     "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": thumb_hut8_ai_lease,
     "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": thumb_wlfi_debt_repaid,
     "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": thumb_btc_rebound_etf_calendar,

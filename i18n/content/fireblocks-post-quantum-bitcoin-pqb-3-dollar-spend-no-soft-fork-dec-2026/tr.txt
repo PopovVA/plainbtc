@@ -1,0 +1,61 @@
+title: Fireblocks, harcama başına yaklaşık 3 dolara bitcoin göndermenin kuantuma dayanıklı bir yolu olan Post-Quantum Bitcoin'i yayımladı
+page_title: Fireblocks Post-Quantum Bitcoin: yaklaşık 3 dolara kuantuma dayanıklı harcama, soft fork yok
+description: Fireblocks 1 Aralık 2026'da, bugünkü ağda bitcoini hash tabanlı kriptografiyle kilitleyen açık kaynaklı Post-Quantum Bitcoin'i (PQB) yayımladı. Bir harcama, önceki 59 dolara karşı yaklaşık 3 dolarlık GPU işi tutuyor, ancak bunu yalnızca MARA gibi bir madenci bloğa ekliyor.
+og_description: Fireblocks'un açık kaynaklı Post-Quantum Bitcoin'i, coinleri soft fork olmadan hash tabanlı sırların arkasına kilitliyor. Şirkete göre bir harcama yaklaşık 3 dolarlık GPU işi, öncekinden 20 kat ucuz; ancak düğümler bunu aktarmıyor, işlem doğrudan MARA gibi madencilere gidiyor.
+label: Güvenlik
+summary: Kripto saklama şirketi Fireblocks, herkesin bitcoini gelecekteki kuantum bilgisayarlara dayanacak şekilde tasarlanmış bir çıktıda kilitlemesini sağlayan açık kaynaklı Post-Quantum Bitcoin'i, Bitcoin'in kurallarını değiştirmeden yayımladı. Şirkete göre bir harcama 59 dolar yerine yaklaşık 3 dolarlık GPU işi. Sorun şu: sıradan düğümler bu işlemleri aktarmıyor ve kod denetlenmemiş.
+===
+
+Kripto şirketleri için saklama ve ödeme altyapısı geliştiren Fireblocks, 1 Aralık Salı günü <strong>Post-Quantum Bitcoin'i (PQB)</strong> yayımladı: bitcoini, gelecekteki kuantum bilgisayarlara dayanacak şekilde tasarlanmış bir çıktıda kilitlemenin açık kaynaklı bir yolu, üstelik Bitcoin'in kurallarında hiçbir değişiklik gerekmiyor. Fireblocks'un blockchain araştırma lideri Oren Yomtov'un [blog yazısına](L1) göre böyle bir çıktıdan harcama yapmak yaklaşık 3 dolarlık kiralık GPU hesaplaması tutuyor; önceki en iyi yöntemde bu rakam yaklaşık 59 dolardı.
+
+Yayın, Anthropic'in kafes tabanlı kriptografi makalelerinin "yapay zekâ şifrelemeyi kırıyor" başlıklarından oluşan bir dalga başlatmasının ertesi gününe denk geldi. Bu makaleler Bitcoin'i etkilemedi, ancak kuantum ve yapay zekâ riskini yeniden gündemin merkezine taşıdı.
+
+!takeaways
+- PQB bitcoini yalnızca eliptik eğri anahtarıyla değil, hash tabanlı sırlarla kilitliyor ve Bitcoin'in mevcut uzlaşı kurallarıyla çalışıyor; yani soft fork gerekmiyor.
+- Fireblocks'a göre bir harcama yaklaşık 3 dolarlık GPU işi tutuyor; bu, StarkWare'in önceki Quantum-Safe Bitcoin'inden yaklaşık 20 kat ucuz. Kilitleme betiği de yaklaşık yarı boyutta.
+- Sıradan düğümler PQB işlemlerini aktarmıyor, bu yüzden işlemlerin doğrudan bir madenciye gitmesi gerekiyor. MARA'nın Slipstream hizmeti bunları kabul ediyor.
+- Kod MIT lisansıyla açık kaynak ama denetlenmemiş bir araştırma çalışması ve Fireblocks uzun vadeli çözümün hâlâ bir soft fork olduğunu söylüyor.
+
+!figure:chart
+
+## Kuantum bilgisayarlar bitcoin sahiplerini neden endişelendiriyor
+
+Bitcoin imzaları eliptik eğri kriptografisi kullanıyor. Shor algoritmasını çalıştıran yeterince büyük bir kuantum bilgisayar, teoride blokzincirde daha önce açığa çıkmış bir açık anahtardan özel anahtarı hesaplayabilir. Bugün böyle bir makine yok. Fireblocks'un [basın bülteni](L2), dolaşımdaki arzın yaklaşık %30'u olan 6 milyondan fazla BTC'nin açık anahtarı zaten görünür olan çıktılarda durduğuna dair bir Glassnode tahminini aktarıyor.
+
+Hash fonksiyonları kuantum saldırılarına çok daha iyi dayanıyor. En bilinen saldırı olan Grover algoritması, gereken işi yalnızca kareköküne indiriyor. PQB buna dayanıyor: coinleri, hash'lenmiş tek kullanımlık sırlardan oluşan bir tablonun arkasına kilitliyor.
+
+!figure:fact
+
+## PQB nasıl çalışıyor, sade bir dille
+
+Harcama yapmak için sahip bu sırların bir kısmını açıklıyor. Açıklanan sırlar tek başına ağı izleyen herkes tarafından kopyalanabilir; bu yüzden PQB, BitVM'in mucidi Robin Linus'un geliştirdiği Binohash'ten bir tekniği ödünç alarak bu sırları sahibin onayladığı işleme birebir bağlıyor. Alıcı ya da ücret değiştirilirse kontrol başarısız oluyor.
+
+Bu bağın tutması için sahip art arda üç hash bulmacası çözüyor; her biri yaklaşık 2^46 denemelik bir GPU araması. Ödemeyi başka yöne çevirmek isteyen bir saldırgan, üçünü de aynı denemede çözmek zorunda kalır. Fireblocks'a göre bu, bir PQB çıktısından hırsızlık maliyetini 2^128 klasik adıma, Grover algoritmasıyla 2^64 adıma çıkarıyor ve NIST'in Güvenlik Seviyesi 1 ölçütünü karşılıyor. Her harcama ayrıca ikinci bir katman olarak normal bir ECDSA imzası taşıyor.
+
+Coinleri kilitlemek de daha ucuz. Fireblocks, PQB'nin 4.696 baytlık bir kilitleme betiğine ihtiyaç duyduğunu söylüyor; bu yılın başlarında ana ağdaki ilk kuantuma karşı güvenli bitcoin işleminde kullanılan StarkWare'in Quantum-Safe Bitcoin'inde (QSB) bu rakam 9.923 bayttı. Bu, kilitleme için ödenen madenci ücretini kabaca yarıya indiriyor.
+
+!mid_cta
+
+## Sorunlu taraflar
+
+PQB işlemleri Bitcoin'in uzlaşı kurallarına uyuyor ama çoğu düğümün uyguladığı aktarım kurallarını çiğniyor; bu yüzden sıradan düğümler onları iletmiyor. Bir bloğa ancak onları doğrudan kabul eden bir madenci aracılığıyla girebiliyorlar. En büyük bitcoin madencilerinden MARA, Slipstream hizmetini bu işlemleri kabul edecek şekilde ayarladı. MARA Foundation başkanı Isabel Foxen Duke bültende, "Uzun vadede daha kapsamlı bir protokol yükseltmesi gerekeceğine inansak da Fireblocks'un çözümü sektöre acil durumlar için seçenekler sunuyor" dedi.
+
+Başka sınırlamalar da var. Teknik raporu inceleyen [Coindaro](L3), PQB'nin yalnızca önce yeni bir PQB çıktısına taşınan coinleri koruduğunu, her kasanın yalnızca bir kez harcanması gerektiğini, bulmaca aramasından sonra ücretin artırılamadığını ve kodun kendisini "denetlenmemiş araştırma kodu" olarak tanımladığını belirtiyor. Teknik rapor şirketin kendisi tarafından yayımlandı ve hakem değerlendirmesinden geçmedi.
+
+Fireblocks da en iyi uzun vadeli çözümün Bitcoin'e kuantum sonrası imzalar ekleyen bir soft fork olduğunu söylüyor ve BIP 360 gibi önerilere işaret ediyor. Ayrıca Blockstream araştırmacısı Jonas Nick, [Cointelegraph](L4)'a kuantuma dayanıklı adresler için somut bir önerinin 2027'de gelmesini beklediğini söyledi.
+
+## Sizin için ne anlama geliyor
+
+Sıradan bitcoin sahipleri için bugün hiçbir şey değişmiyor. Coinleriniz birden risk altına girmedi; PQB, açmanız gereken bir cüzdan özelliği değil, geliştiriciler ve kurumlar için deneysel bir araç. Ücret karşılığında "kuantuma dayanıklı bitcoin" vaat eden ürünlere karşı temkinli olun. Yeni başlıyorsanız, [Coinbase](REF) gibi düzenlemeye tabi bir borsadan küçük bir miktar alıp cüzdanların nasıl çalıştığını öğrenmek daha basit bir ilk adım. Kripto risklidir ve bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra izlenecekler
+
+- MARA dışındaki madencilik havuzlarının PQB işlemlerini bloklara eklemeyi kabul edip etmeyeceği.
+- PQB kodu ve teknik raporu için bağımsız denetim ya da hakem değerlendirmesi.
+- BIP 360 gibi soft fork önerilerindeki ilerleme ve Jonas Nick'in beklediği 2027 önerisi.
+
+!soft: Arka plan: [Anthropic'in yapay zekâyla bulduğu kuantum sonrası şifreleme saldırısı gerçek, ancak uzmanlara göre bitcoin etkilenmiyor](/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026).
+
+!end_cta
+
+!disclosure
