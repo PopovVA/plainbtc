@@ -1,0 +1,65 @@
+title: Binance gets back its first frozen hack funds, about $27.8 million in USD1, as Richard Teng apologizes
+page_title: Binance recovers $27.8 million in frozen USD1 from its hack; Teng apologizes
+description: About 27.8 million USD1 frozen after Binance's $6.3 billion October hack moved to a Binance address on Dec. 1, 2026. Co-CEO Richard Teng apologized, and the SAFU fund still holds $500 million of its $1 billion target.
+og_description: Binance says it has started recovering assets frozen after its $6.3 billion hack, starting with about 27.8 million USD1 via BitGo. Co-CEO Richard Teng apologized, while the SAFU fund sits at half its target.
+label: Security
+summary: Binance said on Dec. 2 that it has received funds from BitGo as it begins recovering assets frozen after its $6.3 billion October hack. On-chain data show about 27.8 million USD1 moved from a hacker-linked wallet to a Binance address. Co-CEO Richard Teng apologized for the breach, and the SAFU protection fund holds $500 million, half of its $1 billion target.
+===
+
+Binance has started getting back some of the money frozen after the biggest crypto theft on record. "We have received funds from @BitGo as we begin recovering assets frozen in the hack," the exchange posted on X on Wednesday, Dec. 2, 2026 ([Binance](L1)).
+
+The first piece is about 27.8 million USD1, a dollar stablecoin. On the same day, Binance co-CEO Richard Teng apologized for the October breach, while the exchange's emergency fund for users still holds only half of its target.
+
+!takeaways
+- On Dec. 1, 27,824,039.94 USD1 moved from a wallet tied to the hack to an address labeled as a Binance deposit wallet.
+- The tokens had been frozen. USD1's administrator moved them without the hacker's key, which is possible because the token's issuer can change balances.
+- Richard Teng said the hack "shouldn't have happened" and that Binance takes responsibility.
+- Binance's SAFU fund holds $500 million in USDC, half of its $1 billion target, with no timeline to refill it.
+
+## What moved, and how
+
+According to [CoinDesk](L2), the Ethereum transaction moved 27,824,039.94 USD1 at 4:24 p.m. ET on Tuesday, Dec. 1, to an address that the block explorer Etherscan labels as a Binance deposit wallet. USD1 is designed to stay worth $1. It is issued by BitGo, and World Liberty Financial, the Trump family-backed crypto venture, owns the brand.
+
+The hackers did not send the money back. An on-chain analyst explained that World Liberty Financial used administrative privileges to move the frozen tokens, [Cointelegraph](L4) reported. USD1 has controls that let its administrators freeze tokens and change the balances recorded in its software, so frozen funds can be moved without the secret key that normally authorizes a payment.
+
+CoinDesk said the amount matches the USD1 listed under BitGo Bank & Trust in court orders issued on Nov. 18 by the Abu Dhabi Global Market Courts over the theft. The blockchain records do not show which order or agreement authorized the transfer. Binance co-founder Yi He said the exchange is working through the law enforcement process to recover all frozen tokens.
+
+!figure:chart
+
+## Teng: "We take responsibility"
+
+In an email interview with [CoinDesk](L3), Teng apologized for the Oct. 29 attack, which U.S. investigators and blockchain analysts have attributed to North Korea's TraderTraitor hacking group.
+
+"The hack shouldn't have happened, and we apologise to our users for the disruption. We take responsibility for it," he said. Teng said Binance has fully replaced customers' assets and restored withdrawals, which came back on Nov. 26, although some networks stayed down longer for maintenance. He said law enforcement and stablecoin issuers froze between $2.7 billion and $3 billion of the stolen assets.
+
+!mid_cta
+
+## The safety fund is still half full
+
+Binance paid users back with its emergency fund and its own corporate money. That left its Secure Asset Fund for Users (SAFU) at $500 million in USDC, half of the $1 billion target. Binance pledged to restore the fund to its earlier level but gave no timetable, CoinDesk reported. The exchange swapped the fund's remaining 7,500 bitcoin for USDC in late November at the request of regulators.
+
+!figure:quote
+
+## How much is still out there
+
+The USD1 transfer is small next to the size of the theft. Binance's Nov. 3 incident report put assets frozen or intercepted at about $2.85 billion, nearly 45% of the total, according to [crypto.news](L5). Blockchain analytics firm Bitquery estimated that wallets controlled by the attacker still held about $1.74 billion as of Dec. 1, mostly in bitcoin and ether.
+
+Bitcoin works differently from USD1. No company can freeze or move someone else's bitcoin. CoinDesk said the 18,270 BTC it traced after the theft were still unspent across 19 wallets as of early Wednesday.
+
+## What it means for you
+
+Binance customers were already made whole, so this recovery does not change user balances. It mainly helps Binance get back money it paid out of its own pocket.
+
+The bigger lesson is about who controls your coins. On any exchange, whether Binance or [Coinbase](REF), the company holds the keys and its security and reserves protect you. In a self-custody wallet, you hold the keys yourself. Both choices have trade-offs, and it is worth knowing which one you are making.
+
+## What to watch next
+
+- More transfers of frozen USDT, USDC and other tokens back to Binance as issuers and courts sign off.
+- Whether Binance sets a date to refill SAFU to $1 billion.
+- Any movement of the 18,270 BTC still sitting in the attacker's wallets.
+
+!soft: Background: [What a crypto wallet is, and custodial vs. self-custody](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

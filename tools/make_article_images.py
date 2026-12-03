@@ -8313,7 +8313,115 @@ def build_alpaca_finra():
     ]
 
 
+KALSHI_SLUG = "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026"
+BNBUSD1_SLUG = "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026"
+
+
+def build_kalshi_california():
+    """Fact card: $2,500 civil penalty per violation sought (California AG complaint, Dec. 2, 2026)
+    + compare card: California AG vs Kalshi positions (AG press release; Kalshi GC Yaakov Roth on X via CoinDesk)."""
+    d = OUT / KALSHI_SLUG
+    fact = make_fact_card(
+        d / "fact-california-kalshi-2500-per-violation",
+        "California v. Kalshi · filed Dec. 2, 2026",
+        "$2,500",
+        "Civil penalty per violation that California asks the court to impose, plus restitution and an injunction on sports contracts",
+        footer="Source: California Attorney General complaint (Dec. 2, 2026)",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-california-vs-kalshi-sports-contracts",
+        "Sports event contracts: two views",
+        "California AG", "Kalshi",
+        [("What it is", "Illegal sports betting and bookmaking", "A federally regulated derivatives exchange"),
+         ("Who decides", "States regulate gambling", "Exclusive federal (CFTC) jurisdiction"),
+         ("The ask", "Injunction, restitution, $2,500 per violation", "\"Kalshi is not a sportsbook\"")],
+        footer="Sources: California AG (Dec. 2, 2026); Kalshi GC Yaakov Roth on X via CoinDesk",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: California asks the court to impose a civil penalty of $2,500 per violation on Kalshi, plus restitution and an injunction on its sports contracts, in a lawsuit filed Dec. 2, 2026", {
+            "es": "Tarjeta: California pide al tribunal una multa civil de 2.500 dólares por infracción contra Kalshi, además de restitución y una orden que frene sus contratos deportivos, en una demanda presentada el 2 de diciembre de 2026",
+            "pt": "Cartão: a Califórnia pede ao tribunal uma multa civil de US$ 2.500 por violação contra a Kalshi, além de restituição e uma ordem que proíba seus contratos esportivos, em ação movida em 2 de dezembro de 2026",
+            "fr": "Fiche : la Californie demande au tribunal une amende civile de 2 500 dollars par infraction contre Kalshi, ainsi qu'une restitution et une injonction visant ses contrats sportifs, dans une plainte déposée le 2 décembre 2026",
+            "de": "Faktenkarte: Kalifornien verlangt vom Gericht eine Zivilstrafe von 2.500 Dollar pro Verstoß gegen Kalshi sowie Rückerstattung und eine Unterlassungsverfügung gegen die Sportkontrakte, Klage eingereicht am 2. Dezember 2026",
+            "ru": "Карточка: Калифорния просит суд взыскать с Kalshi гражданский штраф 2500 долларов за каждое нарушение, а также компенсацию и запрет на спортивные контракты; иск подан 2 декабря 2026 года",
+            "tr": "Bilgi kartı: Kaliforniya, 2 Aralık 2026'da açtığı davada mahkemeden Kalshi'ye ihlal başına 2.500 dolar hukuki ceza, tazmin ve spor sözleşmelerine yasak kararı istiyor",
+            "id": "Kartu fakta: California meminta pengadilan menjatuhkan denda perdata 2.500 dolar per pelanggaran kepada Kalshi, ditambah ganti rugi dan larangan kontrak olahraga, dalam gugatan yang diajukan 2 Desember 2026",
+            "ja": "ファクトカード：2026年12月2日に提起された訴訟で、カリフォルニア州はKalshiに対し違反1件あたり2,500ドルの民事制裁金、返還、スポーツ契約の差し止めを求めている",
+            "ko": "팩트 카드: 캘리포니아주는 2026년 12월 2일 제기한 소송에서 Kalshi에 위반 1건당 2,500달러의 민사 벌금과 배상, 스포츠 계약 금지 명령을 법원에 요청했다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="California Attorney General, Dec. 2, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "compare",
+         "alt": alts("Comparison card: California's attorney general says Kalshi's sports contracts are illegal sports betting and bookmaking that states may regulate, and seeks an injunction, restitution and $2,500 per violation; Kalshi says it is a federally regulated derivatives exchange under exclusive CFTC jurisdiction and is not a sportsbook", {
+            "es": "Comparación: el fiscal general de California sostiene que los contratos deportivos de Kalshi son apuestas deportivas y corretaje de apuestas ilegales que los estados pueden regular, y pide una orden judicial, restitución y 2.500 dólares por infracción; Kalshi afirma que es una bolsa de derivados con regulación federal, bajo jurisdicción exclusiva de la CFTC, y que no es una casa de apuestas",
+            "pt": "Comparação: o procurador-geral da Califórnia diz que os contratos esportivos da Kalshi são apostas esportivas e bookmaking ilegais que os estados podem regular, e pede uma ordem judicial, restituição e US$ 2.500 por violação; a Kalshi diz que é uma bolsa de derivativos regulada pelo governo federal, sob jurisdição exclusiva da CFTC, e que não é uma casa de apostas",
+            "fr": "Comparaison : le procureur général de Californie estime que les contrats sportifs de Kalshi sont des paris sportifs et de la prise de paris illégaux que les États peuvent encadrer, et demande une injonction, une restitution et 2 500 dollars par infraction ; Kalshi se présente comme une bourse de produits dérivés régulée au niveau fédéral, relevant exclusivement de la CFTC, et non comme un bookmaker",
+            "de": "Vergleich: Kaliforniens Generalstaatsanwalt hält Kalshis Sportkontrakte für illegale Sportwetten und Buchmacherei, die Bundesstaaten regeln dürfen, und verlangt eine Unterlassungsverfügung, Rückerstattung und 2.500 Dollar pro Verstoß; Kalshi sieht sich als bundesrechtlich regulierte Derivatebörse unter ausschließlicher Aufsicht der CFTC und nicht als Sportwettenanbieter",
+            "ru": "Сравнение: генеральный прокурор Калифорнии считает спортивные контракты Kalshi незаконными ставками и букмекерством, которые вправе регулировать штаты, и требует запрета, компенсации и 2500 долларов за нарушение; Kalshi называет себя регулируемой на федеральном уровне биржей деривативов под исключительной юрисдикцией CFTC, а не букмекером",
+            "tr": "Karşılaştırma: Kaliforniya başsavcısı, Kalshi'nin spor sözleşmelerinin eyaletlerin düzenleyebileceği yasa dışı spor bahsi ve bahisçilik olduğunu söylüyor; yasak kararı, tazmin ve ihlal başına 2.500 dolar istiyor. Kalshi ise CFTC'nin münhasır yetkisindeki, federal düzenlemeye tabi bir türev borsası olduğunu ve bahis şirketi olmadığını söylüyor",
+            "id": "Kartu perbandingan: jaksa agung California menyebut kontrak olahraga Kalshi sebagai taruhan olahraga dan bandar taruhan ilegal yang boleh diatur negara bagian, serta meminta perintah pengadilan, ganti rugi, dan 2.500 dolar per pelanggaran; Kalshi menyebut dirinya bursa derivatif yang diatur federal di bawah yurisdiksi eksklusif CFTC dan bukan bandar taruhan",
+            "ja": "比較カード：カリフォルニア州司法長官は、Kalshiのスポーツ契約は州が規制できる違法なスポーツ賭博・胴元行為だとして、差し止め、返還、違反1件あたり2,500ドルを求めている。Kalshiは、CFTCの専属管轄下にある連邦規制のデリバティブ取引所であり、スポーツブックではないと主張している",
+            "ko": "비교 카드: 캘리포니아주 법무장관은 Kalshi의 스포츠 계약이 주가 규제할 수 있는 불법 스포츠 도박이자 마권업이라며 금지 명령, 배상, 위반 1건당 2,500달러를 요구한다. Kalshi는 CFTC의 독점 관할을 받는 연방 규제 파생상품 거래소이며 스포츠북이 아니라고 주장한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="California Attorney General; Yaakov Roth (Kalshi) via CoinDesk, Dec. 2, 2026")},
+    ]
+
+
+def build_binance_usd1_recovery():
+    """Bar chart of figures cited in the article (Binance hack, $ billions): stolen ~$6.3B (CoinDesk), frozen or
+    intercepted ~$2.85B (Binance Nov. 3 report via crypto.news), still in attacker wallets ~$1.74B (Bitquery, Dec. 1,
+    via crypto.news), USD1 moved back to Binance 27,824,039.94 (CoinDesk) + quote card (Richard Teng via CoinDesk)."""
+    d = OUT / BNBUSD1_SLUG
+    vals = [6.3, 2.85, 1.74, 0.0278]
+    chart = make_bar_chart(
+        d / "chart-binance-hack-stolen-frozen-held-recovered",
+        ["Stolen\n(Oct. 29)", "Frozen or\nintercepted (Nov. 3)", "Still in attacker\nwallets (Dec. 1)", "USD1 moved\nto Binance (Dec. 1)"],
+        vals,
+        "Binance hack: where the money stands ($ billions)",
+        colors=["#dc2626", "#3b82f6", "#64748b", "#f7931a"],
+        value_fmt=lambda v: "$27.8M" if v < 0.1 else f"${v:.2f}B".replace(".30B", ".3B"),
+        axis_fmt=lambda x, _p: f"${x:,.0f}B",
+    )
+    quote = make_quote_card(
+        d / "quote-teng-hack-shouldnt-have-happened",
+        "Binance co-CEO on the October hack · Dec. 2, 2026",
+        "The hack shouldn't have happened, and we apologise to our users for the disruption. We take responsibility for it.",
+        "Richard Teng, co-CEO of Binance\nSAFU fund: $500 million in USDC, half of its $1 billion target",
+        footer="Source: Richard Teng, email interview with CoinDesk (Dec. 2, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 675, "kind": "chart",
+         "alt": alts("Bar chart of the Binance hack: about $6.3 billion stolen on Oct. 29, about $2.85 billion frozen or intercepted by Nov. 3, about $1.74 billion still in attacker wallets on Dec. 1, and $27.8 million in USD1 moved to Binance on Dec. 1", {
+            "es": "Gráfico de barras del hackeo de Binance: unos 6.300 millones de dólares robados el 29 de octubre, unos 2.850 millones congelados o interceptados al 3 de noviembre, unos 1.740 millones aún en billeteras del atacante el 1 de diciembre y 27,8 millones en USD1 trasladados a Binance el 1 de diciembre",
+            "pt": "Gráfico de barras do hack da Binance: cerca de US$ 6,3 bilhões roubados em 29 de outubro, cerca de US$ 2,85 bilhões congelados ou interceptados até 3 de novembro, cerca de US$ 1,74 bilhão ainda em carteiras do atacante em 1º de dezembro e US$ 27,8 milhões em USD1 transferidos à Binance em 1º de dezembro",
+            "fr": "Graphique en barres du piratage de Binance : environ 6,3 milliards de dollars volés le 29 octobre, environ 2,85 milliards gelés ou interceptés au 3 novembre, environ 1,74 milliard encore dans les portefeuilles de l'attaquant le 1er décembre et 27,8 millions en USD1 transférés à Binance le 1er décembre",
+            "de": "Balkendiagramm zum Binance-Hack: etwa 6,3 Milliarden Dollar am 29. Oktober gestohlen, etwa 2,85 Milliarden bis zum 3. November eingefroren oder abgefangen, etwa 1,74 Milliarden am 1. Dezember noch in Wallets des Angreifers und 27,8 Millionen in USD1 am 1. Dezember an Binance übertragen",
+            "ru": "Столбчатая диаграмма по взлому Binance: около 6,3 млрд долларов похищено 29 октября, около 2,85 млрд заморожено или перехвачено к 3 ноября, около 1,74 млрд всё ещё на кошельках злоумышленника на 1 декабря и 27,8 млн в USD1 переведено на Binance 1 декабря",
+            "tr": "Binance saldırısına ait çubuk grafik: 29 Ekim'de yaklaşık 6,3 milyar dolar çalındı, 3 Kasım itibarıyla yaklaşık 2,85 milyar dolar donduruldu veya durduruldu, 1 Aralık'ta yaklaşık 1,74 milyar dolar hâlâ saldırganın cüzdanlarındaydı ve 1 Aralık'ta 27,8 milyon dolarlık USD1 Binance'e aktarıldı",
+            "id": "Grafik batang peretasan Binance: sekitar 6,3 miliar dolar dicuri pada 29 Oktober, sekitar 2,85 miliar dibekukan atau dicegat hingga 3 November, sekitar 1,74 miliar masih di dompet penyerang pada 1 Desember, dan 27,8 juta dolar dalam USD1 dipindahkan ke Binance pada 1 Desember",
+            "ja": "Binanceハッキングの棒グラフ：10月29日に約63億ドルが盗まれ、11月3日時点で約28.5億ドルが凍結または差し止められ、12月1日時点で約17.4億ドルが攻撃者のウォレットに残り、12月1日に2,780万ドル相当のUSD1がBinanceに移された",
+            "ko": "바이낸스 해킹 막대그래프: 10월 29일 약 63억 달러 도난, 11월 3일까지 약 28억 5천만 달러 동결 또는 차단, 12월 1일 기준 약 17억 4천만 달러가 여전히 공격자 지갑에 있음, 12월 1일 USD1 2,780만 달러가 바이낸스로 이동",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="CoinDesk; Binance and Bitquery via crypto.news (Dec. 2, 2026)")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: Binance co-CEO Richard Teng says the hack shouldn't have happened, apologizes to users for the disruption and says Binance takes responsibility; the SAFU fund holds $500 million in USDC, half of its $1 billion target", {
+            "es": "Tarjeta con cita: el codirector ejecutivo de Binance, Richard Teng, dice que el hackeo no debió ocurrir, se disculpa con los usuarios por las molestias y afirma que Binance asume la responsabilidad; el fondo SAFU tiene 500 millones de dólares en USDC, la mitad de su objetivo de 1.000 millones",
+            "pt": "Cartão com citação: o co-CEO da Binance, Richard Teng, diz que o hack não deveria ter acontecido, pede desculpas aos usuários pelo transtorno e afirma que a Binance assume a responsabilidade; o fundo SAFU tem US$ 500 milhões em USDC, metade da meta de US$ 1 bilhão",
+            "fr": "Citation : le co-PDG de Binance, Richard Teng, affirme que le piratage n'aurait pas dû se produire, présente ses excuses aux utilisateurs pour la gêne et dit que Binance en assume la responsabilité ; le fonds SAFU détient 500 millions de dollars en USDC, la moitié de son objectif de 1 milliard",
+            "de": "Zitatkarte: Binance-Co-Chef Richard Teng sagt, der Hack hätte nicht passieren dürfen, entschuldigt sich bei den Nutzern für die Störung und erklärt, Binance übernehme die Verantwortung; der SAFU-Fonds hält 500 Millionen Dollar in USDC, die Hälfte seines Ziels von 1 Milliarde",
+            "ru": "Карточка с цитатой: сооснователь и гендиректор Binance Ричард Тенг говорит, что взлома не должно было случиться, извиняется перед пользователями за неудобства и заявляет, что Binance берёт на себя ответственность; в фонде SAFU 500 млн долларов в USDC, половина цели в 1 млрд",
+            "tr": "Alıntı kartı: Binance eş CEO'su Richard Teng, saldırının hiç yaşanmaması gerektiğini söylüyor, yaşanan aksaklık için kullanıcılardan özür diliyor ve Binance'in sorumluluğu üstlendiğini belirtiyor; SAFU fonunda 1 milyar dolarlık hedefin yarısı olan 500 milyon dolarlık USDC var",
+            "id": "Kartu kutipan: co-CEO Binance Richard Teng mengatakan peretasan itu seharusnya tidak terjadi, meminta maaf kepada pengguna atas gangguan, dan menyatakan Binance bertanggung jawab; dana SAFU berisi 500 juta dolar dalam USDC, separuh dari target 1 miliar dolar",
+            "ja": "引用カード：Binanceの共同CEOリチャード・テン氏は、ハッキングは起きるべきではなかったとし、混乱についてユーザーに謝罪し、Binanceが責任を負うと述べた。SAFU基金は5億ドル相当のUSDCで、目標10億ドルの半分",
+            "ko": "인용 카드: 바이낸스 공동 CEO 리처드 텅은 해킹이 일어나서는 안 됐다며 사용자 불편에 사과하고 바이낸스가 책임을 진다고 밝혔다. SAFU 기금은 USDC 5억 달러로 목표 10억 달러의 절반이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Richard Teng via CoinDesk, Dec. 2, 2026")},
+    ]
+
+
 BUILDERS = {
+    "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": "kalshica",
+    "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026": "bnbusd1",
     "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": "fbivc",
     "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026": "alpacafinra",
     "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": "btcstreak1202",
@@ -8457,7 +8565,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "fbivc":
+    if key == "kalshica":
+        figs = build_kalshi_california()
+    elif key == "bnbusd1":
+        figs = build_binance_usd1_recovery()
+    elif key == "fbivc":
         figs = build_fbi_fake_vc()
     elif key == "alpacafinra":
         figs = build_alpaca_finra()

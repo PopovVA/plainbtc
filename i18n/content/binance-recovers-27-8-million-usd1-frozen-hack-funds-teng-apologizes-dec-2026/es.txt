@@ -1,0 +1,65 @@
+title: Binance recupera sus primeros fondos congelados del hackeo, unos 27,8 millones de dólares en USD1, mientras Richard Teng pide disculpas
+page_title: Binance recupera 27,8 millones en USD1 congelados tras su hackeo; Teng pide disculpas
+description: Unos 27,8 millones de USD1 congelados tras el hackeo de 6.300 millones de dólares que sufrió Binance en octubre pasaron a una dirección de Binance el 1 de diciembre de 2026. El codirector ejecutivo Richard Teng pidió disculpas, y el fondo SAFU sigue con 500 millones de su objetivo de 1.000 millones.
+og_description: Binance dice que empezó a recuperar activos congelados tras su hackeo de 6.300 millones de dólares, comenzando por unos 27,8 millones de USD1 a través de BitGo. El codirector ejecutivo Richard Teng pidió disculpas, mientras el fondo SAFU está a la mitad de su objetivo.
+label: Seguridad
+summary: Binance dijo el 2 de diciembre que recibió fondos de BitGo al comenzar a recuperar activos congelados tras su hackeo de 6.300 millones de dólares en octubre. Los datos en cadena muestran que unos 27,8 millones de USD1 pasaron de una billetera vinculada al hacker a una dirección de Binance. El codirector ejecutivo Richard Teng pidió disculpas por el ataque, y el fondo de protección SAFU tiene 500 millones de dólares, la mitad de su objetivo de 1.000 millones.
+===
+
+Binance empezó a recuperar parte del dinero congelado tras el mayor robo de criptomonedas registrado. "Hemos recibido fondos de @BitGo al comenzar a recuperar los activos congelados en el hackeo", publicó el exchange en X el miércoles 2 de diciembre de 2026 ([Binance](L1)).
+
+La primera parte son unos 27,8 millones de USD1, una stablecoin en dólares. Ese mismo día, el codirector ejecutivo de Binance, Richard Teng, pidió disculpas por el ataque de octubre, mientras el fondo de emergencia del exchange para los usuarios sigue con solo la mitad de su objetivo.
+
+!takeaways
+- El 1 de diciembre, 27.824.039,94 USD1 pasaron de una billetera vinculada al hackeo a una dirección etiquetada como billetera de depósito de Binance.
+- Los tokens estaban congelados. El administrador de USD1 los movió sin la clave del hacker, algo posible porque el emisor del token puede cambiar saldos.
+- Richard Teng dijo que el hackeo "no debió haber ocurrido" y que Binance asume la responsabilidad.
+- El fondo SAFU de Binance tiene 500 millones de dólares en USDC, la mitad de su objetivo de 1.000 millones, sin un plazo para reponerlo.
+
+## Qué se movió y cómo
+
+Según [CoinDesk](L2), la transacción en Ethereum movió 27.824.039,94 USD1 a las 4:24 p. m. (hora del Este de EE. UU.) del martes 1 de diciembre hacia una dirección que el explorador de bloques Etherscan identifica como billetera de depósito de Binance. USD1 está diseñada para valer siempre 1 dólar. La emite BitGo, y World Liberty Financial, la empresa cripto respaldada por la familia Trump, es dueña de la marca.
+
+Los hackers no devolvieron el dinero. Un analista en cadena explicó que World Liberty Financial usó privilegios de administrador para mover los tokens congelados, informó [Cointelegraph](L4). USD1 tiene controles que permiten a sus administradores congelar tokens y cambiar los saldos registrados en su software, así que los fondos congelados pueden moverse sin la clave secreta que normalmente autoriza un pago.
+
+CoinDesk señaló que la cantidad coincide con los USD1 listados a nombre de BitGo Bank & Trust en las órdenes judiciales emitidas el 18 de noviembre por los tribunales del Abu Dhabi Global Market por el robo. Los registros de la cadena de bloques no muestran qué orden o acuerdo autorizó la transferencia. La cofundadora de Binance Yi He dijo que el exchange trabaja a través del proceso con las fuerzas del orden para recuperar todos los tokens congelados.
+
+!figure:chart
+
+## Teng: "Asumimos la responsabilidad"
+
+En una entrevista por correo con [CoinDesk](L3), Teng pidió disculpas por el ataque del 29 de octubre, que investigadores estadounidenses y analistas de cadena de bloques atribuyen al grupo de hackers norcoreano TraderTraitor.
+
+"El hackeo no debió haber ocurrido y pedimos disculpas a nuestros usuarios por las molestias. Asumimos la responsabilidad", dijo. Teng afirmó que Binance repuso por completo los activos de los clientes y restableció los retiros, que volvieron el 26 de noviembre, aunque algunas redes siguieron caídas más tiempo por mantenimiento. Según él, las fuerzas del orden y los emisores de stablecoins congelaron entre 2.700 y 3.000 millones de dólares de los activos robados.
+
+!mid_cta
+
+## El fondo de seguridad sigue a la mitad
+
+Binance devolvió el dinero a los usuarios con su fondo de emergencia y con dinero propio de la empresa. Eso dejó su Fondo de Activos Seguros para Usuarios (SAFU) en 500 millones de dólares en USDC, la mitad del objetivo de 1.000 millones. Binance prometió devolver el fondo a su nivel anterior, pero no dio un calendario, informó CoinDesk. El exchange cambió los 7.500 bitcoins que quedaban en el fondo por USDC a finales de noviembre, a petición de los reguladores.
+
+!figure:quote
+
+## Cuánto sigue fuera
+
+La transferencia de USD1 es pequeña frente al tamaño del robo. El informe de incidente de Binance del 3 de noviembre cifró los activos congelados o interceptados en unos 2.850 millones de dólares, casi el 45% del total, según [crypto.news](L5). La firma de análisis de cadena de bloques Bitquery calculó que las billeteras controladas por el atacante todavía tenían unos 1.740 millones de dólares al 1 de diciembre, sobre todo en bitcoin y ether.
+
+Bitcoin funciona de otra manera que USD1. Ninguna empresa puede congelar ni mover los bitcoins de otra persona. CoinDesk dijo que los 18.270 BTC que rastreó tras el robo seguían sin gastarse en 19 billeteras a primera hora del miércoles.
+
+## Qué significa para ti
+
+Los clientes de Binance ya fueron compensados, así que esta recuperación no cambia los saldos de los usuarios. Sobre todo ayuda a Binance a recuperar el dinero que pagó de su propio bolsillo.
+
+La lección más importante tiene que ver con quién controla tus monedas. En cualquier exchange, sea Binance o [Coinbase](REF), la empresa tiene las claves, y su seguridad y sus reservas te protegen. En una billetera de autocustodia, tú mismo tienes las claves. Ambas opciones tienen ventajas y desventajas, y vale la pena saber cuál estás eligiendo.
+
+## Qué vigilar ahora
+
+- Más transferencias de USDT, USDC y otros tokens congelados de vuelta a Binance a medida que emisores y tribunales den su visto bueno.
+- Si Binance fija una fecha para reponer el SAFU hasta 1.000 millones de dólares.
+- Cualquier movimiento de los 18.270 BTC que siguen en las billeteras del atacante.
+
+!soft: Contexto: [Qué es una billetera cripto: custodia frente a autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

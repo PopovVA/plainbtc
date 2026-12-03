@@ -4694,7 +4694,104 @@ def thumb_alpaca_finra_tokenized():
     ], "note": "Editorial diagram; logo used for identification only, no endorsement by FINRA implied."}
 
 
+def thumb_california_v_kalshi():
+    """Cream 'court filing' caption page: Seal of California (Wikimedia Commons, public domain) v. Kalshi logo
+    (Wikimedia Commons, public domain) with the remedies the complaint seeks ($2,500 per violation, restitution,
+    injunction) and the AG's figure of nearly $800 million bet daily on Kalshi (California AG, Dec. 2, 2026)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Seal_of_California.svg/960px-Seal_of_California.svg.png", CACHE/"california-seal.png")).convert("RGBA")
+    kal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/ee/Kalshi_logo.svg", CACHE/"kalshi-logo.svg")).convert("RGBA")
+    paper, ink, mute, rule, navy, gold, red = (250, 248, 240), (24, 24, 27), (100, 96, 90), (220, 38, 38), (30, 58, 138), (180, 130, 20), (185, 28, 28)
+    base = Image.new("RGB", sz((W, H)), paper)
+    d = Draw(base)
+    # pleading paper: line numbers + double red margin rule
+    for i in range(1, 15):
+        d.text((14, 6 + i * 23), str(i), font=font(FONT_R, 9), fill=(170, 165, 155))
+    d.line([(36, 0), (36, H)], fill=rule, width=1)
+    d.line([(39, 0), (39, H)], fill=rule, width=1)
+    d.text((340, 18), "SUPERIOR COURT OF THE STATE OF CALIFORNIA", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    d.text((340, 36), "COUNTY OF SACRAMENTO · FILED DEC. 2, 2026", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # seal  v.  logo
+    d.rounded_rectangle([60, 62, 260, 214], radius=14, fill=(255, 255, 255), outline=(214, 208, 196), width=2)
+    paste_contain(base, seal, (110, 68, 100, 100), pad=2)
+    d = Draw(base)
+    d.text((160, 174), "PEOPLE OF THE STATE", font=font(FONT_B, 11), fill=navy, anchor="ma")
+    d.text((160, 190), "OF CALIFORNIA", font=font(FONT_B, 11), fill=navy, anchor="ma")
+    d.text((320, 124), "v.", font=font(FONT_B, 30), fill=ink, anchor="ma")
+    d.rounded_rectangle([380, 62, 600, 214], radius=14, fill=(255, 255, 255), outline=(214, 208, 196), width=2)
+    paste_contain(base, kal, (400, 96, 180, 56), pad=2)
+    d = Draw(base)
+    d.text((490, 174), "KALSHIEX LLC", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    d.text((490, 190), "and KALSHI, INC.", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    # remedies chips
+    chips = [("$2,500", "civil penalty per violation", red),
+             ("Injunction", "stop sports contracts in CA", navy),
+             ("~$800M", "bet daily on Kalshi (AG)", gold)]
+    for i, (big, small, col) in enumerate(chips):
+        x = 60 + i * 184
+        d.rounded_rectangle([x, 226, x + 172, 290], radius=10, fill=(255, 255, 255), outline=col, width=2)
+        d.text((x + 86, 234), big, font=font(FONT_B, 20), fill=col, anchor="ma")
+        d.text((x + 86, 266), small, font=font(FONT_R, 11), fill=ink, anchor="ma")
+    d.text((60, 300), "Illegal sports betting and bookmaking, the complaint says. Kalshi: \"not a sportsbook\"", font=font(FONT_R, 11), fill=ink)
+    d.text((60, 318), "Sources: California Attorney General (Dec. 2, 2026); CoinDesk. Seal and logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_California.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_California.svg", "credit": "State of California"},
+        {"file": "Kalshi_logo.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Kalshi_logo.svg", "credit": "Kalshi, via Wikimedia Commons"},
+        {"file": "California AG press release, Dec. 2, 2026", "license": "Facts cited", "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports", "credit": "California Attorney General"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit", "credit": "CoinDesk"},
+    ], "note": "Editorial composite; seal and logo for identification only, no endorsement implied."}
+
+
+def thumb_binance_usd1_thaw():
+    """Icy 'thaw' diagram: a frozen block of 27,824,039.94 USD1 moved by the token's administrator from a hack-linked
+    wallet to a Binance deposit address (CoinDesk, Dec. 2, 2026), plus SAFU at $500M of its $1B target (CoinDesk).
+    Binance logo: Wikimedia Commons (identification only)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(224, 242, 254), bottom=(186, 214, 240))
+    d = Draw(base)
+    ink, mute, ice, deep, gold, white = (15, 23, 42), (51, 65, 85), (125, 211, 252), (12, 74, 110), (202, 138, 4), (255, 255, 255)
+    d.text((24, 18), "BINANCE HACK RECOVERY · DEC. 1-2, 2026", font=font(FONT_B, 13), fill=deep)
+    d.text((24, 38), "The first frozen funds come back", font=font(FONT_B, 22), fill=ink)
+    # frozen wallet (ice block)
+    d.rounded_rectangle([24, 92, 232, 262], radius=16, fill=(240, 249, 255), outline=ice, width=4)
+    for k in range(6):
+        d.line([(40 + k * 32, 100), (28 + k * 32, 124)], fill=(186, 230, 253), width=2)
+    d.text((128, 128), "HACK-LINKED", font=font(FONT_B, 12), fill=mute, anchor="ma")
+    d.text((128, 144), "WALLET (FROZEN)", font=font(FONT_B, 12), fill=mute, anchor="ma")
+    d.ellipse([98, 170, 158, 230], fill=(22, 163, 74) if False else (250, 204, 21), outline=gold, width=3)
+    d.text((128, 189), "USD1", font=font(FONT_B, 15), fill=ink, anchor="ma")
+    d.text((128, 238), "\u2744 frozen since Oct.", font=font(FONT_R, 11), fill=deep, anchor="ma")
+    # arrow with amount
+    d.line([(240, 178), (392, 178)], fill=deep, width=4)
+    d.polygon([(392, 168), (408, 178), (392, 188)], fill=deep)
+    d.text((324, 140), "27,824,039.94", font=font(FONT_B, 16), fill=ink, anchor="ma")
+    d.text((324, 160), "USD1", font=font(FONT_B, 13), fill=deep, anchor="ma")
+    d.text((324, 192), "moved by the token's", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((324, 207), "administrator, no hacker key", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # Binance box
+    d.rounded_rectangle([414, 92, 616, 262], radius=16, fill=(24, 26, 32))
+    paste_contain(base, logo, (430, 118, 170, 44), pad=2)
+    d = Draw(base)
+    d.text((515, 182), "deposit address", font=font(FONT_R, 12), fill=(214, 211, 209), anchor="ma")
+    d.text((515, 204), "\"We have received", font=font(FONT_R, 11), fill=(250, 204, 21), anchor="ma")
+    d.text((515, 220), "funds from @BitGo\"", font=font(FONT_R, 11), fill=(250, 204, 21), anchor="ma")
+    # SAFU bar
+    d.text((24, 278), "SAFU fund", font=font(FONT_B, 13), fill=ink)
+    d.rounded_rectangle([110, 278, 616, 298], radius=8, fill=(255, 255, 255), outline=deep, width=1)
+    d.rounded_rectangle([110, 278, 363, 298], radius=8, fill=gold)
+    d.text((236, 281), "$500M in USDC", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    d.text((490, 281), "target $1B, no timeline", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((24, 316), "Sources: Binance on X; CoinDesk (Dec. 2, 2026). Binance logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance, via Wikimedia Commons"},
+        {"file": "Binance on X, Dec. 2, 2026", "license": "Facts cited", "url": "https://x.com/binance/status/2128121537773576601", "credit": "Binance"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet", "credit": "CoinDesk"},
+        {"file": "CoinDesk, Dec. 2, 2026 (Teng interview)", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement by Binance implied."}
+
+
 BUILDERS = {
+    "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": thumb_california_v_kalshi,
+    "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026": thumb_binance_usd1_thaw,
     "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": thumb_fbi_fake_vc_collateral,
     "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026": thumb_alpaca_finra_tokenized,
     "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": thumb_btc_etf_streak_board,
