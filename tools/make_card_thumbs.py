@@ -4789,7 +4789,93 @@ def thumb_binance_usd1_thaw():
     ], "note": "Editorial diagram; logo for identification only, no endorsement by Binance implied."}
 
 
+def thumb_btc_nsa_quantum_drop():
+    """Violet-black 'security alert' card: NSA seal (Wikimedia Commons, public domain U.S. government insignia) over a
+    red line of Kraken BTC/USD hourly closes Dec. 2 00:00 UTC to Dec. 3 14:00 UTC (read Dec. 3, 14:02 UTC), the
+    ~$58,870 Wednesday 7 p.m. ET level vs the ~$50,730 hourly low, and $2.2B+ liquidations (CoinGlass via CNBC)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/8/8d/Seal_of_the_U.S._National_Security_Agency.svg", CACHE/"nsa-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(36, 20, 64), bottom=(10, 8, 20))
+    d = Draw(base)
+    ink, mute, red, violet, amber = (245, 243, 255), (196, 181, 253), (248, 113, 113), (167, 139, 250), (251, 191, 36)
+    paste_contain(base, seal, (16, 12, 84, 84), pad=2)
+    d = Draw(base)
+    d.text((108, 20), "NSA POST-QUANTUM WARNING · DEC. 2-3, 2026", font=font(FONT_B, 12), fill=amber)
+    d.text((108, 40), "Bitcoin falls to about $50,730", font=font(FONT_B, 22), fill=ink)
+    d.text((108, 70), "lowest since August 2024", font=font(FONT_R, 14), fill=mute)
+    vals = [59802.6, 59643.7, 59725.6, 59787.3, 60073.8, 59850.5, 59815.7, 60120.4, 60010.7, 59636.5, 59573.0,
+            59960.1, 59962.1, 59775.6, 59535.7, 59643.4, 59682.5, 59494.0, 59340.0, 59728.9, 59584.4, 59115.9,
+            59137.8, 58865.8, 59188.5, 59450.7, 59236.6, 59303.0, 58629.9, 56750.0, 56901.1, 56058.4, 55805.2,
+            52993.5, 52819.6, 52413.3, 51323.1, 52406.0, 52662.3]
+    x0, x1, y0, y1, lo, hi = 24, 420, 112, 296, 50000, 61000
+    d.rounded_rectangle([16, 104, 430, 304], radius=12, fill=(20, 14, 36), outline=(76, 52, 120), width=1)
+    for lvl in (52000, 56000, 60000):
+        y = y1 - (lvl - lo) / (hi - lo) * (y1 - y0)
+        d.line([(x0, y), (x1, y)], fill=(60, 44, 96), width=1)
+        d.text((x0 + 2, y - 14), f"${lvl:,}", font=font(FONT_R, 9), fill=(150, 130, 200))
+    pts = [(x0 + i * (x1 - x0) / (len(vals) - 1), y1 - (v - lo) / (hi - lo) * (y1 - y0)) for i, v in enumerate(vals)]
+    d.line(pts, fill=red, width=3, joint="curve")
+    lx, ly = pts[36]
+    d.ellipse([lx - 5, ly - 5, lx + 5, ly + 5], fill=red, outline=ink, width=1)
+    d.text((24, 308), "Kraken BTC/USD, hourly closes, Dec. 2 to Dec. 3 (UTC)", font=font(FONT_R, 9), fill=mute)
+    # right tiles
+    d.rounded_rectangle([444, 104, 620, 200], radius=14, fill=(40, 12, 24), outline=red, width=3)
+    d.text((458, 114), "WED. 7 P.M. ET \u2192 LOW", font=font(FONT_B, 10), fill=(252, 165, 165))
+    d.text((458, 134), "-14%", font=font(FONT_B, 30), fill=ink)
+    d.text((458, 174), "$58,870 \u2192 $50,730", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([444, 210, 620, 304], radius=14, fill=(28, 22, 52), outline=violet, width=2)
+    d.text((458, 220), "LIQUIDATED IN 24 H", font=font(FONT_B, 10), fill=violet)
+    d.text((458, 240), "$2.2B+", font=font(FONT_B, 26), fill=ink)
+    d.text((458, 278), "mostly bullish bets", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 326), "Sources: NSA; Kraken (read Dec. 3, 2026, 14:02 UTC); CoinGlass via CNBC. NSA seal: Wikimedia Commons, public domain", font=font(FONT_R, 8), fill=(150, 130, 200))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_U.S._National_Security_Agency.svg", "license": "Public domain (U.S. government insignia)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._National_Security_Agency.svg", "credit": "National Security Agency"},
+        {"file": "Kraken XBT/USD hourly OHLC, read Dec. 3, 2026, 14:02 UTC", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+        {"file": "CNBC, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html", "credit": "CNBC (CoinGlass data)"},
+    ], "note": "Editorial chart; seal shown for identification only, no endorsement implied."}
+
+
+def thumb_apechain_doubling_stairs():
+    """Blue 'doubling staircase': 28 doublings from 1 APE to 268,435,456 (2^28) in one transaction (Quit on X,
+    Unchained math), and the split of the ~268M fake APE: 138M bridged to Ethereum and sold vs ~130M frozen on ApeChain
+    (Quit on X, Dec. 2, 2026). No logo; editorial diagram."""
+    base = gradient_bg(top=(219, 234, 254), bottom=(191, 219, 254))
+    d = Draw(base)
+    ink, mute, blue, deep, red, ice = (15, 23, 42), (51, 65, 85), (0, 84, 250), (30, 58, 138), (220, 38, 38), (14, 165, 233)
+    d.text((24, 18), "APECHAIN EXPLOIT · DEC. 2, 2026", font=font(FONT_B, 13), fill=deep)
+    d.text((24, 38), "1 APE, doubled 28 times", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 66), "all inside one transaction", font=font(FONT_R, 14), fill=mute)
+    # staircase: bar heights proportional to the exponent (log scale)
+    x0, base_y, bw, gap = 26, 292, 10, 3
+    d.line([(x0 - 4, base_y), (x0 + 29 * (bw + gap), base_y)], fill=deep, width=1)
+    for k in range(29):
+        x = x0 + k * (bw + gap); hgt = 8 + k * 6.6
+        d.rounded_rectangle([x, base_y - hgt, x + bw, base_y], radius=2, fill=blue if k < 28 else red)
+    d.text((x0, base_y + 6), "1 APE", font=font(FONT_B, 11), fill=ink)
+    d.text((x0 + 28 * (bw + gap) + bw, base_y + 6), "268,435,456", font=font(FONT_B, 11), fill=red, anchor="ra")
+    d.text((x0, 104), "x2", font=font(FONT_B, 16), fill=blue)
+    d.text((x0 + 26, 108), "each step (log scale)", font=font(FONT_R, 11), fill=mute)
+    # split tiles
+    d.rounded_rectangle([420, 92, 616, 186], radius=14, fill=(255, 255, 255), outline=red, width=3)
+    d.text((434, 102), "BRIDGED TO ETHEREUM", font=font(FONT_B, 10), fill=red)
+    d.text((434, 120), "138M APE", font=font(FONT_B, 24), fill=ink)
+    d.text((434, 154), "~$9.87M when flagged,", font=font(FONT_R, 11), fill=mute)
+    d.text((434, 168), "then sold", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([420, 196, 616, 290], radius=14, fill=(240, 249, 255), outline=ice, width=3)
+    d.text((434, 206), "FROZEN ON APECHAIN", font=font(FONT_B, 10), fill=(3, 105, 161))
+    d.text((434, 224), "~130M APE", font=font(FONT_B, 24), fill=ink)
+    d.text((434, 258), "chain paused;", font=font(FONT_R, 11), fill=mute)
+    d.text((434, 272), "to be removed from supply", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 322), "Sources: Quit and Michael Figge (Yuga Labs) on X; Blockaid via Cointelegraph (Dec. 2, 2026)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Quit on X, Dec. 2, 2026", "license": "Facts cited", "url": "https://x.com/0xQuit/status/2128222775961944275", "credit": "Quit (Yuga Labs)"},
+        {"file": "Michael Figge on X, Dec. 2, 2026", "license": "Facts cited", "url": "https://x.com/mfigge/status/2128275785756901426", "credit": "Michael Figge (Yuga Labs)"},
+        {"file": "Cointelegraph, Dec. 2, 2026", "license": "Facts cited", "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m", "credit": "Cointelegraph (Blockaid valuation)"},
+    ], "note": "Editorial diagram, no logos."}
+
+
 BUILDERS = {
+    "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": thumb_btc_nsa_quantum_drop,
+    "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026": thumb_apechain_doubling_stairs,
     "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": thumb_california_v_kalshi,
     "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026": thumb_binance_usd1_thaw,
     "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": thumb_fbi_fake_vc_collateral,

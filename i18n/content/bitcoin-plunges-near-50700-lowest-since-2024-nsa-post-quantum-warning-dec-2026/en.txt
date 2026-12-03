@@ -1,0 +1,69 @@
+title: Bitcoin plunges to about $50,700, its lowest since 2024, after a U.S. warning on cryptography
+page_title: Bitcoin falls near $50,700 after NSA post-quantum warning
+description: Bitcoin fell as low as about $50,730 on Kraken on Dec. 3, 2026, its lowest since August 2024, after the NSA urged a faster move to post-quantum cryptography. More than $2.2 billion in leveraged bets were liquidated.
+og_description: Bitcoin dropped about 14% from Wednesday evening to a low near $50,730 on Thursday, after U.S. agencies said AI companies had disclosed discoveries affecting some cryptography. Officials and experts say there is no immediate threat to bitcoin.
+label: Markets
+summary: Bitcoin slid from about $58,870 on Wednesday evening to a low near $50,730 on Thursday morning, its lowest level since August 2024. The trigger was a U.S. government call to speed up the switch to post-quantum cryptography after AI companies disclosed unnamed discoveries. Officials said there is no immediate and widespread threat, but leveraged traders were wiped out.
+
+===
+
+Bitcoin was heading for its biggest one-day drop since February on Thursday, Dec. 3, 2026, according to [Reuters](L7). The price fell from about <strong>$58,870</strong> at 7 p.m. Eastern time on Wednesday to a low of about <strong>$50,730</strong> on the Kraken exchange shortly after 7 a.m. Eastern on Thursday, a drop of nearly 14%. It traded near $52,600 at 9 a.m. Eastern.
+
+That is the lowest price since August 2024. [CNBC](L4) reported a low of $50,910.18 based on CoinMetrics data. The whole crypto market lost about $200 billion in value in 24 hours and fell below $2 trillion for the first time since September 2024, according to CoinGecko data cited by Reuters.
+
+!takeaways
+- Bitcoin hit about $50,730 on Kraken on Thursday morning, down nearly 14% from Wednesday evening.
+- The selloff followed an NSA call to move "immediately" to post-quantum cryptography.
+- U.S. agencies said the AI discoveries behind the warning "do not present an immediate and widespread threat."
+- More than $2.2 billion in leveraged crypto bets were liquidated in 24 hours, most of them bets on rising prices.
+
+!figure:chart
+
+## What the government said
+
+On Wednesday, Dec. 2, the National Security Agency told owners, operators and vendors of national security systems to "immediately accelerate the transition to post-quantum cryptography" ([NSA](L1)). Post-quantum cryptography means new math designed to resist future quantum computers.
+
+The NSA said frontier AI companies had "responsibly" disclosed "recent discoveries that impact the security of some cryptographic systems currently in use." It did not say which systems.
+
+In a separate joint statement, the NSA, the Cybersecurity and Infrastructure Security Agency and the White House Office of the National Cyber Director tried to calm the public. Their "current assessment" is that recent AI advances "do not present an immediate and widespread threat to that cryptography" ([CISA](L2)).
+
+Shortly after, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they "strongly support" moving to the post-quantum standards of the National Institute of Standards and Technology "as soon as possible," [The Record](L5) reported. The companies did not say which of them made the disclosures.
+
+!figure:quote
+
+## Why bitcoin traders reacted
+
+Bitcoin and Ethereum use a type of math called elliptic curve cryptography to prove who owns coins. In theory, a powerful enough quantum computer could break it and let an attacker spend someone else's coins. Researchers have warned about this for years. The open question is when.
+
+Cloudflare CEO Matthew Prince added to the worry on X. He said his company had been briefed on something that is "a big deal" and told users to "assume anything that uses RSA or Elliptic Curve cryptography" is affected, [CoinDesk](L3) reported. In a later post he wrote "we're not doomed," according to [Cointelegraph](L8).
+
+Others pushed back. Binance co-CEO Yi He said recent advances do not pose an immediate threat to Bitcoin, Ethereum or other major networks, and Coinbase said the threat is not imminent but the timeline is uncertain, CoinDesk reported. Neither the NSA guidance nor the tech companies' statement mentions Bitcoin or Ethereum, and a quantum computer able to break bitcoin's cryptography does not exist today, [CoinDesk](L6) noted.
+
+!mid_cta
+
+## Leverage made the fall worse
+
+Many traders borrow to bet on prices. When the price moves against them, exchanges close those positions automatically, which pushes prices further. CoinGlass data showed more than $2.2 billion in liquidations in 24 hours, mostly from traders betting on a rise, CNBC said.
+
+The selloff was mostly a crypto story. Gold rose 1.9% and silver 4.2%, while Nasdaq-100 futures fell 0.6%, CoinDesk said. Ether fell about 8%. In a twist, U.S. spot bitcoin ETFs took in $190.2 million on Wednesday, ending a 10-day streak of outflows, according to Farside Investors data cited by CoinDesk.
+
+Some long-idle coins also moved. Four wallets that had not been touched in about 17 years each sent 50 BTC to newer address types that keep the public key hidden until the coins are spent, CoinDesk reported. Their owners did not explain why.
+
+## What it means for you
+
+A drop like this is scary, but nothing in this week's statements says bitcoin has been hacked. "Bitcoin and Ethereum need credible migration plans, just as banks and payment networks do," CoinShares research head James Butterfill told CNBC. Bitcoin developers have been discussing such upgrades, and if one is adopted, holders may need to move coins to new address types.
+
+If you are new, avoid borrowed money, which is what turned this drop into a cascade. If you buy at all, small regular purchases on a regulated U.S. exchange such as [Coinbase](REF) spread out your timing. Only invest money you can leave alone for years. This is not financial advice.
+
+## What to watch next
+
+- Whether officials or AI companies say which cryptography is affected.
+- Bitcoin developer proposals for a post-quantum upgrade path.
+- ETF flows on Thursday after Wednesday's $190.2 million inflow.
+- The Federal Reserve's next interest rate decision on Dec. 9.
+
+!soft: Background: [Anthropic's lattice papers and why experts say bitcoin is not affected](/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026).
+
+!end_cta
+
+!disclosure

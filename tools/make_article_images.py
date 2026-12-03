@@ -8419,7 +8419,150 @@ def build_binance_usd1_recovery():
     ]
 
 
+BTCNSA_SLUG = "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026"
+APEX_SLUG = "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026"
+# Kraken XBT/USD hourly closes, Dec. 2 00:00 UTC to Dec. 3 14:00 UTC (last hour partial; read Dec. 3, 2026, 14:02 UTC)
+BTCNSA_HOURLY = [59802.6, 59643.7, 59725.6, 59787.3, 60073.8, 59850.5, 59815.7, 60120.4, 60010.7, 59636.5, 59573.0,
+                 59960.1, 59962.1, 59775.6, 59535.7, 59643.4, 59682.5, 59494.0, 59340.0, 59728.9, 59584.4, 59115.9,
+                 59137.8, 58865.8, 59188.5, 59450.7, 59236.6, 59303.0, 58629.9, 56750.0, 56901.1, 56058.4, 55805.2,
+                 52993.5, 52819.6, 52413.3, 51323.1, 52406.0, 52662.3]
+# CoinGecko APE/USD hourly, Dec. 2 00:00 UTC to Dec. 3 14:00 UTC (read Dec. 3, 2026, 14:02 UTC)
+
+
+def _ape_series():
+    import json as _j
+    from datetime import datetime, timezone
+    src = Path("/workspace/plainbtc-social/coingecko_ape_4d_2026-12-03T1402Z.json")
+    pts = _j.loads(src.read_text())["prices"]
+    t0 = datetime(2026, 12, 2, 0, tzinfo=timezone.utc).timestamp() * 1000
+    return [(datetime.fromtimestamp(t / 1000, timezone.utc), p) for t, p in pts if t >= t0]
+
+
+def build_btc_nsa_drop():
+    """Kraken hourly line Dec. 2-3 (00:00 UTC Dec. 3 close $58,865.8; hourly low $50,731.9 in the 12:00 UTC hour Dec. 3)
+    + quote card from the NSA/CISA/ONCD joint statement (Dec. 2, 2026)."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTCNSA_SLUG
+    t0 = datetime(2026, 12, 2, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(BTCNSA_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin price on Kraken, Dec. 2 to Dec. 3, 2026 (BTC/USD hourly closes, UTC)")
+    ax.plot(xs, BTCNSA_HOURLY, color="#ef4444", linewidth=2.6)
+    ax.fill_between(xs, BTCNSA_HOURLY, 50000, color="#ef4444", alpha=0.12)
+    ax.set_ylim(50000, 61500)
+    ax.annotate("Wednesday 7 p.m. ET\nabout $58,870", (xs[23], 58865.8), xytext=(xs[12], 60700),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Hourly low about $50,730\n(Thursday, 7 a.m. ET hour)", (xs[36], 51323.1), xytext=(xs[17], 51200),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-2-dec-3-nsa-drop")
+    quote = make_quote_card(
+        d / "quote-nsa-cisa-oncd-no-immediate-widespread-threat",
+        "U.S. joint statement · Dec. 2, 2026",
+        "Recent advances do not present an immediate and widespread threat to that cryptography.",
+        "NSA, CISA and the White House Office\nof the National Cyber Director",
+        footer="Source: CISA, Joint Statement on Recent Advances in Cryptographic Capabilities",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken on Dec. 2 and 3, 2026: steady near $59,000 to $60,000 on Wednesday, about $58,870 at 7 p.m. Eastern, then a steep slide overnight to an hourly low of about $50,730 on Thursday morning and about $52,660 at 9 a.m. Eastern", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken el 2 y 3 de diciembre de 2026: estable entre unos 59.000 y 60.000 dólares el miércoles, unos 58.870 dólares a las 7 p. m. hora del este, luego una fuerte caída durante la noche hasta un mínimo horario de unos 50.730 dólares el jueves por la mañana y unos 52.660 dólares a las 9 a. m. hora del este",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken em 2 e 3 de dezembro de 2026: estável entre cerca de US$ 59.000 e US$ 60.000 na quarta, cerca de US$ 58.870 às 19h no horário do leste dos EUA, depois uma forte queda durante a madrugada até a mínima horária de cerca de US$ 50.730 na manhã de quinta e cerca de US$ 52.660 às 9h",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken les 2 et 3 décembre 2026 : stable entre environ 59 000 et 60 000 dollars mercredi, environ 58 870 dollars à 19 h (heure de l'Est), puis une forte chute pendant la nuit jusqu'à un plus bas horaire d'environ 50 730 dollars jeudi matin et environ 52 660 dollars à 9 h",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses bei Kraken am 2. und 3. Dezember 2026: stabil bei etwa 59.000 bis 60.000 US-Dollar am Mittwoch, rund 58.870 US-Dollar um 19 Uhr US-Ostküstenzeit, dann ein steiler Absturz über Nacht auf ein Stundentief von etwa 50.730 US-Dollar am Donnerstagmorgen und rund 52.660 US-Dollar um 9 Uhr",
+            "ru": "Линейный график почасовой цены биткоина на Kraken 2 и 3 декабря 2026 года: в среду цена держалась около 59 000–60 000 долларов, около 58 870 долларов в 19:00 по восточному времени США, затем резкое падение за ночь до часового минимума около 50 730 долларов в четверг утром и около 52 660 долларов в 9:00",
+            "tr": "Bitcoin'in 2 ve 3 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: çarşamba günü 59.000 ile 60.000 dolar civarında sabit, ABD Doğu saatiyle 19.00'da yaklaşık 58.870 dolar, ardından gece boyunca sert bir düşüşle perşembe sabahı yaklaşık 50.730 dolarlık saatlik dip ve saat 9.00'da yaklaşık 52.660 dolar",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 2 dan 3 Desember 2026: stabil di kisaran 59.000 hingga 60.000 dolar AS pada Rabu, sekitar 58.870 dolar AS pukul 19.00 waktu Timur AS, lalu anjlok tajam semalaman ke titik terendah per jam sekitar 50.730 dolar AS pada Kamis pagi dan sekitar 52.660 dolar AS pukul 09.00",
+            "ja": "2026年12月2日と3日のKrakenにおけるビットコインの1時間ごとの価格を示す折れ線グラフ。水曜日は約59,000〜60,000ドルで安定し、米東部時間午後7時に約58,870ドル。その後夜間に急落し、木曜日朝に1時間足の安値約50,730ドル、午前9時に約52,660ドル",
+            "ko": "2026년 12월 2일과 3일 크라켄의 비트코인 시간별 가격 선 그래프: 수요일에는 약 59,000~60,000달러에서 안정, 미 동부시간 오후 7시 약 58,870달러, 이후 밤사이 급락해 목요일 아침 시간별 저점 약 50,730달러, 오전 9시 약 52,660달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD hourly OHLC, read Dec. 3, 2026, 14:02 UTC")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: the NSA, CISA and the White House Office of the National Cyber Director said on Dec. 2, 2026 that recent advances do not present an immediate and widespread threat to that cryptography", {
+            "es": "Tarjeta con cita: la NSA, la CISA y la Oficina del Director Nacional de Ciberseguridad de la Casa Blanca afirmaron el 2 de diciembre de 2026 que los avances recientes no representan una amenaza inmediata y generalizada para esa criptografía",
+            "pt": "Cartão com citação: a NSA, a CISA e o Escritório do Diretor Nacional de Cibersegurança da Casa Branca disseram em 2 de dezembro de 2026 que os avanços recentes não representam uma ameaça imediata e generalizada a essa criptografia",
+            "fr": "Carte citation : la NSA, la CISA et le bureau du directeur national de la cybersécurité de la Maison Blanche ont déclaré le 2 décembre 2026 que les avancées récentes ne représentent pas une menace immédiate et généralisée pour cette cryptographie",
+            "de": "Zitatkarte: NSA, CISA und das Büro des Nationalen Cyberdirektors im Weißen Haus erklärten am 2. Dezember 2026, die jüngsten Fortschritte stellten keine unmittelbare und umfassende Bedrohung für diese Kryptografie dar",
+            "ru": "Карточка с цитатой: АНБ, CISA и Офис национального директора по кибербезопасности Белого дома заявили 2 декабря 2026 года, что недавние достижения не представляют немедленной и масштабной угрозы для этой криптографии",
+            "tr": "Alıntı kartı: NSA, CISA ve Beyaz Saray Ulusal Siber Direktörlüğü Ofisi 2 Aralık 2026'da son gelişmelerin bu kriptografi için acil ve yaygın bir tehdit oluşturmadığını açıkladı",
+            "id": "Kartu kutipan: NSA, CISA, dan Kantor Direktur Siber Nasional Gedung Putih menyatakan pada 2 Desember 2026 bahwa kemajuan terbaru tidak menimbulkan ancaman langsung dan meluas terhadap kriptografi tersebut",
+            "ja": "引用カード：NSA、CISA、ホワイトハウス国家サイバー長官室は2026年12月2日、最近の進展はその暗号に対する差し迫った広範な脅威ではないと述べた",
+            "ko": "인용 카드: NSA, CISA, 백악관 국가사이버국장실은 2026년 12월 2일 최근의 발전이 해당 암호에 즉각적이고 광범위한 위협이 되지 않는다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="NSA, CISA and ONCD joint statement, Dec. 2, 2026")},
+    ]
+
+
+def build_apechain_exploit():
+    """Fact card: 1 APE doubled 28 times = 268,435,456 (Quit on X; Unchained math), 138M APE bridged, ~130M frozen
+    + CoinGecko APE/USD hourly line Dec. 2-3 (about $0.0717 at 18:00 UTC Dec. 2; about $0.0516 at 14:00 UTC Dec. 3)."""
+    import matplotlib.dates as mdates
+    d = OUT / APEX_SLUG
+    fact = make_fact_card(
+        d / "fact-apechain-1-ape-to-268-million-28-doublings",
+        "ApeChain exploit · Dec. 2, 2026",
+        "1 APE \u2192 268 million",
+        "28 doublings in one transaction. 138 million APE were bridged to Ethereum and sold; about 130 million were frozen on ApeChain",
+        footer="Sources: Quit (Yuga Labs) on X; Unchained; Cointelegraph (Dec. 2-3, 2026)",
+    )
+    ser = _ape_series()
+    xs = [a for a, _ in ser]; ys = [b for _, b in ser]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "ApeCoin (APE) price on CoinGecko, Dec. 2 to Dec. 3, 2026 (hourly, UTC)")
+    ax.plot(xs, ys, color="#3b82f6", linewidth=2.6)
+    ax.fill_between(xs, ys, 0.048, color="#3b82f6", alpha=0.14)
+    ax.set_ylim(0.048, 0.076)
+    i18 = min(range(len(xs)), key=lambda i: abs(xs[i].timestamp() - xs[0].replace(hour=18).timestamp()))
+    ax.annotate("Dec. 2, 18:00 UTC,\nbefore the drop: about $0.0717", (xs[i18], ys[i18]), xytext=(xs[2], 0.0735),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Dec. 3, 14:00 UTC:\nabout $0.0516", (xs[-1], ys[-1]), xytext=(xs[-14], 0.064),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:.3f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-apecoin-coingecko-hourly-dec-2-dec-3")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: in the ApeChain exploit on Dec. 2, 2026, one APE was doubled 28 times in a single transaction to about 268 million; 138 million APE were bridged to Ethereum and sold, and about 130 million were frozen on ApeChain", {
+            "es": "Tarjeta de datos: en el ataque a ApeChain del 2 de diciembre de 2026, un APE se duplicó 28 veces en una sola transacción hasta unos 268 millones; 138 millones de APE pasaron a Ethereum por el puente y se vendieron, y unos 130 millones quedaron congelados en ApeChain",
+            "pt": "Cartão de dados: no ataque à ApeChain em 2 de dezembro de 2026, um APE foi dobrado 28 vezes em uma única transação até cerca de 268 milhões; 138 milhões de APE foram enviados pela ponte para a Ethereum e vendidos, e cerca de 130 milhões foram congelados na ApeChain",
+            "fr": "Fiche chiffrée : lors de l'attaque contre ApeChain le 2 décembre 2026, un APE a été doublé 28 fois en une seule transaction pour atteindre environ 268 millions ; 138 millions d'APE ont été transférés vers Ethereum par le pont et vendus, et environ 130 millions ont été gelés sur ApeChain",
+            "de": "Faktenkarte: Beim ApeChain-Angriff am 2. Dezember 2026 wurde ein APE in einer einzigen Transaktion 28-mal verdoppelt, auf etwa 268 Millionen; 138 Millionen APE wurden über die Bridge zu Ethereum gebracht und verkauft, etwa 130 Millionen wurden auf ApeChain eingefroren",
+            "ru": "Карточка с фактами: при атаке на ApeChain 2 декабря 2026 года один APE удвоили 28 раз в одной транзакции до примерно 268 млн; 138 млн APE вывели через мост в Ethereum и продали, около 130 млн заморозили в ApeChain",
+            "tr": "Bilgi kartı: 2 Aralık 2026'daki ApeChain saldırısında tek bir APE, tek bir işlemde 28 kez ikiye katlanarak yaklaşık 268 milyona çıktı; 138 milyon APE köprüyle Ethereum'a taşınıp satıldı, yaklaşık 130 milyonu ApeChain'de donduruldu",
+            "id": "Kartu fakta: dalam eksploitasi ApeChain pada 2 Desember 2026, satu APE dilipatgandakan 28 kali dalam satu transaksi hingga sekitar 268 juta; 138 juta APE dipindahkan lewat bridge ke Ethereum dan dijual, dan sekitar 130 juta dibekukan di ApeChain",
+            "ja": "ファクトカード：2026年12月2日のApeChainへの攻撃で、1 APEが1つの取引の中で28回倍増され約2億6,800万になった。1億3,800万APEがブリッジでイーサリアムに移されて売却され、約1億3,000万APEはApeChain上で凍結された",
+            "ko": "팩트 카드: 2026년 12월 2일 ApeChain 공격에서 APE 1개가 단일 거래 안에서 28번 두 배가 되어 약 2억 6,800만 개가 됐다. 1억 3,800만 APE는 브리지를 통해 이더리움으로 옮겨져 매도됐고 약 1억 3,000만 개는 ApeChain에서 동결됐다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Quit (Yuga Labs) on X; Unchained; Cointelegraph, Dec. 2-3, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of ApeCoin's hourly price on CoinGecko on Dec. 2 and 3, 2026: about $0.0717 at 18:00 UTC on Dec. 2, a sharp drop to about $0.0595 an hour later after the exploit, and a further slide to about $0.0516 by 14:00 UTC on Dec. 3", {
+            "es": "Gráfico de líneas del precio horario de ApeCoin en CoinGecko el 2 y 3 de diciembre de 2026: unos 0,0717 dólares a las 18:00 UTC del 2 de diciembre, una fuerte caída a unos 0,0595 dólares una hora después tras el ataque y un nuevo descenso hasta unos 0,0516 dólares a las 14:00 UTC del 3 de diciembre",
+            "pt": "Gráfico de linhas do preço horário da ApeCoin na CoinGecko em 2 e 3 de dezembro de 2026: cerca de US$ 0,0717 às 18h UTC de 2 de dezembro, queda forte para cerca de US$ 0,0595 uma hora depois, após o ataque, e nova baixa até cerca de US$ 0,0516 às 14h UTC de 3 de dezembro",
+            "fr": "Graphique en courbe du cours horaire de l'ApeCoin sur CoinGecko les 2 et 3 décembre 2026 : environ 0,0717 dollar à 18 h UTC le 2 décembre, une forte chute vers 0,0595 dollar une heure plus tard après l'attaque, puis une nouvelle baisse jusqu'à environ 0,0516 dollar à 14 h UTC le 3 décembre",
+            "de": "Liniendiagramm des stündlichen ApeCoin-Kurses bei CoinGecko am 2. und 3. Dezember 2026: etwa 0,0717 US-Dollar um 18 Uhr UTC am 2. Dezember, ein scharfer Einbruch auf etwa 0,0595 US-Dollar eine Stunde später nach dem Angriff und ein weiterer Rückgang auf etwa 0,0516 US-Dollar bis 14 Uhr UTC am 3. Dezember",
+            "ru": "Линейный график почасовой цены ApeCoin на CoinGecko 2 и 3 декабря 2026 года: около 0,0717 доллара в 18:00 UTC 2 декабря, резкое падение примерно до 0,0595 доллара через час после атаки и дальнейшее снижение примерно до 0,0516 доллара к 14:00 UTC 3 декабря",
+            "tr": "ApeCoin'in 2 ve 3 Aralık 2026'da CoinGecko'daki saatlik fiyatını gösteren çizgi grafik: 2 Aralık'ta 18.00 UTC'de yaklaşık 0,0717 dolar, saldırının ardından bir saat sonra yaklaşık 0,0595 dolara sert düşüş ve 3 Aralık'ta 14.00 UTC'ye kadar yaklaşık 0,0516 dolara ek gerileme",
+            "id": "Grafik garis harga ApeCoin per jam di CoinGecko pada 2 dan 3 Desember 2026: sekitar 0,0717 dolar AS pukul 18.00 UTC pada 2 Desember, anjlok tajam ke sekitar 0,0595 dolar AS sejam kemudian setelah eksploitasi, lalu turun lagi ke sekitar 0,0516 dolar AS pada pukul 14.00 UTC 3 Desember",
+            "ja": "2026年12月2日と3日のCoinGeckoにおけるApeCoinの1時間ごとの価格を示す折れ線グラフ。12月2日18時（UTC）に約0.0717ドル、攻撃後の1時間で約0.0595ドルへ急落し、12月3日14時（UTC）までに約0.0516ドルまでさらに下落",
+            "ko": "2026년 12월 2일과 3일 코인게코의 ApeCoin 시간별 가격 선 그래프: 12월 2일 18시(UTC) 약 0.0717달러, 공격 후 한 시간 만에 약 0.0595달러로 급락, 12월 3일 14시(UTC)까지 약 0.0516달러로 추가 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="CoinGecko APE/USD hourly prices, read Dec. 3, 2026, 14:02 UTC")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": "btcnsa1203",
+    "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026": "apex1203",
     "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": "kalshica",
     "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026": "bnbusd1",
     "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": "fbivc",
@@ -8565,7 +8708,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "kalshica":
+    if key == "btcnsa1203":
+        figs = build_btc_nsa_drop()
+    elif key == "apex1203":
+        figs = build_apechain_exploit()
+    elif key == "kalshica":
         figs = build_kalshi_california()
     elif key == "bnbusd1":
         figs = build_binance_usd1_recovery()
