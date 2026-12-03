@@ -1,0 +1,69 @@
+title: Coinbase ruft „Code Red“ aus, um den Post-Quanten-Schutz zu beschleunigen, die Aktie fällt um rund 10 %
+page_title: Coinbase ruft „Code Red“ für Post-Quanten-Sicherheit aus
+description: Coinbase-Chef Brian Armstrong teilte der Belegschaft am 3. Dezember 2026 mit, dass Post-Quanten-Schutz bis Jahresende oberste Priorität hat. Eine unmittelbare Bedrohung gebe es nicht. COIN fiel um rund 10 %, Bitcoin notierte bei etwa 51.900 US-Dollar.
+og_description: Brian Armstrong hat bei Coinbase „Code Red“ ausgerufen, um quantensichere Sicherheit schneller umzusetzen. Die meisten verwahrten Bitcoin lägen auf Adressen mit verborgenen öffentlichen Schlüsseln. Was das für Ihre Coins bedeutet.
+label: Sicherheit
+summary: Coinbase-Chef Brian Armstrong hat den Mitarbeitenden am Donnerstag mitgeteilt, dass er „Code Red“ ausruft, um den Post-Quanten-Schutz zu beschleunigen. Bis Jahresende hat das Thema oberste Priorität. Eine unmittelbare Bedrohung gebe es nicht, und die meisten von Coinbase verwahrten Bitcoin lägen bereits auf Adressen mit nicht offengelegten öffentlichen Schlüsseln. Die Coinbase-Aktie verlor an dem Tag rund 10 %.
+===
+
+Coinbase, die größte Kryptobörse der USA, stellt das ganze Unternehmen auf eine einzige Aufgabe ein. Am Donnerstag, dem 3. Dezember 2026, schrieb Chef Brian Armstrong an die Belegschaft: „Wir rufen Code Red aus, um die Post-Quanten-Schutzmaßnahmen zu beschleunigen“, berichtete [CoinDesk](L1).
+
+Die Nachricht kam einen Tag, nachdem die National Security Agency (NSA) Betreiber sensibler US-Regierungssysteme aufgefordert hatte, schneller auf Post-Quanten-Kryptografie umzusteigen, also auf neue Mathematik, die künftigen Quantencomputern standhalten soll. In einer separaten gemeinsamen Erklärung hieß es von US-Behörden, die jüngsten Fortschritte stellten „keine unmittelbare und umfassende Bedrohung“ dar ([CISA](L5)). Bitcoin fiel am Donnerstag dennoch auf den tiefsten Stand seit August 2024.
+
+!takeaways
+- Armstrong rief am 3. Dezember bei Coinbase „Code Red“ aus, um die Arbeit an Post-Quanten-Sicherheit zu beschleunigen.
+- Es gebe „keine unmittelbare Bedrohung“, und die meisten von Coinbase verwahrten Bitcoin lägen auf Adressen mit nicht offengelegten öffentlichen Schlüsseln.
+- Die Projektteams dürfen Personal aus jedem anderen Team anfordern; der Vorstoß läuft bis Ende 2026.
+- Die Coinbase-Aktie (COIN) lag am Nachmittag rund 10,4 % im Minus, Bitcoin notierte nahe 51.900 US-Dollar.
+
+## Was „Code Red“ bei Coinbase bedeutet
+
+Code Red ist bei Coinbase die Bezeichnung für die oberste Priorität. Laut CoinDesk können die Teams des Quantenprojekts jede Person aus jedem Team bitten, ihre Arbeit liegen zu lassen und zu helfen.
+
+„Zum Glück bereiten wir uns bei Coinbase seit Jahren auf eine Welt vor, in der wir womöglich auf Post-Quanten-Kryptografie umsteigen müssen“, schrieb Armstrong laut [Bitcoin.com News](L2). Neue Entdeckungen könnten die Zeit verkürzen, die der Branche zur Vorbereitung bleibt. Er fügte hinzu: „Das ist ein kurzfristiger Sprint, aber wir arbeiten ständig daran, vorbereitet zu bleiben, während die KI Fortschritte macht.“
+
+Das Unternehmen will den Schutz der Kundenvermögen bis Jahresende verstärken. [The Defiant](L8) merkte an, dass Armstrong keinen Starttermin für neue Transaktionssignaturen nannte.
+
+!figure:timeline
+
+## Warum verborgene öffentliche Schlüssel wichtig sind
+
+Jede Bitcoin-Adresse wird durch einen privaten Schlüssel geschützt, und zu jedem privaten Schlüssel gehört ein öffentlicher Schlüssel. Heutige Computer können aus dem öffentlichen Schlüssel nicht den privaten berechnen. Ein ausreichend starker Quantencomputer könnte das theoretisch, und dann die Coins ausgeben.
+
+Deshalb ist wichtig, wo der öffentliche Schlüssel steht. Einige der ältesten Bitcoin-Outputs aus der Zeit um 2009 und 2010 speichern den öffentlichen Schlüssel direkt auf der Blockchain. Neuere Adresstypen zeigen nur eine verschlüsselte Form (einen Hash), bis die Coins ausgegeben werden. „Die Mehrheit der von uns verwahrten Bitcoin ist bereits quantenresistent, weil sie auf Adressen mit nicht offengelegten öffentlichen Schlüsseln liegt“, schrieb Armstrong laut CoinDesk.
+
+Coinbase selbst nennt das nur eine Teillösung. In einem [Blogbeitrag vom 28. November](L3) hieß es, öffentliche Schlüssel verborgen zu halten, sei „kein Ersatz für ein Upgrade der Signaturen“, und jedes Netzwerk entscheide selbst, welche Signaturen es akzeptiert. Im selben Beitrag gab Coinbase an, Ende des dritten Quartals 377 Milliarden US-Dollar an Vermögenswerten auf der Plattform gehabt zu haben und rund 12 % aller existierenden Bitcoin zu verwahren.
+
+!mid_cta
+
+## Woran Coinbase schon arbeitete
+
+Der Code Red beschleunigt Arbeiten, die bereits Anfang 2026 begonnen haben. Im Juli [kündigte](L4) Coinbase PQ-CoreKMS an, eine Post-Quanten-Version des Schlüsselverwaltungssystems, das rund 99,9 % der für Kunden verwahrten Vermögenswerte schützt. Versprochen wurde eine automatisierte Post-Quanten-Signaturkette innerhalb eines Jahres und volle Unterstützung für Post-Quanten-Mehrparteienberechnung (mehrere Parteien teilen sich die Signaturbefugnis, damit niemand den ganzen Schlüssel hält) in den zwei bis drei Jahren danach. Coinbase ist außerdem Gründungsmitglied des Bitcoin Security Consortium und unterstützt Vorschläge wie BIP-360, einen Entwurf für quantenresistente Bitcoin-Adressen ([Crypto Briefing](L6)).
+
+!figure:quote
+
+## Andere Unternehmen melden sich zu Wort
+
+BitGo-Chef Mike Belshe sagte, die NSA-Mitteilung betreffe „vor allem Web-Verschlüsselung, nicht Bitcoin“, fügte aber hinzu, „Bitcoin braucht das Briefing trotzdem“, so Bitcoin.com News. BitGo bat die Regierung, auch die Sicherheitsverantwortlichen von Bitcoin und Ethereum zu informieren.
+
+Der Bitcoin-Miner Mara Holdings erklärte, Bitcoin-Entwickler hätten Spezifikationen für einen Post-Quanten-Adresstyp und ein Post-Quanten-Signaturverfahren veröffentlicht, die derzeit geprüft werden.
+
+Anleger blieben weniger gelassen. Am Donnerstagmittag lagen Strategy (MSTR) und Strive (ASST) jeweils 13,5 % im Minus, Circle (CRCL) und Bullish (BLSH) verloren 7,5 %, so CoinDesk. Zuvor hatten vier Bitcoin-Wallets, die rund 17 Jahre unbewegt waren, je 50 BTC auf neuere Adresstypen verschoben, die den öffentlichen Schlüssel verbergen ([CoinDesk](L7)).
+
+## Was das für Sie bedeutet
+
+Niemand hat einen funktionierenden Angriff auf die Kryptografie von Bitcoin gezeigt, und US-Behörden sehen keine unmittelbare und umfassende Bedrohung. Ein Code Red bedeutet, dass ein Unternehmen schneller vorangehen will, nicht, dass Kundengelder betroffen waren.
+
+Wenn Sie Coins auf einer Börse halten, prüfen Sie, was sie zu ihren eigenen Plänen sagt. Wenn Sie eine eigene Wallet nutzen, verwenden Sie Adressen nicht mehrfach, denn eine Ausgabe von einer Adresse legt deren öffentlichen Schlüssel offen. Viele Neulinge starten auf einer regulierten US-Börse wie [Coinbase](REF), doch keine Plattform schließt Risiken aus, und Kurse können bei solchen Nachrichten stark schwanken. Dies ist keine Finanzberatung.
+
+## Worauf jetzt zu achten ist
+
+- Ob Coinbase Details oder Termine für seine Post-Quanten-Signaturkette nennt.
+- Ob Behörden oder KI-Firmen sagen, welche Kryptografie betroffen ist.
+- Fortschritte bei Bitcoin-Vorschlägen wie BIP-360.
+
+!soft: Hintergrund: [Bitcoin stürzt nach der Post-Quanten-Warnung der NSA auf fast 50.700 US-Dollar](/articles/bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026).
+
+!end_cta
+
+!disclosure

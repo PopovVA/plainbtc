@@ -4873,7 +4873,100 @@ def thumb_apechain_doubling_stairs():
     ], "note": "Editorial diagram, no logos."}
 
 
+def thumb_coinbase_code_red_pq():
+    """Red-black 'Code Red' card: official Coinbase icon (Wikimedia Commons, logo for identification), a diagram of
+    the two address types Armstrong refers to (old P2PK output with the public key on-chain vs hashed address that
+    keeps it hidden until spent; Coinbase blog Nov. 28, 2026; CoinDesk Dec. 3, 2026), COIN -10.4% intraday (CoinDesk
+    live blog, 1:52 p.m. ET Dec. 3) and the PQ-CoreKMS signing pipeline target (Coinbase blog, Jul. 23, 2026)."""
+    cb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/5c/Coinbase_Icon.png", CACHE/"coinbase-icon.png")).convert("RGBA")
+    base = gradient_bg(top=(70, 10, 18), bottom=(14, 6, 10))
+    d = Draw(base)
+    ink, mute, red, green, amber, blue = (255, 245, 245), (254, 202, 202), (248, 72, 72), (74, 222, 128), (251, 191, 36), (0, 82, 255)
+    paste_contain(base, cb, (20, 16, 64, 64), pad=2)
+    d = Draw(base)
+    d.text((98, 20), "COINBASE · DEC. 3, 2026", font=font(FONT_B, 12), fill=amber)
+    d.text((98, 38), "\"Code Red\" on post-quantum", font=font(FONT_B, 22), fill=ink)
+    d.text((98, 66), "top priority through year-end", font=font(FONT_R, 13), fill=mute)
+    # two address types
+    d.rounded_rectangle([20, 100, 300, 196], radius=14, fill=(48, 12, 16), outline=red, width=3)
+    d.text((34, 110), "OLDEST BITCOIN OUTPUTS (P2PK)", font=font(FONT_B, 10), fill=(252, 165, 165))
+    d.text((34, 130), "public key visible", font=font(FONT_B, 17), fill=ink)
+    d.text((34, 154), "on-chain for good", font=font(FONT_B, 17), fill=ink)
+    d.ellipse([254, 132, 284, 162], outline=red, width=3)
+    d.line([(279, 156), (292, 170)], fill=red, width=4)
+    d.rounded_rectangle([20, 208, 300, 304], radius=14, fill=(14, 40, 26), outline=green, width=3)
+    d.text((34, 218), "HASHED ADDRESSES", font=font(FONT_B, 10), fill=(134, 239, 172))
+    d.text((34, 238), "key hidden until", font=font(FONT_B, 17), fill=ink)
+    d.text((34, 262), "the coins are spent", font=font(FONT_B, 17), fill=ink)
+    d.rounded_rectangle([256, 246, 286, 272], radius=4, fill=green)
+    d.arc([260, 228, 282, 254], start=180, end=360, fill=green, width=4)
+    d.text((34, 284), "where most Coinbase-custodied BTC sits", font=font(FONT_R, 10), fill=(187, 247, 208))
+    # right tiles
+    d.rounded_rectangle([318, 100, 620, 196], radius=14, fill=(255, 255, 255))
+    d.text((334, 110), "COINBASE STOCK (COIN), DEC. 3", font=font(FONT_B, 10), fill=(127, 29, 29))
+    d.text((334, 128), "-10.4%", font=font(FONT_B, 32), fill=(185, 28, 28))
+    d.text((334, 170), "intraday, with bitcoin near $51,900", font=font(FONT_R, 11), fill=(71, 85, 105))
+    d.rounded_rectangle([318, 208, 620, 304], radius=14, fill=(10, 24, 64), outline=blue, width=3)
+    d.text((334, 218), "PQ-COREKMS PLAN (JULY 2026)", font=font(FONT_B, 10), fill=(147, 197, 253))
+    d.text((334, 236), "post-quantum signing", font=font(FONT_B, 16), fill=ink)
+    d.text((334, 258), "pipeline within a year;", font=font(FONT_B, 16), fill=ink)
+    d.text((334, 282), "full PQ multi-party computation in 2-3 years", font=font(FONT_R, 10), fill=(191, 219, 254))
+    d.text((20, 318), "Sources: Coinbase blog (Jul. 23, Nov. 28, 2026); CoinDesk (Dec. 3, 2026). Coinbase icon: Wikimedia Commons", font=font(FONT_R, 9), fill=(252, 165, 165))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase_Icon.png", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Coinbase_Icon.png", "credit": "Coinbase, via Wikimedia Commons"},
+        {"file": "CoinDesk live updates, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto", "credit": "CoinDesk"},
+        {"file": "Coinbase blog, Jul. 23, 2026", "license": "Facts cited", "url": "https://www.coinbase.com/blog/what-coinbase-is-doing-to-prepare-for-post-quantum-cryptography", "credit": "Coinbase"},
+        {"file": "Coinbase blog, Nov. 28, 2026", "license": "Facts cited", "url": "https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets", "credit": "Coinbase"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement by Coinbase implied."}
+
+
+def thumb_sec_tokenized_rulemaking():
+    """Light slate card: SEC seal (Wikimedia Commons, public domain) + the path from the Sept. 17, 2026 five-year
+    innovation exemption (no notice-and-comment) to the notice-and-comment rulemaking Atkins expects 'in the coming
+    months' (SEC, Dec. 3, 2026), plus the 30-day issuer opt-out window (The Block, Dec. 3, 2026)."""
+    sec = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", CACHE/"sec-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(240, 253, 250), bottom=(204, 236, 230))
+    d = Draw(base)
+    ink, mute, teal, deep, orange = (15, 23, 42), (51, 65, 85), (13, 148, 136), (17, 94, 89), (234, 88, 12)
+    paste_contain(base, sec, (540, 14, 80, 80), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "SEC · DEC. 3, 2026", font=font(FONT_B, 13), fill=deep)
+    d.text((24, 40), "Tokenized stocks: beyond", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 68), "the innovation exemption", font=font(FONT_B, 22), fill=ink)
+    # step 1 box
+    d.rounded_rectangle([24, 116, 250, 236], radius=14, fill=(255, 255, 255), outline=teal, width=3)
+    d.text((40, 128), "NOW · SINCE SEPT. 17", font=font(FONT_B, 10), fill=teal)
+    d.text((40, 148), "Innovation", font=font(FONT_B, 18), fill=ink)
+    d.text((40, 172), "exemption", font=font(FONT_B, 18), fill=ink)
+    d.text((40, 200), "five-year order, no public", font=font(FONT_R, 11), fill=mute)
+    d.text((40, 215), "comment period first", font=font(FONT_R, 11), fill=mute)
+    # arrow
+    d.line([(258, 176), (370, 176)], fill=deep, width=4)
+    d.polygon([(370, 166), (386, 176), (370, 186)], fill=deep)
+    d.text((322, 150), "next", font=font(FONT_B, 12), fill=deep, anchor="ma")
+    # step 2 box
+    d.rounded_rectangle([394, 116, 620, 236], radius=14, fill=(255, 247, 237), outline=orange, width=3)
+    d.text((410, 128), "\"IN THE COMING MONTHS\"", font=font(FONT_B, 10), fill=orange)
+    d.text((410, 148), "Notice-and-", font=font(FONT_B, 18), fill=ink)
+    d.text((410, 172), "comment rules", font=font(FONT_B, 18), fill=ink)
+    d.text((410, 200), "wider range of securities,", font=font(FONT_R, 11), fill=mute)
+    d.text((410, 215), "more trading models", font=font(FONT_R, 11), fill=mute)
+    # opt-out strip
+    d.rounded_rectangle([24, 252, 620, 304], radius=12, fill=(17, 94, 89))
+    d.text((40, 262), "30 DAYS", font=font(FONT_B, 22), fill=(255, 255, 255))
+    d.text((160, 262), "a company has to opt its stock out after a venue's", font=font(FONT_R, 12), fill=(204, 251, 241))
+    d.text((160, 280), "notice; dozens did so at OKXICE, incl. Netflix and Home Depot", font=font(FONT_R, 12), fill=(204, 251, 241))
+    d.text((24, 318), "Sources: SEC Chairman Paul Atkins, Dec. 3, 2026; The Block. SEC seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "credit": "SEC"},
+        {"file": "SEC, Opening Remarks at the Investor Advisory Committee Meeting, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326", "credit": "SEC"},
+        {"file": "The Block, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709", "credit": "The Block"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": thumb_coinbase_code_red_pq,
+    "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026": thumb_sec_tokenized_rulemaking,
     "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": thumb_btc_nsa_quantum_drop,
     "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026": thumb_apechain_doubling_stairs,
     "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": thumb_california_v_kalshi,

@@ -1,0 +1,69 @@
+title: Coinbase calls a "Code Red" to speed up post-quantum protections as its stock falls about 10%
+page_title: Coinbase declares "Code Red" on post-quantum security
+description: Coinbase CEO Brian Armstrong told staff on Dec. 3, 2026 that post-quantum protections are now the company's top priority through year-end. He said there is no immediate threat. COIN fell about 10% as bitcoin traded near $51,900.
+og_description: Brian Armstrong called a "Code Red" at Coinbase to speed up quantum-resistant security, saying most bitcoin it holds sits on addresses with hidden public keys. Here is what that means for your coins.
+label: Security
+summary: Coinbase CEO Brian Armstrong told employees on Thursday that he is calling a "Code Red" to speed up post-quantum protections, making it the company's top priority through the end of the year. He said there is no immediate threat and that most bitcoin Coinbase holds already sits on addresses with undisclosed public keys. Coinbase stock fell about 10% on the day.
+===
+
+Coinbase, the largest U.S. crypto exchange, has put its whole company on one task. On Thursday, Dec. 3, 2026, CEO Brian Armstrong told staff, "We're calling a Code Red to accelerate post-quantum protections," [CoinDesk](L1) reported.
+
+The note came one day after the National Security Agency told operators of sensitive U.S. government systems to speed up their move to post-quantum cryptography, new math designed to resist future quantum computers. In a separate joint statement, U.S. agencies said recent advances "do not present an immediate and widespread threat" ([CISA](L5)). Bitcoin still fell to its lowest level since August 2024 on Thursday.
+
+!takeaways
+- Armstrong called a "Code Red" at Coinbase on Dec. 3 to speed up post-quantum security work.
+- He said there is "no immediate threat" and that most bitcoin Coinbase holds sits on addresses with undisclosed public keys.
+- Teams on the project can pull in staff from any other team; the push runs through the end of 2026.
+- Coinbase stock (COIN) was down about 10.4% in the afternoon as bitcoin traded near $51,900.
+
+## What "Code Red" means at Coinbase
+
+Code Red is Coinbase's label for its top priority. According to CoinDesk, teams working on the quantum project can ask anyone from any team to stop what they are doing and help.
+
+"Fortunately, we've been preparing for years at Coinbase for a world where we may need to upgrade to post-quantum cryptography," Armstrong wrote, according to [Bitcoin.com News](L2). He said new discoveries could shorten the time the industry has to prepare, and added: "This is a short-term sprint, but we are always working to ensure we remain prepared as AI advancements continue."
+
+The company plans to strengthen protections for customer assets through the end of the year. [The Defiant](L8) noted that Armstrong did not set a launch date for new transaction signatures.
+
+!figure:timeline
+
+## Why hidden public keys matter
+
+Every bitcoin address is protected by a private key, and each private key has a matching public key. Today's computers cannot work backward from a public key to the private key. A large enough quantum computer could, in theory, and then spend the coins.
+
+That is why where the public key sits matters. Some of the oldest bitcoin outputs, from around 2009 and 2010, record the public key directly on the blockchain. Newer address types show only a scrambled version (a hash) until the coins are spent. "The majority of the bitcoin we custody is already quantum resistant, held on addresses with undisclosed public keys," Armstrong wrote, according to CoinDesk.
+
+Coinbase itself says this is only a partial fix. In a [Nov. 28 blog post](L3), it wrote that keeping public keys out of view "isn't a substitute for upgrading signatures," and that each network decides which signatures it accepts. The same post said Coinbase had $377 billion in assets on its platform at the end of the third quarter and holds about 12% of all bitcoin in existence.
+
+!mid_cta
+
+## What Coinbase was already building
+
+The Code Red speeds up work that started earlier in 2026. In July, Coinbase [announced](L4) PQ-CoreKMS, a post-quantum version of the key management system that protects about 99.9% of the assets it holds for customers. It promised an automated post-quantum signing pipeline within a year, and full support for post-quantum multi-party computation (where several parties share signing power so no one holds the whole key) over the following two to three years. It is also a founding member of the Bitcoin Security Consortium and supports proposals such as BIP-360, a draft upgrade for quantum-resistant bitcoin addresses ([Crypto Briefing](L6)).
+
+!figure:quote
+
+## Other companies weigh in
+
+BitGo CEO Mike Belshe said the NSA announcement "is mainly about web encryption, not Bitcoin," though he added that "Bitcoin still needs the briefing," according to Bitcoin.com News. BitGo asked the government to brief bitcoin and Ethereum security maintainers.
+
+Bitcoin miner Mara Holdings said bitcoin developers have published specifications for a post-quantum address type and signature scheme that are under review.
+
+Investors were less calm. Midday on Thursday, Strategy (MSTR) and Strive (ASST) were each down 13.5%, and Circle (CRCL) and Bullish (BLSH) were down 7.5%, CoinDesk said. Earlier, four bitcoin wallets that had not moved in about 17 years shifted 50 BTC each to newer address types that hide the public key ([CoinDesk](L7)).
+
+## What it means for you
+
+Nobody has shown a working attack on bitcoin's cryptography, and U.S. agencies say there is no immediate and widespread threat. A Code Red is a company choosing to move faster, not a sign that customer funds were touched.
+
+If you keep coins on an exchange, check what it says about its own plans. If you hold your own wallet, avoid reusing addresses, since spending from an address reveals its public key. New buyers often start on a regulated U.S. exchange such as [Coinbase](REF), but no platform removes risk, and prices can swing hard on news like this. This is not financial advice.
+
+## What to watch next
+
+- Whether Coinbase shares details or dates for its post-quantum signing pipeline.
+- Whether officials or AI companies say which cryptography is affected.
+- Progress on bitcoin proposals such as BIP-360.
+
+!soft: Background: [Bitcoin plunges near $50,700 after the NSA's post-quantum warning](/articles/bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026).
+
+!end_cta
+
+!disclosure

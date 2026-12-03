@@ -1,0 +1,69 @@
+title: Coinbase declara un "Code Red" para acelerar su protección poscuántica mientras su acción cae cerca de un 10%
+page_title: Coinbase declara "Code Red" por la seguridad poscuántica
+description: El CEO de Coinbase, Brian Armstrong, dijo a su equipo el 3 de diciembre de 2026 que la protección poscuántica es ahora la máxima prioridad de la empresa hasta fin de año. Afirmó que no hay una amenaza inmediata. COIN cayó cerca de un 10% con bitcoin en torno a 51.900 dólares.
+og_description: Brian Armstrong declaró un "Code Red" en Coinbase para acelerar la seguridad resistente a la computación cuántica y dijo que la mayoría de los bitcoins que custodia están en direcciones con claves públicas ocultas. Qué significa para tus monedas.
+label: Seguridad
+summary: El CEO de Coinbase, Brian Armstrong, dijo el jueves a sus empleados que declara un "Code Red" para acelerar la protección poscuántica, que pasa a ser la máxima prioridad de la empresa hasta final de año. Aseguró que no hay una amenaza inmediata y que la mayoría de los bitcoins que custodia Coinbase ya están en direcciones con claves públicas no reveladas. La acción de Coinbase cayó cerca de un 10% en el día.
+===
+
+Coinbase, el mayor exchange de criptomonedas de Estados Unidos, ha puesto a toda la empresa a trabajar en una sola tarea. El jueves 3 de diciembre de 2026, su CEO, Brian Armstrong, escribió al personal: "Declaramos un Code Red para acelerar las protecciones poscuánticas", según informó [CoinDesk](L1).
+
+La nota llegó un día después de que la Agencia de Seguridad Nacional (NSA) pidiera a los operadores de sistemas sensibles del Gobierno estadounidense acelerar su paso a la criptografía poscuántica, una nueva matemática diseñada para resistir a los futuros ordenadores cuánticos. En un comunicado conjunto aparte, varias agencias de EE. UU. afirmaron que los avances recientes "no representan una amenaza inmediata y generalizada" ([CISA](L5)). Aun así, el jueves bitcoin cayó a su nivel más bajo desde agosto de 2024.
+
+!takeaways
+- Armstrong declaró un "Code Red" en Coinbase el 3 de diciembre para acelerar el trabajo de seguridad poscuántica.
+- Dijo que "no hay una amenaza inmediata" y que la mayoría de los bitcoins que custodia Coinbase están en direcciones con claves públicas no reveladas.
+- Los equipos del proyecto pueden pedir ayuda a personal de cualquier otro equipo; el impulso dura hasta finales de 2026.
+- La acción de Coinbase (COIN) caía alrededor de un 10,4% por la tarde, con bitcoin cotizando cerca de 51.900 dólares.
+
+## Qué significa "Code Red" en Coinbase
+
+Code Red es la etiqueta que Coinbase usa para su máxima prioridad. Según CoinDesk, los equipos que trabajan en el proyecto cuántico pueden pedir a cualquier persona de cualquier equipo que deje lo que está haciendo y ayude.
+
+"Por suerte, en Coinbase llevamos años preparándonos para un mundo en el que quizá tengamos que pasar a la criptografía poscuántica", escribió Armstrong, según [Bitcoin.com News](L2). Señaló que nuevos descubrimientos podrían acortar el tiempo que tiene el sector para prepararse y añadió: "Es un esprint a corto plazo, pero siempre trabajamos para seguir preparados a medida que avanza la IA".
+
+La empresa planea reforzar la protección de los activos de sus clientes hasta final de año. [The Defiant](L8) señaló que Armstrong no fijó una fecha de lanzamiento para las nuevas firmas de transacciones.
+
+!figure:timeline
+
+## Por qué importan las claves públicas ocultas
+
+Cada dirección de bitcoin está protegida por una clave privada, y cada clave privada tiene una clave pública asociada. Los ordenadores actuales no pueden calcular la clave privada a partir de la pública. Un ordenador cuántico lo bastante potente podría hacerlo, en teoría, y después gastar las monedas.
+
+Por eso importa dónde está la clave pública. Algunas de las salidas más antiguas de bitcoin, de alrededor de 2009 y 2010, guardan la clave pública directamente en la blockchain. Los tipos de dirección más nuevos solo muestran una versión cifrada (un hash) hasta que se gastan las monedas. "La mayoría de los bitcoins que custodiamos ya son resistentes a la computación cuántica, porque están en direcciones con claves públicas no reveladas", escribió Armstrong, según CoinDesk.
+
+La propia Coinbase dice que esto es solo una solución parcial. En una [entrada de blog del 28 de noviembre](L3), escribió que mantener ocultas las claves públicas "no sustituye a la actualización de las firmas" y que cada red decide qué firmas acepta. En la misma entrada, Coinbase indicó que tenía 377.000 millones de dólares en activos en su plataforma al cierre del tercer trimestre y que custodia cerca del 12% de todos los bitcoins existentes.
+
+!mid_cta
+
+## Lo que Coinbase ya estaba construyendo
+
+El Code Red acelera un trabajo que empezó a principios de 2026. En julio, Coinbase [anunció](L4) PQ-CoreKMS, una versión poscuántica del sistema de gestión de claves que protege cerca del 99,9% de los activos que custodia para sus clientes. Prometió un sistema automatizado de firma poscuántica en el plazo de un año y soporte completo para computación multiparte poscuántica (varias partes comparten el poder de firma para que nadie tenga la clave completa) en los dos o tres años siguientes. También es miembro fundador del Bitcoin Security Consortium y apoya propuestas como BIP-360, un borrador de mejora para direcciones de bitcoin resistentes a la computación cuántica ([Crypto Briefing](L6)).
+
+!figure:quote
+
+## Otras empresas opinan
+
+El CEO de BitGo, Mike Belshe, dijo que el anuncio de la NSA "trata sobre todo del cifrado web, no de Bitcoin", aunque añadió que "Bitcoin también necesita esa información", según Bitcoin.com News. BitGo pidió al Gobierno que informe a los responsables de seguridad de bitcoin y Ethereum.
+
+La minera de bitcoin Mara Holdings dijo que los desarrolladores de bitcoin han publicado especificaciones para un tipo de dirección y un esquema de firma poscuánticos que están en revisión.
+
+Los inversores estaban menos tranquilos. A mediodía del jueves, Strategy (MSTR) y Strive (ASST) caían un 13,5% cada una, y Circle (CRCL) y Bullish (BLSH) bajaban un 7,5%, según CoinDesk. Horas antes, cuatro billeteras de bitcoin que no se habían movido en unos 17 años enviaron 50 BTC cada una a tipos de dirección más nuevos que ocultan la clave pública ([CoinDesk](L7)).
+
+## Qué significa para ti
+
+Nadie ha demostrado un ataque real contra la criptografía de bitcoin, y las agencias de EE. UU. dicen que no hay una amenaza inmediata y generalizada. Un Code Red es una empresa que decide ir más rápido, no una señal de que se hayan tocado fondos de clientes.
+
+Si guardas monedas en un exchange, revisa qué dice sobre sus propios planes. Si tienes tu propia billetera, evita reutilizar direcciones, porque gastar desde una dirección revela su clave pública. Muchos compradores nuevos empiezan en un exchange regulado de EE. UU. como [Coinbase](REF), pero ninguna plataforma elimina el riesgo, y los precios pueden moverse con fuerza ante noticias como esta. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Si Coinbase comparte detalles o fechas de su sistema de firma poscuántica.
+- Si las autoridades o las empresas de IA dicen qué criptografía está afectada.
+- El avance de propuestas para bitcoin como BIP-360.
+
+!soft: Contexto: [Bitcoin se desploma cerca de 50.700 dólares tras el aviso poscuántico de la NSA](/articles/bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,69 @@
+title: Coinbase umumkan "Code Red" untuk mempercepat perlindungan pascakuantum saat sahamnya turun sekitar 10%
+page_title: Coinbase umumkan "Code Red" untuk keamanan pascakuantum
+description: CEO Coinbase Brian Armstrong mengatakan kepada karyawan pada 3 Desember 2026 bahwa perlindungan pascakuantum kini menjadi prioritas utama perusahaan hingga akhir tahun. Ia menyebut tidak ada ancaman langsung. COIN turun sekitar 10% saat bitcoin diperdagangkan di dekat 51.900 dolar AS.
+og_description: Brian Armstrong mengumumkan "Code Red" di Coinbase untuk mempercepat keamanan yang tahan komputer kuantum, dan mengatakan sebagian besar bitcoin yang disimpannya ada di alamat dengan kunci publik tersembunyi. Ini artinya bagi koin Anda.
+label: Keamanan
+summary: CEO Coinbase Brian Armstrong mengatakan kepada karyawan pada Kamis bahwa ia mengumumkan "Code Red" untuk mempercepat perlindungan pascakuantum, yang menjadi prioritas utama perusahaan hingga akhir tahun. Ia menyebut tidak ada ancaman langsung dan sebagian besar bitcoin yang disimpan Coinbase sudah berada di alamat dengan kunci publik yang tidak diungkap. Saham Coinbase turun sekitar 10% hari itu.
+===
+
+Coinbase, bursa kripto terbesar di Amerika Serikat, mengerahkan seluruh perusahaan untuk satu tugas. Pada Kamis, 3 Desember 2026, CEO Brian Armstrong menulis kepada karyawan, "Kami mengumumkan Code Red untuk mempercepat perlindungan pascakuantum," lapor [CoinDesk](L1).
+
+Pesan itu muncul sehari setelah Badan Keamanan Nasional AS (NSA) meminta operator sistem sensitif pemerintah AS mempercepat peralihan ke kriptografi pascakuantum, yaitu matematika baru yang dirancang untuk tahan terhadap komputer kuantum di masa depan. Dalam pernyataan bersama terpisah, sejumlah lembaga AS mengatakan kemajuan terbaru "tidak menimbulkan ancaman langsung dan luas" ([CISA](L5)). Meski begitu, bitcoin jatuh ke level terendah sejak Agustus 2024 pada Kamis.
+
+!takeaways
+- Armstrong mengumumkan "Code Red" di Coinbase pada 3 Desember untuk mempercepat pekerjaan keamanan pascakuantum.
+- Ia mengatakan "tidak ada ancaman langsung" dan sebagian besar bitcoin yang disimpan Coinbase ada di alamat dengan kunci publik yang tidak diungkap.
+- Tim proyek boleh menarik staf dari tim mana pun; dorongan ini berlangsung hingga akhir 2026.
+- Saham Coinbase (COIN) turun sekitar 10,4% pada sore hari, sementara bitcoin diperdagangkan di dekat 51.900 dolar AS.
+
+## Apa arti "Code Red" di Coinbase
+
+Code Red adalah label Coinbase untuk prioritas tertingginya. Menurut CoinDesk, tim yang menangani proyek kuantum boleh meminta siapa pun dari tim mana pun untuk menghentikan pekerjaannya dan membantu.
+
+"Untungnya, kami di Coinbase sudah bertahun-tahun bersiap menghadapi dunia di mana kami mungkin perlu beralih ke kriptografi pascakuantum," tulis Armstrong, menurut [Bitcoin.com News](L2). Ia mengatakan temuan baru bisa memperpendek waktu yang dimiliki industri untuk bersiap, dan menambahkan: "Ini sprint jangka pendek, tetapi kami selalu bekerja agar tetap siap seiring kemajuan AI."
+
+Perusahaan berencana memperkuat perlindungan aset nasabah hingga akhir tahun. [The Defiant](L8) mencatat bahwa Armstrong tidak menetapkan tanggal peluncuran untuk tanda tangan transaksi yang baru.
+
+!figure:timeline
+
+## Mengapa kunci publik yang tersembunyi penting
+
+Setiap alamat bitcoin dilindungi oleh kunci privat, dan setiap kunci privat punya pasangan kunci publik. Komputer saat ini tidak bisa menghitung mundur dari kunci publik ke kunci privat. Komputer kuantum yang cukup kuat secara teori bisa melakukannya, lalu membelanjakan koinnya.
+
+Karena itu, letak kunci publik penting. Sebagian keluaran bitcoin tertua, dari sekitar 2009 dan 2010, mencatat kunci publik langsung di blockchain. Jenis alamat yang lebih baru hanya menampilkan versi acaknya (hash) sampai koin dibelanjakan. "Sebagian besar bitcoin yang kami simpan sudah tahan kuantum, disimpan di alamat dengan kunci publik yang tidak diungkap," tulis Armstrong, menurut CoinDesk.
+
+Coinbase sendiri menyebut ini hanya solusi sebagian. Dalam [tulisan blog 28 November](L3), Coinbase menulis bahwa menyembunyikan kunci publik "bukan pengganti peningkatan tanda tangan," dan setiap jaringan memutuskan tanda tangan mana yang diterimanya. Tulisan yang sama menyebut Coinbase memiliki aset 377 miliar dolar AS di platformnya pada akhir kuartal ketiga dan menyimpan sekitar 12% dari seluruh bitcoin yang ada.
+
+!mid_cta
+
+## Apa yang sudah dibangun Coinbase
+
+Code Red mempercepat pekerjaan yang dimulai awal 2026. Pada Juli, Coinbase [mengumumkan](L4) PQ-CoreKMS, versi pascakuantum dari sistem manajemen kunci yang melindungi sekitar 99,9% aset yang disimpannya untuk nasabah. Perusahaan menjanjikan jalur penandatanganan pascakuantum otomatis dalam satu tahun, serta dukungan penuh untuk komputasi multipihak pascakuantum (beberapa pihak berbagi wewenang tanda tangan sehingga tak ada yang memegang kunci utuh) dalam dua hingga tiga tahun berikutnya. Coinbase juga anggota pendiri Bitcoin Security Consortium dan mendukung usulan seperti BIP-360, rancangan peningkatan untuk alamat bitcoin yang tahan kuantum ([Crypto Briefing](L6)).
+
+!figure:quote
+
+## Tanggapan perusahaan lain
+
+CEO BitGo Mike Belshe mengatakan pengumuman NSA "terutama soal enkripsi web, bukan Bitcoin," meski ia menambahkan bahwa "Bitcoin tetap perlu diberi pengarahan," menurut Bitcoin.com News. BitGo meminta pemerintah memberi pengarahan kepada pengelola keamanan bitcoin dan Ethereum.
+
+Penambang bitcoin Mara Holdings mengatakan pengembang bitcoin telah menerbitkan spesifikasi untuk jenis alamat dan skema tanda tangan pascakuantum yang sedang ditinjau.
+
+Investor tidak setenang itu. Pada tengah hari Kamis, saham Strategy (MSTR) dan Strive (ASST) masing-masing turun 13,5%, sementara Circle (CRCL) dan Bullish (BLSH) turun 7,5%, menurut CoinDesk. Sebelumnya, empat dompet bitcoin yang tidak bergerak sekitar 17 tahun memindahkan masing-masing 50 BTC ke jenis alamat yang lebih baru yang menyembunyikan kunci publik ([CoinDesk](L7)).
+
+## Apa artinya bagi Anda
+
+Belum ada yang menunjukkan serangan nyata terhadap kriptografi bitcoin, dan lembaga AS mengatakan tidak ada ancaman langsung dan luas. Code Red berarti sebuah perusahaan memilih bergerak lebih cepat, bukan tanda bahwa dana nasabah tersentuh.
+
+Jika Anda menyimpan koin di bursa, periksa apa kata bursa itu tentang rencananya sendiri. Jika Anda memakai dompet sendiri, hindari memakai ulang alamat, karena membelanjakan dari sebuah alamat akan mengungkap kunci publiknya. Banyak pembeli baru memulai di bursa AS yang teregulasi seperti [Coinbase](REF), tetapi tidak ada platform yang menghapus risiko, dan harga bisa bergejolak tajam karena berita seperti ini. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah Coinbase membagikan detail atau jadwal jalur penandatanganan pascakuantumnya.
+- Apakah pejabat atau perusahaan AI menyebut kriptografi mana yang terdampak.
+- Kemajuan usulan bitcoin seperti BIP-360.
+
+!soft: Latar belakang: [Bitcoin anjlok ke dekat 50.700 dolar AS setelah peringatan pascakuantum NSA](/articles/bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026).
+
+!end_cta
+
+!disclosure

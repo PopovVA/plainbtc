@@ -8560,7 +8560,117 @@ def build_apechain_exploit():
     ]
 
 
+CBRED_SLUG = "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026"
+SECTOK_SLUG = "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026"
+
+
+def build_coinbase_code_red():
+    """Timeline of Coinbase's 2026 quantum preparation (Coinbase blog, Nov. 28 and Jul. 23, 2026) up to the Dec. 3
+    'Code Red' + quote card from Brian Armstrong's staff note (via CoinDesk, Dec. 3, 2026)."""
+    d = OUT / CBRED_SLUG
+    tl = make_timeline_card(
+        d / "timeline-coinbase-quantum-preparation-2026-code-red",
+        "Coinbase and quantum risk in 2026",
+        [("Jan.", "Independent advisory board on quantum computing", (59, 130, 246)),
+         ("Apr.", "Board's first assessment: no practical threat today", (100, 116, 139)),
+         ("Jul.", "PQ-CoreKMS plan; joins Bitcoin Security Consortium", (234, 179, 8)),
+         ("Oct.", "Proposals for Bitcoin's post-quantum transition", ORANGE),
+         ("Dec. 3", "Armstrong calls a \"Code Red\" to speed it up", (220, 38, 38))],
+        footer="Sources: Coinbase blog (Jul. 23 and Nov. 28, 2026); CoinDesk (Dec. 3, 2026)",
+        margin=150, wrap_w=200,
+    )
+    quote = make_quote_card(
+        d / "quote-armstrong-no-immediate-threat-coinbase-code-red",
+        "Coinbase CEO Brian Armstrong · Dec. 3, 2026",
+        "To be clear, there is no immediate threat and Coinbase and cryptocurrency are safe.",
+        "Brian Armstrong, in a note to Coinbase staff",
+        footer="Source: CoinDesk, Dec. 3, 2026",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of Coinbase's quantum preparation in 2026: an independent advisory board in January, the board's first assessment in April saying there is no practical threat today, the PQ-CoreKMS plan and Bitcoin Security Consortium membership in July, proposals for Bitcoin's post-quantum transition in October, and Brian Armstrong's Code Red on Dec. 3", {
+            "es": "Cronología de la preparación de Coinbase ante el riesgo cuántico en 2026: un consejo asesor independiente en enero, la primera evaluación del consejo en abril según la cual hoy no hay una amenaza práctica, el plan PQ-CoreKMS y la entrada en el Bitcoin Security Consortium en julio, propuestas para la transición poscuántica de Bitcoin en octubre y el Code Red de Brian Armstrong el 3 de diciembre",
+            "pt": "Linha do tempo da preparação da Coinbase para o risco quântico em 2026: um conselho consultivo independente em janeiro, a primeira avaliação do conselho em abril dizendo que não há ameaça prática hoje, o plano PQ-CoreKMS e a entrada no Bitcoin Security Consortium em julho, propostas para a transição pós-quântica do Bitcoin em outubro e o Code Red de Brian Armstrong em 3 de dezembro",
+            "fr": "Chronologie de la préparation de Coinbase face au risque quantique en 2026 : un comité consultatif indépendant en janvier, la première évaluation du comité en avril selon laquelle il n'y a pas de menace concrète aujourd'hui, le projet PQ-CoreKMS et l'adhésion au Bitcoin Security Consortium en juillet, des propositions pour la transition post-quantique de Bitcoin en octobre, puis le Code Red de Brian Armstrong le 3 décembre",
+            "de": "Zeitstrahl der Quanten-Vorbereitung von Coinbase im Jahr 2026: ein unabhängiger Beirat im Januar, die erste Einschätzung des Beirats im April, wonach es heute keine praktische Bedrohung gibt, der PQ-CoreKMS-Plan und der Beitritt zum Bitcoin Security Consortium im Juli, Vorschläge für den Post-Quanten-Übergang von Bitcoin im Oktober und Brian Armstrongs Code Red am 3. Dezember",
+            "ru": "Хронология подготовки Coinbase к квантовым рискам в 2026 году: независимый консультативный совет в январе, первая оценка совета в апреле о том, что практической угрозы сегодня нет, план PQ-CoreKMS и вступление в Bitcoin Security Consortium в июле, предложения по постквантовому переходу Биткоина в октябре и режим Code Red, объявленный Брайаном Армстронгом 3 декабря",
+            "tr": "Coinbase'in 2026'daki kuantum hazırlığının zaman çizelgesi: ocakta bağımsız danışma kurulu, nisanda kurulun bugün pratik bir tehdit olmadığını söyleyen ilk değerlendirmesi, temmuzda PQ-CoreKMS planı ve Bitcoin Security Consortium üyeliği, ekimde Bitcoin'in kuantum sonrası geçişi için öneriler ve 3 Aralık'ta Brian Armstrong'un ilan ettiği Code Red",
+            "id": "Linimasa persiapan Coinbase menghadapi risiko kuantum pada 2026: dewan penasihat independen pada Januari, penilaian pertama dewan pada April yang menyebut belum ada ancaman praktis saat ini, rencana PQ-CoreKMS dan keanggotaan Bitcoin Security Consortium pada Juli, usulan transisi pascakuantum Bitcoin pada Oktober, dan Code Red dari Brian Armstrong pada 3 Desember",
+            "ja": "2026年のCoinbaseの量子対策の歩み：1月に独立諮問委員会を設置、4月に委員会が「現時点で実際的な脅威はない」とする初の評価を公表、7月にPQ-CoreKMS計画とBitcoin Security Consortiumへの参加、10月にビットコインのポスト量子移行に関する提案、そして12月3日にブライアン・アームストロング氏がCode Redを宣言",
+            "ko": "2026년 코인베이스의 양자 대비 타임라인: 1월 독립 자문위원회 출범, 4월 현재 실질적 위협은 없다는 위원회의 첫 평가, 7월 PQ-CoreKMS 계획과 Bitcoin Security Consortium 참여, 10월 비트코인의 양자 내성 전환 제안, 12월 3일 브라이언 암스트롱의 Code Red 선언",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog, Jul. 23 and Nov. 28, 2026; CoinDesk, Dec. 3, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: Coinbase CEO Brian Armstrong wrote to staff on Dec. 3, 2026, \"To be clear, there is no immediate threat and Coinbase and cryptocurrency are safe\"", {
+            "es": "Tarjeta con cita: el CEO de Coinbase, Brian Armstrong, escribió al personal el 3 de diciembre de 2026: «Para que quede claro, no hay una amenaza inmediata y Coinbase y las criptomonedas están a salvo»",
+            "pt": "Cartão com citação: o CEO da Coinbase, Brian Armstrong, escreveu aos funcionários em 3 de dezembro de 2026: \"Para deixar claro, não há ameaça imediata, e a Coinbase e as criptomoedas estão seguras\"",
+            "fr": "Carte citation : le PDG de Coinbase, Brian Armstrong, a écrit au personnel le 3 décembre 2026 : « Pour être clair, il n'y a pas de menace immédiate, et Coinbase et les cryptomonnaies sont en sécurité »",
+            "de": "Zitatkarte: Coinbase-Chef Brian Armstrong schrieb am 3. Dezember 2026 an die Belegschaft: „Um es klar zu sagen: Es gibt keine unmittelbare Bedrohung, Coinbase und Kryptowährungen sind sicher“",
+            "ru": "Карточка с цитатой: гендиректор Coinbase Брайан Армстронг написал сотрудникам 3 декабря 2026 года: «Чтобы было ясно: непосредственной угрозы нет, Coinbase и криптовалюты в безопасности»",
+            "tr": "Alıntı kartı: Coinbase CEO'su Brian Armstrong 3 Aralık 2026'da çalışanlara şunu yazdı: \"Açık olmak gerekirse, ortada acil bir tehdit yok; Coinbase ve kripto paralar güvende\"",
+            "id": "Kartu kutipan: CEO Coinbase Brian Armstrong menulis kepada karyawan pada 3 Desember 2026: \"Supaya jelas, tidak ada ancaman langsung, dan Coinbase serta mata uang kripto aman\"",
+            "ja": "引用カード：CoinbaseのCEOブライアン・アームストロング氏は2026年12月3日、社員に「はっきり言っておくと、差し迫った脅威はなく、Coinbaseも暗号資産も安全だ」と書いた",
+            "ko": "인용 카드: 코인베이스 CEO 브라이언 암스트롱은 2026년 12월 3일 직원들에게 \"분명히 말하면, 당장의 위협은 없으며 코인베이스와 암호화폐는 안전하다\"고 썼다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Brian Armstrong's note to Coinbase staff, via CoinDesk, Dec. 3, 2026")},
+    ]
+
+
+def build_sec_tokenized_rulemaking():
+    """Timeline of the SEC innovation exemption (Sept. 17 order, Canton venue, OKXICE Nov. 23) to Atkins' Dec. 3
+    remarks + quote card from Atkins' IAC opening remarks (sec.gov, Dec. 3, 2026)."""
+    d = OUT / SECTOK_SLUG
+    tl = make_timeline_card(
+        d / "timeline-sec-innovation-exemption-to-rulemaking-2026",
+        "Tokenized U.S. stocks under the SEC, 2026",
+        [("Sept. 17", "SEC issues five-year innovation exemption", (59, 130, 246)),
+         ("Nov.", "First venue trades tokenized shares on Canton", (100, 116, 139)),
+         ("Nov. 23", "OKXICE venue opens; dozens of issuers opt out", (234, 179, 8)),
+         ("Dec. 3", "Atkins: notice-and-comment rules \"in the coming months\"", ORANGE)],
+        footer="Sources: SEC (Dec. 3, 2026); The Block; CoinDesk",
+        margin=150, wrap_w=220,
+    )
+    quote = make_quote_card(
+        d / "quote-atkins-innovation-exemption-not-final-destination",
+        "SEC Chairman Paul Atkins · Dec. 3, 2026",
+        "The Innovation Exemption is an important first step toward that goal. But to be clear, it is not the final destination.",
+        "Paul S. Atkins, opening remarks to the\nSEC Investor Advisory Committee",
+        footer="Source: sec.gov, Opening Remarks at the Investor Advisory Committee Meeting",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of tokenized U.S. stocks under the SEC in 2026: the five-year innovation exemption on Sept. 17, the first venue trading tokenized shares on the Canton Network in November, the OKXICE venue opening on Nov. 23 while dozens of companies opted out, and SEC Chairman Paul Atkins saying on Dec. 3 that notice-and-comment rules could come in the coming months", {
+            "es": "Cronología de las acciones estadounidenses tokenizadas bajo la SEC en 2026: la exención de innovación de cinco años el 17 de septiembre, el primer mercado que negoció acciones tokenizadas en la red Canton en noviembre, la apertura de OKXICE el 23 de noviembre mientras decenas de empresas se excluían, y el presidente de la SEC, Paul Atkins, diciendo el 3 de diciembre que en los próximos meses podrían llegar normas con consulta pública",
+            "pt": "Linha do tempo das ações americanas tokenizadas sob a SEC em 2026: a isenção de inovação de cinco anos em 17 de setembro, a primeira plataforma a negociar ações tokenizadas na rede Canton em novembro, a abertura da OKXICE em 23 de novembro enquanto dezenas de empresas pediam exclusão, e o presidente da SEC, Paul Atkins, dizendo em 3 de dezembro que regras com consulta pública podem vir nos próximos meses",
+            "fr": "Chronologie des actions américaines tokenisées sous l'égide de la SEC en 2026 : l'exemption d'innovation de cinq ans le 17 septembre, la première plateforme à négocier des actions tokenisées sur le réseau Canton en novembre, l'ouverture d'OKXICE le 23 novembre alors que des dizaines d'entreprises se retiraient, et le président de la SEC, Paul Atkins, annonçant le 3 décembre des règles soumises à consultation publique dans les prochains mois",
+            "de": "Zeitstrahl tokenisierter US-Aktien unter der SEC im Jahr 2026: die fünfjährige Innovationsausnahme am 17. September, der erste Handelsplatz für tokenisierte Aktien im Canton-Netzwerk im November, der Start von OKXICE am 23. November, während Dutzende Unternehmen widersprachen, und SEC-Chef Paul Atkins, der am 3. Dezember Regeln mit öffentlicher Konsultation für die kommenden Monate ankündigte",
+            "ru": "Хронология токенизированных американских акций под надзором SEC в 2026 году: пятилетнее инновационное исключение 17 сентября, первая площадка с торговлей токенизированными акциями в сети Canton в ноябре, запуск OKXICE 23 ноября на фоне отказа десятков компаний и заявление председателя SEC Пола Аткинса 3 декабря о правилах с публичным обсуждением в ближайшие месяцы",
+            "tr": "2026'da SEC çatısı altında tokenize ABD hisselerinin zaman çizelgesi: 17 Eylül'de beş yıllık inovasyon muafiyeti, kasımda Canton ağında tokenize hisse işlem gören ilk platform, düzinelerce şirket çekilirken 23 Kasım'da açılan OKXICE ve SEC Başkanı Paul Atkins'in 3 Aralık'ta önümüzdeki aylarda kamuoyu görüşüne açık kurallar gelebileceğini söylemesi",
+            "id": "Linimasa saham AS tertokenisasi di bawah SEC pada 2026: pengecualian inovasi lima tahun pada 17 September, platform pertama yang memperdagangkan saham tertokenisasi di jaringan Canton pada November, peluncuran OKXICE pada 23 November saat puluhan perusahaan memilih keluar, dan Ketua SEC Paul Atkins yang pada 3 Desember mengatakan aturan dengan konsultasi publik bisa datang dalam beberapa bulan ke depan",
+            "ja": "2026年のSECの下でのトークン化米国株の流れ：9月17日に5年間のイノベーション免除、11月にCantonネットワークでトークン化株式を扱う最初の取引場が稼働、11月23日に数十社が除外を選ぶ中でOKXICEが開業、12月3日にSECのポール・アトキンス委員長が今後数カ月以内に意見公募を伴う規則づくりを示唆",
+            "ko": "2026년 SEC 체제에서의 토큰화 미국 주식 타임라인: 9월 17일 5년짜리 혁신 면제, 11월 캔톤 네트워크에서 토큰화 주식을 거래한 첫 거래소, 수십 개 기업이 제외를 택한 가운데 11월 23일 OKXICE 개장, 12월 3일 폴 앳킨스 SEC 위원장이 앞으로 몇 달 안에 의견 수렴을 거친 규칙 제정을 예고",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC, Dec. 3, 2026; The Block; CoinDesk")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: SEC Chairman Paul Atkins on Dec. 3, 2026, \"The Innovation Exemption is an important first step toward that goal. But to be clear, it is not the final destination\"", {
+            "es": "Tarjeta con cita: el presidente de la SEC, Paul Atkins, el 3 de diciembre de 2026: «La exención de innovación es un primer paso importante hacia ese objetivo. Pero, para que quede claro, no es el destino final»",
+            "pt": "Cartão com citação: o presidente da SEC, Paul Atkins, em 3 de dezembro de 2026: \"A isenção de inovação é um primeiro passo importante nessa direção. Mas, para deixar claro, não é o destino final\"",
+            "fr": "Carte citation : le président de la SEC, Paul Atkins, le 3 décembre 2026 : « L'exemption d'innovation est une première étape importante vers cet objectif. Mais, soyons clairs, ce n'est pas la destination finale »",
+            "de": "Zitatkarte: SEC-Chef Paul Atkins am 3. Dezember 2026: „Die Innovationsausnahme ist ein wichtiger erster Schritt zu diesem Ziel. Aber um es klar zu sagen: Sie ist nicht das Endziel“",
+            "ru": "Карточка с цитатой: председатель SEC Пол Аткинс 3 декабря 2026 года: «Инновационное исключение является важным первым шагом к этой цели. Но, чтобы было ясно, это не конечный пункт»",
+            "tr": "Alıntı kartı: SEC Başkanı Paul Atkins, 3 Aralık 2026: \"İnovasyon muafiyeti bu hedefe doğru önemli bir ilk adım. Ama açık olmak gerekirse, varılacak son nokta değil\"",
+            "id": "Kartu kutipan: Ketua SEC Paul Atkins pada 3 Desember 2026: \"Pengecualian inovasi adalah langkah pertama yang penting menuju tujuan itu. Tetapi supaya jelas, ini bukan tujuan akhir\"",
+            "ja": "引用カード：SECのポール・アトキンス委員長（2026年12月3日）「イノベーション免除はその目標に向けた重要な第一歩だ。しかしはっきり言えば、これが最終目的地ではない」",
+            "ko": "인용 카드: 폴 앳킨스 SEC 위원장(2026년 12월 3일) \"혁신 면제는 그 목표를 향한 중요한 첫걸음이다. 하지만 분명히 말하면, 최종 목적지는 아니다\"",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC Chairman Paul S. Atkins, opening remarks at the Investor Advisory Committee meeting, Dec. 3, 2026")},
+    ]
+
+
+
 BUILDERS = {
+    "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": "cbred1203",
+    "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026": "sectok1203",
     "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": "btcnsa1203",
     "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026": "apex1203",
     "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": "kalshica",
@@ -8708,7 +8818,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcnsa1203":
+    if key == "cbred1203":
+        figs = build_coinbase_code_red()
+    elif key == "sectok1203":
+        figs = build_sec_tokenized_rulemaking()
+    elif key == "btcnsa1203":
         figs = build_btc_nsa_drop()
     elif key == "apex1203":
         figs = build_apechain_exploit()
