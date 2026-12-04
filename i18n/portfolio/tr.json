@@ -6,11 +6,26 @@
   "h1": "Kripto portföy takibi",
   "lead": "Alışlarınızı, satışlarınızı ve transferlerinizi ekleyin ya da Coinbase veya CoinMarketCap'ten içe aktarın; kriptolarınızın şu an ne değerde olduğunu, ne kadar ödediğinizi ve ne kadar kazandığınızı ya da kaybettiğinizi görün.",
   "features": [
-    ["Yaklaşık 400 coin için canlı fiyat", "Coinbase'te dolar karşılığı işlem gören tüm coinler, Bitcoin ve Ether'den yeni listelenenlere kadar, her 30 saniyede güncellenir."],
-    ["Doğru hesaplanmış kâr ve zarar", "Ortalama alış fiyatı, satışlardan gerçekleşen kâr ve elinizdekiler için gerçekleşmemiş kâr; coin bazında ve tüm portföy için."],
-    ["Coinbase ve CoinMarketCap'ten içe aktarma", "Coinbase'ten indirdiğiniz ya da CoinMarketCap'ten dışa aktardığınız CSV'yi yükleyin; başka CSV'ler de olur, sadece sütunları eşleştirirsiniz."],
-    ["Birden çok portföy", "Borsaları, cüzdanları veya stratejileri ayırın ve hepsini birlikte görün."],
-    ["İstediğiniz an dışa aktarın", "İşlemlerinizi ve varlıklarınızı CSV olarak indirin. Verileriniz sizindir ve hesap tek tıkla silinebilir."]
+    [
+      "Yaklaşık 400 coin için canlı fiyat",
+      "Coinbase'te dolar karşılığı işlem gören tüm coinler, Bitcoin ve Ether'den yeni listelenenlere kadar, her 30 saniyede güncellenir."
+    ],
+    [
+      "Doğru hesaplanmış kâr ve zarar",
+      "Ortalama alış fiyatı, satışlardan gerçekleşen kâr ve elinizdekiler için gerçekleşmemiş kâr; coin bazında ve tüm portföy için."
+    ],
+    [
+      "Coinbase ve cüzdanlardan otomatik içe aktarma",
+      "Coinbase'i salt okunur bir anahtarla bağlayın veya Bitcoin, Ethereum ya da katman 2 cüzdan adresi ekleyin; yeni işlemler kendiliğinden gelir. Coinbase, CoinMarketCap ve diğerlerinin CSV dosyaları da çalışır."
+    ],
+    [
+      "Birden çok portföy",
+      "Borsaları, cüzdanları veya stratejileri ayırın ve hepsini birlikte görün."
+    ],
+    [
+      "İstediğiniz an dışa aktarın",
+      "İşlemlerinizi ve varlıklarınızı CSV olarak indirin. Verileriniz sizindir ve hesap tek tıkla silinebilir."
+    ]
   ],
   "h2_how": "İşlemlerinizi içe aktarma",
   "how": [
@@ -20,11 +35,26 @@
   ],
   "h2_faq": "Sorular ve cevaplar",
   "faq": [
-    ["Portföy takibi ücretsiz mi?", "Evet. Takipte ücretli plan ya da reklam yok. Giriş için yalnızca bir e-posta adresi gerekir."],
-    ["Borsa hesabıma erişmeniz gerekiyor mu?", "Hayır. Bize asla API anahtarı ya da şifre vermezsiniz. İşlemleri kendiniz eklersiniz ya da indirdiğiniz bir CSV'yi yüklersiniz."],
-    ["Kâr ve zarar nasıl hesaplanıyor?", "CoinMarketCap'teki gibi ortalama maliyet yöntemiyle: her alış ortalama alış fiyatınızı günceller, satış ise satış fiyatı ile bu ortalama arasındaki farkı gerçekleşen kâr olarak kaydeder; elinizde kalanlar güncel fiyatla değerlenir."],
-    ["Fiyatlar nereden geliyor?", "Coinbase'in herkese açık piyasa verilerinden, her 30 saniyede güncellenir. Grafikler OKX, Binance ve Coinbase'in günlük ve saatlik mumlarını kullanır."],
-    ["Verilerimi nasıl silerim?", "Giriş yapın ve Hesabı sil'e basın: hesap, portföyleri ve tüm işlemler kalıcı olarak silinir."]
+    [
+      "Portföy takibi ücretsiz mi?",
+      "Evet. Takipte ücretli plan ya da reklam yok. Giriş için yalnızca bir e-posta adresi gerekir."
+    ],
+    [
+      "Borsa hesabıma erişmeniz gerekiyor mu?",
+      "Asla şifre gerekmez. Coinbase'den otomatik içe aktarma için salt okunur bir API anahtarı verebilirsiniz: işlem veya transfer yapamadığını kontrol eder ve şifreli saklarız. Cüzdanlar için yalnızca herkese açık adres yeterlidir. Ya da işlemleri kendiniz ekleyin veya bir CSV yükleyin."
+    ],
+    [
+      "Kâr ve zarar nasıl hesaplanıyor?",
+      "CoinMarketCap'teki gibi ortalama maliyet yöntemiyle: her alış ortalama alış fiyatınızı günceller, satış ise satış fiyatı ile bu ortalama arasındaki farkı gerçekleşen kâr olarak kaydeder; elinizde kalanlar güncel fiyatla değerlenir."
+    ],
+    [
+      "Fiyatlar nereden geliyor?",
+      "Coinbase'in herkese açık piyasa verilerinden, her 30 saniyede güncellenir. Grafikler OKX, Binance ve Coinbase'in günlük ve saatlik mumlarını kullanır."
+    ],
+    [
+      "Verilerimi nasıl silerim?",
+      "Giriş yapın ve Hesabı sil'e basın: hesap, portföyleri ve tüm işlemler kalıcı olarak silinir."
+    ]
   ],
   "not_advice": "<strong>Yatırım veya vergi tavsiyesi değildir.</strong> Rakamlar, girdiğiniz işlemlere ve gecikebilen piyasa fiyatlarına dayalı tahminlerdir. Önemli tutarları borsanızın ekstreleriyle karşılaştırın.",
   "app": {
@@ -67,7 +97,11 @@
     "allocation": "Dağılım",
     "other": "Diğer",
     "chart_empty": "İşlem ekledikçe grafik görünür.",
-    "p_24h": "24 sa", "p_7d": "7 g", "p_30d": "30 g", "p_90d": "90 g", "p_1y": "1 y",
+    "p_24h": "24 sa",
+    "p_7d": "7 g",
+    "p_30d": "30 g",
+    "p_90d": "90 g",
+    "p_1y": "1 y",
     "assets": "Varlıklar",
     "col_name": "Ad",
     "col_price": "Fiyat",
@@ -112,7 +146,14 @@
     "choose_file": "Bir CSV dosyası seçin veya buraya bırakın",
     "detected": "Biçim: {source}, {rows} satır.",
     "columns": "Sütunlar",
-    "map_sym": "Coin", "map_type": "Tür", "map_qty": "Miktar", "map_price": "Coin başına fiyat", "map_total": "Toplam", "map_fee": "Ücret", "map_date": "Tarih", "map_note": "Not",
+    "map_sym": "Coin",
+    "map_type": "Tür",
+    "map_qty": "Miktar",
+    "map_price": "Coin başına fiyat",
+    "map_total": "Toplam",
+    "map_fee": "Ücret",
+    "map_date": "Tarih",
+    "map_note": "Not",
     "will_import": "işlem içe aktarılacak",
     "coins_found": "Coinler",
     "unknown_coins": "Canlı fiyatı olmayanlar: {coins}. İçe aktarılırlar ama Coinbase listeleyene kadar değerleri 0 görünür.",
@@ -154,6 +195,45 @@
     "err_number": "Sayıları kontrol edin.",
     "err_price": "Coin başına fiyatı girin.",
     "err_csv": "Bu bir işlem CSV'sine benzemiyor.",
-    "err_mapping": "En azından coin, miktar ve tarih sütunlarını seçin."
+    "err_mapping": "En azından coin, miktar ve tarih sütunlarını seçin.",
+    "connect": "Bağla",
+    "connect_title": "Borsa veya cüzdan bağla",
+    "connect_text": "Yeni işlemler ve transferler kendiliğinden gelir: bu sayfayı her açtığınızda ve Senkronize Et'e bastığınızda.",
+    "tab_wallet": "Cüzdan adresi",
+    "cb_step1": "{portal} adresini açın, Coinbase hesabınızla giriş yapın ve API Keys → Secret API Keys → Create API key bölümüne gidin.",
+    "cb_step2": "Advanced settings altında ECDSA imza algoritmasını seçin ve yalnızca View iznini bırakın. İşlem yapabilen veya transfer edebilen anahtarları kabul etmiyoruz.",
+    "cb_step3": "Create'e basın ve anahtar dosyasını (cdp_api_key.json) indirin.",
+    "cb_step4": "Bu dosyayı aşağıdan seçin ya da içeriğini yapıştırın.",
+    "cb_choose": "cdp_api_key.json seç",
+    "cb_file": "Anahtar dosyasının içeriği",
+    "cb_replace": "Bu portföyden CSV ile içe aktarılan Coinbase işlemlerini kaldır (yoksa iki kez sayılırlar)",
+    "cb_safety": "Anahtarın yalnızca görüntüleyebildiğini kontrol eder ve şifreli saklarız. Bu anahtarla işlem yapılamaz ve para taşınamaz. Bağlantıyı kestiğinizde silinir; Coinbase'de istediğiniz zaman iptal de edebilirsiniz.",
+    "wallet": "Cüzdan",
+    "wallet_network": "Ağ",
+    "wallet_address": "Adres",
+    "wallet_label": "Ad (isteğe bağlı)",
+    "wallet_note": "Yalnızca herkese açık adres; asla kurtarma ifadesi veya özel anahtar değil. Bitcoin ve Litecoin: tek adres (xpub henüz desteklenmiyor). Ethereum ve katman 2 ağları: ağın coin'i ve piyasa fiyatı olan tokenlar.",
+    "connect_into": "Portföy",
+    "connect_btn": "Bağla ve yükle",
+    "checking": "Kontrol ediliyor…",
+    "connections": "Bağlantılar",
+    "sync": "Senkronize et",
+    "syncing": "Senkronize ediliyor… {n} eklendi",
+    "synced_n": "Senkronizasyon bitti: {n} yeni işlem.",
+    "synced_ago": "{time} güncellendi",
+    "synced_never": "henüz senkronize edilmedi",
+    "disconnect": "Bağlantıyı kes",
+    "confirm_disconnect": "\"{name}\" bağlantısı kesilsin mi? Kayıtlı anahtar silinir.",
+    "purge_too": "Bu bağlantının içe aktardığı işlemler de silinsin mi?",
+    "status_auth_failed": "Coinbase anahtarı reddetti, yeniden bağlayın",
+    "status_error": "Senkronizasyon başarısız, daha sonra yeniden deneyeceğiz",
+    "err_key_format": "Anahtar okunamadı. Bir ECDSA anahtarının cdp_api_key.json dosyasını kullanın.",
+    "err_key_rejected": "Coinbase bu anahtarı kabul etmedi. Anahtarın hâlâ var olduğunu ve ECDSA algoritmasıyla oluşturulduğunu kontrol edin.",
+    "err_key_not_readonly": "Bu anahtar işlem yapabilir veya para transfer edebilir. Yalnızca View izinli bir anahtar oluşturun.",
+    "err_bad_address": "Bu, seçilen ağda bir adrese benzemiyor.",
+    "err_exists": "Bu zaten bağlı.",
+    "err_too_many_connections": "En fazla 10 borsa ve cüzdan bağlayabilirsiniz.",
+    "err_sync_not_configured": "Otomatik içe aktarma şu anda kullanılamıyor.",
+    "err_upstream": "Coinbase yanıt vermedi. Bir dakika sonra tekrar deneyin."
   }
 }

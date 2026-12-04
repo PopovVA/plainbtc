@@ -45,12 +45,35 @@
     return Number.isFinite(n) ? n : NaN;
   };
 
+  /* Line icons (24px grid, drawn for PlainBTC), coloured by the text colour */
+  const ICONS = {
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    upload: '<path d="M12 15V4M7 9l5-5 5 5M5 20h14"/>',
+    download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+    link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    refresh: '<path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20v-4h-4"/>',
+    edit: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
+    trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
+    list: '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+    logout: '<path d="M9 4H5v16h4"/><path d="M14 8l4 4-4 4M18 12H9"/>',
+    userx: '<circle cx="10" cy="8" r="4"/><path d="M3 20a7 7 0 0 1 14 0M17 8l4 4M21 8l-4 4"/>',
+    folder: '<path d="M3 6a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M12 10v6M9 13h6"/>',
+    wallet: '<path d="M17 7V4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h13a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1H6a2 2 0 0 1-2-2"/><path d="M16 13.5h.01"/>',
+    bank: '<path d="M3 9l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>',
+    check: '<path d="M5 12l5 5L20 7"/>',
+    alert: '<circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5h.01"/>',
+    shield: '<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+    file: '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/>',
+  };
+  const ic = (n) => `<svg class="pf-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[n] || ""}</svg>`;
+
   async function api(path, opts = {}) {
     const r = await fetch(path, {
       method: opts.method || "GET",
       credentials: "same-origin",
-      headers: opts.body !== undefined ? { "Content-Type": "application/json" } : {},
-      body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined,
+      headers: (opts.method || "GET") !== "GET" ? { "Content-Type": "application/json" } : {},
+      body: (opts.method || "GET") !== "GET" ? JSON.stringify(opts.body === undefined ? {} : opts.body) : undefined,
     });
     let j = {};
     try { j = await r.json(); } catch (_) { /* empty */ }
@@ -62,7 +85,8 @@
   let COINS = [];             // [[sym, name, logo]]
   const COIN = {};            // sym -> {sym, name, logo}
   let quotes = {};            // sym -> [last, open24h]
-  let state = { user: null, portfolios: [], transactions: [] };
+  let state = { user: null, portfolios: [], transactions: [], connections: [] };
+  const syncing = {};         // connection id -> transactions added so far while a sync runs
   let current = localStorage.getItem("pf-current") || "all";
   let chartRange = "30d";
 
@@ -200,6 +224,31 @@
     return p ? p.name : "";
   }
 
+  const connsFor = (pid) => (state.connections || []).filter((c) => pid === "all" || c.portfolio_id === pid);
+  const rel = (ts) => {
+    const s = Math.round(ts - Date.now() / 1000), a = Math.abs(s);
+    const rtf = new Intl.RelativeTimeFormat(LOCALE, { numeric: "auto" });
+    if (a < 60) return rtf.format(0, "minute");
+    if (a < 3600) return rtf.format(Math.round(s / 60), "minute");
+    if (a < 86400) return rtf.format(Math.round(s / 3600), "hour");
+    return rtf.format(Math.round(s / 86400), "day");
+  };
+  function connStatus(c) {
+    if (c.id in syncing) return { cls: "busy", text: tpl(T.syncing, { n: syncing[c.id] }) };
+    if (c.status === "auth_failed") return { cls: "bad", text: T.status_auth_failed };
+    if (c.status === "error") return { cls: "bad", text: T.status_error };
+    if (c.status === "too_many_transactions") return { cls: "bad", text: T.err_too_many_transactions };
+    return { cls: "", text: c.last_sync_at ? tpl(T.synced_ago, { time: rel(c.last_sync_at) }) : T.synced_never };
+  }
+  function connRow(c) {
+    const st = connStatus(c);
+    return `<li class="pf-conn" data-cid="${esc(c.id)}" data-state="${st.cls}">
+      <span class="pf-conn-ic">${ic(c.kind === "coinbase" ? "bank" : "wallet")}</span>
+      <span class="pf-conn-main"><strong>${esc(c.label)}</strong><small>${esc(st.text)}</small></span>
+      <button class="pf-icon pf-icon-sm" data-act="sync-conn" title="${esc(T.sync)}" aria-label="${esc(T.sync)}: ${esc(c.label)}"${st.cls === "busy" ? " disabled" : ""}>${ic("refresh")}</button>
+      <button class="pf-icon pf-icon-sm" data-act="del-conn" title="${esc(T.disconnect)}" aria-label="${esc(T.disconnect)}: ${esc(c.label)}">${ic("trash")}</button></li>`;
+  }
+
   function render() {
     if (current !== "all" && !state.portfolios.some((p) => p.id === current)) current = "all";
     localStorage.setItem("pf-current", current);
@@ -210,6 +259,7 @@
       return `<button class="pf-side-item" data-pid="${esc(p.id)}" aria-current="${p.id === current}"><span class="pf-side-name">${esc(p.name)}</span><span class="pf-side-val">${usd(v)}</span></button>`;
     }).join("");
     const held = list.filter((p) => p.qty > 0 || p.realized !== 0);
+    const conns = connsFor(current);
     const rows = held.map((p) => `
       <tr data-sym="${esc(p.sym)}">
         <th scope="row"><button class="pf-coin" data-act="txs">${logo(p.sym)}<span><strong>${esc(coinName(p.sym))}</strong><small>${esc(p.sym)}</small></span></button></th>
@@ -219,8 +269,8 @@
         <td class="num hide-sm">${price(p.avgBuy)}</td>
         <td class="num" data-dir="${dirOf(p.pl)}"><strong>${signedUsd(p.pl)}</strong><small>${pct(p.plPct)}</small></td>
         <td class="pf-actions">
-          <button class="pf-icon" data-act="add" title="${esc(T.add_transaction)}" aria-label="${esc(T.add_transaction)}">+</button>
-          <button class="pf-icon" data-act="txs" title="${esc(T.view_transactions)}" aria-label="${esc(T.view_transactions)}">&#8942;</button>
+          <button class="pf-icon" data-act="add" title="${esc(T.add_transaction)}" aria-label="${esc(T.add_transaction)}">${ic("plus")}</button>
+          <button class="pf-icon" data-act="txs" title="${esc(T.view_transactions)}" aria-label="${esc(T.view_transactions)}">${ic("list")}</button>
         </td>
       </tr>`).join("");
     app.innerHTML = `
@@ -228,10 +278,13 @@
         <aside class="pf-side">
           <p class="pf-side-head">${esc(T.my_portfolios)}</p>
           <nav class="pf-side-list">${side}</nav>
-          <button class="pf-link" data-act="new-portfolio">+ ${esc(T.create_portfolio)}</button>
+          <button class="pf-link" data-act="new-portfolio">${ic("folder")}${esc(T.create_portfolio)}</button>
+          <p class="pf-side-head pf-side-gap">${esc(T.connections)}</p>
+          ${conns.length ? `<ul class="pf-conns">${conns.map(connRow).join("")}</ul>` : ""}
+          <button class="pf-link" data-act="connect">${ic("link")}${esc(T.connect)}</button>
           <div class="pf-account"><span class="pf-muted">${esc(state.user.email)}</span>
-            <button class="pf-link" data-act="logout">${esc(T.sign_out)}</button>
-            <button class="pf-link pf-danger" data-act="delete-account">${esc(T.delete_account)}</button></div>
+            <button class="pf-link" data-act="logout">${ic("logout")}${esc(T.sign_out)}</button>
+            <button class="pf-link pf-danger" data-act="delete-account">${ic("userx")}${esc(T.delete_account)}</button></div>
         </aside>
         <section class="pf-main">
           <div class="pf-top">
@@ -241,10 +294,12 @@
               <p class="pf-change" data-dir="${dirOf(tot.value24)}">${signedUsd(tot.value24)} <span>(${pct(tot.change24)})</span> <small>${esc(T.h24)}</small></p>
             </div>
             <div class="pf-buttons">
-              <button class="btn btn-primary" data-act="add">+ ${esc(T.add_transaction)}</button>
-              <button class="btn btn-ghost" data-act="import">${esc(T.import)}</button>
-              <button class="btn btn-ghost" data-act="export">${esc(T.export)}</button>
-              ${current !== "all" ? `<button class="btn btn-ghost" data-act="edit-portfolio">${esc(T.edit_portfolio)}</button>` : ""}
+              <button class="btn btn-primary" data-act="add">${ic("plus")}${esc(T.add_transaction)}</button>
+              <button class="btn btn-ghost" data-act="connect">${ic("link")}${esc(T.connect)}</button>
+              ${conns.length ? `<button class="btn btn-ghost" data-act="sync-all"${Object.keys(syncing).length ? " disabled" : ""}>${ic("refresh")}${esc(T.sync)}</button>` : ""}
+              <button class="btn btn-ghost" data-act="import">${ic("upload")}${esc(T.import)}</button>
+              <button class="btn btn-ghost" data-act="export">${ic("download")}${esc(T.export)}</button>
+              ${current !== "all" ? `<button class="btn btn-ghost" data-act="edit-portfolio">${ic("edit")}${esc(T.edit_portfolio)}</button>` : ""}
             </div>
           </div>
           <div class="pf-cards">
@@ -264,7 +319,7 @@
           <div class="pf-table-head"><h2>${esc(T.assets)}</h2></div>
           ${held.length ? `<div class="table-scroll"><table class="price-table pf-table">
             <thead><tr><th scope="col">${esc(T.col_name)}</th><th scope="col" class="num">${esc(T.col_price)}</th><th scope="col" class="num">${esc(T.h24)}</th><th scope="col" class="num">${esc(T.col_holdings)}</th><th scope="col" class="num hide-sm">${esc(T.col_avg)}</th><th scope="col" class="num">${esc(T.col_pl)}</th><th scope="col"><span class="visually-hidden">${esc(T.col_actions)}</span></th></tr></thead>
-            <tbody>${rows}</tbody></table></div>` : `<div class="pf-empty card-like"><p>${esc(T.empty)}</p><div class="pf-buttons"><button class="btn btn-primary" data-act="add">+ ${esc(T.add_transaction)}</button><button class="btn btn-ghost" data-act="import">${esc(T.import)}</button></div></div>`}
+            <tbody>${rows}</tbody></table></div>` : `<div class="pf-empty card-like"><p>${esc(T.empty)}</p><div class="pf-buttons"><button class="btn btn-primary" data-act="add">${ic("plus")}${esc(T.add_transaction)}</button><button class="btn btn-ghost" data-act="connect">${ic("link")}${esc(T.connect)}</button><button class="btn btn-ghost" data-act="import">${ic("upload")}${esc(T.import)}</button></div></div>`}
         </section>
       </div>`;
     drawAllocation(list.filter((p) => p.value > 0), tot.value);
@@ -372,7 +427,7 @@
   function dialog(html, cls = "") {
     const d = document.createElement("dialog");
     d.className = "pf-dialog " + cls;
-    d.innerHTML = `<button class="pf-close" type="button" aria-label="${esc(T.close)}">&times;</button>${html}`;
+    d.innerHTML = `<button class="pf-close" type="button" aria-label="${esc(T.close)}">${ic("close")}</button>${html}`;
     document.body.appendChild(d);
     d.addEventListener("close", () => d.remove());
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
@@ -401,7 +456,7 @@
     let sym = tx ? tx.sym : opts.sym || "";
     let type = tx ? tx.type : "buy";
     const d = dialog(`
-      <h2>${esc(tx ? T.edit_transaction : T.add_transaction)}</h2>
+      <h2>${ic(tx ? "edit" : "plus")}${esc(tx ? T.edit_transaction : T.add_transaction)}</h2>
       <div class="pf-tabs" role="tablist">
         ${["buy", "sell", "transfer"].map((k) => `<button type="button" data-type="${k}">${esc(T["type_" + k])}</button>`).join("")}
       </div>
@@ -422,8 +477,8 @@
         <label class="pf-field"><span>${esc(T.note)}</span><input name="note" maxlength="300" value="${esc(tx && tx.note ? tx.note : "")}"></label>
         <p class="pf-total"><span>${esc(T.total)}</span> <strong>—</strong></p>
         <p class="pf-msg" role="status"></p>
-        <div class="pf-row"><button class="btn btn-primary" type="submit">${esc(tx ? T.save : T.add_transaction)}</button>
-          ${tx ? `<button class="pf-link pf-danger" type="button" data-act="delete">${esc(T.delete)}</button>` : ""}</div>
+        <div class="pf-row"><button class="btn btn-primary" type="submit">${ic(tx ? "check" : "plus")}${esc(tx ? T.save : T.add_transaction)}</button>
+          ${tx ? `<button class="pf-link pf-danger" type="button" data-act="delete">${ic("trash")}${esc(T.delete)}</button>` : ""}</div>
       </form>`);
     const f = $("form", d);
     const setType = (k) => {
@@ -483,9 +538,9 @@
         <thead><tr><th scope="col">${esc(T.col_type)}</th><th scope="col" class="num">${esc(T.col_price)}</th><th scope="col" class="num">${esc(T.quantity)}</th><th scope="col" class="num hide-sm">${esc(T.fee)}</th><th scope="col"><span class="visually-hidden">${esc(T.col_actions)}</span></th></tr></thead>
         <tbody>${txs.map((t) => `<tr data-id="${esc(t.id)}"><th scope="row"><strong>${esc(typeName(t))}</strong><small>${esc(dateFmt(t.ts, true))}${current === "all" ? " · " + esc(portfolioName(t.portfolio_id)) : ""}</small>${t.note ? `<small>${esc(t.note)}</small>` : ""}</th>
           <td class="num">${t.price ? price(t.price) : "—"}</td><td class="num" data-dir="${t.type === "buy" || t.type === "transfer_in" ? "up" : "down"}">${t.type === "buy" || t.type === "transfer_in" ? "+" : "−"}${qtyFmt(t.qty)}</td>
-          <td class="num hide-sm">${t.fee ? usd(t.fee) : "—"}</td><td class="pf-actions"><button class="pf-icon" data-act="edit" aria-label="${esc(T.edit)}" title="${esc(T.edit)}">&#9998;</button></td></tr>`).join("")}</tbody></table></div>
-      <div class="pf-row"><button class="btn btn-primary" data-act="add">+ ${esc(T.add_transaction)}</button>
-        ${current !== "all" ? `<button class="pf-link pf-danger" data-act="remove-coin">${esc(T.remove_coin)}</button>` : ""}</div>`, "pf-wide");
+          <td class="num hide-sm">${t.fee ? usd(t.fee) : "—"}</td><td class="pf-actions"><button class="pf-icon" data-act="edit" aria-label="${esc(T.edit)}" title="${esc(T.edit)}">${ic("edit")}</button></td></tr>`).join("")}</tbody></table></div>
+      <div class="pf-row"><button class="btn btn-primary" data-act="add">${ic("plus")}${esc(T.add_transaction)}</button>
+        ${current !== "all" ? `<button class="pf-link pf-danger" data-act="remove-coin">${ic("trash")}${esc(T.remove_coin)}</button>` : ""}</div>`, "pf-wide");
     d.addEventListener("click", async (e) => {
       const b = e.target.closest("button[data-act]");
       if (!b) return;
@@ -501,12 +556,12 @@
   function portfolioDialog(edit) {
     const p = edit ? state.portfolios.find((x) => x.id === current) : null;
     const d = dialog(`
-      <h2>${esc(p ? T.edit_portfolio : T.create_portfolio)}</h2>
+      <h2>${ic(p ? "edit" : "folder")}${esc(p ? T.edit_portfolio : T.create_portfolio)}</h2>
       <form class="pf-form" novalidate>
         <label class="pf-field"><span>${esc(T.portfolio_name)}</span><input name="name" maxlength="60" required value="${esc(p ? p.name : "")}"></label>
         <p class="pf-msg" role="status"></p>
-        <div class="pf-row"><button class="btn btn-primary" type="submit">${esc(p ? T.save : T.create)}</button>
-          ${p && state.portfolios.length > 1 ? `<button class="pf-link pf-danger" type="button" data-act="delete">${esc(T.delete_portfolio)}</button>` : ""}</div>
+        <div class="pf-row"><button class="btn btn-primary" type="submit">${ic(p ? "check" : "folder")}${esc(p ? T.save : T.create)}</button>
+          ${p && state.portfolios.length > 1 ? `<button class="pf-link pf-danger" type="button" data-act="delete">${ic("trash")}${esc(T.delete_portfolio)}</button>` : ""}</div>
       </form>`);
     const f = $("form", d);
     f.name.focus();
@@ -684,14 +739,14 @@
 
   function importDialog() {
     const d = dialog(`
-      <h2>${esc(T.import_title)}</h2>
+      <h2>${ic("upload")}${esc(T.import_title)}</h2>
       <p class="pf-muted">${esc(T.import_text)}</p>
       <ul class="pf-howto">
         <li><strong>Coinbase:</strong> ${esc(T.howto_coinbase)}</li>
         <li><strong>CoinMarketCap:</strong> ${esc(T.howto_cmc)}</li>
         <li><strong>${esc(T.other_csv)}:</strong> ${esc(T.howto_other)}</li>
       </ul>
-      <label class="pf-drop"><input type="file" accept=".csv,text/csv,text/plain" hidden><span>${esc(T.choose_file)}</span></label>
+      <label class="pf-drop"><input type="file" accept=".csv,text/csv,text/plain" hidden><span>${ic("file")}${esc(T.choose_file)}</span></label>
       <div class="pf-import-step"></div>`, "pf-wide");
     const input = $("input[type=file]", d), step = $(".pf-import-step", d), drop = $(".pf-drop", d);
     const handle = async (file) => {
@@ -748,7 +803,7 @@
           <label class="pf-field"><span>${esc(T.import_into)}</span><select name="target"><option value="new">${esc(T.new_portfolio)}</option>${portfolioOptions(targetPortfolio())}</select></label>
           <label class="pf-field pf-newname"><span>${esc(T.portfolio_name)}</span><input name="name" maxlength="60" value="${esc(source === "coinbase" ? "Coinbase" : source === "coinmarketcap" ? "CoinMarketCap" : T.imported)}"></label>
           <p class="pf-msg" role="status"></p>
-          <button class="btn btn-primary" type="submit"${items.length ? "" : " disabled"}>${esc(tpl(T.import_n, { n: items.length }))}</button>
+          <button class="btn btn-primary" type="submit"${items.length ? "" : " disabled"}>${ic("upload")}${esc(tpl(T.import_n, { n: items.length }))}</button>
         </form>`;
       const f = $(".pf-import-form", box);
       const sync = () => { $(".pf-newname", box).hidden = f.target.value !== "new"; };
@@ -775,6 +830,139 @@
     }
   }
 
+  /* ------------------------------------------------------------------ automatic import: Coinbase key or wallet address */
+  const NETWORKS = [["btc", "Bitcoin", "bc1q…"], ["eth", "Ethereum", "0x…"], ["base", "Base", "0x…"], ["arbitrum", "Arbitrum One", "0x…"],
+    ["optimism", "OP Mainnet", "0x…"], ["polygon", "Polygon", "0x…"], ["ltc", "Litecoin", "ltc1q…"]];
+
+  function connectDialog(kind = "coinbase") {
+    const target = targetPortfolio();
+    const pick = (name) => `
+        <label class="pf-field"><span>${esc(T.connect_into)}</span><select name="portfolio"><option value="new">${esc(T.new_portfolio)}</option>${portfolioOptions(current !== "all" ? target : "")}</select></label>
+        <label class="pf-field pf-newname"><span>${esc(T.portfolio_name)}</span><input name="new_name" maxlength="60" value="${esc(name)}"></label>`;
+    const portal = `<a href="https://portal.cdp.coinbase.com/" target="_blank" rel="noopener">portal.cdp.coinbase.com</a>`;
+    const d = dialog(`
+      <h2>${ic("link")}${esc(T.connect_title)}</h2>
+      <p class="pf-muted">${esc(T.connect_text)}</p>
+      <div class="pf-tabs" role="tablist">
+        <button type="button" role="tab" data-k="coinbase">${ic("bank")}Coinbase</button>
+        <button type="button" role="tab" data-k="wallet">${ic("wallet")}${esc(T.tab_wallet)}</button>
+      </div>
+      <form class="pf-form" data-k="coinbase" novalidate>
+        <ol class="pf-steps">
+          <li>${tpl(esc(T.cb_step1), { portal })}</li>
+          <li>${esc(T.cb_step2)}</li>
+          <li>${esc(T.cb_step3)}</li>
+          <li>${esc(T.cb_step4)}</li>
+        </ol>
+        <label class="pf-drop pf-drop-sm"><input type="file" accept=".json,application/json,text/plain" hidden><span>${ic("file")}${esc(T.cb_choose)}</span></label>
+        <label class="pf-field"><span>${esc(T.cb_file)}</span><textarea name="key_json" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder='{"name": "organizations/…/apiKeys/…", "privateKey": "-----BEGIN EC PRIVATE KEY-----…"}'></textarea></label>
+        ${pick("Coinbase")}
+        <label class="pf-check" hidden><input type="checkbox" name="replace_csv" checked> <span>${esc(T.cb_replace)}</span></label>
+        <p class="pf-note pf-safe">${ic("shield")}<span>${esc(T.cb_safety)}</span></p>
+        <p class="pf-msg" role="status"></p>
+        <div class="pf-row"><button class="btn btn-primary" type="submit">${ic("link")}${esc(T.connect_btn)}</button></div>
+      </form>
+      <form class="pf-form" data-k="wallet" novalidate hidden>
+        <div class="pf-grid2">
+          <label class="pf-field"><span>${esc(T.wallet_network)}</span><select name="chain">${NETWORKS.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("")}</select></label>
+          <label class="pf-field"><span>${esc(T.wallet_label)}</span><input name="label" maxlength="60" autocomplete="off"></label>
+        </div>
+        <label class="pf-field"><span>${esc(T.wallet_address)}</span><input name="address" maxlength="100" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="bc1q…"></label>
+        ${pick(T.wallet)}
+        <p class="pf-note pf-safe">${ic("shield")}<span>${esc(T.wallet_note)}</span></p>
+        <p class="pf-msg" role="status"></p>
+        <div class="pf-row"><button class="btn btn-primary" type="submit">${ic("wallet")}${esc(T.connect_btn)}</button></div>
+      </form>`, "pf-wide");
+    const forms = $$("form", d);
+    const setKind = (k) => {
+      $$(".pf-tabs button", d).forEach((b) => b.setAttribute("aria-selected", String(b.dataset.k === k)));
+      forms.forEach((f) => { f.hidden = f.dataset.k !== k; });
+    };
+    $$(".pf-tabs button", d).forEach((b) => b.addEventListener("click", () => setKind(b.dataset.k)));
+    setKind(kind);
+    forms.forEach((f) => {
+      const sync = () => {
+        $(".pf-newname", f).hidden = f.portfolio.value !== "new";
+        const chk = $(".pf-check", f);
+        if (chk) chk.hidden = f.portfolio.value === "new" || !state.transactions.some((t) => t.portfolio_id === f.portfolio.value && t.source === "coinbase");
+      };
+      f.portfolio.addEventListener("change", sync); sync();
+    });
+    const cb = forms[0], wf = forms[1];
+    const file = $("input[type=file]", cb);
+    file.addEventListener("change", async () => { if (file.files[0]) cb.key_json.value = (await file.files[0].text()).slice(0, 5000); });
+    const chainName = () => (NETWORKS.find((n) => n[0] === wf.chain.value) || [])[1] || "";
+    wf.chain.addEventListener("change", () => {
+      wf.address.placeholder = (NETWORKS.find((n) => n[0] === wf.chain.value) || [])[2] || "";
+      if (wf.portfolio.value === "new") wf.new_name.value = `${T.wallet} ${chainName()}`;
+    });
+    wf.new_name.value = `${T.wallet} ${chainName()}`;
+    const submit = (f, body) => async (e) => {
+      e.preventDefault();
+      const m = $(".pf-msg", f), btn = $("button[type=submit]", f);
+      const b = body();
+      if (!b) return;
+      b.portfolio_id = f.portfolio.value;
+      b.new_name = f.new_name.value.trim();
+      btn.disabled = true; m.textContent = T.checking;
+      try {
+        const c = await api("/api/portfolio/connections", { method: "POST", body: b });
+        if (f === cb) cb.key_json.value = "";
+        d.close();
+        current = c.portfolio_id;
+        await reload();
+        syncAll([state.connections.find((x) => x.id === c.id) || c], true);
+      } catch (err) {
+        m.textContent = T["err_" + err.message] || T.err_generic;
+        btn.disabled = false;
+      }
+    };
+    cb.addEventListener("submit", submit(cb, () => {
+      const v = cb.key_json.value.trim();
+      if (!v) { $(".pf-msg", cb).textContent = T.err_key_format; return null; }
+      return { kind: "coinbase", key_json: v, replace_csv: !$(".pf-check", cb).hidden && cb.replace_csv.checked };
+    }));
+    wf.addEventListener("submit", submit(wf, () => {
+      const a = wf.address.value.trim();
+      if (!a) { $(".pf-msg", wf).textContent = T.err_bad_address; return null; }
+      return { kind: "wallet", chain: wf.chain.value, address: a, label: wf.label.value.trim() };
+    }));
+  }
+
+  /* one connection, step by step until the server says done */
+  async function syncConn(c) {
+    if (c.id in syncing) return 0;
+    syncing[c.id] = 0;
+    paintConn(c);
+    try {
+      for (let i = 0; i < 400; i++) {
+        const r = await api(`/api/portfolio/connections/${c.id}/sync`, { method: "POST", body: {} });
+        syncing[c.id] += r.added;
+        c.status = r.status; c.last_sync_at = r.last_sync_at;
+        paintConn(c);
+        if (r.done) break;
+      }
+    } catch (err) { c.status = err.status === 404 ? c.status : "error"; }
+    const added = syncing[c.id];
+    delete syncing[c.id];
+    return added;
+  }
+  function paintConn(c) {
+    const li = app.querySelector(`.pf-conn[data-cid="${c.id}"]`);
+    if (li) li.outerHTML = connRow(c);
+    const all = app.querySelector('[data-act="sync-all"]');
+    if (all) all.disabled = Object.keys(syncing).length > 0;
+  }
+  async function syncAll(list, loud) {
+    let added = 0;
+    for (const c of list) added += await syncConn(c);
+    if (!state.user) return;
+    if (added > 0 || loud) await reload().catch(() => {});
+    if (loud || added > 0) toast(tpl(T.synced_n, { n: added }));
+    const bad = list.find((c) => c.status === "auth_failed");
+    if (bad && loud) toast(`${bad.label}: ${T.status_auth_failed}`);
+  }
+
   /* ------------------------------------------------------------------ export */
   function download(name, text, type) {
     const a = document.createElement("a");
@@ -786,9 +974,9 @@
   const csvCell = (v) => { const s = String(v == null ? "" : v); return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   function exportDialog() {
     const d = dialog(`
-      <h2>${esc(T.export_title)}</h2>
+      <h2>${ic("download")}${esc(T.export_title)}</h2>
       <p class="pf-muted">${esc(T.export_text)}</p>
-      <div class="pf-row"><button class="btn btn-primary" data-act="csv">${esc(T.export_tx_csv)}</button><button class="btn btn-ghost" data-act="hold">${esc(T.export_holdings_csv)}</button></div>`);
+      <div class="pf-row"><button class="btn btn-primary" data-act="csv">${ic("download")}${esc(T.export_tx_csv)}</button><button class="btn btn-ghost" data-act="hold">${ic("download")}${esc(T.export_holdings_csv)}</button></div>`);
     d.addEventListener("click", (e) => {
       const b = e.target.closest("button[data-act]");
       if (!b) return;
@@ -828,6 +1016,18 @@
       case "add": txDialog({ sym }); break;
       case "txs": txListDialog(sym); break;
       case "import": importDialog(); break;
+      case "connect": connectDialog(); break;
+      case "sync-all": syncAll(connsFor(current), true); break;
+      case "sync-conn": case "del-conn": {
+        const c = state.connections.find((x) => x.id === b.closest(".pf-conn").dataset.cid);
+        if (!c) break;
+        if (b.dataset.act === "sync-conn") { syncAll([c], true); break; }
+        if (!confirm(tpl(T.confirm_disconnect, { name: c.label }))) break;
+        const purge = confirm(T.purge_too);
+        await api(`/api/portfolio/connections/${c.id}${purge ? "?purge=1" : ""}`, { method: "DELETE" });
+        await reload();
+        break;
+      }
       case "export": exportDialog(); break;
       case "new-portfolio": portfolioDialog(false); break;
       case "edit-portfolio": portfolioDialog(true); break;
@@ -845,7 +1045,7 @@
   /* ------------------------------------------------------------------ boot */
   async function reload() {
     const j = await api("/api/portfolio");
-    state = { user: j.user, portfolios: j.portfolios, transactions: j.transactions };
+    state = { user: j.user, portfolios: j.portfolios, transactions: j.transactions, connections: j.connections || [] };
     render();
   }
 
@@ -854,6 +1054,9 @@
     await Promise.all([coinsReady, loadQuotes()]);
     try {
       await reload();
+      // new trades and transfers come in by themselves: every connection not synced in the last 15 minutes
+      const due = state.connections.filter((c) => c.status !== "auth_failed" && (!c.last_sync_at || Date.now() / 1000 - c.last_sync_at > 900));
+      if (due.length) syncAll(due, false);
     } catch (err) {
       if (err.status === 401) renderSignedOut();
       else renderSignedOut(err.message === "storage_unavailable" ? T.err_storage : T.err_generic);
