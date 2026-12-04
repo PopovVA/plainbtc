@@ -1,0 +1,63 @@
+title: Rund 2.900 Bitcoin aus der Satoshi-Ära erwachen und verlassen offengelegte öffentliche Schlüssel
+page_title: 2.900 Bitcoin aus der Satoshi-Ära verlassen offengelegte Schlüssel
+description: Mindestens 2.900 BTC, die fast 17 Jahre unbewegt waren, wurden laut Whale-Alert-Daten nach der Kryptografie-Warnung der NSA binnen etwa 24 Stunden bewegt. Laut Chainalysis verließen die Coins Outputs, die ihren öffentlichen Schlüssel zeigen. Was das bedeutet.
+og_description: Besitzer von Bitcoin, die 2009 und 2010 gemint wurden, verschieben ihre Coins in neuere Adresstypen, die den öffentlichen Schlüssel verbergen. Chainalysis spricht von der größten Bewegung von Bitcoin aus der Zeit vor 2011 seit mindestens zwei Jahren.
+label: Sicherheit
+summary: Mindestens 2.900 Bitcoin, die fast 17 Jahre unberührt waren, wurden binnen etwa eines Tages bewegt, wie Whale-Alert-Daten laut Cointelegraph zeigen. Laut Chainalysis verließen die Coins alte Outputs, die ihren öffentlichen Schlüssel zeigen, was das Risiko künftiger Quantenangriffe senken kann. Nichts deutet auf einen Verkauf hin.
+===
+
+Bitcoin, die seit dem ersten Jahr des Netzwerks nicht bewegt wurden, sind plötzlich unterwegs. Mindestens <strong>2.900 BTC</strong> aus 58 Adressen im Wert von etwa 150 Millionen Dollar wurden in etwas mehr als 24 Stunden bewegt, nachdem sie fast 17 Jahre unberührt geblieben waren, berichtete [Cointelegraph](L1) am 4. Dezember 2026 unter Berufung auf Daten von Whale Alert. Die Zählung begann am Donnerstag mit 800 BTC aus 16 Adressen.
+
+Die Blockchain-Analysefirma Chainalysis sprach von der größten Bewegung von Bitcoin aus der Zeit vor 2011 seit mindestens zwei Jahren. Der Zeitpunkt fällt auf: Die Transfers begannen wenige Stunden, nachdem die NSA Betreiber nationaler Sicherheitssysteme aufgefordert hatte, schneller auf quantenresistente Kryptografie umzusteigen.
+
+!takeaways
+- Mindestens 2.900 BTC, die fast 17 Jahre stillstanden, wurden laut Whale-Alert-Daten binnen etwa eines Tages bewegt.
+- Die Coins verließen alte Outputs, die ihren öffentlichen Schlüssel zeigen, und wanderten in neuere, die den Schlüssel hinter einem Hash verbergen.
+- Laut Chainalysis senkt das das Risiko möglicher künftiger Quantenangriffe, garantiert aber keine Sicherheit.
+- Analysten zufolge stammen die Coins nicht aus Wallets, die Satoshi Nakamoto zugeordnet werden, und nichts deutet auf einen Verkauf hin.
+
+## Was bewegt wurde und wann
+
+Viele der Coins sind frühe Mining-Belohnungen. [Unchained](L2) zählte 27 Blockbelohnungen zu je 50 BTC, also 1.350 BTC, die zwischen dem 16. Dezember 2009 und dem 10. Januar 2010 in den Blöcken 29.989 bis 33.935 gemint wurden. Sie wurden in zwei Wellen bewegt: 16 in der Nacht von Mittwoch auf Donnerstag nach US-Ostküstenzeit und 11 weitere vom späten Donnerstagvormittag bis zum Nachmittag. Jede Belohnung ging an eine eigene neue Adresse.
+
+PlainBTC hat die erste und die letzte dieser Belohnungen auf der öffentlichen Blockchain geprüft. Die Belohnung von 50 BTC aus Block 29.989, gemint am 16. Dezember 2009, wurde laut [mempool.space](L3) am 3. Dezember 2026 gegen 2:58 Uhr US-Ostküstenzeit in Block 978.592 ausgegeben. Fast alles, 49,99999962 BTC, ging an eine einzige neue Adresse vom Typ Pay-to-Witness-Script-Hash (P2WSH). Die Belohnung aus Block 33.935 wurde einen Block später bewegt.
+
+!figure:diagram
+
+## Warum der Adresstyp wichtig ist
+
+Die ältesten Bitcoin-Outputs, Pay-to-Public-Key (P2PK) genannt, schreiben den öffentlichen Schlüssel des Besitzers direkt und für alle sichtbar in die Blockchain. Neuere Adresstypen veröffentlichen meist nur einen Hash, eine Art Fingerabdruck des Schlüssels, bis die Coins ausgegeben werden. Theoretisch könnte ein ausreichend großer Quantencomputer aus einem sichtbaren öffentlichen Schlüssel den privaten Schlüssel berechnen. Ein Hash bietet einem Angreifer weniger Angriffsfläche.
+
+„Die Coins liegen nicht mehr in Outputs mit direkt offengelegten öffentlichen Schlüsseln. Das garantiert zwar keine Quantensicherheit, verringert aber ihre Risiken gegenüber möglichen Quanten-Schwachstellen“, erklärte Chainalysis laut Cointelegraph.
+
+Die Sorge wuchs in dieser Woche, nachdem die NSA, die Cyberbehörde CISA und das Cyberbüro des Weißen Hauses mitgeteilt hatten, KI-Firmen hätten Entdeckungen offengelegt, die einen Teil der genutzten Kryptografie betreffen. In ihrer [gemeinsamen Erklärung](L4) schrieben die Behörden, diese Fortschritte stellten „keine unmittelbare und weitreichende Bedrohung“ dar.
+
+!figure:fact
+
+!mid_cta
+
+## Wer Coins bewegt
+
+Die Besitzer sind unbekannt. André Dragosch, Europa-Forschungschef bei Bitwise, schrieb auf X, die Transfers stammten „nicht aus den Patoshi-Wallets“, die Forscher dem Bitcoin-Erfinder Satoshi Nakamoto zuordnen, berichtete Unchained. Der On-Chain-Analyst Mignolet schrieb: „Bestätigt ist eine Übertragung von Geldern zwischen Wallets, kein Verkauf.“ Bei der letzten Prüfung von Unchained hatte keine der neuen Adressen Coins weitergeschickt.
+
+Auch Unternehmen handeln so. Die Bitcoin-Treasury-Firma Twenty One Capital teilte mit, sie habe während des Ausverkaufs am Donnerstag 93,59 BTC für 5 Millionen Dollar gekauft und verschiebe gerade etwa 88 BTC, damit alle ihre Coins auf Adressen liegen, deren öffentliche Schlüssel nicht offengelegt sind. Gabor Gurbacs, Gründer von OpenAssets, nannte solche Schritte auf X „proaktive kryptografische Hygiene“.
+
+Strategy-Mitgründer Michael Saylor ergänzte, es sei „kein praktischer KI- oder Quantenangriff auf die Kryptografie von Bitcoin öffentlich demonstriert worden“.
+
+## Was das für Sie bedeutet
+
+Wenn Sie Bitcoin bei einer Börse wie [Coinbase](REF) halten, verwaltet die Börse die Schlüssel und Adresstypen, Sie müssen also nichts verschieben. Coinbase hat erklärt, dass Post-Quanten-Upgrades jetzt oberste Priorität haben.
+
+Wenn Sie eine eigene Wallet nutzen, geben Ihnen die meisten modernen Wallets bereits für jede Zahlung eine neue Adresse. Eine Adresse für viele Zahlungen wiederzuverwenden, sollten Sie sich abgewöhnen, denn eine Ausgabe von einer Adresse legt deren öffentlichen Schlüssel offen. Beachten Sie, dass Taproot-Adressen (beginnend mit bc1p) konstruktionsbedingt einen öffentlichen Schlüssel zeigen. Es besteht kein Grund zur Eile: Warten Sie auf klare Hinweise Ihres Wallet-Herstellers. Seien Sie sehr vorsichtig bei jedem, der Sie kontaktiert und anbietet, Ihre Coins in eine quantensichere Wallet zu „migrieren“. Das ist eine klassische Betrugsmasche.
+
+## Worauf man jetzt achten sollte
+
+- Ob weitere Coins aus der Zeit vor 2011 bewegt werden und ob welche bei Börsen ankommen.
+- Die Vorschläge der Bitcoin-Core-Entwickler für ein Post-Quanten-Upgrade, versprochen bis Ende Januar 2027.
+- Offizielle Details dazu, welche Kryptografie die KI-Entdeckungen betreffen.
+
+!soft: Hintergrund: [Bitcoin-Core-Entwickler versprechen Vorschläge für ein Post-Quanten-Upgrade bis Ende Januar 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

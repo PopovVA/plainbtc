@@ -5115,7 +5115,106 @@ def thumb_metaplanet_15pct_sale_policy():
     ], "note": "Editorial graphic; logo shown for identification only, no endorsement by Metaplanet implied."}
 
 
+def thumb_btc_below_50k_two_years():
+    """Cream 'long view' card: weekly-sampled Binance daily closes Jan. 1, 2024 to Dec. 3, 2026 (assets/history/btc.json,
+    frozen at Dec. 3), the $50,000 line, the Aug. 5, 2024 intraday low ($49,000), the Oct. 6, 2025 record high ($126,200)
+    and Friday Dec. 4, 2026's Kraken low (~$48,836, read 19:01 UTC). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    hist = json.loads((ROOT / "assets" / "history" / "btc.json").read_text())["d"]
+    t0 = datetime(2024, 1, 1, tzinfo=timezone.utc).timestamp(); t1 = datetime(2026, 12, 3, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in hist if t0 <= r[0] <= t1]
+    rows = rows[::7] + ([rows[-1]] if (len(rows) - 1) % 7 else [])
+    base = gradient_bg(top=(255, 250, 240), bottom=(245, 236, 220))
+    d = Draw(base)
+    ink, mute, orange, red, grid = (28, 25, 23), (87, 83, 78), (234, 128, 12), (200, 30, 30), (226, 214, 196)
+    paste_contain(base, logo, (20, 14, 44, 44), pad=2)
+    d.text((72, 16), "BITCOIN · JAN. 2024 TO DEC. 4, 2026", font=font(FONT_B, 13), fill=orange)
+    d.text((72, 34), "Back below $50,000", font=font(FONT_B, 22), fill=ink)
+    x0, x1, y0, y1, lo, hi = 60, 452, 92, 300, 40000, 130000
+    tmin, tmax = rows[0][0], datetime(2026, 12, 4, 19, tzinfo=timezone.utc).timestamp()
+    X = lambda t: x0 + (t - tmin) / (tmax - tmin) * (x1 - x0)
+    Y = lambda v: y1 - (v - lo) / (hi - lo) * (y1 - y0)
+    for lvl in (50000, 75000, 100000, 125000):
+        d.line([(x0, Y(lvl)), (x1, Y(lvl))], fill=grid if lvl != 50000 else (180, 60, 60), width=1 if lvl != 50000 else 2)
+        d.text((14, Y(lvl) - 7), f"${lvl // 1000}K", font=font(FONT_B if lvl == 50000 else FONT_R, 10), fill=red if lvl == 50000 else mute)
+    for yr in (2025, 2026):
+        tx = X(datetime(yr, 1, 1, tzinfo=timezone.utc).timestamp())
+        d.line([(tx, y0), (tx, y1)], fill=grid, width=1)
+        d.text((tx + 3, y1 + 4), str(yr), font=font(FONT_R, 10), fill=mute)
+    d.text((x0 + 3, y1 + 4), "2024", font=font(FONT_R, 10), fill=mute)
+    pts = [(X(r[0]), Y(r[4])) for r in rows]
+    d.line(pts, fill=orange, width=3, joint="curve")
+    d.line([pts[-1], (X(tmax), Y(48836.2))], fill=red, width=3)
+    for t, v, c in ((datetime(2024, 8, 5, tzinfo=timezone.utc).timestamp(), 49000, red),
+                    (datetime(2025, 10, 6, tzinfo=timezone.utc).timestamp(), 126200, orange),
+                    (tmax, 48836.2, red)):
+        d.ellipse([X(t) - 5, Y(v) - 5, X(t) + 5, Y(v) + 5], fill=c, outline=ink, width=1)
+    d.text((X(datetime(2024, 8, 5, tzinfo=timezone.utc).timestamp()) - 30, Y(49000) + 8), "Aug. 5, 2024: $49,000", font=font(FONT_B, 10), fill=red)
+    d.text((X(datetime(2025, 10, 6, tzinfo=timezone.utc).timestamp()) - 128, Y(126200) - 6), "Record $126,200", font=font(FONT_B, 10), fill=ink)
+    # right tiles
+    d.rounded_rectangle([470, 92, 622, 196], radius=14, fill=(254, 226, 226), outline=red, width=3)
+    d.text((484, 102), "FRIDAY'S LOW", font=font(FONT_B, 11), fill=red)
+    d.text((484, 124), "$48,836", font=font(FONT_B, 25), fill=ink)
+    d.text((484, 164), "on Kraken, Dec. 4", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([470, 206, 622, 300], radius=14, fill=(255, 237, 213), outline=orange, width=2)
+    d.text((484, 216), "FROM THE RECORD", font=font(FONT_B, 11), fill=(180, 83, 9))
+    d.text((484, 238), "-61%", font=font(FONT_B, 27), fill=ink)
+    d.text((484, 276), "Oct. 2025 to now", font=font(FONT_R, 11), fill=mute)
+    d.text((14, 330), "Data: Binance daily closes (PlainBTC price history), weekly points; Kraken XBT/USD for Dec. 4. Logo: Wikimedia Commons", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "assets/history/btc.json (Binance daily candles)", "license": "Market data", "url": "https://plainbtc.com/prices/bitcoin", "credit": "Binance via PlainBTC price history"},
+        {"file": "Kraken XBT/USD 15-minute OHLC, read Dec. 4, 2026, 19:01 UTC", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ], "note": "Editorial chart from public market data."}
+
+
+def thumb_satoshi_era_p2pk_sweep():
+    """Black/green 'block explorer' card: the block 29,989 reward (mined Dec. 16, 2009, 50 BTC in a P2PK output) spent in
+    block 978,592 on Dec. 3, 2026 07:58 UTC to one P2WSH output of 49.99999962 BTC (mempool.space, checked by PlainBTC),
+    plus at least 2,900 BTC from 58 addresses (Whale Alert via Cointelegraph, Dec. 4, 2026). No logo; editorial diagram."""
+    base = gradient_bg(top=(6, 20, 14), bottom=(2, 8, 6))
+    d = Draw(base)
+    ink, mute, green, lime, amber = (220, 252, 231), (134, 180, 150), (34, 197, 94), (190, 242, 100), (251, 191, 36)
+    for y in range(0, 360, 12):
+        d.line([(0, y), (640, y)], fill=(10, 30, 20), width=1)
+    d.text((22, 16), "ON-CHAIN · SATOSHI-ERA COINS WAKE UP", font=font(FONT_B, 13), fill=green)
+    d.text((22, 36), "17 years untouched, then moved", font=font(FONT_B, 21), fill=ink)
+    # from box
+    d.rounded_rectangle([22, 82, 262, 206], radius=12, fill=(14, 36, 24), outline=amber, width=2)
+    d.text((36, 92), "BLOCK 29,989", font=font(FONT_B, 15), fill=amber)
+    d.text((36, 116), "mined Dec. 16, 2009", font=font(FONT_R, 12), fill=mute)
+    d.text((36, 140), "50 BTC", font=font(FONT_B, 24), fill=ink)
+    d.text((36, 178), "P2PK: public key visible", font=font(FONT_R, 12), fill=amber)
+    # arrow
+    d.line([(272, 144), (352, 144)], fill=lime, width=4)
+    d.polygon([(352, 134), (368, 144), (352, 154)], fill=lime)
+    d.text((276, 120), "Dec. 3, 2026", font=font(FONT_R, 10), fill=mute)
+    # to box
+    d.rounded_rectangle([378, 82, 618, 206], radius=12, fill=(14, 36, 24), outline=green, width=2)
+    d.text((392, 92), "BLOCK 978,592", font=font(FONT_B, 15), fill=green)
+    d.text((392, 116), "bc1qhy3z...p8wkwj", font=font(FONT_R, 12), fill=mute)
+    d.text((392, 140), "49.99999962", font=font(FONT_B, 22), fill=ink)
+    d.text((392, 178), "P2WSH: only a hash", font=font(FONT_R, 12), fill=green)
+    # bottom tiles
+    d.rounded_rectangle([22, 222, 318, 306], radius=12, fill=(10, 28, 18), outline=(40, 90, 60), width=1)
+    d.text((36, 232), "MOVED IN ABOUT A DAY", font=font(FONT_B, 11), fill=green)
+    d.text((36, 252), "2,900+ BTC", font=font(FONT_B, 24), fill=ink)
+    d.text((36, 284), "from 58 addresses (Whale Alert)", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([330, 222, 618, 306], radius=12, fill=(10, 28, 18), outline=(40, 90, 60), width=1)
+    d.text((344, 232), "BLOCK REWARDS SWEPT", font=font(FONT_B, 11), fill=green)
+    d.text((344, 252), "27 x 50 BTC", font=font(FONT_B, 24), fill=ink)
+    d.text((344, 284), "mined Dec. 2009 to Jan. 2010", font=font(FONT_R, 11), fill=mute)
+    d.text((22, 326), "Sources: mempool.space (checked by PlainBTC); Unchained; Whale Alert via Cointelegraph, Dec. 4, 2026", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "mempool.space tx bb008701...ad9fe7", "license": "Public blockchain data", "url": "https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7", "credit": "mempool.space"},
+        {"file": "Unchained, Dec. 3, 2026", "license": "Facts cited", "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/", "credit": "Unchained"},
+        {"file": "Cointelegraph, Dec. 4, 2026", "license": "Facts cited", "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode", "credit": "Cointelegraph (Whale Alert data)"},
+    ], "note": "Editorial diagram from public blockchain data."}
+
+
 BUILDERS = {
+    "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026": thumb_btc_below_50k_two_years,
+    "satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026": thumb_satoshi_era_p2pk_sweep,
     "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": thumb_btc_etf_fund_breakdown_dec3,
     "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026": thumb_metaplanet_15pct_sale_policy,
     "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": thumb_btc_devs_pq_roadmap,

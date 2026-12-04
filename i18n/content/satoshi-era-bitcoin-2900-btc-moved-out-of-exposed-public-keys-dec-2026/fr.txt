@@ -1,0 +1,63 @@
+title: Environ 2 900 bitcoins de l'ère Satoshi se réveillent et quittent des clés publiques exposées
+page_title: 2 900 bitcoins de l'ère Satoshi quittent des clés publiques exposées
+description: Au moins 2 900 BTC immobiles depuis près de 17 ans ont bougé en environ 24 heures après l'alerte de la NSA sur la cryptographie, selon les données de Whale Alert. Chainalysis indique que les pièces ont quitté des sorties qui affichent leur clé publique. Explications.
+og_description: Les détenteurs de bitcoins minés en 2009 et 2010 déplacent leurs pièces vers des types d'adresse plus récents qui masquent la clé publique. Chainalysis y voit le plus important mouvement de bitcoins antérieurs à 2011 depuis au moins deux ans.
+label: Sécurité
+summary: Au moins 2 900 bitcoins intouchés depuis près de 17 ans ont bougé en environ une journée, selon les données de Whale Alert citées par Cointelegraph. Chainalysis indique que les pièces ont quitté d'anciennes sorties qui affichent leur clé publique, une étape qui peut réduire l'exposition à de futures attaques quantiques. Rien ne montre qu'elles aient été vendues.
+===
+
+Des bitcoins qui n'avaient pas bougé depuis la première année du réseau se mettent soudain en mouvement. Au moins <strong>2 900 BTC</strong> provenant de 58 adresses, d'une valeur d'environ 150 millions de dollars, ont bougé en un peu plus de 24 heures après près de 17 ans d'inactivité, a rapporté [Cointelegraph](L1) le 4 décembre 2026, en citant des données de Whale Alert. Le décompte avait commencé jeudi à 800 BTC provenant de 16 adresses.
+
+La société d'analyse blockchain Chainalysis a indiqué qu'il s'agit du plus important mouvement de bitcoins antérieurs à 2011 depuis au moins deux ans. Le calendrier interpelle : les transferts ont commencé quelques heures après que la NSA a demandé aux opérateurs de systèmes de sécurité nationale d'accélérer leur passage à une cryptographie résistante aux ordinateurs quantiques.
+
+!takeaways
+- Au moins 2 900 BTC immobiles depuis près de 17 ans ont bougé en environ une journée, selon les données de Whale Alert.
+- Les pièces ont quitté d'anciennes sorties qui affichent leur clé publique pour des sorties plus récentes qui la cachent derrière un hash.
+- Selon Chainalysis, cela réduit l'exposition à d'éventuelles attaques quantiques futures, sans garantir la sécurité.
+- Des analystes affirment que les pièces ne proviennent pas des portefeuilles liés à Satoshi Nakamoto, et rien ne montre qu'elles aient été vendues.
+
+## Ce qui a bougé, et quand
+
+Une grande partie des pièces sont d'anciennes récompenses de minage. [Unchained](L2) a compté 27 récompenses de bloc de 50 BTC chacune, soit 1 350 BTC, minées entre le 16 décembre 2009 et le 10 janvier 2010, dans les blocs 29 989 à 33 935. Elles ont bougé en deux vagues : 16 entre la fin de soirée de mercredi et le petit matin de jeudi, heure de l'Est des États-Unis, puis 11 autres de la fin de matinée de jeudi jusqu'à l'après-midi. Chaque récompense est partie vers sa propre nouvelle adresse.
+
+PlainBTC a vérifié la première et la dernière de ces récompenses sur la blockchain publique. La récompense de 50 BTC du bloc 29 989, miné le 16 décembre 2009, a été dépensée dans le bloc 978 592 vers 2 h 58, heure de l'Est, le 3 décembre 2026, selon [mempool.space](L3). Presque tout, soit 49,99999962 BTC, est parti vers une seule nouvelle adresse de type pay-to-witness-script-hash (P2WSH). La récompense du bloc 33 935 a bougé un bloc plus tard.
+
+!figure:diagram
+
+## Pourquoi le type d'adresse compte
+
+Les plus anciennes sorties du bitcoin, appelées pay-to-public-key (P2PK), inscrivent la clé publique du propriétaire directement sur la blockchain, à la vue de tous. Les types d'adresse plus récents ne publient en général qu'un hash, une sorte d'empreinte de la clé, jusqu'à ce que les pièces soient dépensées. En théorie, un ordinateur quantique assez puissant pourrait retrouver une clé privée à partir d'une clé publique visible. Un hash donne moins de prise à un attaquant.
+
+« Les pièces ne se trouvent plus dans des sorties dont les clés publiques sont directement exposées. Même si cela ne garantit pas la sécurité quantique, cela réduit leurs risques face à d'éventuelles vulnérabilités quantiques », a déclaré Chainalysis, cité par Cointelegraph.
+
+L'inquiétude a grandi cette semaine après que la NSA, l'agence de cybersécurité CISA et le bureau cyber de la Maison-Blanche ont indiqué que des entreprises d'IA avaient révélé des découvertes touchant une partie de la cryptographie utilisée. Dans leur [déclaration commune](L4), les agences affirment que ces avancées ne présentent pas « une menace immédiate et généralisée ».
+
+!figure:fact
+
+!mid_cta
+
+## Qui déplace des pièces
+
+Les propriétaires sont inconnus. André Dragosch, responsable de la recherche Europe chez Bitwise, a écrit sur X que les transferts « ne proviennent pas des portefeuilles Patoshi », que les chercheurs relient au créateur du bitcoin, Satoshi Nakamoto, selon Unchained. L'analyste on-chain Mignolet a écrit que « ce qui est confirmé, c'est un transfert de fonds entre portefeuilles, pas une vente ». Lors de la dernière vérification d'Unchained, aucune des nouvelles adresses n'avait renvoyé de pièces ailleurs.
+
+Des entreprises font de même. La société de trésorerie en bitcoin Twenty One Capital a indiqué avoir acheté 93,59 BTC pour 5 millions de dollars pendant la vente massive de jeudi et être en train de déplacer environ 88 BTC afin que toutes ses pièces se trouvent sur des adresses dont les clés publiques n'ont pas été révélées. Gabor Gurbacs, fondateur d'OpenAssets, a qualifié ces mouvements d'« hygiène cryptographique proactive » sur X.
+
+Le cofondateur de Strategy, Michael Saylor, a ajouté qu'« aucune attaque pratique par l'IA ou le quantique contre la cryptographie de Bitcoin n'a été démontrée publiquement ».
+
+## Ce que cela signifie pour vous
+
+Si vous détenez du bitcoin sur une plateforme comme [Coinbase](REF), c'est elle qui gère les clés et les types d'adresse : vous n'avez rien à déplacer. Coinbase a indiqué que les mises à niveau post-quantiques sont désormais sa priorité absolue.
+
+Si vous utilisez votre propre portefeuille, la plupart des portefeuilles modernes vous donnent déjà une nouvelle adresse pour chaque paiement. Réutiliser une même adresse pour de nombreux paiements est une habitude à perdre, car dépenser depuis une adresse révèle sa clé publique. Notez que les adresses Taproot (qui commencent par bc1p) affichent une clé publique par conception. Inutile de se précipiter : attendez des consignes claires du fabricant de votre portefeuille. Méfiez-vous fortement de quiconque vous contacte pour « migrer » vos pièces vers un portefeuille résistant au quantique. C'est un scénario d'arnaque classique.
+
+## À surveiller
+
+- Si d'autres pièces antérieures à 2011 bougent, et si certaines arrivent sur des plateformes d'échange.
+- Les propositions de mise à niveau post-quantique des développeurs de Bitcoin Core, promises d'ici fin janvier 2027.
+- Tout détail officiel sur la cryptographie touchée par les découvertes de l'IA.
+
+!soft: Contexte : [Des développeurs de Bitcoin Core promettent des propositions de mise à niveau post-quantique d'ici fin janvier 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

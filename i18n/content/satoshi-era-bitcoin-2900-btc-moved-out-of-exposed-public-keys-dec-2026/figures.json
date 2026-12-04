@@ -1,0 +1,64 @@
+[
+  {
+    "id": "diagram",
+    "file": "diagram-p2pk-vs-p2wsh-block-29989-reward.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "compare",
+    "alt": {
+      "en": "Comparison: an old P2PK output shows the public key itself on the blockchain, while a newer P2WSH output shows only a hash. Example: the 50 BTC reward from block 29,989, mined Dec. 16, 2009, moved to a P2WSH output in block 978,592 on Dec. 3, 2026",
+      "es": "Comparación: una salida antigua P2PK muestra la propia clave pública en la cadena de bloques, mientras que una salida P2WSH más nueva solo muestra un hash. Ejemplo: la recompensa de 50 BTC del bloque 29.989, minado el 16 de diciembre de 2009, pasó a una salida P2WSH en el bloque 978.592 el 3 de diciembre de 2026",
+      "pt": "Comparação: uma saída antiga P2PK mostra a própria chave pública na blockchain, enquanto uma saída P2WSH mais nova mostra apenas um hash. Exemplo: a recompensa de 50 BTC do bloco 29.989, minerado em 16 de dezembro de 2009, foi para uma saída P2WSH no bloco 978.592 em 3 de dezembro de 2026",
+      "fr": "Comparaison : une ancienne sortie P2PK affiche la clé publique elle-même sur la blockchain, alors qu'une sortie P2WSH plus récente n'affiche qu'un hash. Exemple : la récompense de 50 BTC du bloc 29 989, miné le 16 décembre 2009, a été déplacée vers une sortie P2WSH dans le bloc 978 592 le 3 décembre 2026",
+      "de": "Vergleich: Ein alter P2PK-Output zeigt den öffentlichen Schlüssel selbst auf der Blockchain, ein neuerer P2WSH-Output nur einen Hash. Beispiel: Die Belohnung von 50 BTC aus Block 29.989, gemint am 16. Dezember 2009, wurde am 3. Dezember 2026 in Block 978.592 in einen P2WSH-Output verschoben",
+      "ru": "Сравнение: старый выход P2PK показывает в блокчейне сам публичный ключ, а более новый выход P2WSH показывает только хеш. Пример: награда 50 BTC за блок 29 989, добытый 16 декабря 2009 года, 3 декабря 2026 года перешла на выход P2WSH в блоке 978 592",
+      "tr": "Karşılaştırma: eski bir P2PK çıktısı blokzincirde açık anahtarın kendisini gösterir, daha yeni bir P2WSH çıktısı ise yalnızca bir hash gösterir. Örnek: 16 Aralık 2009'da kazılan 29.989 numaralı bloğun 50 BTC'lik ödülü, 3 Aralık 2026'da 978.592 numaralı blokta bir P2WSH çıktısına taşındı",
+      "id": "Perbandingan: output P2PK lama menampilkan kunci publik itu sendiri di blockchain, sedangkan output P2WSH yang lebih baru hanya menampilkan hash. Contoh: imbalan 50 BTC dari blok 29.989, ditambang 16 Desember 2009, dipindahkan ke output P2WSH di blok 978.592 pada 3 Desember 2026",
+      "ja": "比較図：古いP2PK形式の出力はブロックチェーン上に公開鍵そのものを示し、新しいP2WSH形式の出力はハッシュだけを示す。例：2009年12月16日に採掘されたブロック29,989の50 BTCの報酬が、2026年12月3日にブロック978,592でP2WSH出力へ移された",
+      "ko": "비교: 오래된 P2PK 출력은 블록체인에 공개키 자체를 보여 주고, 새로운 P2WSH 출력은 해시만 보여 준다. 예시: 2009년 12월 16일 채굴된 29,989번 블록의 50 BTC 보상이 2026년 12월 3일 978,592번 블록에서 P2WSH 출력으로 옮겨졌다"
+    },
+    "caption": {
+      "en": "Source: mempool.space transaction data checked by PlainBTC; Unchained",
+      "es": "Fuente: mempool.space transaction data checked by PlainBTC; Unchained",
+      "pt": "Fonte: mempool.space transaction data checked by PlainBTC; Unchained",
+      "fr": "Source : mempool.space transaction data checked by PlainBTC; Unchained",
+      "de": "Quelle: mempool.space transaction data checked by PlainBTC; Unchained",
+      "ru": "Источник: mempool.space transaction data checked by PlainBTC; Unchained",
+      "tr": "Kaynak: mempool.space transaction data checked by PlainBTC; Unchained",
+      "id": "Sumber: mempool.space transaction data checked by PlainBTC; Unchained",
+      "ja": "出典: mempool.space transaction data checked by PlainBTC; Unchained",
+      "ko": "출처: mempool.space transaction data checked by PlainBTC; Unchained"
+    }
+  },
+  {
+    "id": "fact",
+    "file": "fact-2900-btc-pre-2011-moved-58-addresses.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: at least 2,900 BTC from 58 addresses moved on Dec. 3 and 4, 2026, after sitting untouched for nearly 17 years, up from 800 BTC at the first count",
+      "es": "Tarjeta de datos: al menos 2.900 BTC de 58 direcciones se movieron el 3 y 4 de diciembre de 2026 tras casi 17 años sin tocarse, frente a 800 BTC en el primer recuento",
+      "pt": "Cartão de fatos: pelo menos 2.900 BTC de 58 endereços se moveram em 3 e 4 de dezembro de 2026 depois de quase 17 anos parados, contra 800 BTC na primeira contagem",
+      "fr": "Carte de faits : au moins 2 900 BTC provenant de 58 adresses ont bougé les 3 et 4 décembre 2026 après près de 17 ans d'inactivité, contre 800 BTC au premier décompte",
+      "de": "Faktenkarte: Mindestens 2.900 BTC aus 58 Adressen wurden am 3. und 4. Dezember 2026 nach fast 17 Jahren ohne Bewegung verschoben, nach 800 BTC bei der ersten Zählung",
+      "ru": "Карточка с фактами: не менее 2 900 BTC с 58 адресов пришли в движение 3 и 4 декабря 2026 года после почти 17 лет неподвижности, при первом подсчете было 800 BTC",
+      "tr": "Bilgi kartı: yaklaşık 17 yıldır hiç dokunulmamış en az 2.900 BTC, 3 ve 4 Aralık 2026'da 58 adresten hareket etti; ilk sayımda bu rakam 800 BTC idi",
+      "id": "Kartu fakta: setidaknya 2.900 BTC dari 58 alamat berpindah pada 3 dan 4 Desember 2026 setelah hampir 17 tahun tidak tersentuh, naik dari 800 BTC pada hitungan pertama",
+      "ja": "ファクトカード：17年近く動いていなかった少なくとも2,900 BTCが2026年12月3〜4日に58のアドレスから移動した。最初の集計では800 BTCだった",
+      "ko": "팩트 카드: 약 17년 동안 움직이지 않던 최소 2,900 BTC가 2026년 12월 3~4일 58개 주소에서 이동했다. 처음 집계에서는 800 BTC였다"
+    },
+    "caption": {
+      "en": "Source: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "es": "Fuente: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "pt": "Fonte: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "fr": "Source : Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "de": "Quelle: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "ru": "Источник: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "tr": "Kaynak: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "id": "Sumber: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "ja": "出典: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+      "ko": "출처: Whale Alert data via Cointelegraph, Dec. 4, 2026"
+    }
+  }
+]

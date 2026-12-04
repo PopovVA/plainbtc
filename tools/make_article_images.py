@@ -8929,7 +8929,132 @@ def build_metaplanet_sell_policy():
     ]
 
 
+BTC50_SLUG = "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026"
+SATOSHI_SLUG = "satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026"
+
+
+def build_btc_below_50k_dec4():
+    """Daily closes Sept. 1 to Dec. 3, 2026 from assets/history/btc.json (Binance daily candles, frozen at Dec. 3)
+    + Friday Dec. 4 intraday low on Kraken ($48,836.2 in the 15-minute candle from 1:45 p.m. ET, read 19:01 UTC)
+    + fact card: ~61% below the $126,200 record high of Oct. 6, 2025 (Binance daily high in the same history file)."""
+    from datetime import datetime, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTC50_SLUG
+    hist = json.loads((ROOT / "assets" / "history" / "btc.json").read_text())["d"]
+    start = datetime(2026, 9, 1, tzinfo=timezone.utc).timestamp()
+    end = datetime(2026, 12, 3, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in hist if start <= r[0] <= end]
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) for r in rows]
+    ys = [r[4] for r in rows]
+    low_x = datetime(2026, 12, 4, 18, 45, tzinfo=timezone.utc)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin daily closes, Sept. 1 to Dec. 3, 2026, and Friday's low (US$)")
+    ax.plot(xs, ys, color="#f59e0b", linewidth=2.6)
+    ax.plot([xs[-1], low_x], [ys[-1], 48836.2], color="#ef4444", linewidth=2.6, linestyle=":")
+    ax.scatter([low_x], [48836.2], color="#ef4444", s=70, zorder=5)
+    ax.axhline(50000, color="#94a3b8", linewidth=1.2, linestyle="--")
+    ax.text(xs[2], 50700, "$50,000", color="#cbd5e1", fontsize=11)
+    ax.annotate("Dec. 4 low on Kraken:\nabout $48,836", (low_x, 48836.2), xytext=(xs[-34], 56500),
+                color="#fecaca", fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.set_ylim(46000, max(ys) * 1.04)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+    fig.text(0.01, 0.01, "Data: Binance daily closes (PlainBTC price history); Kraken XBT/USD for Dec. 4", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-daily-closes-sep-dec-2026-below-50000")
+    fact = make_fact_card(
+        d / "fact-bitcoin-61-percent-below-126200-record",
+        "Bitcoin · Dec. 4, 2026",
+        "-61%",
+        "Friday's low of about $48,836 on Kraken versus the record high of about $126,200 set on Oct. 6, 2025.",
+        footer="Sources: Kraken XBT/USD; Binance daily candles (PlainBTC price history)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's daily closing price from Sept. 1 to Dec. 3, 2026, moving between about $75,000 and $87,000 in September and October, then sliding to about $52,850, with a dotted line to Friday's Kraken low of about $48,836, below the $50,000 mark", {
+            "es": "Gráfico de líneas del precio de cierre diario de bitcoin del 1 de septiembre al 3 de diciembre de 2026, que se mueve entre unos 75.000 y 87.000 dólares en septiembre y octubre y luego cae hasta unos 52.850 dólares, con una línea punteada hasta el mínimo del viernes en Kraken de unos 48.836 dólares, por debajo de la marca de 50.000 dólares",
+            "pt": "Gráfico de linhas do preço de fechamento diário do bitcoin de 1º de setembro a 3 de dezembro de 2026, oscilando entre cerca de US$ 75.000 e US$ 87.000 em setembro e outubro e depois caindo para cerca de US$ 52.850, com uma linha pontilhada até a mínima de sexta-feira na Kraken, de cerca de US$ 48.836, abaixo da marca de US$ 50.000",
+            "fr": "Graphique en courbe du cours de clôture quotidien du bitcoin du 1er septembre au 3 décembre 2026, évoluant entre environ 75 000 et 87 000 dollars en septembre et octobre, puis chutant à environ 52 850 dollars, avec une ligne pointillée jusqu'au plus bas de vendredi sur Kraken, environ 48 836 dollars, sous la barre des 50 000 dollars",
+            "de": "Liniendiagramm der täglichen Bitcoin-Schlusskurse vom 1. September bis 3. Dezember 2026: Bewegung zwischen etwa 75.000 und 87.000 Dollar im September und Oktober, dann Rückgang auf etwa 52.850 Dollar, mit gepunkteter Linie bis zum Freitagstief auf Kraken von etwa 48.836 Dollar, unter der Marke von 50.000 Dollar",
+            "ru": "Линейный график дневных цен закрытия биткоина с 1 сентября по 3 декабря 2026 года: колебания примерно от 75 000 до 87 000 долларов в сентябре и октябре, затем падение примерно до 52 850 долларов и пунктир до пятничного минимума на Kraken около 48 836 долларов, ниже отметки 50 000 долларов",
+            "tr": "Bitcoin'in 1 Eylül ile 3 Aralık 2026 arasındaki günlük kapanış fiyatlarını gösteren çizgi grafik: eylül ve ekimde yaklaşık 75.000 ile 87.000 dolar arasında seyir, ardından yaklaşık 52.850 dolara düşüş ve cuma günü Kraken'deki yaklaşık 48.836 dolarlık dibe uzanan, 50.000 dolar seviyesinin altına inen noktalı çizgi",
+            "id": "Grafik garis harga penutupan harian bitcoin dari 1 September hingga 3 Desember 2026, bergerak antara sekitar 75.000 dan 87.000 dolar pada September dan Oktober, lalu turun ke sekitar 52.850 dolar, dengan garis putus-putus ke titik terendah hari Jumat di Kraken sekitar 48.836 dolar, di bawah batas 50.000 dolar",
+            "ja": "2026年9月1日〜12月3日のビットコイン日次終値の折れ線グラフ。9月と10月は約7万5000〜8万7000ドルで推移した後、約5万2850ドルまで下落し、点線で金曜日のKrakenでの安値約4万8836ドル（5万ドルの節目を下回る）につながる",
+            "ko": "2026년 9월 1일부터 12월 3일까지 비트코인 일일 종가 선 그래프. 9~10월 약 7만 5,000~8만 7,000달러 사이에서 움직이던 가격이 약 5만 2,850달러까지 내려왔고, 점선은 5만 달러 아래인 금요일 크라켄 저점 약 4만 8,836달러로 이어진다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Binance daily closes via PlainBTC price history; Kraken XBT/USD (Dec. 4, 2026)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: bitcoin's low of about $48,836 on Kraken on Dec. 4, 2026, is about 61% below its record high of about $126,200 set on Oct. 6, 2025", {
+            "es": "Tarjeta de datos: el mínimo de bitcoin de unos 48.836 dólares en Kraken el 4 de diciembre de 2026 está alrededor de un 61 % por debajo de su máximo histórico de unos 126.200 dólares del 6 de octubre de 2025",
+            "pt": "Cartão de fatos: a mínima do bitcoin de cerca de US$ 48.836 na Kraken em 4 de dezembro de 2026 fica cerca de 61% abaixo da máxima histórica de cerca de US$ 126.200, registrada em 6 de outubro de 2025",
+            "fr": "Carte de faits : le plus bas du bitcoin d'environ 48 836 dollars sur Kraken le 4 décembre 2026 est inférieur d'environ 61 % à son record d'environ 126 200 dollars du 6 octobre 2025",
+            "de": "Faktenkarte: Das Bitcoin-Tief von etwa 48.836 Dollar auf Kraken am 4. Dezember 2026 liegt rund 61 % unter dem Rekordhoch von etwa 126.200 Dollar vom 6. Oktober 2025",
+            "ru": "Карточка с фактами: минимум биткоина около 48 836 долларов на Kraken 4 декабря 2026 года примерно на 61% ниже рекорда около 126 200 долларов, установленного 6 октября 2025 года",
+            "tr": "Bilgi kartı: bitcoin'in 4 Aralık 2026'da Kraken'de gördüğü yaklaşık 48.836 dolarlık dip, 6 Ekim 2025'te kırılan yaklaşık 126.200 dolarlık rekorun yaklaşık %61 altında",
+            "id": "Kartu fakta: harga terendah bitcoin sekitar 48.836 dolar di Kraken pada 4 Desember 2026 sekitar 61% di bawah rekor tertingginya sekitar 126.200 dolar pada 6 Oktober 2025",
+            "ja": "ファクトカード：2026年12月4日のKrakenでのビットコイン安値約4万8836ドルは、2025年10月6日の史上最高値約12万6200ドルを約61％下回る",
+            "ko": "팩트 카드: 2026년 12월 4일 크라켄에서 기록한 비트코인 저점 약 4만 8,836달러는 2025년 10월 6일 사상 최고가 약 12만 6,200달러보다 약 61% 낮다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Kraken XBT/USD; Binance daily candles via PlainBTC price history")},
+    ]
+
+
+def build_satoshi_era_moves_dec4():
+    """Compare card: P2PK (public key on chain) vs P2WSH (hash only), with the block 29,989 reward checked on
+    mempool.space (mined Dec. 16, 2009; spent in block 978,592 on Dec. 3, 2026, 07:58 UTC, 49.99999962 BTC to one
+    P2WSH output) + fact card: at least 2,900 BTC from 58 addresses (Whale Alert via Cointelegraph, Dec. 4, 2026)."""
+    d = OUT / SATOSHI_SLUG
+    cmp_ = make_compare_card(
+        d / "diagram-p2pk-vs-p2wsh-block-29989-reward",
+        "What the blockchain shows: old vs. new output",
+        "Old: P2PK (2009)", "New: P2WSH (2026)",
+        [("Shows", "The public key itself, readable by anyone", "Only a hash of the spending script"),
+         ("Example", "50 BTC reward, block 29,989, mined Dec. 16, 2009", "49.99999962 BTC, block 978,592, Dec. 3, 2026"),
+         ("Quantum", "Visible key: the theoretical target", "Key hidden until the coins are spent")],
+        footer="Source: mempool.space transaction data, checked by PlainBTC; Unchained",
+    )
+    fact = make_fact_card(
+        d / "fact-2900-btc-pre-2011-moved-58-addresses",
+        "Whale Alert · Dec. 3 to 4, 2026",
+        "2,900 BTC",
+        "At least this much bitcoin from 58 addresses moved after sitting untouched for nearly 17 years, up from 800 BTC at first count.",
+        footer="Source: Whale Alert data via Cointelegraph, Dec. 4, 2026",
+    )
+    return [
+        {"id": "diagram", "file": cmp_.name, "w": 1200, "h": 630, "kind": "compare",
+         "alt": alts("Comparison: an old P2PK output shows the public key itself on the blockchain, while a newer P2WSH output shows only a hash. Example: the 50 BTC reward from block 29,989, mined Dec. 16, 2009, moved to a P2WSH output in block 978,592 on Dec. 3, 2026", {
+            "es": "Comparación: una salida antigua P2PK muestra la propia clave pública en la cadena de bloques, mientras que una salida P2WSH más nueva solo muestra un hash. Ejemplo: la recompensa de 50 BTC del bloque 29.989, minado el 16 de diciembre de 2009, pasó a una salida P2WSH en el bloque 978.592 el 3 de diciembre de 2026",
+            "pt": "Comparação: uma saída antiga P2PK mostra a própria chave pública na blockchain, enquanto uma saída P2WSH mais nova mostra apenas um hash. Exemplo: a recompensa de 50 BTC do bloco 29.989, minerado em 16 de dezembro de 2009, foi para uma saída P2WSH no bloco 978.592 em 3 de dezembro de 2026",
+            "fr": "Comparaison : une ancienne sortie P2PK affiche la clé publique elle-même sur la blockchain, alors qu'une sortie P2WSH plus récente n'affiche qu'un hash. Exemple : la récompense de 50 BTC du bloc 29 989, miné le 16 décembre 2009, a été déplacée vers une sortie P2WSH dans le bloc 978 592 le 3 décembre 2026",
+            "de": "Vergleich: Ein alter P2PK-Output zeigt den öffentlichen Schlüssel selbst auf der Blockchain, ein neuerer P2WSH-Output nur einen Hash. Beispiel: Die Belohnung von 50 BTC aus Block 29.989, gemint am 16. Dezember 2009, wurde am 3. Dezember 2026 in Block 978.592 in einen P2WSH-Output verschoben",
+            "ru": "Сравнение: старый выход P2PK показывает в блокчейне сам публичный ключ, а более новый выход P2WSH показывает только хеш. Пример: награда 50 BTC за блок 29 989, добытый 16 декабря 2009 года, 3 декабря 2026 года перешла на выход P2WSH в блоке 978 592",
+            "tr": "Karşılaştırma: eski bir P2PK çıktısı blokzincirde açık anahtarın kendisini gösterir, daha yeni bir P2WSH çıktısı ise yalnızca bir hash gösterir. Örnek: 16 Aralık 2009'da kazılan 29.989 numaralı bloğun 50 BTC'lik ödülü, 3 Aralık 2026'da 978.592 numaralı blokta bir P2WSH çıktısına taşındı",
+            "id": "Perbandingan: output P2PK lama menampilkan kunci publik itu sendiri di blockchain, sedangkan output P2WSH yang lebih baru hanya menampilkan hash. Contoh: imbalan 50 BTC dari blok 29.989, ditambang 16 Desember 2009, dipindahkan ke output P2WSH di blok 978.592 pada 3 Desember 2026",
+            "ja": "比較図：古いP2PK形式の出力はブロックチェーン上に公開鍵そのものを示し、新しいP2WSH形式の出力はハッシュだけを示す。例：2009年12月16日に採掘されたブロック29,989の50 BTCの報酬が、2026年12月3日にブロック978,592でP2WSH出力へ移された",
+            "ko": "비교: 오래된 P2PK 출력은 블록체인에 공개키 자체를 보여 주고, 새로운 P2WSH 출력은 해시만 보여 준다. 예시: 2009년 12월 16일 채굴된 29,989번 블록의 50 BTC 보상이 2026년 12월 3일 978,592번 블록에서 P2WSH 출력으로 옮겨졌다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="mempool.space transaction data checked by PlainBTC; Unchained")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: at least 2,900 BTC from 58 addresses moved on Dec. 3 and 4, 2026, after sitting untouched for nearly 17 years, up from 800 BTC at the first count", {
+            "es": "Tarjeta de datos: al menos 2.900 BTC de 58 direcciones se movieron el 3 y 4 de diciembre de 2026 tras casi 17 años sin tocarse, frente a 800 BTC en el primer recuento",
+            "pt": "Cartão de fatos: pelo menos 2.900 BTC de 58 endereços se moveram em 3 e 4 de dezembro de 2026 depois de quase 17 anos parados, contra 800 BTC na primeira contagem",
+            "fr": "Carte de faits : au moins 2 900 BTC provenant de 58 adresses ont bougé les 3 et 4 décembre 2026 après près de 17 ans d'inactivité, contre 800 BTC au premier décompte",
+            "de": "Faktenkarte: Mindestens 2.900 BTC aus 58 Adressen wurden am 3. und 4. Dezember 2026 nach fast 17 Jahren ohne Bewegung verschoben, nach 800 BTC bei der ersten Zählung",
+            "ru": "Карточка с фактами: не менее 2 900 BTC с 58 адресов пришли в движение 3 и 4 декабря 2026 года после почти 17 лет неподвижности, при первом подсчете было 800 BTC",
+            "tr": "Bilgi kartı: yaklaşık 17 yıldır hiç dokunulmamış en az 2.900 BTC, 3 ve 4 Aralık 2026'da 58 adresten hareket etti; ilk sayımda bu rakam 800 BTC idi",
+            "id": "Kartu fakta: setidaknya 2.900 BTC dari 58 alamat berpindah pada 3 dan 4 Desember 2026 setelah hampir 17 tahun tidak tersentuh, naik dari 800 BTC pada hitungan pertama",
+            "ja": "ファクトカード：17年近く動いていなかった少なくとも2,900 BTCが2026年12月3〜4日に58のアドレスから移動した。最初の集計では800 BTCだった",
+            "ko": "팩트 카드: 약 17년 동안 움직이지 않던 최소 2,900 BTC가 2026년 12월 3~4일 58개 주소에서 이동했다. 처음 집계에서는 800 BTC였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Whale Alert data via Cointelegraph, Dec. 4, 2026")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026": "btc50k1204",
+    "satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026": "satoshi1204",
     "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": "etfcap1204",
     "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026": "mpsell1204",
     "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": "btcpq1203",
@@ -9083,7 +9208,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "etfcap1204":
+    if key == "btc50k1204":
+        figs = build_btc_below_50k_dec4()
+    elif key == "satoshi1204":
+        figs = build_satoshi_era_moves_dec4()
+    elif key == "etfcap1204":
         figs = build_btc_etf_capitulation_dec3()
     elif key == "mpsell1204":
         figs = build_metaplanet_sell_policy()

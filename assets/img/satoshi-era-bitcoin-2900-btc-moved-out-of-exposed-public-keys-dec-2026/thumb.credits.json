@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "mempool.space tx bb008701...ad9fe7",
+      "license": "Public blockchain data",
+      "url": "https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7",
+      "credit": "mempool.space"
+    },
+    {
+      "file": "Unchained, Dec. 3, 2026",
+      "license": "Facts cited",
+      "url": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/",
+      "credit": "Unchained"
+    },
+    {
+      "file": "Cointelegraph, Dec. 4, 2026",
+      "license": "Facts cited",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+      "credit": "Cointelegraph (Whale Alert data)"
+    }
+  ],
+  "note": "Editorial diagram from public blockchain data.",
+  "slug": "satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026",
+  "generated": "2026-12-04T19:05Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

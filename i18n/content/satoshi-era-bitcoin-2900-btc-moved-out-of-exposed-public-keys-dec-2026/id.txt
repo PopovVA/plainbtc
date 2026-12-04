@@ -1,0 +1,63 @@
+title: Sekitar 2.900 bitcoin era Satoshi bangun dan pindah dari kunci publik yang terbuka
+page_title: 2.900 bitcoin era Satoshi pindah dari kunci publik yang terbuka
+description: Setidaknya 2.900 BTC yang tidak bergerak selama hampir 17 tahun berpindah dalam sekitar 24 jam setelah peringatan kriptografi NSA, menurut data Whale Alert. Chainalysis menyebut koin-koin itu meninggalkan output yang menampilkan kunci publiknya. Ini artinya.
+og_description: Pemilik bitcoin yang ditambang pada 2009 dan 2010 memindahkan koin mereka ke jenis alamat yang lebih baru yang menyembunyikan kunci publik. Chainalysis menyebutnya pergerakan bitcoin pra-2011 terbesar dalam setidaknya dua tahun.
+label: Keamanan
+summary: Setidaknya 2.900 bitcoin yang tak tersentuh selama hampir 17 tahun berpindah dalam sekitar sehari, menurut data Whale Alert yang dikutip Cointelegraph. Chainalysis menyebut koin itu meninggalkan output lama yang menampilkan kunci publiknya, langkah yang dapat mengurangi paparan terhadap serangan kuantum di masa depan. Tidak ada tanda koin itu dijual.
+===
+
+Bitcoin yang tidak bergerak sejak tahun pertama jaringan tiba-tiba berpindah. Setidaknya <strong>2.900 BTC</strong> dari 58 alamat, senilai sekitar 150 juta dolar, berpindah dalam sedikit lebih dari 24 jam setelah tak tersentuh selama hampir 17 tahun, lapor [Cointelegraph](L1) pada 4 Desember 2026 dengan mengutip data Whale Alert. Hitungannya dimulai pada hari Kamis di 800 BTC dari 16 alamat.
+
+Perusahaan analitik blockchain Chainalysis mengatakan ini adalah pergerakan bitcoin pra-2011 terbesar dalam setidaknya dua tahun. Waktunya mencolok: transfer dimulai beberapa jam setelah NSA mendesak operator sistem keamanan nasional untuk mempercepat peralihan ke kriptografi yang tahan komputer kuantum.
+
+!takeaways
+- Setidaknya 2.900 BTC yang diam hampir 17 tahun berpindah dalam sekitar sehari, menurut data Whale Alert.
+- Koin meninggalkan output lama yang menampilkan kunci publik dan pindah ke output lebih baru yang menyembunyikan kunci di balik hash.
+- Chainalysis mengatakan langkah ini mengurangi paparan terhadap kemungkinan serangan kuantum di masa depan, tetapi tidak menjamin keamanan.
+- Analis mengatakan koin itu bukan dari dompet yang dikaitkan dengan Satoshi Nakamoto, dan tidak ada tanda koin itu dijual.
+
+## Apa yang berpindah dan kapan
+
+Banyak dari koin itu adalah imbalan penambangan awal. [Unchained](L2) menghitung 27 imbalan blok masing-masing 50 BTC, atau 1.350 BTC, yang ditambang antara 16 Desember 2009 dan 10 Januari 2010, di blok 29.989 hingga 33.935. Koin-koin itu berpindah dalam dua gelombang: 16 pada Rabu larut malam hingga Kamis dini hari waktu Timur AS, dan 11 lagi dari Kamis menjelang siang hingga sore. Setiap imbalan dikirim ke alamat barunya sendiri.
+
+PlainBTC memeriksa imbalan pertama dan terakhir itu di blockchain publik. Imbalan 50 BTC dari blok 29.989, yang ditambang pada 16 Desember 2009, dibelanjakan di blok 978.592 sekitar pukul 02.58 waktu Timur AS pada 3 Desember 2026, menurut [mempool.space](L3). Hampir semuanya, 49,99999962 BTC, masuk ke satu alamat baru berjenis pay-to-witness-script-hash (P2WSH). Imbalan dari blok 33.935 berpindah satu blok kemudian.
+
+!figure:diagram
+
+## Mengapa jenis alamat penting
+
+Output bitcoin tertua, yang disebut pay-to-public-key (P2PK), menuliskan kunci publik pemilik langsung di blockchain sehingga bisa dilihat siapa saja. Jenis alamat yang lebih baru biasanya hanya memublikasikan hash, semacam sidik jari kunci, sampai koin dibelanjakan. Secara teori, komputer kuantum yang cukup besar bisa menghitung kunci privat dari kunci publik yang terlihat. Hash memberi penyerang lebih sedikit bahan untuk diolah.
+
+"Koin-koin itu tidak lagi berada di output dengan kunci publik yang terbuka langsung. Meski tidak menjamin keamanan kuantum, ini mengurangi risikonya terhadap potensi kerentanan kuantum," kata Chainalysis, seperti dikutip Cointelegraph.
+
+Kekhawatiran meningkat pekan ini setelah NSA, badan keamanan siber CISA, dan kantor siber Gedung Putih menyatakan perusahaan AI telah mengungkap temuan yang memengaruhi sebagian kriptografi yang digunakan. Dalam [pernyataan bersama](L4), lembaga-lembaga itu menyatakan kemajuan ini tidak menimbulkan "ancaman langsung dan meluas".
+
+!figure:fact
+
+!mid_cta
+
+## Siapa yang memindahkan koin
+
+Pemiliknya tidak diketahui. André Dragosch, kepala riset Eropa di Bitwise, menulis di X bahwa transfer itu "tidak berasal dari dompet Patoshi" yang dikaitkan para peneliti dengan pencipta bitcoin, Satoshi Nakamoto, menurut Unchained. Analis on-chain Mignolet menulis bahwa "yang sudah terkonfirmasi adalah transfer dana antardompet, bukan penjualan." Pada pemeriksaan terakhir Unchained, tidak satu pun alamat baru itu mengirim koin ke tempat lain.
+
+Perusahaan juga melakukan hal yang sama. Perusahaan treasury bitcoin Twenty One Capital mengatakan membeli 93,59 BTC senilai 5 juta dolar saat aksi jual hari Kamis dan sedang memindahkan sekitar 88 BTC agar seluruh koinnya berada di alamat yang kunci publiknya belum terungkap. Gabor Gurbacs, pendiri OpenAssets, menyebut langkah seperti ini di X sebagai "kebersihan kriptografi yang proaktif".
+
+Salah satu pendiri Strategy, Michael Saylor, menambahkan bahwa "belum ada serangan AI atau kuantum yang praktis terhadap kriptografi Bitcoin yang didemonstrasikan secara publik."
+
+## Apa artinya bagi Anda
+
+Jika Anda menyimpan bitcoin di bursa seperti [Coinbase](REF), bursa yang mengelola kunci dan jenis alamat, jadi tidak ada yang perlu Anda pindahkan. Coinbase menyatakan peningkatan pascakuantum kini menjadi prioritas utamanya.
+
+Jika Anda memakai dompet sendiri, sebagian besar dompet modern sudah memberikan alamat baru untuk setiap pembayaran. Menggunakan ulang satu alamat untuk banyak pembayaran adalah kebiasaan yang sebaiknya ditinggalkan, karena membelanjakan dari sebuah alamat mengungkap kunci publiknya. Perlu dicatat, alamat Taproot (diawali bc1p) memang menampilkan kunci publik sesuai desainnya. Tidak perlu terburu-buru: tunggu panduan jelas dari pembuat dompet Anda. Waspadai siapa pun yang menghubungi Anda dan menawarkan untuk "memigrasikan" koin Anda ke dompet tahan kuantum. Itu modus penipuan klasik.
+
+## Yang perlu dipantau berikutnya
+
+- Apakah lebih banyak koin pra-2011 berpindah, dan apakah ada yang masuk ke bursa.
+- Usulan peningkatan pascakuantum dari pengembang Bitcoin Core, yang dijanjikan paling lambat akhir Januari 2027.
+- Detail resmi tentang kriptografi mana yang terdampak temuan AI.
+
+!soft: Latar belakang: [Pengembang Bitcoin Core menjanjikan usulan peningkatan pascakuantum paling lambat akhir Januari 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

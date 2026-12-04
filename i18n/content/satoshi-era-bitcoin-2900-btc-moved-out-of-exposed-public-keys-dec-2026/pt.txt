@@ -1,0 +1,63 @@
+title: Cerca de 2.900 bitcoins da era de Satoshi acordam e saem de chaves públicas expostas
+page_title: 2.900 bitcoins da era de Satoshi saem de chaves públicas expostas
+description: Pelo menos 2.900 BTC parados havia quase 17 anos se moveram em cerca de 24 horas após o alerta de criptografia da NSA, segundo dados da Whale Alert. A Chainalysis diz que as moedas saíram de saídas que mostram a chave pública. Entenda o que isso significa.
+og_description: Donos de bitcoins minerados em 2009 e 2010 estão movendo as moedas para tipos de endereço mais novos que escondem a chave pública. A Chainalysis chama isso de maior movimentação de bitcoins anteriores a 2011 em pelo menos dois anos.
+label: Segurança
+summary: Pelo menos 2.900 bitcoins intocados por quase 17 anos se moveram em cerca de um dia, segundo dados da Whale Alert citados pelo Cointelegraph. A Chainalysis diz que as moedas deixaram saídas antigas que mostram a chave pública, um passo que pode reduzir a exposição a futuros ataques quânticos. Nada indica que tenham sido vendidas.
+===
+
+Bitcoins que não se moviam desde o primeiro ano da rede de repente estão em movimento. Pelo menos <strong>2.900 BTC</strong> de 58 endereços, no valor de cerca de US$ 150 milhões, se moveram em pouco mais de 24 horas depois de quase 17 anos parados, informou o [Cointelegraph](L1) em 4 de dezembro de 2026, com base em dados da Whale Alert. A contagem começou na quinta-feira em 800 BTC de 16 endereços.
+
+A empresa de análise de blockchain Chainalysis disse que foi a maior movimentação de bitcoins anteriores a 2011 em pelo menos dois anos. O momento chama a atenção: as transferências começaram horas depois de a NSA pedir aos operadores de sistemas de segurança nacional que acelerassem a migração para criptografia resistente a computação quântica.
+
+!takeaways
+- Pelo menos 2.900 BTC parados por quase 17 anos se moveram em cerca de um dia, segundo dados da Whale Alert.
+- As moedas deixaram saídas antigas que mostram a chave pública e foram para saídas mais novas que a escondem atrás de um hash.
+- A Chainalysis diz que isso reduz a exposição a possíveis ataques quânticos futuros, mas não garante segurança.
+- Analistas disseram que as moedas não vieram de carteiras ligadas a Satoshi Nakamoto, e nada indica que tenham sido vendidas.
+
+## O que se moveu e quando
+
+Muitas das moedas são antigas recompensas de mineração. A [Unchained](L2) contou 27 recompensas de bloco de 50 BTC cada, ou 1.350 BTC, mineradas entre 16 de dezembro de 2009 e 10 de janeiro de 2010, nos blocos 29.989 a 33.935. Elas se moveram em duas levas: 16 entre a noite de quarta e a madrugada de quinta, no horário do leste dos EUA, e mais 11 do fim da manhã de quinta até a tarde. Cada recompensa foi para um endereço novo próprio.
+
+A PlainBTC verificou a primeira e a última dessas recompensas na blockchain pública. A recompensa de 50 BTC do bloco 29.989, minerado em 16 de dezembro de 2009, foi gasta no bloco 978.592 por volta das 2h58 no horário do leste dos EUA em 3 de dezembro de 2026, segundo o [mempool.space](L3). Quase tudo, 49,99999962 BTC, foi para um único endereço novo do tipo pay-to-witness-script-hash (P2WSH). A recompensa do bloco 33.935 se moveu um bloco depois.
+
+!figure:diagram
+
+## Por que o tipo de endereço importa
+
+As saídas mais antigas do bitcoin, chamadas pay-to-public-key (P2PK), gravam a chave pública do dono diretamente na blockchain, à vista de qualquer um. Tipos de endereço mais novos costumam publicar apenas um hash, uma espécie de impressão digital da chave, até que as moedas sejam gastas. Em teoria, um computador quântico grande o bastante poderia descobrir uma chave privada a partir de uma chave pública visível. Um hash dá ao atacante menos com que trabalhar.
+
+"As moedas não estão mais em saídas com chaves públicas diretamente expostas. Embora isso não garanta segurança quântica, reduz seus riscos diante de possíveis vulnerabilidades quânticas", disse a Chainalysis, segundo o Cointelegraph.
+
+A preocupação aumentou nesta semana depois que a NSA, a agência de cibersegurança CISA e o escritório cibernético da Casa Branca disseram que empresas de IA haviam revelado descobertas que afetam parte da criptografia em uso. Na [declaração conjunta](L4), as agências disseram que esses avanços não representam "uma ameaça imediata e generalizada".
+
+!figure:fact
+
+!mid_cta
+
+## Quem está movendo as moedas
+
+Os donos são desconhecidos. André Dragosch, chefe de pesquisa da Bitwise para a Europa, disse no X que as transferências "não se originam das carteiras Patoshi", que pesquisadores ligam ao criador do bitcoin, Satoshi Nakamoto, segundo a Unchained. O analista on-chain Mignolet escreveu que "o que foi confirmado é uma transferência de fundos entre carteiras, não uma venda". Na última verificação da Unchained, nenhum dos novos endereços havia enviado moedas adiante.
+
+Empresas estão fazendo o mesmo. A empresa de tesouraria em bitcoin Twenty One Capital disse que comprou 93,59 BTC por US$ 5 milhões durante a liquidação de quinta-feira e que está movendo cerca de 88 BTC para que todas as suas moedas fiquem em endereços cujas chaves públicas não foram reveladas. Gabor Gurbacs, fundador da OpenAssets, chamou esses movimentos no X de "higiene criptográfica proativa".
+
+O cofundador da Strategy, Michael Saylor, acrescentou que "nenhum ataque prático de IA ou quântico contra a criptografia do Bitcoin foi demonstrado publicamente".
+
+## O que isso significa para você
+
+Se você guarda bitcoin em uma corretora como a [Coinbase](REF), a corretora cuida das chaves e dos tipos de endereço, então não há nada para você mover. A Coinbase disse que as atualizações pós-quânticas agora são sua prioridade máxima.
+
+Se você usa sua própria carteira, a maioria das carteiras modernas já gera um endereço novo para cada pagamento. Reutilizar um mesmo endereço para muitos pagamentos é um hábito que vale abandonar, porque gastar a partir de um endereço revela a chave pública dele. Note que endereços Taproot (que começam com bc1p) mostram uma chave pública por padrão. Não é preciso correr: espere orientações claras do fabricante da sua carteira. Desconfie muito de quem entrar em contato oferecendo "migrar" suas moedas para uma carteira à prova de computação quântica. É uma armadilha clássica de golpe.
+
+## O que observar agora
+
+- Se mais moedas anteriores a 2011 vão se mover e se alguma chega a corretoras.
+- As propostas de atualização pós-quântica dos desenvolvedores do Bitcoin Core, prometidas até o fim de janeiro de 2027.
+- Qualquer detalhe oficial sobre qual criptografia é afetada pelas descobertas da IA.
+
+!soft: Contexto: [Desenvolvedores do Bitcoin Core prometem propostas de atualização pós-quântica até o fim de janeiro de 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

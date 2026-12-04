@@ -1,0 +1,63 @@
+title: Satoshi döneminden yaklaşık 2.900 bitcoin uyandı ve açıkta kalan açık anahtarlardan taşındı
+page_title: Satoshi döneminden 2.900 bitcoin açık anahtarlardan taşındı
+description: Whale Alert verilerine göre yaklaşık 17 yıldır hareketsiz duran en az 2.900 BTC, NSA'nın kriptografi uyarısının ardından yaklaşık 24 saatte taşındı. Chainalysis, coinlerin açık anahtarı gösteren çıktılardan ayrıldığını söylüyor. Ne anlama geldiğini anlatıyoruz.
+og_description: 2009 ve 2010'da kazılan bitcoinlerin sahipleri coinlerini açık anahtarı gizleyen daha yeni adres türlerine taşıyor. Chainalysis bunu en az iki yılın 2011 öncesi bitcoinlerdeki en büyük hareketi olarak nitelendiriyor.
+label: Güvenlik
+summary: Cointelegraph'ın aktardığı Whale Alert verilerine göre yaklaşık 17 yıldır dokunulmamış en az 2.900 bitcoin yaklaşık bir günde taşındı. Chainalysis, coinlerin açık anahtarı gösteren eski çıktılardan ayrıldığını, bunun gelecekteki kuantum saldırılarına karşı riski azaltabileceğini söylüyor. Satıldıklarına dair bir işaret yok.
+===
+
+Ağın ilk yılından beri hareket etmeyen bitcoinler aniden yer değiştiriyor. [Cointelegraph](L1), 4 Aralık 2026'da Whale Alert verilerine dayanarak, yaklaşık 17 yıldır dokunulmamış, 58 adresteki en az <strong>2.900 BTC'nin</strong> 24 saati biraz aşan bir sürede taşındığını bildirdi. Bu coinlerin değeri yaklaşık 150 milyon dolar. Sayım perşembe günü 16 adresteki 800 BTC ile başlamıştı.
+
+Blokzincir analiz şirketi Chainalysis, bunun en az iki yıldır 2011 öncesi bitcoinlerde görülen en büyük hareket olduğunu söyledi. Zamanlama dikkat çekici: Transferler, NSA'nın ulusal güvenlik sistemlerini işletenlere kuantuma dayanıklı kriptografiye geçişi hızlandırma çağrısından birkaç saat sonra başladı.
+
+!takeaways
+- Whale Alert verilerine göre yaklaşık 17 yıldır hareketsiz duran en az 2.900 BTC yaklaşık bir günde taşındı.
+- Coinler açık anahtarı gösteren eski çıktılardan ayrılıp anahtarı bir hash'in arkasına gizleyen daha yeni çıktılara geçti.
+- Chainalysis'e göre bu, gelecekteki olası kuantum saldırılarına karşı riski azaltıyor ama güvenliği garanti etmiyor.
+- Analistler coinlerin Satoshi Nakamoto ile ilişkilendirilen cüzdanlardan gelmediğini söyledi; satıldıklarına dair bir işaret de yok.
+
+## Ne taşındı ve ne zaman
+
+Coinlerin çoğu eski madencilik ödülleri. [Unchained](L2), 16 Aralık 2009 ile 10 Ocak 2010 arasında 29.989 ile 33.935 numaralı bloklarda kazılan, her biri 50 BTC'lik 27 blok ödülü, yani toplam 1.350 BTC saydı. Ödüller iki dalgada taşındı: ABD Doğu saatiyle çarşamba gecesinden perşembe sabahına kadar 16, perşembe öğleye doğru başlayıp öğleden sonraya kadar 11 tane daha. Her ödül kendi yeni adresine gitti.
+
+PlainBTC bu ödüllerin ilkini ve sonuncusunu herkese açık blokzincirde kontrol etti. [mempool.space](L3) verilerine göre 16 Aralık 2009'da kazılan 29.989 numaralı bloğun 50 BTC'lik ödülü, 3 Aralık 2026'da ABD Doğu saatiyle yaklaşık 02.58'de 978.592 numaralı blokta harcandı. Neredeyse tamamı, yani 49,99999962 BTC, pay-to-witness-script-hash (P2WSH) türünde tek bir yeni adrese gitti. 33.935 numaralı bloğun ödülü bir blok sonra taşındı.
+
+!figure:diagram
+
+## Adres türü neden önemli
+
+Bitcoin'in en eski çıktıları olan pay-to-public-key (P2PK), sahibinin açık anahtarını doğrudan blokzincire, herkesin görebileceği şekilde yazar. Daha yeni adres türleri ise coinler harcanana kadar genellikle yalnızca bir hash, yani anahtarın bir tür parmak izini yayımlar. Teoride yeterince büyük bir kuantum bilgisayar, görünür bir açık anahtardan özel anahtarı hesaplayabilir. Bir hash, saldırgana üzerinde çalışabileceği daha az şey bırakır.
+
+Cointelegraph'ın aktardığına göre Chainalysis, "Coinler artık açık anahtarları doğrudan görünen çıktılarda durmuyor. Bu kuantum güvenliğini garanti etmese de olası kuantum açıklarına karşı risklerini azaltıyor" dedi.
+
+Endişe bu hafta NSA, siber güvenlik ajansı CISA ve Beyaz Saray siber ofisinin, yapay zekâ şirketlerinin kullanılan kriptografinin bir kısmını etkileyen keşifler açıkladığını duyurmasıyla arttı. Kurumlar [ortak açıklamada](L4) bu gelişmelerin "acil ve yaygın bir tehdit" oluşturmadığını söyledi.
+
+!figure:fact
+
+!mid_cta
+
+## Coinleri kim taşıyor
+
+Sahipleri bilinmiyor. Unchained'in aktardığına göre Bitwise'ın Avrupa araştırma başkanı André Dragosch X'te transferlerin, araştırmacıların bitcoin'in yaratıcısı Satoshi Nakamoto ile ilişkilendirdiği "Patoshi cüzdanlarından gelmediğini" yazdı. Zincir üstü analist Mignolet ise "doğrulanan şey cüzdanlar arasında bir fon transferi, satış değil" diye yazdı. Unchained'in son kontrolünde yeni adreslerin hiçbiri coinleri başka bir yere göndermemişti.
+
+Şirketler de aynısını yapıyor. Bitcoin hazine şirketi Twenty One Capital, perşembe günkü satış dalgası sırasında 5 milyon dolara 93,59 BTC aldığını ve tüm coinlerinin açık anahtarı ifşa edilmemiş adreslerde durması için yaklaşık 88 BTC'yi taşıdığını açıkladı. OpenAssets'in kurucusu Gabor Gurbacs, X'te bu adımları "proaktif kriptografik hijyen" olarak nitelendirdi.
+
+Strategy'nin kurucu ortağı Michael Saylor da "Bitcoin'in kriptografisine yönelik pratik bir yapay zekâ ya da kuantum saldırısı kamuya açık şekilde gösterilmedi" diye ekledi.
+
+## Bu sizin için ne anlama geliyor
+
+Bitcoin'inizi [Coinbase](REF) gibi bir borsada tutuyorsanız anahtarları ve adres türlerini borsa yönetir; sizin taşımanız gereken bir şey yok. Coinbase, kuantum sonrası yükseltmelerin artık en büyük önceliği olduğunu söyledi.
+
+Kendi cüzdanınızı kullanıyorsanız, modern cüzdanların çoğu zaten her ödeme için yeni bir adres verir. Tek bir adresi birçok ödeme için tekrar kullanmak bırakılması gereken bir alışkanlık, çünkü bir adresten harcama yapmak o adresin açık anahtarını ortaya çıkarır. Taproot adreslerinin (bc1p ile başlayanlar) tasarım gereği bir açık anahtar gösterdiğini unutmayın. Acele etmeye gerek yok: cüzdan üreticinizden net bir yönlendirme bekleyin. Sizinle iletişime geçip coinlerinizi kuantuma dayanıklı bir cüzdana "taşımayı" teklif eden herkese karşı çok dikkatli olun. Bu klasik bir dolandırıcılık kurgusudur.
+
+## Bundan sonra neye bakmalı
+
+- 2011 öncesine ait başka coinlerin taşınıp taşınmayacağı ve bunlardan herhangi birinin borsalara ulaşıp ulaşmayacağı.
+- Bitcoin Core geliştiricilerinin Ocak 2027 sonuna kadar sözü verilen kuantum sonrası yükseltme önerileri.
+- Yapay zekâ keşiflerinin hangi kriptografiyi etkilediğine dair resmî ayrıntılar.
+
+!soft: Arka plan: [Bitcoin Core geliştiricileri kuantum sonrası yükseltme önerilerini Ocak 2027 sonuna kadar hazırlamayı vaat etti](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

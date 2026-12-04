@@ -1,0 +1,63 @@
+title: About 2,900 Satoshi-era bitcoin wake up and move out of exposed public keys
+page_title: 2,900 Satoshi-era bitcoin move out of exposed public keys
+description: At least 2,900 BTC that sat untouched for nearly 17 years moved in about 24 hours after the NSA's cryptography warning, Whale Alert data shows. Chainalysis says the coins left outputs that show their public keys. Here is what that means.
+og_description: Owners of bitcoin mined in 2009 and 2010 are moving their coins into newer address types that hide the public key. Chainalysis calls it the biggest move of pre-2011 bitcoin in at least two years.
+label: Security
+summary: At least 2,900 bitcoin untouched for nearly 17 years moved in about a day, according to Whale Alert data cited by Cointelegraph. Chainalysis says the coins left old outputs that show their public keys, a step that may reduce exposure to future quantum attacks. Nothing shows the coins were sold.
+===
+
+Bitcoin that had not moved since the network's first year is suddenly on the move. At least <strong>2,900 BTC</strong> from 58 addresses, worth about $150 million, moved in just over 24 hours after sitting untouched for nearly 17 years, [Cointelegraph](L1) reported on Dec. 4, 2026, citing data from Whale Alert. The tally started at 800 BTC from 16 addresses on Thursday.
+
+Blockchain analytics firm Chainalysis said it was the largest movement of pre-2011 bitcoin in at least two years. The timing stands out: the transfers began hours after the NSA urged operators of national security systems to speed up their move to quantum-resistant cryptography.
+
+!takeaways
+- At least 2,900 BTC that sat still for nearly 17 years moved in about a day, Whale Alert data shows.
+- The coins left old outputs that show their public keys and moved to newer ones that hide the key behind a hash.
+- Chainalysis says this reduces exposure to possible future quantum attacks but does not guarantee safety.
+- Analysts said the coins did not come from wallets linked to Satoshi Nakamoto, and nothing shows they were sold.
+
+## What moved, and when
+
+Many of the coins are early mining rewards. [Unchained](L2) counted 27 block rewards of 50 BTC each, or 1,350 BTC, mined between Dec. 16, 2009, and Jan. 10, 2010, in blocks 29,989 to 33,935. They moved in two bursts: 16 overnight from late Wednesday to early Thursday, Eastern time, and 11 more from late Thursday morning into the afternoon. Every reward went to its own new address.
+
+PlainBTC checked the first and last of those rewards on the public blockchain. The 50 BTC reward from block 29,989, mined on Dec. 16, 2009, was spent in block 978,592 at about 2:58 a.m. Eastern time on Dec. 3, 2026, according to [mempool.space](L3). Almost all of it, 49.99999962 BTC, went to a single new address of the pay-to-witness-script-hash (P2WSH) type. The reward from block 33,935 moved one block later.
+
+!figure:diagram
+
+## Why the address type matters
+
+The oldest bitcoin outputs, called pay-to-public-key (P2PK), write the owner's public key directly on the blockchain for anyone to see. Newer address types usually publish only a hash, a kind of fingerprint of the key, until the coins are spent. In theory, a large enough quantum computer could work out a private key from a visible public key. A hash gives an attacker less to work with.
+
+"The coins no longer sit in outputs with directly exposed public keys. While it does not guarantee quantum safety, it reduces their risks to potential quantum vulnerabilities," Chainalysis said, as quoted by Cointelegraph.
+
+The concern grew this week after the NSA, the cyber agency CISA and the White House cyber office said AI companies had disclosed discoveries affecting some cryptography in use. In their [joint statement](L4), the agencies said these advances do not present "an immediate and widespread threat."
+
+!figure:fact
+
+!mid_cta
+
+## Who is moving coins
+
+The owners are unknown. André Dragosch, European head of research at Bitwise, said on X that the transfers were "not originating from the Patoshi wallets" that researchers link to bitcoin's creator, Satoshi Nakamoto, according to Unchained. On-chain analyst Mignolet wrote that "what has been confirmed is a transfer of funds between wallets, not a sale." At Unchained's last check, none of the new addresses had sent coins onward.
+
+Companies are doing the same. Bitcoin treasury firm Twenty One Capital said it bought 93.59 BTC for $5 million during Thursday's selloff and is moving about 88 BTC so that all its coins sit in addresses whose public keys have not been revealed. Gabor Gurbacs, founder of OpenAssets, called such moves "proactive cryptographic hygiene" on X.
+
+Strategy co-founder Michael Saylor added that "no practical AI or quantum attack on Bitcoin's cryptography has been publicly demonstrated."
+
+## What it means for you
+
+If you hold bitcoin on an exchange such as [Coinbase](REF), the exchange manages the keys and the address types, so there is nothing for you to move. Coinbase has said post-quantum upgrades are now its top priority.
+
+If you use your own wallet, most modern wallets already give you a fresh address for each payment. Reusing one address for many payments is a habit worth breaking, because spending from an address reveals its public key. Note that Taproot addresses (starting with bc1p) show a public key by design. There is no need to rush: wait for clear guidance from your wallet maker. Be very careful with anyone who contacts you offering to "migrate" your coins to a quantum-safe wallet. That is a classic scam setup.
+
+## What to watch next
+
+- Whether more pre-2011 coins move, and whether any reach exchanges.
+- Bitcoin Core developers' post-quantum upgrade proposals, promised by the end of January 2027.
+- Any detail from officials on which cryptography the AI discoveries affect.
+
+!soft: Background: [Bitcoin Core developers promise post-quantum upgrade proposals by January 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure
