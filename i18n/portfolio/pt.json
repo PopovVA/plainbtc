@@ -6,11 +6,26 @@
   "h1": "Rastreador de carteira cripto",
   "lead": "Adicione suas compras, vendas e transferências, ou importe da Coinbase ou da CoinMarketCap, e veja quanto suas criptos valem agora, quanto você pagou e quanto ganhou ou perdeu.",
   "features": [
-    ["Preços ao vivo de cerca de 400 moedas", "Todas as moedas negociadas em dólar na Coinbase, do Bitcoin e do Ether às novas listagens, atualizadas a cada 30 segundos."],
-    ["Lucro e prejuízo calculados direito", "Preço médio de compra, lucro realizado nas vendas e não realizado no que você ainda tem, por moeda e para a carteira toda."],
-    ["Importe da Coinbase e da CoinMarketCap", "Envie o CSV baixado da Coinbase ou exportado da CoinMarketCap; outros CSV também funcionam, basta associar as colunas."],
-    ["Várias carteiras", "Separe corretoras, carteiras ou estratégias e veja tudo junto."],
-    ["Exporte quando quiser", "Baixe suas transações e ativos em CSV. Os dados são seus, e a conta pode ser excluída com um clique."]
+    [
+      "Preços ao vivo de cerca de 400 moedas",
+      "Todas as moedas negociadas em dólar na Coinbase, do Bitcoin e do Ether às novas listagens, atualizadas a cada 30 segundos."
+    ],
+    [
+      "Lucro e prejuízo calculados direito",
+      "Preço médio de compra, lucro realizado nas vendas e não realizado no que você ainda tem, por moeda e para a carteira toda."
+    ],
+    [
+      "Importação automática da Coinbase e de carteiras",
+      "Conecte a Coinbase com uma chave só de leitura ou adicione um endereço Bitcoin, Ethereum ou de camada 2, e as novas operações chegam sozinhas. CSVs da Coinbase, CoinMarketCap e outros continuam funcionando."
+    ],
+    [
+      "Várias carteiras",
+      "Separe corretoras, carteiras ou estratégias e veja tudo junto."
+    ],
+    [
+      "Exporte quando quiser",
+      "Baixe suas transações e ativos em CSV. Os dados são seus, e a conta pode ser excluída com um clique."
+    ]
   ],
   "h2_how": "Como importar suas transações",
   "how": [
@@ -20,11 +35,26 @@
   ],
   "h2_faq": "Perguntas e respostas",
   "faq": [
-    ["O rastreador de carteira é grátis?", "Sim. Não há plano pago nem anúncios no rastreador. Você só precisa de um e-mail para entrar."],
-    ["Vocês precisam de acesso à minha conta na corretora?", "Não. Você nunca nos dá chave de API nem senha. Você mesmo adiciona as transações ou envia um CSV baixado."],
-    ["Como o lucro e o prejuízo são calculados?", "Pelo método do custo médio, como na CoinMarketCap: cada compra ajusta o preço médio de compra, uma venda registra a diferença entre o preço de venda e essa média como lucro realizado, e o que você ainda tem é avaliado pelo preço atual."],
-    ["De onde vêm os preços?", "Dos dados públicos de mercado da Coinbase, atualizados a cada 30 segundos. Os gráficos usam candles diários e por hora da OKX, Binance e Coinbase."],
-    ["Como apago meus dados?", "Entre e toque em Excluir conta: a conta, suas carteiras e todas as transações são apagadas para sempre."]
+    [
+      "O rastreador de carteira é grátis?",
+      "Sim. Não há plano pago nem anúncios no rastreador. Você só precisa de um e-mail para entrar."
+    ],
+    [
+      "Vocês precisam de acesso à minha conta na corretora?",
+      "Nunca uma senha. Para importar automaticamente da Coinbase você pode fornecer uma chave de API só de leitura: verificamos que ela não pode negociar nem transferir e a guardamos criptografada. Carteiras precisam só do endereço público. Ou adicione as transações você mesmo ou envie um CSV."
+    ],
+    [
+      "Como o lucro e o prejuízo são calculados?",
+      "Pelo método do custo médio, como na CoinMarketCap: cada compra ajusta o preço médio de compra, uma venda registra a diferença entre o preço de venda e essa média como lucro realizado, e o que você ainda tem é avaliado pelo preço atual."
+    ],
+    [
+      "De onde vêm os preços?",
+      "Dos dados públicos de mercado da Coinbase, atualizados a cada 30 segundos. Os gráficos usam candles diários e por hora da OKX, Binance e Coinbase."
+    ],
+    [
+      "Como apago meus dados?",
+      "Entre e toque em Excluir conta: a conta, suas carteiras e todas as transações são apagadas para sempre."
+    ]
   ],
   "not_advice": "<strong>Não é recomendação financeira nem fiscal.</strong> Os números são estimativas com base nas transações que você informa e em preços de mercado que podem atrasar. Confira valores importantes com os extratos da corretora.",
   "app": {
@@ -67,7 +97,11 @@
     "allocation": "Distribuição",
     "other": "Outras",
     "chart_empty": "O gráfico aparece quando você adiciona transações.",
-    "p_24h": "24 h", "p_7d": "7 d", "p_30d": "30 d", "p_90d": "90 d", "p_1y": "1 a",
+    "p_24h": "24 h",
+    "p_7d": "7 d",
+    "p_30d": "30 d",
+    "p_90d": "90 d",
+    "p_1y": "1 a",
     "assets": "Ativos",
     "col_name": "Nome",
     "col_price": "Preço",
@@ -112,7 +146,14 @@
     "choose_file": "Escolha um arquivo CSV ou solte aqui",
     "detected": "Formato: {source}, {rows} linhas.",
     "columns": "Colunas",
-    "map_sym": "Moeda", "map_type": "Tipo", "map_qty": "Quantidade", "map_price": "Preço por moeda", "map_total": "Total", "map_fee": "Taxa", "map_date": "Data", "map_note": "Nota",
+    "map_sym": "Moeda",
+    "map_type": "Tipo",
+    "map_qty": "Quantidade",
+    "map_price": "Preço por moeda",
+    "map_total": "Total",
+    "map_fee": "Taxa",
+    "map_date": "Data",
+    "map_note": "Nota",
     "will_import": "transações para importar",
     "coins_found": "Moedas",
     "unknown_coins": "Sem preço ao vivo para: {coins}. Elas são importadas, mas o valor aparece como 0 até a Coinbase listá-las.",
@@ -154,6 +195,45 @@
     "err_number": "Confira os números.",
     "err_price": "Informe o preço por moeda.",
     "err_csv": "Isto não parece um CSV de transações.",
-    "err_mapping": "Escolha pelo menos as colunas de moeda, quantidade e data."
+    "err_mapping": "Escolha pelo menos as colunas de moeda, quantidade e data.",
+    "connect": "Conectar",
+    "connect_title": "Conectar uma corretora ou carteira",
+    "connect_text": "Novas operações e transferências chegam sozinhas: sempre que você abre esta página e ao tocar em Sincronizar.",
+    "tab_wallet": "Endereço de carteira",
+    "cb_step1": "Abra {portal}, entre com sua conta Coinbase e vá em API Keys → Secret API Keys → Create API key.",
+    "cb_step2": "Em Advanced settings escolha o algoritmo de assinatura ECDSA e deixe apenas a permissão View. Chaves que podem negociar ou transferir são recusadas.",
+    "cb_step3": "Toque em Create e baixe o arquivo da chave (cdp_api_key.json).",
+    "cb_step4": "Escolha esse arquivo abaixo ou cole o conteúdo dele.",
+    "cb_choose": "Escolher cdp_api_key.json",
+    "cb_file": "Conteúdo do arquivo da chave",
+    "cb_replace": "Remover desta carteira as operações da Coinbase importadas por CSV (senão contariam em dobro)",
+    "cb_safety": "Verificamos que a chave só pode visualizar e a guardamos criptografada. Ela não pode negociar nem movimentar fundos. Ao desconectar ela é apagada, e você também pode revogá-la na Coinbase a qualquer momento.",
+    "wallet": "Carteira",
+    "wallet_network": "Rede",
+    "wallet_address": "Endereço",
+    "wallet_label": "Nome (opcional)",
+    "wallet_note": "Só o endereço público, nunca uma frase-semente ou chave privada. Bitcoin e Litecoin: um endereço (xpub ainda não é suportado). Ethereum e redes de camada 2: a moeda da rede e tokens com preço de mercado.",
+    "connect_into": "Carteira",
+    "connect_btn": "Conectar e carregar",
+    "checking": "Verificando…",
+    "connections": "Conexões",
+    "sync": "Sincronizar",
+    "syncing": "Sincronizando… {n} adicionadas",
+    "synced_n": "Sincronização concluída: {n} transações novas.",
+    "synced_ago": "atualizado {time}",
+    "synced_never": "ainda não sincronizado",
+    "disconnect": "Desconectar",
+    "confirm_disconnect": "Desconectar \"{name}\"? A chave salva será apagada.",
+    "purge_too": "Apagar também as transações importadas por esta conexão?",
+    "status_auth_failed": "A Coinbase recusou a chave, conecte de novo",
+    "status_error": "A sincronização falhou, tentaremos mais tarde",
+    "err_key_format": "Não foi possível ler a chave. Use o arquivo cdp_api_key.json de uma chave ECDSA.",
+    "err_key_rejected": "A Coinbase não aceitou esta chave. Verifique se ela ainda existe e foi criada com o algoritmo ECDSA.",
+    "err_key_not_readonly": "Esta chave pode negociar ou transferir fundos. Crie uma chave só com a permissão View.",
+    "err_bad_address": "Isto não parece um endereço da rede escolhida.",
+    "err_exists": "Isto já está conectado.",
+    "err_too_many_connections": "Você pode conectar até 10 corretoras e carteiras.",
+    "err_sync_not_configured": "A importação automática não está disponível agora.",
+    "err_upstream": "A Coinbase não respondeu. Tente de novo em um minuto."
   }
 }

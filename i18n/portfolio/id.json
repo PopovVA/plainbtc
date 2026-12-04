@@ -6,11 +6,26 @@
   "h1": "Pelacak portofolio kripto",
   "lead": "Tambahkan pembelian, penjualan, dan transfer Anda, atau impor dari Coinbase atau CoinMarketCap, lalu lihat berapa nilai kripto Anda sekarang, berapa yang Anda bayar, dan berapa untung atau rugi Anda.",
   "features": [
-    ["Harga langsung sekitar 400 koin", "Semua koin yang diperdagangkan Coinbase dalam dolar AS, dari Bitcoin dan Ether hingga listing baru, diperbarui setiap 30 detik."],
-    ["Untung dan rugi dihitung dengan benar", "Harga beli rata-rata, keuntungan terealisasi dari penjualan dan belum terealisasi dari yang masih Anda pegang, per koin dan untuk seluruh portofolio."],
-    ["Impor dari Coinbase dan CoinMarketCap", "Unggah CSV yang Anda unduh dari Coinbase atau ekspor dari CoinMarketCap; CSV lain juga bisa, cukup cocokkan kolomnya."],
-    ["Beberapa portofolio", "Pisahkan bursa, dompet, atau strategi dan lihat semuanya sekaligus."],
-    ["Ekspor kapan saja", "Unduh transaksi dan aset Anda sebagai CSV. Data tetap milik Anda, dan akun bisa dihapus dengan satu klik."]
+    [
+      "Harga langsung sekitar 400 koin",
+      "Semua koin yang diperdagangkan Coinbase dalam dolar AS, dari Bitcoin dan Ether hingga listing baru, diperbarui setiap 30 detik."
+    ],
+    [
+      "Untung dan rugi dihitung dengan benar",
+      "Harga beli rata-rata, keuntungan terealisasi dari penjualan dan belum terealisasi dari yang masih Anda pegang, per koin dan untuk seluruh portofolio."
+    ],
+    [
+      "Impor otomatis dari Coinbase dan dompet",
+      "Hubungkan Coinbase dengan kunci hanya-baca atau tambahkan alamat dompet Bitcoin, Ethereum, atau layer-2, dan transaksi baru masuk dengan sendirinya. CSV dari Coinbase, CoinMarketCap, dan lainnya tetap bisa dipakai."
+    ],
+    [
+      "Beberapa portofolio",
+      "Pisahkan bursa, dompet, atau strategi dan lihat semuanya sekaligus."
+    ],
+    [
+      "Ekspor kapan saja",
+      "Unduh transaksi dan aset Anda sebagai CSV. Data tetap milik Anda, dan akun bisa dihapus dengan satu klik."
+    ]
   ],
   "h2_how": "Cara mengimpor transaksi Anda",
   "how": [
@@ -20,11 +35,26 @@
   ],
   "h2_faq": "Tanya jawab",
   "faq": [
-    ["Apakah pelacak portofolio ini gratis?", "Ya. Tidak ada paket berbayar dan tidak ada iklan di pelacak. Anda hanya perlu alamat email untuk masuk."],
-    ["Apakah Anda perlu akses ke akun bursa saya?", "Tidak. Anda tidak pernah memberi kami kunci API atau kata sandi. Anda menambahkan transaksi sendiri atau mengunggah CSV yang Anda unduh."],
-    ["Bagaimana untung dan rugi dihitung?", "Dengan metode biaya rata-rata, seperti CoinMarketCap: setiap pembelian menyesuaikan harga beli rata-rata, penjualan mencatat selisih harga jual dan rata-rata itu sebagai keuntungan terealisasi, dan sisa koin dinilai dengan harga saat ini."],
-    ["Dari mana harga berasal?", "Dari data pasar publik Coinbase, diperbarui setiap 30 detik. Grafik memakai candle harian dan per jam dari OKX, Binance, dan Coinbase."],
-    ["Bagaimana cara menghapus data saya?", "Masuk lalu tekan Hapus akun: akun, portofolionya, dan semua transaksi dihapus selamanya."]
+    [
+      "Apakah pelacak portofolio ini gratis?",
+      "Ya. Tidak ada paket berbayar dan tidak ada iklan di pelacak. Anda hanya perlu alamat email untuk masuk."
+    ],
+    [
+      "Apakah Anda perlu akses ke akun bursa saya?",
+      "Tidak pernah kata sandi. Untuk impor otomatis dari Coinbase Anda bisa memberikan kunci API hanya-baca: kami memeriksa bahwa kunci itu tidak bisa trading atau transfer dan menyimpannya terenkripsi. Dompet hanya butuh alamat publiknya. Atau tambahkan transaksi sendiri atau unggah CSV."
+    ],
+    [
+      "Bagaimana untung dan rugi dihitung?",
+      "Dengan metode biaya rata-rata, seperti CoinMarketCap: setiap pembelian menyesuaikan harga beli rata-rata, penjualan mencatat selisih harga jual dan rata-rata itu sebagai keuntungan terealisasi, dan sisa koin dinilai dengan harga saat ini."
+    ],
+    [
+      "Dari mana harga berasal?",
+      "Dari data pasar publik Coinbase, diperbarui setiap 30 detik. Grafik memakai candle harian dan per jam dari OKX, Binance, dan Coinbase."
+    ],
+    [
+      "Bagaimana cara menghapus data saya?",
+      "Masuk lalu tekan Hapus akun: akun, portofolionya, dan semua transaksi dihapus selamanya."
+    ]
   ],
   "not_advice": "<strong>Bukan nasihat keuangan atau pajak.</strong> Angka-angka adalah perkiraan berdasarkan transaksi yang Anda masukkan dan harga pasar yang bisa tertinggal. Cocokkan angka penting dengan laporan bursa Anda.",
   "app": {
@@ -67,7 +97,11 @@
     "allocation": "Alokasi",
     "other": "Lainnya",
     "chart_empty": "Grafik muncul setelah Anda menambahkan transaksi.",
-    "p_24h": "24 j", "p_7d": "7 h", "p_30d": "30 h", "p_90d": "90 h", "p_1y": "1 t",
+    "p_24h": "24 j",
+    "p_7d": "7 h",
+    "p_30d": "30 h",
+    "p_90d": "90 h",
+    "p_1y": "1 t",
     "assets": "Aset",
     "col_name": "Nama",
     "col_price": "Harga",
@@ -112,7 +146,14 @@
     "choose_file": "Pilih file CSV atau letakkan di sini",
     "detected": "Format: {source}, {rows} baris.",
     "columns": "Kolom",
-    "map_sym": "Koin", "map_type": "Jenis", "map_qty": "Jumlah", "map_price": "Harga per koin", "map_total": "Total", "map_fee": "Biaya", "map_date": "Tanggal", "map_note": "Catatan",
+    "map_sym": "Koin",
+    "map_type": "Jenis",
+    "map_qty": "Jumlah",
+    "map_price": "Harga per koin",
+    "map_total": "Total",
+    "map_fee": "Biaya",
+    "map_date": "Tanggal",
+    "map_note": "Catatan",
     "will_import": "transaksi akan diimpor",
     "coins_found": "Koin",
     "unknown_coins": "Tidak ada harga langsung untuk: {coins}. Koin ini tetap diimpor, tetapi nilainya 0 sampai Coinbase mencantumkannya.",
@@ -154,6 +195,45 @@
     "err_number": "Periksa angkanya.",
     "err_price": "Masukkan harga per koin.",
     "err_csv": "Ini tidak tampak seperti CSV transaksi.",
-    "err_mapping": "Pilih setidaknya kolom koin, jumlah, dan tanggal."
+    "err_mapping": "Pilih setidaknya kolom koin, jumlah, dan tanggal.",
+    "connect": "Hubungkan",
+    "connect_title": "Hubungkan bursa atau dompet",
+    "connect_text": "Transaksi dan transfer baru masuk dengan sendirinya: setiap kali Anda membuka halaman ini dan saat menekan Sinkronkan.",
+    "tab_wallet": "Alamat dompet",
+    "cb_step1": "Buka {portal}, masuk dengan akun Coinbase Anda, lalu buka API Keys → Secret API Keys → Create API key.",
+    "cb_step2": "Di Advanced settings pilih algoritma tanda tangan ECDSA dan sisakan hanya izin View. Kunci yang bisa trading atau transfer kami tolak.",
+    "cb_step3": "Tekan Create dan unduh file kunci (cdp_api_key.json).",
+    "cb_step4": "Pilih file itu di bawah atau tempel isinya.",
+    "cb_choose": "Pilih cdp_api_key.json",
+    "cb_file": "Isi file kunci",
+    "cb_replace": "Hapus transaksi Coinbase hasil impor CSV dari portofolio ini (jika tidak, akan terhitung dua kali)",
+    "cb_safety": "Kami memeriksa bahwa kunci hanya bisa melihat, lalu menyimpannya terenkripsi. Kunci ini tidak bisa trading atau memindahkan dana. Saat diputus, kunci dihapus, dan Anda juga bisa mencabutnya di Coinbase kapan saja.",
+    "wallet": "Dompet",
+    "wallet_network": "Jaringan",
+    "wallet_address": "Alamat",
+    "wallet_label": "Nama (opsional)",
+    "wallet_note": "Hanya alamat publik, bukan frasa pemulihan atau kunci pribadi. Bitcoin dan Litecoin: satu alamat (xpub belum didukung). Ethereum dan jaringan layer-2: koin jaringan dan token yang punya harga pasar.",
+    "connect_into": "Portofolio",
+    "connect_btn": "Hubungkan dan muat",
+    "checking": "Memeriksa…",
+    "connections": "Koneksi",
+    "sync": "Sinkronkan",
+    "syncing": "Menyinkronkan… {n} ditambahkan",
+    "synced_n": "Sinkronisasi selesai: {n} transaksi baru.",
+    "synced_ago": "diperbarui {time}",
+    "synced_never": "belum disinkronkan",
+    "disconnect": "Putuskan",
+    "confirm_disconnect": "Putuskan \"{name}\"? Kunci yang tersimpan akan dihapus.",
+    "purge_too": "Hapus juga transaksi yang diimpor koneksi ini?",
+    "status_auth_failed": "Coinbase menolak kunci, hubungkan lagi",
+    "status_error": "Sinkronisasi gagal, kami akan mencoba lagi nanti",
+    "err_key_format": "Kunci tidak bisa dibaca. Gunakan file cdp_api_key.json dari kunci ECDSA.",
+    "err_key_rejected": "Coinbase tidak menerima kunci ini. Pastikan kunci masih ada dan dibuat dengan algoritma ECDSA.",
+    "err_key_not_readonly": "Kunci ini bisa trading atau mentransfer dana. Buat kunci hanya dengan izin View.",
+    "err_bad_address": "Ini tidak tampak seperti alamat di jaringan yang dipilih.",
+    "err_exists": "Ini sudah terhubung.",
+    "err_too_many_connections": "Anda bisa menghubungkan hingga 10 bursa dan dompet.",
+    "err_sync_not_configured": "Impor otomatis sedang tidak tersedia.",
+    "err_upstream": "Coinbase tidak menjawab. Coba lagi dalam satu menit."
   }
 }
