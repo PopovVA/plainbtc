@@ -1,0 +1,59 @@
+title: Binance mengirim perintah pengadilan Abu Dhabi ke 23.444 alamat bitcoin yang terkait peretasan 6,3 miliar dolar AS
+page_title: Binance mengirim perintah pembekuan lewat blockchain ke 23.444 alamat bitcoin
+description: Pada 1 Desember 2026, kustodian Binance di Abu Dhabi mengirim pembayaran bitcoin sangat kecil berisi pemberitahuan pengadilan ke 23.444 alamat yang terkait peretasan Oktober. Alamat-alamat itu menyimpan 21.543 BTC, sebagian besar di 19 dompet yang ditandai FBI.
+og_description: Binance memakai blockchain Bitcoin itu sendiri untuk menyampaikan perintah pembekuan Abu Dhabi senilai 6,5 miliar dolar AS: pembayaran mini berisi tautan dikirim ke 23.444 alamat yang menyimpan 21.543 BTC. Hakim mempertahankan tenggat enam minggu untuk mengembalikan aset.
+label: Keamanan
+summary: Unit kustodian Binance di Abu Dhabi mengirim pembayaran bitcoin sangat kecil berisi pemberitahuan pengadilan singkat ke 23.444 alamat yang terkait peretasan rekor pada Oktober. Alamat-alamat itu menyimpan 21.543 BTC, sekitar 85% di antaranya di 19 dompet yang ditandai FBI. Pada hari yang sama, hakim mempertahankan tenggat enam minggu bagi perusahaan untuk mengembalikan aset.
+===
+
+Binance menemukan cara baru untuk menjangkau siapa pun yang memegang bitcoin curian dari peretasan rekor pada Oktober: blockchain Bitcoin itu sendiri. Pada Selasa, 1 Desember, unit kustodian bursa itu di Abu Dhabi mengirim pembayaran bitcoin sangat kecil ke 23.444 alamat yang terkait pencurian tersebut, masing-masing membawa pesan singkat yang merujuk ke perintah pembekuan dari pengadilan Abu Dhabi, menurut kepala Galaxy Research Alex Thorn, seperti dilaporkan [CryptoSlate](L1).
+
+Sebelum pemberitahuan tiba, alamat-alamat itu menyimpan total 21.543 BTC, sekitar 1,3 miliar dolar AS dengan harga hari Selasa. Sekitar 85% di antaranya berada di hanya 19 alamat yang sebelumnya sudah ditandai FBI sebagai penyimpan dana hasil peretasan.
+
+!takeaways
+- Nest Clearing and Custody, kustodian Binance di Abu Dhabi, mengirim pemberitahuan lewat blockchain ke 23.444 alamat bitcoin yang terkait peretasan 29 Oktober.
+- Pemberitahuan itu menautkan ke perintah pembekuan global hingga 6,5 miliar dolar AS yang dikeluarkan pengadilan Abu Dhabi Global Market (ADGM) pada 18 November.
+- Total alamat itu menyimpan 21.543 BTC, dan 22.122 di antaranya sudah kosong.
+- Dalam sidang pada hari yang sama, hakim mempertahankan tenggat enam minggu bagi para tergugat untuk mengembalikan aset terkait peretasan.
+
+!figure:fact
+
+## Apa sebenarnya yang dikirim Binance
+
+Setiap pemberitahuan adalah pembayaran "debu" (dust): jumlah bitcoin yang begitu kecil sehingga nilainya jauh di bawah satu dolar, dikirim hanya agar sebuah pesan bisa ikut terbawa. Bitcoin memungkinkan transaksi membawa catatan pendek di kolom bernama OP_RETURN. Di sini catatannya berbunyi "Please see" ("lihat") dalam bahasa Inggris, Mandarin, dan Korea, diikuti tautan pendek ke dokumen pengadilan di server Binance, temuan [Onchain Beat](L2) setelah memeriksa transaksinya.
+
+Menurut Thorn, uji coba pertama menjangkau 20 alamat pada pukul 03.03 UTC hari Selasa (21.03 waktu tengah AS hari Senin), dan 12 transaksi berikutnya menjangkau 23.424 alamat lainnya sekitar dua jam 40 menit kemudian. Onchain Beat menghitung antara 294 dan 546 satoshi per alamat, dan sekitar 0,095 BTC untuk seluruh pengiriman termasuk biaya. (Satu satoshi adalah seperseratus juta bitcoin.) Pengembang yang dikenal sebagai Mononaut, yang bekerja di penjelajah blok mempool.space, mengidentifikasi transaksi itu, lapor [Bitcoin.com News](L3).
+
+Ini bukan aksi cari perhatian. Perintah pengadilan itu sendiri mengizinkan penggugat menjangkau para tergugat yang tidak dikenal dengan mengirim ke setiap alamat dalam daftar sebuah transaksi berisi pemberitahuan dalam tiga bahasa dan tautan ke dokumen.
+
+## Siapa yang dituju perintah itu
+
+Gugatan diajukan oleh Nest Clearing and Custody Limited, perusahaan kustodian Binance yang teregulasi di Abu Dhabi, terhadap orang-orang tak dikenal yang memindahkan aset dari hot wallet-nya pada atau sekitar 29 Oktober. FBI menuding kelompok TraderTraitor dari Korea Utara atas pencurian sekitar 6,3 miliar dolar AS itu, peretasan kripto terbesar yang pernah tercatat. Pada 18 November, Hakim William Stone mengabulkan perintah pembekuan global hingga 6,5 miliar dolar AS, seperti diberitakan PlainBTC saat itu.
+
+!mid_cta
+
+Rincian dari Galaxy menunjukkan betapa tersebarnya bitcoin curian itu sekarang. Sekitar 18.270 BTC berada di 19 alamat yang didaftar FBI. Sisa 3.273 BTC tersebar di 1.303 alamat bersaldo, sebagian besar dibeli dengan menukar ether curian dan token lain melalui layanan lintas rantai THORChain. Sebanyak 22.122 alamat lain yang menerima pemberitahuan sudah kosong. Masih ada 6.165 alamat dalam daftar penggugat yang belum menerima pemberitahuan, dan 342 di antaranya menyimpan 1.535,72 BTC.
+
+!figure:chart
+
+## Tenggat bagi para perantara
+
+Dalam sidang di Abu Dhabi pada hari yang sama, Hakim Stone mempertahankan jangka waktu enam minggu bagi para tergugat untuk menyerahkan aset terkait peretasan kepada Binance, lapor [Crypto Briefing](L4). Bagian perkara ini menyangkut perintah penyerahan terhadap 11 tergugat. Pengacara Binance mengatakan beberapa di antaranya sedang menyusun kesepakatan pengembalian, gugatan terhadap salah satunya, Resolv, dicabut setelah asetnya dikembalikan, dan sekitar 26.000 alamat kini sudah menerima pemberitahuan lewat blockchain. Perintah itu juga membebankan kewajiban pembekuan kepada 18 perusahaan dan yayasan, termasuk Circle dan BitGo, dan pengadilan mencatat bahwa mereka tidak dituduh melakukan pelanggaran apa pun.
+
+Sejauh ini sekitar 2,85 miliar dolar AS aset curian sudah dibekukan atau dicegat, sebagian besar stablecoin yang penerbitnya bisa memblokir dompet. Bitcoin berbeda: tidak ada perusahaan yang bisa membekukan alamat bitcoin, jadi siapa pun yang memegang kuncinya bisa terus memindahkan koinnya. Yang dilakukan pemberitahuan ini adalah menciptakan catatan publik yang permanen. Bursa atau pialang yang kelak menerima koin-koin itu akan sulit berdalih tidak tahu soal perintah pengadilan tersebut. Juru bicara Gibson Dunn, firma hukum Binance, mengatakan kepada [The Block](L5) bahwa Binance diperkirakan akan memberikan pernyataan publik "segera".
+
+## Apa artinya bagi Anda
+
+Jika suatu hari muncul pembayaran bitcoin sangat kecil yang tak terduga berisi tautan di dompet Anda, berhati-hatilah: dusting juga merupakan trik penipuan yang umum, dan tautan semacam itu bisa mengarah ke situs phishing. Kasus ini adalah penggunaan langka yang disetujui pengadilan. Bagi pengguna biasa, pelajaran dari peretasan Binance tetap sama: bursa mana pun bisa diserang. Banyak pemula memulai di bursa besar yang teregulasi seperti [Coinbase](REF) lalu memindahkan tabungan jangka panjang ke dompet yang mereka kendalikan sendiri. Kripto itu berisiko, dan ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah pihak di balik 19 alamat yang didaftar FBI menanggapi pemberitahuan atau memindahkan koin.
+- Kesepakatan pengembalian dengan para tergugat sebelum tenggat enam minggu berakhir.
+- Apakah pengadilan di luar Abu Dhabi mengakui perintah pembekuan tersebut.
+
+!soft: Latar belakang: [Binance mengaku punya perintah pengadilan Abu Dhabi untuk memulihkan dana peretasan yang dibekukan](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

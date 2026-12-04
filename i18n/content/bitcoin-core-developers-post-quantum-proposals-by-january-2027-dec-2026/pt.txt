@@ -1,0 +1,61 @@
+title: Desenvolvedores do Bitcoin Core prometem propostas de atualização pós-quântica até o fim de janeiro de 2027
+page_title: Desenvolvedores do Bitcoin miram janeiro de 2027 para propostas pós-quânticas
+description: Nove desenvolvedores do Bitcoin, entre eles Pieter Wuille e Matt Corallo, disseram em 3 de dezembro de 2026 que as assinaturas pós-quânticas agora são sua prioridade máxima e que planejam redigir propostas até o fim de janeiro de 2027.
+og_description: Depois de um dia de temores quânticos que levou o bitcoin à mínima em dois anos, nove desenvolvedores conhecidos fixaram janeiro de 2027 como meta para os rascunhos. O bitcoin chegou a subir cerca de US$ 2.700. O que isso significa e o que não significa.
+label: Bitcoin
+summary: Nove desenvolvedores muito conhecidos do Bitcoin disseram na quinta-feira que tornar as assinaturas pós-quânticas disponíveis no Bitcoin passou a ser sua prioridade máxima. Eles planejam redigir propostas até o fim de janeiro de 2027, incluindo um novo esquema de assinatura e pelo menos um novo tipo de saída. O bitcoin subiu cerca de US$ 2.700 após o anúncio e depois devolveu a maior parte do ganho.
+===
+
+Um grupo de nove desenvolvedores muito conhecidos do Bitcoin colocou uma data em um dos maiores problemas em aberto da rede. "Estamos tornando a disponibilidade de assinaturas pós-quânticas no Bitcoin nossa prioridade máxima", escreveram em uma declaração conjunta publicada na quinta-feira, 3 de dezembro de 2026, no fórum de desenvolvedores Delving Bitcoin ([Delving Bitcoin](L1)).
+
+A declaração veio no fim de um dia difícil. O bitcoin havia caído até cerca de US$ 50.800, o menor nível desde agosto de 2024, depois que agências dos EUA disseram que empresas de IA haviam relatado descobertas que afetam parte da criptografia usada hoje ([CoinDesk](L4)).
+
+!takeaways
+- Nove desenvolvedores do Bitcoin, assinando como indivíduos, chamaram as assinaturas pós-quânticas de sua "prioridade máxima".
+- Eles planejam redigir propostas até o fim de janeiro de 2027: um esquema de assinatura pós-quântica, sua integração ao Bitcoin Script e pelo menos um novo tipo de saída.
+- Disseram que "não têm conhecimento de nenhum ataque concreto" e que não têm "informações não públicas".
+- Na Kraken, o bitcoin subiu cerca de US$ 2.700 no quarto de hora em torno da declaração e depois devolveu a maior parte da alta.
+
+## Quem assinou e o que foi prometido
+
+A declaração foi assinada por Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille e Tim Ruffing. Vários deles contribuem há muito tempo com o Bitcoin Core, o software de Bitcoin mais usado. Wuille, Nick e Ruffing são coautores do padrão de assinaturas Schnorr que o Bitcoin adotou com a atualização Taproot.
+
+"Pretendemos redigir um conjunto de propostas até o fim de janeiro de 2027 para transacionar com segurança no Bitcoin sem depender apenas da criptografia de curva elíptica", escreveram. Os rascunhos terão três partes: um esquema de assinatura pós-quântica, uma forma de usá-lo no Bitcoin Script (a linguagem simples que define as regras para gastar moedas) e pelo menos um novo tipo de saída, ou seja, um novo tipo de endereço para onde moedas podem ser enviadas.
+
+"O trabalho nisso já vem acontecendo há algum tempo", disse o grupo, citando rascunhos existentes de Propostas de Melhoria do Bitcoin (BIPs) e longas discussões sobre caminhos de atualização. E acrescentou que "eventos recentes, incluindo as descobertas mencionadas pelo governo dos EUA em 2 de dezembro, elevam a prioridade deste trabalho e aceleram seu cronograma".
+
+!figure:chart
+
+## Por que os computadores quânticos preocupam quem usa Bitcoin
+
+Toda transação de bitcoin é aprovada com uma assinatura digital. Hoje essas assinaturas usam criptografia de curva elíptica. Com os computadores atuais, descobrir uma chave privada a partir da chave pública não é viável na prática. Um computador quântico grande o bastante poderia, em teoria, fazer isso e assinar o envio das moedas de outra pessoa ([CoinDesk](L4)).
+
+Nem todas as moedas estão igualmente expostas. Endereços SegWit padrão mantêm a chave pública escondida enquanto as moedas não são gastas, desde que o endereço não tenha sido usado antes. Saídas Taproot, mais novas, mostram uma chave pública na blockchain desde o início. Um rascunho de proposta, o BIP-360, fecharia essa brecha, mas os detentores teriam de mover suas moedas para obter a proteção, informou o CoinDesk.
+
+!mid_cta
+
+## O que isso significa e o que não significa
+
+Um rascunho não é uma atualização. Os desenvolvedores disseram que as mudanças "serão revisadas em público e sua adoção dependerá dos usuários do Bitcoin, como qualquer outra proposta". Não há data de ativação, e o grupo não disse qual esquema de assinatura vai escolher. O [Bitcoin.com News](L3) apontou questões em aberto, como assinaturas maiores, espaço limitado nos blocos e o que fazer com moedas antigas cujos donos talvez nunca as movam. Os signatários também disseram que "assinam como indivíduos e não falam em nome de nenhuma organização ou projeto".
+
+O mercado recebeu a notícia como positiva, pelo menos por um tempo. O CoinDesk informou que o bitcoin subiu cerca de US$ 2.000, para US$ 54.400, minutos após a notícia ([CoinDesk](L5)). Na Kraken, o preço foi de cerca de US$ 52.040 para uma máxima perto de US$ 54.740 nos 15 minutos em torno da publicação, segundo os dados públicos de preços da Kraken. Às 18h45 no horário do leste dos EUA, estava de volta perto de US$ 52.940.
+
+!figure:quote
+
+## O que isso significa para você
+
+Você não precisa fazer nada com seus bitcoins hoje. Agências dos EUA disseram em 2 de dezembro que os avanços recentes "não representam uma ameaça imediata e generalizada" a essa criptografia ([CISA](L6)), e nenhum ataque à criptografia do Bitcoin foi demonstrado publicamente. Um hábito já ajuda: Matt Cole, CEO da Strive, disse ao CoinDesk que os detentores podem mover moedas com chaves expostas para endereços novos e evitar reutilizar endereços.
+
+Se você está começando, uma exchange regulada nos EUA como a [Coinbase](REF) é uma forma comum de comprar bitcoin. Os preços podem oscilar muito com manchetes como estas, então invista apenas o que você pode perder. Isto não é aconselhamento financeiro.
+
+## O que acompanhar a seguir
+
+- Os rascunhos de propostas que o grupo pretende publicar até o fim de janeiro de 2027.
+- Qual esquema de assinatura pós-quântica os rascunhos vão escolher e qual será o tamanho das assinaturas.
+- Se carteiras e exchanges vão oferecer suporte a novos tipos de endereço resistentes à computação quântica.
+
+!soft: Contexto: [Coinbase declara "Code Red" para acelerar proteções pós-quânticas](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure

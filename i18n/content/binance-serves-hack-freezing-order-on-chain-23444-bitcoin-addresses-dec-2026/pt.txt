@@ -1,0 +1,59 @@
+title: Binance notifica ordem judicial de Abu Dhabi a 23.444 endereços de bitcoin ligados ao hack de US$ 6,3 bilhões
+page_title: Binance notifica ordem de congelamento na blockchain a 23.444 endereços de bitcoin
+description: Em 1º de dezembro de 2026, a custodiante da Binance em Abu Dhabi enviou pagamentos minúsculos em bitcoin com um aviso judicial a 23.444 endereços ligados ao hack de outubro. Eles guardavam 21.543 BTC, a maior parte em 19 carteiras apontadas pelo FBI.
+og_description: A Binance usou a própria blockchain do Bitcoin para notificar uma ordem de congelamento de Abu Dhabi de US$ 6,5 bilhões: pagamentos mínimos com um link chegaram a 23.444 endereços com 21.543 BTC. Um juiz manteve prazo de seis semanas para devolver ativos.
+label: Segurança
+summary: O braço de custódia da Binance em Abu Dhabi enviou pagamentos minúsculos em bitcoin com um breve aviso judicial a 23.444 endereços ligados ao hack recorde de outubro. Esses endereços guardavam 21.543 BTC, cerca de 85% em 19 carteiras apontadas pelo FBI. No mesmo dia, um juiz manteve um prazo de seis semanas para que empresas devolvam os ativos.
+===
+
+A Binance encontrou um novo jeito de chegar a quem está com os bitcoins roubados no hack recorde de outubro: a própria blockchain do Bitcoin. Na terça-feira, 1º de dezembro, o braço de custódia da corretora em Abu Dhabi enviou pagamentos minúsculos em bitcoin a 23.444 endereços ligados ao roubo, cada um com uma mensagem curta que aponta para uma ordem de congelamento de um tribunal de Abu Dhabi, segundo Alex Thorn, chefe da Galaxy Research, citado pelo [CryptoSlate](L1).
+
+Esses endereços somavam 21.543 BTC antes da chegada dos avisos, cerca de US$ 1,3 bilhão aos preços de terça-feira. Cerca de 85% estão em apenas 19 endereços que o FBI já havia apontado como guardando fundos do hack.
+
+!takeaways
+- A Nest Clearing and Custody, custodiante da Binance em Abu Dhabi, enviou avisos na blockchain a 23.444 endereços de bitcoin ligados ao hack de 29 de outubro.
+- Os avisos levam a uma ordem mundial de congelamento de até US$ 6,5 bilhões emitida em 18 de novembro pelos tribunais do Abu Dhabi Global Market (ADGM).
+- Os endereços somavam 21.543 BTC, e 22.122 deles já estavam vazios.
+- Numa audiência no mesmo dia, o juiz manteve um prazo de seis semanas para que os réus devolvam os ativos ligados ao hack.
+
+!figure:fact
+
+## O que a Binance enviou, exatamente
+
+Cada aviso é um pagamento de "poeira" (dust): uma quantia de bitcoin tão pequena que vale bem menos de um dólar, enviada só para que uma mensagem vá junto. O Bitcoin permite que uma transação leve uma nota curta num campo chamado OP_RETURN. Aqui a nota diz "Please see" ("veja") em inglês, chinês e coreano, seguida de um link curto para os documentos judiciais num servidor da Binance, constatou o [Onchain Beat](L2) depois de analisar as transações.
+
+Segundo Thorn, um primeiro teste chegou a 20 endereços às 03:03 UTC de terça-feira (21:03 de segunda no horário central dos EUA), e outras 12 transações chegaram aos 23.424 endereços restantes cerca de duas horas e 40 minutos depois. O Onchain Beat contou entre 294 e 546 satoshis por endereço e cerca de 0,095 BTC para o lote inteiro, com taxas. (Um satoshi é a centésima milionésima parte de um bitcoin.) O desenvolvedor conhecido como Mononaut, que trabalha no explorador de blocos mempool.space, identificou as transações, informou o [Bitcoin.com News](L3).
+
+Não foi um golpe de marketing. A própria ordem judicial permite que o autor alcance os réus desconhecidos enviando a cada endereço da lista uma transação com um aviso nos três idiomas e um link para os documentos.
+
+## Quem a ordem atinge
+
+O processo é movido pela Nest Clearing and Custody Limited, empresa de custódia regulada da Binance em Abu Dhabi, contra as pessoas desconhecidas que tiraram ativos de suas carteiras quentes em 29 de outubro ou por volta dessa data. O FBI atribui o roubo de cerca de US$ 6,3 bilhões, o maior hack cripto já registrado, ao grupo norte-coreano TraderTraitor. Em 18 de novembro, o juiz William Stone concedeu uma ordem mundial de congelamento de até US$ 6,5 bilhões, como o PlainBTC noticiou na época.
+
+!mid_cta
+
+O detalhamento da Galaxy mostra como os bitcoins roubados já estão espalhados. Cerca de 18.270 BTC estão nos 19 endereços apontados pelo FBI. Os outros 3.273 BTC se dividem entre 1.303 endereços com saldo, boa parte comprada trocando ether roubado e outros tokens pelo serviço entre blockchains THORChain. Os 22.122 endereços restantes que receberam aviso já estavam vazios. Outros 6.165 endereços da lista do autor ainda não tinham recebido aviso, e 342 deles guardavam 1.535,72 BTC.
+
+!figure:chart
+
+## Um prazo para os intermediários
+
+Numa audiência em Abu Dhabi no mesmo dia, o juiz Stone manteve um prazo de seis semanas para que os réus entreguem à Binance os ativos ligados ao hack, informou o [Crypto Briefing](L4). Essa parte do caso trata de ordens de entrega contra 11 réus. Os advogados da Binance disseram que vários negociam acordos de devolução, que o processo contra um deles, a Resolv, foi encerrado depois que seus ativos foram devolvidos, e que cerca de 26.000 endereços já foram notificados na blockchain. A ordem também impõe deveres de congelamento a 18 empresas e fundações, entre elas Circle e BitGo, e o tribunal registrou que não há acusação de irregularidade contra elas.
+
+Até agora, cerca de US$ 2,85 bilhões dos ativos roubados foram congelados ou interceptados, principalmente stablecoins, cujos emissores podem bloquear carteiras. O Bitcoin é diferente: nenhuma empresa pode congelar um endereço de bitcoin, então quem tem as chaves pode continuar movendo as moedas. O que os avisos fazem é criar um registro público permanente. Uma corretora ou intermediário que receber essas moedas depois dificilmente poderá dizer que não sabia da ordem judicial. Um porta-voz do Gibson Dunn, escritório de advocacia da Binance, disse ao [The Block](L5) que a Binance deveria fazer uma declaração pública "em breve".
+
+## O que isso significa para você
+
+Se um dia aparecer na sua carteira um pagamento minúsculo e inesperado em bitcoin com um link, cuidado: o dusting também é um truque comum de golpe, e esses links podem levar a sites de phishing. Este caso é um uso raro e autorizado por um tribunal. Para o usuário comum, a lição do hack da Binance não mudou: qualquer corretora pode ser atacada. Muitos iniciantes começam numa corretora grande e regulada como a [Coinbase](REF) e passam as economias de longo prazo para uma carteira que eles mesmos controlam. Cripto é arriscado, e isto não é recomendação financeira.
+
+## O que acompanhar
+
+- Se alguém por trás dos 19 endereços apontados pelo FBI responde aos avisos ou move moedas.
+- Acordos de devolução com os réus antes do fim do prazo de seis semanas.
+- Se tribunais fora de Abu Dhabi reconhecem a ordem de congelamento.
+
+!soft: Contexto: [Binance diz ter ordem judicial de Abu Dhabi para recuperar fundos congelados do ataque](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

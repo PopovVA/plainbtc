@@ -4415,7 +4415,723 @@ def thumb_wlfi_debt_repaid():
 
 
 
+def thumb_btc_etf_streak_board():
+    """Charcoal/crimson 'streak counter': 10 straight days of U.S. spot bitcoin ETF net outflows (Farside daily totals,
+    Nov. 17 to Dec. 1, 2026, read Dec. 2) as bars, with the running total reaching -$4,178.9M, against June's record
+    run of about $4.4B in 13 days (SoSoValue via CoinDesk, Dec. 2). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(38, 12, 16), bottom=(14, 10, 12))
+    d = Draw(base)
+    ink, mute, red, pink, amber = (255, 241, 242), (214, 180, 184), (239, 68, 68), (252, 165, 165), (251, 191, 36)
+    days = [("Nov 17", 239.9), ("18", 306.5), ("19", 582.3), ("20", 669.2), ("23", 569.7), ("24", 231.4),
+            ("25", 453.0), ("27", 389.0), ("30", 423.5), ("Dec 1", 314.4)]
+    d.text((24, 18), "SPOT BITCOIN ETF OUTFLOW STREAK", font=font(FONT_B, 13), fill=pink)
+    d.text((24, 38), "10 straight days of net outflows", font=font(FONT_B, 22), fill=ink)
+    paste_contain(base, logo, (566, 14, 56, 56), pad=2)
+    # bars hang down from a zero line
+    x0, y0, bw, gap, scale = 28, 96, 34, 9, 150 / 670
+    d.line([(x0 - 6, y0), (x0 + 10 * (bw + gap), y0)], fill=(120, 90, 94), width=1)
+    run = 0.0
+    for i, (lab, v) in enumerate(days):
+        x = x0 + i * (bw + gap); run += v
+        d.rounded_rectangle([x, y0, x + bw, y0 + v * scale], radius=4, fill=red)
+        d.text((x + bw / 2, y0 + v * scale + 4), f"{v:.0f}", font=font(FONT_B, 10), fill=pink, anchor="ma")
+        d.text((x + bw / 2, 284), lab, font=font(FONT_R, 9), fill=mute, anchor="ma")
+    d.text((x0, 300), "daily net outflow, US$ million (Farside Investors)", font=font(FONT_R, 10), fill=mute)
+    # running total tile
+    d.rounded_rectangle([462, 92, 616, 222], radius=14, fill=(24, 8, 10), outline=red, width=3)
+    d.text((476, 104), "10-DAY TOTAL", font=font(FONT_B, 11), fill=pink)
+    d.text((476, 126), "-$4.18B", font=font(FONT_B, 29), fill=ink)
+    d.text((476, 170), "incl. -$314.4M", font=font(FONT_R, 12), fill=mute)
+    d.text((476, 188), "on Dec. 1", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([462, 232, 616, 300], radius=12, fill=(40, 26, 8))
+    d.text((476, 242), "JUNE RECORD RUN", font=font(FONT_B, 10), fill=amber)
+    d.text((476, 260), "~$4.4B", font=font(FONT_B, 20), fill=amber)
+    d.text((476, 284), "in 13 days", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 326), "Sources: Farside Investors daily totals (read Dec. 2, 2026); SoSoValue via CoinDesk", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Farside Investors Bitcoin ETF flow table", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades", "credit": "CoinDesk (SoSoValue data)"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ]}
+
+
+def thumb_occ_fdic_stablecoin_hearing():
+    """Cream 'hearing board': OCC seal + FDIC seal (Wikimedia Commons, U.S. government works, public domain) with what
+    each regulator said at the House Financial Services hearing on Dec. 1, 2026 (The Block, Cointelegraph; Hill's
+    written testimony). USD1 low about $0.94 as cited by Rep. Liccardo."""
+    occ = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/a/a0/Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", CACHE/"occ-seal.svg")).convert("RGBA")
+    fdic = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/b/bd/Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", CACHE/"fdic-seal.svg")).convert("RGBA")
+    paper, ink, mute, navy, green = (247, 244, 236), (24, 24, 27), (100, 96, 90), (30, 58, 138), (185, 28, 28)
+    base = Image.new("RGB", sz((W, H)), paper)
+    d = Draw(base)
+    d.rectangle([0, 10, W, 14], fill=navy)
+    d.text((24, 24), "HOUSE FINANCIAL SERVICES HEARING · DEC. 1, 2026", font=font(FONT_B, 13), fill=navy)
+    d.text((24, 44), "Two bank regulators on stablecoins", font=font(FONT_B, 21), fill=ink)
+    for i, (seal, who, l1, l2, l3) in enumerate([
+            (occ, "OCC", "plans to look into USD1's", "weekend loss of its $1 peg", "(low about $0.94)"),
+            (fdic, "FDIC", "deposit insurance fund should", "not pay for a failed", "stablecoin-issuing bank")]):
+        x = 24 + i * 304
+        d.rounded_rectangle([x, 84, x + 288, 300], radius=16, fill=(255, 255, 255), outline=(214, 208, 196), width=2)
+        paste_contain(base, seal, (x + 84, 92, 120, 120), pad=2)
+        d.text((x + 144, 216), who, font=font(FONT_B, 18), fill=navy, anchor="ma")
+        for j, ln in enumerate((l1, l2, l3)):
+            d.text((x + 144, 242 + j * 17), ln, font=font(FONT_R if j < 2 or i == 1 else FONT_B, 13), fill=ink if j < 2 or i == 1 else green, anchor="ma")
+    d.text((24, 316), "Sources: The Block, Cointelegraph (Dec. 2, 2026); FDIC Chairman Travis Hill written testimony. Seals: public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "credit": "OCC"},
+        {"file": "Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", "credit": "FDIC"},
+        {"file": "The Block, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986", "credit": "The Block"},
+        {"file": "FDIC Chairman Travis Hill written testimony, Dec. 1, 2026", "license": "Public record", "url": "https://financialservices.house.gov/uploadedfiles/hhrg-119-ba00-wstate-hillt-20261201.pdf", "credit": "House Financial Services Committee"},
+    ], "note": "Official seals used for identification only."}
+
+
+
+def thumb_binance_dust_notices():
+    """On-chain court notice diagram: dust transactions with an OP_RETURN "Please see" link to the ADGM freezing order
+    went to 23,444 hack-linked addresses holding 21,543 BTC, ~85% in 19 FBI-flagged addresses (Galaxy Research via
+    CryptoSlate; Onchain Beat, Dec. 1, 2026). Binance logo: Wikimedia Commons (identification only)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(252, 248, 238), bottom=(238, 228, 206))
+    d = Draw(base)
+    ink, mute, red, gold, slate = (28, 25, 23), (87, 83, 78), (185, 28, 28), (202, 138, 4), (120, 113, 108)
+    d.rounded_rectangle([20, 16, 190, 70], radius=12, fill=(24, 26, 32))
+    paste_contain(base, logo, (28, 20, 154, 46), pad=2)
+    d = Draw(base)
+    d.text((208, 20), "A court notice, sent on the blockchain", font=font(FONT_B, 19), fill=ink)
+    d.text((208, 48), "Dec. 1, 2026 · Abu Dhabi (ADGM) freezing order, up to $6.5B", font=font(FONT_R, 12), fill=mute)
+    # transaction card
+    d.rounded_rectangle([20, 92, 250, 290], radius=14, fill=(28, 25, 23))
+    d.text((36, 104), "BITCOIN TRANSACTION", font=font(FONT_B, 12), fill=(250, 204, 21))
+    d.text((36, 128), "OP_RETURN note:", font=font(FONT_R, 12), fill=(214, 211, 209))
+    d.rounded_rectangle([34, 148, 236, 184], radius=8, fill=(68, 64, 60))
+    d.text((44, 156), "\"Please see\" + link", font=font(FONT_B, 15), fill=(255, 255, 255))
+    d.text((36, 196), "English · Chinese · Korean", font=font(FONT_R, 12), fill=(214, 211, 209))
+    d.text((36, 222), "294 to 546 sats", font=font(FONT_B, 15), fill=(250, 204, 21))
+    d.text((36, 244), "per address (dust)", font=font(FONT_R, 12), fill=(214, 211, 209))
+    d.text((36, 264), "batch cost ~0.095 BTC", font=font(FONT_R, 12), fill=(214, 211, 209))
+    # address grid: fan of lines then dots
+    gx0, gy0, cols, rows, step = 352, 100, 12, 8, 22
+    for r in range(rows):
+        d.line([(250, 190), (gx0 - 4, gy0 + r * step + 5)], fill=(214, 200, 170), width=1)
+    k = 0
+    for r in range(rows):
+        for c in range(cols):
+            x, y = gx0 + c * step, gy0 + r * step
+            funded = (k % 17 == 3)
+            big = k in (5, 30, 61)
+            col = red if big else (gold if funded else (190, 180, 160))
+            rad = 7 if big else 5
+            d.ellipse([x - rad + 5, y - rad + 5, x + rad + 5, y + rad + 5], fill=col)
+            k += 1
+    d.rounded_rectangle([352, 282, 620, 312], radius=8, fill=(255, 255, 255))
+    d.ellipse([362, 291, 374, 303], fill=red); d.text((378, 289), "FBI-flagged", font=font(FONT_R, 11), fill=ink)
+    d.ellipse([456, 291, 468, 303], fill=gold); d.text((472, 289), "funded", font=font(FONT_R, 11), fill=ink)
+    d.ellipse([528, 291, 540, 303], fill=(190, 180, 160)); d.text((544, 289), "empty", font=font(FONT_R, 11), fill=ink)
+    d.text((262, 92), "23,444", font=font(FONT_B, 13), fill=ink)
+    d.text((262, 108), "addresses", font=font(FONT_R, 10), fill=mute)
+    d.text((262, 232), "21,543 BTC", font=font(FONT_B, 11), fill=red)
+    d.text((262, 246), "held; ~85% in", font=font(FONT_R, 10), fill=mute)
+    d.text((262, 258), "19 wallets", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 326), "Sources: Galaxy Research via CryptoSlate; Onchain Beat (Dec. 1, 2026). Dots are illustrative. Binance logo: Wikimedia Commons", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance, via Wikimedia Commons"},
+        {"file": "CryptoSlate, Dec. 1, 2026", "license": "Facts cited", "url": "https://cryptoslate.com/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order/", "credit": "CryptoSlate / Galaxy Research"},
+        {"file": "Onchain Beat, Dec. 1, 2026", "license": "Facts cited", "url": "https://onchainbeat.com/news/2026/12/binance-served-a-court-order-on-23-444-bitcoin-addresses/", "credit": "Onchain Beat"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+def thumb_fireblocks_pqb():
+    """Hash-lock table diagram for Fireblocks' Post-Quantum Bitcoin: a table of hashed one-time secrets, some revealed
+    per spend; ~$3 GPU cost per spend vs ~$59 (QSB); 4,696 vs 9,923-byte lock; no soft fork; via MARA Slipstream
+    (Fireblocks blog, Dec. 1, 2026). Fireblocks logo: Wikimedia Commons, CC BY-SA 4.0."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/54/Fireblocks.png", CACHE/"fireblocks-logo.png")).convert("RGBA")
+    bb = logo.getbbox(); logo = logo.crop(bb) if bb else logo
+    base = gradient_bg(top=(248, 250, 252), bottom=(226, 232, 240))
+    d = Draw(base)
+    ink, mute, orange, slate, blue = (15, 23, 42), (71, 85, 105), (234, 88, 12), (100, 116, 139), (30, 64, 175)
+    d.rounded_rectangle([20, 16, 200, 70], radius=12, fill=(255, 255, 255), outline=(203, 213, 225), width=1)
+    paste_contain(base, logo, (30, 22, 160, 42), pad=2)
+    d = Draw(base)
+    d.text((218, 20), "Post-Quantum Bitcoin (PQB)", font=font(FONT_B, 20), fill=ink)
+    d.text((218, 48), "Dec. 1, 2026 · open source · no soft fork", font=font(FONT_R, 12), fill=mute)
+    # hash table
+    d.rounded_rectangle([20, 88, 330, 300], radius=14, fill=(15, 23, 42))
+    d.text((36, 98), "LOCK: TABLE OF HASHED SECRETS", font=font(FONT_B, 11), fill=(148, 163, 184))
+    lit = {(0, 2), (1, 5), (2, 1), (3, 6), (4, 3), (5, 0), (1, 8), (4, 9), (2, 7)}
+    for r in range(6):
+        for c in range(10):
+            x, y = 36 + c * 28, 120 + r * 28
+            on = (r, c) in lit
+            d.rounded_rectangle([x, y, x + 22, y + 22], radius=4, fill=(249, 115, 22) if on else (51, 65, 85))
+    d.text((36, 290 - 6), "lit = secrets revealed by one spend", font=font(FONT_R, 10), fill=(203, 213, 225))
+    # right stats
+    d.rounded_rectangle([346, 88, 620, 176], radius=14, fill=(255, 255, 255), outline=orange, width=2)
+    d.text((360, 96), "GPU COST PER SPEND", font=font(FONT_B, 11), fill=orange)
+    d.text((360, 114), "~$3", font=font(FONT_B, 36), fill=ink)
+    d.text((452, 122), "vs ~$59 for", font=font(FONT_R, 12), fill=mute)
+    d.text((452, 140), "the earlier QSB", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([346, 186, 620, 240], radius=14, fill=(255, 255, 255), outline=blue, width=2)
+    d.text((360, 194), "LOCKING SCRIPT", font=font(FONT_B, 11), fill=blue)
+    d.text((360, 212), "4,696 bytes vs 9,923", font=font(FONT_B, 16), fill=ink)
+    d.rounded_rectangle([346, 250, 620, 300], radius=14, fill=(15, 23, 42))
+    d.text((360, 258), "Nodes won't relay it:", font=font(FONT_B, 12), fill=(255, 255, 255))
+    d.text((360, 278), "sent straight to miners (MARA)", font=font(FONT_R, 12), fill=(203, 213, 225))
+    d.text((20, 326), "Source: Fireblocks blog (Dec. 1, 2026); unaudited research code. Fireblocks logo: Wikimedia Commons, CC BY-SA 4.0", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Fireblocks.png", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Fireblocks.png", "credit": "Fireblocks, via Wikimedia Commons (CC BY-SA 4.0)"},
+        {"file": "Fireblocks blog, Dec. 1, 2026", "license": "Facts cited", "url": "https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch", "credit": "Fireblocks"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+
+
+def thumb_fbi_fake_vc_collateral():
+    """Dark 'inbox to drained wallet' diagram: FBI seal (Wikimedia Commons, public domain U.S. government insignia), a
+    fake investor email, the Amsterdam / Barcelona meeting and the request to prove crypto worth 10%+ of the deal
+    (FBI IC3 PSA I-120126-PSA, Dec. 1, 2026)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/d/da/Seal_of_the_Federal_Bureau_of_Investigation.svg", CACHE/"fbi-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(40, 10, 14), bottom=(14, 10, 20))
+    d = Draw(base)
+    red, amber, white, mute, card = (239, 68, 68), (251, 191, 36), (255, 255, 255), (203, 190, 190), (255, 251, 245)
+    paste_contain(base, seal, (16, 14, 96, 96), pad=2)
+    d = Draw(base)
+    d.text((120, 26), "FBI WARNING · DEC. 1, 2026", font=font(FONT_B, 13), fill=amber)
+    d.text((120, 46), "Fake European \"investors\"", font=font(FONT_B, 24), fill=white)
+    d.text((120, 78), "target U.S. startups for their crypto", font=font(FONT_R, 15), fill=mute)
+    # email card
+    d.rounded_rectangle([20, 124, 236, 300], radius=12, fill=card)
+    d.rectangle([20, 124, 236, 150], fill=(226, 232, 240))
+    d.text((32, 130), "INBOX", font=font(FONT_B, 12), fill=(71, 85, 105))
+    d.text((32, 160), "From: \"European VC\"", font=font(FONT_B, 12), fill=(30, 41, 59))
+    d.text((32, 180), "Re: investment terms", font=font(FONT_R, 12), fill=(30, 41, 59))
+    for i, w_ in enumerate((180, 160, 172, 120)):
+        d.rounded_rectangle([32, 204 + i * 14, 32 + w_, 212 + i * 14], radius=3, fill=(203, 213, 225))
+    d.text((32, 266), "months of talks, NDAs", font=font(FONT_R, 11), fill=(100, 116, 139))
+    d.text((32, 281), "letters of intent", font=font(FONT_R, 11), fill=(100, 116, 139))
+    # arrow 1
+    d.line([(242, 212), (270, 212)], fill=amber, width=3)
+    d.polygon([(270, 205), (280, 212), (270, 219)], fill=amber)
+    # meeting pin + request
+    d.rounded_rectangle([286, 124, 452, 300], radius=12, fill=(60, 18, 24), outline=amber, width=2)
+    d.ellipse([351, 136, 387, 172], fill=amber)
+    d.ellipse([363, 148, 375, 160], fill=(60, 18, 24))
+    d.polygon([(355, 164), (383, 164), (369, 186)], fill=amber)
+    d.text((369, 194), "Amsterdam", font=font(FONT_B, 13), fill=white, anchor="ma")
+    d.text((369, 212), "or Barcelona", font=font(FONT_B, 13), fill=white, anchor="ma")
+    d.text((369, 240), "\"Prove crypto", font=font(FONT_R, 13), fill=mute, anchor="ma")
+    d.text((369, 258), "collateral of", font=font(FONT_R, 13), fill=mute, anchor="ma")
+    d.text((369, 274), "10% or more\"", font=font(FONT_B, 15), fill=amber, anchor="ma")
+    # arrow 2
+    d.line([(458, 212), (486, 212)], fill=red, width=3)
+    d.polygon([(486, 205), (496, 212), (486, 219)], fill=red)
+    # drained wallet
+    d.rounded_rectangle([502, 150, 620, 250], radius=14, fill=(30, 20, 26), outline=red, width=3)
+    d.rounded_rectangle([580, 184, 620, 216], radius=6, fill=red)
+    d.ellipse([590, 194, 602, 206], fill=(30, 20, 26))
+    d.text((540, 166), "0.00", font=font(FONT_B, 20), fill=red, anchor="ma")
+    d.text((540, 196), "wallet", font=font(FONT_R, 12), fill=mute, anchor="ma")
+    d.text((540, 212), "drained", font=font(FONT_B, 12), fill=red, anchor="ma")
+    d.text((561, 262), "keys, transfer", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((561, 278), "or wallet link", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((20, 322), "Source: FBI IC3 alert I-120126-PSA (Dec. 1, 2026). FBI seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=(150, 130, 130))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_Federal_Bureau_of_Investigation.svg", "license": "Public domain (U.S. government insignia)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Federal_Bureau_of_Investigation.svg", "credit": "FBI"},
+        {"file": "FBI IC3 PSA I-120126-PSA, Dec. 1, 2026", "license": "U.S. government publication", "url": "https://www.ic3.gov/PSA/2026/PSA261201", "credit": "FBI Internet Crime Complaint Center"},
+    ], "note": "Editorial diagram; seal used for identification only, no endorsement by the FBI implied."}
+
+
+def thumb_alpaca_finra_tokenized():
+    """Light 'one roof' diagram: FINRA logo (Wikimedia Commons, public domain) over an Alpaca Clearing box holding both
+    the real share and the token, fed by 300+ broker partners (Alpaca blog; CoinDesk, Dec. 2, 2026)."""
+    finra = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/9/95/FINRA_logo.svg", CACHE/"finra-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(236, 253, 245), bottom=(209, 250, 229))
+    d = Draw(base)
+    ink, mute, green, teal, gold = (6, 40, 32), (55, 90, 80), (5, 150, 105), (15, 118, 110), (202, 138, 4)
+    d.rounded_rectangle([20, 18, 176, 70], radius=10, fill=(255, 255, 255))
+    paste_contain(base, finra, (28, 22, 140, 44), pad=2)
+    d = Draw(base)
+    d.text((194, 20), "APPROVAL ANNOUNCED DEC. 2, 2026", font=font(FONT_B, 13), fill=green)
+    d.text((194, 40), "Tokenized stocks under one roof", font=font(FONT_B, 21), fill=ink)
+    # brokers column
+    for i in range(5):
+        y = 102 + i * 40
+        d.rounded_rectangle([24, y, 50, y + 32], radius=5, fill=(255, 255, 255), outline=teal, width=2)
+        d.rectangle([29, y + 6, 45, y + 22], fill=(204, 251, 241))
+        d.line([(52, y + 16), (150, 196)], fill=(110, 170, 150), width=1)
+    d.text((22, 306), "300+ broker", font=font(FONT_B, 12), fill=ink)
+    d.text((22, 322), "partners", font=font(FONT_B, 12), fill=ink)
+    # roof + box
+    d.polygon([(150, 128), (390, 88), (630, 128)], fill=green)
+    d.text((390, 106), "ALPACA CLEARING", font=font(FONT_B, 13), fill=(255, 255, 255), anchor="ma")
+    d.rounded_rectangle([160, 132, 620, 300], radius=14, fill=(255, 255, 255), outline=green, width=3)
+    # share certificate
+    d.rounded_rectangle([186, 154, 336, 260], radius=8, fill=(254, 249, 231), outline=gold, width=2)
+    d.rectangle([196, 164, 326, 250], outline=(234, 179, 8), width=1)
+    d.text((261, 174), "REAL SHARE", font=font(FONT_B, 13), fill=(120, 80, 5), anchor="ma")
+    for i, w_ in enumerate((96, 80, 88)):
+        d.rounded_rectangle([261 - w_ // 2, 200 + i * 12, 261 + w_ // 2, 205 + i * 12], radius=2, fill=(234, 210, 150))
+    d.ellipse([247, 234, 275, 248], fill=(234, 179, 8))
+    # swap arrows
+    d.line([(350, 196), (430, 196)], fill=teal, width=3)
+    d.polygon([(430, 189), (440, 196), (430, 203)], fill=teal)
+    d.line([(360, 220), (440, 220)], fill=teal, width=3)
+    d.polygon([(360, 213), (350, 220), (360, 227)], fill=teal)
+    d.text((395, 232), "mint / redeem", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # token hexagon
+    cx, cy, r = 530, 206, 54
+    import math
+    pts = [(cx + r * math.cos(math.radians(60 * k - 30)), cy + r * math.sin(math.radians(60 * k - 30))) for k in range(6)]
+    d.polygon(pts, fill=teal)
+    d.text((cx, cy - 16), "TOKEN", font=font(FONT_B, 15), fill=(255, 255, 255), anchor="ma")
+    d.text((cx, cy + 6), "on-chain", font=font(FONT_R, 12), fill=(204, 251, 241), anchor="ma")
+    d.text((390, 272), "Shares behind 90%+ of tokenized stocks · $4B+ in custody", font=font(FONT_B, 12), fill=ink, anchor="ma")
+    d.text((160, 322), "Sources: Alpaca blog; CoinDesk (Dec. 2, 2026). FINRA logo: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "FINRA_logo.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:FINRA_logo.svg", "credit": "Financial Industry Regulatory Authority"},
+        {"file": "Alpaca blog, Dec. 2, 2026", "license": "Facts cited", "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/", "credit": "Alpaca"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; logo used for identification only, no endorsement by FINRA implied."}
+
+
+def thumb_california_v_kalshi():
+    """Cream 'court filing' caption page: Seal of California (Wikimedia Commons, public domain) v. Kalshi logo
+    (Wikimedia Commons, public domain) with the remedies the complaint seeks ($2,500 per violation, restitution,
+    injunction) and the AG's figure of nearly $800 million bet daily on Kalshi (California AG, Dec. 2, 2026)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Seal_of_California.svg/960px-Seal_of_California.svg.png", CACHE/"california-seal.png")).convert("RGBA")
+    kal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/ee/Kalshi_logo.svg", CACHE/"kalshi-logo.svg")).convert("RGBA")
+    paper, ink, mute, rule, navy, gold, red = (250, 248, 240), (24, 24, 27), (100, 96, 90), (220, 38, 38), (30, 58, 138), (180, 130, 20), (185, 28, 28)
+    base = Image.new("RGB", sz((W, H)), paper)
+    d = Draw(base)
+    # pleading paper: line numbers + double red margin rule
+    for i in range(1, 15):
+        d.text((14, 6 + i * 23), str(i), font=font(FONT_R, 9), fill=(170, 165, 155))
+    d.line([(36, 0), (36, H)], fill=rule, width=1)
+    d.line([(39, 0), (39, H)], fill=rule, width=1)
+    d.text((340, 18), "SUPERIOR COURT OF THE STATE OF CALIFORNIA", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    d.text((340, 36), "COUNTY OF SACRAMENTO · FILED DEC. 2, 2026", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # seal  v.  logo
+    d.rounded_rectangle([60, 62, 260, 214], radius=14, fill=(255, 255, 255), outline=(214, 208, 196), width=2)
+    paste_contain(base, seal, (110, 68, 100, 100), pad=2)
+    d = Draw(base)
+    d.text((160, 174), "PEOPLE OF THE STATE", font=font(FONT_B, 11), fill=navy, anchor="ma")
+    d.text((160, 190), "OF CALIFORNIA", font=font(FONT_B, 11), fill=navy, anchor="ma")
+    d.text((320, 124), "v.", font=font(FONT_B, 30), fill=ink, anchor="ma")
+    d.rounded_rectangle([380, 62, 600, 214], radius=14, fill=(255, 255, 255), outline=(214, 208, 196), width=2)
+    paste_contain(base, kal, (400, 96, 180, 56), pad=2)
+    d = Draw(base)
+    d.text((490, 174), "KALSHIEX LLC", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    d.text((490, 190), "and KALSHI, INC.", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    # remedies chips
+    chips = [("$2,500", "civil penalty per violation", red),
+             ("Injunction", "stop sports contracts in CA", navy),
+             ("~$800M", "bet daily on Kalshi (AG)", gold)]
+    for i, (big, small, col) in enumerate(chips):
+        x = 60 + i * 184
+        d.rounded_rectangle([x, 226, x + 172, 290], radius=10, fill=(255, 255, 255), outline=col, width=2)
+        d.text((x + 86, 234), big, font=font(FONT_B, 20), fill=col, anchor="ma")
+        d.text((x + 86, 266), small, font=font(FONT_R, 11), fill=ink, anchor="ma")
+    d.text((60, 300), "Illegal sports betting and bookmaking, the complaint says. Kalshi: \"not a sportsbook\"", font=font(FONT_R, 11), fill=ink)
+    d.text((60, 318), "Sources: California Attorney General (Dec. 2, 2026); CoinDesk. Seal and logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_California.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_California.svg", "credit": "State of California"},
+        {"file": "Kalshi_logo.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Kalshi_logo.svg", "credit": "Kalshi, via Wikimedia Commons"},
+        {"file": "California AG press release, Dec. 2, 2026", "license": "Facts cited", "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports", "credit": "California Attorney General"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit", "credit": "CoinDesk"},
+    ], "note": "Editorial composite; seal and logo for identification only, no endorsement implied."}
+
+
+def thumb_binance_usd1_thaw():
+    """Icy 'thaw' diagram: a frozen block of 27,824,039.94 USD1 moved by the token's administrator from a hack-linked
+    wallet to a Binance deposit address (CoinDesk, Dec. 2, 2026), plus SAFU at $500M of its $1B target (CoinDesk).
+    Binance logo: Wikimedia Commons (identification only)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(224, 242, 254), bottom=(186, 214, 240))
+    d = Draw(base)
+    ink, mute, ice, deep, gold, white = (15, 23, 42), (51, 65, 85), (125, 211, 252), (12, 74, 110), (202, 138, 4), (255, 255, 255)
+    d.text((24, 18), "BINANCE HACK RECOVERY · DEC. 1-2, 2026", font=font(FONT_B, 13), fill=deep)
+    d.text((24, 38), "The first frozen funds come back", font=font(FONT_B, 22), fill=ink)
+    # frozen wallet (ice block)
+    d.rounded_rectangle([24, 92, 232, 262], radius=16, fill=(240, 249, 255), outline=ice, width=4)
+    for k in range(6):
+        d.line([(40 + k * 32, 100), (28 + k * 32, 124)], fill=(186, 230, 253), width=2)
+    d.text((128, 128), "HACK-LINKED", font=font(FONT_B, 12), fill=mute, anchor="ma")
+    d.text((128, 144), "WALLET (FROZEN)", font=font(FONT_B, 12), fill=mute, anchor="ma")
+    d.ellipse([98, 170, 158, 230], fill=(22, 163, 74) if False else (250, 204, 21), outline=gold, width=3)
+    d.text((128, 189), "USD1", font=font(FONT_B, 15), fill=ink, anchor="ma")
+    d.text((128, 238), "\u2744 frozen since Oct.", font=font(FONT_R, 11), fill=deep, anchor="ma")
+    # arrow with amount
+    d.line([(240, 178), (392, 178)], fill=deep, width=4)
+    d.polygon([(392, 168), (408, 178), (392, 188)], fill=deep)
+    d.text((324, 140), "27,824,039.94", font=font(FONT_B, 16), fill=ink, anchor="ma")
+    d.text((324, 160), "USD1", font=font(FONT_B, 13), fill=deep, anchor="ma")
+    d.text((324, 192), "moved by the token's", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((324, 207), "administrator, no hacker key", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # Binance box
+    d.rounded_rectangle([414, 92, 616, 262], radius=16, fill=(24, 26, 32))
+    paste_contain(base, logo, (430, 118, 170, 44), pad=2)
+    d = Draw(base)
+    d.text((515, 182), "deposit address", font=font(FONT_R, 12), fill=(214, 211, 209), anchor="ma")
+    d.text((515, 204), "\"We have received", font=font(FONT_R, 11), fill=(250, 204, 21), anchor="ma")
+    d.text((515, 220), "funds from @BitGo\"", font=font(FONT_R, 11), fill=(250, 204, 21), anchor="ma")
+    # SAFU bar
+    d.text((24, 278), "SAFU fund", font=font(FONT_B, 13), fill=ink)
+    d.rounded_rectangle([110, 278, 616, 298], radius=8, fill=(255, 255, 255), outline=deep, width=1)
+    d.rounded_rectangle([110, 278, 363, 298], radius=8, fill=gold)
+    d.text((236, 281), "$500M in USDC", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    d.text((490, 281), "target $1B, no timeline", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((24, 316), "Sources: Binance on X; CoinDesk (Dec. 2, 2026). Binance logo: Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance, via Wikimedia Commons"},
+        {"file": "Binance on X, Dec. 2, 2026", "license": "Facts cited", "url": "https://x.com/binance/status/2128121537773576601", "credit": "Binance"},
+        {"file": "CoinDesk, Dec. 2, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet", "credit": "CoinDesk"},
+        {"file": "CoinDesk, Dec. 2, 2026 (Teng interview)", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open", "credit": "CoinDesk"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement by Binance implied."}
+
+
+def thumb_btc_nsa_quantum_drop():
+    """Violet-black 'security alert' card: NSA seal (Wikimedia Commons, public domain U.S. government insignia) over a
+    red line of Kraken BTC/USD hourly closes Dec. 2 00:00 UTC to Dec. 3 14:00 UTC (read Dec. 3, 14:02 UTC), the
+    ~$58,870 Wednesday 7 p.m. ET level vs the ~$50,730 hourly low, and $2.2B+ liquidations (CoinGlass via CNBC)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/8/8d/Seal_of_the_U.S._National_Security_Agency.svg", CACHE/"nsa-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(36, 20, 64), bottom=(10, 8, 20))
+    d = Draw(base)
+    ink, mute, red, violet, amber = (245, 243, 255), (196, 181, 253), (248, 113, 113), (167, 139, 250), (251, 191, 36)
+    paste_contain(base, seal, (16, 12, 84, 84), pad=2)
+    d = Draw(base)
+    d.text((108, 20), "NSA POST-QUANTUM WARNING · DEC. 2-3, 2026", font=font(FONT_B, 12), fill=amber)
+    d.text((108, 40), "Bitcoin falls to about $50,730", font=font(FONT_B, 22), fill=ink)
+    d.text((108, 70), "lowest since August 2024", font=font(FONT_R, 14), fill=mute)
+    vals = [59802.6, 59643.7, 59725.6, 59787.3, 60073.8, 59850.5, 59815.7, 60120.4, 60010.7, 59636.5, 59573.0,
+            59960.1, 59962.1, 59775.6, 59535.7, 59643.4, 59682.5, 59494.0, 59340.0, 59728.9, 59584.4, 59115.9,
+            59137.8, 58865.8, 59188.5, 59450.7, 59236.6, 59303.0, 58629.9, 56750.0, 56901.1, 56058.4, 55805.2,
+            52993.5, 52819.6, 52413.3, 51323.1, 52406.0, 52662.3]
+    x0, x1, y0, y1, lo, hi = 24, 420, 112, 296, 50000, 61000
+    d.rounded_rectangle([16, 104, 430, 304], radius=12, fill=(20, 14, 36), outline=(76, 52, 120), width=1)
+    for lvl in (52000, 56000, 60000):
+        y = y1 - (lvl - lo) / (hi - lo) * (y1 - y0)
+        d.line([(x0, y), (x1, y)], fill=(60, 44, 96), width=1)
+        d.text((x0 + 2, y - 14), f"${lvl:,}", font=font(FONT_R, 9), fill=(150, 130, 200))
+    pts = [(x0 + i * (x1 - x0) / (len(vals) - 1), y1 - (v - lo) / (hi - lo) * (y1 - y0)) for i, v in enumerate(vals)]
+    d.line(pts, fill=red, width=3, joint="curve")
+    lx, ly = pts[36]
+    d.ellipse([lx - 5, ly - 5, lx + 5, ly + 5], fill=red, outline=ink, width=1)
+    d.text((24, 308), "Kraken BTC/USD, hourly closes, Dec. 2 to Dec. 3 (UTC)", font=font(FONT_R, 9), fill=mute)
+    # right tiles
+    d.rounded_rectangle([444, 104, 620, 200], radius=14, fill=(40, 12, 24), outline=red, width=3)
+    d.text((458, 114), "WED. 7 P.M. ET \u2192 LOW", font=font(FONT_B, 10), fill=(252, 165, 165))
+    d.text((458, 134), "-14%", font=font(FONT_B, 30), fill=ink)
+    d.text((458, 174), "$58,870 \u2192 $50,730", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([444, 210, 620, 304], radius=14, fill=(28, 22, 52), outline=violet, width=2)
+    d.text((458, 220), "LIQUIDATED IN 24 H", font=font(FONT_B, 10), fill=violet)
+    d.text((458, 240), "$2.2B+", font=font(FONT_B, 26), fill=ink)
+    d.text((458, 278), "mostly bullish bets", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 326), "Sources: NSA; Kraken (read Dec. 3, 2026, 14:02 UTC); CoinGlass via CNBC. NSA seal: Wikimedia Commons, public domain", font=font(FONT_R, 8), fill=(150, 130, 200))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_U.S._National_Security_Agency.svg", "license": "Public domain (U.S. government insignia)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._National_Security_Agency.svg", "credit": "National Security Agency"},
+        {"file": "Kraken XBT/USD hourly OHLC, read Dec. 3, 2026, 14:02 UTC", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+        {"file": "CNBC, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html", "credit": "CNBC (CoinGlass data)"},
+    ], "note": "Editorial chart; seal shown for identification only, no endorsement implied."}
+
+
+def thumb_apechain_doubling_stairs():
+    """Blue 'doubling staircase': 28 doublings from 1 APE to 268,435,456 (2^28) in one transaction (Quit on X,
+    Unchained math), and the split of the ~268M fake APE: 138M bridged to Ethereum and sold vs ~130M frozen on ApeChain
+    (Quit on X, Dec. 2, 2026). No logo; editorial diagram."""
+    base = gradient_bg(top=(219, 234, 254), bottom=(191, 219, 254))
+    d = Draw(base)
+    ink, mute, blue, deep, red, ice = (15, 23, 42), (51, 65, 85), (0, 84, 250), (30, 58, 138), (220, 38, 38), (14, 165, 233)
+    d.text((24, 18), "APECHAIN EXPLOIT · DEC. 2, 2026", font=font(FONT_B, 13), fill=deep)
+    d.text((24, 38), "1 APE, doubled 28 times", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 66), "all inside one transaction", font=font(FONT_R, 14), fill=mute)
+    # staircase: bar heights proportional to the exponent (log scale)
+    x0, base_y, bw, gap = 26, 292, 10, 3
+    d.line([(x0 - 4, base_y), (x0 + 29 * (bw + gap), base_y)], fill=deep, width=1)
+    for k in range(29):
+        x = x0 + k * (bw + gap); hgt = 8 + k * 6.6
+        d.rounded_rectangle([x, base_y - hgt, x + bw, base_y], radius=2, fill=blue if k < 28 else red)
+    d.text((x0, base_y + 6), "1 APE", font=font(FONT_B, 11), fill=ink)
+    d.text((x0 + 28 * (bw + gap) + bw, base_y + 6), "268,435,456", font=font(FONT_B, 11), fill=red, anchor="ra")
+    d.text((x0, 104), "x2", font=font(FONT_B, 16), fill=blue)
+    d.text((x0 + 26, 108), "each step (log scale)", font=font(FONT_R, 11), fill=mute)
+    # split tiles
+    d.rounded_rectangle([420, 92, 616, 186], radius=14, fill=(255, 255, 255), outline=red, width=3)
+    d.text((434, 102), "BRIDGED TO ETHEREUM", font=font(FONT_B, 10), fill=red)
+    d.text((434, 120), "138M APE", font=font(FONT_B, 24), fill=ink)
+    d.text((434, 154), "~$9.87M when flagged,", font=font(FONT_R, 11), fill=mute)
+    d.text((434, 168), "then sold", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([420, 196, 616, 290], radius=14, fill=(240, 249, 255), outline=ice, width=3)
+    d.text((434, 206), "FROZEN ON APECHAIN", font=font(FONT_B, 10), fill=(3, 105, 161))
+    d.text((434, 224), "~130M APE", font=font(FONT_B, 24), fill=ink)
+    d.text((434, 258), "chain paused;", font=font(FONT_R, 11), fill=mute)
+    d.text((434, 272), "to be removed from supply", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 322), "Sources: Quit and Michael Figge (Yuga Labs) on X; Blockaid via Cointelegraph (Dec. 2, 2026)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Quit on X, Dec. 2, 2026", "license": "Facts cited", "url": "https://x.com/0xQuit/status/2128222775961944275", "credit": "Quit (Yuga Labs)"},
+        {"file": "Michael Figge on X, Dec. 2, 2026", "license": "Facts cited", "url": "https://x.com/mfigge/status/2128275785756901426", "credit": "Michael Figge (Yuga Labs)"},
+        {"file": "Cointelegraph, Dec. 2, 2026", "license": "Facts cited", "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m", "credit": "Cointelegraph (Blockaid valuation)"},
+    ], "note": "Editorial diagram, no logos."}
+
+
+def thumb_coinbase_code_red_pq():
+    """Red-black 'Code Red' card: official Coinbase icon (Wikimedia Commons, logo for identification), a diagram of
+    the two address types Armstrong refers to (old P2PK output with the public key on-chain vs hashed address that
+    keeps it hidden until spent; Coinbase blog Nov. 28, 2026; CoinDesk Dec. 3, 2026), COIN -10.4% intraday (CoinDesk
+    live blog, 1:52 p.m. ET Dec. 3) and the PQ-CoreKMS signing pipeline target (Coinbase blog, Jul. 23, 2026)."""
+    cb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/5c/Coinbase_Icon.png", CACHE/"coinbase-icon.png")).convert("RGBA")
+    base = gradient_bg(top=(70, 10, 18), bottom=(14, 6, 10))
+    d = Draw(base)
+    ink, mute, red, green, amber, blue = (255, 245, 245), (254, 202, 202), (248, 72, 72), (74, 222, 128), (251, 191, 36), (0, 82, 255)
+    paste_contain(base, cb, (20, 16, 64, 64), pad=2)
+    d = Draw(base)
+    d.text((98, 20), "COINBASE · DEC. 3, 2026", font=font(FONT_B, 12), fill=amber)
+    d.text((98, 38), "\"Code Red\" on post-quantum", font=font(FONT_B, 22), fill=ink)
+    d.text((98, 66), "top priority through year-end", font=font(FONT_R, 13), fill=mute)
+    # two address types
+    d.rounded_rectangle([20, 100, 300, 196], radius=14, fill=(48, 12, 16), outline=red, width=3)
+    d.text((34, 110), "OLDEST BITCOIN OUTPUTS (P2PK)", font=font(FONT_B, 10), fill=(252, 165, 165))
+    d.text((34, 130), "public key visible", font=font(FONT_B, 17), fill=ink)
+    d.text((34, 154), "on-chain for good", font=font(FONT_B, 17), fill=ink)
+    d.ellipse([254, 132, 284, 162], outline=red, width=3)
+    d.line([(279, 156), (292, 170)], fill=red, width=4)
+    d.rounded_rectangle([20, 208, 300, 304], radius=14, fill=(14, 40, 26), outline=green, width=3)
+    d.text((34, 218), "HASHED ADDRESSES", font=font(FONT_B, 10), fill=(134, 239, 172))
+    d.text((34, 238), "key hidden until", font=font(FONT_B, 17), fill=ink)
+    d.text((34, 262), "the coins are spent", font=font(FONT_B, 17), fill=ink)
+    d.rounded_rectangle([256, 246, 286, 272], radius=4, fill=green)
+    d.arc([260, 228, 282, 254], start=180, end=360, fill=green, width=4)
+    d.text((34, 284), "where most Coinbase-custodied BTC sits", font=font(FONT_R, 10), fill=(187, 247, 208))
+    # right tiles
+    d.rounded_rectangle([318, 100, 620, 196], radius=14, fill=(255, 255, 255))
+    d.text((334, 110), "COINBASE STOCK (COIN), DEC. 3", font=font(FONT_B, 10), fill=(127, 29, 29))
+    d.text((334, 128), "-10.4%", font=font(FONT_B, 32), fill=(185, 28, 28))
+    d.text((334, 170), "intraday, with bitcoin near $51,900", font=font(FONT_R, 11), fill=(71, 85, 105))
+    d.rounded_rectangle([318, 208, 620, 304], radius=14, fill=(10, 24, 64), outline=blue, width=3)
+    d.text((334, 218), "PQ-COREKMS PLAN (JULY 2026)", font=font(FONT_B, 10), fill=(147, 197, 253))
+    d.text((334, 236), "post-quantum signing", font=font(FONT_B, 16), fill=ink)
+    d.text((334, 258), "pipeline within a year;", font=font(FONT_B, 16), fill=ink)
+    d.text((334, 282), "full PQ multi-party computation in 2-3 years", font=font(FONT_R, 10), fill=(191, 219, 254))
+    d.text((20, 318), "Sources: Coinbase blog (Jul. 23, Nov. 28, 2026); CoinDesk (Dec. 3, 2026). Coinbase icon: Wikimedia Commons", font=font(FONT_R, 9), fill=(252, 165, 165))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase_Icon.png", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Coinbase_Icon.png", "credit": "Coinbase, via Wikimedia Commons"},
+        {"file": "CoinDesk live updates, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto", "credit": "CoinDesk"},
+        {"file": "Coinbase blog, Jul. 23, 2026", "license": "Facts cited", "url": "https://www.coinbase.com/blog/what-coinbase-is-doing-to-prepare-for-post-quantum-cryptography", "credit": "Coinbase"},
+        {"file": "Coinbase blog, Nov. 28, 2026", "license": "Facts cited", "url": "https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets", "credit": "Coinbase"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement by Coinbase implied."}
+
+
+def thumb_sec_tokenized_rulemaking():
+    """Light slate card: SEC seal (Wikimedia Commons, public domain) + the path from the Sept. 17, 2026 five-year
+    innovation exemption (no notice-and-comment) to the notice-and-comment rulemaking Atkins expects 'in the coming
+    months' (SEC, Dec. 3, 2026), plus the 30-day issuer opt-out window (The Block, Dec. 3, 2026)."""
+    sec = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", CACHE/"sec-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(240, 253, 250), bottom=(204, 236, 230))
+    d = Draw(base)
+    ink, mute, teal, deep, orange = (15, 23, 42), (51, 65, 85), (13, 148, 136), (17, 94, 89), (234, 88, 12)
+    paste_contain(base, sec, (540, 14, 80, 80), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "SEC · DEC. 3, 2026", font=font(FONT_B, 13), fill=deep)
+    d.text((24, 40), "Tokenized stocks: beyond", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 68), "the innovation exemption", font=font(FONT_B, 22), fill=ink)
+    # step 1 box
+    d.rounded_rectangle([24, 116, 250, 236], radius=14, fill=(255, 255, 255), outline=teal, width=3)
+    d.text((40, 128), "NOW · SINCE SEPT. 17", font=font(FONT_B, 10), fill=teal)
+    d.text((40, 148), "Innovation", font=font(FONT_B, 18), fill=ink)
+    d.text((40, 172), "exemption", font=font(FONT_B, 18), fill=ink)
+    d.text((40, 200), "five-year order, no public", font=font(FONT_R, 11), fill=mute)
+    d.text((40, 215), "comment period first", font=font(FONT_R, 11), fill=mute)
+    # arrow
+    d.line([(258, 176), (370, 176)], fill=deep, width=4)
+    d.polygon([(370, 166), (386, 176), (370, 186)], fill=deep)
+    d.text((322, 150), "next", font=font(FONT_B, 12), fill=deep, anchor="ma")
+    # step 2 box
+    d.rounded_rectangle([394, 116, 620, 236], radius=14, fill=(255, 247, 237), outline=orange, width=3)
+    d.text((410, 128), "\"IN THE COMING MONTHS\"", font=font(FONT_B, 10), fill=orange)
+    d.text((410, 148), "Notice-and-", font=font(FONT_B, 18), fill=ink)
+    d.text((410, 172), "comment rules", font=font(FONT_B, 18), fill=ink)
+    d.text((410, 200), "wider range of securities,", font=font(FONT_R, 11), fill=mute)
+    d.text((410, 215), "more trading models", font=font(FONT_R, 11), fill=mute)
+    # opt-out strip
+    d.rounded_rectangle([24, 252, 620, 304], radius=12, fill=(17, 94, 89))
+    d.text((40, 262), "30 DAYS", font=font(FONT_B, 22), fill=(255, 255, 255))
+    d.text((160, 262), "a company has to opt its stock out after a venue's", font=font(FONT_R, 12), fill=(204, 251, 241))
+    d.text((160, 280), "notice; dozens did so at OKXICE, incl. Netflix and Home Depot", font=font(FONT_R, 12), fill=(204, 251, 241))
+    d.text((24, 318), "Sources: SEC Chairman Paul Atkins, Dec. 3, 2026; The Block. SEC seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "credit": "SEC"},
+        {"file": "SEC, Opening Remarks at the Investor Advisory Committee Meeting, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326", "credit": "SEC"},
+        {"file": "The Block, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709", "credit": "The Block"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
+
+
+def thumb_btc_devs_pq_roadmap():
+    """Forest-green 'roadmap' card: Bitcoin logo (Wikimedia Commons, public domain), the three parts of the draft
+    proposals promised by nine developers (post-quantum signature scheme, Bitcoin Script integration, at least one new
+    output type) and the end-of-January-2027 drafting target (Delving Bitcoin joint statement, Dec. 3, 2026)."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 46, 34), bottom=(4, 16, 14))
+    d = Draw(base)
+    ink, mute, mint, gold = (240, 253, 244), (167, 243, 208), (52, 211, 153), (247, 147, 26)
+    paste_contain(base, btc, (20, 16, 64, 64), pad=2)
+    d = Draw(base)
+    d.text((98, 20), "NINE BITCOIN DEVELOPERS · DEC. 3, 2026", font=font(FONT_B, 12), fill=mint)
+    d.text((98, 38), "Post-quantum signatures:", font=font(FONT_B, 22), fill=ink)
+    d.text((98, 66), "\"our top priority\"", font=font(FONT_B, 18), fill=gold)
+    steps = [("1", "Post-quantum", "signature scheme"), ("2", "Integration into", "Bitcoin Script"), ("3", "At least one", "new output type")]
+    for i, (n, a, b) in enumerate(steps):
+        y = 104 + i * 66
+        d.rounded_rectangle([20, y, 372, y + 56], radius=12, fill=(10, 60, 44), outline=mint, width=2)
+        d.ellipse([32, y + 12, 64, y + 44], fill=mint)
+        d.text((48, y + 28), n, font=font(FONT_B, 18), fill=(6, 46, 34), anchor="mm")
+        d.text((80, y + 8), a, font=font(FONT_B, 16), fill=ink)
+        d.text((80, y + 30), b, font=font(FONT_B, 16), fill=mute)
+        if i < 2:
+            d.line([(48, y + 56), (48, y + 66)], fill=mint, width=3)
+    d.rounded_rectangle([388, 104, 620, 214], radius=14, fill=(255, 247, 237))
+    d.text((404, 114), "DRAFT PROPOSALS BY", font=font(FONT_B, 11), fill=(154, 52, 18))
+    d.text((404, 134), "end of Jan.", font=font(FONT_B, 28), fill=(124, 45, 18))
+    d.text((404, 170), "2027", font=font(FONT_B, 28), fill=(234, 88, 12))
+    d.rounded_rectangle([388, 224, 620, 296], radius=14, fill=(4, 30, 24), outline=(110, 231, 183), width=2)
+    d.text((404, 232), "NO ACTIVATION DATE", font=font(FONT_B, 11), fill=(110, 231, 183))
+    d.text((404, 252), "public review first;", font=font(FONT_R, 12), fill=ink)
+    d.text((404, 270), "adoption is up to users", font=font(FONT_R, 12), fill=ink)
+    d.text((20, 318), "Source: Delving Bitcoin joint statement, Dec. 3, 2026. Bitcoin logo: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Delving Bitcoin, Joint statement on post-quantum signature prioritization, Dec. 3, 2026", "license": "Facts cited", "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166", "credit": "Delving Bitcoin"},
+    ], "note": "Editorial diagram; logo for identification only."}
+
+
+def thumb_cftc_retail_marketing_rules():
+    """Violet card: CFTC seal (Wikimedia Commons, public domain) and four marketing practices the Dec. 3, 2026
+    proposal would bar or treat as presumptively violating (CFTC NPRM, pre-publication text, 226 pages, 60-day comments)."""
+    cftc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/3/3e/Commodity_Futures_Trading_Commission_seal.svg", CACHE/"cftc-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(46, 16, 101), bottom=(15, 8, 36))
+    d = Draw(base)
+    ink, mute, lilac, red = (250, 245, 255), (221, 214, 254), (196, 181, 253), (248, 113, 113)
+    paste_contain(base, cftc, (548, 12, 76, 76), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "CFTC PROPOSAL · DEC. 3, 2026", font=font(FONT_B, 12), fill=lilac)
+    d.text((24, 40), "New marketing rules for", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 68), "prediction markets", font=font(FONT_B, 22), fill=ink)
+    tiles = [("WOULD BE BARRED", "Marketing that", "targets minors"), ("WOULD BE BARRED", "High-pressure", "sales tactics"),
+             ("PRESUMED MISLEADING", "Influencers hiding", "platform ties"), ("PRESUMED VIOLATION", "\"Spin-the-wheel\"", "bonus promotions")]
+    for i, (tag, a, b) in enumerate(tiles):
+        x = 24 + (i % 2) * 302; y = 110 + (i // 2) * 92
+        d.rounded_rectangle([x, y, x + 290, y + 80], radius=12, fill=(30, 12, 64), outline=red, width=2)
+        cx, cy = x + 250, y + 40
+        d.ellipse([cx - 18, cy - 18, cx + 18, cy + 18], outline=red, width=3)
+        d.line([(cx - 12, cy + 12), (cx + 12, cy - 12)], fill=red, width=3)
+        d.text((x + 14, y + 10), tag, font=font(FONT_B, 10), fill=(252, 165, 165))
+        d.text((x + 14, y + 28), a, font=font(FONT_B, 15), fill=ink)
+        d.text((x + 14, y + 50), b, font=font(FONT_B, 15), fill=mute)
+    d.rounded_rectangle([24, 296, 616, 312], radius=6, fill=(76, 29, 149))
+    d.text((32, 298), "226-page proposal · comments for 60 days after Federal Register publication", font=font(FONT_B, 10), fill=ink)
+    d.text((24, 322), "Source: CFTC, Regulation Customer Protection & Identification, Dec. 3, 2026. CFTC seal: Wikimedia Commons, public domain", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Commodity_Futures_Trading_Commission_seal.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Commodity_Futures_Trading_Commission_seal.svg", "credit": "CFTC"},
+        {"file": "CFTC NPRM, Regulation Customer Protection & Identification, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.cftc.gov/media/15106/NPRM_CustomerProtectionIdentification120326/download", "credit": "CFTC"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement by the CFTC implied."}
+
+
+
+
+def thumb_btc_etf_fund_breakdown_dec3():
+    """Deep-teal 'fund board': Dec. 3, 2026 net flows per U.S. spot bitcoin ETF (Farside Investors, read Dec. 4):
+    IBIT -420.4, FBTC -203.6, GBTC -59.4, BITB -17.8, BTC -11.1, ARKB -4.8, EZBC -3.0, MSBT +4.5; total -715.6.
+    Glassnode $4B realized losses (via The Block). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 46, 52), bottom=(4, 18, 24))
+    d = Draw(base)
+    ink, mute, red, green, aqua = (236, 254, 255), (153, 199, 204), (248, 113, 113), (74, 222, 128), (103, 232, 249)
+    funds = [("IBIT", "BlackRock", -420.4), ("FBTC", "Fidelity", -203.6), ("GBTC", "Grayscale", -59.4),
+             ("BITB", "Bitwise", -17.8), ("BTC", "Grayscale Mini", -11.1), ("ARKB", "ARK 21Shares", -4.8),
+             ("EZBC", "Franklin", -3.0), ("MSBT", "Morgan Stanley", 4.5)]
+    paste_contain(base, logo, (22, 16, 44, 44), pad=2)
+    d.text((74, 18), "SPOT BITCOIN ETF FLOWS · DEC. 3, 2026", font=font(FONT_B, 13), fill=aqua)
+    d.text((74, 36), "Net flow by fund, US$ million", font=font(FONT_B, 19), fill=ink)
+    y0, rh, xz, scale = 80, 29, 262, 110 / 420.4
+    d.line([(xz, y0 - 6), (xz, y0 + 8 * rh)], fill=(90, 140, 146), width=1)
+    for i, (tk, nm, v) in enumerate(funds):
+        y = y0 + i * rh
+        d.text((22, y + 3), tk, font=font(FONT_B, 13), fill=ink)
+        d.text((72, y + 5), nm, font=font(FONT_R, 10), fill=mute)
+        if v < 0:
+            d.rounded_rectangle([xz - max(3, -v * scale), y + 3, xz, y + rh - 7], radius=3, fill=red)
+            d.text((xz + 6, y + 4), f"{v:,.1f}", font=font(FONT_B, 11), fill=(254, 202, 202))
+        else:
+            d.rounded_rectangle([xz, y + 3, xz + max(3, v * scale), y + rh - 7], radius=3, fill=green)
+            d.text((xz + v * scale + 6, y + 4), f"+{v:,.1f}", font=font(FONT_B, 11), fill=(187, 247, 208))
+    # total tile
+    d.rounded_rectangle([452, 78, 618, 196], radius=14, fill=(40, 10, 14), outline=red, width=3)
+    d.text((466, 90), "TOTAL, ONE DAY", font=font(FONT_B, 11), fill=(254, 202, 202))
+    d.text((466, 110), "-$715.6M", font=font(FONT_B, 27), fill=ink)
+    d.text((466, 152), "largest since", font=font(FONT_R, 12), fill=mute)
+    d.text((466, 170), "May 27, 2026", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([452, 206, 618, 304], radius=14, fill=(6, 60, 68))
+    d.text((466, 218), "REALIZED LOSSES", font=font(FONT_B, 11), fill=aqua)
+    d.text((466, 238), "$4B", font=font(FONT_B, 27), fill=ink)
+    d.text((466, 278), "record (Glassnode)", font=font(FONT_R, 11), fill=mute)
+    d.text((22, 326), "Sources: Farside Investors (read Dec. 4, 2026); Glassnode via The Block", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Farside Investors Bitcoin ETF flow table", "license": "Facts cited", "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/", "credit": "Farside Investors"},
+        {"file": "The Block, Dec. 4, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147", "credit": "The Block (Glassnode data)"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ]}
+
+
+def thumb_metaplanet_15pct_sale_policy():
+    """Black/ember board with Metaplanet's official wordmark (metaplanet.jp, shown for identification): donut of
+    holdings with the ~15% sale guideline highlighted, plus the four listed uses of proceeds and the withdrawn
+    100,000 BTC end-2026 target (Metaplanet notice, Dec. 4, 2026)."""
+    wm = Image.open(fetch("https://api.metaplanet.jp/storage/v1/object/public/core/logos/internal/v2/metaplanet-wordmark-dark.svg", CACHE/"metaplanet-wordmark-dark.svg")).convert("RGBA")
+    base = gradient_bg(top=(28, 16, 10), bottom=(8, 8, 10))
+    d = Draw(base)
+    ink, mute, mp, ember = (255, 247, 237), (214, 196, 182), (255, 116, 0), (253, 186, 116)
+    paste_contain(base, wm, (20, 16, 250, 34), pad=2)
+    d.text((22, 58), "Revised capital policy · Dec. 4, 2026", font=font(FONT_B, 15), fill=ember)
+    # donut: 85% kept vs ~15% may be sold
+    cx, cy, r = 128, 196, 92
+    d.pieslice([cx - r, cy - r, cx + r, cy + r], start=-90, end=-90 + 306, fill=(120, 72, 40))
+    d.pieslice([cx - r, cy - r, cx + r, cy + r], start=-90 + 306, end=270, fill=mp)
+    d.ellipse([cx - 56, cy - 56, cx + 56, cy + 56], fill=(16, 11, 10))
+    d.text((cx, cy - 18), "~15%", font=font(FONT_B, 26), fill=ink, anchor="mm")
+    d.text((cx, cy + 12), "may be sold", font=font(FONT_R, 11), fill=mute, anchor="mm")
+    d.text((cx, cy + 27), "in stages", font=font(FONT_R, 11), fill=mute, anchor="mm")
+    x = 262
+    d.text((x, 92), "USES OF ANY PROCEEDS", font=font(FONT_B, 12), fill=mp)
+    for i, t in enumerate(["Share buybacks (if mNAV < 1.0x)", "Redeem MERCURY Class B shares",
+                           "Income assets, e.g. STRC", "Buy bitcoin back"]):
+        y = 116 + i * 26
+        d.ellipse([x, y + 4, x + 8, y + 12], fill=mp)
+        d.text((x + 16, y), t, font=font(FONT_R, 13), fill=ink)
+    d.rounded_rectangle([x, 230, 618, 296], radius=12, fill=(44, 26, 16), outline=(120, 72, 40), width=2)
+    d.text((x + 14, 240), "100,000 BTC by end-2026: WITHDRAWN", font=font(FONT_B, 13), fill=ink)
+    d.text((x + 14, 266), "210,000 BTC kept as long-term goal, no deadline", font=font(FONT_R, 11), fill=mute)
+    d.text((22, 326), "Source: Metaplanet notice, Dec. 4, 2026. Logo for identification only. No sale decided yet.", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "metaplanet-wordmark-dark.svg", "license": "Trademark of Metaplanet Inc., shown for identification", "url": "https://metaplanet.jp/en", "credit": "Metaplanet"},
+        {"file": "Metaplanet: Notice Regarding Partial Revision of Capital Allocation Policy, Dec. 4, 2026", "license": "Facts cited", "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf", "credit": "Metaplanet"},
+    ], "note": "Editorial graphic; logo shown for identification only, no endorsement by Metaplanet implied."}
+
+
 BUILDERS = {
+    "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": thumb_btc_etf_fund_breakdown_dec3,
+    "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026": thumb_metaplanet_15pct_sale_policy,
+    "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": thumb_btc_devs_pq_roadmap,
+    "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026": thumb_cftc_retail_marketing_rules,
+    "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": thumb_coinbase_code_red_pq,
+    "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026": thumb_sec_tokenized_rulemaking,
+    "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": thumb_btc_nsa_quantum_drop,
+    "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026": thumb_apechain_doubling_stairs,
+    "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": thumb_california_v_kalshi,
+    "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026": thumb_binance_usd1_thaw,
+    "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": thumb_fbi_fake_vc_collateral,
+    "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026": thumb_alpaca_finra_tokenized,
+    "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": thumb_btc_etf_streak_board,
+    "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026": thumb_occ_fdic_stablecoin_hearing,
+    "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": thumb_binance_dust_notices,
+    "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026": thumb_fireblocks_pqb,
     "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": thumb_hut8_ai_lease,
     "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": thumb_wlfi_debt_repaid,
     "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": thumb_btc_rebound_etf_calendar,

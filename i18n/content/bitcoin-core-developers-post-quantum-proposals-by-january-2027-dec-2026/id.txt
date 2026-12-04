@@ -1,0 +1,61 @@
+title: Pengembang Bitcoin Core menjanjikan usulan peningkatan pascakuantum paling lambat akhir Januari 2027
+page_title: Pengembang Bitcoin menargetkan Januari 2027 untuk usulan pascakuantum
+description: Sembilan pengembang Bitcoin, termasuk Pieter Wuille dan Matt Corallo, mengatakan pada 3 Desember 2026 bahwa tanda tangan pascakuantum kini menjadi prioritas utama mereka dan mereka berencana menyusun usulan paling lambat akhir Januari 2027.
+og_description: Setelah sehari penuh kekhawatiran kuantum yang membuat bitcoin jatuh ke level terendah dalam dua tahun, sembilan pengembang ternama menetapkan Januari 2027 sebagai target draf usulan. Bitcoin sempat melonjak sekitar US$2.700. Apa artinya dan apa yang bukan artinya.
+label: Bitcoin
+summary: Sembilan pengembang Bitcoin ternama mengatakan pada Kamis bahwa menghadirkan tanda tangan pascakuantum di Bitcoin kini menjadi prioritas utama mereka. Mereka berencana menyusun usulan paling lambat akhir Januari 2027, termasuk skema tanda tangan baru dan setidaknya satu jenis output baru. Bitcoin sempat naik sekitar US$2.700 setelah pernyataan itu, lalu melepas sebagian besar kenaikannya.
+===
+
+Sekelompok sembilan pengembang Bitcoin ternama telah menetapkan tanggal untuk salah satu masalah terbesar yang belum terpecahkan di jaringan ini. "Kami menjadikan ketersediaan tanda tangan pascakuantum di Bitcoin sebagai prioritas utama kami," tulis mereka dalam pernyataan bersama yang diunggah di forum pengembang Delving Bitcoin pada Kamis, 3 Desember 2026 ([Delving Bitcoin](L1)).
+
+Pernyataan itu muncul di akhir hari yang berat. Bitcoin sempat jatuh hingga sekitar US$50.800, level terendah sejak Agustus 2024, setelah lembaga AS mengatakan perusahaan AI telah mengungkap temuan yang memengaruhi sebagian kriptografi yang dipakai saat ini ([CoinDesk](L4)).
+
+!takeaways
+- Sembilan pengembang Bitcoin, yang menandatangani atas nama pribadi, menyebut tanda tangan pascakuantum sebagai "prioritas utama" mereka.
+- Mereka berencana menyusun usulan paling lambat akhir Januari 2027: skema tanda tangan pascakuantum, integrasinya ke Bitcoin Script, dan setidaknya satu jenis output baru.
+- Mereka mengatakan "tidak mengetahui adanya serangan nyata" dan tidak memiliki "informasi nonpublik".
+- Di Kraken, bitcoin naik sekitar US$2.700 dalam seperempat jam di sekitar pernyataan itu, lalu melepas sebagian besar kenaikannya.
+
+## Siapa yang menandatangani dan apa yang dijanjikan
+
+Pernyataan itu ditandatangani oleh Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille, dan Tim Ruffing. Beberapa di antaranya sudah lama berkontribusi pada Bitcoin Core, perangkat lunak Bitcoin yang paling banyak digunakan. Wuille, Nick, dan Ruffing ikut menulis standar tanda tangan Schnorr yang ditambahkan ke Bitcoin melalui peningkatan Taproot.
+
+"Kami berniat menyusun serangkaian usulan paling lambat akhir Januari 2027 agar transaksi di Bitcoin tetap aman tanpa hanya bergantung pada kriptografi kurva eliptik," tulis mereka. Draf itu akan memiliki tiga bagian: skema tanda tangan pascakuantum, cara menggunakannya di Bitcoin Script (bahasa sederhana yang menetapkan aturan untuk membelanjakan koin), dan setidaknya satu jenis output baru, yaitu jenis alamat baru yang bisa menerima koin.
+
+"Pekerjaan ini sudah berlangsung cukup lama," kata kelompok itu, merujuk pada draf Bitcoin Improvement Proposal (BIP) yang sudah ada dan diskusi panjang tentang jalur peningkatan. Mereka menambahkan bahwa "peristiwa terbaru, termasuk temuan yang disebut pemerintah AS pada 2 Desember, menaikkan prioritas pekerjaan ini dan mempercepat jadwalnya."
+
+!figure:chart
+
+## Mengapa komputer kuantum mengkhawatirkan pengguna Bitcoin
+
+Setiap transaksi bitcoin disetujui dengan tanda tangan digital. Saat ini tanda tangan itu menggunakan kriptografi kurva eliptik. Dengan komputer masa kini, menghitung kunci privat dari kunci publiknya tidak realistis. Komputer kuantum yang cukup besar secara teori bisa melakukannya, lalu menandatangani pengiriman koin milik orang lain ([CoinDesk](L4)).
+
+Tidak semua koin sama rentannya. Alamat SegWit standar menyembunyikan kunci publik selama koin belum dibelanjakan, asalkan alamat itu belum pernah dipakai. Output Taproot yang lebih baru langsung menampilkan kunci publik di blockchain. Sebuah draf usulan, BIP-360, akan menutup celah itu, tetapi pemilik harus memindahkan koin mereka untuk mendapat perlindungan, lapor CoinDesk.
+
+!mid_cta
+
+## Apa artinya dan apa yang bukan artinya
+
+Draf bukanlah peningkatan. Para pengembang mengatakan perubahan itu "akan ditinjau secara terbuka dan adopsinya bergantung pada pengguna Bitcoin seperti usulan lainnya." Belum ada tanggal aktivasi, dan kelompok itu belum mengatakan skema tanda tangan mana yang akan dipilih. [Bitcoin.com News](L3) mencatat pertanyaan terbuka seperti ukuran tanda tangan yang lebih besar, ruang blok yang terbatas, dan nasib koin lama yang pemiliknya mungkin tidak pernah memindahkannya. Para penanda tangan juga menegaskan bahwa mereka "menandatangani sebagai individu dan tidak berbicara atas nama organisasi atau proyek mana pun."
+
+Pelaku pasar menyambutnya sebagai kabar baik, setidaknya untuk sementara. CoinDesk melaporkan bitcoin naik sekitar US$2.000 ke US$54.400 beberapa menit setelah kabar itu ([CoinDesk](L5)). Di Kraken, harga naik dari sekitar US$52.040 ke titik tertinggi dekat US$54.740 dalam 15 menit di sekitar unggahan itu, menurut data harga publik Kraken. Pada pukul 18.45 waktu timur AS, harganya kembali ke sekitar US$52.940.
+
+!figure:quote
+
+## Apa artinya bagi Anda
+
+Anda tidak perlu melakukan apa pun dengan bitcoin Anda hari ini. Lembaga AS mengatakan pada 2 Desember bahwa kemajuan terbaru "tidak menimbulkan ancaman langsung dan meluas" terhadap kriptografi tersebut ([CISA](L6)), dan belum ada serangan terhadap kriptografi Bitcoin yang ditunjukkan secara publik. Satu kebiasaan sudah membantu: CEO Strive Matt Cole mengatakan kepada CoinDesk bahwa pemilik bisa memindahkan koin dengan kunci yang terekspos ke alamat baru dan menghindari pemakaian ulang alamat.
+
+Jika Anda baru mulai, bursa teregulasi di AS seperti [Coinbase](REF) adalah salah satu cara umum untuk membeli bitcoin. Harga bisa bergejolak tajam karena berita seperti ini, jadi berinvestasilah hanya dengan dana yang sanggup Anda relakan. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau berikutnya
+
+- Draf usulan yang rencananya diterbitkan kelompok itu paling lambat akhir Januari 2027.
+- Skema tanda tangan pascakuantum mana yang dipilih dalam draf, dan seberapa besar ukuran tanda tangannya.
+- Apakah dompet dan bursa akan mendukung jenis alamat baru yang tahan kuantum.
+
+!soft: Latar belakang: [Coinbase menyatakan "Code Red" untuk mempercepat perlindungan pascakuantum](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure

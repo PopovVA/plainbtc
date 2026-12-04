@@ -1,0 +1,61 @@
+title: Bitcoin Core developers promise post-quantum upgrade proposals by the end of January 2027
+page_title: Bitcoin developers target January 2027 for post-quantum proposals
+description: Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said on Dec. 3, 2026 that post-quantum signatures are now their top priority and that they plan to draft proposals by the end of January 2027.
+og_description: After a day of quantum fears that sent bitcoin to a two-year low, nine well-known developers set a January 2027 target for draft upgrade proposals. Bitcoin briefly jumped about $2,700. Here is what it does and does not mean.
+label: Bitcoin
+summary: Nine well-known Bitcoin developers said on Thursday that making post-quantum signatures available in Bitcoin is now their top priority. They plan to draft proposals by the end of January 2027, including a new signature scheme and at least one new output type. Bitcoin briefly jumped about $2,700 after the statement, then gave back most of the gain.
+===
+
+A group of nine well-known Bitcoin developers has put a date on one of the network's biggest open problems. "We are making the availability of post-quantum signatures in Bitcoin our top priority," they wrote in a joint statement posted on the Delving Bitcoin developer forum on Thursday, Dec. 3, 2026 ([Delving Bitcoin](L1)).
+
+The statement came at the end of a rough day. Bitcoin had fallen as low as about $50,800, its lowest level since August 2024, after U.S. agencies said AI companies had disclosed discoveries affecting some cryptography in use today ([CoinDesk](L4)).
+
+!takeaways
+- Nine Bitcoin developers, signing as individuals, called post-quantum signatures their "top priority."
+- They plan to draft proposals by the end of January 2027: a post-quantum signature scheme, its integration into Bitcoin Script, and at least one new output type.
+- They said they are "not aware of any concrete attacks" and have "no non-public information."
+- On Kraken, bitcoin jumped about $2,700 in the quarter hour around the statement, then gave back most of the gain.
+
+## Who signed and what they promised
+
+The statement was signed by Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille and Tim Ruffing. Several are long-time contributors to Bitcoin Core, the most widely used Bitcoin software. Wuille, Nick and Ruffing co-wrote the Schnorr signature standard that Bitcoin added with its Taproot upgrade.
+
+"We intend to draft a set of proposals by the end of January 2027 for transacting safely on Bitcoin without relying solely on elliptic curve cryptography," they wrote. The drafts will have three parts: a post-quantum signature scheme, a way to use it in Bitcoin Script (the simple language that sets the rules for spending coins), and at least one new output type, which means a new kind of address that coins can be sent to.
+
+"Work on this has been going on for some time," the group said, pointing to existing draft Bitcoin Improvement Proposals (BIPs) and long discussions of upgrade paths. It added that "recent events, including the discoveries referred to by the US government on December 2nd, raise the priority of this work and accelerate its timeline."
+
+!figure:chart
+
+## Why quantum computers worry Bitcoin users
+
+Every bitcoin transaction is approved with a digital signature. Today those signatures use elliptic curve cryptography. With current computers, working out a private key from its public key is not realistically possible. A large enough quantum computer could, in theory, do it and then sign away someone else's coins ([CoinDesk](L4)).
+
+Not all coins are equally exposed. Standard SegWit addresses keep the public key hidden while coins sit unspent, as long as the address has not been used before. Newer Taproot outputs show a public key on the blockchain right away. A draft proposal, BIP-360, would close that gap, but holders would have to move their coins to get the protection, CoinDesk reported.
+
+!mid_cta
+
+## What this does and does not mean
+
+A draft is not an upgrade. The developers said the changes "will be reviewed in public and their adoption will depend on Bitcoin's users like any other proposal." There is no activation date, and the group has not said which signature scheme it will choose. [Bitcoin.com News](L3) noted open questions such as larger signature sizes, limited block space and what to do with old coins whose owners may never move them. The signers also said they "sign as individuals and do not speak for any organizations or projects."
+
+Traders took it as good news, at least for a while. CoinDesk reported that bitcoin rose about $2,000 to $54,400 within minutes of the news ([CoinDesk](L5)). On Kraken, the price went from about $52,040 to a high near $54,740 in the 15 minutes around the post, according to Kraken's public price data. By 6:45 p.m. Eastern time it was back near $52,940.
+
+!figure:quote
+
+## What it means for you
+
+Nothing needs to happen with your bitcoin today. U.S. agencies said on Dec. 2 that recent advances "do not present an immediate and widespread threat" to the cryptography in question ([CISA](L6)), and no attack on Bitcoin's cryptography has been shown in public. One habit already helps: Strive CEO Matt Cole told CoinDesk that holders can move coins with exposed keys to fresh addresses and avoid reusing addresses.
+
+If you are just getting started, a regulated U.S. exchange such as [Coinbase](REF) is one common way to buy bitcoin. Prices can swing hard on headlines like these, so only invest what you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- The draft proposals the group plans to publish by the end of January 2027.
+- Which post-quantum signature scheme the drafts pick, and how large the signatures are.
+- Whether wallets and exchanges add support for new quantum-resistant address types.
+
+!soft: Background: [Coinbase calls a "Code Red" to speed up post-quantum protections](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure

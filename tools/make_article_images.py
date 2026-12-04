@@ -7926,7 +7926,1026 @@ def build_wlfi_dolomite_repaid():
 
 
 
+BNBDUST_SLUG = "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026"
+FBPQB_SLUG = "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026"
+
+
+def build_binance_dust_notices():
+    """Fact card: 23,444 addresses served on chain (Galaxy Research via CryptoSlate; Onchain Beat, Dec. 1, 2026)
+    + bar chart of BTC held by the notified addresses (Galaxy Research via CryptoSlate, Dec. 1, 2026).
+    19 FBI-listed addresses = 21,543 - 3,273 = 18,270 BTC (derived from the two sourced figures)."""
+    d = OUT / BNBDUST_SLUG
+    fact = make_fact_card(
+        d / "fact-binance-23444-bitcoin-addresses-served-on-chain",
+        "Binance hack · on-chain court notice · Dec. 1, 2026",
+        "23,444 addresses",
+        "received a tiny bitcoin payment with a link to the Abu Dhabi court's freezing order of up to $6.5 billion; together they held 21,543 BTC",
+        footer="Source: Galaxy Research via CryptoSlate; Onchain Beat (Dec. 1, 2026)",
+    )
+    groups = [("19 addresses\nflagged by the FBI", 18270, "#f7931a", "~18,270 BTC"),
+              ("1,303 other\nfunded addresses", 3273, "#60a5fa", "3,273 BTC"),
+              ("22,122 addresses\nalready empty", 0, "#64748b", "0 BTC"),
+              ("342 funded addresses\nnot yet served", 1535.72, "#a78bfa", "1,535.72 BTC")]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin held by hack-linked addresses Binance served on Dec. 1, 2026 (BTC)")
+    ax.set_axisbelow(True)
+    xs = range(len(groups))
+    ax.bar(xs, [g[1] for g in groups], color=[g[2] for g in groups], width=0.62, edgecolor="#0b1630")
+    for i, g in enumerate(groups):
+        ax.text(i, g[1] + 350, g[3], ha="center", va="bottom", color="#e2e8f0", fontsize=15, fontweight="bold")
+    ax.set_xticks(list(xs)); ax.set_xticklabels([g[0] for g in groups], fontsize=11, color="#e2e8f0")
+    ax.set_ylim(0, 21000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "First three bars: the 23,444 served addresses (21,543 BTC in total). Last bar: listed addresses still waiting for a notice.", color="#e2e8f0", ha="left", fontsize=10.5)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-binance-hack-addresses-btc-held-dec-1")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: 23,444 bitcoin addresses linked to the Binance hack received a tiny bitcoin payment with a link to the Abu Dhabi court's freezing order of up to $6.5 billion; together they held 21,543 BTC", {
+            "es": "Tarjeta: 23.444 direcciones de bitcoin vinculadas al hackeo de Binance recibieron un pago diminuto en bitcoin con un enlace a la orden de congelamiento del tribunal de Abu Dabi por hasta 6.500 millones de dólares; en conjunto tenían 21.543 BTC",
+            "pt": "Cartão: 23.444 endereços de bitcoin ligados ao hack da Binance receberam um pagamento minúsculo em bitcoin com um link para a ordem de congelamento do tribunal de Abu Dhabi de até US$ 6,5 bilhões; juntos, eles guardavam 21.543 BTC",
+            "fr": "Fiche : 23 444 adresses bitcoin liées au piratage de Binance ont reçu un minuscule paiement en bitcoin avec un lien vers l'ordonnance de gel du tribunal d'Abou Dabi, portant sur jusqu'à 6,5 milliards de dollars ; ensemble, elles détenaient 21 543 BTC",
+            "de": "Faktenkarte: 23.444 Bitcoin-Adressen, die mit dem Binance-Hack in Verbindung stehen, erhielten eine winzige Bitcoin-Zahlung mit einem Link zur Einfrierungsverfügung des Gerichts in Abu Dhabi über bis zu 6,5 Milliarden US-Dollar; zusammen hielten sie 21.543 BTC",
+            "ru": "Карточка: 23 444 биткоин-адреса, связанные со взломом Binance, получили крошечный платёж в биткоинах со ссылкой на постановление суда Абу-Даби о заморозке активов на сумму до 6,5 млрд долларов; вместе на них было 21 543 BTC",
+            "tr": "Bilgi kartı: Binance saldırısıyla bağlantılı 23.444 bitcoin adresi, Abu Dabi mahkemesinin 6,5 milyar dolara kadar dondurma kararına bağlantı içeren çok küçük bir bitcoin ödemesi aldı; bu adreslerde toplam 21.543 BTC vardı",
+            "id": "Kartu fakta: 23.444 alamat bitcoin yang terkait peretasan Binance menerima pembayaran bitcoin sangat kecil berisi tautan ke perintah pembekuan pengadilan Abu Dhabi senilai hingga 6,5 miliar dolar AS; totalnya alamat-alamat itu menyimpan 21.543 BTC",
+            "ja": "ファクトカード：Binanceハッキングに関連する2万3444のビットコインアドレスに、最大65億ドルを対象とするアブダビの裁判所の凍結命令へのリンク付きの極少額のビットコインが送られた。これらのアドレスの保有額は合計2万1543BTC",
+            "ko": "팩트 카드: 바이낸스 해킹과 연결된 비트코인 주소 23,444개가 최대 65억 달러 규모의 아부다비 법원 동결 명령 링크가 담긴 극소액 비트코인을 받았다. 이 주소들의 보유량은 합계 21,543 BTC다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Galaxy Research via CryptoSlate; Onchain Beat, Dec. 1, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of bitcoin held by hack-linked addresses Binance served on Dec. 1, 2026: about 18,270 BTC in 19 addresses flagged by the FBI, 3,273 BTC in 1,303 other funded addresses, 22,122 addresses already empty, and 1,535.72 BTC in 342 funded addresses not yet served", {
+            "es": "Gráfico de barras del bitcoin en direcciones vinculadas al hackeo que Binance notificó el 1 de diciembre de 2026: unos 18.270 BTC en 19 direcciones señaladas por el FBI, 3.273 BTC en otras 1.303 direcciones con saldo, 22.122 direcciones ya vacías y 1.535,72 BTC en 342 direcciones con saldo aún sin notificar",
+            "pt": "Gráfico de barras do bitcoin em endereços ligados ao hack que a Binance notificou em 1º de dezembro de 2026: cerca de 18.270 BTC em 19 endereços apontados pelo FBI, 3.273 BTC em outros 1.303 endereços com saldo, 22.122 endereços já vazios e 1.535,72 BTC em 342 endereços com saldo ainda não notificados",
+            "fr": "Graphique en barres des bitcoins détenus par les adresses liées au piratage que Binance a notifiées le 1er décembre 2026 : environ 18 270 BTC sur 19 adresses signalées par le FBI, 3 273 BTC sur 1 303 autres adresses approvisionnées, 22 122 adresses déjà vides et 1 535,72 BTC sur 342 adresses approvisionnées pas encore notifiées",
+            "de": "Balkendiagramm der Bitcoin auf den mit dem Hack verbundenen Adressen, denen Binance am 1. Dezember 2026 zugestellt hat: rund 18.270 BTC auf 19 vom FBI markierten Adressen, 3.273 BTC auf 1.303 weiteren Adressen mit Guthaben, 22.122 bereits leere Adressen und 1.535,72 BTC auf 342 Adressen mit Guthaben, denen noch nicht zugestellt wurde",
+            "ru": "Столбчатая диаграмма биткоинов на связанных со взломом адресах, которым Binance вручила уведомления 1 декабря 2026 года: около 18 270 BTC на 19 адресах, отмеченных ФБР, 3273 BTC на 1303 других адресах с балансом, 22 122 уже пустых адреса и 1535,72 BTC на 342 адресах с балансом, которые ещё не получили уведомление",
+            "tr": "Binance'in 1 Aralık 2026'da bildirim gönderdiği, saldırıyla bağlantılı adreslerdeki bitcoini gösteren çubuk grafik: FBI'ın işaretlediği 19 adreste yaklaşık 18.270 BTC, bakiyesi olan diğer 1.303 adreste 3.273 BTC, zaten boş olan 22.122 adres ve henüz bildirim almamış bakiyeli 342 adreste 1.535,72 BTC",
+            "id": "Grafik batang bitcoin di alamat terkait peretasan yang dikirimi pemberitahuan oleh Binance pada 1 Desember 2026: sekitar 18.270 BTC di 19 alamat yang ditandai FBI, 3.273 BTC di 1.303 alamat bersaldo lainnya, 22.122 alamat yang sudah kosong, dan 1.535,72 BTC di 342 alamat bersaldo yang belum menerima pemberitahuan",
+            "ja": "2026年12月1日にBinanceが通知を送ったハッキング関連アドレスのビットコイン保有量の棒グラフ：FBIが特定した19アドレスに約1万8270BTC、残高のあるその他1303アドレスに3273BTC、すでに空の2万2122アドレス、まだ通知を受けていない残高のある342アドレスに1535.72BTC",
+            "ko": "바이낸스가 2026년 12월 1일 통지를 보낸 해킹 관련 주소의 비트코인 보유량 막대그래프: FBI가 지목한 주소 19개에 약 18,270 BTC, 잔액이 있는 다른 주소 1,303개에 3,273 BTC, 이미 비어 있는 주소 22,122개, 아직 통지를 받지 않은 잔액 있는 주소 342개에 1,535.72 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Galaxy Research (Alex Thorn) via CryptoSlate, Dec. 1, 2026")},
+    ]
+
+
+def build_fireblocks_pqb():
+    """Bar charts: PQB vs StarkWare QSB spend grinding cost ($3 vs $59) and locking script size (4,696 vs 9,923 bytes)
+    (Fireblocks blog, Dec. 1, 2026) + fact card: Glassnode's >6 million BTC with exposed public keys (Fireblocks release)."""
+    d = OUT / FBPQB_SLUG
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 6.3), dpi=100)
+    style_axes(ax1, "GPU cost per spend (US$, approx.)")
+    style_axes(ax2, "Locking script size (bytes)")
+    names = ["Quantum-Safe\nBitcoin (QSB)", "Post-Quantum\nBitcoin (PQB)"]
+    for ax, vals, labels, ymax in ((ax1, [59, 3], ["~$59", "~$3"], 70), (ax2, [9923, 4696], ["9,923", "4,696"], 11800)):
+        ax.set_axisbelow(True)
+        ax.bar([0, 1], vals, color=["#64748b", "#f7931a"], width=0.58, edgecolor="#0b1630")
+        for i, (v, lab) in enumerate(zip(vals, labels)):
+            ax.text(i, v + ymax * 0.02, lab, ha="center", va="bottom", color="#e2e8f0", fontsize=17, fontweight="bold")
+        ax.set_xticks([0, 1]); ax.set_xticklabels(names, fontsize=12, color="#e2e8f0")
+        ax.set_ylim(0, ymax); ax.grid(False, axis="x")
+    ax1.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax2.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    fig.text(0.01, 0.01, "QSB: StarkWare's earlier format. Figures as stated by Fireblocks; code is unaudited research.", color="#e2e8f0", ha="left", fontsize=10.5)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-pqb-vs-qsb-cost-and-script-size")
+    fact = make_fact_card(
+        d / "fact-6-million-btc-exposed-public-keys-glassnode",
+        "Quantum risk · Glassnode estimate",
+        "6 million+ BTC",
+        "about 30% of the circulating supply sits in outputs whose public keys are already exposed and could become vulnerable to future quantum attacks",
+        footer="Source: Glassnode estimate cited by Fireblocks (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Two bar charts comparing StarkWare's Quantum-Safe Bitcoin with Fireblocks' Post-Quantum Bitcoin: GPU cost per spend about $59 versus about $3, and locking script size 9,923 bytes versus 4,696 bytes", {
+            "es": "Dos gráficos de barras que comparan Quantum-Safe Bitcoin de StarkWare con Post-Quantum Bitcoin de Fireblocks: costo de GPU por gasto de unos 59 dólares frente a unos 3, y tamaño del script de bloqueo de 9.923 bytes frente a 4.696",
+            "pt": "Dois gráficos de barras comparando o Quantum-Safe Bitcoin da StarkWare com o Post-Quantum Bitcoin da Fireblocks: custo de GPU por gasto de cerca de US$ 59 contra cerca de US$ 3, e tamanho do script de bloqueio de 9.923 bytes contra 4.696",
+            "fr": "Deux graphiques en barres comparant Quantum-Safe Bitcoin de StarkWare et Post-Quantum Bitcoin de Fireblocks : coût GPU par dépense d'environ 59 dollars contre environ 3, et taille du script de verrouillage de 9 923 octets contre 4 696",
+            "de": "Zwei Balkendiagramme, die Quantum-Safe Bitcoin von StarkWare mit Post-Quantum Bitcoin von Fireblocks vergleichen: GPU-Kosten pro Ausgabe rund 59 US-Dollar gegenüber rund 3, Größe des Sperrskripts 9.923 Byte gegenüber 4.696",
+            "ru": "Две столбчатые диаграммы, сравнивающие Quantum-Safe Bitcoin от StarkWare и Post-Quantum Bitcoin от Fireblocks: стоимость вычислений на GPU для одной траты около 59 долларов против около 3, размер блокирующего скрипта 9923 байта против 4696",
+            "tr": "StarkWare'in Quantum-Safe Bitcoin'i ile Fireblocks'un Post-Quantum Bitcoin'ini karşılaştıran iki çubuk grafik: harcama başına GPU maliyeti yaklaşık 59 dolara karşı yaklaşık 3 dolar, kilitleme betiği boyutu 9.923 bayta karşı 4.696 bayt",
+            "id": "Dua grafik batang yang membandingkan Quantum-Safe Bitcoin dari StarkWare dengan Post-Quantum Bitcoin dari Fireblocks: biaya GPU per pembelanjaan sekitar 59 dolar AS berbanding sekitar 3 dolar, dan ukuran skrip penguncian 9.923 byte berbanding 4.696 byte",
+            "ja": "StarkWareのQuantum-Safe BitcoinとFireblocksのPost-Quantum Bitcoinを比べた2つの棒グラフ：1回の支出にかかるGPUコストは約59ドル対約3ドル、ロック用スクリプトのサイズは9923バイト対4696バイト",
+            "ko": "StarkWare의 Quantum-Safe Bitcoin과 Fireblocks의 Post-Quantum Bitcoin을 비교한 막대그래프 두 개: 1회 지출당 GPU 비용 약 59달러 대 약 3달러, 잠금 스크립트 크기 9,923바이트 대 4,696바이트",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Fireblocks blog (Oren Yomtov), Dec. 1, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: more than 6 million BTC, about 30% of the circulating supply, sits in outputs whose public keys are already exposed, according to a Glassnode estimate cited by Fireblocks", {
+            "es": "Tarjeta: más de 6 millones de BTC, cerca del 30% del suministro en circulación, están en salidas cuyas claves públicas ya están expuestas, según una estimación de Glassnode citada por Fireblocks",
+            "pt": "Cartão: mais de 6 milhões de BTC, cerca de 30% da oferta em circulação, estão em saídas cujas chaves públicas já estão expostas, segundo uma estimativa da Glassnode citada pela Fireblocks",
+            "fr": "Fiche : plus de 6 millions de BTC, environ 30 % de l'offre en circulation, se trouvent dans des sorties dont la clé publique est déjà exposée, selon une estimation de Glassnode citée par Fireblocks",
+            "de": "Faktenkarte: Mehr als 6 Millionen BTC, etwa 30 % des umlaufenden Angebots, liegen in Outputs, deren öffentliche Schlüssel bereits offenliegen, laut einer von Fireblocks zitierten Schätzung von Glassnode",
+            "ru": "Карточка: более 6 млн BTC, около 30% находящегося в обращении предложения, лежат на выходах с уже раскрытыми публичными ключами, по оценке Glassnode, которую приводит Fireblocks",
+            "tr": "Bilgi kartı: Fireblocks'un aktardığı Glassnode tahminine göre dolaşımdaki arzın yaklaşık %30'u olan 6 milyondan fazla BTC, açık anahtarı zaten görünür olan çıktılarda duruyor",
+            "id": "Kartu fakta: lebih dari 6 juta BTC, sekitar 30% dari pasokan yang beredar, berada di output yang kunci publiknya sudah terekspos, menurut perkiraan Glassnode yang dikutip Fireblocks",
+            "ja": "ファクトカード：Fireblocksが引用したGlassnodeの推計によると、流通量の約30%にあたる600万BTC超が、公開鍵がすでに露出しているアウトプットにある",
+            "ko": "팩트 카드: Fireblocks가 인용한 Glassnode 추정에 따르면 유통량의 약 30%인 600만 BTC 이상이 공개키가 이미 노출된 출력에 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Glassnode estimate cited by Fireblocks, Dec. 1, 2026")},
+    ]
+
+
+
+
+BTCSTREAK_SLUG = "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026"
+OCCUSD1_SLUG = "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026"
+# Kraken XBT/USD hourly closes, Dec. 1 00:00 UTC to Dec. 2 14:00 UTC (last hour partial; read Dec. 2, 14:06 UTC)
+BTCSTREAK_HOURLY = [59452.7, 59324.4, 60143.5, 60490.8, 60473.8, 60375.9, 60502.5, 60626.9, 60829.8, 60888.6, 61234.1,
+                    61155.9, 61142.9, 60586.4, 61035.2, 60972.8, 60659.6, 60450.4, 60708.6, 60599.0, 60427.8, 60335.7,
+                    59804.6, 59636.3, 59802.6, 59643.7, 59725.6, 59787.3, 60073.8, 59850.5, 59815.7, 60120.4, 60010.7,
+                    59636.5, 59573.0, 59960.1, 59962.1, 59775.6, 59644.7]
+
+
+def build_btc_etf_streak_dec2():
+    """Kraken hourly line Dec. 1-2 with the $60,000 line (hourly high $61,457.4 Dec. 1 11:00 UTC; $60,682.3 Dec. 2 08:00 UTC)
+    + fact card: 10 straight outflow days = $4,178.9M (sum of Farside daily totals Nov. 17 to Dec. 1, read Dec. 2, 2026)."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTCSTREAK_SLUG
+    t0 = datetime(2026, 12, 1, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(BTCSTREAK_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin price on Kraken, Dec. 1 to Dec. 2, 2026 (BTC/USD hourly closes, UTC)")
+    ax.plot(xs, BTCSTREAK_HOURLY, color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, BTCSTREAK_HOURLY, 58800, color="#f7931a", alpha=0.12)
+    ax.axhline(60000, color="#e2e8f0", linewidth=1.2, linestyle="--", alpha=0.7)
+    ax.text(xs[0], 60035, "$60,000", color="#e2e8f0", fontsize=11, va="bottom")
+    ax.set_ylim(58800, 61900)
+    ax.annotate("Tuesday peak hour\n(hourly high $61,457)", (xs[10], 61234.1), xytext=(xs[1], 61500),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Back under $60,000\nTuesday evening", (xs[22], 59804.6), xytext=(xs[14], 59150),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Overnight push\n(hourly high $60,682)", (xs[31], 60120.4), xytext=(xs[27], 61050),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-1-dec-2")
+    fact = make_fact_card(
+        d / "fact-bitcoin-etf-10-day-outflow-streak-4-18-billion",
+        "U.S. spot bitcoin ETFs · Nov. 17 to Dec. 1, 2026",
+        "-$4.18 billion",
+        "Net outflows over 10 straight trading days, including $314.4 million on Dec. 1. June's record run: about $4.4 billion in 13 days",
+        footer="Sources: Farside Investors daily totals; SoSoValue via CoinDesk (Dec. 2, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken on Dec. 1 and 2, 2026: a climb to a high near $61,460 early Tuesday, a drop back under $60,000 on Tuesday evening, a brief overnight push to about $60,680, and about $59,650 on Wednesday morning", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken el 1 y 2 de diciembre de 2026: una subida hasta un máximo cercano a 61.460 dólares el martes temprano, una caída por debajo de 60.000 el martes por la noche, un breve repunte nocturno hasta unos 60.680 y unos 59.650 el miércoles por la mañana",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken em 1 e 2 de dezembro de 2026: alta até perto de US$ 61.460 no início de terça, queda abaixo de US$ 60.000 na noite de terça, breve avanço de madrugada até cerca de US$ 60.680 e cerca de US$ 59.650 na manhã de quarta",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken les 1er et 2 décembre 2026 : une hausse jusqu'à un sommet proche de 61 460 dollars mardi matin, un retour sous 60 000 dollars mardi soir, une brève poussée nocturne vers 60 680 dollars et environ 59 650 dollars mercredi matin",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses bei Kraken am 1. und 2. Dezember 2026: Anstieg auf ein Hoch nahe 61.460 US-Dollar am frühen Dienstag, Rückfall unter 60.000 US-Dollar am Dienstagabend, kurzer nächtlicher Vorstoß auf etwa 60.680 US-Dollar und rund 59.650 US-Dollar am Mittwochmorgen",
+            "ru": "Линейный график почасовой цены биткоина на Kraken 1 и 2 декабря 2026 года: рост до максимума около 61 460 долларов рано утром во вторник, падение ниже 60 000 долларов во вторник вечером, короткий ночной рывок примерно до 60 680 долларов и около 59 650 долларов в среду утром",
+            "tr": "Bitcoin'in 1 ve 2 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: salı sabahı erken saatlerde 61.460 dolar civarında zirve, salı akşamı 60.000 doların altına dönüş, gece kısa süreli 60.680 dolar civarına yükseliş ve çarşamba sabahı yaklaşık 59.650 dolar",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 1 dan 2 Desember 2026: naik ke puncak dekat 61.460 dolar AS pada Selasa dini hari, turun lagi di bawah 60.000 dolar AS pada Selasa malam, sempat naik singkat ke sekitar 60.680 dolar AS pada malam hari, dan sekitar 59.650 dolar AS pada Rabu pagi",
+            "ja": "2026年12月1日と2日のKrakenにおけるビットコインの1時間ごとの価格を示す折れ線グラフ。火曜日早朝に約61,460ドルの高値まで上昇し、火曜日夜に60,000ドルを割り込み、夜間に一時約60,680ドルまで戻した後、水曜日朝は約59,650ドル",
+            "ko": "2026년 12월 1일과 2일 크라켄의 비트코인 시간별 가격 선 그래프: 화요일 이른 아침 약 61,460달러 고점까지 오른 뒤 화요일 저녁 60,000달러 아래로 내려갔고, 밤사이 잠시 약 60,680달러까지 반등했다가 수요일 아침 약 59,650달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD hourly OHLC, read Dec. 2, 2026, 14:06 UTC")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: U.S. spot bitcoin ETFs had net outflows of $4.18 billion over 10 straight trading days from Nov. 17 to Dec. 1, 2026, including $314.4 million on Dec. 1; June's record run was about $4.4 billion in 13 days", {
+            "es": "Tarjeta: los ETF de bitcoin al contado de EE. UU. registraron salidas netas de 4.180 millones de dólares en 10 sesiones seguidas del 17 de noviembre al 1 de diciembre de 2026, incluidos 314,4 millones el 1 de diciembre; la racha récord de junio fue de unos 4.400 millones en 13 días",
+            "pt": "Cartão: os ETFs de bitcoin à vista dos EUA tiveram saídas líquidas de US$ 4,18 bilhões em 10 pregões seguidos de 17 de novembro a 1º de dezembro de 2026, incluindo US$ 314,4 milhões em 1º de dezembro; a sequência recorde de junho foi de cerca de US$ 4,4 bilhões em 13 dias",
+            "fr": "Fiche : les ETF bitcoin au comptant américains ont enregistré 4,18 milliards de dollars de sorties nettes sur 10 séances d'affilée du 17 novembre au 1er décembre 2026, dont 314,4 millions le 1er décembre ; la série record de juin atteignait environ 4,4 milliards en 13 jours",
+            "de": "Faktenkarte: US-Spot-Bitcoin-ETFs verzeichneten vom 17. November bis 1. Dezember 2026 an 10 Handelstagen in Folge Nettoabflüsse von 4,18 Milliarden US-Dollar, davon 314,4 Millionen am 1. Dezember; die Rekordserie im Juni lag bei etwa 4,4 Milliarden in 13 Tagen",
+            "ru": "Карточка: американские спотовые биткоин-ETF потеряли 4,18 млрд долларов чистого оттока за 10 торговых дней подряд с 17 ноября по 1 декабря 2026 года, включая 314,4 млн долларов 1 декабря; рекордная серия в июне составила около 4,4 млрд долларов за 13 дней",
+            "tr": "Bilgi kartı: ABD spot bitcoin ETF'leri 17 Kasım ile 1 Aralık 2026 arasında üst üste 10 işlem gününde 4,18 milyar dolar net çıkış yaşadı; bunun 314,4 milyon doları 1 Aralık'taydı. Haziran'daki rekor seri 13 günde yaklaşık 4,4 milyar dolardı",
+            "id": "Kartu fakta: ETF bitcoin spot AS mencatat arus keluar bersih 4,18 miliar dolar AS selama 10 hari perdagangan berturut-turut dari 17 November hingga 1 Desember 2026, termasuk 314,4 juta dolar AS pada 1 Desember; rekor beruntun Juni sekitar 4,4 miliar dolar AS dalam 13 hari",
+            "ja": "ファクトカード：米国の現物ビットコインETFは2026年11月17日から12月1日まで10営業日連続で計41億8000万ドルの純流出となり、12月1日だけで3億1440万ドルだった。6月の記録的な連続流出は13日間で約44億ドル",
+            "ko": "팩트 카드: 미국 현물 비트코인 ETF는 2026년 11월 17일부터 12월 1일까지 10거래일 연속 총 41억 8천만 달러의 순유출을 기록했으며, 12월 1일에만 3억 1,440만 달러가 빠져나갔다. 6월의 기록적인 연속 유출은 13일간 약 44억 달러였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Farside Investors; SoSoValue via CoinDesk, Dec. 2, 2026")},
+    ]
+
+
+def make_quote_card(path: Path, label: str, quote: str, who: str, footer: str, w=1200, h=630) -> Path:
+    """Navy quote card in the fact-card brand (orange accent, big opening quote mark)."""
+    img = gradient_bg(w, h)
+    draw = ImageDraw.Draw(img)
+    draw.rectangle([0, 0, 10, h], fill=ORANGE)
+    lf = load_font(FONT_BOLD, 28)
+    draw.text((56, 48), label.upper(), font=lf, fill=ORANGE)
+    lw = draw.textlength(label.upper(), font=lf)
+    draw.rectangle([56, 86, 56 + max(48, int(lw * 0.4)), 90], fill=ORANGE)
+    draw.text((50, 100), "\u201c", font=load_font(FONT_BOLD, 150), fill=ORANGE)
+    size = 40
+    while size > 26:
+        qf = load_font(FONT_BOLD, size)
+        lines = wrap(draw, quote, qf, w - 200, max_lines=8)
+        if len(lines) * (size + 14) <= 300 and "".join(lines).replace(" ", "").rstrip("…") == quote.replace(" ", ""):
+            break
+        size -= 2
+    qf = load_font(FONT_BOLD, size)
+    lines = wrap(draw, quote, qf, w - 200, max_lines=8)
+    for i, line in enumerate(lines):
+        draw.text((140, 170 + i * (size + 14)), line, font=qf, fill=WHITE)
+    for j, wl in enumerate(who.split("\n")):
+        draw.text((140, 170 + len(lines) * (size + 14) + 18 + j * 38), wl, font=load_font(FONT_REG, 28), fill=GRAY)
+    draw.text((56, h - 56), footer, font=load_font(FONT_REG, 22), fill=MUTED)
+    brand = load_font(FONT_BOLD, 24)
+    draw.text((w - 210, h - 56), "Plain", font=brand, fill=WHITE)
+    pw = draw.textlength("Plain", font=brand)
+    draw.text((w - 210 + pw, h - 56), "BTC", font=brand, fill=ORANGE)
+    return save_image(img, path)
+
+
+def build_occ_usd1_fdic():
+    """Fact card: USD1 low about $0.94 (Rep. Liccardo at the Dec. 1 hearing, via The Block / Cointelegraph), OCC to look into it
+    + quote card from FDIC Chairman Travis Hill's written testimony (House Financial Services, Dec. 1, 2026)."""
+    d = OUT / OCCUSD1_SLUG
+    fact = make_fact_card(
+        d / "fact-usd1-low-0-94-occ-to-look-into-depeg",
+        "World Liberty's USD1 stablecoin · Nov. 28-29, 2026",
+        "~$0.94",
+        "USD1's low over the weekend, as cited at the Dec. 1 House hearing. The OCC plans to look into the \"six-cent loss of peg\"",
+        footer="Sources: Dec. 1 House hearing via The Block, Cointelegraph",
+    )
+    quote = make_quote_card(
+        d / "quote-fdic-hill-dif-not-available-stablecoin-resolution",
+        "FDIC on failed stablecoin issuers · Dec. 1, 2026",
+        "It is critical that the DIF is not available to fund such a resolution.",
+        "Travis Hill, FDIC Chairman\nDIF = Deposit Insurance Fund, paid for by insured banks",
+        footer="Source: FDIC Chairman Travis Hill, written testimony (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: World Liberty's USD1 stablecoin fell to about $0.94 over the weekend of Nov. 28 and 29, 2026, as cited at a Dec. 1 House hearing; the OCC plans to look into the six-cent loss of peg", {
+            "es": "Tarjeta: la stablecoin USD1 de World Liberty cayó a unos 0,94 dólares el fin de semana del 28 y 29 de noviembre de 2026, según se citó en una audiencia de la Cámara el 1 de diciembre; la OCC planea examinar esa pérdida de seis centavos de la paridad",
+            "pt": "Cartão: a stablecoin USD1 da World Liberty caiu para cerca de US$ 0,94 no fim de semana de 28 e 29 de novembro de 2026, conforme citado em uma audiência da Câmara em 1º de dezembro; o OCC planeja examinar a perda de seis centavos da paridade",
+            "fr": "Fiche : le stablecoin USD1 de World Liberty est tombé à environ 0,94 dollar le week-end des 28 et 29 novembre 2026, selon les chiffres cités lors d'une audition à la Chambre le 1er décembre ; l'OCC compte examiner cette perte de six cents de l'ancrage",
+            "de": "Faktenkarte: World Libertys Stablecoin USD1 fiel am Wochenende des 28. und 29. November 2026 auf etwa 0,94 US-Dollar, wie bei einer Anhörung im Repräsentantenhaus am 1. Dezember genannt wurde; die OCC will den Verlust der Kopplung um sechs Cent prüfen",
+            "ru": "Карточка: стейблкоин USD1 проекта World Liberty в выходные 28 и 29 ноября 2026 года опускался примерно до 0,94 доллара, как прозвучало на слушаниях в Палате представителей 1 декабря; OCC намерено разобраться в этой потере привязки на шесть центов",
+            "tr": "Bilgi kartı: World Liberty'nin USD1 stablecoin'i 28 ve 29 Kasım 2026 hafta sonunda yaklaşık 0,94 dolara düştü; bu rakam 1 Aralık'taki Temsilciler Meclisi oturumunda dile getirildi. OCC, sabitlemedeki altı sentlik kaybı incelemeyi planlıyor",
+            "id": "Kartu fakta: stablecoin USD1 milik World Liberty turun ke sekitar 0,94 dolar AS pada akhir pekan 28 dan 29 November 2026, seperti disebut dalam sidang DPR AS pada 1 Desember; OCC berencana menyelidiki kehilangan patokan enam sen tersebut",
+            "ja": "ファクトカード：World LibertyのステーブルコインUSD1は2026年11月28日と29日の週末に約0.94ドルまで下落したと12月1日の下院公聴会で指摘された。OCCはこの6セントのペッグ割れを調べる方針",
+            "ko": "팩트 카드: World Liberty의 스테이블코인 USD1은 2026년 11월 28~29일 주말 약 0.94달러까지 떨어졌다고 12월 1일 하원 청문회에서 언급됐다. OCC는 이 6센트 페그 이탈을 들여다볼 계획이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="House Financial Services hearing via The Block and Cointelegraph, Dec. 2, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Quote card: FDIC Chairman Travis Hill, in written testimony on Dec. 1, 2026: it is critical that the Deposit Insurance Fund is not available to fund the resolution of a failed uninsured bank that issues stablecoins", {
+            "es": "Tarjeta con cita: el presidente de la FDIC, Travis Hill, en su testimonio escrito del 1 de diciembre de 2026: es fundamental que el Fondo de Seguro de Depósitos no esté disponible para financiar la resolución de un banco no asegurado que emite stablecoins y quiebra",
+            "pt": "Cartão com citação: o presidente do FDIC, Travis Hill, em depoimento escrito de 1º de dezembro de 2026: é fundamental que o Fundo de Seguro de Depósitos não esteja disponível para financiar a resolução de um banco não segurado emissor de stablecoins que quebre",
+            "fr": "Citation : le président de la FDIC, Travis Hill, dans son témoignage écrit du 1er décembre 2026 : il est essentiel que le fonds d'assurance des dépôts ne puisse pas financer la résolution d'une banque non assurée émettrice de stablecoins en faillite",
+            "de": "Zitatkarte: FDIC-Chef Travis Hill in seiner schriftlichen Aussage vom 1. Dezember 2026: Es sei entscheidend, dass der Einlagensicherungsfonds nicht zur Finanzierung der Abwicklung einer gescheiterten, nicht versicherten Stablecoin-Bank zur Verfügung steht",
+            "ru": "Карточка с цитатой: председатель FDIC Трэвис Хилл в письменных показаниях 1 декабря 2026 года: крайне важно, чтобы Фонд страхования вкладов не мог использоваться для финансирования ликвидации обанкротившегося незастрахованного банка, выпускающего стейблкоины",
+            "tr": "Alıntı kartı: FDIC Başkanı Travis Hill, 1 Aralık 2026 tarihli yazılı ifadesinde: Mevduat Sigorta Fonu'nun, stablecoin ihraç eden sigortasız bir bankanın batışının çözümlenmesini finanse etmek için kullanılamaması kritik önemde",
+            "id": "Kartu kutipan: Ketua FDIC Travis Hill dalam kesaksian tertulis 1 Desember 2026: sangat penting agar Dana Asuransi Simpanan tidak dapat dipakai untuk membiayai resolusi bank tanpa asuransi penerbit stablecoin yang gagal",
+            "ja": "引用カード：FDICのトラビス・ヒル議長は2026年12月1日の書面証言で、ステーブルコインを発行する無保険銀行が破綻した際の処理費用に預金保険基金を使えないようにすることが極めて重要だと述べた",
+            "ko": "인용 카드: 트래비스 힐 FDIC 의장은 2026년 12월 1일 서면 증언에서 스테이블코인을 발행하는 무보험 은행이 파산할 경우 그 정리 비용에 예금보험기금을 쓸 수 없도록 하는 것이 매우 중요하다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FDIC Chairman Travis Hill, written testimony to the House Financial Services Committee, Dec. 1, 2026")},
+    ]
+
+
+
+FBIVC_SLUG = "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026"
+ALPACA_SLUG = "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026"
+
+
+def build_fbi_fake_vc():
+    """Timeline of the scheme as described in FBI IC3 PSA I-120126-PSA (Dec. 1, 2026) + fact card: crypto 'collateral'
+    of at least 10% of the investment."""
+    d = OUT / FBIVC_SLUG
+    tl = make_timeline_card(
+        d / "timeline-fbi-fake-european-vc-crypto-scam-steps",
+        "How the fake investor scam works (FBI, Dec. 1, 2026)",
+        [("1", "Unsolicited email offering to invest", (59, 130, 246)),
+         ("2", "Months of talks, NDAs, letters of intent", (100, 116, 139)),
+         ("3", "Meeting in Amsterdam or Barcelona", (234, 179, 8)),
+         ("4", "Prove crypto worth 10% or more", ORANGE),
+         ("5", "Keys, transfer or wallet link: funds stolen", (220, 38, 38))],
+        footer="Source: FBI IC3 public service announcement I-120126-PSA",
+        margin=150, wrap_w=200,
+    )
+    fact = make_fact_card(
+        d / "fact-fbi-crypto-collateral-10-percent-of-investment",
+        "FBI warning · fake European venture capitalists",
+        "10% or more",
+        "Crypto \"collateral\" the fake investors usually ask startups to prove, as a share of the promised investment",
+        footer="Source: FBI IC3 alert I-120126-PSA (Dec. 1, 2026)",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of the scam described by the FBI: an unsolicited email offering to invest, months of talks with nondisclosure agreements and letters of intent, a meeting in Amsterdam or Barcelona, a request to prove crypto worth at least 10% of the investment, and finally private keys, a transfer or a wallet connection that lets the scammers steal the funds", {
+            "es": "Cronología de la estafa descrita por el FBI: un correo no solicitado con una oferta de inversión, meses de negociación con acuerdos de confidencialidad y cartas de intención, una reunión en Ámsterdam o Barcelona, la petición de demostrar criptomonedas por al menos el 10% de la inversión y, por último, claves privadas, una transferencia o la conexión de una billetera que permite a los estafadores robar los fondos",
+            "pt": "Linha do tempo do golpe descrito pelo FBI: um e-mail não solicitado oferecendo investimento, meses de negociação com acordos de confidencialidade e cartas de intenção, uma reunião em Amsterdã ou Barcelona, o pedido para comprovar cripto de pelo menos 10% do investimento e, por fim, chaves privadas, uma transferência ou a conexão de uma carteira que permite aos golpistas roubar os fundos",
+            "fr": "Chronologie de l'arnaque décrite par le FBI : un e-mail non sollicité proposant d'investir, des mois de négociation avec accords de confidentialité et lettres d'intention, une rencontre à Amsterdam ou Barcelone, la demande de prouver des cryptos valant au moins 10 % de l'investissement, puis des clés privées, un transfert ou la connexion d'un portefeuille qui permet aux escrocs de voler les fonds",
+            "de": "Zeitstrahl des vom FBI beschriebenen Betrugs: eine unaufgeforderte E-Mail mit einem Investitionsangebot, monatelange Verhandlungen mit Geheimhaltungsvereinbarungen und Absichtserklärungen, ein Treffen in Amsterdam oder Barcelona, die Aufforderung, Krypto im Wert von mindestens 10 % der Investition nachzuweisen, und schließlich private Schlüssel, eine Überweisung oder eine Wallet-Verbindung, über die die Betrüger das Geld stehlen",
+            "ru": "Хронология схемы, описанной ФБР: непрошеное письмо с предложением инвестиций, месяцы переговоров с соглашениями о неразглашении и письмами о намерениях, встреча в Амстердаме или Барселоне, требование подтвердить наличие криптовалюты минимум на 10% от суммы инвестиций и, наконец, приватные ключи, перевод или подключение кошелька, после чего мошенники крадут средства",
+            "tr": "FBI'ın anlattığı dolandırıcılığın zaman çizelgesi: yatırım teklif eden istenmeyen bir e-posta, gizlilik sözleşmeleri ve niyet mektuplarıyla aylarca süren görüşmeler, Amsterdam ya da Barselona'da bir toplantı, yatırımın en az %10'u değerinde kripto kanıtlama talebi ve son olarak dolandırıcıların fonları çalmasını sağlayan özel anahtarlar, transfer ya da cüzdan bağlantısı",
+            "id": "Linimasa penipuan yang dijelaskan FBI: email tanpa diminta yang menawarkan investasi, negosiasi berbulan-bulan dengan perjanjian kerahasiaan dan surat minat, pertemuan di Amsterdam atau Barcelona, permintaan membuktikan kripto senilai minimal 10% dari investasi, lalu kunci privat, transfer, atau koneksi dompet yang membuat penipu bisa mencuri dana",
+            "ja": "FBIが説明した詐欺の流れ：投資を持ちかける一方的なメール、秘密保持契約や基本合意書を交わす数カ月の交渉、アムステルダムまたはバルセロナでの面会、投資額の10%以上の暗号資産を証明するよう求める要求、そして秘密鍵の提供、送金、ウォレット接続により資金が盗まれる",
+            "ko": "FBI가 설명한 사기 과정 타임라인: 투자를 제안하는 원치 않는 이메일, 비밀유지계약과 투자의향서를 주고받는 몇 달간의 협상, 암스테르담 또는 바르셀로나에서의 만남, 투자금의 10% 이상에 해당하는 암호화폐를 증명하라는 요구, 그리고 개인 키 제공, 송금, 지갑 연결로 사기범이 자금을 훔침",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FBI Internet Crime Complaint Center, alert I-120126-PSA, Dec. 1, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the fake investors usually ask startups to prove crypto collateral worth at least 10% of the promised investment, according to the FBI's Dec. 1, 2026 alert", {
+            "es": "Tarjeta: según la alerta del FBI del 1 de diciembre de 2026, los falsos inversores suelen pedir a las startups que demuestren una garantía en criptomonedas de al menos el 10% de la inversión prometida",
+            "pt": "Cartão: segundo o alerta do FBI de 1º de dezembro de 2026, os falsos investidores costumam pedir às startups que comprovem uma garantia em cripto de pelo menos 10% do investimento prometido",
+            "fr": "Fiche : selon l'alerte du FBI du 1er décembre 2026, les faux investisseurs demandent généralement aux start-up de prouver une garantie en cryptos d'au moins 10 % de l'investissement promis",
+            "de": "Faktenkarte: Laut der FBI-Warnung vom 1. Dezember 2026 verlangen die falschen Investoren von Start-ups meist den Nachweis von Krypto-Sicherheiten in Höhe von mindestens 10 % der versprochenen Investition",
+            "ru": "Карточка: по данным предупреждения ФБР от 1 декабря 2026 года, фальшивые инвесторы обычно просят стартапы подтвердить криптовалютный залог минимум на 10% от обещанной суммы инвестиций",
+            "tr": "Bilgi kartı: FBI'ın 1 Aralık 2026 tarihli uyarısına göre sahte yatırımcılar genellikle girişimlerden vaat edilen yatırımın en az %10'u değerinde kripto teminat kanıtlamalarını istiyor",
+            "id": "Kartu fakta: menurut peringatan FBI 1 Desember 2026, investor palsu biasanya meminta startup membuktikan jaminan kripto senilai minimal 10% dari investasi yang dijanjikan",
+            "ja": "ファクトカード：FBIの2026年12月1日の警告によると、偽の投資家は通常、約束した投資額の10%以上に相当する暗号資産の担保を証明するようスタートアップに求める",
+            "ko": "팩트 카드: FBI의 2026년 12월 1일 경고에 따르면 가짜 투자자들은 보통 스타트업에 약속한 투자금의 10% 이상에 해당하는 암호화폐 담보를 증명하라고 요구한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FBI Internet Crime Complaint Center, alert I-120126-PSA, Dec. 1, 2026")},
+    ]
+
+
+def build_alpaca_finra():
+    """Before/after card (Alpaca blog, CoinDesk, Dec. 2, 2026) + fact card: >90% of tokenized stocks, >$4B shares in
+    custody as of November 2026 (Alpaca)."""
+    d = OUT / ALPACA_SLUG
+    cmp_ = make_compare_card(
+        d / "compare-alpaca-tokenized-stocks-before-after-finra",
+        "Alpaca and tokenized stocks: before and after FINRA",
+        "Before", "Now (Dec. 2026)",
+        [("Real shares", "Held at Alpaca Clearing", "Held at Alpaca Clearing"),
+         ("Tokens", "Held somewhere else", "Can be held at Alpaca too"),
+         ("Brokers", "Two systems for one product", "300+ partners, one system")],
+        footer="Sources: Alpaca blog; CoinDesk (Dec. 2, 2026)",
+    )
+    fact = make_fact_card(
+        d / "fact-alpaca-90-percent-tokenized-stocks-4-billion",
+        "Alpaca Clearing · as of November 2026",
+        "90%+ · $4B+",
+        "Share of tokenized stocks whose underlying shares Alpaca says it holds, and the value of those shares in custody",
+        footer="Source: Alpaca (Dec. 2, 2026)",
+    )
+    return [
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "compare",
+         "alt": alts("Comparison card: before the FINRA approval, Alpaca Clearing held the real shares behind tokenized stocks while the tokens were held elsewhere, so brokers ran two systems for one product; now the tokens can be held at Alpaca too, and its 300+ broker partners can use one system", {
+            "es": "Tarjeta comparativa: antes de la aprobación de FINRA, Alpaca Clearing custodiaba las acciones reales detrás de las acciones tokenizadas mientras los tokens estaban en otro lugar, así que los brókeres usaban dos sistemas para un solo producto; ahora los tokens también pueden estar en Alpaca y sus más de 300 brókeres socios pueden usar un solo sistema",
+            "pt": "Cartão comparativo: antes da aprovação da FINRA, a Alpaca Clearing guardava as ações reais por trás das ações tokenizadas enquanto os tokens ficavam em outro lugar, então as corretoras usavam dois sistemas para um produto; agora os tokens também podem ficar na Alpaca e suas mais de 300 corretoras parceiras podem usar um só sistema",
+            "fr": "Fiche comparative : avant le feu vert de la FINRA, Alpaca Clearing conservait les vraies actions derrière les actions tokenisées tandis que les jetons étaient détenus ailleurs, si bien que les courtiers géraient deux systèmes pour un seul produit ; désormais les jetons peuvent aussi être détenus chez Alpaca et ses plus de 300 courtiers partenaires peuvent utiliser un seul système",
+            "de": "Vergleichskarte: Vor der FINRA-Genehmigung verwahrte Alpaca Clearing die echten Aktien hinter tokenisierten Aktien, während die Token woanders lagen, sodass Broker zwei Systeme für ein Produkt brauchten; jetzt können auch die Token bei Alpaca liegen und die mehr als 300 Partnerbroker ein einziges System nutzen",
+            "ru": "Карточка сравнения: до одобрения FINRA компания Alpaca Clearing хранила реальные акции, стоящие за токенизированными акциями, а сами токены хранились в другом месте, поэтому брокерам приходилось вести две системы для одного продукта; теперь токены тоже могут храниться в Alpaca, а более 300 брокеров-партнёров могут пользоваться одной системой",
+            "tr": "Karşılaştırma kartı: FINRA onayından önce Alpaca Clearing tokenize hisselerin arkasındaki gerçek hisseleri saklıyor, tokenlar ise başka yerde tutuluyordu; bu yüzden aracı kurumlar tek ürün için iki sistem kullanıyordu. Artık tokenlar da Alpaca'da tutulabiliyor ve 300'den fazla iş ortağı aracı kurum tek sistem kullanabiliyor",
+            "id": "Kartu perbandingan: sebelum persetujuan FINRA, Alpaca Clearing menyimpan saham asli di balik saham tokenisasi sementara tokennya disimpan di tempat lain, sehingga broker memakai dua sistem untuk satu produk; kini token juga bisa disimpan di Alpaca dan lebih dari 300 broker mitranya bisa memakai satu sistem",
+            "ja": "比較カード：FINRAの承認前、Alpaca Clearingはトークン化株式の裏付けとなる実際の株式を保管し、トークン自体は別の場所で保管されていたため、ブローカーは1つの商品に2つのシステムを使っていた。現在はトークンもAlpacaで保管でき、300社超のパートナーブローカーが1つのシステムを使える",
+            "ko": "비교 카드: FINRA 승인 전에는 Alpaca Clearing이 토큰화 주식의 기초가 되는 실제 주식을 보관하고 토큰은 다른 곳에 보관돼 브로커들이 한 상품에 두 시스템을 써야 했다. 이제는 토큰도 Alpaca에 보관할 수 있고 300곳이 넘는 파트너 브로커가 하나의 시스템을 쓸 수 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Alpaca blog and CoinDesk, Dec. 2, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Alpaca says it holds the underlying shares behind more than 90% of tokenized stocks, worth more than $4 billion as of November 2026", {
+            "es": "Tarjeta: Alpaca afirma que custodia las acciones subyacentes de más del 90% de las acciones tokenizadas, por un valor superior a 4.000 millones de dólares a noviembre de 2026",
+            "pt": "Cartão: a Alpaca diz que guarda as ações subjacentes de mais de 90% das ações tokenizadas, com valor acima de US$ 4 bilhões em novembro de 2026",
+            "fr": "Fiche : Alpaca affirme conserver les actions sous-jacentes de plus de 90 % des actions tokenisées, pour plus de 4 milliards de dollars en novembre 2026",
+            "de": "Faktenkarte: Alpaca verwahrt nach eigenen Angaben die zugrunde liegenden Aktien von mehr als 90 % der tokenisierten Aktien, im Wert von mehr als 4 Milliarden US-Dollar (Stand November 2026)",
+            "ru": "Карточка: Alpaca сообщает, что хранит базовые акции более чем 90% токенизированных акций стоимостью свыше 4 млрд долларов по состоянию на ноябрь 2026 года",
+            "tr": "Bilgi kartı: Alpaca, Kasım 2026 itibarıyla tokenize hisselerin %90'ından fazlasının dayanağı olan ve değeri 4 milyar doları aşan hisseleri sakladığını söylüyor",
+            "id": "Kartu fakta: Alpaca menyatakan menyimpan saham dasar di balik lebih dari 90% saham tokenisasi, senilai lebih dari 4 miliar dolar AS per November 2026",
+            "ja": "ファクトカード：Alpacaによると、同社はトークン化株式の90%超の裏付けとなる株式を保管しており、2026年11月時点でその価値は40億ドルを超える",
+            "ko": "팩트 카드: Alpaca는 토큰화 주식의 90% 이상을 뒷받침하는 기초 주식을 보관하고 있으며 2026년 11월 기준 그 가치가 40억 달러를 넘는다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Alpaca, Dec. 2, 2026")},
+    ]
+
+
+KALSHI_SLUG = "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026"
+BNBUSD1_SLUG = "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026"
+
+
+def build_kalshi_california():
+    """Fact card: $2,500 civil penalty per violation sought (California AG complaint, Dec. 2, 2026)
+    + compare card: California AG vs Kalshi positions (AG press release; Kalshi GC Yaakov Roth on X via CoinDesk)."""
+    d = OUT / KALSHI_SLUG
+    fact = make_fact_card(
+        d / "fact-california-kalshi-2500-per-violation",
+        "California v. Kalshi · filed Dec. 2, 2026",
+        "$2,500",
+        "Civil penalty per violation that California asks the court to impose, plus restitution and an injunction on sports contracts",
+        footer="Source: California Attorney General complaint (Dec. 2, 2026)",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-california-vs-kalshi-sports-contracts",
+        "Sports event contracts: two views",
+        "California AG", "Kalshi",
+        [("What it is", "Illegal sports betting and bookmaking", "A federally regulated derivatives exchange"),
+         ("Who decides", "States regulate gambling", "Exclusive federal (CFTC) jurisdiction"),
+         ("The ask", "Injunction, restitution, $2,500 per violation", "\"Kalshi is not a sportsbook\"")],
+        footer="Sources: California AG (Dec. 2, 2026); Kalshi GC Yaakov Roth on X via CoinDesk",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: California asks the court to impose a civil penalty of $2,500 per violation on Kalshi, plus restitution and an injunction on its sports contracts, in a lawsuit filed Dec. 2, 2026", {
+            "es": "Tarjeta: California pide al tribunal una multa civil de 2.500 dólares por infracción contra Kalshi, además de restitución y una orden que frene sus contratos deportivos, en una demanda presentada el 2 de diciembre de 2026",
+            "pt": "Cartão: a Califórnia pede ao tribunal uma multa civil de US$ 2.500 por violação contra a Kalshi, além de restituição e uma ordem que proíba seus contratos esportivos, em ação movida em 2 de dezembro de 2026",
+            "fr": "Fiche : la Californie demande au tribunal une amende civile de 2 500 dollars par infraction contre Kalshi, ainsi qu'une restitution et une injonction visant ses contrats sportifs, dans une plainte déposée le 2 décembre 2026",
+            "de": "Faktenkarte: Kalifornien verlangt vom Gericht eine Zivilstrafe von 2.500 Dollar pro Verstoß gegen Kalshi sowie Rückerstattung und eine Unterlassungsverfügung gegen die Sportkontrakte, Klage eingereicht am 2. Dezember 2026",
+            "ru": "Карточка: Калифорния просит суд взыскать с Kalshi гражданский штраф 2500 долларов за каждое нарушение, а также компенсацию и запрет на спортивные контракты; иск подан 2 декабря 2026 года",
+            "tr": "Bilgi kartı: Kaliforniya, 2 Aralık 2026'da açtığı davada mahkemeden Kalshi'ye ihlal başına 2.500 dolar hukuki ceza, tazmin ve spor sözleşmelerine yasak kararı istiyor",
+            "id": "Kartu fakta: California meminta pengadilan menjatuhkan denda perdata 2.500 dolar per pelanggaran kepada Kalshi, ditambah ganti rugi dan larangan kontrak olahraga, dalam gugatan yang diajukan 2 Desember 2026",
+            "ja": "ファクトカード：2026年12月2日に提起された訴訟で、カリフォルニア州はKalshiに対し違反1件あたり2,500ドルの民事制裁金、返還、スポーツ契約の差し止めを求めている",
+            "ko": "팩트 카드: 캘리포니아주는 2026년 12월 2일 제기한 소송에서 Kalshi에 위반 1건당 2,500달러의 민사 벌금과 배상, 스포츠 계약 금지 명령을 법원에 요청했다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="California Attorney General, Dec. 2, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "compare",
+         "alt": alts("Comparison card: California's attorney general says Kalshi's sports contracts are illegal sports betting and bookmaking that states may regulate, and seeks an injunction, restitution and $2,500 per violation; Kalshi says it is a federally regulated derivatives exchange under exclusive CFTC jurisdiction and is not a sportsbook", {
+            "es": "Comparación: el fiscal general de California sostiene que los contratos deportivos de Kalshi son apuestas deportivas y corretaje de apuestas ilegales que los estados pueden regular, y pide una orden judicial, restitución y 2.500 dólares por infracción; Kalshi afirma que es una bolsa de derivados con regulación federal, bajo jurisdicción exclusiva de la CFTC, y que no es una casa de apuestas",
+            "pt": "Comparação: o procurador-geral da Califórnia diz que os contratos esportivos da Kalshi são apostas esportivas e bookmaking ilegais que os estados podem regular, e pede uma ordem judicial, restituição e US$ 2.500 por violação; a Kalshi diz que é uma bolsa de derivativos regulada pelo governo federal, sob jurisdição exclusiva da CFTC, e que não é uma casa de apostas",
+            "fr": "Comparaison : le procureur général de Californie estime que les contrats sportifs de Kalshi sont des paris sportifs et de la prise de paris illégaux que les États peuvent encadrer, et demande une injonction, une restitution et 2 500 dollars par infraction ; Kalshi se présente comme une bourse de produits dérivés régulée au niveau fédéral, relevant exclusivement de la CFTC, et non comme un bookmaker",
+            "de": "Vergleich: Kaliforniens Generalstaatsanwalt hält Kalshis Sportkontrakte für illegale Sportwetten und Buchmacherei, die Bundesstaaten regeln dürfen, und verlangt eine Unterlassungsverfügung, Rückerstattung und 2.500 Dollar pro Verstoß; Kalshi sieht sich als bundesrechtlich regulierte Derivatebörse unter ausschließlicher Aufsicht der CFTC und nicht als Sportwettenanbieter",
+            "ru": "Сравнение: генеральный прокурор Калифорнии считает спортивные контракты Kalshi незаконными ставками и букмекерством, которые вправе регулировать штаты, и требует запрета, компенсации и 2500 долларов за нарушение; Kalshi называет себя регулируемой на федеральном уровне биржей деривативов под исключительной юрисдикцией CFTC, а не букмекером",
+            "tr": "Karşılaştırma: Kaliforniya başsavcısı, Kalshi'nin spor sözleşmelerinin eyaletlerin düzenleyebileceği yasa dışı spor bahsi ve bahisçilik olduğunu söylüyor; yasak kararı, tazmin ve ihlal başına 2.500 dolar istiyor. Kalshi ise CFTC'nin münhasır yetkisindeki, federal düzenlemeye tabi bir türev borsası olduğunu ve bahis şirketi olmadığını söylüyor",
+            "id": "Kartu perbandingan: jaksa agung California menyebut kontrak olahraga Kalshi sebagai taruhan olahraga dan bandar taruhan ilegal yang boleh diatur negara bagian, serta meminta perintah pengadilan, ganti rugi, dan 2.500 dolar per pelanggaran; Kalshi menyebut dirinya bursa derivatif yang diatur federal di bawah yurisdiksi eksklusif CFTC dan bukan bandar taruhan",
+            "ja": "比較カード：カリフォルニア州司法長官は、Kalshiのスポーツ契約は州が規制できる違法なスポーツ賭博・胴元行為だとして、差し止め、返還、違反1件あたり2,500ドルを求めている。Kalshiは、CFTCの専属管轄下にある連邦規制のデリバティブ取引所であり、スポーツブックではないと主張している",
+            "ko": "비교 카드: 캘리포니아주 법무장관은 Kalshi의 스포츠 계약이 주가 규제할 수 있는 불법 스포츠 도박이자 마권업이라며 금지 명령, 배상, 위반 1건당 2,500달러를 요구한다. Kalshi는 CFTC의 독점 관할을 받는 연방 규제 파생상품 거래소이며 스포츠북이 아니라고 주장한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="California Attorney General; Yaakov Roth (Kalshi) via CoinDesk, Dec. 2, 2026")},
+    ]
+
+
+def build_binance_usd1_recovery():
+    """Bar chart of figures cited in the article (Binance hack, $ billions): stolen ~$6.3B (CoinDesk), frozen or
+    intercepted ~$2.85B (Binance Nov. 3 report via crypto.news), still in attacker wallets ~$1.74B (Bitquery, Dec. 1,
+    via crypto.news), USD1 moved back to Binance 27,824,039.94 (CoinDesk) + quote card (Richard Teng via CoinDesk)."""
+    d = OUT / BNBUSD1_SLUG
+    vals = [6.3, 2.85, 1.74, 0.0278]
+    chart = make_bar_chart(
+        d / "chart-binance-hack-stolen-frozen-held-recovered",
+        ["Stolen\n(Oct. 29)", "Frozen or\nintercepted (Nov. 3)", "Still in attacker\nwallets (Dec. 1)", "USD1 moved\nto Binance (Dec. 1)"],
+        vals,
+        "Binance hack: where the money stands ($ billions)",
+        colors=["#dc2626", "#3b82f6", "#64748b", "#f7931a"],
+        value_fmt=lambda v: "$27.8M" if v < 0.1 else f"${v:.2f}B".replace(".30B", ".3B"),
+        axis_fmt=lambda x, _p: f"${x:,.0f}B",
+    )
+    quote = make_quote_card(
+        d / "quote-teng-hack-shouldnt-have-happened",
+        "Binance co-CEO on the October hack · Dec. 2, 2026",
+        "The hack shouldn't have happened, and we apologise to our users for the disruption. We take responsibility for it.",
+        "Richard Teng, co-CEO of Binance\nSAFU fund: $500 million in USDC, half of its $1 billion target",
+        footer="Source: Richard Teng, email interview with CoinDesk (Dec. 2, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 675, "kind": "chart",
+         "alt": alts("Bar chart of the Binance hack: about $6.3 billion stolen on Oct. 29, about $2.85 billion frozen or intercepted by Nov. 3, about $1.74 billion still in attacker wallets on Dec. 1, and $27.8 million in USD1 moved to Binance on Dec. 1", {
+            "es": "Gráfico de barras del hackeo de Binance: unos 6.300 millones de dólares robados el 29 de octubre, unos 2.850 millones congelados o interceptados al 3 de noviembre, unos 1.740 millones aún en billeteras del atacante el 1 de diciembre y 27,8 millones en USD1 trasladados a Binance el 1 de diciembre",
+            "pt": "Gráfico de barras do hack da Binance: cerca de US$ 6,3 bilhões roubados em 29 de outubro, cerca de US$ 2,85 bilhões congelados ou interceptados até 3 de novembro, cerca de US$ 1,74 bilhão ainda em carteiras do atacante em 1º de dezembro e US$ 27,8 milhões em USD1 transferidos à Binance em 1º de dezembro",
+            "fr": "Graphique en barres du piratage de Binance : environ 6,3 milliards de dollars volés le 29 octobre, environ 2,85 milliards gelés ou interceptés au 3 novembre, environ 1,74 milliard encore dans les portefeuilles de l'attaquant le 1er décembre et 27,8 millions en USD1 transférés à Binance le 1er décembre",
+            "de": "Balkendiagramm zum Binance-Hack: etwa 6,3 Milliarden Dollar am 29. Oktober gestohlen, etwa 2,85 Milliarden bis zum 3. November eingefroren oder abgefangen, etwa 1,74 Milliarden am 1. Dezember noch in Wallets des Angreifers und 27,8 Millionen in USD1 am 1. Dezember an Binance übertragen",
+            "ru": "Столбчатая диаграмма по взлому Binance: около 6,3 млрд долларов похищено 29 октября, около 2,85 млрд заморожено или перехвачено к 3 ноября, около 1,74 млрд всё ещё на кошельках злоумышленника на 1 декабря и 27,8 млн в USD1 переведено на Binance 1 декабря",
+            "tr": "Binance saldırısına ait çubuk grafik: 29 Ekim'de yaklaşık 6,3 milyar dolar çalındı, 3 Kasım itibarıyla yaklaşık 2,85 milyar dolar donduruldu veya durduruldu, 1 Aralık'ta yaklaşık 1,74 milyar dolar hâlâ saldırganın cüzdanlarındaydı ve 1 Aralık'ta 27,8 milyon dolarlık USD1 Binance'e aktarıldı",
+            "id": "Grafik batang peretasan Binance: sekitar 6,3 miliar dolar dicuri pada 29 Oktober, sekitar 2,85 miliar dibekukan atau dicegat hingga 3 November, sekitar 1,74 miliar masih di dompet penyerang pada 1 Desember, dan 27,8 juta dolar dalam USD1 dipindahkan ke Binance pada 1 Desember",
+            "ja": "Binanceハッキングの棒グラフ：10月29日に約63億ドルが盗まれ、11月3日時点で約28.5億ドルが凍結または差し止められ、12月1日時点で約17.4億ドルが攻撃者のウォレットに残り、12月1日に2,780万ドル相当のUSD1がBinanceに移された",
+            "ko": "바이낸스 해킹 막대그래프: 10월 29일 약 63억 달러 도난, 11월 3일까지 약 28억 5천만 달러 동결 또는 차단, 12월 1일 기준 약 17억 4천만 달러가 여전히 공격자 지갑에 있음, 12월 1일 USD1 2,780만 달러가 바이낸스로 이동",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="CoinDesk; Binance and Bitquery via crypto.news (Dec. 2, 2026)")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: Binance co-CEO Richard Teng says the hack shouldn't have happened, apologizes to users for the disruption and says Binance takes responsibility; the SAFU fund holds $500 million in USDC, half of its $1 billion target", {
+            "es": "Tarjeta con cita: el codirector ejecutivo de Binance, Richard Teng, dice que el hackeo no debió ocurrir, se disculpa con los usuarios por las molestias y afirma que Binance asume la responsabilidad; el fondo SAFU tiene 500 millones de dólares en USDC, la mitad de su objetivo de 1.000 millones",
+            "pt": "Cartão com citação: o co-CEO da Binance, Richard Teng, diz que o hack não deveria ter acontecido, pede desculpas aos usuários pelo transtorno e afirma que a Binance assume a responsabilidade; o fundo SAFU tem US$ 500 milhões em USDC, metade da meta de US$ 1 bilhão",
+            "fr": "Citation : le co-PDG de Binance, Richard Teng, affirme que le piratage n'aurait pas dû se produire, présente ses excuses aux utilisateurs pour la gêne et dit que Binance en assume la responsabilité ; le fonds SAFU détient 500 millions de dollars en USDC, la moitié de son objectif de 1 milliard",
+            "de": "Zitatkarte: Binance-Co-Chef Richard Teng sagt, der Hack hätte nicht passieren dürfen, entschuldigt sich bei den Nutzern für die Störung und erklärt, Binance übernehme die Verantwortung; der SAFU-Fonds hält 500 Millionen Dollar in USDC, die Hälfte seines Ziels von 1 Milliarde",
+            "ru": "Карточка с цитатой: сооснователь и гендиректор Binance Ричард Тенг говорит, что взлома не должно было случиться, извиняется перед пользователями за неудобства и заявляет, что Binance берёт на себя ответственность; в фонде SAFU 500 млн долларов в USDC, половина цели в 1 млрд",
+            "tr": "Alıntı kartı: Binance eş CEO'su Richard Teng, saldırının hiç yaşanmaması gerektiğini söylüyor, yaşanan aksaklık için kullanıcılardan özür diliyor ve Binance'in sorumluluğu üstlendiğini belirtiyor; SAFU fonunda 1 milyar dolarlık hedefin yarısı olan 500 milyon dolarlık USDC var",
+            "id": "Kartu kutipan: co-CEO Binance Richard Teng mengatakan peretasan itu seharusnya tidak terjadi, meminta maaf kepada pengguna atas gangguan, dan menyatakan Binance bertanggung jawab; dana SAFU berisi 500 juta dolar dalam USDC, separuh dari target 1 miliar dolar",
+            "ja": "引用カード：Binanceの共同CEOリチャード・テン氏は、ハッキングは起きるべきではなかったとし、混乱についてユーザーに謝罪し、Binanceが責任を負うと述べた。SAFU基金は5億ドル相当のUSDCで、目標10億ドルの半分",
+            "ko": "인용 카드: 바이낸스 공동 CEO 리처드 텅은 해킹이 일어나서는 안 됐다며 사용자 불편에 사과하고 바이낸스가 책임을 진다고 밝혔다. SAFU 기금은 USDC 5억 달러로 목표 10억 달러의 절반이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Richard Teng via CoinDesk, Dec. 2, 2026")},
+    ]
+
+
+BTCNSA_SLUG = "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026"
+APEX_SLUG = "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026"
+# Kraken XBT/USD hourly closes, Dec. 2 00:00 UTC to Dec. 3 14:00 UTC (last hour partial; read Dec. 3, 2026, 14:02 UTC)
+BTCNSA_HOURLY = [59802.6, 59643.7, 59725.6, 59787.3, 60073.8, 59850.5, 59815.7, 60120.4, 60010.7, 59636.5, 59573.0,
+                 59960.1, 59962.1, 59775.6, 59535.7, 59643.4, 59682.5, 59494.0, 59340.0, 59728.9, 59584.4, 59115.9,
+                 59137.8, 58865.8, 59188.5, 59450.7, 59236.6, 59303.0, 58629.9, 56750.0, 56901.1, 56058.4, 55805.2,
+                 52993.5, 52819.6, 52413.3, 51323.1, 52406.0, 52662.3]
+# CoinGecko APE/USD hourly, Dec. 2 00:00 UTC to Dec. 3 14:00 UTC (read Dec. 3, 2026, 14:02 UTC)
+
+
+def _ape_series():
+    import json as _j
+    from datetime import datetime, timezone
+    src = Path("/workspace/plainbtc-social/coingecko_ape_4d_2026-12-03T1402Z.json")
+    pts = _j.loads(src.read_text())["prices"]
+    t0 = datetime(2026, 12, 2, 0, tzinfo=timezone.utc).timestamp() * 1000
+    return [(datetime.fromtimestamp(t / 1000, timezone.utc), p) for t, p in pts if t >= t0]
+
+
+def build_btc_nsa_drop():
+    """Kraken hourly line Dec. 2-3 (00:00 UTC Dec. 3 close $58,865.8; hourly low $50,731.9 in the 12:00 UTC hour Dec. 3)
+    + quote card from the NSA/CISA/ONCD joint statement (Dec. 2, 2026)."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTCNSA_SLUG
+    t0 = datetime(2026, 12, 2, 0, tzinfo=timezone.utc)
+    xs = [t0 + timedelta(hours=i) for i in range(len(BTCNSA_HOURLY))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin price on Kraken, Dec. 2 to Dec. 3, 2026 (BTC/USD hourly closes, UTC)")
+    ax.plot(xs, BTCNSA_HOURLY, color="#ef4444", linewidth=2.6)
+    ax.fill_between(xs, BTCNSA_HOURLY, 50000, color="#ef4444", alpha=0.12)
+    ax.set_ylim(50000, 61500)
+    ax.annotate("Wednesday 7 p.m. ET\nabout $58,870", (xs[23], 58865.8), xytext=(xs[12], 60700),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Hourly low about $50,730\n(Thursday, 7 a.m. ET hour)", (xs[36], 51323.1), xytext=(xs[17], 51200),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-2-dec-3-nsa-drop")
+    quote = make_quote_card(
+        d / "quote-nsa-cisa-oncd-no-immediate-widespread-threat",
+        "U.S. joint statement · Dec. 2, 2026",
+        "Recent advances do not present an immediate and widespread threat to that cryptography.",
+        "NSA, CISA and the White House Office\nof the National Cyber Director",
+        footer="Source: CISA, Joint Statement on Recent Advances in Cryptographic Capabilities",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken on Dec. 2 and 3, 2026: steady near $59,000 to $60,000 on Wednesday, about $58,870 at 7 p.m. Eastern, then a steep slide overnight to an hourly low of about $50,730 on Thursday morning and about $52,660 at 9 a.m. Eastern", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken el 2 y 3 de diciembre de 2026: estable entre unos 59.000 y 60.000 dólares el miércoles, unos 58.870 dólares a las 7 p. m. hora del este, luego una fuerte caída durante la noche hasta un mínimo horario de unos 50.730 dólares el jueves por la mañana y unos 52.660 dólares a las 9 a. m. hora del este",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken em 2 e 3 de dezembro de 2026: estável entre cerca de US$ 59.000 e US$ 60.000 na quarta, cerca de US$ 58.870 às 19h no horário do leste dos EUA, depois uma forte queda durante a madrugada até a mínima horária de cerca de US$ 50.730 na manhã de quinta e cerca de US$ 52.660 às 9h",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken les 2 et 3 décembre 2026 : stable entre environ 59 000 et 60 000 dollars mercredi, environ 58 870 dollars à 19 h (heure de l'Est), puis une forte chute pendant la nuit jusqu'à un plus bas horaire d'environ 50 730 dollars jeudi matin et environ 52 660 dollars à 9 h",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses bei Kraken am 2. und 3. Dezember 2026: stabil bei etwa 59.000 bis 60.000 US-Dollar am Mittwoch, rund 58.870 US-Dollar um 19 Uhr US-Ostküstenzeit, dann ein steiler Absturz über Nacht auf ein Stundentief von etwa 50.730 US-Dollar am Donnerstagmorgen und rund 52.660 US-Dollar um 9 Uhr",
+            "ru": "Линейный график почасовой цены биткоина на Kraken 2 и 3 декабря 2026 года: в среду цена держалась около 59 000–60 000 долларов, около 58 870 долларов в 19:00 по восточному времени США, затем резкое падение за ночь до часового минимума около 50 730 долларов в четверг утром и около 52 660 долларов в 9:00",
+            "tr": "Bitcoin'in 2 ve 3 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: çarşamba günü 59.000 ile 60.000 dolar civarında sabit, ABD Doğu saatiyle 19.00'da yaklaşık 58.870 dolar, ardından gece boyunca sert bir düşüşle perşembe sabahı yaklaşık 50.730 dolarlık saatlik dip ve saat 9.00'da yaklaşık 52.660 dolar",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 2 dan 3 Desember 2026: stabil di kisaran 59.000 hingga 60.000 dolar AS pada Rabu, sekitar 58.870 dolar AS pukul 19.00 waktu Timur AS, lalu anjlok tajam semalaman ke titik terendah per jam sekitar 50.730 dolar AS pada Kamis pagi dan sekitar 52.660 dolar AS pukul 09.00",
+            "ja": "2026年12月2日と3日のKrakenにおけるビットコインの1時間ごとの価格を示す折れ線グラフ。水曜日は約59,000〜60,000ドルで安定し、米東部時間午後7時に約58,870ドル。その後夜間に急落し、木曜日朝に1時間足の安値約50,730ドル、午前9時に約52,660ドル",
+            "ko": "2026년 12월 2일과 3일 크라켄의 비트코인 시간별 가격 선 그래프: 수요일에는 약 59,000~60,000달러에서 안정, 미 동부시간 오후 7시 약 58,870달러, 이후 밤사이 급락해 목요일 아침 시간별 저점 약 50,730달러, 오전 9시 약 52,660달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD hourly OHLC, read Dec. 3, 2026, 14:02 UTC")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: the NSA, CISA and the White House Office of the National Cyber Director said on Dec. 2, 2026 that recent advances do not present an immediate and widespread threat to that cryptography", {
+            "es": "Tarjeta con cita: la NSA, la CISA y la Oficina del Director Nacional de Ciberseguridad de la Casa Blanca afirmaron el 2 de diciembre de 2026 que los avances recientes no representan una amenaza inmediata y generalizada para esa criptografía",
+            "pt": "Cartão com citação: a NSA, a CISA e o Escritório do Diretor Nacional de Cibersegurança da Casa Branca disseram em 2 de dezembro de 2026 que os avanços recentes não representam uma ameaça imediata e generalizada a essa criptografia",
+            "fr": "Carte citation : la NSA, la CISA et le bureau du directeur national de la cybersécurité de la Maison Blanche ont déclaré le 2 décembre 2026 que les avancées récentes ne représentent pas une menace immédiate et généralisée pour cette cryptographie",
+            "de": "Zitatkarte: NSA, CISA und das Büro des Nationalen Cyberdirektors im Weißen Haus erklärten am 2. Dezember 2026, die jüngsten Fortschritte stellten keine unmittelbare und umfassende Bedrohung für diese Kryptografie dar",
+            "ru": "Карточка с цитатой: АНБ, CISA и Офис национального директора по кибербезопасности Белого дома заявили 2 декабря 2026 года, что недавние достижения не представляют немедленной и масштабной угрозы для этой криптографии",
+            "tr": "Alıntı kartı: NSA, CISA ve Beyaz Saray Ulusal Siber Direktörlüğü Ofisi 2 Aralık 2026'da son gelişmelerin bu kriptografi için acil ve yaygın bir tehdit oluşturmadığını açıkladı",
+            "id": "Kartu kutipan: NSA, CISA, dan Kantor Direktur Siber Nasional Gedung Putih menyatakan pada 2 Desember 2026 bahwa kemajuan terbaru tidak menimbulkan ancaman langsung dan meluas terhadap kriptografi tersebut",
+            "ja": "引用カード：NSA、CISA、ホワイトハウス国家サイバー長官室は2026年12月2日、最近の進展はその暗号に対する差し迫った広範な脅威ではないと述べた",
+            "ko": "인용 카드: NSA, CISA, 백악관 국가사이버국장실은 2026년 12월 2일 최근의 발전이 해당 암호에 즉각적이고 광범위한 위협이 되지 않는다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="NSA, CISA and ONCD joint statement, Dec. 2, 2026")},
+    ]
+
+
+def build_apechain_exploit():
+    """Fact card: 1 APE doubled 28 times = 268,435,456 (Quit on X; Unchained math), 138M APE bridged, ~130M frozen
+    + CoinGecko APE/USD hourly line Dec. 2-3 (about $0.0717 at 18:00 UTC Dec. 2; about $0.0516 at 14:00 UTC Dec. 3)."""
+    import matplotlib.dates as mdates
+    d = OUT / APEX_SLUG
+    fact = make_fact_card(
+        d / "fact-apechain-1-ape-to-268-million-28-doublings",
+        "ApeChain exploit · Dec. 2, 2026",
+        "1 APE \u2192 268 million",
+        "28 doublings in one transaction. 138 million APE were bridged to Ethereum and sold; about 130 million were frozen on ApeChain",
+        footer="Sources: Quit (Yuga Labs) on X; Unchained; Cointelegraph (Dec. 2-3, 2026)",
+    )
+    ser = _ape_series()
+    xs = [a for a, _ in ser]; ys = [b for _, b in ser]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "ApeCoin (APE) price on CoinGecko, Dec. 2 to Dec. 3, 2026 (hourly, UTC)")
+    ax.plot(xs, ys, color="#3b82f6", linewidth=2.6)
+    ax.fill_between(xs, ys, 0.048, color="#3b82f6", alpha=0.14)
+    ax.set_ylim(0.048, 0.076)
+    i18 = min(range(len(xs)), key=lambda i: abs(xs[i].timestamp() - xs[0].replace(hour=18).timestamp()))
+    ax.annotate("Dec. 2, 18:00 UTC,\nbefore the drop: about $0.0717", (xs[i18], ys[i18]), xytext=(xs[2], 0.0735),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("Dec. 3, 14:00 UTC:\nabout $0.0516", (xs[-1], ys[-1]), xytext=(xs[-14], 0.064),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:.3f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-apecoin-coingecko-hourly-dec-2-dec-3")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: in the ApeChain exploit on Dec. 2, 2026, one APE was doubled 28 times in a single transaction to about 268 million; 138 million APE were bridged to Ethereum and sold, and about 130 million were frozen on ApeChain", {
+            "es": "Tarjeta de datos: en el ataque a ApeChain del 2 de diciembre de 2026, un APE se duplicó 28 veces en una sola transacción hasta unos 268 millones; 138 millones de APE pasaron a Ethereum por el puente y se vendieron, y unos 130 millones quedaron congelados en ApeChain",
+            "pt": "Cartão de dados: no ataque à ApeChain em 2 de dezembro de 2026, um APE foi dobrado 28 vezes em uma única transação até cerca de 268 milhões; 138 milhões de APE foram enviados pela ponte para a Ethereum e vendidos, e cerca de 130 milhões foram congelados na ApeChain",
+            "fr": "Fiche chiffrée : lors de l'attaque contre ApeChain le 2 décembre 2026, un APE a été doublé 28 fois en une seule transaction pour atteindre environ 268 millions ; 138 millions d'APE ont été transférés vers Ethereum par le pont et vendus, et environ 130 millions ont été gelés sur ApeChain",
+            "de": "Faktenkarte: Beim ApeChain-Angriff am 2. Dezember 2026 wurde ein APE in einer einzigen Transaktion 28-mal verdoppelt, auf etwa 268 Millionen; 138 Millionen APE wurden über die Bridge zu Ethereum gebracht und verkauft, etwa 130 Millionen wurden auf ApeChain eingefroren",
+            "ru": "Карточка с фактами: при атаке на ApeChain 2 декабря 2026 года один APE удвоили 28 раз в одной транзакции до примерно 268 млн; 138 млн APE вывели через мост в Ethereum и продали, около 130 млн заморозили в ApeChain",
+            "tr": "Bilgi kartı: 2 Aralık 2026'daki ApeChain saldırısında tek bir APE, tek bir işlemde 28 kez ikiye katlanarak yaklaşık 268 milyona çıktı; 138 milyon APE köprüyle Ethereum'a taşınıp satıldı, yaklaşık 130 milyonu ApeChain'de donduruldu",
+            "id": "Kartu fakta: dalam eksploitasi ApeChain pada 2 Desember 2026, satu APE dilipatgandakan 28 kali dalam satu transaksi hingga sekitar 268 juta; 138 juta APE dipindahkan lewat bridge ke Ethereum dan dijual, dan sekitar 130 juta dibekukan di ApeChain",
+            "ja": "ファクトカード：2026年12月2日のApeChainへの攻撃で、1 APEが1つの取引の中で28回倍増され約2億6,800万になった。1億3,800万APEがブリッジでイーサリアムに移されて売却され、約1億3,000万APEはApeChain上で凍結された",
+            "ko": "팩트 카드: 2026년 12월 2일 ApeChain 공격에서 APE 1개가 단일 거래 안에서 28번 두 배가 되어 약 2억 6,800만 개가 됐다. 1억 3,800만 APE는 브리지를 통해 이더리움으로 옮겨져 매도됐고 약 1억 3,000만 개는 ApeChain에서 동결됐다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Quit (Yuga Labs) on X; Unchained; Cointelegraph, Dec. 2-3, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of ApeCoin's hourly price on CoinGecko on Dec. 2 and 3, 2026: about $0.0717 at 18:00 UTC on Dec. 2, a sharp drop to about $0.0595 an hour later after the exploit, and a further slide to about $0.0516 by 14:00 UTC on Dec. 3", {
+            "es": "Gráfico de líneas del precio horario de ApeCoin en CoinGecko el 2 y 3 de diciembre de 2026: unos 0,0717 dólares a las 18:00 UTC del 2 de diciembre, una fuerte caída a unos 0,0595 dólares una hora después tras el ataque y un nuevo descenso hasta unos 0,0516 dólares a las 14:00 UTC del 3 de diciembre",
+            "pt": "Gráfico de linhas do preço horário da ApeCoin na CoinGecko em 2 e 3 de dezembro de 2026: cerca de US$ 0,0717 às 18h UTC de 2 de dezembro, queda forte para cerca de US$ 0,0595 uma hora depois, após o ataque, e nova baixa até cerca de US$ 0,0516 às 14h UTC de 3 de dezembro",
+            "fr": "Graphique en courbe du cours horaire de l'ApeCoin sur CoinGecko les 2 et 3 décembre 2026 : environ 0,0717 dollar à 18 h UTC le 2 décembre, une forte chute vers 0,0595 dollar une heure plus tard après l'attaque, puis une nouvelle baisse jusqu'à environ 0,0516 dollar à 14 h UTC le 3 décembre",
+            "de": "Liniendiagramm des stündlichen ApeCoin-Kurses bei CoinGecko am 2. und 3. Dezember 2026: etwa 0,0717 US-Dollar um 18 Uhr UTC am 2. Dezember, ein scharfer Einbruch auf etwa 0,0595 US-Dollar eine Stunde später nach dem Angriff und ein weiterer Rückgang auf etwa 0,0516 US-Dollar bis 14 Uhr UTC am 3. Dezember",
+            "ru": "Линейный график почасовой цены ApeCoin на CoinGecko 2 и 3 декабря 2026 года: около 0,0717 доллара в 18:00 UTC 2 декабря, резкое падение примерно до 0,0595 доллара через час после атаки и дальнейшее снижение примерно до 0,0516 доллара к 14:00 UTC 3 декабря",
+            "tr": "ApeCoin'in 2 ve 3 Aralık 2026'da CoinGecko'daki saatlik fiyatını gösteren çizgi grafik: 2 Aralık'ta 18.00 UTC'de yaklaşık 0,0717 dolar, saldırının ardından bir saat sonra yaklaşık 0,0595 dolara sert düşüş ve 3 Aralık'ta 14.00 UTC'ye kadar yaklaşık 0,0516 dolara ek gerileme",
+            "id": "Grafik garis harga ApeCoin per jam di CoinGecko pada 2 dan 3 Desember 2026: sekitar 0,0717 dolar AS pukul 18.00 UTC pada 2 Desember, anjlok tajam ke sekitar 0,0595 dolar AS sejam kemudian setelah eksploitasi, lalu turun lagi ke sekitar 0,0516 dolar AS pada pukul 14.00 UTC 3 Desember",
+            "ja": "2026年12月2日と3日のCoinGeckoにおけるApeCoinの1時間ごとの価格を示す折れ線グラフ。12月2日18時（UTC）に約0.0717ドル、攻撃後の1時間で約0.0595ドルへ急落し、12月3日14時（UTC）までに約0.0516ドルまでさらに下落",
+            "ko": "2026년 12월 2일과 3일 코인게코의 ApeCoin 시간별 가격 선 그래프: 12월 2일 18시(UTC) 약 0.0717달러, 공격 후 한 시간 만에 약 0.0595달러로 급락, 12월 3일 14시(UTC)까지 약 0.0516달러로 추가 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="CoinGecko APE/USD hourly prices, read Dec. 3, 2026, 14:02 UTC")},
+    ]
+
+
+CBRED_SLUG = "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026"
+SECTOK_SLUG = "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026"
+
+
+def build_coinbase_code_red():
+    """Timeline of Coinbase's 2026 quantum preparation (Coinbase blog, Nov. 28 and Jul. 23, 2026) up to the Dec. 3
+    'Code Red' + quote card from Brian Armstrong's staff note (via CoinDesk, Dec. 3, 2026)."""
+    d = OUT / CBRED_SLUG
+    tl = make_timeline_card(
+        d / "timeline-coinbase-quantum-preparation-2026-code-red",
+        "Coinbase and quantum risk in 2026",
+        [("Jan.", "Independent advisory board on quantum computing", (59, 130, 246)),
+         ("Apr.", "Board's first assessment: no practical threat today", (100, 116, 139)),
+         ("Jul.", "PQ-CoreKMS plan; joins Bitcoin Security Consortium", (234, 179, 8)),
+         ("Oct.", "Proposals for Bitcoin's post-quantum transition", ORANGE),
+         ("Dec. 3", "Armstrong calls a \"Code Red\" to speed it up", (220, 38, 38))],
+        footer="Sources: Coinbase blog (Jul. 23 and Nov. 28, 2026); CoinDesk (Dec. 3, 2026)",
+        margin=150, wrap_w=200,
+    )
+    quote = make_quote_card(
+        d / "quote-armstrong-no-immediate-threat-coinbase-code-red",
+        "Coinbase CEO Brian Armstrong · Dec. 3, 2026",
+        "To be clear, there is no immediate threat and Coinbase and cryptocurrency are safe.",
+        "Brian Armstrong, in a note to Coinbase staff",
+        footer="Source: CoinDesk, Dec. 3, 2026",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of Coinbase's quantum preparation in 2026: an independent advisory board in January, the board's first assessment in April saying there is no practical threat today, the PQ-CoreKMS plan and Bitcoin Security Consortium membership in July, proposals for Bitcoin's post-quantum transition in October, and Brian Armstrong's Code Red on Dec. 3", {
+            "es": "Cronología de la preparación de Coinbase ante el riesgo cuántico en 2026: un consejo asesor independiente en enero, la primera evaluación del consejo en abril según la cual hoy no hay una amenaza práctica, el plan PQ-CoreKMS y la entrada en el Bitcoin Security Consortium en julio, propuestas para la transición poscuántica de Bitcoin en octubre y el Code Red de Brian Armstrong el 3 de diciembre",
+            "pt": "Linha do tempo da preparação da Coinbase para o risco quântico em 2026: um conselho consultivo independente em janeiro, a primeira avaliação do conselho em abril dizendo que não há ameaça prática hoje, o plano PQ-CoreKMS e a entrada no Bitcoin Security Consortium em julho, propostas para a transição pós-quântica do Bitcoin em outubro e o Code Red de Brian Armstrong em 3 de dezembro",
+            "fr": "Chronologie de la préparation de Coinbase face au risque quantique en 2026 : un comité consultatif indépendant en janvier, la première évaluation du comité en avril selon laquelle il n'y a pas de menace concrète aujourd'hui, le projet PQ-CoreKMS et l'adhésion au Bitcoin Security Consortium en juillet, des propositions pour la transition post-quantique de Bitcoin en octobre, puis le Code Red de Brian Armstrong le 3 décembre",
+            "de": "Zeitstrahl der Quanten-Vorbereitung von Coinbase im Jahr 2026: ein unabhängiger Beirat im Januar, die erste Einschätzung des Beirats im April, wonach es heute keine praktische Bedrohung gibt, der PQ-CoreKMS-Plan und der Beitritt zum Bitcoin Security Consortium im Juli, Vorschläge für den Post-Quanten-Übergang von Bitcoin im Oktober und Brian Armstrongs Code Red am 3. Dezember",
+            "ru": "Хронология подготовки Coinbase к квантовым рискам в 2026 году: независимый консультативный совет в январе, первая оценка совета в апреле о том, что практической угрозы сегодня нет, план PQ-CoreKMS и вступление в Bitcoin Security Consortium в июле, предложения по постквантовому переходу Биткоина в октябре и режим Code Red, объявленный Брайаном Армстронгом 3 декабря",
+            "tr": "Coinbase'in 2026'daki kuantum hazırlığının zaman çizelgesi: ocakta bağımsız danışma kurulu, nisanda kurulun bugün pratik bir tehdit olmadığını söyleyen ilk değerlendirmesi, temmuzda PQ-CoreKMS planı ve Bitcoin Security Consortium üyeliği, ekimde Bitcoin'in kuantum sonrası geçişi için öneriler ve 3 Aralık'ta Brian Armstrong'un ilan ettiği Code Red",
+            "id": "Linimasa persiapan Coinbase menghadapi risiko kuantum pada 2026: dewan penasihat independen pada Januari, penilaian pertama dewan pada April yang menyebut belum ada ancaman praktis saat ini, rencana PQ-CoreKMS dan keanggotaan Bitcoin Security Consortium pada Juli, usulan transisi pascakuantum Bitcoin pada Oktober, dan Code Red dari Brian Armstrong pada 3 Desember",
+            "ja": "2026年のCoinbaseの量子対策の歩み：1月に独立諮問委員会を設置、4月に委員会が「現時点で実際的な脅威はない」とする初の評価を公表、7月にPQ-CoreKMS計画とBitcoin Security Consortiumへの参加、10月にビットコインのポスト量子移行に関する提案、そして12月3日にブライアン・アームストロング氏がCode Redを宣言",
+            "ko": "2026년 코인베이스의 양자 대비 타임라인: 1월 독립 자문위원회 출범, 4월 현재 실질적 위협은 없다는 위원회의 첫 평가, 7월 PQ-CoreKMS 계획과 Bitcoin Security Consortium 참여, 10월 비트코인의 양자 내성 전환 제안, 12월 3일 브라이언 암스트롱의 Code Red 선언",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog, Jul. 23 and Nov. 28, 2026; CoinDesk, Dec. 3, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: Coinbase CEO Brian Armstrong wrote to staff on Dec. 3, 2026, \"To be clear, there is no immediate threat and Coinbase and cryptocurrency are safe\"", {
+            "es": "Tarjeta con cita: el CEO de Coinbase, Brian Armstrong, escribió al personal el 3 de diciembre de 2026: «Para que quede claro, no hay una amenaza inmediata y Coinbase y las criptomonedas están a salvo»",
+            "pt": "Cartão com citação: o CEO da Coinbase, Brian Armstrong, escreveu aos funcionários em 3 de dezembro de 2026: \"Para deixar claro, não há ameaça imediata, e a Coinbase e as criptomoedas estão seguras\"",
+            "fr": "Carte citation : le PDG de Coinbase, Brian Armstrong, a écrit au personnel le 3 décembre 2026 : « Pour être clair, il n'y a pas de menace immédiate, et Coinbase et les cryptomonnaies sont en sécurité »",
+            "de": "Zitatkarte: Coinbase-Chef Brian Armstrong schrieb am 3. Dezember 2026 an die Belegschaft: „Um es klar zu sagen: Es gibt keine unmittelbare Bedrohung, Coinbase und Kryptowährungen sind sicher“",
+            "ru": "Карточка с цитатой: гендиректор Coinbase Брайан Армстронг написал сотрудникам 3 декабря 2026 года: «Чтобы было ясно: непосредственной угрозы нет, Coinbase и криптовалюты в безопасности»",
+            "tr": "Alıntı kartı: Coinbase CEO'su Brian Armstrong 3 Aralık 2026'da çalışanlara şunu yazdı: \"Açık olmak gerekirse, ortada acil bir tehdit yok; Coinbase ve kripto paralar güvende\"",
+            "id": "Kartu kutipan: CEO Coinbase Brian Armstrong menulis kepada karyawan pada 3 Desember 2026: \"Supaya jelas, tidak ada ancaman langsung, dan Coinbase serta mata uang kripto aman\"",
+            "ja": "引用カード：CoinbaseのCEOブライアン・アームストロング氏は2026年12月3日、社員に「はっきり言っておくと、差し迫った脅威はなく、Coinbaseも暗号資産も安全だ」と書いた",
+            "ko": "인용 카드: 코인베이스 CEO 브라이언 암스트롱은 2026년 12월 3일 직원들에게 \"분명히 말하면, 당장의 위협은 없으며 코인베이스와 암호화폐는 안전하다\"고 썼다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Brian Armstrong's note to Coinbase staff, via CoinDesk, Dec. 3, 2026")},
+    ]
+
+
+def build_sec_tokenized_rulemaking():
+    """Timeline of the SEC innovation exemption (Sept. 17 order, Canton venue, OKXICE Nov. 23) to Atkins' Dec. 3
+    remarks + quote card from Atkins' IAC opening remarks (sec.gov, Dec. 3, 2026)."""
+    d = OUT / SECTOK_SLUG
+    tl = make_timeline_card(
+        d / "timeline-sec-innovation-exemption-to-rulemaking-2026",
+        "Tokenized U.S. stocks under the SEC, 2026",
+        [("Sept. 17", "SEC issues five-year innovation exemption", (59, 130, 246)),
+         ("Nov.", "First venue trades tokenized shares on Canton", (100, 116, 139)),
+         ("Nov. 23", "OKXICE venue opens; dozens of issuers opt out", (234, 179, 8)),
+         ("Dec. 3", "Atkins: notice-and-comment rules \"in the coming months\"", ORANGE)],
+        footer="Sources: SEC (Dec. 3, 2026); The Block; CoinDesk",
+        margin=150, wrap_w=220,
+    )
+    quote = make_quote_card(
+        d / "quote-atkins-innovation-exemption-not-final-destination",
+        "SEC Chairman Paul Atkins · Dec. 3, 2026",
+        "The Innovation Exemption is an important first step toward that goal. But to be clear, it is not the final destination.",
+        "Paul S. Atkins, opening remarks to the\nSEC Investor Advisory Committee",
+        footer="Source: sec.gov, Opening Remarks at the Investor Advisory Committee Meeting",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of tokenized U.S. stocks under the SEC in 2026: the five-year innovation exemption on Sept. 17, the first venue trading tokenized shares on the Canton Network in November, the OKXICE venue opening on Nov. 23 while dozens of companies opted out, and SEC Chairman Paul Atkins saying on Dec. 3 that notice-and-comment rules could come in the coming months", {
+            "es": "Cronología de las acciones estadounidenses tokenizadas bajo la SEC en 2026: la exención de innovación de cinco años el 17 de septiembre, el primer mercado que negoció acciones tokenizadas en la red Canton en noviembre, la apertura de OKXICE el 23 de noviembre mientras decenas de empresas se excluían, y el presidente de la SEC, Paul Atkins, diciendo el 3 de diciembre que en los próximos meses podrían llegar normas con consulta pública",
+            "pt": "Linha do tempo das ações americanas tokenizadas sob a SEC em 2026: a isenção de inovação de cinco anos em 17 de setembro, a primeira plataforma a negociar ações tokenizadas na rede Canton em novembro, a abertura da OKXICE em 23 de novembro enquanto dezenas de empresas pediam exclusão, e o presidente da SEC, Paul Atkins, dizendo em 3 de dezembro que regras com consulta pública podem vir nos próximos meses",
+            "fr": "Chronologie des actions américaines tokenisées sous l'égide de la SEC en 2026 : l'exemption d'innovation de cinq ans le 17 septembre, la première plateforme à négocier des actions tokenisées sur le réseau Canton en novembre, l'ouverture d'OKXICE le 23 novembre alors que des dizaines d'entreprises se retiraient, et le président de la SEC, Paul Atkins, annonçant le 3 décembre des règles soumises à consultation publique dans les prochains mois",
+            "de": "Zeitstrahl tokenisierter US-Aktien unter der SEC im Jahr 2026: die fünfjährige Innovationsausnahme am 17. September, der erste Handelsplatz für tokenisierte Aktien im Canton-Netzwerk im November, der Start von OKXICE am 23. November, während Dutzende Unternehmen widersprachen, und SEC-Chef Paul Atkins, der am 3. Dezember Regeln mit öffentlicher Konsultation für die kommenden Monate ankündigte",
+            "ru": "Хронология токенизированных американских акций под надзором SEC в 2026 году: пятилетнее инновационное исключение 17 сентября, первая площадка с торговлей токенизированными акциями в сети Canton в ноябре, запуск OKXICE 23 ноября на фоне отказа десятков компаний и заявление председателя SEC Пола Аткинса 3 декабря о правилах с публичным обсуждением в ближайшие месяцы",
+            "tr": "2026'da SEC çatısı altında tokenize ABD hisselerinin zaman çizelgesi: 17 Eylül'de beş yıllık inovasyon muafiyeti, kasımda Canton ağında tokenize hisse işlem gören ilk platform, düzinelerce şirket çekilirken 23 Kasım'da açılan OKXICE ve SEC Başkanı Paul Atkins'in 3 Aralık'ta önümüzdeki aylarda kamuoyu görüşüne açık kurallar gelebileceğini söylemesi",
+            "id": "Linimasa saham AS tertokenisasi di bawah SEC pada 2026: pengecualian inovasi lima tahun pada 17 September, platform pertama yang memperdagangkan saham tertokenisasi di jaringan Canton pada November, peluncuran OKXICE pada 23 November saat puluhan perusahaan memilih keluar, dan Ketua SEC Paul Atkins yang pada 3 Desember mengatakan aturan dengan konsultasi publik bisa datang dalam beberapa bulan ke depan",
+            "ja": "2026年のSECの下でのトークン化米国株の流れ：9月17日に5年間のイノベーション免除、11月にCantonネットワークでトークン化株式を扱う最初の取引場が稼働、11月23日に数十社が除外を選ぶ中でOKXICEが開業、12月3日にSECのポール・アトキンス委員長が今後数カ月以内に意見公募を伴う規則づくりを示唆",
+            "ko": "2026년 SEC 체제에서의 토큰화 미국 주식 타임라인: 9월 17일 5년짜리 혁신 면제, 11월 캔톤 네트워크에서 토큰화 주식을 거래한 첫 거래소, 수십 개 기업이 제외를 택한 가운데 11월 23일 OKXICE 개장, 12월 3일 폴 앳킨스 SEC 위원장이 앞으로 몇 달 안에 의견 수렴을 거친 규칙 제정을 예고",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC, Dec. 3, 2026; The Block; CoinDesk")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: SEC Chairman Paul Atkins on Dec. 3, 2026, \"The Innovation Exemption is an important first step toward that goal. But to be clear, it is not the final destination\"", {
+            "es": "Tarjeta con cita: el presidente de la SEC, Paul Atkins, el 3 de diciembre de 2026: «La exención de innovación es un primer paso importante hacia ese objetivo. Pero, para que quede claro, no es el destino final»",
+            "pt": "Cartão com citação: o presidente da SEC, Paul Atkins, em 3 de dezembro de 2026: \"A isenção de inovação é um primeiro passo importante nessa direção. Mas, para deixar claro, não é o destino final\"",
+            "fr": "Carte citation : le président de la SEC, Paul Atkins, le 3 décembre 2026 : « L'exemption d'innovation est une première étape importante vers cet objectif. Mais, soyons clairs, ce n'est pas la destination finale »",
+            "de": "Zitatkarte: SEC-Chef Paul Atkins am 3. Dezember 2026: „Die Innovationsausnahme ist ein wichtiger erster Schritt zu diesem Ziel. Aber um es klar zu sagen: Sie ist nicht das Endziel“",
+            "ru": "Карточка с цитатой: председатель SEC Пол Аткинс 3 декабря 2026 года: «Инновационное исключение является важным первым шагом к этой цели. Но, чтобы было ясно, это не конечный пункт»",
+            "tr": "Alıntı kartı: SEC Başkanı Paul Atkins, 3 Aralık 2026: \"İnovasyon muafiyeti bu hedefe doğru önemli bir ilk adım. Ama açık olmak gerekirse, varılacak son nokta değil\"",
+            "id": "Kartu kutipan: Ketua SEC Paul Atkins pada 3 Desember 2026: \"Pengecualian inovasi adalah langkah pertama yang penting menuju tujuan itu. Tetapi supaya jelas, ini bukan tujuan akhir\"",
+            "ja": "引用カード：SECのポール・アトキンス委員長（2026年12月3日）「イノベーション免除はその目標に向けた重要な第一歩だ。しかしはっきり言えば、これが最終目的地ではない」",
+            "ko": "인용 카드: 폴 앳킨스 SEC 위원장(2026년 12월 3일) \"혁신 면제는 그 목표를 향한 중요한 첫걸음이다. 하지만 분명히 말하면, 최종 목적지는 아니다\"",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC Chairman Paul S. Atkins, opening remarks at the Investor Advisory Committee meeting, Dec. 3, 2026")},
+    ]
+
+
+
+BTCPQ_SLUG = "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026"
+CFTCRET_SLUG = "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026"
+# Kraken public OHLC, XBT/USD 15-minute closes, Dec. 3, 2026 18:00-23:45 UTC (fetched 23:58 UTC, saved in
+# /workspace/plainbtc-social/kraken_15_2026-12-03T2400Z.json). 21:15 candle: open 52,044.8, high 54,741.6.
+BTCPQ_15M = [52046.5, 51778.8, 52078.0, 51800.0, 51615.5, 51342.1, 51711.2, 51275.4,
+             53364.7, 52341.7, 51864.8, 52453.6, 52044.9, 54045.4, 53780.9, 53646.8,
+             53739.0, 54219.0, 53873.7, 53640.5, 53500.1, 52712.9, 52955.9, 52940.8]
+
+
+def build_btc_core_pq_statement():
+    """Kraken 15-minute BTC/USD closes, Dec. 3 18:00-23:45 UTC, with the Delving Bitcoin post (21:22 UTC) marked
+    and the 21:15 candle high ($54,741.6) annotated + quote card from the joint statement."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTCPQ_SLUG
+    t0 = datetime(2026, 12, 3, 18, 15, tzinfo=timezone.utc)   # close time of the 18:00 candle
+    xs = [t0 + timedelta(minutes=15 * i) for i in range(len(BTCPQ_15M))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, Dec. 3, 2026 (BTC/USD 15-minute closes, times in ET)")
+    ax.plot(xs, BTCPQ_15M, color="#22c55e", linewidth=2.6)
+    ax.fill_between(xs, BTCPQ_15M, 50500, color="#22c55e", alpha=0.10)
+    post = datetime(2026, 12, 3, 21, 22, tzinfo=timezone.utc)
+    ax.axvline(post, color="#f7931a", linewidth=2, linestyle="--")
+    ax.text(post + timedelta(minutes=4), 51000, "4:22 p.m. ET: developers'\njoint statement posted", color="#f7931a", fontsize=11)
+    ax.set_ylim(50500, 55500)
+    hi_t = datetime(2026, 12, 3, 21, 25, tzinfo=timezone.utc)
+    ax.scatter([hi_t], [54741.6], color="#e2e8f0", s=30, zorder=5)
+    ax.annotate("15-minute high about $54,740", (hi_t, 54741.6), xytext=(xs[1], 55050),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("6:45 p.m. ET\nabout $52,940", (xs[-1], 52940.8), xytext=(xs[-6], 51400),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    et = timezone(timedelta(hours=-5))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%-I:%M %p", tz=et))
+    ax.xaxis.set_major_locator(mdates.HourLocator(tz=et))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-15min-dec-3-developers-pq-statement")
+    quote = make_quote_card(
+        d / "quote-bitcoin-developers-no-concrete-attacks-time-to-act",
+        "Joint statement by nine Bitcoin developers · Dec. 3, 2026",
+        "We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now.",
+        "Poinsot, Fields, Sanders, Nick, Corallo,\nFord, Murch, Wuille and Ruffing",
+        footer="Source: Delving Bitcoin, Joint statement on post-quantum signature prioritization",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's 15-minute price on Kraken on the afternoon and evening of Dec. 3, 2026: mostly between about $51,300 and $52,400, a jump to a high near $54,740 right after the developers' joint statement at 4:22 p.m. Eastern, then a slide back to about $52,940 by 6:45 p.m. Eastern", {
+            "es": "Gráfico de líneas del precio de bitcoin en Kraken en intervalos de 15 minutos la tarde y noche del 3 de diciembre de 2026: casi siempre entre unos 51.300 y 52.400 dólares, un salto hasta un máximo cercano a 54.740 dólares justo después de la declaración conjunta de los desarrolladores a las 4:22 p. m. hora del este, y luego un retroceso hasta unos 52.940 dólares a las 6:45 p. m.",
+            "pt": "Gráfico de linhas do preço do bitcoin na Kraken em intervalos de 15 minutos na tarde e noite de 3 de dezembro de 2026: quase sempre entre cerca de US$ 51.300 e US$ 52.400, um salto até uma máxima perto de US$ 54.740 logo após a declaração conjunta dos desenvolvedores às 16h22 no horário do leste dos EUA, e depois um recuo para cerca de US$ 52.940 às 18h45",
+            "fr": "Graphique en courbe du cours du bitcoin sur Kraken par tranches de 15 minutes l'après-midi et le soir du 3 décembre 2026 : surtout entre environ 51 300 et 52 400 dollars, un bond jusqu'à un plus haut proche de 54 740 dollars juste après la déclaration commune des développeurs à 16 h 22 (heure de l'Est), puis un repli vers 52 940 dollars à 18 h 45",
+            "de": "Liniendiagramm des Bitcoin-Kurses bei Kraken in 15-Minuten-Schritten am Nachmittag und Abend des 3. Dezember 2026: meist zwischen etwa 51.300 und 52.400 US-Dollar, ein Sprung auf ein Hoch nahe 54.740 US-Dollar direkt nach der gemeinsamen Erklärung der Entwickler um 16:22 Uhr Ostküstenzeit, danach ein Rückgang auf etwa 52.940 US-Dollar um 18:45 Uhr",
+            "ru": "Линейный график цены биткоина на Kraken с шагом 15 минут днем и вечером 3 декабря 2026 года: в основном между примерно 51 300 и 52 400 долларов, скачок до максимума около 54 740 долларов сразу после совместного заявления разработчиков в 16:22 по восточному времени США, затем откат примерно до 52 940 долларов к 18:45",
+            "tr": "3 Aralık 2026 öğleden sonra ve akşamı Kraken'de 15 dakikalık bitcoin fiyatının çizgi grafiği: çoğunlukla yaklaşık 51.300 ile 52.400 dolar arasında, geliştiricilerin ABD Doğu saatiyle 16.22'deki ortak açıklamasının hemen ardından 54.740 dolar civarındaki zirveye sıçrama, ardından 18.45'te yaklaşık 52.940 dolara geri çekilme",
+            "id": "Grafik garis harga bitcoin per 15 menit di Kraken pada sore dan malam 3 Desember 2026: sebagian besar di antara sekitar US$51.300 dan US$52.400, melonjak ke titik tertinggi dekat US$54.740 tepat setelah pernyataan bersama para pengembang pukul 16.22 waktu timur AS, lalu turun kembali ke sekitar US$52.940 pada pukul 18.45",
+            "ja": "2026年12月3日午後から夜にかけてのKrakenにおけるビットコイン価格（15分足）の折れ線グラフ：おおむね約5万1,300〜5万2,400ドルで推移し、米東部時間午後4時22分の開発者による共同声明の直後に約5万4,740ドル近くまで急伸、その後午後6時45分には約5万2,940ドルまで戻した",
+            "ko": "2026년 12월 3일 오후와 저녁 크라켄의 15분 단위 비트코인 가격 선 그래프: 대체로 약 5만 1,300~5만 2,400달러 사이에 머물다 미 동부시간 오후 4시 22분 개발자 공동 성명 직후 약 5만 4,740달러 근처 고점까지 뛰었고, 이후 오후 6시 45분 약 5만 2,940달러로 되돌아갔다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD 15-minute closes, Dec. 3, 2026; post time: Delving Bitcoin")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card from the joint statement by nine Bitcoin developers on Dec. 3, 2026: \"We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now\"", {
+            "es": "Tarjeta con cita de la declaración conjunta de nueve desarrolladores de Bitcoin el 3 de diciembre de 2026: «No tenemos conocimiento de ningún ataque concreto ni disponemos de información no pública, pero creemos que es momento de actuar»",
+            "pt": "Cartão com citação da declaração conjunta de nove desenvolvedores do Bitcoin em 3 de dezembro de 2026: \"Não temos conhecimento de nenhum ataque concreto nem temos informações não públicas, mas sentimos que é hora de agir\"",
+            "fr": "Carte citation tirée de la déclaration commune de neuf développeurs de Bitcoin le 3 décembre 2026 : « Nous n'avons connaissance d'aucune attaque concrète et ne disposons d'aucune information non publique, mais nous estimons qu'il est temps d'agir »",
+            "de": "Zitatkarte aus der gemeinsamen Erklärung von neun Bitcoin-Entwicklern am 3. Dezember 2026: „Uns sind keine konkreten Angriffe bekannt, und wir haben keine nicht öffentlichen Informationen, aber wir finden, dass jetzt die Zeit zum Handeln ist“",
+            "ru": "Карточка с цитатой из совместного заявления девяти разработчиков Биткоина 3 декабря 2026 года: «Нам не известно о каких-либо конкретных атаках, и у нас нет непубличной информации, но мы считаем, что пора действовать»",
+            "tr": "Dokuz Bitcoin geliştiricisinin 3 Aralık 2026 tarihli ortak açıklamasından alıntı kartı: \"Somut bir saldırıdan haberdar değiliz ve kamuya açık olmayan bir bilgimiz yok, ancak harekete geçme zamanının şimdi olduğunu düşünüyoruz\"",
+            "id": "Kartu kutipan dari pernyataan bersama sembilan pengembang Bitcoin pada 3 Desember 2026: \"Kami tidak mengetahui adanya serangan nyata dan tidak memiliki informasi nonpublik, tetapi kami merasa inilah saatnya bertindak\"",
+            "ja": "2026年12月3日のビットコイン開発者9人による共同声明の引用カード：「具体的な攻撃は把握しておらず、非公開の情報も持っていない。それでも今こそ行動すべき時だと考えている」",
+            "ko": "2026년 12월 3일 비트코인 개발자 9명의 공동 성명 인용 카드: \"우리는 구체적인 공격을 알지 못하며 비공개 정보도 없지만, 지금이 행동할 때라고 생각한다\"",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Delving Bitcoin, joint statement on post-quantum signature prioritization, Dec. 3, 2026")},
+    ]
+
+
+def build_cftc_retail_protection():
+    """Fact card (226-page CFTC proposal, 60-day comment period; cftc.gov Dec. 3, 2026) + timeline
+    (Aug. 7 staff letter on bookmaker-style odds, Dec. 2 California v. Kalshi, Dec. 3 proposal, comment period,
+    proposed six-month compliance period after a final rule)."""
+    d = OUT / CFTCRET_SLUG
+    fact = make_fact_card(
+        d / "fact-cftc-proposal-226-pages-60-day-comments",
+        "CFTC proposal · Dec. 3, 2026",
+        "226 pages",
+        "No marketing aimed at minors, influencers must disclose platform ties, \"spin-the-wheel\" bonuses presumptively banned. Comments: 60 days.",
+        footer="Source: CFTC, Regulation Customer Protection & Identification (pre-publication text)",
+    )
+    tl = make_timeline_card(
+        d / "timeline-cftc-prediction-market-retail-rules-2026",
+        "CFTC and prediction market marketing, 2026",
+        [("Aug. 7", "CFTC staff letter on bookmaker-style odds", (100, 116, 139)),
+         ("Dec. 2", "California sues Kalshi over sports contracts", (234, 179, 8)),
+         ("Dec. 3", "CFTC proposes retail protection rules", ORANGE),
+         ("Next", "60-day comments after Federal Register publication", (59, 130, 246)),
+         ("Later", "Final rule; six months to comply is proposed", (148, 163, 184))],
+        footer="Sources: CFTC (Dec. 3, 2026); CoinDesk; The Block",
+        margin=150, wrap_w=200,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the CFTC's Dec. 3, 2026 retail protection proposal runs 226 pages; it would bar marketing aimed at minors, require influencers to disclose ties to platforms and presumptively ban spin-the-wheel bonuses, with a 60-day comment period", {
+            "es": "Tarjeta de datos: la propuesta de protección minorista de la CFTC del 3 de diciembre de 2026 tiene 226 páginas; prohibiría la publicidad dirigida a menores, obligaría a los influencers a revelar sus vínculos con las plataformas y prohibiría en principio los bonos tipo ruleta, con un plazo de comentarios de 60 días",
+            "pt": "Cartão de fatos: a proposta de proteção ao varejo da CFTC de 3 de dezembro de 2026 tem 226 páginas; ela proibiria publicidade voltada a menores, exigiria que influenciadores revelassem vínculos com as plataformas e proibiria, em princípio, bônus do tipo roleta, com prazo de 60 dias para comentários",
+            "fr": "Carte de faits : la proposition de la CFTC du 3 décembre 2026 sur la protection des particuliers compte 226 pages ; elle interdirait la publicité visant les mineurs, obligerait les influenceurs à déclarer leurs liens avec les plateformes et interdirait par présomption les bonus de type roue de la fortune, avec 60 jours de consultation",
+            "de": "Faktenkarte: Der CFTC-Vorschlag zum Schutz von Privatanlegern vom 3. Dezember 2026 umfasst 226 Seiten; er würde an Minderjährige gerichtete Werbung verbieten, Influencer zur Offenlegung ihrer Plattformverbindungen verpflichten und Glücksrad-Boni im Regelfall untersagen, bei einer Kommentarfrist von 60 Tagen",
+            "ru": "Карточка с фактами: предложение CFTC о защите розничных участников от 3 декабря 2026 года занимает 226 страниц; оно запретило бы рекламу, нацеленную на несовершеннолетних, обязало бы инфлюенсеров раскрывать связи с платформами и презумптивно запретило бы бонусы в духе «колеса фортуны»; срок для комментариев 60 дней",
+            "tr": "Bilgi kartı: CFTC'nin 3 Aralık 2026 tarihli bireysel yatırımcı koruma önerisi 226 sayfa; reşit olmayanlara yönelik pazarlamayı yasaklayacak, influencer'ların platformlarla bağlarını açıklamasını zorunlu kılacak ve çark çevirmeli bonusları kural olarak yasaklayacak; yorum süresi 60 gün",
+            "id": "Kartu fakta: usulan perlindungan nasabah ritel CFTC pada 3 Desember 2026 setebal 226 halaman; usulan ini akan melarang pemasaran yang menyasar anak di bawah umur, mewajibkan influencer mengungkap hubungan dengan platform, dan pada dasarnya melarang bonus putar roda, dengan masa komentar 60 hari",
+            "ja": "ファクトカード：2026年12月3日のCFTCの個人投資家保護案は226ページ。未成年者を狙った宣伝を禁じ、インフルエンサーにプラットフォームとの関係の開示を求め、ルーレット型ボーナスを原則禁止とする。意見募集期間は60日",
+            "ko": "팩트 카드: 2026년 12월 3일 CFTC의 개인 투자자 보호안은 226쪽 분량이다. 미성년자를 겨냥한 마케팅을 금지하고, 인플루언서에게 플랫폼과의 관계 공개를 요구하며, 룰렛식 보너스를 원칙적으로 금지한다. 의견 수렴 기간은 60일이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CFTC, Regulation Customer Protection & Identification, Dec. 3, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline: an Aug. 7, 2026 CFTC staff letter on bookmaker-style odds, California suing Kalshi on Dec. 2, the CFTC proposing retail protection rules on Dec. 3, a 60-day comment period after Federal Register publication, and a proposed six months to comply after any final rule", {
+            "es": "Cronología: una carta del personal de la CFTC del 7 de agosto de 2026 sobre las cuotas al estilo de las casas de apuestas, la demanda de California contra Kalshi el 2 de diciembre, la propuesta de normas de protección minorista de la CFTC el 3 de diciembre, un plazo de comentarios de 60 días tras su publicación en el Federal Register y seis meses propuestos para cumplir tras una norma definitiva",
+            "pt": "Linha do tempo: uma carta da equipe da CFTC de 7 de agosto de 2026 sobre odds no estilo de casas de apostas, o processo da Califórnia contra a Kalshi em 2 de dezembro, a proposta de regras de proteção ao varejo da CFTC em 3 de dezembro, prazo de 60 dias para comentários após a publicação no Federal Register e seis meses propostos para adequação após uma regra final",
+            "fr": "Chronologie : une lettre des services de la CFTC du 7 août 2026 sur les cotes de type bookmaker, la plainte de la Californie contre Kalshi le 2 décembre, la proposition de règles de protection des particuliers de la CFTC le 3 décembre, une consultation de 60 jours après publication au Federal Register, puis un délai de mise en conformité proposé de six mois après une règle définitive",
+            "de": "Zeitstrahl: ein Schreiben von CFTC-Mitarbeitern vom 7. August 2026 zu Quoten im Buchmacherstil, die Klage Kaliforniens gegen Kalshi am 2. Dezember, der CFTC-Vorschlag für Regeln zum Anlegerschutz am 3. Dezember, eine 60-tägige Kommentarfrist nach Veröffentlichung im Federal Register und vorgeschlagene sechs Monate Umsetzungsfrist nach einer endgültigen Regel",
+            "ru": "Хронология: письмо сотрудников CFTC от 7 августа 2026 года о коэффициентах в стиле букмекеров, иск Калифорнии против Kalshi 2 декабря, предложение CFTC о правилах защиты розничных участников 3 декабря, 60 дней на комментарии после публикации в Federal Register и предложенные шесть месяцев на исполнение после принятия окончательного правила",
+            "tr": "Zaman çizelgesi: CFTC personelinin bahis şirketi tarzı oranlarla ilgili 7 Ağustos 2026 tarihli mektubu, Kaliforniya'nın 2 Aralık'ta Kalshi'ye açtığı dava, CFTC'nin 3 Aralık'ta bireysel yatırımcı koruma kuralları önermesi, Federal Register'da yayımlanmasının ardından 60 günlük yorum süresi ve nihai kuraldan sonra uyum için önerilen altı ay",
+            "id": "Linimasa: surat staf CFTC tertanggal 7 Agustus 2026 tentang odds bergaya bandar taruhan, gugatan California terhadap Kalshi pada 2 Desember, usulan aturan perlindungan ritel CFTC pada 3 Desember, masa komentar 60 hari setelah terbit di Federal Register, dan usulan enam bulan untuk mematuhi setelah aturan final",
+            "ja": "年表：2026年8月7日のブックメーカー風オッズに関するCFTCスタッフ書簡、12月2日のカリフォルニア州によるKalshi提訴、12月3日のCFTCによる個人投資家保護規則案、連邦官報掲載後60日間の意見募集、最終規則後の対応期間として提案された6カ月",
+            "ko": "타임라인: 2026년 8월 7일 도박업체식 배당률에 관한 CFTC 직원 서한, 12월 2일 캘리포니아주의 칼시 제소, 12월 3일 CFTC의 개인 투자자 보호 규칙 제안, 연방 관보 게재 후 60일간의 의견 수렴, 최종 규칙 이후 준수 기간으로 제안된 6개월",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CFTC, Dec. 3, 2026; CoinDesk; The Block")},
+    ]
+
+
+
+
+ETFCAP_SLUG = "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026"
+MPSELL_SLUG = "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026"
+# Farside Investors daily net flows, all U.S. spot bitcoin ETFs, US$ million (read Dec. 4, 2026, 14:05 UTC)
+ETFCAP_FLOWS = [("Nov 17", -239.9), ("18", -306.5), ("19", -582.3), ("20", -669.2), ("23", -569.7), ("24", -231.4),
+                ("25", -453.0), ("27", -389.0), ("30", -423.5), ("Dec 1", -314.4), ("2", 190.2), ("3", -715.6)]
+
+
+def build_btc_etf_capitulation_dec3():
+    """Farside daily net flows Nov. 17 to Dec. 3, 2026 (Dec. 3 = -$715.6M, largest since May 27, 2026's -$733.4M)
+    + fact card: Glassnode $4B realized losses on Dec. 3 vs $3.2B June 2022 peak (via The Block, Dec. 4, 2026)."""
+    d = OUT / ETFCAP_SLUG
+    labels = [a for a, _ in ETFCAP_FLOWS]
+    vals = [v for _, v in ETFCAP_FLOWS]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs: daily net flows, Nov. 17 to Dec. 3, 2026 (US$ million)")
+    ax.set_axisbelow(True)
+    cols = ["#22c55e" if v > 0 else ("#dc2626" if lab == "3" else "#f87171") for lab, v in ETFCAP_FLOWS]
+    bars = ax.bar(labels, vals, color=cols, width=0.6, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        y = v + (18 if v > 0 else -18)
+        ax.text(b_.get_x() + b_.get_width() / 2, y, f"{v:+,.1f}", ha="center", va="bottom" if v > 0 else "top",
+                color="#e2e8f0", fontsize=10, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(-820, 280)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.annotate("Dec. 3: -$715.6M,\nlargest since May 27", (11, -715.6), xytext=(8.2, -760),
+                color="#fecaca", fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    fig.text(0.01, 0.01, "Data: Farside Investors (no trading on Nov. 26, Thanksgiving)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-etf-daily-flows-nov-17-dec-3-2026")
+    fact = make_fact_card(
+        d / "fact-glassnode-4-billion-realized-losses-dec-3-2026",
+        "Glassnode · Dec. 3, 2026",
+        "$4 billion",
+        "Losses bitcoin holders realized on Thursday, above the $3.2 billion peak of June 2022. Glassnode called it the largest capitulation day ever.",
+        footer="Source: Glassnode via The Block, Dec. 4, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows for U.S. spot bitcoin ETFs from Nov. 17 to Dec. 3, 2026: outflows on every trading day except a $190.2 million inflow on Dec. 2, ending with a $715.6 million outflow on Dec. 3, the largest since May 27", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. del 17 de noviembre al 3 de diciembre de 2026: salidas en todas las sesiones salvo una entrada de 190,2 millones de dólares el 2 de diciembre, y al final una salida de 715,6 millones el 3 de diciembre, la mayor desde el 27 de mayo",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA de 17 de novembro a 3 de dezembro de 2026: saídas em todos os pregões, exceto uma entrada de US$ 190,2 milhões em 2 de dezembro, terminando com uma saída de US$ 715,6 milhões em 3 de dezembro, a maior desde 27 de maio",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains du 17 novembre au 3 décembre 2026 : des sorties chaque séance sauf une entrée de 190,2 millions de dollars le 2 décembre, puis une sortie de 715,6 millions le 3 décembre, la plus forte depuis le 27 mai",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs vom 17. November bis 3. Dezember 2026: Abflüsse an jedem Handelstag außer einem Zufluss von 190,2 Millionen Dollar am 2. Dezember, zum Schluss ein Abfluss von 715,6 Millionen am 3. Dezember, der größte seit dem 27. Mai",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF с 17 ноября по 3 декабря 2026 года: оттоки во все торговые дни, кроме притока 190,2 млн долларов 2 декабря, и в конце отток 715,6 млн долларов 3 декабря, крупнейший с 27 мая",
+            "tr": "ABD spot bitcoin ETF'lerinin 17 Kasım ile 3 Aralık 2026 arasındaki günlük net akışlarını gösteren çubuk grafik: 2 Aralık'taki 190,2 milyon dolarlık giriş dışında her işlem gününde çıkış, sonunda 3 Aralık'ta 27 Mayıs'tan bu yana en büyük olan 715,6 milyon dolarlık çıkış",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS dari 17 November hingga 3 Desember 2026: arus keluar di setiap hari perdagangan kecuali arus masuk 190,2 juta dolar pada 2 Desember, diakhiri arus keluar 715,6 juta dolar pada 3 Desember, terbesar sejak 27 Mei",
+            "ja": "米国の現物ビットコインETFの日次純流出入（2026年11月17日〜12月3日）の棒グラフ。12月2日の1億9020万ドルの流入を除き毎営業日が流出で、12月3日には5月27日以来最大となる7億1560万ドルの流出",
+            "ko": "2026년 11월 17일부터 12월 3일까지 미국 현물 비트코인 ETF의 일일 순유출입 막대 그래프. 12월 2일 1억 9,020만 달러 순유입을 제외하면 매 거래일 순유출이었고, 12월 3일에는 5월 27일 이후 최대인 7억 1,560만 달러가 빠져나갔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Farside Investors, daily net flows (read Dec. 4, 2026)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: bitcoin holders realized $4 billion in losses on Dec. 3, 2026, above the $3.2 billion peak of June 2022, which Glassnode called the largest capitulation day ever", {
+            "es": "Tarjeta de datos: los tenedores de bitcoin realizaron pérdidas por 4.000 millones de dólares el 3 de diciembre de 2026, por encima del máximo de 3.200 millones de junio de 2022; Glassnode lo llamó el mayor día de capitulación de la historia",
+            "pt": "Cartão de fatos: os detentores de bitcoin realizaram US$ 4 bilhões em perdas em 3 de dezembro de 2026, acima do pico de US$ 3,2 bilhões de junho de 2022; a Glassnode chamou o dia de maior capitulação da história",
+            "fr": "Carte de faits : les détenteurs de bitcoin ont réalisé 4 milliards de dollars de pertes le 3 décembre 2026, au-dessus du pic de 3,2 milliards de juin 2022 ; Glassnode parle de la plus grande journée de capitulation de l'histoire",
+            "de": "Faktenkarte: Bitcoin-Halter realisierten am 3. Dezember 2026 Verluste von 4 Milliarden Dollar, mehr als der Höchstwert von 3,2 Milliarden im Juni 2022; Glassnode nannte es den größten Kapitulationstag aller Zeiten",
+            "ru": "Карточка с фактами: 3 декабря 2026 года держатели биткоина зафиксировали убытки на 4 млрд долларов, больше пика июня 2022 года в 3,2 млрд; Glassnode назвала это крупнейшим днем капитуляции в истории",
+            "tr": "Bilgi kartı: bitcoin sahipleri 3 Aralık 2026'da 4 milyar dolar zarar realize etti; bu, Haziran 2022'deki 3,2 milyar dolarlık zirvenin üzerinde ve Glassnode bunu tarihin en büyük teslimiyet günü olarak nitelendirdi",
+            "id": "Kartu fakta: pemegang bitcoin merealisasikan kerugian 4 miliar dolar pada 3 Desember 2026, di atas puncak 3,2 miliar dolar pada Juni 2022; Glassnode menyebutnya hari kapitulasi terbesar sepanjang sejarah",
+            "ja": "ファクトカード：2026年12月3日、ビットコイン保有者が確定させた損失は40億ドルで、2022年6月のピーク32億ドルを上回った。Glassnodeは史上最大の投げ売りの日と表現",
+            "ko": "팩트 카드: 2026년 12월 3일 비트코인 보유자들이 실현한 손실은 40억 달러로 2022년 6월 최고치 32억 달러를 넘어섰다. Glassnode는 이를 사상 최대의 항복의 날이라고 불렀다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Glassnode via The Block, Dec. 4, 2026")},
+    ]
+
+
+def build_metaplanet_sell_policy():
+    """Horizontal bars (BTC): reference attributable holdings 43,859; ~6,600 (15% of 44,000, Decrypt/The Block estimate);
+    withdrawn 100,000 end-2026 target; 210,000 long-term goal (no deadline) + fact card 'About 15%' (Metaplanet notices, Dec. 4, 2026)."""
+    d = OUT / MPSELL_SLUG
+    rows = [("Long-term goal\n(deadline dropped)", 210000, "#64748b", "210,000 BTC"),
+            ("End-2026 target\n(withdrawn)", 100000, "#475569", "100,000 BTC"),
+            ("Holdings, attributable\n(reference)", 43859, "#f7931a", "43,859 BTC"),
+            ("About 15% of 44,000\n(media estimate)", 6600, "#ef4444", "~6,600 BTC")]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Metaplanet's bitcoin: holdings, targets and the 15% sale guideline (BTC)")
+    ax.set_axisbelow(True)
+    for i, (lab, v, c, txt) in enumerate(rows):
+        ax.barh(i, v, height=0.55, color=c, edgecolor="#0b1630", hatch="//" if "withdrawn" in lab else None)
+        ax.text(v + 3000, i, txt, va="center", ha="left", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.set_yticks(range(len(rows)), [r[0] for r in rows])
+    ax.tick_params(axis="y", labelsize=12, colors="#e2e8f0")
+    ax.set_xlim(0, 250000)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.grid(True, axis="x"); ax.grid(False, axis="y")
+    fig.text(0.01, 0.01, "Data: Metaplanet notices, Dec. 4, 2026; 6,600 BTC estimate by Decrypt and The Block", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-metaplanet-bitcoin-holdings-targets-15-percent")
+    fact = make_fact_card(
+        d / "fact-metaplanet-may-sell-about-15-percent-bitcoin",
+        "Metaplanet · Dec. 4, 2026",
+        "About 15%",
+        "Share of its group's bitcoin that Metaplanet may sell in stages under its revised policy. Whether any sale happens, and when, has not been decided.",
+        footer="Source: Metaplanet, Notice Regarding Partial Revision of Capital Allocation Policy",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: under its revised policy of Dec. 4, 2026, Metaplanet may sell about 15% of its group's bitcoin in stages; whether any sale happens, and when, has not been decided", {
+            "es": "Tarjeta de datos: con su política revisada del 4 de diciembre de 2026, Metaplanet puede vender por etapas alrededor del 15 % de los bitcoins de su grupo; no se ha decidido si habrá alguna venta ni cuándo",
+            "pt": "Cartão de fatos: pela política revisada de 4 de dezembro de 2026, a Metaplanet pode vender em etapas cerca de 15% dos bitcoins do grupo; ainda não foi decidido se haverá alguma venda nem quando",
+            "fr": "Carte de faits : selon sa politique révisée du 4 décembre 2026, Metaplanet peut vendre par étapes environ 15 % des bitcoins de son groupe ; rien n'est décidé sur une vente éventuelle ni sur son calendrier",
+            "de": "Faktenkarte: Nach seiner überarbeiteten Richtlinie vom 4. Dezember 2026 darf Metaplanet etwa 15 % der Bitcoin seiner Gruppe schrittweise verkaufen; ob und wann es zu einem Verkauf kommt, ist nicht entschieden",
+            "ru": "Карточка с фактами: по обновленной политике от 4 декабря 2026 года Metaplanet может поэтапно продать около 15% биткоинов своей группы; будет ли продажа и когда, не решено",
+            "tr": "Bilgi kartı: 4 Aralık 2026 tarihli revize politikasına göre Metaplanet, grubunun bitcoinlerinin yaklaşık yüzde 15'ini aşamalı olarak satabilir; herhangi bir satış yapılıp yapılmayacağı ve ne zaman yapılacağı belirlenmedi",
+            "id": "Kartu fakta: berdasarkan kebijakan revisi 4 Desember 2026, Metaplanet dapat menjual sekitar 15% bitcoin grupnya secara bertahap; apakah penjualan terjadi dan kapan belum diputuskan",
+            "ja": "ファクトカード：2026年12月4日に改定した方針により、メタプラネットはグループ保有ビットコインの約15％を段階的に売却できる。実際に売却するか、その時期は未定",
+            "ko": "팩트 카드: 2026년 12월 4일 개정한 정책에 따라 메타플래닛은 그룹이 보유한 비트코인의 약 15%를 단계적으로 매도할 수 있다. 실제 매도 여부와 시기는 정해지지 않았다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Metaplanet, Dec. 4, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Metaplanet's bitcoin: a long-term goal of 210,000 BTC with its deadline dropped, a withdrawn end-2026 target of 100,000 BTC, reference holdings attributable to shareholders of 43,859 BTC, and about 6,600 BTC as 15% of 44,000 BTC", {
+            "es": "Gráfico de barras de los bitcoins de Metaplanet: un objetivo a largo plazo de 210.000 BTC sin fecha límite, una meta retirada de 100.000 BTC para fines de 2026, tenencias de referencia atribuibles a los accionistas de 43.859 BTC y unos 6.600 BTC como el 15 % de 44.000 BTC",
+            "pt": "Gráfico de barras dos bitcoins da Metaplanet: meta de longo prazo de 210.000 BTC sem prazo, meta retirada de 100.000 BTC para o fim de 2026, posição de referência atribuível aos acionistas de 43.859 BTC e cerca de 6.600 BTC como 15% de 44.000 BTC",
+            "fr": "Graphique en barres des bitcoins de Metaplanet : un objectif à long terme de 210 000 BTC sans échéance, un objectif de 100 000 BTC fin 2026 retiré, des avoirs de référence attribuables aux actionnaires de 43 859 BTC et environ 6 600 BTC, soit 15 % de 44 000 BTC",
+            "de": "Balkendiagramm zu Metaplanets Bitcoin: langfristiges Ziel von 210.000 BTC ohne Frist, zurückgezogenes Ziel von 100.000 BTC bis Ende 2026, den Aktionären zurechenbarer Referenzbestand von 43.859 BTC und etwa 6.600 BTC als 15 % von 44.000 BTC",
+            "ru": "Столбчатая диаграмма по биткоинам Metaplanet: долгосрочная цель 210 000 BTC без срока, отозванная цель 100 000 BTC к концу 2026 года, справочные запасы, приходящиеся на акционеров, 43 859 BTC и около 6600 BTC как 15% от 44 000 BTC",
+            "tr": "Metaplanet'in bitcoinlerine ilişkin çubuk grafik: süresi kaldırılan 210.000 BTC uzun vadeli hedef, geri çekilen 2026 sonu 100.000 BTC hedefi, hissedarlara ait referans varlık 43.859 BTC ve 44.000 BTC'nin yüzde 15'i olarak yaklaşık 6.600 BTC",
+            "id": "Grafik batang bitcoin Metaplanet: target jangka panjang 210.000 BTC tanpa tenggat, target 100.000 BTC akhir 2026 yang ditarik, kepemilikan acuan yang menjadi hak pemegang saham 43.859 BTC, dan sekitar 6.600 BTC sebagai 15% dari 44.000 BTC",
+            "ja": "メタプラネットのビットコインの棒グラフ：期限を撤回した長期目標21万BTC、撤回された2026年末の目標10万BTC、株主に帰属する参考保有量4万3859BTC、4万4000BTCの15％に当たる約6600BTC",
+            "ko": "메타플래닛 비트코인 막대 그래프: 기한을 철회한 장기 목표 21만 BTC, 철회된 2026년 말 목표 10만 BTC, 주주 귀속 기준 참고 보유량 4만 3,859 BTC, 4만 4,000 BTC의 15%에 해당하는 약 6,600 BTC",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Metaplanet notices, Dec. 4, 2026; Decrypt; The Block")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": "etfcap1204",
+    "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026": "mpsell1204",
+    "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": "btcpq1203",
+    "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026": "cftcret1203",
+    "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": "cbred1203",
+    "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026": "sectok1203",
+    "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": "btcnsa1203",
+    "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026": "apex1203",
+    "california-sues-kalshi-illegal-sports-gambling-2500-per-violation-dec-2026": "kalshica",
+    "binance-recovers-27-8-million-usd1-frozen-hack-funds-teng-apologizes-dec-2026": "bnbusd1",
+    "fbi-warns-fake-european-vc-investors-steal-crypto-collateral-startups-dec-2026": "fbivc",
+    "alpaca-finra-approval-custody-clear-tokenized-stocks-300-brokers-dec-2026": "alpacafinra",
+    "bitcoin-slips-below-60000-etf-outflow-streak-10-days-4-2-billion-dec-2026": "btcstreak1202",
+    "occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026": "occusd1",
+    "binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026": "bnbdust",
+    "fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026": "fbpqb",
     "hut-8-7-2-billion-ai-lease-american-bitcoin-up-to-460-million-dec-2026": "hut8ai",
     "world-liberty-repays-wlfi-backed-dolomite-debt-wlfi-rebounds-dec-2026": "wlfidolo",
     "bitcoin-rebounds-above-61000-after-record-6-2-billion-etf-outflows-dec-2026": "btcreb1201",
@@ -8064,7 +9083,39 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "hut8ai":
+    if key == "etfcap1204":
+        figs = build_btc_etf_capitulation_dec3()
+    elif key == "mpsell1204":
+        figs = build_metaplanet_sell_policy()
+    elif key == "btcpq1203":
+        figs = build_btc_core_pq_statement()
+    elif key == "cftcret1203":
+        figs = build_cftc_retail_protection()
+    elif key == "cbred1203":
+        figs = build_coinbase_code_red()
+    elif key == "sectok1203":
+        figs = build_sec_tokenized_rulemaking()
+    elif key == "btcnsa1203":
+        figs = build_btc_nsa_drop()
+    elif key == "apex1203":
+        figs = build_apechain_exploit()
+    elif key == "kalshica":
+        figs = build_kalshi_california()
+    elif key == "bnbusd1":
+        figs = build_binance_usd1_recovery()
+    elif key == "fbivc":
+        figs = build_fbi_fake_vc()
+    elif key == "alpacafinra":
+        figs = build_alpaca_finra()
+    elif key == "btcstreak1202":
+        figs = build_btc_etf_streak_dec2()
+    elif key == "occusd1":
+        figs = build_occ_usd1_fdic()
+    elif key == "bnbdust":
+        figs = build_binance_dust_notices()
+    elif key == "fbpqb":
+        figs = build_fireblocks_pqb()
+    elif key == "hut8ai":
         figs = build_hut8_ai_lease()
     elif key == "wlfidolo":
         figs = build_wlfi_dolomite_repaid()

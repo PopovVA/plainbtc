@@ -1,0 +1,28 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "Delving Bitcoin, Joint statement on post-quantum signature prioritization, Dec. 3, 2026",
+      "license": "Facts cited",
+      "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+      "credit": "Delving Bitcoin"
+    }
+  ],
+  "note": "Editorial diagram; logo for identification only.",
+  "slug": "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026",
+  "generated": "2026-12-04T00:01Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

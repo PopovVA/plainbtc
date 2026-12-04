@@ -1,0 +1,69 @@
+title: Coinbase kuantum sonrası korumayı hızlandırmak için "Code Red" ilan etti, hissesi yaklaşık %10 düştü
+page_title: Coinbase kuantum sonrası güvenlik için "Code Red" ilan etti
+description: Coinbase CEO'su Brian Armstrong 3 Aralık 2026'da çalışanlarına, kuantum sonrası korumanın yıl sonuna kadar şirketin bir numaralı önceliği olduğunu söyledi. Acil bir tehdit olmadığını belirtti. Bitcoin 51.900 dolar civarındayken COIN yaklaşık %10 düştü.
+og_description: Brian Armstrong, kuantuma dayanıklı güvenliği hızlandırmak için Coinbase'te "Code Red" ilan etti ve saklanan bitcoinlerin çoğunun açık anahtarı gizli adreslerde olduğunu söyledi. Bunun coinleriniz için anlamı.
+label: Güvenlik
+summary: Coinbase CEO'su Brian Armstrong perşembe günü çalışanlarına, kuantum sonrası korumayı hızlandırmak için "Code Red" ilan ettiğini ve bunun yıl sonuna kadar şirketin en önemli önceliği olacağını söyledi. Acil bir tehdit olmadığını, Coinbase'in sakladığı bitcoinlerin çoğunun zaten açık anahtarı ifşa edilmemiş adreslerde durduğunu belirtti. Coinbase hissesi gün içinde yaklaşık %10 değer kaybetti.
+===
+
+ABD'nin en büyük kripto borsası Coinbase, tüm şirketi tek bir göreve odakladı. [CoinDesk](L1)'in haberine göre CEO Brian Armstrong 3 Aralık 2026 perşembe günü çalışanlarına şunu yazdı: "Kuantum sonrası korumaları hızlandırmak için Code Red ilan ediyoruz."
+
+Not, Ulusal Güvenlik Ajansı'nın (NSA) hassas ABD devlet sistemlerini işletenlerden kuantum sonrası kriptografiye, yani gelecekteki kuantum bilgisayarlara dayanacak şekilde tasarlanan yeni matematiğe geçişi hızlandırmalarını istemesinden bir gün sonra geldi. ABD kurumları ayrı bir ortak açıklamada son gelişmelerin "acil ve yaygın bir tehdit oluşturmadığını" söyledi ([CISA](L5)). Yine de bitcoin perşembe günü Ağustos 2024'ten bu yana en düşük seviyesine indi.
+
+!takeaways
+- Armstrong, kuantum sonrası güvenlik çalışmalarını hızlandırmak için 3 Aralık'ta Coinbase'te "Code Red" ilan etti.
+- "Acil bir tehdit olmadığını" ve Coinbase'in sakladığı bitcoinlerin çoğunun açık anahtarı ifşa edilmemiş adreslerde durduğunu söyledi.
+- Projedeki ekipler başka herhangi bir ekipten personel isteyebilecek; bu atak 2026 sonuna kadar sürecek.
+- Coinbase hissesi (COIN) öğleden sonra yaklaşık %10,4 düşüşteydi, bitcoin ise 51.900 dolar civarında işlem görüyordu.
+
+## Coinbase'te "Code Red" ne demek
+
+Code Red, Coinbase'in en yüksek öncelik için kullandığı etiket. CoinDesk'e göre kuantum projesinde çalışan ekipler, herhangi bir ekipten herhangi birinden elindeki işi bırakıp yardım etmesini isteyebiliyor.
+
+[Bitcoin.com News](L2)'e göre Armstrong şöyle yazdı: "Neyse ki Coinbase olarak, kuantum sonrası kriptografiye geçmemiz gerekebilecek bir dünyaya yıllardır hazırlanıyoruz." Yeni keşiflerin sektörün hazırlanmak için sahip olduğu süreyi kısaltabileceğini söyledi ve ekledi: "Bu kısa vadeli bir sprint, ama yapay zekâ ilerledikçe hazırlıklı kalmak için her zaman çalışıyoruz."
+
+Şirket, müşteri varlıklarının korumasını yıl sonuna kadar güçlendirmeyi planlıyor. [The Defiant](L8), Armstrong'un yeni işlem imzaları için bir başlangıç tarihi vermediğine dikkat çekti.
+
+!figure:timeline
+
+## Gizli açık anahtarlar neden önemli
+
+Her bitcoin adresi bir özel anahtarla korunur ve her özel anahtarın eşleşen bir açık anahtarı vardır. Bugünün bilgisayarları açık anahtardan geriye doğru giderek özel anahtarı bulamaz. Yeterince güçlü bir kuantum bilgisayar teoride bunu yapıp coinleri harcayabilir.
+
+Bu yüzden açık anahtarın nerede durduğu önemli. Yaklaşık 2009 ve 2010'dan kalma en eski bitcoin çıktılarının bir kısmı açık anahtarı doğrudan blokzincire kaydeder. Daha yeni adres türleri ise coinler harcanana kadar yalnızca karıştırılmış bir sürümünü (hash) gösterir. CoinDesk'e göre Armstrong, "Sakladığımız bitcoinlerin çoğu, açık anahtarları ifşa edilmemiş adreslerde tutulduğu için zaten kuantuma dayanıklı" diye yazdı.
+
+Coinbase'in kendisi de bunun yalnızca kısmi bir çözüm olduğunu söylüyor. [28 Kasım tarihli blog yazısında](L3), açık anahtarları gizli tutmanın "imzaları yükseltmenin yerini tutmadığını" ve hangi imzaların kabul edileceğine her ağın kendisinin karar verdiğini yazdı. Aynı yazıya göre Coinbase'in platformunda üçüncü çeyrek sonunda 377 milyar dolarlık varlık vardı ve şirket var olan tüm bitcoinlerin yaklaşık %12'sini saklıyor.
+
+!mid_cta
+
+## Coinbase'in zaten üzerinde çalıştığı şeyler
+
+Code Red, 2026'nın başlarında başlayan çalışmaları hızlandırıyor. Coinbase temmuzda, müşteriler adına sakladığı varlıkların yaklaşık %99,9'unu koruyan anahtar yönetim sisteminin kuantum sonrası sürümü PQ-CoreKMS'i [duyurdu](L4). Bir yıl içinde otomatik bir kuantum sonrası imza hattı ve sonraki iki ila üç yıl içinde kuantum sonrası çok taraflı hesaplama (imza yetkisi birkaç taraf arasında paylaşılır, böylece kimse anahtarın tamamını tutmaz) için tam destek sözü verdi. Şirket ayrıca Bitcoin Security Consortium'un kurucu üyesi ve kuantuma dayanıklı bitcoin adresleri için taslak bir yükseltme olan BIP-360 gibi önerileri destekliyor ([Crypto Briefing](L6)).
+
+!figure:quote
+
+## Diğer şirketler de konuştu
+
+Bitcoin.com News'e göre BitGo CEO'su Mike Belshe, NSA duyurusunun "esas olarak web şifrelemesiyle ilgili olduğunu, Bitcoin ile değil" söyledi, ancak "Bitcoin'in de bu bilgilendirmeye ihtiyacı var" diye ekledi. BitGo, hükümetten bitcoin ve Ethereum güvenlik sorumlularını da bilgilendirmesini istedi.
+
+Bitcoin madencisi Mara Holdings, bitcoin geliştiricilerinin kuantum sonrası bir adres türü ve imza şeması için şartnameler yayımladığını ve bunların inceleme aşamasında olduğunu söyledi.
+
+Yatırımcılar ise daha az sakindi. CoinDesk'e göre perşembe öğle saatlerinde Strategy (MSTR) ve Strive (ASST) hisseleri %13,5, Circle (CRCL) ve Bullish (BLSH) hisseleri %7,5 düşüşteydi. Daha erken saatlerde, yaklaşık 17 yıldır hareket etmeyen dört bitcoin cüzdanı 50'şer BTC'yi açık anahtarı gizleyen daha yeni adres türlerine taşıdı ([CoinDesk](L7)).
+
+## Sizin için ne anlama geliyor
+
+Bitcoin'in kriptografisine karşı çalışan bir saldırıyı henüz kimse göstermedi ve ABD kurumları acil ve yaygın bir tehdit olmadığını söylüyor. Code Red, bir şirketin daha hızlı hareket etmeyi seçmesi demek; müşteri fonlarına dokunulduğu anlamına gelmiyor.
+
+Coinlerinizi bir borsada tutuyorsanız, borsanın kendi planları hakkında ne söylediğine bakın. Kendi cüzdanınızı kullanıyorsanız adresleri tekrar kullanmaktan kaçının, çünkü bir adresten harcama yapmak o adresin açık anahtarını ortaya çıkarır. Yeni alıcıların çoğu [Coinbase](REF) gibi ABD'de düzenlenen bir borsada başlar, ama hiçbir platform riski ortadan kaldırmaz ve fiyatlar bu tür haberlerle sert dalgalanabilir. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra nelere bakılmalı
+
+- Coinbase'in kuantum sonrası imza hattı için ayrıntı ya da tarih paylaşıp paylaşmayacağı.
+- Yetkililerin ya da yapay zekâ şirketlerinin hangi kriptografinin etkilendiğini açıklayıp açıklamayacağı.
+- BIP-360 gibi bitcoin önerilerindeki ilerleme.
+
+!soft: Arka plan: [NSA'nın kuantum sonrası uyarısının ardından bitcoin 50.700 dolar civarına çakıldı](/articles/bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026).
+
+!end_cta
+
+!disclosure

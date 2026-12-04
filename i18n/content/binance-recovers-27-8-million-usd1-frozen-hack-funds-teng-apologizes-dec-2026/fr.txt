@@ -1,0 +1,65 @@
+title: Binance récupère ses premiers fonds gelés après le piratage, environ 27,8 millions de dollars en USD1, et Richard Teng présente ses excuses
+page_title: Binance récupère 27,8 millions de dollars en USD1 gelés après son piratage ; Teng s'excuse
+description: Environ 27,8 millions d'USD1 gelés après le piratage de 6,3 milliards de dollars subi par Binance en octobre ont rejoint une adresse de Binance le 1er décembre 2026. Le co-PDG Richard Teng s'est excusé, et le fonds SAFU n'atteint toujours que 500 millions sur un objectif de 1 milliard.
+og_description: Binance dit avoir commencé à récupérer des actifs gelés après son piratage de 6,3 milliards de dollars, en commençant par environ 27,8 millions d'USD1 via BitGo. Le co-PDG Richard Teng s'est excusé, tandis que le fonds SAFU est à la moitié de son objectif.
+label: Sécurité
+summary: Binance a indiqué le 2 décembre avoir reçu des fonds de BitGo alors qu'elle commence à récupérer les actifs gelés après son piratage de 6,3 milliards de dollars en octobre. Les données on-chain montrent qu'environ 27,8 millions d'USD1 sont passés d'un portefeuille lié au pirate à une adresse de Binance. Le co-PDG Richard Teng s'est excusé pour l'attaque, et le fonds de protection SAFU détient 500 millions de dollars, la moitié de son objectif de 1 milliard.
+===
+
+Binance a commencé à récupérer une partie de l'argent gelé après le plus gros vol de cryptomonnaies jamais enregistré. « Nous avons reçu des fonds de @BitGo alors que nous commençons à récupérer les actifs gelés lors du piratage », a publié la plateforme sur X le mercredi 2 décembre 2026 ([Binance](L1)).
+
+La première tranche représente environ 27,8 millions d'USD1, un stablecoin adossé au dollar. Le même jour, le co-PDG de Binance, Richard Teng, s'est excusé pour l'attaque d'octobre, alors que le fonds d'urgence de la plateforme pour ses utilisateurs n'atteint toujours que la moitié de son objectif.
+
+!takeaways
+- Le 1er décembre, 27 824 039,94 USD1 sont passés d'un portefeuille lié au piratage à une adresse identifiée comme portefeuille de dépôt de Binance.
+- Les jetons étaient gelés. L'administrateur d'USD1 les a déplacés sans la clé du pirate, ce qui est possible car l'émetteur du jeton peut modifier les soldes.
+- Richard Teng a déclaré que le piratage « n'aurait pas dû se produire » et que Binance en assume la responsabilité.
+- Le fonds SAFU de Binance détient 500 millions de dollars en USDC, la moitié de son objectif de 1 milliard, sans calendrier pour le reconstituer.
+
+## Ce qui a bougé, et comment
+
+Selon [CoinDesk](L2), la transaction Ethereum a déplacé 27 824 039,94 USD1 à 16 h 24 (heure de l'Est des États-Unis) le mardi 1er décembre vers une adresse que l'explorateur de blocs Etherscan identifie comme portefeuille de dépôt de Binance. USD1 est conçu pour valoir toujours 1 dollar. Il est émis par BitGo, et World Liberty Financial, l'entreprise crypto soutenue par la famille Trump, possède la marque.
+
+Les pirates n'ont pas rendu l'argent. Un analyste on-chain a expliqué que World Liberty Financial avait utilisé des privilèges d'administrateur pour déplacer les jetons gelés, rapporte [Cointelegraph](L4). USD1 dispose de contrôles qui permettent à ses administrateurs de geler des jetons et de modifier les soldes enregistrés dans son logiciel : des fonds gelés peuvent donc être déplacés sans la clé secrète qui autorise normalement un paiement.
+
+CoinDesk note que le montant correspond aux USD1 listés au nom de BitGo Bank & Trust dans les ordonnances rendues le 18 novembre par les tribunaux de l'Abu Dhabi Global Market au sujet du vol. Les données de la blockchain ne montrent pas quelle ordonnance ou quel accord a autorisé le transfert. La cofondatrice de Binance Yi He a indiqué que la plateforme suit la procédure avec les forces de l'ordre pour récupérer tous les jetons gelés.
+
+!figure:chart
+
+## Teng : « Nous en assumons la responsabilité »
+
+Dans un entretien par e-mail avec [CoinDesk](L3), Teng s'est excusé pour l'attaque du 29 octobre, que les enquêteurs américains et des analystes de la blockchain attribuent au groupe de pirates nord-coréen TraderTraitor.
+
+« Le piratage n'aurait pas dû se produire, et nous présentons nos excuses à nos utilisateurs pour la gêne occasionnée. Nous en assumons la responsabilité », a-t-il déclaré. Teng affirme que Binance a entièrement remplacé les actifs des clients et rétabli les retraits, revenus le 26 novembre, même si certains réseaux sont restés indisponibles plus longtemps pour maintenance. Selon lui, les forces de l'ordre et les émetteurs de stablecoins ont gelé entre 2,7 et 3 milliards de dollars d'actifs volés.
+
+!mid_cta
+
+## Le fonds de sécurité n'est qu'à moitié plein
+
+Binance a remboursé les utilisateurs grâce à son fonds d'urgence et à sa propre trésorerie. Son fonds de protection des utilisateurs (SAFU) ne contient donc plus que 500 millions de dollars en USDC, la moitié de l'objectif de 1 milliard. Binance s'est engagée à le ramener à son niveau antérieur, sans donner de calendrier, selon CoinDesk. La plateforme a échangé les 7 500 bitcoins restants du fonds contre de l'USDC fin novembre, à la demande des régulateurs.
+
+!figure:quote
+
+## Combien reste dans la nature
+
+Le transfert d'USD1 est modeste au regard de l'ampleur du vol. Le rapport d'incident de Binance du 3 novembre évaluait les actifs gelés ou interceptés à environ 2,85 milliards de dollars, près de 45 % du total, selon [crypto.news](L5). La société d'analyse blockchain Bitquery estime que les portefeuilles contrôlés par l'attaquant détenaient encore environ 1,74 milliard de dollars au 1er décembre, surtout en bitcoin et en ether.
+
+Le bitcoin fonctionne autrement qu'USD1. Aucune entreprise ne peut geler ni déplacer le bitcoin de quelqu'un d'autre. CoinDesk indique que les 18 270 BTC suivis après le vol n'avaient toujours pas bougé, répartis sur 19 portefeuilles, tôt mercredi.
+
+## Ce que cela change pour vous
+
+Les clients de Binance ont déjà été indemnisés : cette récupération ne modifie donc pas les soldes des utilisateurs. Elle aide surtout Binance à récupérer l'argent qu'elle a avancé de sa poche.
+
+La leçon principale porte sur la question de savoir qui contrôle vos coins. Sur n'importe quelle plateforme, Binance ou [Coinbase](REF), c'est l'entreprise qui détient les clés, et ce sont sa sécurité et ses réserves qui vous protègent. Avec un portefeuille en auto-garde, c'est vous qui détenez les clés. Chaque option a ses avantages et ses inconvénients, et il vaut mieux savoir laquelle vous choisissez.
+
+## À suivre
+
+- D'autres transferts d'USDT, d'USDC et d'autres jetons gelés vers Binance, à mesure que les émetteurs et les tribunaux donnent leur feu vert.
+- Si Binance fixe une date pour reconstituer le SAFU à 1 milliard de dollars.
+- Tout mouvement des 18 270 BTC toujours présents dans les portefeuilles de l'attaquant.
+
+!soft: Contexte : [Qu'est-ce qu'un portefeuille crypto : dépositaire ou auto-garde](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,59 @@
+title: Binance, 6,3 milyar dolarlık saldırıyla bağlantılı 23.444 bitcoin adresine Abu Dabi mahkeme kararını tebliğ etti
+page_title: Binance, dondurma kararını blokzincir üzerinden 23.444 bitcoin adresine tebliğ etti
+description: Binance'in Abu Dabi'deki saklama şirketi 1 Aralık 2026'da, ekim saldırısıyla bağlantılı 23.444 adrese mahkeme bildirimi taşıyan çok küçük bitcoin ödemeleri gönderdi. Bu adreslerde 21.543 BTC vardı, çoğu FBI'ın işaretlediği 19 cüzdandaydı.
+og_description: Binance, Abu Dabi'nin 6,5 milyar dolarlık dondurma kararını tebliğ etmek için Bitcoin blokzincirinin kendisini kullandı: bağlantı içeren mini ödemeler 21.543 BTC tutan 23.444 adrese ulaştı. Bir yargıç varlıkların iadesi için altı haftalık süreyi korudu.
+label: Güvenlik
+summary: Binance'in Abu Dabi'deki saklama birimi, ekimdeki rekor saldırıyla bağlantılı 23.444 adrese kısa bir mahkeme bildirimi içeren çok küçük bitcoin ödemeleri gönderdi. Bu adreslerde 21.543 BTC vardı ve yaklaşık %85'i FBI'ın işaretlediği 19 cüzdandaydı. Aynı gün bir yargıç, şirketlerin varlıkları iade etmesi için altı haftalık süreyi korudu.
+===
+
+Binance, ekimdeki rekor saldırıda çalınan bitcoinleri elinde tutanlara ulaşmak için yeni bir yol buldu: Bitcoin blokzincirinin kendisi. Borsanın Abu Dabi'deki saklama birimi 1 Aralık Salı günü, hırsızlıkla bağlantılı 23.444 adrese çok küçük bitcoin ödemeleri gönderdi. Her biri, bir Abu Dabi mahkemesinin dondurma kararına yönlendiren kısa bir mesaj taşıyordu. Bunu Galaxy Research başkanı Alex Thorn bildirdi, [CryptoSlate](L1) aktardı.
+
+Bildirimler gelmeden önce bu adreslerde toplam 21.543 BTC vardı; salı fiyatlarıyla yaklaşık 1,3 milyar dolar. Bunun yaklaşık %85'i, FBI'ın daha önce saldırıdan gelen fonları tuttuğunu belirttiği yalnızca 19 adreste duruyor.
+
+!takeaways
+- Binance'in Abu Dabi'deki saklama şirketi Nest Clearing and Custody, 29 Ekim saldırısıyla bağlantılı 23.444 bitcoin adresine blokzincir üzerinden bildirim gönderdi.
+- Bildirimler, Abu Dhabi Global Market (ADGM) mahkemelerinin 18 Kasım'da verdiği 6,5 milyar dolara kadar dünya çapındaki dondurma kararına bağlantı veriyor.
+- Adreslerde toplam 21.543 BTC vardı ve bunların 22.122'si zaten boştu.
+- Aynı gün yapılan duruşmada yargıç, davalıların saldırıyla bağlantılı varlıkları iade etmesi için altı haftalık süreyi korudu.
+
+!figure:fact
+
+## Binance tam olarak ne gönderdi
+
+Her bildirim bir "toz" (dust) ödemesi: değeri bir doların çok altında kalan, yalnızca bir mesajın onunla birlikte gitmesi için gönderilen minicik bir bitcoin miktarı. Bitcoin, bir işlemin OP_RETURN adlı alanda kısa bir not taşımasına izin veriyor. Burada not İngilizce, Çince ve Korece olarak "Please see" ("bakınız") diyor ve ardından bir Binance sunucusundaki mahkeme belgelerine giden kısa bir bağlantı geliyor. Bunu işlemleri inceleyen [Onchain Beat](L2) tespit etti.
+
+Thorn'a göre ilk deneme salı günü 03:03 UTC'de (ABD merkez saatiyle pazartesi 21:03) 20 adrese ulaştı, yaklaşık iki saat 40 dakika sonra da 12 işlem daha kalan 23.424 adrese ulaştı. Onchain Beat adres başına 294 ile 546 satoshi arasında tutar ve ücretler dahil tüm gönderim için yaklaşık 0,095 BTC saydı. (Bir satoshi, bir bitcoinin yüz milyonda biridir.) İşlemleri, mempool.space blok gezgini üzerinde çalışan ve Mononaut olarak bilinen geliştirici tespit etti, [Bitcoin.com News](L3) bildirdi.
+
+Bu bir reklam numarası değildi. Mahkeme kararının kendisi, davacının listedeki her adrese üç dilde bildirim ve belgelere bağlantı içeren bir işlem göndererek kimliği bilinmeyen davalılara ulaşmasına izin veriyor.
+
+## Karar kimi hedefliyor
+
+Davayı, Binance'in Abu Dabi'deki düzenlemeye tabi saklama şirketi Nest Clearing and Custody Limited, 29 Ekim'de ya da o tarihlerde sıcak cüzdanlarından varlık çıkaran kimliği bilinmeyen kişilere karşı açtı. FBI, kayıtlardaki en büyük kripto saldırısı olan yaklaşık 6,3 milyar dolarlık hırsızlığı Kuzey Kore'nin TraderTraitor grubuna bağlıyor. Yargıç William Stone 18 Kasım'da 6,5 milyar dolara kadar dünya çapında bir dondurma kararı verdi; PlainBTC bunu o zaman haberleştirmişti.
+
+!mid_cta
+
+Galaxy'nin dökümü, çalınan bitcoinlerin şimdiden ne kadar dağıldığını gösteriyor. Yaklaşık 18.270 BTC, FBI'ın listelediği 19 adreste duruyor. Kalan 3.273 BTC, bakiyesi olan 1.303 adrese yayılmış durumda ve bunun büyük kısmı çalınan ether ile diğer tokenlerin zincirler arası hizmet THORChain üzerinden takas edilmesiyle alınmış. Bildirim alan geri kalan 22.122 adres zaten boştu. Davacının listesindeki 6.165 adres daha henüz bildirim almamıştı ve bunların 342'sinde 1.535,72 BTC vardı.
+
+!figure:chart
+
+## Aracılar için bir süre
+
+[Crypto Briefing](L4)'in bildirdiğine göre, aynı gün Abu Dabi'deki duruşmada Yargıç Stone, davalıların saldırıyla bağlantılı varlıkları Binance'e teslim etmesi için altı haftalık süreyi korudu. Davanın bu kısmı 11 davalıya yönelik teslim kararlarıyla ilgili. Binance'in avukatları, birkaç davalıyla iade anlaşmaları üzerinde çalışıldığını, varlıkları geri gelen Resolv'a karşı davanın düşürüldüğünü ve şimdiye kadar yaklaşık 26.000 adrese blokzincir üzerinden tebligat yapıldığını söyledi. Karar ayrıca aralarında Circle ve BitGo'nun da bulunduğu 18 şirket ve vakfa dondurma yükümlülükleri getiriyor; mahkeme bunlara karşı herhangi bir usulsüzlük iddiası olmadığını kayda geçirdi.
+
+Şimdiye kadar çalınan varlıkların yaklaşık 2,85 milyar doları donduruldu ya da yakalandı; bunların çoğu, ihraççılarının cüzdanları engelleyebildiği stablecoinler. Bitcoin farklı: hiçbir şirket bir bitcoin adresini donduramaz, bu yüzden anahtarları elinde tutan kişi coinleri taşımaya devam edebilir. Bildirimlerin asıl işlevi kalıcı ve herkese açık bir kayıt oluşturmak. Bu coinleri daha sonra alan bir borsa ya da aracı kurum, mahkeme kararından haberi olmadığını iddia etmekte zorlanacak. Binance'in hukuk bürosu Gibson Dunn'ın bir sözcüsü [The Block](L5)'a, Binance'in "kısa süre içinde" kamuya açık bir açıklama yapmasının beklendiğini söyledi.
+
+## Sizin için ne anlama geliyor
+
+Cüzdanınızda bir gün bağlantı içeren minicik ve beklenmedik bir bitcoin ödemesi görürseniz dikkatli olun: dusting aynı zamanda yaygın bir dolandırıcılık hilesi ve bu tür bağlantılar oltalama sitelerine götürebilir. Bu dava, mahkeme onaylı ve nadir bir kullanım. Sıradan kullanıcılar için Binance saldırısının dersi değişmedi: her borsa saldırıya uğrayabilir. Birçok yeni başlayan, [Coinbase](REF) gibi büyük ve düzenlemeye tabi bir borsada başlıyor ve uzun vadeli birikimlerini kendi kontrol ettikleri bir cüzdana taşıyor. Kripto risklidir ve bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra izlenecekler
+
+- FBI'ın listelediği 19 adresin arkasındaki kişilerin bildirimlere yanıt verip vermeyeceği ya da coin taşıyıp taşımayacağı.
+- Altı haftalık süre dolmadan davalılarla yapılacak iade anlaşmaları.
+- Abu Dabi dışındaki mahkemelerin dondurma kararını tanıyıp tanımayacağı.
+
+!soft: Arka plan: [Binance, saldırıda dondurulan fonları geri almak için Abu Dabi'den mahkeme kararı aldığını söylüyor](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

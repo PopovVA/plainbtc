@@ -1,0 +1,61 @@
+title: Bitcoin Core geliştiricileri kuantum sonrası yükseltme önerilerini Ocak 2027 sonuna kadar hazırlamayı vaat etti
+page_title: Bitcoin geliştiricileri kuantum sonrası öneriler için Ocak 2027'yi hedefliyor
+description: Aralarında Pieter Wuille ve Matt Corallo'nun da bulunduğu dokuz Bitcoin geliştiricisi 3 Aralık 2026'da kuantum sonrası imzaların artık en büyük öncelikleri olduğunu ve Ocak 2027 sonuna kadar öneri taslakları hazırlamayı planladıklarını söyledi.
+og_description: Bitcoin'i iki yılın en düşük seviyesine indiren kuantum korkularıyla geçen bir günün ardından dokuz tanınmış geliştirici taslak öneriler için Ocak 2027'yi hedef olarak belirledi. Bitcoin kısa süreliğine yaklaşık 2.700 dolar sıçradı. Bunun ne anlama geldiği ve gelmediği.
+label: Bitcoin
+summary: Dokuz tanınmış Bitcoin geliştiricisi perşembe günü, kuantum sonrası imzaları Bitcoin'de kullanılabilir hale getirmenin artık en büyük öncelikleri olduğunu söyledi. Ocak 2027 sonuna kadar yeni bir imza şeması ve en az bir yeni çıktı türü içeren öneriler hazırlamayı planlıyorlar. Bitcoin açıklamanın ardından kısa süreliğine yaklaşık 2.700 dolar yükseldi, ardından kazancın çoğunu geri verdi.
+===
+
+Dokuz tanınmış Bitcoin geliştiricisinden oluşan bir grup, ağın en büyük açık sorunlarından birine tarih koydu. "Bitcoin'de kuantum sonrası imzaların kullanılabilir olmasını en büyük önceliğimiz yapıyoruz" diye yazdılar; ortak açıklama 3 Aralık 2026 perşembe günü Delving Bitcoin geliştirici forumunda yayımlandı ([Delving Bitcoin](L1)).
+
+Açıklama zor bir günün sonunda geldi. ABD kurumlarının, yapay zeka şirketlerinin bugün kullanılan bazı kriptografiyi etkileyen keşifler bildirdiğini açıklamasının ardından Bitcoin yaklaşık 50.800 dolara, Ağustos 2024'ten bu yana en düşük seviyesine kadar düşmüştü ([CoinDesk](L4)).
+
+!takeaways
+- Bireysel olarak imza atan dokuz Bitcoin geliştiricisi kuantum sonrası imzaları "en büyük öncelikleri" olarak nitelendirdi.
+- Ocak 2027 sonuna kadar öneri taslakları hazırlamayı planlıyorlar: bir kuantum sonrası imza şeması, bunun Bitcoin Script'e entegrasyonu ve en az bir yeni çıktı türü.
+- "Somut bir saldırıdan haberdar olmadıklarını" ve "kamuya açık olmayan bir bilgilerinin" bulunmadığını söylediler.
+- Kraken'de Bitcoin, açıklamanın yapıldığı çeyrek saat içinde yaklaşık 2.700 dolar yükseldi, ardından yükselişin çoğunu geri verdi.
+
+## Kimler imzaladı ve ne vaat edildi
+
+Açıklamayı Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille ve Tim Ruffing imzaladı. Birçoğu, en yaygın kullanılan Bitcoin yazılımı olan Bitcoin Core'a uzun süredir katkı veriyor. Wuille, Nick ve Ruffing, Bitcoin'in Taproot yükseltmesiyle eklediği Schnorr imza standardının ortak yazarları.
+
+"Bitcoin'de yalnızca eliptik eğri kriptografisine dayanmadan güvenli işlem yapmak için Ocak 2027 sonuna kadar bir dizi öneri taslağı hazırlamayı amaçlıyoruz" diye yazdılar. Taslaklar üç bölümden oluşacak: bir kuantum sonrası imza şeması, bunun Bitcoin Script'te (coin harcama kurallarını belirleyen basit dil) kullanılma yolu ve en az bir yeni çıktı türü, yani coin gönderilebilecek yeni bir adres türü.
+
+Grup, "Bu konudaki çalışmalar bir süredir sürüyor" diyerek mevcut Bitcoin İyileştirme Önerisi (BIP) taslaklarına ve yükseltme yolları üzerine uzun tartışmalara işaret etti. Ayrıca "ABD hükümetinin 2 Aralık'ta değindiği keşifler de dahil olmak üzere son gelişmeler, bu çalışmanın önceliğini artırıyor ve takvimini hızlandırıyor" diye ekledi.
+
+!figure:chart
+
+## Kuantum bilgisayarlar Bitcoin kullanıcılarını neden endişelendiriyor
+
+Her bitcoin işlemi dijital bir imzayla onaylanır. Bugün bu imzalar eliptik eğri kriptografisini kullanıyor. Günümüz bilgisayarlarıyla bir açık anahtardan özel anahtarı hesaplamak gerçekçi değil. Yeterince güçlü bir kuantum bilgisayar teoride bunu yapabilir ve başkasının coinlerini transfer eden işlemleri imzalayabilir ([CoinDesk](L4)).
+
+Tüm coinler aynı ölçüde risk altında değil. Standart SegWit adresleri, adres daha önce kullanılmadığı sürece coinler harcanmadan açık anahtarı gizli tutar. Daha yeni Taproot çıktıları ise açık anahtarı hemen blokzincirde gösterir. Taslak bir öneri olan BIP-360 bu açığı kapatacak, ancak sahiplerin korunmak için coinlerini taşıması gerekecek, diye bildirdi CoinDesk.
+
+!mid_cta
+
+## Bu ne anlama geliyor, ne anlama gelmiyor
+
+Taslak bir yükseltme değildir. Geliştiriciler değişikliklerin "kamuya açık şekilde inceleneceğini ve diğer her öneri gibi benimsenmesinin Bitcoin kullanıcılarına bağlı olacağını" söyledi. Bir aktivasyon tarihi yok ve grup hangi imza şemasını seçeceğini açıklamadı. [Bitcoin.com News](L3), daha büyük imza boyutları, sınırlı blok alanı ve sahiplerinin belki hiç hareket ettirmeyeceği eski coinlerle ne yapılacağı gibi açık sorulara dikkat çekti. İmzacılar ayrıca "bireysel olarak imza attıklarını ve hiçbir kuruluş ya da proje adına konuşmadıklarını" vurguladı.
+
+Yatırımcılar haberi en azından bir süreliğine olumlu karşıladı. CoinDesk, bitcoinin haberden dakikalar sonra yaklaşık 2.000 dolar yükselerek 54.400 dolara çıktığını bildirdi ([CoinDesk](L5)). Kraken'in kamuya açık fiyat verilerine göre fiyat, paylaşımın yapıldığı 15 dakika içinde yaklaşık 52.040 dolardan 54.740 dolar civarındaki zirveye çıktı. ABD Doğu saatiyle 18.45'te yeniden 52.940 dolar civarındaydı.
+
+!figure:quote
+
+## Sizin için ne anlama geliyor
+
+Bugün bitcoinlerinizle bir şey yapmanız gerekmiyor. ABD kurumları 2 Aralık'ta son gelişmelerin söz konusu kriptografi için "acil ve yaygın bir tehdit oluşturmadığını" söyledi ([CISA](L6)) ve Bitcoin'in kriptografisine yönelik hiçbir saldırı kamuya gösterilmedi. Bir alışkanlık şimdiden işe yarıyor: Strive CEO'su Matt Cole, CoinDesk'e sahiplerin açık anahtarı görünen coinleri yeni adreslere taşıyabileceğini ve adresleri yeniden kullanmaktan kaçınabileceğini söyledi.
+
+Yeni başlıyorsanız, [Coinbase](REF) gibi ABD'de düzenlenen bir borsa bitcoin almanın yaygın yollarından biridir. Bu tür başlıklarla fiyatlar sert dalgalanabilir; yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- Grubun Ocak 2027 sonuna kadar yayımlamayı planladığı öneri taslakları.
+- Taslakların hangi kuantum sonrası imza şemasını seçeceği ve imzaların ne kadar büyük olacağı.
+- Cüzdanların ve borsaların kuantuma dayanıklı yeni adres türlerini destekleyip desteklemeyeceği.
+
+!soft: Arka plan: [Coinbase, kuantum sonrası korumaları hızlandırmak için "Code Red" ilan etti](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure

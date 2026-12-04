@@ -1,0 +1,61 @@
+title: Fireblocks merilis Post-Quantum Bitcoin, cara tahan kuantum untuk mengirim bitcoin dengan biaya sekitar 3 dolar AS per pembelanjaan
+page_title: Post-Quantum Bitcoin dari Fireblocks: pembelanjaan tahan kuantum sekitar 3 dolar AS, tanpa soft fork
+description: Pada 1 Desember 2026, Fireblocks merilis Post-Quantum Bitcoin (PQB), kode sumber terbuka yang mengunci bitcoin dengan kriptografi berbasis hash di jaringan saat ini. Satu pembelanjaan butuh sekitar 3 dolar AS kerja GPU dibanding 59 dolar sebelumnya, tetapi hanya penambang seperti MARA yang mau memasukkannya.
+og_description: Post-Quantum Bitcoin, kode sumber terbuka Fireblocks, mengunci koin di balik rahasia berbasis hash tanpa soft fork. Menurut perusahaan, satu pembelanjaan butuh sekitar 3 dolar AS kerja GPU, 20 kali lebih murah, tetapi node tidak meneruskannya sehingga harus langsung ke penambang seperti MARA.
+label: Keamanan
+summary: Perusahaan kustodian kripto Fireblocks merilis Post-Quantum Bitcoin, kode sumber terbuka yang memungkinkan siapa pun mengunci bitcoin di output yang dirancang tahan terhadap komputer kuantum masa depan, tanpa mengubah aturan Bitcoin. Menurut perusahaan, satu pembelanjaan butuh sekitar 3 dolar AS kerja GPU, bukan 59 dolar. Kendalanya: node biasa tidak meneruskan transaksi ini, dan kodenya belum diaudit.
+===
+
+Fireblocks, perusahaan yang membangun infrastruktur kustodian dan pembayaran untuk perusahaan kripto, pada Selasa, 1 Desember merilis <strong>Post-Quantum Bitcoin (PQB)</strong>, cara bersumber terbuka untuk mengunci bitcoin di output yang dirancang tahan terhadap komputer kuantum masa depan, tanpa perubahan apa pun pada aturan Bitcoin. Membelanjakan dari output seperti itu butuh sekitar 3 dolar AS komputasi GPU sewaan, dibanding sekitar 59 dolar AS dengan metode terbaik sebelumnya, menurut [tulisan blog](L1) kepala riset blockchain Fireblocks, Oren Yomtov.
+
+Rilis ini datang sehari setelah makalah Anthropic tentang kriptografi berbasis kisi memicu gelombang judul berita "AI membobol enkripsi". Makalah itu tidak memengaruhi Bitcoin, tetapi kembali menempatkan risiko kuantum dan AI di pusat perbincangan.
+
+!takeaways
+- PQB mengunci bitcoin di balik rahasia berbasis hash, bukan hanya kunci kurva eliptik, dan bekerja dengan aturan konsensus Bitcoin saat ini, jadi tidak perlu soft fork.
+- Fireblocks menyebut satu pembelanjaan butuh sekitar 3 dolar AS kerja GPU, sekitar 20 kali lebih murah daripada Quantum-Safe Bitcoin milik StarkWare sebelumnya, dan skrip penguncinya kira-kira separuh ukurannya.
+- Node biasa tidak meneruskan transaksi PQB, sehingga transaksi harus dikirim langsung ke penambang. Layanan Slipstream milik MARA menerimanya.
+- Kodenya bersumber terbuka dengan lisensi MIT tetapi merupakan riset yang belum diaudit, dan Fireblocks menyebut soft fork tetap menjadi solusi jangka panjang.
+
+!figure:chart
+
+## Mengapa komputer kuantum mengkhawatirkan pemegang bitcoin
+
+Tanda tangan Bitcoin memakai kriptografi kurva eliptik. Komputer kuantum yang cukup besar dan menjalankan algoritma Shor secara teori bisa menghitung kunci privat dari kunci publik yang sudah terungkap di blockchain. Mesin seperti itu belum ada saat ini. [Siaran pers](L2) Fireblocks mengutip perkiraan Glassnode bahwa lebih dari 6 juta BTC, sekitar 30% dari pasokan yang beredar, berada di output yang kunci publiknya sudah terekspos.
+
+Fungsi hash jauh lebih tahan terhadap serangan kuantum. Serangan yang paling dikenal, algoritma Grover, hanya memangkas pekerjaan menjadi akar kuadratnya. PQB memanfaatkan hal itu: koin dikunci di balik tabel rahasia sekali pakai yang sudah di-hash.
+
+!figure:fact
+
+## Cara kerja PQB dengan bahasa sederhana
+
+Untuk membelanjakan, pemilik mengungkap sebagian rahasia itu. Jika berdiri sendiri, rahasia yang terungkap bisa disalin siapa pun yang mengamati jaringan, jadi PQB meminjam teknik dari Binohash, buatan penemu BitVM Robin Linus, untuk mengikatnya ke transaksi persis yang disetujui pemilik. Ubah tujuan atau biayanya, dan pemeriksaan akan gagal.
+
+Agar ikatan itu kuat, pemilik memecahkan tiga teka-teki hash secara berurutan, masing-masing berupa pencarian GPU sekitar 2^46 percobaan. Penyerang yang ingin mengalihkan pembayaran harus memecahkan ketiganya dalam satu percobaan yang sama. Menurut Fireblocks, hal itu membuat biaya mencuri dari output PQB mencapai 2^128 langkah klasik, atau 2^64 dengan algoritma Grover, yang memenuhi Tingkat Keamanan 1 NIST. Setiap pembelanjaan juga membawa tanda tangan ECDSA biasa sebagai lapisan kedua.
+
+Mengunci koin juga lebih murah. Fireblocks menyebut PQB membutuhkan skrip pengunci 4.696 byte, dibanding 9.923 byte untuk Quantum-Safe Bitcoin (QSB) milik StarkWare, yang dipakai untuk transaksi bitcoin aman kuantum pertama di mainnet awal tahun ini. Itu kira-kira memangkas separuh biaya penambang untuk mengunci.
+
+!mid_cta
+
+## Kendalanya
+
+Transaksi PQB mengikuti aturan konsensus Bitcoin tetapi melanggar aturan relai yang diterapkan sebagian besar node, sehingga node biasa tidak meneruskannya. Transaksi itu hanya masuk ke blok melalui penambang yang menerimanya secara langsung. MARA, salah satu penambang bitcoin terbesar, telah mengatur layanan Slipstream miliknya untuk menerimanya. "Meski kami yakin peningkatan protokol yang lebih luas akan dibutuhkan dalam jangka panjang, solusi Fireblocks memberi industri pilihan untuk keadaan darurat," kata Isabel Foxen Duke, kepala MARA Foundation, dalam siaran pers itu.
+
+Ada keterbatasan lain. [Coindaro](L3), yang menelaah whitepaper-nya, mencatat bahwa PQB hanya melindungi koin yang terlebih dahulu dipindahkan ke output PQB baru, bahwa setiap brankas sebaiknya hanya dibelanjakan sekali, bahwa biaya tidak bisa dinaikkan setelah pencarian teka-teki, dan bahwa kodenya menyebut dirinya sendiri sebagai "kode riset yang belum diaudit". Whitepaper itu diterbitkan sendiri dan belum melalui tinjauan sejawat.
+
+Fireblocks sendiri menyebut solusi jangka panjang terbaik adalah soft fork yang menambahkan tanda tangan pascakuantum ke Bitcoin, dengan merujuk usulan seperti BIP 360. Secara terpisah, peneliti Blockstream Jonas Nick mengatakan kepada [Cointelegraph](L4) bahwa ia memperkirakan usulan konkret untuk alamat tahan kuantum akan muncul pada 2027.
+
+## Apa artinya bagi Anda
+
+Bagi pemegang bitcoin biasa, tidak ada yang berubah hari ini. Koin Anda tidak tiba-tiba berisiko, dan PQB adalah alat eksperimental untuk pengembang dan institusi, bukan fitur dompet yang perlu Anda aktifkan. Waspadai produk apa pun yang menjanjikan "bitcoin tahan kuantum" dengan imbalan biaya. Jika Anda baru mulai, membeli sedikit di bursa teregulasi seperti [Coinbase](REF) dan mempelajari cara kerja dompet adalah langkah awal yang lebih sederhana. Kripto itu berisiko, dan ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah pool penambangan selain MARA bersedia memasukkan transaksi PQB.
+- Audit independen atau tinjauan sejawat atas kode dan whitepaper PQB.
+- Kemajuan usulan soft fork seperti BIP 360, dan usulan 2027 yang diperkirakan Jonas Nick.
+
+!soft: Latar belakang: [Serangan Anthropic terhadap enkripsi pascakuantum yang ditemukan AI memang nyata, tetapi para ahli menyebut bitcoin tidak terdampak](/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026).
+
+!end_cta
+
+!disclosure

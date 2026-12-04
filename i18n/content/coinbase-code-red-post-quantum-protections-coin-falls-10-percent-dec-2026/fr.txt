@@ -1,0 +1,69 @@
+title: Coinbase déclenche un « Code Red » pour accélérer sa protection post-quantique, son action recule d'environ 10 %
+page_title: Coinbase déclare un « Code Red » sur la sécurité post-quantique
+description: Le PDG de Coinbase, Brian Armstrong, a indiqué au personnel le 3 décembre 2026 que la protection post-quantique devient la priorité absolue de l'entreprise jusqu'à la fin de l'année. Il affirme qu'il n'y a pas de menace immédiate. COIN a perdu environ 10 %, avec un bitcoin vers 51 900 dollars.
+og_description: Brian Armstrong a déclenché un « Code Red » chez Coinbase pour accélérer la sécurité résistante au quantique, en précisant que la plupart des bitcoins conservés se trouvent sur des adresses aux clés publiques cachées. Ce que cela change pour vos cryptos.
+label: Sécurité
+summary: Le PDG de Coinbase, Brian Armstrong, a annoncé jeudi aux salariés un « Code Red » pour accélérer la protection post-quantique, désormais priorité absolue de l'entreprise jusqu'à la fin de l'année. Il assure qu'il n'y a pas de menace immédiate et que la plupart des bitcoins conservés par Coinbase sont déjà sur des adresses dont la clé publique n'est pas révélée. L'action Coinbase a reculé d'environ 10 % sur la journée.
+===
+
+Coinbase, la plus grande plateforme d'échange de cryptomonnaies des États-Unis, a mobilisé toute l'entreprise sur une seule tâche. Jeudi 3 décembre 2026, son PDG Brian Armstrong a écrit au personnel : « Nous déclenchons un Code Red pour accélérer les protections post-quantiques », a rapporté [CoinDesk](L1).
+
+Ce message est arrivé au lendemain d'une demande de la National Security Agency (NSA) aux opérateurs de systèmes sensibles du gouvernement américain : accélérer leur passage à la cryptographie post-quantique, de nouvelles mathématiques conçues pour résister aux futurs ordinateurs quantiques. Dans une déclaration commune distincte, des agences américaines ont estimé que les progrès récents « ne représentent pas une menace immédiate et généralisée » ([CISA](L5)). Le bitcoin est malgré tout tombé jeudi à son plus bas niveau depuis août 2024.
+
+!takeaways
+- Armstrong a déclenché un « Code Red » chez Coinbase le 3 décembre pour accélérer le travail de sécurité post-quantique.
+- Il affirme qu'il n'y a « pas de menace immédiate » et que la plupart des bitcoins conservés par Coinbase sont sur des adresses aux clés publiques non révélées.
+- Les équipes du projet peuvent mobiliser des salariés de n'importe quelle autre équipe ; l'effort court jusqu'à fin 2026.
+- L'action Coinbase (COIN) cédait environ 10,4 % dans l'après-midi, avec un bitcoin proche de 51 900 dollars.
+
+## Ce que signifie « Code Red » chez Coinbase
+
+Code Red est l'étiquette que Coinbase donne à sa priorité absolue. Selon CoinDesk, les équipes du projet quantique peuvent demander à n'importe qui, dans n'importe quelle équipe, de laisser son travail pour les aider.
+
+« Heureusement, chez Coinbase, nous nous préparons depuis des années à un monde où il faudra peut-être passer à la cryptographie post-quantique », a écrit Armstrong, selon [Bitcoin.com News](L2). Il estime que de nouvelles découvertes pourraient raccourcir le temps dont dispose le secteur pour se préparer, et ajoute : « C'est un sprint à court terme, mais nous travaillons en permanence pour rester prêts à mesure que l'IA progresse. »
+
+L'entreprise prévoit de renforcer la protection des actifs de ses clients d'ici la fin de l'année. [The Defiant](L8) note qu'Armstrong n'a fixé aucune date de lancement pour les nouvelles signatures de transaction.
+
+!figure:timeline
+
+## Pourquoi les clés publiques cachées comptent
+
+Chaque adresse bitcoin est protégée par une clé privée, et chaque clé privée a une clé publique associée. Les ordinateurs actuels ne savent pas retrouver la clé privée à partir de la clé publique. Un ordinateur quantique assez puissant le pourrait, en théorie, puis dépenser les coins.
+
+C'est pourquoi l'endroit où se trouve la clé publique compte. Certaines des plus anciennes sorties bitcoin, datant de 2009 et 2010 environ, inscrivent la clé publique directement sur la blockchain. Les types d'adresse plus récents n'affichent qu'une version brouillée (un hash) jusqu'à ce que les coins soient dépensés. « La majorité des bitcoins que nous conservons sont déjà résistants au quantique, détenus sur des adresses dont la clé publique n'est pas divulguée », a écrit Armstrong, selon CoinDesk.
+
+Coinbase reconnaît elle-même que ce n'est qu'une solution partielle. Dans un [billet de blog du 28 novembre](L3), elle écrit que garder les clés publiques hors de vue « ne remplace pas la mise à niveau des signatures », et que chaque réseau décide des signatures qu'il accepte. Le même billet indique que Coinbase avait 377 milliards de dollars d'actifs sur sa plateforme à la fin du troisième trimestre et détient environ 12 % de tous les bitcoins existants.
+
+!mid_cta
+
+## Ce que Coinbase préparait déjà
+
+Le Code Red accélère un travail lancé plus tôt en 2026. En juillet, Coinbase a [annoncé](L4) PQ-CoreKMS, une version post-quantique du système de gestion des clés qui protège environ 99,9 % des actifs qu'elle conserve pour ses clients. Elle a promis une chaîne de signature post-quantique automatisée sous un an, puis une prise en charge complète du calcul multipartite post-quantique (plusieurs parties se partagent le pouvoir de signer, si bien que personne ne détient la clé entière) dans les deux à trois années suivantes. Elle est aussi membre fondateur du Bitcoin Security Consortium et soutient des propositions comme BIP-360, un projet de mise à niveau pour des adresses bitcoin résistantes au quantique ([Crypto Briefing](L6)).
+
+!figure:quote
+
+## D'autres entreprises réagissent
+
+Le PDG de BitGo, Mike Belshe, estime que l'annonce de la NSA « concerne surtout le chiffrement du web, pas Bitcoin », tout en ajoutant que « Bitcoin a lui aussi besoin d'être informé », selon Bitcoin.com News. BitGo a demandé au gouvernement d'informer les responsables de la sécurité de bitcoin et d'Ethereum.
+
+Le mineur de bitcoin Mara Holdings indique que des développeurs bitcoin ont publié des spécifications pour un type d'adresse et un schéma de signature post-quantiques, actuellement en cours d'examen.
+
+Les investisseurs étaient moins sereins. Jeudi à la mi-journée, Strategy (MSTR) et Strive (ASST) perdaient chacune 13,5 %, et Circle (CRCL) et Bullish (BLSH) reculaient de 7,5 %, selon CoinDesk. Plus tôt, quatre portefeuilles bitcoin inactifs depuis environ 17 ans ont transféré 50 BTC chacun vers des types d'adresse plus récents qui cachent la clé publique ([CoinDesk](L7)).
+
+## Ce que cela signifie pour vous
+
+Personne n'a démontré d'attaque réelle contre la cryptographie de bitcoin, et les agences américaines affirment qu'il n'y a pas de menace immédiate et généralisée. Un Code Red, c'est une entreprise qui choisit d'aller plus vite, pas le signe que des fonds de clients ont été touchés.
+
+Si vous laissez vos cryptos sur une plateforme, regardez ce qu'elle dit de ses propres plans. Si vous gérez votre propre portefeuille, évitez de réutiliser les adresses, car dépenser depuis une adresse révèle sa clé publique. Beaucoup de nouveaux acheteurs commencent sur une plateforme américaine régulée comme [Coinbase](REF), mais aucune plateforme ne supprime le risque, et les prix peuvent varier fortement sur ce genre de nouvelle. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si Coinbase donne des détails ou des dates pour sa chaîne de signature post-quantique.
+- Si les autorités ou les entreprises d'IA précisent quelle cryptographie est concernée.
+- L'avancée des propositions pour bitcoin comme BIP-360.
+
+!soft: Contexte : [Le bitcoin plonge vers 50 700 dollars après l'alerte post-quantique de la NSA](/articles/bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026).
+
+!end_cta
+
+!disclosure

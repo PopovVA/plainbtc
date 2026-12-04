@@ -1,0 +1,61 @@
+title: Des développeurs de Bitcoin Core promettent des propositions de mise à niveau post-quantique d'ici fin janvier 2027
+page_title: Des développeurs Bitcoin visent janvier 2027 pour des propositions post-quantiques
+description: Neuf développeurs de Bitcoin, dont Pieter Wuille et Matt Corallo, ont déclaré le 3 décembre 2026 que les signatures post-quantiques sont désormais leur priorité absolue et qu'ils comptent rédiger des propositions d'ici fin janvier 2027.
+og_description: Après une journée de craintes quantiques qui a envoyé le bitcoin à un plus bas de deux ans, neuf développeurs reconnus se sont fixé janvier 2027 pour leurs projets de propositions. Le bitcoin a brièvement bondi d'environ 2 700 dollars. Ce que cela change, et ce que cela ne change pas.
+label: Bitcoin
+summary: Neuf développeurs de Bitcoin très connus ont déclaré jeudi que rendre les signatures post-quantiques disponibles dans Bitcoin est désormais leur priorité absolue. Ils comptent rédiger des propositions d'ici fin janvier 2027, avec un nouveau schéma de signature et au moins un nouveau type de sortie. Le bitcoin a bondi d'environ 2 700 dollars après l'annonce, avant de rendre l'essentiel de ce gain.
+===
+
+Un groupe de neuf développeurs de Bitcoin très connus a fixé une date pour l'un des plus grands chantiers ouverts du réseau. « Nous faisons de la disponibilité des signatures post-quantiques dans Bitcoin notre priorité absolue », ont-ils écrit dans une déclaration commune publiée jeudi 3 décembre 2026 sur le forum de développeurs Delving Bitcoin ([Delving Bitcoin](L1)).
+
+La déclaration est tombée à la fin d'une journée difficile. Le bitcoin était descendu jusqu'à environ 50 800 dollars, son plus bas niveau depuis août 2024, après que des agences américaines ont indiqué que des entreprises d'IA avaient signalé des découvertes touchant une partie de la cryptographie utilisée aujourd'hui ([CoinDesk](L4)).
+
+!takeaways
+- Neuf développeurs de Bitcoin, signant à titre personnel, ont qualifié les signatures post-quantiques de « priorité absolue ».
+- Ils comptent rédiger des propositions d'ici fin janvier 2027 : un schéma de signature post-quantique, son intégration dans Bitcoin Script et au moins un nouveau type de sortie.
+- Ils disent n'avoir « connaissance d'aucune attaque concrète » et ne disposer d'« aucune information non publique ».
+- Sur Kraken, le bitcoin a gagné environ 2 700 dollars dans le quart d'heure entourant la déclaration, avant de rendre l'essentiel de la hausse.
+
+## Qui a signé et ce qui a été promis
+
+La déclaration est signée par Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille et Tim Ruffing. Plusieurs d'entre eux contribuent de longue date à Bitcoin Core, le logiciel Bitcoin le plus utilisé. Wuille, Nick et Ruffing ont coécrit la norme de signatures Schnorr que Bitcoin a adoptée avec sa mise à niveau Taproot.
+
+« Nous avons l'intention de rédiger d'ici fin janvier 2027 un ensemble de propositions permettant d'effectuer des transactions en toute sécurité sur Bitcoin sans dépendre uniquement de la cryptographie sur courbes elliptiques », ont-ils écrit. Les projets comporteront trois volets : un schéma de signature post-quantique, une façon de l'utiliser dans Bitcoin Script (le langage simple qui fixe les règles de dépense des pièces) et au moins un nouveau type de sortie, c'est-à-dire un nouveau type d'adresse vers laquelle envoyer des pièces.
+
+« Ce travail est en cours depuis un certain temps », a indiqué le groupe, en citant les projets de propositions d'amélioration de Bitcoin (BIP) existants et de longues discussions sur les voies de mise à niveau. Il ajoute que « les événements récents, y compris les découvertes évoquées par le gouvernement américain le 2 décembre, rehaussent la priorité de ce travail et accélèrent son calendrier ».
+
+!figure:chart
+
+## Pourquoi les ordinateurs quantiques inquiètent les utilisateurs de Bitcoin
+
+Chaque transaction en bitcoin est approuvée par une signature numérique. Aujourd'hui, ces signatures reposent sur la cryptographie sur courbes elliptiques. Avec les ordinateurs actuels, retrouver une clé privée à partir de sa clé publique n'est pas réaliste. Un ordinateur quantique assez puissant pourrait, en théorie, y parvenir et signer l'envoi des pièces de quelqu'un d'autre ([CoinDesk](L4)).
+
+Toutes les pièces ne sont pas exposées de la même façon. Les adresses SegWit classiques gardent la clé publique cachée tant que les pièces ne sont pas dépensées, à condition que l'adresse n'ait jamais servi. Les sorties Taproot, plus récentes, affichent une clé publique sur la blockchain dès le départ. Un projet de proposition, BIP-360, comblerait cette faille, mais les détenteurs devraient déplacer leurs pièces pour en profiter, selon CoinDesk.
+
+!mid_cta
+
+## Ce que cela change, et ce que cela ne change pas
+
+Un projet n'est pas une mise à niveau. Les développeurs précisent que les changements « seront examinés publiquement et que leur adoption dépendra des utilisateurs de Bitcoin, comme pour toute autre proposition ». Il n'y a pas de date d'activation, et le groupe n'a pas dit quel schéma de signature il retiendra. [Bitcoin.com News](L3) relève des questions en suspens, comme la taille plus importante des signatures, l'espace limité dans les blocs et le sort des anciennes pièces dont les propriétaires ne les déplaceront peut-être jamais. Les signataires soulignent aussi qu'ils « signent à titre individuel et ne parlent au nom d'aucune organisation ni d'aucun projet ».
+
+Les investisseurs y ont vu une bonne nouvelle, du moins un temps. CoinDesk rapporte que le bitcoin a gagné environ 2 000 dollars, jusqu'à 54 400 dollars, quelques minutes après l'annonce ([CoinDesk](L5)). Sur Kraken, le cours est passé d'environ 52 040 dollars à un plus haut proche de 54 740 dollars dans les 15 minutes entourant la publication, d'après les données de prix publiques de Kraken. À 18 h 45, heure de l'Est, il était revenu vers 52 940 dollars.
+
+!figure:quote
+
+## Ce que cela signifie pour vous
+
+Vous n'avez rien à faire avec vos bitcoins aujourd'hui. Les agences américaines ont déclaré le 2 décembre que les avancées récentes « ne représentent pas une menace immédiate et généralisée » pour cette cryptographie ([CISA](L6)), et aucune attaque contre la cryptographie de Bitcoin n'a été démontrée publiquement. Une habitude aide déjà : Matt Cole, PDG de Strive, a indiqué à CoinDesk que les détenteurs peuvent déplacer les pièces dont la clé est exposée vers de nouvelles adresses et éviter de réutiliser leurs adresses.
+
+Si vous débutez, une plateforme d'échange réglementée aux États-Unis comme [Coinbase](REF) est une manière courante d'acheter du bitcoin. Les prix peuvent fortement varier sur de tels titres : n'investissez que ce que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## Ce qu'il faut surveiller
+
+- Les projets de propositions que le groupe prévoit de publier d'ici fin janvier 2027.
+- Le schéma de signature post-quantique retenu et la taille des signatures.
+- L'ajout éventuel, par les portefeuilles et les plateformes, de nouveaux types d'adresses résistants au quantique.
+
+!soft: Contexte : [Coinbase déclenche un « Code Red » pour accélérer ses protections post-quantiques](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure

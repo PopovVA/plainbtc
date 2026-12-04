@@ -1,0 +1,59 @@
+title: Binance notifica una orden judicial de Abu Dabi a 23.444 direcciones de bitcoin ligadas a su hackeo de 6.300 millones de dólares
+page_title: Binance notifica en la cadena una orden de congelamiento a 23.444 direcciones de bitcoin
+description: El 1 de diciembre de 2026, el custodio de Binance en Abu Dabi envió pagos diminutos en bitcoin con un aviso judicial a 23.444 direcciones vinculadas al hackeo de octubre. Tenían 21.543 BTC, la mayoría en 19 billeteras señaladas por el FBI.
+og_description: Binance usó la propia cadena de bloques de Bitcoin para notificar una orden de congelamiento de Abu Dabi por 6.500 millones de dólares: pagos mínimos con un enlace llegaron a 23.444 direcciones con 21.543 BTC. Un juez mantuvo un plazo de seis semanas para devolver activos.
+label: Seguridad
+summary: La filial de custodia de Binance en Abu Dabi envió pagos diminutos en bitcoin con un breve aviso judicial a 23.444 direcciones vinculadas a su hackeo récord de octubre. Esas direcciones tenían 21.543 BTC, cerca del 85% en 19 billeteras señaladas por el FBI. El mismo día, un juez mantuvo un plazo de seis semanas para que las empresas devuelvan los activos.
+===
+
+Binance encontró una nueva forma de llegar a quien tenga los bitcoins robados en su hackeo récord de octubre: la propia cadena de bloques de Bitcoin. El martes 1 de diciembre, la filial de custodia del exchange en Abu Dabi envió pagos diminutos en bitcoin a 23.444 direcciones vinculadas al robo, cada uno con un breve mensaje que remite a una orden de congelamiento de un tribunal de Abu Dabi, según Alex Thorn, jefe de Galaxy Research, citado por [CryptoSlate](L1).
+
+Esas direcciones tenían en conjunto 21.543 BTC antes de que llegaran los avisos, unos 1.300 millones de dólares a los precios del martes. Cerca del 85% está en solo 19 direcciones que el FBI ya había señalado por guardar fondos del hackeo.
+
+!takeaways
+- Nest Clearing and Custody, el custodio de Binance en Abu Dabi, envió avisos en la cadena a 23.444 direcciones de bitcoin ligadas al hackeo del 29 de octubre.
+- Los avisos enlazan a una orden mundial de congelamiento de hasta 6.500 millones de dólares dictada el 18 de noviembre por los tribunales del Abu Dhabi Global Market (ADGM).
+- Las direcciones tenían 21.543 BTC en total, y 22.122 de ellas ya estaban vacías.
+- En una audiencia ese mismo día, el juez mantuvo un plazo de seis semanas para que los demandados devuelvan los activos ligados al hackeo.
+
+!figure:fact
+
+## Qué envió exactamente Binance
+
+Cada aviso es un pago de "polvo" (dust): una cantidad de bitcoin tan pequeña que vale mucho menos de un dólar y que se envía solo para que un mensaje viaje con ella. Bitcoin permite que una transacción lleve una nota corta en un campo llamado OP_RETURN. Aquí la nota dice "Please see" ("véase") en inglés, chino y coreano, seguida de un enlace corto a los documentos judiciales en un servidor de Binance, según comprobó [Onchain Beat](L2) tras revisar las transacciones.
+
+Según Thorn, una primera prueba llegó a 20 direcciones a las 03:03 UTC del martes (21:03, hora del centro de EE. UU., del lunes), y otras 12 transacciones llegaron a las 23.424 direcciones restantes unas dos horas y 40 minutos después. Onchain Beat contó entre 294 y 546 satoshis por dirección, y unos 0,095 BTC por todo el lote, comisiones incluidas. (Un satoshi es la cienmillonésima parte de un bitcoin). El desarrollador conocido como Mononaut, que trabaja en el explorador de bloques mempool.space, identificó las transacciones, informó [Bitcoin.com News](L3).
+
+No fue un truco publicitario. La propia orden judicial permite al demandante llegar a los demandados desconocidos enviando a cada dirección de la lista una transacción con un aviso en los tres idiomas y un enlace a los documentos.
+
+## A quién apunta la orden
+
+El caso lo presenta Nest Clearing and Custody Limited, la empresa de custodia regulada de Binance en Abu Dabi, contra las personas desconocidas que sacaron activos de sus billeteras calientes el 29 de octubre o alrededor de esa fecha. El FBI atribuye el robo de unos 6.300 millones de dólares, el mayor hackeo cripto registrado, al grupo norcoreano TraderTraitor. El 18 de noviembre, el juez William Stone concedió una orden mundial de congelamiento de hasta 6.500 millones de dólares, como informó PlainBTC en su momento.
+
+!mid_cta
+
+El desglose de Galaxy muestra lo dispersos que ya están los bitcoins robados. Unos 18.270 BTC están en las 19 direcciones señaladas por el FBI. Los otros 3.273 BTC se reparten entre 1.303 direcciones con saldo, en gran parte comprados cambiando ether robado y otros tokens a través del servicio entre cadenas THORChain. Las 22.122 direcciones restantes que recibieron un aviso ya estaban vacías. Otras 6.165 direcciones de la lista del demandante aún no habían recibido aviso, y 342 de ellas tenían 1.535,72 BTC.
+
+!figure:chart
+
+## Un plazo para los intermediarios
+
+En una audiencia en Abu Dabi ese mismo día, el juez Stone mantuvo un plazo de seis semanas para que los demandados entreguen a Binance los activos ligados al hackeo, informó [Crypto Briefing](L4). Esa parte del caso se refiere a órdenes de entrega contra 11 demandados. Los abogados de Binance dijeron que varios negocian acuerdos de devolución, que el proceso contra uno de ellos, Resolv, se retiró después de que devolviera sus activos, y que ya se han notificado en la cadena unas 26.000 direcciones. La orden también impone obligaciones de congelamiento a 18 empresas y fundaciones, entre ellas Circle y BitGo, y el tribunal dejó constancia de que no se les acusa de ninguna irregularidad.
+
+Hasta ahora se han congelado o interceptado unos 2.850 millones de dólares de los activos robados, sobre todo stablecoins, cuyos emisores pueden bloquear billeteras. Bitcoin es distinto: ninguna empresa puede congelar una dirección de bitcoin, así que quien tenga las claves puede seguir moviendo las monedas. Lo que hacen los avisos es crear un registro público permanente. Un exchange o un intermediario que reciba después esas monedas difícilmente podrá decir que no sabía nada de la orden judicial. Un portavoz de Gibson Dunn, el bufete de Binance, dijo a [The Block](L5) que se esperaba que Binance hiciera una declaración pública "en breve".
+
+## Qué significa para ti
+
+Si alguna vez aparece en tu billetera un pago diminuto e inesperado en bitcoin con un enlace, ten cuidado: el dusting también es un truco habitual de estafa, y esos enlaces pueden llevar a sitios de phishing. Este caso es un uso poco común y autorizado por un tribunal. Para los usuarios de a pie, la lección del hackeo de Binance no cambia: cualquier exchange puede ser atacado. Muchos principiantes empiezan en un exchange grande y regulado como [Coinbase](REF) y pasan sus ahorros a largo plazo a una billetera que controlan ellos mismos. Las criptomonedas son arriesgadas, y esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Si alguien detrás de las 19 direcciones señaladas por el FBI responde a los avisos o mueve monedas.
+- Los acuerdos de devolución con los demandados antes de que venza el plazo de seis semanas.
+- Si tribunales fuera de Abu Dabi reconocen la orden de congelamiento.
+
+!soft: Contexto: [Binance dice que tiene una orden judicial de Abu Dabi para recuperar fondos congelados del hackeo](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

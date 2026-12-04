@@ -1,0 +1,59 @@
+title: Binance signifie une ordonnance d'un tribunal d'Abou Dhabi à 23 444 adresses bitcoin liées à son piratage de 6,3 milliards de dollars
+page_title: Binance signifie sur la blockchain une ordonnance de gel à 23 444 adresses bitcoin
+description: Le 1er décembre 2026, le dépositaire de Binance à Abou Dhabi a envoyé de minuscules paiements en bitcoin porteurs d'un avis judiciaire à 23 444 adresses liées au piratage d'octobre. Elles détenaient 21 543 BTC, surtout dans 19 portefeuilles signalés par le FBI.
+og_description: Binance a utilisé la blockchain Bitcoin elle-même pour signifier une ordonnance de gel d'Abou Dhabi de 6,5 milliards de dollars : des paiements infimes avec un lien ont atteint 23 444 adresses détenant 21 543 BTC. Un juge a maintenu un délai de six semaines pour restituer les actifs.
+label: Sécurité
+summary: La filiale de conservation de Binance à Abou Dhabi a envoyé de minuscules paiements en bitcoin accompagnés d'un court avis judiciaire à 23 444 adresses liées à son piratage record d'octobre. Ces adresses détenaient 21 543 BTC, dont environ 85 % dans 19 portefeuilles signalés par le FBI. Le même jour, un juge a maintenu un délai de six semaines pour que les entreprises restituent les actifs.
+===
+
+Binance a trouvé un nouveau moyen d'atteindre ceux qui détiennent les bitcoins volés lors de son piratage record d'octobre : la blockchain Bitcoin elle-même. Le mardi 1er décembre, la filiale de conservation de la plateforme à Abou Dhabi a envoyé de minuscules paiements en bitcoin à 23 444 adresses liées au vol, chacun portant un court message qui renvoie à une ordonnance de gel d'un tribunal d'Abou Dhabi, selon Alex Thorn, responsable de Galaxy Research, cité par [CryptoSlate](L1).
+
+Ces adresses détenaient au total 21 543 BTC avant l'arrivée des avis, soit environ 1,3 milliard de dollars aux cours de mardi. Environ 85 % se trouvent sur seulement 19 adresses que le FBI avait déjà signalées comme détenant des fonds du piratage.
+
+!takeaways
+- Nest Clearing and Custody, le dépositaire de Binance à Abou Dhabi, a envoyé des avis sur la blockchain à 23 444 adresses bitcoin liées au piratage du 29 octobre.
+- Les avis renvoient à une ordonnance de gel mondial pouvant atteindre 6,5 milliards de dollars, rendue le 18 novembre par les tribunaux de l'Abu Dhabi Global Market (ADGM).
+- Les adresses détenaient 21 543 BTC au total, et 22 122 d'entre elles étaient déjà vides.
+- Lors d'une audience le même jour, le juge a maintenu un délai de six semaines pour que les défendeurs restituent les actifs liés au piratage.
+
+!figure:fact
+
+## Ce que Binance a réellement envoyé
+
+Chaque avis est un paiement de « poussière » (dust) : une quantité de bitcoin si faible qu'elle vaut bien moins d'un dollar, envoyée uniquement pour qu'un message l'accompagne. Bitcoin permet à une transaction de porter une courte note dans un champ appelé OP_RETURN. Ici, la note dit « Please see » (« voir ») en anglais, en chinois et en coréen, suivie d'un lien court vers les documents judiciaires hébergés sur un serveur de Binance, a constaté [Onchain Beat](L2) après avoir examiné les transactions.
+
+Selon Thorn, un premier test a atteint 20 adresses à 03 h 03 UTC mardi (21 h 03 lundi, heure du Centre des États-Unis), puis 12 autres transactions ont atteint les 23 424 adresses restantes environ deux heures et 40 minutes plus tard. Onchain Beat a compté entre 294 et 546 satoshis par adresse, et environ 0,095 BTC pour l'ensemble du lot, frais compris. (Un satoshi est un cent-millionième de bitcoin.) Le développeur connu sous le nom de Mononaut, qui travaille sur l'explorateur de blocs mempool.space, a repéré les transactions, a rapporté [Bitcoin.com News](L3).
+
+Ce n'était pas un coup de communication. L'ordonnance elle-même autorise le demandeur à atteindre les défendeurs inconnus en envoyant à chaque adresse listée une transaction avec un avis dans les trois langues et un lien vers les documents.
+
+## Qui l'ordonnance vise
+
+L'affaire est portée par Nest Clearing and Custody Limited, la société de conservation réglementée de Binance à Abou Dhabi, contre les personnes inconnues qui ont sorti des actifs de ses portefeuilles chauds le 29 octobre ou vers cette date. Le FBI attribue le vol d'environ 6,3 milliards de dollars, le plus gros piratage crypto jamais enregistré, au groupe nord-coréen TraderTraitor. Le 18 novembre, le juge William Stone a accordé une ordonnance de gel mondial pouvant atteindre 6,5 milliards de dollars, comme PlainBTC l'avait rapporté à l'époque.
+
+!mid_cta
+
+Le décompte de Galaxy montre à quel point les bitcoins volés sont déjà dispersés. Environ 18 270 BTC se trouvent sur les 19 adresses signalées par le FBI. Les 3 273 BTC restants sont répartis sur 1 303 adresses approvisionnées, en grande partie achetés en échangeant de l'ether volé et d'autres jetons via le service inter-chaînes THORChain. Les 22 122 autres adresses ayant reçu un avis étaient déjà vides. Enfin, 6 165 adresses de la liste du demandeur n'avaient pas encore reçu d'avis, et 342 d'entre elles détenaient 1 535,72 BTC.
+
+!figure:chart
+
+## Un délai pour les intermédiaires
+
+Lors d'une audience à Abou Dhabi le même jour, le juge Stone a maintenu un délai de six semaines pour que les défendeurs remettent à Binance les actifs liés au piratage, a rapporté [Crypto Briefing](L4). Ce volet de l'affaire concerne des ordonnances de restitution visant 11 défendeurs. Les avocats de Binance ont indiqué que plusieurs négocient des accords de restitution, que la procédure contre l'un d'eux, Resolv, a été abandonnée après le retour de ses actifs, et qu'environ 26 000 adresses ont désormais reçu une signification sur la blockchain. L'ordonnance impose aussi des obligations de gel à 18 entreprises et fondations, dont Circle et BitGo, et le tribunal a noté qu'aucune faute ne leur est reprochée.
+
+À ce jour, environ 2,85 milliards de dollars d'actifs volés ont été gelés ou interceptés, surtout des stablecoins, dont les émetteurs peuvent bloquer des portefeuilles. Bitcoin est différent : aucune entreprise ne peut geler une adresse bitcoin, donc celui qui détient les clés peut continuer à déplacer les pièces. Les avis créent surtout une trace publique permanente. Une plateforme ou un intermédiaire qui recevrait plus tard ces pièces pourra difficilement prétendre ignorer l'ordonnance. Un porte-parole de Gibson Dunn, le cabinet d'avocats de Binance, a déclaré à [The Block](L5) que Binance devait faire une déclaration publique « sous peu ».
+
+## Ce que cela signifie pour vous
+
+Si un paiement en bitcoin minuscule et inattendu, accompagné d'un lien, apparaît un jour dans votre portefeuille, méfiez-vous : le dusting est aussi une ruse courante d'arnaque, et ces liens peuvent mener à des sites d'hameçonnage. Ce cas est un usage rare, autorisé par un tribunal. Pour les utilisateurs ordinaires, la leçon du piratage de Binance reste la même : n'importe quelle plateforme peut être attaquée. Beaucoup de débutants commencent sur une grande plateforme réglementée comme [Coinbase](REF) et transfèrent leur épargne de long terme vers un portefeuille qu'ils contrôlent. Les cryptos sont risquées, et ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si quelqu'un derrière les 19 adresses signalées par le FBI réagit aux avis ou déplace des pièces.
+- Les accords de restitution avec les défendeurs avant la fin du délai de six semaines.
+- Si des tribunaux hors d'Abou Dhabi reconnaissent l'ordonnance de gel.
+
+!soft: Contexte : [Binance dit disposer d'une ordonnance d'un tribunal d'Abou Dhabi pour récupérer les fonds gelés du piratage](/articles/binance-abu-dhabi-court-order-frozen-hack-funds-nov-2026).
+
+!end_cta
+
+!disclosure

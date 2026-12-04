@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.07fa066ca3.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (日本語)" href="/ja/feed.xml">
+  <title>FireblocksのPost-Quantum Bitcoin：量子耐性のある支出が約3ドル、ソフトフォーク不要 | PlainBTC</title>
+  <meta name="description" content="Fireblocksは2026年12月1日、現在のネットワーク上でビットコインをハッシュベースの暗号でロックするオープンソースのPost-Quantum Bitcoin（PQB）を公開した。1回の支出にかかるGPU費用は従来の59ドルに対し約3ドルだが、MARAのようなマイナーしか取り込まない。">
+  <link rel="canonical" href="https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開">
+  <meta property="og:description" content="FireblocksのオープンソースのPost-Quantum Bitcoinは、ソフトフォークなしでコインをハッシュベースの秘密でロックする。同社によると1回の支出のGPU費用は約3ドルと従来の20分の1だが、ノードは中継しないためMARAなどのマイナーに直接送る必要がある。">
+  <meta property="og:url" content="https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta property="article:modified_time" content="2026-12-01">
+  <meta property="article:section" content="セキュリティ">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@lean_redfield">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026-v2.jpg">
+  <meta name="twitter:title" content="Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開">
+  <meta name="twitter:description" content="FireblocksのオープンソースのPost-Quantum Bitcoinは、ソフトフォークなしでコインをハッシュベースの秘密でロックする。同社によると1回の支出のGPU費用は約3ドルと従来の20分の1だが、ノードは中継しないためMARAなどのマイナーに直接送る必要がある。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開",
+    "name": "FireblocksのPost-Quantum Bitcoin：量子耐性のある支出が約3ドル、ソフトフォーク不要 | PlainBTC",
+    "description": "Fireblocksは2026年12月1日、現在のネットワーク上でビットコインをハッシュベースの暗号でロックするオープンソースのPost-Quantum Bitcoin（PQB）を公開した。1回の支出にかかるGPU費用は従来の59ドルに対し約3ドルだが、MARAのようなマイナーしか取り込まない。",
+    "datePublished": "2026-12-01T12:00:00+00:00",
+    "dateModified": "2026-12-01T12:00:00+00:00",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/lean_redfield"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026"
+    },
+    "url": "https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "セキュリティ",
+    "isAccessibleForFree": true,
+    "inLanguage": "ja"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "ホーム",
+        "item": "https://plainbtc.com/ja/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開",
+        "item": "https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ja/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="メニュー">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ja/#articles">記事</a>
+        <a href="/ja/#guides">ガイド</a>
+        <a href="/ja/prices/">価格</a>
+        <a href="/ja/portfolio/">ポートフォリオ</a>
+        <a href="/ja/about">PlainBTCについて</a>
+        <a href="/ja/disclosure">開示事項</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="検索" title="検索 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="言語"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">日本語</span><span class="lang-code" aria-hidden="true">JA</span></summary><ul><li><a href="/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="ja" hreflang="ja" aria-current="true">日本語</a></li><li><a href="/ko/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="ko" hreflang="ko">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="ライト／ダークテーマを切り替える" title="ライト／ダークテーマを切り替える" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="検索" data-index="/search-index/ja.json" data-empty="見つかりませんでした。BTCなどのティッカーやETFなどの言葉で試してください。" data-coins="銘柄" data-articles="記事">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="銘柄と記事を検索：BTC、ETH、ETF…" aria-label="検索" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="検索を閉じる">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="検索"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="このページの内容" data-nl="新着記事をメールで受け取る" data-nl-cta="購読する" data-close="閉じる">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ja/#articles">記事</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">セキュリティ</div>
+        <h1>Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開</h1>
+        <div class="meta">公開日：<time datetime="2026-12-01">2026年12月1日</time> · PlainBTC · 米国<span class="meta-read"> · 約5分で読めます</span></div>
+        <nav class="coin-chips" aria-label="価格"><a class="coin-chip" href="/ja/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">今日のビットコイン価格</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="共有">
+          <span class="share-label">共有</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fja%2Farticles%2Ffireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=Fireblocks%E3%80%811%E5%9B%9E%E7%B4%843%E3%83%89%E3%83%AB%E3%81%A7%E9%87%8F%E5%AD%90%E8%80%90%E6%80%A7%E3%81%AE%E3%81%82%E3%82%8B%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E9%80%81%E9%87%91%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%8CPost-Quantum%20Bitcoin%E3%80%8D%E3%82%92%E5%85%AC%E9%96%8B" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fja%2Farticles%2Ffireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" data-copied="リンクをコピーしました" aria-label="リンクをコピー" title="リンクをコピー" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026-v2.jpg" width="1200" height="630" alt="Fireblocks、1回約3ドルで量子耐性のあるビットコイン送金ができる「Post-Quantum Bitcoin」を公開" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>暗号資産企業向けにカストディや決済のインフラを手がけるFireblocksは12月1日（火）、<strong>Post-Quantum Bitcoin（PQB）</strong>を公開した。将来の量子コンピューターに耐えるよう設計されたアウトプットにビットコインをロックするオープンソースの方法で、ビットコインのルールは一切変えずに使える。同社ブロックチェーン研究責任者のオーレン・ヨムトフ氏の<a href="https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch" target="_blank" rel="noopener">ブログ記事</a>によると、こうしたアウトプットからの支出にかかるのはレンタルGPUの計算費用で約3ドルと、従来の最良の方法の約59ドルを大きく下回る。</p>
+      <p>公開は、Anthropicの格子暗号に関する論文が「AIが暗号を破る」といった見出しの波を引き起こした翌日だった。これらの論文はビットコインに影響しなかったが、量子とAIのリスクを再び議論の中心に押し上げた。</p>
+
+      <div class="takeaways">
+        <h2>この記事のポイント</h2>
+        <ul>
+          <li>PQBは楕円曲線の鍵だけでなくハッシュベースの秘密でビットコインをロックし、ビットコインの現行のコンセンサスルールのもとで動くため、ソフトフォークは不要。</li>
+          <li>Fireblocksによると、1回の支出のGPU費用は約3ドルで、StarkWareの従来のQuantum-Safe Bitcoinの約20分の1。ロック用スクリプトの大きさもほぼ半分になる。</li>
+          <li>通常のノードはPQB取引を中継しないため、マイナーに直接送る必要がある。MARAのSlipstreamサービスは受け付けている。</li>
+          <li>コードはMITライセンスのオープンソースだが未監査の研究段階で、Fireblocksも長期的な答えはソフトフォークだとしている。</li>
+        </ul>
+      </div>
+
+      <figure class="article-figure">
+        <img src="/assets/img/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026/chart-pqb-vs-qsb-cost-and-script-size.webp" width="1200" height="630" alt="StarkWareのQuantum-Safe BitcoinとFireblocksのPost-Quantum Bitcoinを比べた2つの棒グラフ：1回の支出にかかるGPUコストは約59ドル対約3ドル、ロック用スクリプトのサイズは9923バイト対4696バイト" loading="lazy" decoding="async">
+        <figcaption>チャート: PlainBTC、データ: Fireblocks blog (Oren Yomtov), Dec. 1, 2026</figcaption>
+      </figure>
+
+      <h2>量子コンピューターがビットコイン保有者を不安にさせる理由</h2>
+      <p>ビットコインの署名には楕円曲線暗号が使われている。十分に大きな量子コンピューターがショアのアルゴリズムを実行すれば、理論上はブロックチェーン上ですでに公開された公開鍵から秘密鍵を割り出せる。そうしたマシンは今のところ存在しない。Fireblocksの<a href="https://www.prnewswire.com/news-releases/fireblocks-unveils-post-quantum-bitcoin-making-quantum-resistant-and-post-ai-transactions-20x-more-cost-efficient-302953539.html" target="_blank" rel="noopener">プレスリリース</a>はGlassnodeの推計として、流通量の約30%にあたる600万BTC超が、公開鍵がすでに露出しているアウトプットにあると紹介している。</p>
+      <p>ハッシュ関数は量子攻撃にはるかに強い。最もよく知られた攻撃であるグローバーのアルゴリズムでも、必要な計算量を平方根に減らせるだけだ。PQBはこの性質を生かし、ハッシュ化した使い捨ての秘密を並べた表の背後にコインをロックする。</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026/fact-6-million-btc-exposed-public-keys-glassnode.webp" width="1200" height="630" alt="ファクトカード：Fireblocksが引用したGlassnodeの推計によると、流通量の約30%にあたる600万BTC超が、公開鍵がすでに露出しているアウトプットにある" loading="lazy" decoding="async">
+        <figcaption>出典: Glassnode estimate cited by Fireblocks, Dec. 1, 2026</figcaption>
+      </figure>
+
+      <h2>PQBの仕組みをやさしく</h2>
+      <p>支出するとき、持ち主はこれらの秘密の一部を明かす。明かした秘密はそれだけではネットワークを見ている誰にでもコピーされてしまうため、PQBはBitVMの考案者ロビン・ライナス氏が生み出したBinohashの技術を借り、持ち主が承認したまさにその取引に秘密を結び付ける。送金先や手数料を変えれば検証は失敗する。</p>
+      <p>この結び付きを成り立たせるため、持ち主は3つのハッシュパズルを順番に解く。いずれも約2^46回の試行が必要なGPU探索だ。支払いを横取りしようとする攻撃者は、3つすべてを同じ1回の試行で解かなければならない。Fireblocksによれば、これによりPQBアウトプットから盗むコストは古典計算で2^128ステップ、グローバーのアルゴリズムを使っても2^64ステップとなり、NISTのセキュリティレベル1を満たす。どの支出にも第2の防御層として通常のECDSA署名が付く。</p>
+      <p>コインのロックも安くなる。FireblocksによるとPQBのロック用スクリプトは4696バイトで、今年初めにメインネットで初の量子安全なビットコイン取引に使われたStarkWareのQuantum-Safe Bitcoin（QSB）の9923バイトと比べ、ロック時のマイナー手数料はおよそ半分になる。</p>
+
+      <h2>注意点</h2>
+      <p>PQB取引はビットコインのコンセンサスルールには従っているが、多くのノードが適用する中継ルールに反するため、通常のノードは転送しない。ブロックに入るのは、マイナーが直接受け付けた場合に限られる。大手ビットコインマイナーのMARAは、自社のSlipstreamサービスでこれを受け付ける設定にした。MARA Foundation代表のイザベル・フォクセン・デューク氏はリリースで「長期的にはより広範なプロトコルのアップグレードが必要になると考えているが、Fireblocksの解決策は緊急時の選択肢を業界にもたらす」と述べた。</p>
+      <p>ほかにも制約がある。ホワイトペーパーを読み込んだ<a href="https://www.coindaro.com/fireblocks-quantum-resistant-bitcoin-transaction-pqb/" target="_blank" rel="noopener">Coindaro</a>は、PQBが守るのは新しいPQBアウトプットにまず移したコインだけであること、各ボールトは一度しか使うべきでないこと、パズル探索の後で手数料を引き上げられないこと、コード自体が「未監査の研究用コード」とうたっていることを指摘している。ホワイトペーパーは自費出版で、査読も受けていない。</p>
+      <p>Fireblocks自身も、長期的に最善の解決策はビットコインに耐量子署名を加えるソフトフォークだとし、BIP 360などの提案を挙げている。これとは別に、Blockstreamの研究者ヨナス・ニック氏は<a href="https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream" target="_blank" rel="noopener">Cointelegraph</a>に対し、量子耐性アドレスの具体的な提案が2027年に出ると見込んでいると語った。</p>
+      <h2>あなたにとっての意味</h2>
+      <p>一般のビットコイン保有者にとって、今日何かが変わるわけではない。あなたのコインが突然危険にさらされたわけではなく、PQBは開発者や機関向けの実験的なツールで、ウォレットでオンにすべき機能ではない。手数料と引き換えに「量子に強いビットコイン」をうたう商品には注意したい。これから始めるなら、Coinbaseのような規制下の取引所で少額を買い、ウォレットの仕組みを学ぶほうが簡単な第一歩だ。暗号資産にはリスクがあり、これは投資助言ではない。</p>
+      <h2>今後の注目点</h2>
+      <ul>
+        <li>MARA以外のマイニングプールがPQB取引の取り込みに応じるか。</li>
+        <li>PQBのコードとホワイトペーパーに対する独立した監査や査読。</li>
+        <li>BIP 360などのソフトフォーク提案の進展と、ニック氏が見込む2027年の提案。</li>
+      </ul>
+
+      <p class="soft-guide">背景：<a href="/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」</a>。</p>
+
+      <div class="cta">
+        <h2>初心者向けのガイドをもっと読む</h2>
+        <p>このページのニュースレターに登録するか、下のPlainBTCコミュニティに参加してください。関連記事はその下にあります。</p>
+      </div>
+
+      <div class="disclosure">
+        <strong>投資助言ではありません。</strong>この記事は情報提供と教育のみを目的としています。投資・取引・法律・税務に関する助言ではありません。暗号資産は価格変動が大きく、資金を失う可能性があります。ご自身で調べたうえで、金融に関する判断をする前に、必要に応じて資格のある専門家にご相談ください。
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="PlainBTCを支援する">
+        <p>役に立ちましたか？PlainBTCは無料で独立したメディアです。課金壁もなく、誇張もありません。応援していただけるなら、コーヒーをおごっていただけます。</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ コーヒーをおごる</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="コミュニティリンク">
+        <h2>コミュニティに参加</h2>
+        <p>ニュース、初心者向けQ&amp;A、アンケート：PlainBTCをDiscord・Facebook・Xでフォロー。</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">新着記事をメールで受け取る</h2>
+        <p>初心者向けにやさしい言葉で書いたビットコイン・暗号資産ニュースを、公開のたびにメールでお届けします。スパムなし、いつでも配信停止できます。</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="あと少しです。受信トレイを確認し、確認リンクをクリックしてください。" data-invalid="有効なメールアドレスを入力してください。" data-rate="試行回数が多すぎます。しばらくしてからもう一度お試しください。" data-error="問題が発生しました。もう一度お試しください。" data-sending="送信中…">
+          <input type="hidden" name="lang" value="ja">
+          <input type="hidden" name="source" value="/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">メールアドレス</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">購読する</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">メールアドレスは PlainBTC の記事更新の配信のみに使用します。確認が必要です。 <a href="/ja/disclosure">プライバシーの詳細</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="関連記事">
+        <h2>関連記事</h2>
+        <ul>
+          <li><a href="/ja/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026">AIで見つかったAnthropicの耐量子暗号への攻撃は本物、ただし専門家「ビットコインに影響なし」</a></li>
+          <li><a href="/ja/articles/cryptographers-launch-cirg-review-group-amid-ai-encryption-rumors-nov-2026">「AIが暗号を破った」との噂が広がる中、著名な暗号学者がレビューグループを結成</a></li>
+          <li><a href="/ja/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026">Bitcoin Coreの開発者ら、2027年1月末までにポスト量子アップグレードの提案を約束</a></li>
+          <li><a href="/ja/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">暗号資産ウォレットとは？カストディアルとセルフカストディを初心者向けに解説</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="出典">
+        <h2>出典</h2>
+        <ol>
+          <li><a href="https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch" target="_blank" rel="noopener">Fireblocks (Oren Yomtov): Introducing Post-Quantum Bitcoin</a> (2026年12月1日)</li>
+          <li><a href="https://www.prnewswire.com/news-releases/fireblocks-unveils-post-quantum-bitcoin-making-quantum-resistant-and-post-ai-transactions-20x-more-cost-efficient-302953539.html" target="_blank" rel="noopener">Fireblocks press release (PR Newswire): Fireblocks unveils Post-Quantum Bitcoin</a> (2026年12月1日)</li>
+          <li><a href="https://www.coindaro.com/fireblocks-quantum-resistant-bitcoin-transaction-pqb/" target="_blank" rel="noopener">Coindaro: Quantum-resistant bitcoin transaction, Fireblocks PQB</a> (2026年12月1日)</li>
+          <li><a href="https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade" target="_blank" rel="noopener">Decrypt: Fireblocks pitches a quantum-safe Bitcoin fix that needs no network upgrade</a> (2026年12月1日)</li>
+          <li><a href="https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream" target="_blank" rel="noopener">Cointelegraph: Quantum-safe Bitcoin proposal expected in 2027, researcher says</a> (2026年12月1日)</li>
+        </ol>
+        <p class="sources-note">出典のタイトルは原文の言語のまま表示しています。</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ja/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 初心者向けに、やさしい言葉でお届けするビットコイン＆暗号資産ニュース</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ja/">ホーム</a>
+        <a href="/ja/prices/">価格</a>
+        <a href="/ja/portfolio/">ポートフォリオ</a>
+        <a href="/ja/about">PlainBTCについて</a>
+        <a href="/ja/disclosure">開示事項</a>
+        <a href="/ja/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="コミュニティリンク"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/lean_redfield" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/fireblocks-post-quantum-bitcoin-pqb-3-dollar-spend-no-soft-fork-dec-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

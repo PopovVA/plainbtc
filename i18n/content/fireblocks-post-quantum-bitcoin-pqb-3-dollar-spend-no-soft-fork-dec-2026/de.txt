@@ -1,0 +1,61 @@
+title: Fireblocks veröffentlicht Post-Quantum Bitcoin, einen quantenresistenten Weg, Bitcoin für rund 3 US-Dollar pro Ausgabe zu senden
+page_title: Post-Quantum Bitcoin von Fireblocks: quantenresistente Ausgaben für rund 3 US-Dollar, ohne Soft Fork
+description: Am 1. Dezember 2026 veröffentlichte Fireblocks Post-Quantum Bitcoin (PQB), Open-Source-Code, der Bitcoin im heutigen Netzwerk mit hashbasierter Kryptografie sperrt. Eine Ausgabe kostet rund 3 US-Dollar GPU-Rechenzeit statt bisher 59, doch nur ein Miner wie MARA nimmt sie auf.
+og_description: Post-Quantum Bitcoin, der Open-Source-Code von Fireblocks, sperrt Coins ohne Soft Fork hinter hashbasierten Geheimnissen. Laut Firma kostet eine Ausgabe rund 3 US-Dollar GPU-Zeit, 20-mal weniger als bisher, doch Nodes leiten sie nicht weiter, sie geht direkt an Miner wie MARA.
+label: Sicherheit
+summary: Der Krypto-Verwahrspezialist Fireblocks hat Post-Quantum Bitcoin veröffentlicht, Open-Source-Code, mit dem jeder Bitcoin in einem Output sperren kann, der künftigen Quantencomputern standhalten soll, ohne Bitcoins Regeln zu ändern. Eine Ausgabe koste rund 3 US-Dollar GPU-Zeit statt 59. Der Haken: Normale Nodes leiten diese Transaktionen nicht weiter, und der Code ist nicht geprüft.
+===
+
+Fireblocks, ein Unternehmen, das Verwahr- und Zahlungsinfrastruktur für Kryptofirmen baut, hat am Dienstag, 1. Dezember, <strong>Post-Quantum Bitcoin (PQB)</strong> veröffentlicht: einen Open-Source-Weg, Bitcoin in einem Output zu sperren, der künftigen Quantencomputern standhalten soll, ohne jede Änderung an Bitcoins Regeln. Eine Ausgabe aus einem solchen Output kostet rund 3 US-Dollar gemietete GPU-Rechenzeit, gegenüber rund 59 US-Dollar beim besten bisherigen Verfahren, schreibt Oren Yomtov, Leiter der Blockchain-Forschung bei Fireblocks, in einem [Blogbeitrag](L1).
+
+Die Veröffentlichung kommt einen Tag, nachdem Anthropics Arbeiten zur gitterbasierten Kryptografie eine Welle von Schlagzeilen à la "KI knackt Verschlüsselung" ausgelöst hatten. Diese Arbeiten betrafen Bitcoin nicht, rückten aber Quanten- und KI-Risiken wieder in den Mittelpunkt.
+
+!takeaways
+- PQB sperrt Bitcoin hinter hashbasierten Geheimnissen statt nur hinter einem Schlüssel auf elliptischen Kurven und funktioniert unter Bitcoins aktuellen Konsensregeln, ein Soft Fork ist also nicht nötig.
+- Laut Fireblocks kostet eine Ausgabe rund 3 US-Dollar GPU-Rechenzeit, etwa 20-mal weniger als beim früheren Quantum-Safe Bitcoin von StarkWare, und das Sperrskript ist etwa halb so groß.
+- Normale Nodes leiten PQB-Transaktionen nicht weiter, sie müssen daher direkt an einen Miner gehen. MARAs Dienst Slipstream nimmt sie an.
+- Der Code ist Open Source unter MIT-Lizenz, aber ungeprüfte Forschung, und Fireblocks hält einen Soft Fork weiterhin für die langfristige Lösung.
+
+!figure:chart
+
+## Warum Quantencomputer Bitcoin-Besitzern Sorgen machen
+
+Bitcoin-Signaturen beruhen auf Kryptografie mit elliptischen Kurven. Ein ausreichend großer Quantencomputer mit Shors Algorithmus könnte theoretisch aus einem öffentlichen Schlüssel, der bereits auf der Blockchain sichtbar ist, den privaten Schlüssel berechnen. Eine solche Maschine gibt es heute nicht. Die [Pressemitteilung](L2) von Fireblocks zitiert eine Schätzung von Glassnode, wonach mehr als 6 Millionen BTC, etwa 30 % des umlaufenden Angebots, in Outputs liegen, deren öffentliche Schlüssel bereits offenliegen.
+
+Hashfunktionen halten Quantenangriffen deutlich besser stand. Der bekannteste Quantenangriff, Grovers Algorithmus, zieht nur die Quadratwurzel aus dem Aufwand. Darauf baut PQB: Es sperrt Coins hinter einer Tabelle gehashter Einmal-Geheimnisse.
+
+!figure:fact
+
+## So funktioniert PQB, einfach erklärt
+
+Zum Ausgeben enthüllt der Besitzer einige dieser Geheimnisse. Für sich allein könnten enthüllte Geheimnisse von jedem kopiert werden, der das Netzwerk beobachtet. Deshalb nutzt PQB eine Technik aus Binohash, entwickelt von BitVM-Erfinder Robin Linus, um sie an genau die Transaktion zu binden, die der Besitzer freigegeben hat. Wer Empfänger oder Gebühr ändert, lässt die Prüfung scheitern.
+
+Damit diese Bindung hält, löst der Besitzer nacheinander drei Hash-Rätsel, jedes eine GPU-Suche mit etwa 2^46 Versuchen. Ein Angreifer, der die Zahlung umleiten will, müsste alle drei im selben Versuch lösen. Laut Fireblocks liegt der Aufwand für einen Diebstahl aus einem PQB-Output damit bei 2^128 klassischen Schritten, mit Grovers Algorithmus bei 2^64, was NISTs Sicherheitsstufe 1 erfüllt. Jede Ausgabe trägt außerdem eine normale ECDSA-Signatur als zweite Schicht.
+
+Auch das Sperren wird günstiger. Laut Fireblocks braucht PQB ein Sperrskript von 4.696 Byte, gegenüber 9.923 Byte bei StarkWares Quantum-Safe Bitcoin (QSB), mit dem Anfang dieses Jahres die erste quantensichere Bitcoin-Transaktion im Mainnet durchgeführt wurde. Das halbiert ungefähr die Mining-Gebühr fürs Sperren.
+
+!mid_cta
+
+## Die Haken
+
+PQB-Transaktionen folgen Bitcoins Konsensregeln, verletzen aber die Weiterleitungsregeln, die die meisten Nodes anwenden. Normale Nodes geben sie daher nicht weiter. In einen Block gelangen sie nur über einen Miner, der sie direkt annimmt. MARA, einer der größten Bitcoin-Miner, hat seinen Dienst Slipstream so eingestellt, dass er sie akzeptiert. "Auch wenn wir glauben, dass langfristig ein breiteres Protokoll-Upgrade nötig sein wird, gibt die Lösung von Fireblocks der Branche Optionen für den Notfall", sagte Isabel Foxen Duke, Leiterin der MARA Foundation, in der Mitteilung.
+
+Es gibt weitere Grenzen. [Coindaro](L3) hat das Whitepaper durchgearbeitet und weist darauf hin, dass PQB nur Coins schützt, die zuerst in einen neuen PQB-Output verschoben werden, dass jeder Tresor nur einmal ausgegeben werden sollte, dass die Gebühr nach der Rätselsuche nicht mehr erhöht werden kann und dass der Code sich selbst als "ungeprüfter Forschungscode" bezeichnet. Das Whitepaper ist selbst veröffentlicht und nicht von Fachkollegen begutachtet.
+
+Fireblocks selbst sagt, die beste langfristige Lösung sei ein Soft Fork, der Bitcoin Post-Quanten-Signaturen hinzufügt, und verweist auf Vorschläge wie BIP 360. Unabhängig davon sagte Blockstream-Forscher Jonas Nick zu [Cointelegraph](L4), er erwarte 2027 einen konkreten Vorschlag für quantenresistente Adressen.
+
+## Was das für Sie bedeutet
+
+Für normale Bitcoin-Besitzer ändert sich heute nichts. Ihre Coins sind nicht plötzlich in Gefahr, und PQB ist ein experimentelles Werkzeug für Entwickler und Institutionen, keine Wallet-Funktion, die Sie einschalten müssten. Seien Sie misstrauisch bei Produkten, die gegen Gebühr "quantensichere Bitcoin" versprechen. Wer gerade anfängt, kauft besser einen kleinen Betrag bei einer regulierten Börse wie [Coinbase](REF) und lernt, wie Wallets funktionieren. Krypto ist riskant, und dies ist keine Anlageberatung.
+
+## Worauf man jetzt achten sollte
+
+- Ob neben MARA weitere Mining-Pools PQB-Transaktionen aufnehmen.
+- Unabhängige Audits oder Fachbegutachtung von PQB-Code und Whitepaper.
+- Fortschritte bei Soft-Fork-Vorschlägen wie BIP 360 und der Vorschlag für 2027, den Jonas Nick erwartet.
+
+!soft: Hintergrund: [Anthropics mit KI gefundener Angriff auf Post-Quanten-Verschlüsselung ist echt, doch laut Experten ist Bitcoin nicht betroffen](/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026).
+
+!end_cta
+
+!disclosure

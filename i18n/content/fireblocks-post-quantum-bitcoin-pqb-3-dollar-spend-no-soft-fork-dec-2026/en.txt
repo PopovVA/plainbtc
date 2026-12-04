@@ -1,0 +1,61 @@
+title: Fireblocks releases Post-Quantum Bitcoin, a quantum-resistant way to send bitcoin for about $3 per spend
+page_title: Fireblocks Post-Quantum Bitcoin: quantum-resistant spends for about $3, no soft fork
+description: On Dec. 1, 2026 Fireblocks released Post-Quantum Bitcoin (PQB), open-source code that locks bitcoin behind hash-based cryptography on today's network. A spend costs about $3 of GPU work versus $59 before, but only a miner such as MARA will include it.
+og_description: Fireblocks' open-source Post-Quantum Bitcoin locks coins behind hash-based secrets with no soft fork. It says a spend costs about $3 of GPU work, 20 times less than before, but nodes won't relay it, so it goes straight to miners like MARA.
+label: Security
+summary: Crypto custody firm Fireblocks released Post-Quantum Bitcoin, open-source code that lets anyone lock bitcoin in an output built to resist future quantum computers, with no change to Bitcoin's rules. It says a spend costs about $3 of GPU work instead of $59. The catch: ordinary nodes won't relay these transactions, and the code is unaudited.
+===
+
+Fireblocks, a company that builds custody and payment infrastructure for crypto firms, on Tuesday, Dec. 1 released <strong>Post-Quantum Bitcoin (PQB)</strong>, an open-source way to lock bitcoin in an output designed to resist future quantum computers, without any change to Bitcoin's rules. Spending from such an output costs about $3 of rented GPU computing, compared with about $59 for the best earlier method, according to a [blog post](L1) by Fireblocks blockchain research lead Oren Yomtov.
+
+The release comes a day after Anthropic's papers on lattice cryptography set off a wave of "AI breaks encryption" headlines. Those papers did not affect Bitcoin, but they put quantum and AI risk back at the top of the conversation.
+
+!takeaways
+- PQB locks bitcoin behind hash-based secrets, not only an elliptic-curve key, and works under Bitcoin's current consensus rules, so no soft fork is needed.
+- Fireblocks says a spend costs about $3 of GPU work, about 20 times less than StarkWare's earlier Quantum-Safe Bitcoin, and the locking script is about half the size.
+- Ordinary nodes won't relay PQB transactions, so they must go straight to a miner. MARA's Slipstream service accepts them.
+- The code is open source under the MIT license but is unaudited research, and Fireblocks says a soft fork is still the long-term answer.
+
+!figure:chart
+
+## Why quantum computers worry bitcoin holders
+
+Bitcoin signatures use elliptic-curve cryptography. A large enough quantum computer running Shor's algorithm could, in theory, work out a private key from a public key that has been revealed on the blockchain. No such machine exists today. Fireblocks' [press release](L2) cites a Glassnode estimate that more than 6 million BTC, about 30% of the circulating supply, sits in outputs whose public keys are already exposed.
+
+Hash functions hold up much better against quantum attacks. The best known one, Grover's algorithm, only takes a square root off the work. PQB builds on that: it locks coins behind a table of hashed one-time secrets.
+
+!figure:fact
+
+## How PQB works, in plain English
+
+To spend, the owner reveals some of those secrets. On their own, revealed secrets could be copied by anyone watching the network, so PQB borrows a technique from Binohash, created by BitVM inventor Robin Linus, to tie them to the exact transaction the owner authorized. Change the destination or the fee and the check fails.
+
+To make that tie hold, the owner solves three hash puzzles, one after another, each a GPU search of about 2^46 tries. An attacker trying to redirect the payment would have to solve all three on the same try. Fireblocks says that puts the cost of stealing from a PQB output at 2^128 classical steps, or 2^64 with Grover's algorithm, which meets NIST's Security Level 1. Every spend also carries a normal ECDSA signature as a second layer.
+
+Locking coins is cheaper too. Fireblocks says PQB needs a 4,696-byte locking script, against 9,923 bytes for StarkWare's Quantum-Safe Bitcoin (QSB), which was used for the first quantum-safe bitcoin transaction on mainnet earlier this year. That roughly halves the miner fee to lock.
+
+!mid_cta
+
+## The catches
+
+PQB transactions follow Bitcoin's consensus rules but break the relay rules most nodes apply, so ordinary nodes won't pass them along. They reach a block only through a miner that takes them directly. MARA, one of the largest bitcoin miners, has set its Slipstream service to accept them. "While we believe a broader protocol upgrade will be needed in the long run, Fireblocks' solution gives the industry options in case of emergency," Isabel Foxen Duke, head of the MARA Foundation, said in the release.
+
+There are more limits. [Coindaro](L3), which went through the whitepaper, notes that PQB only protects coins that are first moved into a new PQB output, that each vault should be spent only once, that the fee can't be raised after the puzzle search, and that the code describes itself as "unaudited research code." The whitepaper is self-published and has not been peer reviewed.
+
+Fireblocks itself says the best long-term fix is a soft fork that adds post-quantum signatures to Bitcoin, pointing to proposals such as BIP 360. Separately, Blockstream researcher Jonas Nick told [Cointelegraph](L4) he expects a concrete proposal for quantum-resistant addresses in 2027.
+
+## What it means for you
+
+Nothing changes for ordinary bitcoin holders today. Your coins are not suddenly at risk, and PQB is an experimental tool for developers and institutions, not a wallet feature you need to switch on. Be wary of any product that promises "quantum-proof bitcoin" for a fee. If you are just starting out, buying a small amount on a regulated exchange such as [Coinbase](REF) and learning how wallets work is a simpler first step. Crypto is risky, and this is not financial advice.
+
+## What to watch next
+
+- Whether mining pools other than MARA agree to include PQB transactions.
+- Independent audits or peer review of the PQB code and whitepaper.
+- Progress on soft-fork proposals such as BIP 360, and the 2027 proposal Jonas Nick expects.
+
+!soft: Background: [Anthropic's AI-found attack on post-quantum encryption is real, but experts say bitcoin is not affected](/articles/anthropic-lattice-cryptography-papers-bitcoin-not-affected-nov-2026).
+
+!end_cta
+
+!disclosure

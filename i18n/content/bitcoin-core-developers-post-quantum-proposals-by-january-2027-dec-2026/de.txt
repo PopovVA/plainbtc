@@ -1,0 +1,61 @@
+title: Bitcoin-Core-Entwickler versprechen Vorschläge für ein Post-Quanten-Upgrade bis Ende Januar 2027
+page_title: Bitcoin-Entwickler peilen Januar 2027 für Post-Quanten-Vorschläge an
+description: Neun Bitcoin-Entwickler, darunter Pieter Wuille und Matt Corallo, erklärten am 3. Dezember 2026, dass Post-Quanten-Signaturen nun ihre oberste Priorität sind und sie bis Ende Januar 2027 Vorschläge entwerfen wollen.
+og_description: Nach einem Tag voller Quantenängste, der Bitcoin auf ein Zweijahrestief schickte, setzten sich neun bekannte Entwickler den Januar 2027 als Ziel für erste Entwürfe. Bitcoin sprang kurz um etwa 2.700 US-Dollar. Was das bedeutet und was nicht.
+label: Bitcoin
+summary: Neun bekannte Bitcoin-Entwickler erklärten am Donnerstag, dass Post-Quanten-Signaturen in Bitcoin jetzt ihre oberste Priorität sind. Sie wollen bis Ende Januar 2027 Vorschläge entwerfen, darunter ein neues Signaturverfahren und mindestens einen neuen Output-Typ. Bitcoin stieg nach der Erklärung kurz um etwa 2.700 US-Dollar und gab den Großteil des Gewinns danach wieder ab.
+===
+
+Eine Gruppe von neun bekannten Bitcoin-Entwicklern hat einem der größten offenen Probleme des Netzwerks ein Datum gegeben. „Wir machen die Verfügbarkeit von Post-Quanten-Signaturen in Bitcoin zu unserer obersten Priorität“, schrieben sie in einer gemeinsamen Erklärung, die am Donnerstag, dem 3. Dezember 2026, im Entwicklerforum Delving Bitcoin veröffentlicht wurde ([Delving Bitcoin](L1)).
+
+Die Erklärung kam am Ende eines schwierigen Tages. Bitcoin war bis auf etwa 50.800 US-Dollar gefallen, den tiefsten Stand seit August 2024, nachdem US-Behörden mitgeteilt hatten, dass KI-Unternehmen Entdeckungen gemeldet hätten, die einen Teil der heute genutzten Kryptografie betreffen ([CoinDesk](L4)).
+
+!takeaways
+- Neun Bitcoin-Entwickler, die als Privatpersonen unterzeichnen, nannten Post-Quanten-Signaturen ihre „oberste Priorität“.
+- Bis Ende Januar 2027 wollen sie Vorschläge entwerfen: ein Post-Quanten-Signaturverfahren, seine Einbindung in Bitcoin Script und mindestens einen neuen Output-Typ.
+- Ihnen seien „keine konkreten Angriffe bekannt“, und sie hätten „keine nicht öffentlichen Informationen“.
+- Bei Kraken stieg Bitcoin in der Viertelstunde rund um die Erklärung um etwa 2.700 US-Dollar und gab den Großteil danach wieder ab.
+
+## Wer unterschrieben hat und was versprochen wurde
+
+Unterzeichnet haben Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille und Tim Ruffing. Mehrere von ihnen arbeiten seit Langem an Bitcoin Core mit, der meistgenutzten Bitcoin-Software. Wuille, Nick und Ruffing sind Mitautoren des Schnorr-Signaturstandards, den Bitcoin mit dem Taproot-Upgrade eingeführt hat.
+
+„Wir beabsichtigen, bis Ende Januar 2027 eine Reihe von Vorschlägen zu entwerfen, mit denen man auf Bitcoin sicher Transaktionen durchführen kann, ohne sich allein auf Elliptische-Kurven-Kryptografie zu verlassen“, schrieben sie. Die Entwürfe sollen drei Teile haben: ein Post-Quanten-Signaturverfahren, eine Möglichkeit, es in Bitcoin Script zu nutzen (der einfachen Sprache, die die Regeln für das Ausgeben von Coins festlegt), und mindestens einen neuen Output-Typ, also eine neue Art von Adresse, an die Coins geschickt werden können.
+
+„Daran wird schon seit einiger Zeit gearbeitet“, erklärte die Gruppe und verwies auf bestehende Entwürfe für Bitcoin Improvement Proposals (BIPs) und lange Diskussionen über Upgrade-Pfade. Sie fügte hinzu: „Jüngste Ereignisse, darunter die Entdeckungen, auf die sich die US-Regierung am 2. Dezember bezog, erhöhen die Priorität dieser Arbeit und beschleunigen ihren Zeitplan.“
+
+!figure:chart
+
+## Warum Quantencomputer Bitcoin-Nutzern Sorgen machen
+
+Jede Bitcoin-Transaktion wird mit einer digitalen Signatur freigegeben. Diese Signaturen beruhen heute auf Elliptische-Kurven-Kryptografie. Mit heutigen Computern ist es praktisch nicht möglich, aus einem öffentlichen Schlüssel den privaten Schlüssel zu berechnen. Ein ausreichend großer Quantencomputer könnte das theoretisch schaffen und dann die Coins anderer Leute verschieben ([CoinDesk](L4)).
+
+Nicht alle Coins sind gleich stark gefährdet. Standard-SegWit-Adressen halten den öffentlichen Schlüssel verborgen, solange die Coins nicht ausgegeben werden und die Adresse vorher nicht benutzt wurde. Neuere Taproot-Outputs zeigen sofort einen öffentlichen Schlüssel auf der Blockchain. Ein Vorschlagsentwurf, BIP-360, würde diese Lücke schließen, doch Besitzer müssten ihre Coins umziehen, um geschützt zu sein, berichtete CoinDesk.
+
+!mid_cta
+
+## Was das bedeutet und was nicht
+
+Ein Entwurf ist noch kein Upgrade. Die Entwickler erklärten, die Änderungen würden „öffentlich geprüft, und ihre Einführung hängt wie bei jedem anderen Vorschlag von den Bitcoin-Nutzern ab“. Es gibt kein Aktivierungsdatum, und die Gruppe hat nicht gesagt, welches Signaturverfahren sie wählen wird. [Bitcoin.com News](L3) nannte offene Fragen wie größere Signaturen, begrenzten Platz in den Blöcken und den Umgang mit alten Coins, deren Besitzer sie vielleicht nie bewegen. Die Unterzeichner betonten außerdem, dass sie „als Einzelpersonen unterschreiben und nicht für Organisationen oder Projekte sprechen“.
+
+Händler nahmen die Nachricht positiv auf, zumindest eine Zeit lang. Laut CoinDesk stieg Bitcoin Minuten nach der Meldung um etwa 2.000 US-Dollar auf 54.400 US-Dollar ([CoinDesk](L5)). Bei Kraken kletterte der Kurs in den 15 Minuten rund um den Beitrag von etwa 52.040 US-Dollar auf ein Hoch nahe 54.740 US-Dollar, wie die öffentlichen Kursdaten von Kraken zeigen. Um 18:45 Uhr Ostküstenzeit lag er wieder bei etwa 52.940 US-Dollar.
+
+!figure:quote
+
+## Was das für Sie bedeutet
+
+Mit Ihren Bitcoin müssen Sie heute nichts tun. US-Behörden erklärten am 2. Dezember, dass die jüngsten Fortschritte „keine unmittelbare und weitreichende Bedrohung“ für die betreffende Kryptografie darstellen ([CISA](L6)), und öffentlich wurde kein Angriff auf die Kryptografie von Bitcoin gezeigt. Eine Gewohnheit hilft schon jetzt: Strive-Chef Matt Cole sagte CoinDesk, Besitzer könnten Coins mit offengelegten Schlüsseln auf neue Adressen verschieben und Adressen nicht wiederverwenden.
+
+Wenn Sie gerade erst anfangen, ist eine regulierte US-Börse wie [Coinbase](REF) ein gängiger Weg, Bitcoin zu kaufen. Bei solchen Schlagzeilen können die Kurse stark schwanken, investieren Sie also nur, was Sie verlieren können. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Die Vorschlagsentwürfe, die die Gruppe bis Ende Januar 2027 veröffentlichen will.
+- Welches Post-Quanten-Signaturverfahren die Entwürfe wählen und wie groß die Signaturen sind.
+- Ob Wallets und Börsen neue quantenresistente Adresstypen unterstützen.
+
+!soft: Hintergrund: [Coinbase ruft „Code Red“ aus, um Post-Quanten-Schutz zu beschleunigen](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure
