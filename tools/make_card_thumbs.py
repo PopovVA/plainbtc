@@ -5035,7 +5035,89 @@ def thumb_cftc_retail_marketing_rules():
 
 
 
+
+def thumb_btc_etf_fund_breakdown_dec3():
+    """Deep-teal 'fund board': Dec. 3, 2026 net flows per U.S. spot bitcoin ETF (Farside Investors, read Dec. 4):
+    IBIT -420.4, FBTC -203.6, GBTC -59.4, BITB -17.8, BTC -11.1, ARKB -4.8, EZBC -3.0, MSBT +4.5; total -715.6.
+    Glassnode $4B realized losses (via The Block). Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 46, 52), bottom=(4, 18, 24))
+    d = Draw(base)
+    ink, mute, red, green, aqua = (236, 254, 255), (153, 199, 204), (248, 113, 113), (74, 222, 128), (103, 232, 249)
+    funds = [("IBIT", "BlackRock", -420.4), ("FBTC", "Fidelity", -203.6), ("GBTC", "Grayscale", -59.4),
+             ("BITB", "Bitwise", -17.8), ("BTC", "Grayscale Mini", -11.1), ("ARKB", "ARK 21Shares", -4.8),
+             ("EZBC", "Franklin", -3.0), ("MSBT", "Morgan Stanley", 4.5)]
+    paste_contain(base, logo, (22, 16, 44, 44), pad=2)
+    d.text((74, 18), "SPOT BITCOIN ETF FLOWS · DEC. 3, 2026", font=font(FONT_B, 13), fill=aqua)
+    d.text((74, 36), "Net flow by fund, US$ million", font=font(FONT_B, 19), fill=ink)
+    y0, rh, xz, scale = 80, 29, 262, 110 / 420.4
+    d.line([(xz, y0 - 6), (xz, y0 + 8 * rh)], fill=(90, 140, 146), width=1)
+    for i, (tk, nm, v) in enumerate(funds):
+        y = y0 + i * rh
+        d.text((22, y + 3), tk, font=font(FONT_B, 13), fill=ink)
+        d.text((72, y + 5), nm, font=font(FONT_R, 10), fill=mute)
+        if v < 0:
+            d.rounded_rectangle([xz - max(3, -v * scale), y + 3, xz, y + rh - 7], radius=3, fill=red)
+            d.text((xz + 6, y + 4), f"{v:,.1f}", font=font(FONT_B, 11), fill=(254, 202, 202))
+        else:
+            d.rounded_rectangle([xz, y + 3, xz + max(3, v * scale), y + rh - 7], radius=3, fill=green)
+            d.text((xz + v * scale + 6, y + 4), f"+{v:,.1f}", font=font(FONT_B, 11), fill=(187, 247, 208))
+    # total tile
+    d.rounded_rectangle([452, 78, 618, 196], radius=14, fill=(40, 10, 14), outline=red, width=3)
+    d.text((466, 90), "TOTAL, ONE DAY", font=font(FONT_B, 11), fill=(254, 202, 202))
+    d.text((466, 110), "-$715.6M", font=font(FONT_B, 27), fill=ink)
+    d.text((466, 152), "largest since", font=font(FONT_R, 12), fill=mute)
+    d.text((466, 170), "May 27, 2026", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([452, 206, 618, 304], radius=14, fill=(6, 60, 68))
+    d.text((466, 218), "REALIZED LOSSES", font=font(FONT_B, 11), fill=aqua)
+    d.text((466, 238), "$4B", font=font(FONT_B, 27), fill=ink)
+    d.text((466, 278), "record (Glassnode)", font=font(FONT_R, 11), fill=mute)
+    d.text((22, 326), "Sources: Farside Investors (read Dec. 4, 2026); Glassnode via The Block", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Farside Investors Bitcoin ETF flow table", "license": "Facts cited", "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/", "credit": "Farside Investors"},
+        {"file": "The Block, Dec. 4, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147", "credit": "The Block (Glassnode data)"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ]}
+
+
+def thumb_metaplanet_15pct_sale_policy():
+    """Black/ember board with Metaplanet's official wordmark (metaplanet.jp, shown for identification): donut of
+    holdings with the ~15% sale guideline highlighted, plus the four listed uses of proceeds and the withdrawn
+    100,000 BTC end-2026 target (Metaplanet notice, Dec. 4, 2026)."""
+    wm = Image.open(fetch("https://api.metaplanet.jp/storage/v1/object/public/core/logos/internal/v2/metaplanet-wordmark-dark.svg", CACHE/"metaplanet-wordmark-dark.svg")).convert("RGBA")
+    base = gradient_bg(top=(28, 16, 10), bottom=(8, 8, 10))
+    d = Draw(base)
+    ink, mute, mp, ember = (255, 247, 237), (214, 196, 182), (255, 116, 0), (253, 186, 116)
+    paste_contain(base, wm, (20, 16, 250, 34), pad=2)
+    d.text((22, 58), "Revised capital policy · Dec. 4, 2026", font=font(FONT_B, 15), fill=ember)
+    # donut: 85% kept vs ~15% may be sold
+    cx, cy, r = 128, 196, 92
+    d.pieslice([cx - r, cy - r, cx + r, cy + r], start=-90, end=-90 + 306, fill=(120, 72, 40))
+    d.pieslice([cx - r, cy - r, cx + r, cy + r], start=-90 + 306, end=270, fill=mp)
+    d.ellipse([cx - 56, cy - 56, cx + 56, cy + 56], fill=(16, 11, 10))
+    d.text((cx, cy - 18), "~15%", font=font(FONT_B, 26), fill=ink, anchor="mm")
+    d.text((cx, cy + 12), "may be sold", font=font(FONT_R, 11), fill=mute, anchor="mm")
+    d.text((cx, cy + 27), "in stages", font=font(FONT_R, 11), fill=mute, anchor="mm")
+    x = 262
+    d.text((x, 92), "USES OF ANY PROCEEDS", font=font(FONT_B, 12), fill=mp)
+    for i, t in enumerate(["Share buybacks (if mNAV < 1.0x)", "Redeem MERCURY Class B shares",
+                           "Income assets, e.g. STRC", "Buy bitcoin back"]):
+        y = 116 + i * 26
+        d.ellipse([x, y + 4, x + 8, y + 12], fill=mp)
+        d.text((x + 16, y), t, font=font(FONT_R, 13), fill=ink)
+    d.rounded_rectangle([x, 230, 618, 296], radius=12, fill=(44, 26, 16), outline=(120, 72, 40), width=2)
+    d.text((x + 14, 240), "100,000 BTC by end-2026: WITHDRAWN", font=font(FONT_B, 13), fill=ink)
+    d.text((x + 14, 266), "210,000 BTC kept as long-term goal, no deadline", font=font(FONT_R, 11), fill=mute)
+    d.text((22, 326), "Source: Metaplanet notice, Dec. 4, 2026. Logo for identification only. No sale decided yet.", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "metaplanet-wordmark-dark.svg", "license": "Trademark of Metaplanet Inc., shown for identification", "url": "https://metaplanet.jp/en", "credit": "Metaplanet"},
+        {"file": "Metaplanet: Notice Regarding Partial Revision of Capital Allocation Policy, Dec. 4, 2026", "license": "Facts cited", "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf", "credit": "Metaplanet"},
+    ], "note": "Editorial graphic; logo shown for identification only, no endorsement by Metaplanet implied."}
+
+
 BUILDERS = {
+    "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": thumb_btc_etf_fund_breakdown_dec3,
+    "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026": thumb_metaplanet_15pct_sale_policy,
     "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": thumb_btc_devs_pq_roadmap,
     "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026": thumb_cftc_retail_marketing_rules,
     "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": thumb_coinbase_code_red_pq,

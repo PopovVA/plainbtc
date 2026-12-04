@@ -8798,7 +8798,140 @@ def build_cftc_retail_protection():
 
 
 
+
+ETFCAP_SLUG = "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026"
+MPSELL_SLUG = "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026"
+# Farside Investors daily net flows, all U.S. spot bitcoin ETFs, US$ million (read Dec. 4, 2026, 14:05 UTC)
+ETFCAP_FLOWS = [("Nov 17", -239.9), ("18", -306.5), ("19", -582.3), ("20", -669.2), ("23", -569.7), ("24", -231.4),
+                ("25", -453.0), ("27", -389.0), ("30", -423.5), ("Dec 1", -314.4), ("2", 190.2), ("3", -715.6)]
+
+
+def build_btc_etf_capitulation_dec3():
+    """Farside daily net flows Nov. 17 to Dec. 3, 2026 (Dec. 3 = -$715.6M, largest since May 27, 2026's -$733.4M)
+    + fact card: Glassnode $4B realized losses on Dec. 3 vs $3.2B June 2022 peak (via The Block, Dec. 4, 2026)."""
+    d = OUT / ETFCAP_SLUG
+    labels = [a for a, _ in ETFCAP_FLOWS]
+    vals = [v for _, v in ETFCAP_FLOWS]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs: daily net flows, Nov. 17 to Dec. 3, 2026 (US$ million)")
+    ax.set_axisbelow(True)
+    cols = ["#22c55e" if v > 0 else ("#dc2626" if lab == "3" else "#f87171") for lab, v in ETFCAP_FLOWS]
+    bars = ax.bar(labels, vals, color=cols, width=0.6, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        y = v + (18 if v > 0 else -18)
+        ax.text(b_.get_x() + b_.get_width() / 2, y, f"{v:+,.1f}", ha="center", va="bottom" if v > 0 else "top",
+                color="#e2e8f0", fontsize=10, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(-820, 280)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.annotate("Dec. 3: -$715.6M,\nlargest since May 27", (11, -715.6), xytext=(8.2, -760),
+                color="#fecaca", fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    fig.text(0.01, 0.01, "Data: Farside Investors (no trading on Nov. 26, Thanksgiving)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-etf-daily-flows-nov-17-dec-3-2026")
+    fact = make_fact_card(
+        d / "fact-glassnode-4-billion-realized-losses-dec-3-2026",
+        "Glassnode · Dec. 3, 2026",
+        "$4 billion",
+        "Losses bitcoin holders realized on Thursday, above the $3.2 billion peak of June 2022. Glassnode called it the largest capitulation day ever.",
+        footer="Source: Glassnode via The Block, Dec. 4, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows for U.S. spot bitcoin ETFs from Nov. 17 to Dec. 3, 2026: outflows on every trading day except a $190.2 million inflow on Dec. 2, ending with a $715.6 million outflow on Dec. 3, the largest since May 27", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. del 17 de noviembre al 3 de diciembre de 2026: salidas en todas las sesiones salvo una entrada de 190,2 millones de dólares el 2 de diciembre, y al final una salida de 715,6 millones el 3 de diciembre, la mayor desde el 27 de mayo",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA de 17 de novembro a 3 de dezembro de 2026: saídas em todos os pregões, exceto uma entrada de US$ 190,2 milhões em 2 de dezembro, terminando com uma saída de US$ 715,6 milhões em 3 de dezembro, a maior desde 27 de maio",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains du 17 novembre au 3 décembre 2026 : des sorties chaque séance sauf une entrée de 190,2 millions de dollars le 2 décembre, puis une sortie de 715,6 millions le 3 décembre, la plus forte depuis le 27 mai",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs vom 17. November bis 3. Dezember 2026: Abflüsse an jedem Handelstag außer einem Zufluss von 190,2 Millionen Dollar am 2. Dezember, zum Schluss ein Abfluss von 715,6 Millionen am 3. Dezember, der größte seit dem 27. Mai",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF с 17 ноября по 3 декабря 2026 года: оттоки во все торговые дни, кроме притока 190,2 млн долларов 2 декабря, и в конце отток 715,6 млн долларов 3 декабря, крупнейший с 27 мая",
+            "tr": "ABD spot bitcoin ETF'lerinin 17 Kasım ile 3 Aralık 2026 arasındaki günlük net akışlarını gösteren çubuk grafik: 2 Aralık'taki 190,2 milyon dolarlık giriş dışında her işlem gününde çıkış, sonunda 3 Aralık'ta 27 Mayıs'tan bu yana en büyük olan 715,6 milyon dolarlık çıkış",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS dari 17 November hingga 3 Desember 2026: arus keluar di setiap hari perdagangan kecuali arus masuk 190,2 juta dolar pada 2 Desember, diakhiri arus keluar 715,6 juta dolar pada 3 Desember, terbesar sejak 27 Mei",
+            "ja": "米国の現物ビットコインETFの日次純流出入（2026年11月17日〜12月3日）の棒グラフ。12月2日の1億9020万ドルの流入を除き毎営業日が流出で、12月3日には5月27日以来最大となる7億1560万ドルの流出",
+            "ko": "2026년 11월 17일부터 12월 3일까지 미국 현물 비트코인 ETF의 일일 순유출입 막대 그래프. 12월 2일 1억 9,020만 달러 순유입을 제외하면 매 거래일 순유출이었고, 12월 3일에는 5월 27일 이후 최대인 7억 1,560만 달러가 빠져나갔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Farside Investors, daily net flows (read Dec. 4, 2026)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: bitcoin holders realized $4 billion in losses on Dec. 3, 2026, above the $3.2 billion peak of June 2022, which Glassnode called the largest capitulation day ever", {
+            "es": "Tarjeta de datos: los tenedores de bitcoin realizaron pérdidas por 4.000 millones de dólares el 3 de diciembre de 2026, por encima del máximo de 3.200 millones de junio de 2022; Glassnode lo llamó el mayor día de capitulación de la historia",
+            "pt": "Cartão de fatos: os detentores de bitcoin realizaram US$ 4 bilhões em perdas em 3 de dezembro de 2026, acima do pico de US$ 3,2 bilhões de junho de 2022; a Glassnode chamou o dia de maior capitulação da história",
+            "fr": "Carte de faits : les détenteurs de bitcoin ont réalisé 4 milliards de dollars de pertes le 3 décembre 2026, au-dessus du pic de 3,2 milliards de juin 2022 ; Glassnode parle de la plus grande journée de capitulation de l'histoire",
+            "de": "Faktenkarte: Bitcoin-Halter realisierten am 3. Dezember 2026 Verluste von 4 Milliarden Dollar, mehr als der Höchstwert von 3,2 Milliarden im Juni 2022; Glassnode nannte es den größten Kapitulationstag aller Zeiten",
+            "ru": "Карточка с фактами: 3 декабря 2026 года держатели биткоина зафиксировали убытки на 4 млрд долларов, больше пика июня 2022 года в 3,2 млрд; Glassnode назвала это крупнейшим днем капитуляции в истории",
+            "tr": "Bilgi kartı: bitcoin sahipleri 3 Aralık 2026'da 4 milyar dolar zarar realize etti; bu, Haziran 2022'deki 3,2 milyar dolarlık zirvenin üzerinde ve Glassnode bunu tarihin en büyük teslimiyet günü olarak nitelendirdi",
+            "id": "Kartu fakta: pemegang bitcoin merealisasikan kerugian 4 miliar dolar pada 3 Desember 2026, di atas puncak 3,2 miliar dolar pada Juni 2022; Glassnode menyebutnya hari kapitulasi terbesar sepanjang sejarah",
+            "ja": "ファクトカード：2026年12月3日、ビットコイン保有者が確定させた損失は40億ドルで、2022年6月のピーク32億ドルを上回った。Glassnodeは史上最大の投げ売りの日と表現",
+            "ko": "팩트 카드: 2026년 12월 3일 비트코인 보유자들이 실현한 손실은 40억 달러로 2022년 6월 최고치 32억 달러를 넘어섰다. Glassnode는 이를 사상 최대의 항복의 날이라고 불렀다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Glassnode via The Block, Dec. 4, 2026")},
+    ]
+
+
+def build_metaplanet_sell_policy():
+    """Horizontal bars (BTC): reference attributable holdings 43,859; ~6,600 (15% of 44,000, Decrypt/The Block estimate);
+    withdrawn 100,000 end-2026 target; 210,000 long-term goal (no deadline) + fact card 'About 15%' (Metaplanet notices, Dec. 4, 2026)."""
+    d = OUT / MPSELL_SLUG
+    rows = [("Long-term goal\n(deadline dropped)", 210000, "#64748b", "210,000 BTC"),
+            ("End-2026 target\n(withdrawn)", 100000, "#475569", "100,000 BTC"),
+            ("Holdings, attributable\n(reference)", 43859, "#f7931a", "43,859 BTC"),
+            ("About 15% of 44,000\n(media estimate)", 6600, "#ef4444", "~6,600 BTC")]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Metaplanet's bitcoin: holdings, targets and the 15% sale guideline (BTC)")
+    ax.set_axisbelow(True)
+    for i, (lab, v, c, txt) in enumerate(rows):
+        ax.barh(i, v, height=0.55, color=c, edgecolor="#0b1630", hatch="//" if "withdrawn" in lab else None)
+        ax.text(v + 3000, i, txt, va="center", ha="left", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.set_yticks(range(len(rows)), [r[0] for r in rows])
+    ax.tick_params(axis="y", labelsize=12, colors="#e2e8f0")
+    ax.set_xlim(0, 250000)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.grid(True, axis="x"); ax.grid(False, axis="y")
+    fig.text(0.01, 0.01, "Data: Metaplanet notices, Dec. 4, 2026; 6,600 BTC estimate by Decrypt and The Block", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-metaplanet-bitcoin-holdings-targets-15-percent")
+    fact = make_fact_card(
+        d / "fact-metaplanet-may-sell-about-15-percent-bitcoin",
+        "Metaplanet · Dec. 4, 2026",
+        "About 15%",
+        "Share of its group's bitcoin that Metaplanet may sell in stages under its revised policy. Whether any sale happens, and when, has not been decided.",
+        footer="Source: Metaplanet, Notice Regarding Partial Revision of Capital Allocation Policy",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: under its revised policy of Dec. 4, 2026, Metaplanet may sell about 15% of its group's bitcoin in stages; whether any sale happens, and when, has not been decided", {
+            "es": "Tarjeta de datos: con su política revisada del 4 de diciembre de 2026, Metaplanet puede vender por etapas alrededor del 15 % de los bitcoins de su grupo; no se ha decidido si habrá alguna venta ni cuándo",
+            "pt": "Cartão de fatos: pela política revisada de 4 de dezembro de 2026, a Metaplanet pode vender em etapas cerca de 15% dos bitcoins do grupo; ainda não foi decidido se haverá alguma venda nem quando",
+            "fr": "Carte de faits : selon sa politique révisée du 4 décembre 2026, Metaplanet peut vendre par étapes environ 15 % des bitcoins de son groupe ; rien n'est décidé sur une vente éventuelle ni sur son calendrier",
+            "de": "Faktenkarte: Nach seiner überarbeiteten Richtlinie vom 4. Dezember 2026 darf Metaplanet etwa 15 % der Bitcoin seiner Gruppe schrittweise verkaufen; ob und wann es zu einem Verkauf kommt, ist nicht entschieden",
+            "ru": "Карточка с фактами: по обновленной политике от 4 декабря 2026 года Metaplanet может поэтапно продать около 15% биткоинов своей группы; будет ли продажа и когда, не решено",
+            "tr": "Bilgi kartı: 4 Aralık 2026 tarihli revize politikasına göre Metaplanet, grubunun bitcoinlerinin yaklaşık yüzde 15'ini aşamalı olarak satabilir; herhangi bir satış yapılıp yapılmayacağı ve ne zaman yapılacağı belirlenmedi",
+            "id": "Kartu fakta: berdasarkan kebijakan revisi 4 Desember 2026, Metaplanet dapat menjual sekitar 15% bitcoin grupnya secara bertahap; apakah penjualan terjadi dan kapan belum diputuskan",
+            "ja": "ファクトカード：2026年12月4日に改定した方針により、メタプラネットはグループ保有ビットコインの約15％を段階的に売却できる。実際に売却するか、その時期は未定",
+            "ko": "팩트 카드: 2026년 12월 4일 개정한 정책에 따라 메타플래닛은 그룹이 보유한 비트코인의 약 15%를 단계적으로 매도할 수 있다. 실제 매도 여부와 시기는 정해지지 않았다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Metaplanet, Dec. 4, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Metaplanet's bitcoin: a long-term goal of 210,000 BTC with its deadline dropped, a withdrawn end-2026 target of 100,000 BTC, reference holdings attributable to shareholders of 43,859 BTC, and about 6,600 BTC as 15% of 44,000 BTC", {
+            "es": "Gráfico de barras de los bitcoins de Metaplanet: un objetivo a largo plazo de 210.000 BTC sin fecha límite, una meta retirada de 100.000 BTC para fines de 2026, tenencias de referencia atribuibles a los accionistas de 43.859 BTC y unos 6.600 BTC como el 15 % de 44.000 BTC",
+            "pt": "Gráfico de barras dos bitcoins da Metaplanet: meta de longo prazo de 210.000 BTC sem prazo, meta retirada de 100.000 BTC para o fim de 2026, posição de referência atribuível aos acionistas de 43.859 BTC e cerca de 6.600 BTC como 15% de 44.000 BTC",
+            "fr": "Graphique en barres des bitcoins de Metaplanet : un objectif à long terme de 210 000 BTC sans échéance, un objectif de 100 000 BTC fin 2026 retiré, des avoirs de référence attribuables aux actionnaires de 43 859 BTC et environ 6 600 BTC, soit 15 % de 44 000 BTC",
+            "de": "Balkendiagramm zu Metaplanets Bitcoin: langfristiges Ziel von 210.000 BTC ohne Frist, zurückgezogenes Ziel von 100.000 BTC bis Ende 2026, den Aktionären zurechenbarer Referenzbestand von 43.859 BTC und etwa 6.600 BTC als 15 % von 44.000 BTC",
+            "ru": "Столбчатая диаграмма по биткоинам Metaplanet: долгосрочная цель 210 000 BTC без срока, отозванная цель 100 000 BTC к концу 2026 года, справочные запасы, приходящиеся на акционеров, 43 859 BTC и около 6600 BTC как 15% от 44 000 BTC",
+            "tr": "Metaplanet'in bitcoinlerine ilişkin çubuk grafik: süresi kaldırılan 210.000 BTC uzun vadeli hedef, geri çekilen 2026 sonu 100.000 BTC hedefi, hissedarlara ait referans varlık 43.859 BTC ve 44.000 BTC'nin yüzde 15'i olarak yaklaşık 6.600 BTC",
+            "id": "Grafik batang bitcoin Metaplanet: target jangka panjang 210.000 BTC tanpa tenggat, target 100.000 BTC akhir 2026 yang ditarik, kepemilikan acuan yang menjadi hak pemegang saham 43.859 BTC, dan sekitar 6.600 BTC sebagai 15% dari 44.000 BTC",
+            "ja": "メタプラネットのビットコインの棒グラフ：期限を撤回した長期目標21万BTC、撤回された2026年末の目標10万BTC、株主に帰属する参考保有量4万3859BTC、4万4000BTCの15％に当たる約6600BTC",
+            "ko": "메타플래닛 비트코인 막대 그래프: 기한을 철회한 장기 목표 21만 BTC, 철회된 2026년 말 목표 10만 BTC, 주주 귀속 기준 참고 보유량 4만 3,859 BTC, 4만 4,000 BTC의 15%에 해당하는 약 6,600 BTC",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Metaplanet notices, Dec. 4, 2026; Decrypt; The Block")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": "etfcap1204",
+    "metaplanet-may-sell-15-percent-of-bitcoin-drops-100000-btc-target-dec-2026": "mpsell1204",
     "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": "btcpq1203",
     "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026": "cftcret1203",
     "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": "cbred1203",
@@ -8950,7 +9083,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcpq1203":
+    if key == "etfcap1204":
+        figs = build_btc_etf_capitulation_dec3()
+    elif key == "mpsell1204":
+        figs = build_metaplanet_sell_policy()
+    elif key == "btcpq1203":
         figs = build_btc_core_pq_statement()
     elif key == "cftcret1203":
         figs = build_cftc_retail_protection()
