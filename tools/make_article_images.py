@@ -8668,7 +8668,139 @@ def build_sec_tokenized_rulemaking():
 
 
 
+BTCPQ_SLUG = "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026"
+CFTCRET_SLUG = "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026"
+# Kraken public OHLC, XBT/USD 15-minute closes, Dec. 3, 2026 18:00-23:45 UTC (fetched 23:58 UTC, saved in
+# /workspace/plainbtc-social/kraken_15_2026-12-03T2400Z.json). 21:15 candle: open 52,044.8, high 54,741.6.
+BTCPQ_15M = [52046.5, 51778.8, 52078.0, 51800.0, 51615.5, 51342.1, 51711.2, 51275.4,
+             53364.7, 52341.7, 51864.8, 52453.6, 52044.9, 54045.4, 53780.9, 53646.8,
+             53739.0, 54219.0, 53873.7, 53640.5, 53500.1, 52712.9, 52955.9, 52940.8]
+
+
+def build_btc_core_pq_statement():
+    """Kraken 15-minute BTC/USD closes, Dec. 3 18:00-23:45 UTC, with the Delving Bitcoin post (21:22 UTC) marked
+    and the 21:15 candle high ($54,741.6) annotated + quote card from the joint statement."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTCPQ_SLUG
+    t0 = datetime(2026, 12, 3, 18, 15, tzinfo=timezone.utc)   # close time of the 18:00 candle
+    xs = [t0 + timedelta(minutes=15 * i) for i in range(len(BTCPQ_15M))]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, Dec. 3, 2026 (BTC/USD 15-minute closes, times in ET)")
+    ax.plot(xs, BTCPQ_15M, color="#22c55e", linewidth=2.6)
+    ax.fill_between(xs, BTCPQ_15M, 50500, color="#22c55e", alpha=0.10)
+    post = datetime(2026, 12, 3, 21, 22, tzinfo=timezone.utc)
+    ax.axvline(post, color="#f7931a", linewidth=2, linestyle="--")
+    ax.text(post + timedelta(minutes=4), 51000, "4:22 p.m. ET: developers'\njoint statement posted", color="#f7931a", fontsize=11)
+    ax.set_ylim(50500, 55500)
+    hi_t = datetime(2026, 12, 3, 21, 25, tzinfo=timezone.utc)
+    ax.scatter([hi_t], [54741.6], color="#e2e8f0", s=30, zorder=5)
+    ax.annotate("15-minute high about $54,740", (hi_t, 54741.6), xytext=(xs[1], 55050),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate("6:45 p.m. ET\nabout $52,940", (xs[-1], 52940.8), xytext=(xs[-6], 51400),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    et = timezone(timedelta(hours=-5))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%-I:%M %p", tz=et))
+    ax.xaxis.set_major_locator(mdates.HourLocator(tz=et))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-15min-dec-3-developers-pq-statement")
+    quote = make_quote_card(
+        d / "quote-bitcoin-developers-no-concrete-attacks-time-to-act",
+        "Joint statement by nine Bitcoin developers · Dec. 3, 2026",
+        "We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now.",
+        "Poinsot, Fields, Sanders, Nick, Corallo,\nFord, Murch, Wuille and Ruffing",
+        footer="Source: Delving Bitcoin, Joint statement on post-quantum signature prioritization",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's 15-minute price on Kraken on the afternoon and evening of Dec. 3, 2026: mostly between about $51,300 and $52,400, a jump to a high near $54,740 right after the developers' joint statement at 4:22 p.m. Eastern, then a slide back to about $52,940 by 6:45 p.m. Eastern", {
+            "es": "Gráfico de líneas del precio de bitcoin en Kraken en intervalos de 15 minutos la tarde y noche del 3 de diciembre de 2026: casi siempre entre unos 51.300 y 52.400 dólares, un salto hasta un máximo cercano a 54.740 dólares justo después de la declaración conjunta de los desarrolladores a las 4:22 p. m. hora del este, y luego un retroceso hasta unos 52.940 dólares a las 6:45 p. m.",
+            "pt": "Gráfico de linhas do preço do bitcoin na Kraken em intervalos de 15 minutos na tarde e noite de 3 de dezembro de 2026: quase sempre entre cerca de US$ 51.300 e US$ 52.400, um salto até uma máxima perto de US$ 54.740 logo após a declaração conjunta dos desenvolvedores às 16h22 no horário do leste dos EUA, e depois um recuo para cerca de US$ 52.940 às 18h45",
+            "fr": "Graphique en courbe du cours du bitcoin sur Kraken par tranches de 15 minutes l'après-midi et le soir du 3 décembre 2026 : surtout entre environ 51 300 et 52 400 dollars, un bond jusqu'à un plus haut proche de 54 740 dollars juste après la déclaration commune des développeurs à 16 h 22 (heure de l'Est), puis un repli vers 52 940 dollars à 18 h 45",
+            "de": "Liniendiagramm des Bitcoin-Kurses bei Kraken in 15-Minuten-Schritten am Nachmittag und Abend des 3. Dezember 2026: meist zwischen etwa 51.300 und 52.400 US-Dollar, ein Sprung auf ein Hoch nahe 54.740 US-Dollar direkt nach der gemeinsamen Erklärung der Entwickler um 16:22 Uhr Ostküstenzeit, danach ein Rückgang auf etwa 52.940 US-Dollar um 18:45 Uhr",
+            "ru": "Линейный график цены биткоина на Kraken с шагом 15 минут днем и вечером 3 декабря 2026 года: в основном между примерно 51 300 и 52 400 долларов, скачок до максимума около 54 740 долларов сразу после совместного заявления разработчиков в 16:22 по восточному времени США, затем откат примерно до 52 940 долларов к 18:45",
+            "tr": "3 Aralık 2026 öğleden sonra ve akşamı Kraken'de 15 dakikalık bitcoin fiyatının çizgi grafiği: çoğunlukla yaklaşık 51.300 ile 52.400 dolar arasında, geliştiricilerin ABD Doğu saatiyle 16.22'deki ortak açıklamasının hemen ardından 54.740 dolar civarındaki zirveye sıçrama, ardından 18.45'te yaklaşık 52.940 dolara geri çekilme",
+            "id": "Grafik garis harga bitcoin per 15 menit di Kraken pada sore dan malam 3 Desember 2026: sebagian besar di antara sekitar US$51.300 dan US$52.400, melonjak ke titik tertinggi dekat US$54.740 tepat setelah pernyataan bersama para pengembang pukul 16.22 waktu timur AS, lalu turun kembali ke sekitar US$52.940 pada pukul 18.45",
+            "ja": "2026年12月3日午後から夜にかけてのKrakenにおけるビットコイン価格（15分足）の折れ線グラフ：おおむね約5万1,300〜5万2,400ドルで推移し、米東部時間午後4時22分の開発者による共同声明の直後に約5万4,740ドル近くまで急伸、その後午後6時45分には約5万2,940ドルまで戻した",
+            "ko": "2026년 12월 3일 오후와 저녁 크라켄의 15분 단위 비트코인 가격 선 그래프: 대체로 약 5만 1,300~5만 2,400달러 사이에 머물다 미 동부시간 오후 4시 22분 개발자 공동 성명 직후 약 5만 4,740달러 근처 고점까지 뛰었고, 이후 오후 6시 45분 약 5만 2,940달러로 되돌아갔다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken BTC/USD 15-minute closes, Dec. 3, 2026; post time: Delving Bitcoin")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card from the joint statement by nine Bitcoin developers on Dec. 3, 2026: \"We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now\"", {
+            "es": "Tarjeta con cita de la declaración conjunta de nueve desarrolladores de Bitcoin el 3 de diciembre de 2026: «No tenemos conocimiento de ningún ataque concreto ni disponemos de información no pública, pero creemos que es momento de actuar»",
+            "pt": "Cartão com citação da declaração conjunta de nove desenvolvedores do Bitcoin em 3 de dezembro de 2026: \"Não temos conhecimento de nenhum ataque concreto nem temos informações não públicas, mas sentimos que é hora de agir\"",
+            "fr": "Carte citation tirée de la déclaration commune de neuf développeurs de Bitcoin le 3 décembre 2026 : « Nous n'avons connaissance d'aucune attaque concrète et ne disposons d'aucune information non publique, mais nous estimons qu'il est temps d'agir »",
+            "de": "Zitatkarte aus der gemeinsamen Erklärung von neun Bitcoin-Entwicklern am 3. Dezember 2026: „Uns sind keine konkreten Angriffe bekannt, und wir haben keine nicht öffentlichen Informationen, aber wir finden, dass jetzt die Zeit zum Handeln ist“",
+            "ru": "Карточка с цитатой из совместного заявления девяти разработчиков Биткоина 3 декабря 2026 года: «Нам не известно о каких-либо конкретных атаках, и у нас нет непубличной информации, но мы считаем, что пора действовать»",
+            "tr": "Dokuz Bitcoin geliştiricisinin 3 Aralık 2026 tarihli ortak açıklamasından alıntı kartı: \"Somut bir saldırıdan haberdar değiliz ve kamuya açık olmayan bir bilgimiz yok, ancak harekete geçme zamanının şimdi olduğunu düşünüyoruz\"",
+            "id": "Kartu kutipan dari pernyataan bersama sembilan pengembang Bitcoin pada 3 Desember 2026: \"Kami tidak mengetahui adanya serangan nyata dan tidak memiliki informasi nonpublik, tetapi kami merasa inilah saatnya bertindak\"",
+            "ja": "2026年12月3日のビットコイン開発者9人による共同声明の引用カード：「具体的な攻撃は把握しておらず、非公開の情報も持っていない。それでも今こそ行動すべき時だと考えている」",
+            "ko": "2026년 12월 3일 비트코인 개발자 9명의 공동 성명 인용 카드: \"우리는 구체적인 공격을 알지 못하며 비공개 정보도 없지만, 지금이 행동할 때라고 생각한다\"",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Delving Bitcoin, joint statement on post-quantum signature prioritization, Dec. 3, 2026")},
+    ]
+
+
+def build_cftc_retail_protection():
+    """Fact card (226-page CFTC proposal, 60-day comment period; cftc.gov Dec. 3, 2026) + timeline
+    (Aug. 7 staff letter on bookmaker-style odds, Dec. 2 California v. Kalshi, Dec. 3 proposal, comment period,
+    proposed six-month compliance period after a final rule)."""
+    d = OUT / CFTCRET_SLUG
+    fact = make_fact_card(
+        d / "fact-cftc-proposal-226-pages-60-day-comments",
+        "CFTC proposal · Dec. 3, 2026",
+        "226 pages",
+        "No marketing aimed at minors, influencers must disclose platform ties, \"spin-the-wheel\" bonuses presumptively banned. Comments: 60 days.",
+        footer="Source: CFTC, Regulation Customer Protection & Identification (pre-publication text)",
+    )
+    tl = make_timeline_card(
+        d / "timeline-cftc-prediction-market-retail-rules-2026",
+        "CFTC and prediction market marketing, 2026",
+        [("Aug. 7", "CFTC staff letter on bookmaker-style odds", (100, 116, 139)),
+         ("Dec. 2", "California sues Kalshi over sports contracts", (234, 179, 8)),
+         ("Dec. 3", "CFTC proposes retail protection rules", ORANGE),
+         ("Next", "60-day comments after Federal Register publication", (59, 130, 246)),
+         ("Later", "Final rule; six months to comply is proposed", (148, 163, 184))],
+        footer="Sources: CFTC (Dec. 3, 2026); CoinDesk; The Block",
+        margin=150, wrap_w=200,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the CFTC's Dec. 3, 2026 retail protection proposal runs 226 pages; it would bar marketing aimed at minors, require influencers to disclose ties to platforms and presumptively ban spin-the-wheel bonuses, with a 60-day comment period", {
+            "es": "Tarjeta de datos: la propuesta de protección minorista de la CFTC del 3 de diciembre de 2026 tiene 226 páginas; prohibiría la publicidad dirigida a menores, obligaría a los influencers a revelar sus vínculos con las plataformas y prohibiría en principio los bonos tipo ruleta, con un plazo de comentarios de 60 días",
+            "pt": "Cartão de fatos: a proposta de proteção ao varejo da CFTC de 3 de dezembro de 2026 tem 226 páginas; ela proibiria publicidade voltada a menores, exigiria que influenciadores revelassem vínculos com as plataformas e proibiria, em princípio, bônus do tipo roleta, com prazo de 60 dias para comentários",
+            "fr": "Carte de faits : la proposition de la CFTC du 3 décembre 2026 sur la protection des particuliers compte 226 pages ; elle interdirait la publicité visant les mineurs, obligerait les influenceurs à déclarer leurs liens avec les plateformes et interdirait par présomption les bonus de type roue de la fortune, avec 60 jours de consultation",
+            "de": "Faktenkarte: Der CFTC-Vorschlag zum Schutz von Privatanlegern vom 3. Dezember 2026 umfasst 226 Seiten; er würde an Minderjährige gerichtete Werbung verbieten, Influencer zur Offenlegung ihrer Plattformverbindungen verpflichten und Glücksrad-Boni im Regelfall untersagen, bei einer Kommentarfrist von 60 Tagen",
+            "ru": "Карточка с фактами: предложение CFTC о защите розничных участников от 3 декабря 2026 года занимает 226 страниц; оно запретило бы рекламу, нацеленную на несовершеннолетних, обязало бы инфлюенсеров раскрывать связи с платформами и презумптивно запретило бы бонусы в духе «колеса фортуны»; срок для комментариев 60 дней",
+            "tr": "Bilgi kartı: CFTC'nin 3 Aralık 2026 tarihli bireysel yatırımcı koruma önerisi 226 sayfa; reşit olmayanlara yönelik pazarlamayı yasaklayacak, influencer'ların platformlarla bağlarını açıklamasını zorunlu kılacak ve çark çevirmeli bonusları kural olarak yasaklayacak; yorum süresi 60 gün",
+            "id": "Kartu fakta: usulan perlindungan nasabah ritel CFTC pada 3 Desember 2026 setebal 226 halaman; usulan ini akan melarang pemasaran yang menyasar anak di bawah umur, mewajibkan influencer mengungkap hubungan dengan platform, dan pada dasarnya melarang bonus putar roda, dengan masa komentar 60 hari",
+            "ja": "ファクトカード：2026年12月3日のCFTCの個人投資家保護案は226ページ。未成年者を狙った宣伝を禁じ、インフルエンサーにプラットフォームとの関係の開示を求め、ルーレット型ボーナスを原則禁止とする。意見募集期間は60日",
+            "ko": "팩트 카드: 2026년 12월 3일 CFTC의 개인 투자자 보호안은 226쪽 분량이다. 미성년자를 겨냥한 마케팅을 금지하고, 인플루언서에게 플랫폼과의 관계 공개를 요구하며, 룰렛식 보너스를 원칙적으로 금지한다. 의견 수렴 기간은 60일이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CFTC, Regulation Customer Protection & Identification, Dec. 3, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline: an Aug. 7, 2026 CFTC staff letter on bookmaker-style odds, California suing Kalshi on Dec. 2, the CFTC proposing retail protection rules on Dec. 3, a 60-day comment period after Federal Register publication, and a proposed six months to comply after any final rule", {
+            "es": "Cronología: una carta del personal de la CFTC del 7 de agosto de 2026 sobre las cuotas al estilo de las casas de apuestas, la demanda de California contra Kalshi el 2 de diciembre, la propuesta de normas de protección minorista de la CFTC el 3 de diciembre, un plazo de comentarios de 60 días tras su publicación en el Federal Register y seis meses propuestos para cumplir tras una norma definitiva",
+            "pt": "Linha do tempo: uma carta da equipe da CFTC de 7 de agosto de 2026 sobre odds no estilo de casas de apostas, o processo da Califórnia contra a Kalshi em 2 de dezembro, a proposta de regras de proteção ao varejo da CFTC em 3 de dezembro, prazo de 60 dias para comentários após a publicação no Federal Register e seis meses propostos para adequação após uma regra final",
+            "fr": "Chronologie : une lettre des services de la CFTC du 7 août 2026 sur les cotes de type bookmaker, la plainte de la Californie contre Kalshi le 2 décembre, la proposition de règles de protection des particuliers de la CFTC le 3 décembre, une consultation de 60 jours après publication au Federal Register, puis un délai de mise en conformité proposé de six mois après une règle définitive",
+            "de": "Zeitstrahl: ein Schreiben von CFTC-Mitarbeitern vom 7. August 2026 zu Quoten im Buchmacherstil, die Klage Kaliforniens gegen Kalshi am 2. Dezember, der CFTC-Vorschlag für Regeln zum Anlegerschutz am 3. Dezember, eine 60-tägige Kommentarfrist nach Veröffentlichung im Federal Register und vorgeschlagene sechs Monate Umsetzungsfrist nach einer endgültigen Regel",
+            "ru": "Хронология: письмо сотрудников CFTC от 7 августа 2026 года о коэффициентах в стиле букмекеров, иск Калифорнии против Kalshi 2 декабря, предложение CFTC о правилах защиты розничных участников 3 декабря, 60 дней на комментарии после публикации в Federal Register и предложенные шесть месяцев на исполнение после принятия окончательного правила",
+            "tr": "Zaman çizelgesi: CFTC personelinin bahis şirketi tarzı oranlarla ilgili 7 Ağustos 2026 tarihli mektubu, Kaliforniya'nın 2 Aralık'ta Kalshi'ye açtığı dava, CFTC'nin 3 Aralık'ta bireysel yatırımcı koruma kuralları önermesi, Federal Register'da yayımlanmasının ardından 60 günlük yorum süresi ve nihai kuraldan sonra uyum için önerilen altı ay",
+            "id": "Linimasa: surat staf CFTC tertanggal 7 Agustus 2026 tentang odds bergaya bandar taruhan, gugatan California terhadap Kalshi pada 2 Desember, usulan aturan perlindungan ritel CFTC pada 3 Desember, masa komentar 60 hari setelah terbit di Federal Register, dan usulan enam bulan untuk mematuhi setelah aturan final",
+            "ja": "年表：2026年8月7日のブックメーカー風オッズに関するCFTCスタッフ書簡、12月2日のカリフォルニア州によるKalshi提訴、12月3日のCFTCによる個人投資家保護規則案、連邦官報掲載後60日間の意見募集、最終規則後の対応期間として提案された6カ月",
+            "ko": "타임라인: 2026년 8월 7일 도박업체식 배당률에 관한 CFTC 직원 서한, 12월 2일 캘리포니아주의 칼시 제소, 12월 3일 CFTC의 개인 투자자 보호 규칙 제안, 연방 관보 게재 후 60일간의 의견 수렴, 최종 규칙 이후 준수 기간으로 제안된 6개월",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CFTC, Dec. 3, 2026; CoinDesk; The Block")},
+    ]
+
+
+
 BUILDERS = {
+    "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": "btcpq1203",
+    "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026": "cftcret1203",
     "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": "cbred1203",
     "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026": "sectok1203",
     "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": "btcnsa1203",
@@ -8818,7 +8950,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "cbred1203":
+    if key == "btcpq1203":
+        figs = build_btc_core_pq_statement()
+    elif key == "cftcret1203":
+        figs = build_cftc_retail_protection()
+    elif key == "cbred1203":
         figs = build_coinbase_code_red()
     elif key == "sectok1203":
         figs = build_sec_tokenized_rulemaking()

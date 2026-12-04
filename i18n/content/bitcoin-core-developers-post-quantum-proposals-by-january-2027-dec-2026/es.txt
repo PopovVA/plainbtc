@@ -1,0 +1,61 @@
+title: Desarrolladores de Bitcoin Core prometen propuestas de mejora poscuántica para finales de enero de 2027
+page_title: Desarrolladores de Bitcoin fijan enero de 2027 para propuestas poscuánticas
+description: Nueve desarrolladores de Bitcoin, entre ellos Pieter Wuille y Matt Corallo, dijeron el 3 de diciembre de 2026 que las firmas poscuánticas son ahora su máxima prioridad y que planean redactar propuestas para finales de enero de 2027.
+og_description: Tras un día de temores cuánticos que llevó a bitcoin a un mínimo de dos años, nueve desarrolladores conocidos fijaron enero de 2027 como meta para sus borradores. Bitcoin subió brevemente unos 2.700 dólares. Qué significa y qué no.
+label: Bitcoin
+summary: Nueve desarrolladores muy conocidos de Bitcoin dijeron el jueves que lograr que las firmas poscuánticas estén disponibles en Bitcoin es ahora su máxima prioridad. Planean redactar propuestas para finales de enero de 2027, con un nuevo esquema de firma y al menos un nuevo tipo de salida. Bitcoin subió brevemente unos 2.700 dólares tras el anuncio y luego devolvió la mayor parte de la ganancia.
+===
+
+Un grupo de nueve desarrolladores muy conocidos de Bitcoin le ha puesto fecha a uno de los mayores problemas pendientes de la red. "Estamos convirtiendo la disponibilidad de firmas poscuánticas en Bitcoin en nuestra máxima prioridad", escribieron en una declaración conjunta publicada el jueves 3 de diciembre de 2026 en el foro de desarrolladores Delving Bitcoin ([Delving Bitcoin](L1)).
+
+La declaración llegó al final de un día difícil. Bitcoin había caído hasta unos 50.800 dólares, su nivel más bajo desde agosto de 2024, después de que agencias de EE. UU. dijeran que empresas de IA habían comunicado descubrimientos que afectan a parte de la criptografía en uso hoy ([CoinDesk](L4)).
+
+!takeaways
+- Nueve desarrolladores de Bitcoin, que firman a título personal, calificaron las firmas poscuánticas como su "máxima prioridad".
+- Planean redactar propuestas para finales de enero de 2027: un esquema de firma poscuántica, su integración en Bitcoin Script y al menos un nuevo tipo de salida.
+- Dijeron que "no tienen conocimiento de ningún ataque concreto" y que no disponen de "información no pública".
+- En Kraken, bitcoin subió unos 2.700 dólares en el cuarto de hora en torno a la declaración y luego devolvió la mayor parte de la subida.
+
+## Quién firmó y qué prometió
+
+Firmaron la declaración Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille y Tim Ruffing. Varios de ellos colaboran desde hace años con Bitcoin Core, el software de Bitcoin más utilizado. Wuille, Nick y Ruffing son coautores del estándar de firmas Schnorr que Bitcoin incorporó con su actualización Taproot.
+
+"Tenemos la intención de redactar un conjunto de propuestas para finales de enero de 2027 para realizar transacciones de forma segura en Bitcoin sin depender únicamente de la criptografía de curva elíptica", escribieron. Los borradores tendrán tres partes: un esquema de firma poscuántica, una forma de usarlo en Bitcoin Script (el lenguaje sencillo que fija las reglas para gastar monedas) y al menos un nuevo tipo de salida, es decir, un nuevo tipo de dirección a la que se pueden enviar monedas.
+
+"El trabajo en esto lleva un tiempo en marcha", dijo el grupo, en referencia a los borradores existentes de Propuestas de Mejora de Bitcoin (BIP) y a largos debates sobre las vías de actualización. Añadió que "los acontecimientos recientes, incluidos los descubrimientos a los que se refirió el Gobierno de EE. UU. el 2 de diciembre, elevan la prioridad de este trabajo y aceleran su calendario".
+
+!figure:chart
+
+## Por qué los ordenadores cuánticos preocupan a los usuarios de Bitcoin
+
+Cada transacción de bitcoin se aprueba con una firma digital. Hoy esas firmas usan criptografía de curva elíptica. Con los ordenadores actuales, calcular una clave privada a partir de su clave pública no es realista. Un ordenador cuántico lo bastante potente podría, en teoría, hacerlo y firmar el envío de las monedas de otra persona ([CoinDesk](L4)).
+
+No todas las monedas están igual de expuestas. Las direcciones SegWit estándar mantienen oculta la clave pública mientras las monedas no se gastan, siempre que la dirección no se haya usado antes. Las salidas Taproot, más recientes, muestran una clave pública en la cadena de bloques desde el principio. Un borrador de propuesta, BIP-360, cerraría esa brecha, pero los usuarios tendrían que mover sus monedas para obtener la protección, informó CoinDesk.
+
+!mid_cta
+
+## Qué significa y qué no
+
+Un borrador no es una actualización. Los desarrolladores dijeron que los cambios "se revisarán en público y su adopción dependerá de los usuarios de Bitcoin, como cualquier otra propuesta". No hay fecha de activación y el grupo no ha dicho qué esquema de firma elegirá. [Bitcoin.com News](L3) señaló preguntas abiertas como el mayor tamaño de las firmas, el espacio limitado en los bloques y qué hacer con monedas antiguas cuyos dueños quizá nunca las muevan. Los firmantes también aclararon que "firman a título individual y no hablan en nombre de ninguna organización o proyecto".
+
+Los operadores lo tomaron como una buena noticia, al menos durante un rato. CoinDesk informó de que bitcoin subió unos 2.000 dólares, hasta 54.400 dólares, minutos después de la noticia ([CoinDesk](L5)). En Kraken, el precio pasó de unos 52.040 dólares a un máximo cercano a 54.740 dólares en los 15 minutos en torno a la publicación, según los datos públicos de precios de Kraken. A las 6:45 p. m. hora del este había vuelto a unos 52.940 dólares.
+
+!figure:quote
+
+## Qué significa para ti
+
+No tienes que hacer nada con tus bitcoins hoy. Las agencias de EE. UU. dijeron el 2 de diciembre que los avances recientes "no representan una amenaza inmediata y generalizada" para esa criptografía ([CISA](L6)), y no se ha mostrado en público ningún ataque contra la criptografía de Bitcoin. Un hábito ya ayuda: Matt Cole, CEO de Strive, dijo a CoinDesk que los usuarios pueden mover las monedas con claves expuestas a direcciones nuevas y evitar reutilizar direcciones.
+
+Si estás empezando, un exchange regulado en EE. UU. como [Coinbase](REF) es una forma habitual de comprar bitcoin. Los precios pueden moverse con fuerza ante titulares como estos, así que invierte solo lo que puedas permitirte perder. Esto no es asesoramiento financiero.
+
+## Qué vigilar a continuación
+
+- Los borradores de propuestas que el grupo planea publicar para finales de enero de 2027.
+- Qué esquema de firma poscuántica eligen los borradores y qué tamaño tienen las firmas.
+- Si las billeteras y los exchanges añaden soporte para nuevos tipos de direcciones resistentes a la computación cuántica.
+
+!soft: Contexto: [Coinbase declara un "Code Red" para acelerar su protección poscuántica](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026).
+
+!end_cta
+
+!disclosure

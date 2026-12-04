@@ -4964,7 +4964,80 @@ def thumb_sec_tokenized_rulemaking():
     ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
 
 
+def thumb_btc_devs_pq_roadmap():
+    """Forest-green 'roadmap' card: Bitcoin logo (Wikimedia Commons, public domain), the three parts of the draft
+    proposals promised by nine developers (post-quantum signature scheme, Bitcoin Script integration, at least one new
+    output type) and the end-of-January-2027 drafting target (Delving Bitcoin joint statement, Dec. 3, 2026)."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 46, 34), bottom=(4, 16, 14))
+    d = Draw(base)
+    ink, mute, mint, gold = (240, 253, 244), (167, 243, 208), (52, 211, 153), (247, 147, 26)
+    paste_contain(base, btc, (20, 16, 64, 64), pad=2)
+    d = Draw(base)
+    d.text((98, 20), "NINE BITCOIN DEVELOPERS · DEC. 3, 2026", font=font(FONT_B, 12), fill=mint)
+    d.text((98, 38), "Post-quantum signatures:", font=font(FONT_B, 22), fill=ink)
+    d.text((98, 66), "\"our top priority\"", font=font(FONT_B, 18), fill=gold)
+    steps = [("1", "Post-quantum", "signature scheme"), ("2", "Integration into", "Bitcoin Script"), ("3", "At least one", "new output type")]
+    for i, (n, a, b) in enumerate(steps):
+        y = 104 + i * 66
+        d.rounded_rectangle([20, y, 372, y + 56], radius=12, fill=(10, 60, 44), outline=mint, width=2)
+        d.ellipse([32, y + 12, 64, y + 44], fill=mint)
+        d.text((48, y + 28), n, font=font(FONT_B, 18), fill=(6, 46, 34), anchor="mm")
+        d.text((80, y + 8), a, font=font(FONT_B, 16), fill=ink)
+        d.text((80, y + 30), b, font=font(FONT_B, 16), fill=mute)
+        if i < 2:
+            d.line([(48, y + 56), (48, y + 66)], fill=mint, width=3)
+    d.rounded_rectangle([388, 104, 620, 214], radius=14, fill=(255, 247, 237))
+    d.text((404, 114), "DRAFT PROPOSALS BY", font=font(FONT_B, 11), fill=(154, 52, 18))
+    d.text((404, 134), "end of Jan.", font=font(FONT_B, 28), fill=(124, 45, 18))
+    d.text((404, 170), "2027", font=font(FONT_B, 28), fill=(234, 88, 12))
+    d.rounded_rectangle([388, 224, 620, 296], radius=14, fill=(4, 30, 24), outline=(110, 231, 183), width=2)
+    d.text((404, 232), "NO ACTIVATION DATE", font=font(FONT_B, 11), fill=(110, 231, 183))
+    d.text((404, 252), "public review first;", font=font(FONT_R, 12), fill=ink)
+    d.text((404, 270), "adoption is up to users", font=font(FONT_R, 12), fill=ink)
+    d.text((20, 318), "Source: Delving Bitcoin joint statement, Dec. 3, 2026. Bitcoin logo: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Delving Bitcoin, Joint statement on post-quantum signature prioritization, Dec. 3, 2026", "license": "Facts cited", "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166", "credit": "Delving Bitcoin"},
+    ], "note": "Editorial diagram; logo for identification only."}
+
+
+def thumb_cftc_retail_marketing_rules():
+    """Violet card: CFTC seal (Wikimedia Commons, public domain) and four marketing practices the Dec. 3, 2026
+    proposal would bar or treat as presumptively violating (CFTC NPRM, pre-publication text, 226 pages, 60-day comments)."""
+    cftc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/3/3e/Commodity_Futures_Trading_Commission_seal.svg", CACHE/"cftc-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(46, 16, 101), bottom=(15, 8, 36))
+    d = Draw(base)
+    ink, mute, lilac, red = (250, 245, 255), (221, 214, 254), (196, 181, 253), (248, 113, 113)
+    paste_contain(base, cftc, (548, 12, 76, 76), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "CFTC PROPOSAL · DEC. 3, 2026", font=font(FONT_B, 12), fill=lilac)
+    d.text((24, 40), "New marketing rules for", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 68), "prediction markets", font=font(FONT_B, 22), fill=ink)
+    tiles = [("WOULD BE BARRED", "Marketing that", "targets minors"), ("WOULD BE BARRED", "High-pressure", "sales tactics"),
+             ("PRESUMED MISLEADING", "Influencers hiding", "platform ties"), ("PRESUMED VIOLATION", "\"Spin-the-wheel\"", "bonus promotions")]
+    for i, (tag, a, b) in enumerate(tiles):
+        x = 24 + (i % 2) * 302; y = 110 + (i // 2) * 92
+        d.rounded_rectangle([x, y, x + 290, y + 80], radius=12, fill=(30, 12, 64), outline=red, width=2)
+        cx, cy = x + 250, y + 40
+        d.ellipse([cx - 18, cy - 18, cx + 18, cy + 18], outline=red, width=3)
+        d.line([(cx - 12, cy + 12), (cx + 12, cy - 12)], fill=red, width=3)
+        d.text((x + 14, y + 10), tag, font=font(FONT_B, 10), fill=(252, 165, 165))
+        d.text((x + 14, y + 28), a, font=font(FONT_B, 15), fill=ink)
+        d.text((x + 14, y + 50), b, font=font(FONT_B, 15), fill=mute)
+    d.rounded_rectangle([24, 296, 616, 312], radius=6, fill=(76, 29, 149))
+    d.text((32, 298), "226-page proposal · comments for 60 days after Federal Register publication", font=font(FONT_B, 10), fill=ink)
+    d.text((24, 322), "Source: CFTC, Regulation Customer Protection & Identification, Dec. 3, 2026. CFTC seal: Wikimedia Commons, public domain", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Commodity_Futures_Trading_Commission_seal.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Commodity_Futures_Trading_Commission_seal.svg", "credit": "CFTC"},
+        {"file": "CFTC NPRM, Regulation Customer Protection & Identification, Dec. 3, 2026", "license": "Facts cited", "url": "https://www.cftc.gov/media/15106/NPRM_CustomerProtectionIdentification120326/download", "credit": "CFTC"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement by the CFTC implied."}
+
+
+
 BUILDERS = {
+    "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026": thumb_btc_devs_pq_roadmap,
+    "cftc-proposes-prediction-market-marketing-rules-minors-influencers-bonuses-dec-2026": thumb_cftc_retail_marketing_rules,
     "coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026": thumb_coinbase_code_red_pq,
     "sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026": thumb_sec_tokenized_rulemaking,
     "bitcoin-plunges-near-50700-lowest-since-2024-nsa-post-quantum-warning-dec-2026": thumb_btc_nsa_quantum_drop,
