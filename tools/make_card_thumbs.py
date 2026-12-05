@@ -5212,7 +5212,100 @@ def thumb_satoshi_era_p2pk_sweep():
     ], "note": "Editorial diagram from public blockchain data."}
 
 
+def _kraken_frozen_rows(pair):
+    data = json.loads((ROOT / "tools" / "data" / f"kraken-{pair}-1h-dec3-4-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    return [(int(r[0]), float(r[1]), float(r[2]), float(r[3]), float(r[4])) for r in rows]
+
+
+def thumb_btc_crash_42500_candles():
+    """Near-black 'liquidation tape' card: Kraken XBT/USD hourly candles Dec. 4, 2026 00:00 UTC to Dec. 5 00:00 UTC
+    (frozen JSON read Dec. 5, 00:05 UTC), Friday's low $42,500 (23:09 UTC) and TokenPost's $3.62B liquidations / 86.9% longs.
+    Bitcoin logo (Wikimedia Commons, public domain)."""
+    logo = Image.open(ROOT / "assets" / "img" / "coins" / "btc.png").convert("RGBA")
+    t0 = datetime(2026, 12, 4, 0, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in _kraken_frozen_rows("XBTUSD") if r[0] >= t0 and r[0] < t0 + 24 * 3600]
+    base = gradient_bg(top=(24, 10, 12), bottom=(8, 6, 8))
+    d = Draw(base)
+    ink, mute, red, green, orange, grid = (245, 245, 245), (160, 150, 150), (239, 68, 68), (34, 197, 94), (247, 147, 26), (60, 40, 44)
+    paste_contain(base, logo, (18, 14, 44, 44), pad=2)
+    d.text((70, 16), "BITCOIN · KRAKEN HOURLY · DEC. 4, 2026 (UTC)", font=font(FONT_B, 12), fill=orange)
+    d.text((70, 33), "Leverage flush", font=font(FONT_B, 23), fill=ink)
+    x0, x1, y0, y1, lo, hi = 58, 440, 80, 306, 41500, 53500
+    Y = lambda v: y1 - (v - lo) / (hi - lo) * (y1 - y0)
+    for lvl in (42000, 45000, 48000, 51000):
+        d.line([(x0, Y(lvl)), (x1, Y(lvl))], fill=grid, width=1)
+        d.text((12, Y(lvl) - 7), f"${lvl // 1000}K", font=font(FONT_R, 10), fill=mute)
+    d.line([(x0, Y(50000)), (x1, Y(50000))], fill=(120, 110, 110), width=1)
+    d.text((x1 - 44, Y(50000) - 14), "$50K", font=font(FONT_B, 10), fill=(200, 190, 190))
+    n = len(rows); step = (x1 - x0) / n; bw = step * 0.62
+    for i, (_t, o, h, l, c) in enumerate(rows):
+        cx = x0 + step * (i + 0.5); col = green if c >= o else red
+        d.line([(cx, Y(h)), (cx, Y(l))], fill=col, width=1)
+        top, bot = Y(max(o, c)), Y(min(o, c))
+        d.rectangle([cx - bw / 2, top, cx + bw / 2, max(bot, top + 1)], fill=col)
+    li = max(range(n), key=lambda i: -rows[i][3]); lx = x0 + step * (li + 0.5)
+    d.line([(x0, Y(42500)), (x1, Y(42500))], fill=red, width=1)
+    d.text((x0 + 4, Y(42500) + 3), "low $42,500 at 23:09 UTC", font=font(FONT_B, 10), fill=(254, 202, 202))
+    for hh in (0, 6, 12, 18):
+        tx = x0 + step * hh
+        d.text((tx + 2, y1 + 4), f"{hh:02d}:00", font=font(FONT_R, 9), fill=mute)
+    d.rounded_rectangle([458, 84, 626, 196], radius=12, fill=(60, 14, 18), outline=red, width=2)
+    d.text((472, 94), "FRIDAY'S LOW", font=font(FONT_B, 11), fill=(252, 165, 165))
+    d.text((472, 116), "$42,500", font=font(FONT_B, 28), fill=ink)
+    d.text((472, 160), "Kraken, 6:09 p.m. ET", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([458, 206, 626, 314], radius=12, fill=(40, 24, 10), outline=orange, width=2)
+    d.text((472, 218), "LIQUIDATED, 24H", font=font(FONT_B, 11), fill=orange)
+    d.text((472, 240), "$3.62B", font=font(FONT_B, 28), fill=ink)
+    d.text((472, 284), "86.9% were longs", font=font(FONT_R, 11), fill=mute)
+    d.text((12, 332), "Data: Kraken XBT/USD hourly OHLC; liquidations: TokenPost, Dec. 4, 2026. Logo: Wikimedia Commons", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "tools/data/kraken-XBTUSD-1h-dec3-4-2026.json (Kraken XBT/USD hourly OHLC, read Dec. 5, 2026, 00:05 UTC)", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+        {"file": "Liquidation totals", "license": "Cited figure", "url": "https://www.tokenpost.com/news/investing/68929", "credit": "TokenPost"},
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ], "note": "Editorial chart from public market data."}
+
+
+def thumb_eth_usdt_rank_swap():
+    """Light 'leaderboard' card: No. 2 / No. 3 rank swap between Tether USDT ($172.48B) and ether ($168.28B), CoinMarketCap
+    figures cited by CoinNess (Dec. 4, 2026), with horizontal bars and the Kraken ETH/USD low ($1,317). Logos: ether glyph
+    (@web3icons/core, MIT) and Tether symbol (cryptocurrency-icons, CC0) from assets/img/coins, used only to identify the assets."""
+    eth = Image.open(ROOT / "assets" / "img" / "coins" / "eth.png").convert("RGBA")
+    usdt_png = CACHE / "usdt-cc.png"
+    if not usdt_png.exists():
+        cairosvg.svg2png(url=str(ROOT / "assets" / "img" / "coins" / "cc" / "usdt.svg"), write_to=str(usdt_png), output_width=600)
+    usdt = Image.open(usdt_png).convert("RGBA")
+    base = gradient_bg(top=(240, 244, 255), bottom=(226, 232, 248))
+    d = Draw(base)
+    ink, mute, teal, violet, grid = (17, 24, 39), (75, 85, 99), (38, 161, 123), (98, 104, 214), (203, 213, 225)
+    d.text((22, 16), "MARKET VALUE RANKING · DEC. 4, 2026", font=font(FONT_B, 12), fill=violet)
+    d.text((22, 34), "A stablecoin passes ether", font=font(FONT_B, 22), fill=ink)
+    rows = [("#2", "Tether USDT", 172.48, teal, usdt), ("#3", "Ether", 168.28, violet, eth)]
+    bx0, bx1, scale_max = 210, 600, 180.0
+    for i, (rank, name, v, col, lg) in enumerate(rows):
+        y = 96 + i * 104
+        d.rounded_rectangle([18, y, 622, y + 88], radius=14, fill=(255, 255, 255), outline=grid, width=1)
+        d.text((32, y + 26), rank, font=font(FONT_B, 28), fill=col)
+        paste_contain(base, lg, (84, y + 14, 60, 60), pad=2)
+        d.text((152, y + 14), name, font=font(FONT_B, 15), fill=ink)
+        w = (bx1 - bx0) * v / scale_max
+        d.rounded_rectangle([152, y + 44, 152 + w, y + 70], radius=8, fill=col)
+        d.text((160, y + 49), f"${v:,.2f}B", font=font(FONT_B, 13), fill=(255, 255, 255))
+    d.rounded_rectangle([18, 304, 330, 336], radius=10, fill=(237, 233, 254), outline=violet, width=1)
+    d.text((30, 312), "Ether's low: $1,317 on Kraken", font=font(FONT_B, 12), fill=ink)
+    d.text((340, 306), "CoinMarketCap figures via CoinNess; Kraken ETH/USD.", font=font(FONT_R, 8), fill=mute)
+    d.text((340, 320), "Logos: @web3icons/core (MIT), cryptocurrency-icons (CC0)", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Market values", "license": "Cited figures", "url": "https://coinness.com/en/news/1178119", "credit": "CoinNess, citing CoinMarketCap"},
+        {"file": "Kraken ETH/USD 1-minute OHLC, read Dec. 5, 2026, 00:05 UTC", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+        {"file": "assets/img/coins/eth.png", "license": "MIT", "url": "https://github.com/0xa3k5/web3icons", "credit": "Ethereum glyph via @web3icons/core"},
+        {"file": "assets/img/coins/cc/usdt.svg", "license": "CC0-1.0", "url": "https://github.com/spothq/cryptocurrency-icons", "credit": "Tether symbol via cryptocurrency-icons"},
+    ], "note": "Editorial graphic; logos identify the assets only."}
+
+
 BUILDERS = {
+    "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026": thumb_btc_crash_42500_candles,
+    "ether-falls-to-1317-tether-usdt-passes-ether-market-value-dec-2026": thumb_eth_usdt_rank_swap,
     "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026": thumb_btc_below_50k_two_years,
     "satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026": thumb_satoshi_era_p2pk_sweep,
     "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": thumb_btc_etf_fund_breakdown_dec3,

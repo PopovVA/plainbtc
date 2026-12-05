@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Market values",
+      "license": "Cited figures",
+      "url": "https://coinness.com/en/news/1178119",
+      "credit": "CoinNess, citing CoinMarketCap"
+    },
+    {
+      "file": "Kraken ETH/USD 1-minute OHLC, read Dec. 5, 2026, 00:05 UTC",
+      "license": "Market data",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data",
+      "credit": "Kraken"
+    },
+    {
+      "file": "assets/img/coins/eth.png",
+      "license": "MIT",
+      "url": "https://github.com/0xa3k5/web3icons",
+      "credit": "Ethereum glyph via @web3icons/core"
+    },
+    {
+      "file": "assets/img/coins/cc/usdt.svg",
+      "license": "CC0-1.0",
+      "url": "https://github.com/spothq/cryptocurrency-icons",
+      "credit": "Tether symbol via cryptocurrency-icons"
+    }
+  ],
+  "note": "Editorial graphic; logos identify the assets only.",
+  "slug": "ether-falls-to-1317-tether-usdt-passes-ether-market-value-dec-2026",
+  "generated": "2026-12-05T00:07Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "tools/data/kraken-XBTUSD-1h-dec3-4-2026.json (Kraken XBT/USD hourly OHLC, read Dec. 5, 2026, 00:05 UTC)",
+      "license": "Market data",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data",
+      "credit": "Kraken"
+    },
+    {
+      "file": "Liquidation totals",
+      "license": "Cited figure",
+      "url": "https://www.tokenpost.com/news/investing/68929",
+      "credit": "TokenPost"
+    },
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Wikimedia Commons"
+    }
+  ],
+  "note": "Editorial chart from public market data.",
+  "slug": "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026",
+  "generated": "2026-12-05T00:08Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

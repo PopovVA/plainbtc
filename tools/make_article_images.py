@@ -9052,7 +9052,134 @@ def build_satoshi_era_moves_dec4():
     ]
 
 
+BTC42_SLUG = "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026"
+ETH1317_SLUG = "ether-falls-to-1317-tether-usdt-passes-ether-market-value-dec-2026"
+
+
+def _kraken_frozen(pair):
+    """Kraken hourly OHLC saved at publication (tools/data/kraken-<pair>-1h-dec3-4-2026.json, read Dec. 5, 2026, 00:05 UTC)."""
+    data = json.loads((ROOT / "tools" / "data" / f"kraken-{pair}-1h-dec3-4-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    return [(int(r[0]), float(r[1]), float(r[2]), float(r[3]), float(r[4])) for r in rows]
+
+
+def build_btc_crash_42500_dec4():
+    """Kraken XBT/USD hourly candles Dec. 3 06:00 UTC to Dec. 5 00:00 UTC (frozen JSON): close line + high/low band,
+    Friday's low $42,500 (1-minute candle 23:09 UTC). Fact card: $3.62 billion liquidated in 24 hours, 86.9% longs,
+    497,375 traders (TokenPost, Dec. 4, 2026, 6:25 p.m. ET)."""
+    from datetime import datetime, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTC42_SLUG
+    rows = _kraken_frozen("XBTUSD")
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, hourly, Dec. 3 to Dec. 4, 2026 (US$, times in UTC)")
+    ax.fill_between(xs, [r[3] for r in rows], [r[2] for r in rows], color="#f59e0b", alpha=0.22, linewidth=0)
+    ax.plot(xs, [r[4] for r in rows], color="#f59e0b", linewidth=2.6)
+    low_x = datetime(2026, 12, 4, 23, 9, tzinfo=timezone.utc)
+    ax.scatter([low_x], [42500], color="#ef4444", s=80, zorder=5)
+    ax.axhline(50000, color="#94a3b8", linewidth=1.2, linestyle="--")
+    ax.text(xs[1], 50350, "$50,000", color="#cbd5e1", fontsize=11)
+    ax.annotate("Friday 23:09 UTC (6:09 p.m. ET):\n$42,500 on Kraken", (low_x, 42500), xytext=(xs[12], 44200),
+                color="#fecaca", fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.set_ylim(41000, 58000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d %H:%M", tz=timezone.utc))
+    fig.text(0.01, 0.01, "Data: Kraken XBT/USD hourly OHLC (shaded band = hourly high to low), read Dec. 5, 2026, 00:05 UTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-3-4-2026-low-42500")
+    fact = make_fact_card(
+        d / "fact-3-62-billion-crypto-liquidations-24-hours",
+        "Crypto liquidations · 24 hours to Dec. 4, 2026",
+        "$3.62 billion",
+        "Positions forcibly closed across crypto markets. 86.9% were bets on rising prices, hitting 497,375 traders.",
+        footer="Source: TokenPost, Dec. 4, 2026 (as of 6:25 p.m. ET)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken from Dec. 3 to Dec. 4, 2026, sliding from about $56,500 early on Dec. 3 to below $50,000 on Friday afternoon and then plunging to a low of $42,500 at 23:09 UTC before bouncing to about $45,500", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken del 3 al 4 de diciembre de 2026: baja de unos 56.500 dólares a primera hora del 3 de diciembre a menos de 50.000 dólares el viernes por la tarde y luego se desploma hasta un mínimo de 42.500 dólares a las 23:09 UTC antes de rebotar a unos 45.500 dólares",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken de 3 a 4 de dezembro de 2026: cai de cerca de US$ 56.500 no início de 3 de dezembro para menos de US$ 50.000 na tarde de sexta-feira e depois despenca até a mínima de US$ 42.500 às 23h09 UTC, antes de voltar a cerca de US$ 45.500",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken du 3 au 4 décembre 2026 : il glisse d'environ 56 500 dollars tôt le 3 décembre à moins de 50 000 dollars vendredi après-midi, puis plonge jusqu'à un plus bas de 42 500 dollars à 23 h 09 UTC avant de rebondir vers 45 500 dollars",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses auf Kraken vom 3. bis 4. Dezember 2026: Rückgang von etwa 56.500 Dollar am frühen 3. Dezember auf unter 50.000 Dollar am Freitagnachmittag, dann Absturz auf ein Tief von 42.500 Dollar um 23:09 UTC und Erholung auf etwa 45.500 Dollar",
+            "ru": "Линейный график почасовой цены биткоина на Kraken с 3 по 4 декабря 2026 года: снижение примерно с 56 500 долларов рано утром 3 декабря до уровня ниже 50 000 долларов в пятницу днем, затем обвал до минимума 42 500 долларов в 23:09 UTC и отскок примерно до 45 500 долларов",
+            "tr": "Bitcoin'in 3-4 Aralık 2026 tarihlerinde Kraken'deki saatlik fiyatını gösteren çizgi grafik: cuma öğleden sonra 3 Aralık sabahındaki yaklaşık 56.500 dolardan 50.000 doların altına iniyor, ardından 23:09 UTC'de 42.500 dolarlık dibe çakılıp yaklaşık 45.500 dolara toparlanıyor",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 3 hingga 4 Desember 2026, turun dari sekitar 56.500 dolar pada awal 3 Desember ke bawah 50.000 dolar pada Jumat sore, lalu anjlok ke titik terendah 42.500 dolar pada pukul 23.09 UTC sebelum memantul ke sekitar 45.500 dolar",
+            "ja": "2026年12月3〜4日のKrakenでのビットコイン1時間足の折れ線グラフ。12月3日早朝の約5万6500ドルから金曜日の午後に5万ドルを割り込み、23時09分（UTC）に4万2500ドルの安値まで急落した後、約4万5500ドルまで戻した",
+            "ko": "2026년 12월 3~4일 크라켄의 비트코인 시간별 가격 선 그래프. 12월 3일 새벽 약 5만 6,500달러에서 금요일 오후 5만 달러 아래로 내려간 뒤 23시 9분(UTC)에 4만 2,500달러 저점까지 폭락했다가 약 4만 5,500달러로 반등했다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD hourly candles (Dec. 3 to Dec. 4, 2026)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: $3.62 billion in crypto positions were forcibly closed in the 24 hours to Dec. 4, 2026; 86.9% were bets on rising prices, hitting 497,375 traders", {
+            "es": "Tarjeta de datos: se cerraron a la fuerza 3.620 millones de dólares en posiciones cripto en las 24 horas hasta el 4 de diciembre de 2026; el 86,9 % eran apuestas al alza y afectaron a 497.375 operadores",
+            "pt": "Cartão de fatos: US$ 3,62 bilhões em posições cripto foram fechados à força nas 24 horas até 4 de dezembro de 2026; 86,9% eram apostas na alta e atingiram 497.375 traders",
+            "fr": "Carte de faits : 3,62 milliards de dollars de positions crypto ont été clôturées de force sur les 24 heures jusqu'au 4 décembre 2026 ; 86,9 % étaient des paris à la hausse, touchant 497 375 traders",
+            "de": "Faktenkarte: In den 24 Stunden bis zum 4. Dezember 2026 wurden Krypto-Positionen im Wert von 3,62 Milliarden Dollar zwangsweise geschlossen; 86,9 % davon waren Wetten auf steigende Kurse, betroffen waren 497.375 Trader",
+            "ru": "Карточка с фактами: за 24 часа до 4 декабря 2026 года принудительно закрыты криптопозиции на 3,62 млрд долларов; 86,9 % из них были ставками на рост, пострадали 497 375 трейдеров",
+            "tr": "Bilgi kartı: 4 Aralık 2026'ya kadarki 24 saatte 3,62 milyar dolarlık kripto pozisyonu zorla kapatıldı; bunların yüzde 86,9'u yükseliş bahsiydi ve 497.375 yatırımcı etkilendi",
+            "id": "Kartu fakta: posisi kripto senilai 3,62 miliar dolar ditutup paksa dalam 24 jam hingga 4 Desember 2026; 86,9% di antaranya taruhan harga naik, menimpa 497.375 trader",
+            "ja": "ファクトカード：2026年12月4日までの24時間で36.2億ドルの暗号資産ポジションが強制決済された。86.9％が値上がりに賭けたポジションで、49万7375人のトレーダーが影響を受けた",
+            "ko": "팩트 카드: 2026년 12월 4일까지 24시간 동안 36억 2,000만 달러 규모의 암호화폐 포지션이 강제 청산됐다. 86.9%가 상승에 건 포지션이었고 트레이더 49만 7,375명이 영향을 받았다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="TokenPost, Dec. 4, 2026")},
+    ]
+
+
+def build_eth_usdt_flip_dec4():
+    """Bars: market value of ether vs Tether USDT, CoinMarketCap Dec. 3, 2026 snapshot (ETH $196.98B, USDT $172.99B) and
+    CoinMarketCap figures cited by CoinNess on Dec. 4 (USDT $172.48B, ETH $168.28B). Fact card: Kraken ETH/USD low $1,317.29
+    (23:08 UTC), lowest since Jan. 2023 and ~73% below the $4,956.78 record of Aug. 24, 2025 (Binance daily history)."""
+    d = OUT / ETH1317_SLUG
+    chart = make_bar_chart(
+        d / "chart-ether-vs-usdt-market-value-dec-3-4-2026",
+        ["Ether\nDec. 3 snapshot", "Tether USDT\nDec. 3 snapshot", "Ether\nDec. 4 (CoinNess)", "Tether USDT\nDec. 4 (CoinNess)"],
+        [196.98, 172.99, 168.28, 172.48],
+        "Market value: ether vs Tether's USDT (US$ billions, CoinMarketCap data)",
+        colors=["#818cf8", "#26a17b", "#818cf8", "#26a17b"], h=630,
+        value_fmt=lambda v: f"${v:,.2f}B", axis_fmt=lambda x, _p: f"${x:,.0f}B",
+    )
+    fact = make_fact_card(
+        d / "fact-ether-1317-lowest-since-january-2023",
+        "Ether · Dec. 4, 2026",
+        "$1,317",
+        "Friday's low on Kraken: ether's lowest price since January 2023 and about 73% below its record near $4,957 from Aug. 24, 2025.",
+        footer="Sources: Kraken ETH/USD; Binance daily candles (PlainBTC price history)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of market value from CoinMarketCap data: on Dec. 3, 2026, ether was about $196.98 billion and Tether's USDT about $172.99 billion; on Dec. 4, CoinNess cited USDT at $172.48 billion and ether at $168.28 billion", {
+            "es": "Gráfico de barras del valor de mercado con datos de CoinMarketCap: el 3 de diciembre de 2026 ether valía unos 196.980 millones de dólares y el USDT de Tether unos 172.990 millones; el 4 de diciembre, CoinNess citó 172.480 millones para USDT y 168.280 millones para ether",
+            "pt": "Gráfico de barras do valor de mercado com dados da CoinMarketCap: em 3 de dezembro de 2026, o ether valia cerca de US$ 196,98 bilhões e o USDT da Tether cerca de US$ 172,99 bilhões; em 4 de dezembro, a CoinNess citou US$ 172,48 bilhões para o USDT e US$ 168,28 bilhões para o ether",
+            "fr": "Graphique en barres de la valeur de marché selon CoinMarketCap : le 3 décembre 2026, l'ether pesait environ 196,98 milliards de dollars et l'USDT de Tether environ 172,99 milliards ; le 4 décembre, CoinNess citait 172,48 milliards pour l'USDT et 168,28 milliards pour l'ether",
+            "de": "Balkendiagramm des Marktwerts nach CoinMarketCap-Daten: Am 3. Dezember 2026 lag Ether bei etwa 196,98 Milliarden Dollar und Tethers USDT bei etwa 172,99 Milliarden; am 4. Dezember nannte CoinNess 172,48 Milliarden für USDT und 168,28 Milliarden für Ether",
+            "ru": "Столбчатая диаграмма рыночной стоимости по данным CoinMarketCap: 3 декабря 2026 года эфир стоил около 196,98 млрд долларов, а USDT от Tether около 172,99 млрд; 4 декабря CoinNess привел 172,48 млрд для USDT и 168,28 млрд для эфира",
+            "tr": "CoinMarketCap verilerine göre piyasa değeri çubuk grafiği: 3 Aralık 2026'da ether yaklaşık 196,98 milyar dolar, Tether'in USDT'si yaklaşık 172,99 milyar dolardı; 4 Aralık'ta CoinNess USDT için 172,48 milyar, ether için 168,28 milyar dolar aktardı",
+            "id": "Grafik batang nilai pasar dari data CoinMarketCap: pada 3 Desember 2026 ether bernilai sekitar 196,98 miliar dolar dan USDT milik Tether sekitar 172,99 miliar dolar; pada 4 Desember CoinNess mengutip USDT 172,48 miliar dolar dan ether 168,28 miliar dolar",
+            "ja": "CoinMarketCapのデータによる時価総額の棒グラフ。2026年12月3日はイーサが約1969.8億ドル、テザーのUSDTが約1729.9億ドル。12月4日はCoinNessの引用でUSDTが1724.8億ドル、イーサが1682.8億ドル",
+            "ko": "코인마켓캡 데이터 기준 시가총액 막대 그래프. 2026년 12월 3일 이더는 약 1,969억 8,000만 달러, 테더의 USDT는 약 1,729억 9,000만 달러였고, 12월 4일 코인니스는 USDT 1,724억 8,000만 달러, 이더 1,682억 8,000만 달러를 인용했다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="CoinMarketCap snapshot for Dec. 3, 2026; CoinMarketCap figures cited by CoinNess, Dec. 4, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: ether's low of $1,317 on Kraken on Dec. 4, 2026, was its lowest price since January 2023 and about 73% below its record near $4,957 from Aug. 24, 2025", {
+            "es": "Tarjeta de datos: el mínimo de ether de 1.317 dólares en Kraken el 4 de diciembre de 2026 fue su precio más bajo desde enero de 2023 y está alrededor de un 73 % por debajo de su récord de cerca de 4.957 dólares del 24 de agosto de 2025",
+            "pt": "Cartão de fatos: a mínima do ether de US$ 1.317 na Kraken em 4 de dezembro de 2026 foi seu menor preço desde janeiro de 2023 e fica cerca de 73% abaixo do recorde de cerca de US$ 4.957, de 24 de agosto de 2025",
+            "fr": "Carte de faits : le plus bas de l'ether à 1 317 dollars sur Kraken le 4 décembre 2026 est son prix le plus faible depuis janvier 2023, environ 73 % sous son record d'environ 4 957 dollars du 24 août 2025",
+            "de": "Faktenkarte: Das Ether-Tief von 1.317 Dollar auf Kraken am 4. Dezember 2026 war der niedrigste Preis seit Januar 2023 und liegt rund 73 % unter dem Rekord von etwa 4.957 Dollar vom 24. August 2025",
+            "ru": "Карточка с фактами: минимум эфира 1 317 долларов на Kraken 4 декабря 2026 года стал самой низкой ценой с января 2023 года и примерно на 73 % ниже рекорда около 4 957 долларов от 24 августа 2025 года",
+            "tr": "Bilgi kartı: ether'in 4 Aralık 2026'da Kraken'de gördüğü 1.317 dolarlık dip, Ocak 2023'ten bu yana en düşük fiyatı ve 24 Ağustos 2025'teki yaklaşık 4.957 dolarlık rekorunun yaklaşık yüzde 73 altında",
+            "id": "Kartu fakta: harga terendah ether 1.317 dolar di Kraken pada 4 Desember 2026 adalah yang terendah sejak Januari 2023 dan sekitar 73% di bawah rekornya sekitar 4.957 dolar pada 24 Agustus 2025",
+            "ja": "ファクトカード：2026年12月4日のKrakenでのイーサの安値1317ドルは2023年1月以来の安値で、2025年8月24日の最高値約4957ドルを約73％下回る",
+            "ko": "팩트 카드: 2026년 12월 4일 크라켄에서 기록한 이더 저점 1,317달러는 2023년 1월 이후 최저가이며 2025년 8월 24일 기록한 최고가 약 4,957달러보다 약 73% 낮다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Kraken ETH/USD; Binance daily candles via PlainBTC price history")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026": "btc42k1204",
+    "ether-falls-to-1317-tether-usdt-passes-ether-market-value-dec-2026": "eth1317",
     "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026": "btc50k1204",
     "satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026": "satoshi1204",
     "bitcoin-etfs-715-million-outflows-record-4-billion-realized-losses-dec-2026": "etfcap1204",
@@ -9208,7 +9335,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc50k1204":
+    if key == "btc42k1204":
+        figs = build_btc_crash_42500_dec4()
+    elif key == "eth1317":
+        figs = build_eth_usdt_flip_dec4()
+    elif key == "btc50k1204":
         figs = build_btc_below_50k_dec4()
     elif key == "satoshi1204":
         figs = build_satoshi_era_moves_dec4()
