@@ -5303,7 +5303,98 @@ def thumb_eth_usdt_rank_swap():
     ], "note": "Editorial graphic; logos identify the assets only."}
 
 
+def thumb_sc_forecast_cut_40700():
+    """Teal/navy board with Standard Chartered's logo (Wikimedia Commons file, public domain as text logo; trademark of
+    Standard Chartered, shown for identification): end-2026 target $100K -> $60K and 2030 $500K -> $250K as paired bars
+    (Kendrick note, Dec. 4, 2026), plus Saturday's Kraken low $40,702 (Dec. 5, 13:09 UTC)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/0/0c/Standard_Chartered_%282021%29.svg", CACHE/"standard-chartered-2021.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 40, 66), bottom=(4, 14, 26))
+    d = Draw(base)
+    ink, mute, grn, blue, orange, grey = (240, 249, 255), (160, 190, 210), (56, 211, 120), (0, 114, 170), (247, 147, 26), (90, 110, 130)
+    d.rounded_rectangle([18, 14, 236, 62], radius=10, fill=(255, 255, 255))
+    paste_contain(base, logo, (22, 16, 210, 44), pad=3)
+    d = Draw(base)
+    d.text((252, 18), "BITCOIN FORECAST CUT · DEC. 4, 2026", font=font(FONT_B, 12), fill=grn)
+    d.text((252, 36), "Targets halved on AI/quantum risk", font=font(FONT_B, 17), fill=ink)
+    # paired bars, scale 500K -> 200 px
+    y_base, scale = 300, 200 / 500000
+    groups = [("End 2026", 100000, 60000, 40), ("End 2030", 500000, 250000, 200)]
+    for label, old, new, gx in groups:
+        h_old, h_new = old * scale, new * scale
+        d.rounded_rectangle([gx, y_base - h_old, gx + 58, y_base], radius=6, fill=grey)
+        d.rounded_rectangle([gx + 66, y_base - h_new, gx + 124, y_base], radius=6, fill=orange)
+        d.text((gx + 29, y_base - h_old - 18), f"${old//1000}K", font=font(FONT_B, 14), fill=mute, anchor="mm")
+        d.text((gx + 95, y_base - h_new - 18), f"${new//1000}K", font=font(FONT_B, 16), fill=ink, anchor="mm")
+        d.text((gx + 62, y_base + 16), label, font=font(FONT_B, 13), fill=ink, anchor="mm")
+    d.rectangle([28, y_base, 340, y_base + 2], fill=(60, 90, 110))
+    d.rounded_rectangle([40, 82, 52, 94], radius=3, fill=grey); d.text((58, 80), "before", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([112, 82, 124, 94], radius=3, fill=orange); d.text((130, 80), "after", font=font(FONT_R, 12), fill=mute)
+    # right tile: Kraken low
+    d.rounded_rectangle([372, 96, 620, 214], radius=14, fill=(255, 255, 255))
+    d.text((388, 108), "BITCOIN ON KRAKEN · SAT. DEC. 5", font=font(FONT_B, 11), fill=(12, 74, 110))
+    d.text((388, 128), "$40,702", font=font(FONT_B, 44), fill=(185, 28, 28))
+    d.text((388, 184), "low at 13:09 UTC, lowest since Jan. 2024", font=font(FONT_R, 11), fill=(30, 41, 59))
+    d.rounded_rectangle([372, 228, 620, 300], radius=14, fill=(8, 34, 54), outline=blue, width=2)
+    d.text((388, 240), "BANK'S VIEW", font=font(FONT_B, 11), fill=grn)
+    d.text((388, 258), "Old wallets with exposed public", font=font(FONT_R, 12), fill=ink)
+    d.text((388, 276), "keys at risk, not the blockchain", font=font(FONT_R, 12), fill=ink)
+    d.text((22, 330), "Sources: Standard Chartered note (Dec. 4, 2026) via Bitcoin Magazine; Kraken XBT/USD. Logo for identification only.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Standard_Chartered_(2021).svg", "license": "Public domain (text logo, Wikimedia Commons); trademark of Standard Chartered, shown for identification", "url": "https://commons.wikimedia.org/wiki/File:Standard_Chartered_(2021).svg", "credit": "Standard Chartered"},
+        {"file": "Standard Chartered targets (Kendrick note, Dec. 4, 2026)", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000", "credit": "Bitcoin Magazine"},
+        {"file": "Kraken XBT/USD 1-minute OHLC, read Dec. 5, 2026, 14:00 UTC", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+    ], "note": "Editorial graphic; logo shown for identification only, no endorsement by Standard Chartered implied."}
+
+
+def thumb_tmtg_ltv_gauge():
+    """Dark slate/red 'loan-to-value gauge' diagram for Trump Media's $200M Blockchain.com loan: 0-100% LTV bar with
+    the 74% start and cure level, the redacted margin-call zone, the 87% level where the lender may sell, and the $25M
+    margin call tile (Reuters, Dec. 4, 2026; terms per Form 8-K and Bitcoin Magazine). Bitcoin logo (Wikimedia
+    Commons, public domain). No Trump Media or Blockchain.com logo."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(40, 14, 18), bottom=(10, 8, 12))
+    d = Draw(base)
+    ink, mute, red, amber, grn = (254, 242, 242), (210, 180, 180), (239, 68, 68), (251, 191, 36), (52, 211, 153)
+    paste_contain(base, btc, (20, 16, 44, 44), pad=0)
+    d = Draw(base)
+    d.text((74, 18), "TRUMP MEDIA · BLOCKCHAIN.COM LOAN", font=font(FONT_B, 12), fill=amber)
+    d.text((74, 36), "$200M bitcoin-backed loan, margin called", font=font(FONT_B, 19), fill=ink)
+    x0, x1, y0, y1 = 30, 610, 120, 158
+    X = lambda p: x0 + (x1 - x0) * p / 100
+    d.rounded_rectangle([x0, y0, x1, y1], radius=10, fill=(55, 65, 81))
+    d.rounded_rectangle([x0, y0, X(74), y1], radius=10, fill=grn)
+    d.rectangle([X(74), y0, X(87), y1], fill=amber)
+    d.rounded_rectangle([X(87), y0, x1, y1], radius=10, fill=red)
+    d.rectangle([X(87), y0, X(87) + 10, y1], fill=red)
+    for p, lab, col in ((74, "74%: start, and level to restore", grn), (87, "87%: lender may sell bitcoin", red)):
+        d.rectangle([X(p) - 1, y0 - 10, X(p) + 1, y1 + 10], fill=ink)
+    d.text((X(74) - 4, y0 - 26), "74%", font=font(FONT_B, 14), fill=grn, anchor="ra")
+    d.text((X(87) + 4, y0 - 26), "87%", font=font(FONT_B, 14), fill=red)
+    d.text((X(80.5), y1 + 14), "margin call zone", font=font(FONT_R, 11), fill=amber, anchor="ma")
+    d.text((x0, y1 + 14), "0% LTV", font=font(FONT_R, 11), fill=mute)
+    d.text((x1, y1 + 14), "100%", font=font(FONT_R, 11), fill=mute, anchor="ra")
+    d.text((x0, 86), "LOAN-TO-VALUE (LOAN ÷ BITCOIN COLLATERAL)", font=font(FONT_B, 11), fill=mute)
+    d.rounded_rectangle([30, 200, 300, 304], radius=14, fill=(255, 255, 255))
+    d.text((46, 212), "MARGIN CALL MET · DEC. 4", font=font(FONT_B, 12), fill=(127, 29, 29))
+    d.text((46, 232), "$25M", font=font(FONT_B, 48), fill=(185, 28, 28))
+    d.text((46, 284), "sent to Blockchain.com (Reuters)", font=font(FONT_R, 11), fill=(60, 30, 30))
+    d.rounded_rectangle([316, 200, 610, 304], radius=14, fill=(30, 12, 16), outline=amber, width=2)
+    d.text((332, 212), "AFTER A MARGIN CALL", font=font(FONT_B, 12), fill=amber)
+    for i, line in enumerate(["12 hours to add collateral or repay,", "back down to 74% LTV.", "Rate 8.15% a year, no price hedge", "when funded on Nov. 30, 2026."]):
+        d.text((332, 234 + i * 17), line, font=font(FONT_R, 12), fill=ink)
+    d.text((30, 314), "Sources: Reuters (Dec. 4, 2026); Trump Media Form 8-K; Bitcoin Magazine. Margin-call trigger is redacted in the filing.", font=font(FONT_R, 8.5), fill=mute)
+    d.text((30, 327), "Logo: Bitcoin (Wikimedia Commons, public domain).", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Reuters via Investing.com, Dec. 4, 2026", "license": "Facts cited", "url": "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307", "credit": "Reuters"},
+        {"file": "Trump Media Form 8-K (loan agreements)", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm", "credit": "SEC EDGAR"},
+        {"file": "Bitcoin Magazine, Dec. 4, 2026", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan", "credit": "Bitcoin Magazine"},
+    ], "note": "Editorial diagram; no company logo; the margin-call trigger between 74% and 87% is redacted, so that zone is schematic."}
+
+
 BUILDERS = {
+    "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026": thumb_sc_forecast_cut_40700,
+    "trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-dec-2026": thumb_tmtg_ltv_gauge,
     "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026": thumb_btc_crash_42500_candles,
     "ether-falls-to-1317-tether-usdt-passes-ether-market-value-dec-2026": thumb_eth_usdt_rank_swap,
     "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026": thumb_btc_below_50k_two_years,

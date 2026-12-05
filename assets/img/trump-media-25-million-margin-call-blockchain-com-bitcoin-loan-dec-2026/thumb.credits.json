@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain (logo)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "Reuters via Investing.com, Dec. 4, 2026",
+      "license": "Facts cited",
+      "url": "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307",
+      "credit": "Reuters"
+    },
+    {
+      "file": "Trump Media Form 8-K (loan agreements)",
+      "license": "Facts cited",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+      "credit": "SEC EDGAR"
+    },
+    {
+      "file": "Bitcoin Magazine, Dec. 4, 2026",
+      "license": "Facts cited",
+      "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+      "credit": "Bitcoin Magazine"
+    }
+  ],
+  "note": "Editorial diagram; no company logo; the margin-call trigger between 74% and 87% is redacted, so that zone is schematic.",
+  "slug": "trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-dec-2026",
+  "generated": "2026-12-05T14:05Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

@@ -9177,7 +9177,154 @@ def build_eth_usdt_flip_dec4():
     ]
 
 
+BTC407_SLUG = "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026"
+TMTGMC_SLUG = "trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-dec-2026"
+
+
+def build_btc_40700_sc_dec5():
+    """Kraken XBT/USD hourly candles Dec. 4 00:00 UTC to Dec. 5 14:00 UTC (frozen JSON read Dec. 5, 2026, 14:00 UTC):
+    close line + high/low band, lows $42,500 (Dec. 4 23:09 UTC) and $40,702.6 (Dec. 5 13:09 UTC, 1-minute candle).
+    Grouped bars: Standard Chartered year-end bitcoin targets 2026 to 2030, old vs new (Kendrick note, Dec. 4, 2026,
+    via Bitcoin Magazine / Investing.com / Bitcoin.com News)."""
+    from datetime import datetime, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTC407_SLUG
+    data = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec4-5-2026.json").read_text())
+    rows = [(int(r[0]), float(r[1]), float(r[2]), float(r[3]), float(r[4])) for r in data["result"]["XXBTZUSD"]]
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, hourly, Dec. 4 to Dec. 5, 2026 (US$, times in UTC)")
+    ax.fill_between(xs, [r[3] for r in rows], [r[2] for r in rows], color="#f59e0b", alpha=0.22, linewidth=0)
+    ax.plot(xs, [r[4] for r in rows], color="#f59e0b", linewidth=2.6)
+    lo1 = datetime(2026, 12, 4, 23, 9, tzinfo=timezone.utc)
+    lo2 = datetime(2026, 12, 5, 13, 9, tzinfo=timezone.utc)
+    ax.scatter([lo1, lo2], [42500, 40702.6], color="#ef4444", s=80, zorder=5)
+    ax.annotate("Fri. 23:09 UTC: $42,500", (lo1, 42500), xytext=(xs[8], 43300),
+                color="#fecaca", fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.annotate("Sat. 13:09 UTC (8:09 a.m. ET):\n$40,702 on Kraken", (lo2, 40702.6), xytext=(xs[22], 47600),
+                color="#fecaca", fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.axhline(50000, color="#94a3b8", linewidth=1.2, linestyle="--")
+    ax.text(xs[1], 50300, "$50,000", color="#cbd5e1", fontsize=11)
+    ax.set_ylim(39500, 54500)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d %H:%M", tz=timezone.utc))
+    fig.text(0.01, 0.01, "Data: Kraken XBT/USD hourly OHLC (shaded band = hourly high to low), read Dec. 5, 2026, 14:00 UTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-4-5-2026-low-40702")
+
+    years = ["2026", "2027", "2028", "2029", "2030"]
+    old = [100000, 200000, 300000, 400000, 500000]
+    new = [60000, 100000, 150000, 200000, 250000]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Standard Chartered's year-end bitcoin targets: before and after Dec. 4, 2026")
+    ax.set_axisbelow(True)
+    xi = np.arange(len(years)); bw = 0.38
+    b1 = ax.bar(xi - bw / 2, old, bw, color="#475569", label="Previous target")
+    b2 = ax.bar(xi + bw / 2, new, bw, color="#f7931a", label="New target (Dec. 4, 2026)")
+    for bars in (b1, b2):
+        for bar in bars:
+            v = bar.get_height()
+            ax.text(bar.get_x() + bar.get_width() / 2, v + 6000, f"${v/1000:,.0f}K", ha="center", va="bottom",
+                    color="#e2e8f0", fontsize=12, fontweight="bold")
+    ax.set_xticks(xi, [f"End of {y}" for y in years])
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.set_ylim(0, 560000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x/1000:,.0f}K")
+    leg = ax.legend(loc="upper left", frameon=False, fontsize=12)
+    for t in leg.get_texts(): t.set_color("#e2e8f0")
+    fig.text(0.01, 0.01, "Source: Standard Chartered research note by Geoff Kendrick, Dec. 4, 2026, as reported by Bitcoin Magazine and Investing.com", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    targets = save_image(Image.open(buf).convert("RGB"), d / "chart-standard-chartered-bitcoin-targets-2026-2030-old-vs-new")
+    return [
+        {"id": "targets", "file": targets.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Standard Chartered's year-end bitcoin targets before and after its Dec. 4, 2026 note: 2026 cut to $60,000 from $100,000, 2027 to $100,000 from $200,000, 2028 to $150,000 from $300,000, 2029 to $200,000 from $400,000 and 2030 to $250,000 from $500,000", {
+            "es": "Gráfico de barras con los objetivos de bitcoin de Standard Chartered para fin de año antes y después de su nota del 4 de diciembre de 2026: 2026 baja a 60.000 dólares desde 100.000, 2027 a 100.000 desde 200.000, 2028 a 150.000 desde 300.000, 2029 a 200.000 desde 400.000 y 2030 a 250.000 desde 500.000",
+            "pt": "Gráfico de barras com as metas de fim de ano do Standard Chartered para o bitcoin antes e depois da nota de 4 de dezembro de 2026: 2026 cai para US$ 60.000 de US$ 100.000, 2027 para US$ 100.000 de US$ 200.000, 2028 para US$ 150.000 de US$ 300.000, 2029 para US$ 200.000 de US$ 400.000 e 2030 para US$ 250.000 de US$ 500.000",
+            "fr": "Graphique en barres des objectifs de fin d'année de Standard Chartered pour le bitcoin avant et après sa note du 4 décembre 2026 : 2026 ramené à 60 000 dollars contre 100 000, 2027 à 100 000 contre 200 000, 2028 à 150 000 contre 300 000, 2029 à 200 000 contre 400 000 et 2030 à 250 000 contre 500 000",
+            "de": "Balkendiagramm der Bitcoin-Jahresendziele von Standard Chartered vor und nach der Studie vom 4. Dezember 2026: 2026 gesenkt auf 60.000 von 100.000 Dollar, 2027 auf 100.000 von 200.000, 2028 auf 150.000 von 300.000, 2029 auf 200.000 von 400.000 und 2030 auf 250.000 von 500.000",
+            "ru": "Столбчатая диаграмма прогнозов Standard Chartered по биткоину на конец года до и после записки от 4 декабря 2026 года: 2026 год снижен до 60 000 долларов со 100 000, 2027 год до 100 000 с 200 000, 2028 год до 150 000 с 300 000, 2029 год до 200 000 с 400 000 и 2030 год до 250 000 с 500 000",
+            "tr": "Standard Chartered'ın 4 Aralık 2026 notundan önceki ve sonraki yıl sonu bitcoin hedeflerini gösteren çubuk grafik: 2026 hedefi 100.000 dolardan 60.000 dolara, 2027 hedefi 200.000'den 100.000'e, 2028 hedefi 300.000'den 150.000'e, 2029 hedefi 400.000'den 200.000'e ve 2030 hedefi 500.000'den 250.000 dolara indirildi",
+            "id": "Grafik batang target bitcoin akhir tahun dari Standard Chartered sebelum dan sesudah catatan 4 Desember 2026: 2026 dipangkas menjadi 60.000 dolar dari 100.000, 2027 menjadi 100.000 dari 200.000, 2028 menjadi 150.000 dari 300.000, 2029 menjadi 200.000 dari 400.000, dan 2030 menjadi 250.000 dari 500.000",
+            "ja": "2026年12月4日のレポート前後のスタンダードチャータードによるビットコイン年末予想の棒グラフ。2026年は10万ドルから6万ドル、2027年は20万ドルから10万ドル、2028年は30万ドルから15万ドル、2029年は40万ドルから20万ドル、2030年は50万ドルから25万ドルに引き下げ",
+            "ko": "2026년 12월 4일 보고서 전후 스탠다드차타드의 연말 비트코인 목표가 막대 그래프. 2026년은 10만 달러에서 6만 달러로, 2027년은 20만 달러에서 10만 달러로, 2028년은 30만 달러에서 15만 달러로, 2029년은 40만 달러에서 20만 달러로, 2030년은 50만 달러에서 25만 달러로 하향",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Standard Chartered note, Dec. 4, 2026, via Bitcoin Magazine and Investing.com")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken from Dec. 4 to Dec. 5, 2026, falling from about $52,800 to a low of $42,500 at 23:09 UTC on Friday, bouncing to about $45,000 and then sliding to a new low of $40,702 at 13:09 UTC on Saturday before recovering to about $42,200", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken del 4 al 5 de diciembre de 2026: cae de unos 52.800 dólares a un mínimo de 42.500 dólares a las 23:09 UTC del viernes, rebota a unos 45.000 dólares y luego baja a un nuevo mínimo de 40.702 dólares a las 13:09 UTC del sábado antes de recuperarse a unos 42.200 dólares",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken de 4 a 5 de dezembro de 2026: cai de cerca de US$ 52.800 para a mínima de US$ 42.500 às 23h09 UTC de sexta-feira, volta a cerca de US$ 45.000 e depois desce a uma nova mínima de US$ 40.702 às 13h09 UTC de sábado, antes de se recuperar para cerca de US$ 42.200",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken du 4 au 5 décembre 2026 : il passe d'environ 52 800 dollars à un plus bas de 42 500 dollars à 23 h 09 UTC vendredi, rebondit vers 45 000 dollars, puis glisse à un nouveau plus bas de 40 702 dollars à 13 h 09 UTC samedi avant de remonter vers 42 200 dollars",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses auf Kraken vom 4. bis 5. Dezember 2026: Rückgang von etwa 52.800 Dollar auf ein Tief von 42.500 Dollar um 23:09 UTC am Freitag, Erholung auf etwa 45.000 Dollar, dann ein neues Tief von 40.702 Dollar um 13:09 UTC am Samstag und Erholung auf etwa 42.200 Dollar",
+            "ru": "Линейный график почасовой цены биткоина на Kraken с 4 по 5 декабря 2026 года: падение примерно с 52 800 долларов до минимума 42 500 долларов в 23:09 UTC в пятницу, отскок примерно до 45 000 долларов, затем новый минимум 40 702 доллара в 13:09 UTC в субботу и восстановление примерно до 42 200 долларов",
+            "tr": "Bitcoin'in 4-5 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: yaklaşık 52.800 dolardan cuma 23:09 UTC'de 42.500 dolarlık dibe iniyor, yaklaşık 45.000 dolara toparlanıyor, ardından cumartesi 13:09 UTC'de 40.702 dolarlık yeni dibe kayıp yaklaşık 42.200 dolara dönüyor",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 4 hingga 5 Desember 2026, turun dari sekitar 52.800 dolar ke titik terendah 42.500 dolar pada pukul 23.09 UTC hari Jumat, memantul ke sekitar 45.000 dolar, lalu merosot ke titik terendah baru 40.702 dolar pada pukul 13.09 UTC hari Sabtu sebelum pulih ke sekitar 42.200 dolar",
+            "ja": "2026年12月4〜5日のKrakenでのビットコイン1時間足の折れ線グラフ。約5万2800ドルから金曜日23時09分（UTC）に4万2500ドルの安値まで下げ、約4万5000ドルまで戻した後、土曜日13時09分（UTC）に4万702ドルの新安値を付け、約4万2200ドルまで回復した",
+            "ko": "2026년 12월 4~5일 크라켄의 비트코인 시간별 가격 선 그래프. 약 5만 2,800달러에서 금요일 23시 9분(UTC) 4만 2,500달러 저점까지 내려간 뒤 약 4만 5,000달러로 반등했고, 토요일 13시 9분(UTC) 4만 702달러의 새 저점을 찍은 뒤 약 4만 2,200달러로 회복했다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD hourly candles (Dec. 4 to Dec. 5, 2026)")},
+    ]
+
+
+def build_tmtg_margin_call_dec5():
+    """Compare card of Trump Media's two Nov. 30, 2026 bitcoin-backed loans (Form 8-K: Coinbase $250M, fed funds upper
+    bound + 1.50%, 70% initial LTV, put/call collar; Blockchain.com $200M, 8.15%, 74% initial LTV, no collar) and a fact
+    card of the $25M margin call (Reuters, Dec. 4, 2026; 12-hour cure to 74%, 87% liquidation LTV per Bitcoin Magazine)."""
+    d = OUT / TMTGMC_SLUG
+    cmp_ = make_compare_card(
+        d / "compare-trump-media-coinbase-vs-blockchain-com-bitcoin-loans",
+        "Trump Media's two bitcoin-backed loans (Nov. 30, 2026)",
+        "Coinbase", "Blockchain.com",
+        [
+            ("Amount", "$250 million", "$200 million"),
+            ("Rate, start LTV", "Fed funds upper bound + 1.50%; 70%", "8.15% a year; 74%"),
+            ("Price hedge", "Yes: options collar", "None when funded; $25M margin call on Dec. 4"),
+        ],
+        footer="Sources: Trump Media Form 8-K (SEC); Reuters; Bitcoin Magazine",
+    )
+    fact = make_fact_card(
+        d / "fact-25-million-margin-call-200-million-blockchain-com-loan",
+        "Margin call · Dec. 4, 2026",
+        "$25 million",
+        "Sent by Trump Media to Blockchain.com on a $200 million bitcoin-backed loan. 12 hours to restore 74% LTV; lender may sell at 87%.",
+        footer="Sources: Reuters, Dec. 4, 2026; loan terms via SEC filing and Bitcoin Magazine",
+    )
+    return [
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card of Trump Media's two bitcoin-backed loans from Nov. 30, 2026: Coinbase lent $250 million at the federal funds upper bound plus 1.50% with a 70% starting loan-to-value ratio and an options collar; Blockchain.com lent $200 million at 8.15% a year with a 74% starting ratio and no hedge when funded, and issued a $25 million margin call on Dec. 4", {
+            "es": "Tarjeta comparativa de los dos préstamos respaldados por bitcoin de Trump Media del 30 de noviembre de 2026: Coinbase prestó 250 millones de dólares al límite superior de la tasa de fondos federales más 1,50 %, con una relación préstamo-valor inicial del 70 % y un collar de opciones; Blockchain.com prestó 200 millones al 8,15 % anual, con una relación inicial del 74 % y sin cobertura al desembolsarse, y emitió una llamada de margen de 25 millones el 4 de diciembre",
+            "pt": "Cartão comparativo dos dois empréstimos garantidos por bitcoin da Trump Media, de 30 de novembro de 2026: a Coinbase emprestou US$ 250 milhões ao teto da taxa de fundos federais mais 1,50%, com relação empréstimo-valor inicial de 70% e um collar de opções; a Blockchain.com emprestou US$ 200 milhões a 8,15% ao ano, com relação inicial de 74% e sem proteção na liberação, e fez uma chamada de margem de US$ 25 milhões em 4 de dezembro",
+            "fr": "Fiche comparative des deux prêts garantis par du bitcoin de Trump Media du 30 novembre 2026 : Coinbase a prêté 250 millions de dollars au plafond du taux des fonds fédéraux plus 1,50 %, avec un ratio prêt/valeur initial de 70 % et un tunnel d'options ; Blockchain.com a prêté 200 millions à 8,15 % par an, avec un ratio initial de 74 % et sans couverture au versement, et a lancé un appel de marge de 25 millions le 4 décembre",
+            "de": "Vergleichskarte der zwei bitcoinbesicherten Kredite von Trump Media vom 30. November 2026: Coinbase lieh 250 Millionen Dollar zur Obergrenze des Leitzinses plus 1,50 % mit 70 % anfänglichem Beleihungsgrad und einem Options-Collar; Blockchain.com lieh 200 Millionen zu 8,15 % pro Jahr mit 74 % anfänglichem Beleihungsgrad und ohne Absicherung bei Auszahlung und stellte am 4. Dezember einen Margin Call über 25 Millionen",
+            "ru": "Карточка сравнения двух кредитов Trump Media под залог биткоина от 30 ноября 2026 года: Coinbase выдала 250 млн долларов под верхнюю границу ставки ФРС плюс 1,50 % с начальным соотношением кредита к залогу 70 % и опционным колларом; Blockchain.com выдала 200 млн под 8,15 % годовых с начальным соотношением 74 % и без хеджирования на момент выдачи, а 4 декабря выставила маржин-колл на 25 млн",
+            "tr": "Trump Media'nın 30 Kasım 2026 tarihli iki bitcoin teminatlı kredisini karşılaştıran kart: Coinbase, federal fon oranı üst sınırı artı yüzde 1,50 faizle, yüzde 70 başlangıç kredi/değer oranı ve opsiyon collar'ı ile 250 milyon dolar verdi; Blockchain.com yıllık yüzde 8,15 faizle, yüzde 74 başlangıç oranıyla ve kullandırımda korumasız 200 milyon dolar verdi, 4 Aralık'ta 25 milyon dolarlık teminat çağrısı yaptı",
+            "id": "Kartu perbandingan dua pinjaman berjaminan bitcoin milik Trump Media per 30 November 2026: Coinbase meminjamkan 250 juta dolar dengan bunga batas atas suku bunga dana federal ditambah 1,50%, rasio pinjaman terhadap nilai awal 70% dan collar opsi; Blockchain.com meminjamkan 200 juta dolar dengan bunga 8,15% per tahun, rasio awal 74% dan tanpa lindung nilai saat dicairkan, lalu mengirim margin call 25 juta dolar pada 4 Desember",
+            "ja": "2026年11月30日のトランプ・メディアのビットコイン担保ローン2件の比較カード。Coinbaseはフェデラルファンド金利の上限に1.50％を上乗せした金利、当初LTV70％、オプションのカラー付きで2億5000万ドルを融資。Blockchain.comは年8.15％、当初LTV74％、実行時ヘッジなしで2億ドルを融資し、12月4日に2500万ドルのマージンコールを出した",
+            "ko": "2026년 11월 30일 트럼프 미디어의 비트코인 담보 대출 2건 비교 카드. 코인베이스는 연방기금금리 상단에 1.50%를 더한 금리, 초기 LTV 70%, 옵션 칼라를 붙여 2억 5,000만 달러를 빌려줬고, 블록체인닷컴은 연 8.15%, 초기 LTV 74%, 실행 당시 헤지 없이 2억 달러를 빌려준 뒤 12월 4일 2,500만 달러 마진콜을 냈다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Trump Media Form 8-K (SEC EDGAR); Reuters; Bitcoin Magazine")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: on Dec. 4, 2026, Trump Media sent $25 million to Blockchain.com to meet a margin call on a $200 million bitcoin-backed loan; it has 12 hours to restore a 74% loan-to-value ratio, and the lender may sell the collateral at 87%", {
+            "es": "Tarjeta de datos: el 4 de diciembre de 2026, Trump Media envió 25 millones de dólares a Blockchain.com para cubrir una llamada de margen sobre un préstamo de 200 millones respaldado por bitcoin; tiene 12 horas para restablecer una relación préstamo-valor del 74 % y el prestamista puede vender la garantía al 87 %",
+            "pt": "Cartão de fatos: em 4 de dezembro de 2026, a Trump Media enviou US$ 25 milhões à Blockchain.com para cobrir uma chamada de margem sobre um empréstimo de US$ 200 milhões garantido por bitcoin; ela tem 12 horas para restabelecer a relação empréstimo-valor de 74%, e o credor pode vender a garantia a 87%",
+            "fr": "Carte de faits : le 4 décembre 2026, Trump Media a envoyé 25 millions de dollars à Blockchain.com pour répondre à un appel de marge sur un prêt de 200 millions garanti par du bitcoin ; elle dispose de 12 heures pour revenir à un ratio prêt/valeur de 74 %, et le prêteur peut vendre la garantie à 87 %",
+            "de": "Faktenkarte: Am 4. Dezember 2026 überwies Trump Media 25 Millionen Dollar an Blockchain.com, um einen Margin Call auf einen bitcoinbesicherten Kredit über 200 Millionen zu erfüllen; das Unternehmen hat 12 Stunden, um wieder einen Beleihungsgrad von 74 % herzustellen, und der Kreditgeber darf die Sicherheiten bei 87 % verkaufen",
+            "ru": "Карточка с фактами: 4 декабря 2026 года Trump Media перевела Blockchain.com 25 млн долларов по маржин-коллу на кредит в 200 млн под залог биткоина; у компании есть 12 часов, чтобы вернуть соотношение кредита к залогу к 74 %, а при 87 % кредитор может продать залог",
+            "tr": "Bilgi kartı: Trump Media, 4 Aralık 2026'da bitcoin teminatlı 200 milyon dolarlık kredideki teminat çağrısını karşılamak için Blockchain.com'a 25 milyon dolar gönderdi; yüzde 74 kredi/değer oranına dönmek için 12 saati var ve oran yüzde 87'ye ulaşırsa borç veren teminatı satabilir",
+            "id": "Kartu fakta: pada 4 Desember 2026 Trump Media mengirim 25 juta dolar ke Blockchain.com untuk memenuhi margin call atas pinjaman berjaminan bitcoin senilai 200 juta dolar; perusahaan punya 12 jam untuk memulihkan rasio pinjaman terhadap nilai 74%, dan pemberi pinjaman boleh menjual jaminan pada 87%",
+            "ja": "ファクトカード：2026年12月4日、トランプ・メディアはビットコイン担保の2億ドルのローンに対するマージンコールに応じ、Blockchain.comに2500万ドルを送金した。12時間以内にLTVを74％に戻す必要があり、87％に達すると貸し手は担保を売却できる",
+            "ko": "팩트 카드: 2026년 12월 4일 트럼프 미디어는 비트코인 담보 2억 달러 대출의 마진콜에 대응해 블록체인닷컴에 2,500만 달러를 보냈다. 12시간 안에 LTV를 74%로 되돌려야 하며, 87%에 이르면 대출기관이 담보를 매각할 수 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Reuters, Dec. 4, 2026; Trump Media Form 8-K; Bitcoin Magazine")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026": "btc407sc1205",
+    "trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-dec-2026": "tmtgmc1205",
     "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026": "btc42k1204",
     "ether-falls-to-1317-tether-usdt-passes-ether-market-value-dec-2026": "eth1317",
     "bitcoin-falls-below-50000-first-time-since-august-2024-dec-2026": "btc50k1204",
@@ -9335,7 +9482,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc42k1204":
+    if key == "btc407sc1205":
+        figs = build_btc_40700_sc_dec5()
+    elif key == "tmtgmc1205":
+        figs = build_tmtg_margin_call_dec5()
+    elif key == "btc42k1204":
         figs = build_btc_crash_42500_dec4()
     elif key == "eth1317":
         figs = build_eth_usdt_flip_dec4()
