@@ -1,0 +1,56 @@
+title: Bitcoin bounces toward $45,000 after OpenAI and Anthropic say AI-found encryption flaws are no immediate threat
+page_title: Bitcoin bounces as OpenAI and Anthropic say encryption flaws are no immediate threat
+description: OpenAI and Anthropic said on Dec. 5, 2026, that unreleased AI models found weaknesses in some internet encryption, but not an immediate threat. Bitcoin jumped from about $43,300 to nearly $45,000 on Kraken.
+og_description: In a joint statement, OpenAI and Anthropic said the encryption weaknesses their AI models found have always existed and do not affect post-quantum standards. Bitcoin rose to $44,999.90 on Kraken.
+label: Market news
+summary: OpenAI and Anthropic said on Saturday, Dec. 5, that their unreleased AI models found weaknesses in some of the encryption that protects the internet, but that the flaws are not an immediate threat. Bitcoin climbed from about $43,300 to $44,999.90 on Kraken after the statement.
+===
+
+OpenAI and Anthropic, two of the largest U.S. artificial intelligence companies, published a joint statement on Saturday, Dec. 5, 2026, saying researchers at both firms separately found weaknesses in some of the cryptography that protects the internet while testing AI models that have not been released yet. The [statement](L1) says the weaknesses "are in the underlying mathematics and have always existed," and that they "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public."
+
+Bitcoin reacted within minutes. Anthropic posted the statement on X at 12:21 p.m. ET, [MLQ.ai](L3) reported. On [Kraken](L6), bitcoin traded at $43,288 in the minute before and reached $44,593 four minutes later. It peaked at <strong>$44,999.90</strong> at 12:43 p.m. ET, then eased to about $43,400 by 2 p.m. ET. Earlier on Saturday it had touched $40,702 on Kraken, a level [CNBC](L4) said had not been seen since January 2024.
+
+!takeaways
+- OpenAI and Anthropic said their unreleased AI models found weaknesses in some internet encryption, but called them no immediate threat to the public.
+- The companies say the flaws do not affect NIST's post-quantum standards, and they are moving their own systems to post-quantum cryptography in the first half of 2027.
+- Bitcoin rose from about $43,300 to a high of $44,999.90 on Kraken after the statement, hours after a low of $40,702.
+- The statement does not name the affected encryption systems and does not mention bitcoin.
+
+## What the two companies said
+
+Both companies "promptly reported these weaknesses to the US government," the statement says, and worked with officials on what to disclose and when. It says the government referred to these discoveries in its Dec. 2 announcement, when the National Security Agency advised an immediate move to post-quantum cryptography. That warning helped set off this week's sell-off in bitcoin.
+
+The companies say they support speeding up that move, because the new post-quantum standards "rely on different math principles that do not share the same weaknesses." They add that the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography. OpenAI and Anthropic are bringing forward the migration of their own systems "from several years out to the first half of 2027," with critical systems finishing earlier. They have restricted access to the findings and are not publishing their methods or exact timelines.
+
+!figure:chart
+
+## Why bitcoin traders cared
+
+Bitcoin uses digital signatures based on elliptic-curve math to prove who owns which coins. The statement does not name elliptic-curve cryptography, RSA or any other scheme, MLQ.ai noted. Still, fear that AI or quantum computers could weaken this kind of math has weighed on prices all week. Bitcoin was down around 25% for the week, and more than $4.48 billion of crypto positions were liquidated over 24 hours, according to CoinGlass data cited by [CoinDesk](L2).
+
+CoinDesk also reported that OpenAI scientist Dan Roberts and Chief Research Officer Mark Chen denied claims by investor Martin Shkreli that the company had briefed U.S. intelligence on a breakthrough that would let ordinary computers do the work of quantum computers.
+
+On Friday, Standard Chartered cut its year-end bitcoin forecast to $60,000 from $100,000, citing these risks to older wallets. The bank's Geoffrey Kendrick estimated that about 2 million BTC sit in self-custody wallets whose public keys are already visible on the blockchain.
+
+!figure:fact
+
+!mid_cta
+
+## What it means for you
+
+Nothing in the statement says that bitcoin's cryptography has been broken, and no practical attack on bitcoin signatures has been publicly shown, [Investing.com](L5) noted. The risk analysts talk about most concerns coins in older addresses whose public keys are already visible. Bitcoin developers are working on post-quantum upgrade proposals, but any change to the network would take time.
+
+If you are new, avoid acting on social media rumors in a fast market. Prices can swing by thousands of dollars in minutes, as Saturday showed. If you decide to buy, small amounts on a regulated U.S. exchange such as [Coinbase](REF) are one option, and keeping your recovery phrase offline matters more than timing the market. This is not financial advice.
+
+## What to watch next
+
+- Whether the U.S. government or the two companies say which encryption systems are affected.
+- Draft post-quantum upgrade proposals from bitcoin developers, targeted for the end of January 2027.
+- Whether bitcoin holds above $40,000 after this week's lows.
+- Spot bitcoin ETF flows when U.S. markets reopen on Monday.
+
+!soft: Background: [Bitcoin falls to $40,700 as Standard Chartered halves its price forecasts](/articles/bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026).
+
+!end_cta
+
+!disclosure

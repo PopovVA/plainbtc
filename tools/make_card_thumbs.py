@@ -5392,7 +5392,90 @@ def thumb_tmtg_ltv_gauge():
     ], "note": "Editorial diagram; no company logo; the margin-call trigger between 74% and 87% is redacted, so that zone is schematic."}
 
 
+def thumb_oai_ant_crypto_statement():
+    """Dark teal card: Kraken XBT/USD 1-minute closes Dec. 5, 2026 07:01-19:01 UTC (frozen JSON) as a sparkline with
+    the 12:21 p.m. ET statement marker, plus a three-step strip: Dec. 2 NSA advice, Dec. 5 joint statement quote,
+    H1 2027 labs' own migration. Text only from the OpenAI/Anthropic statement and Kraken. No company logos."""
+    rows = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1m-dec5-2026-pm.json").read_text())["result"]["XXBTZUSD"]
+    rows = [(int(r[0]), float(r[4])) for r in rows][::5]
+    base = gradient_bg(top=(6, 48, 52), bottom=(4, 14, 20))
+    d = Draw(base)
+    ink, mute, teal, amber, red = (236, 254, 255), (165, 214, 214), (45, 212, 191), (251, 191, 36), (248, 113, 113)
+    d.text((24, 18), "OPENAI + ANTHROPIC · JOINT STATEMENT · DEC. 5, 2026", font=font(FONT_B, 12), fill=teal)
+    d.text((24, 38), "\"Not an immediate threat to the public\"", font=font(FONT_B, 21), fill=ink)
+    x0, x1, y0, y1 = 24, 616, 84, 214
+    lo, hi = 40500, 45200
+    t0, t1 = rows[0][0], rows[-1][0]
+    X = lambda t: x0 + (x1 - x0) * (t - t0) / (t1 - t0)
+    Y = lambda v: y1 - (y1 - y0) * (v - lo) / (hi - lo)
+    d.rounded_rectangle([x0 - 8, y0 - 8, x1 + 8, y1 + 8], radius=10, fill=(5, 30, 34))
+    pts = [(X(t), Y(v)) for t, v in rows]
+    d.line(pts, fill=amber, width=3)
+    st = 1796491260  # 2026-12-05 17:21 UTC
+    d.line([(X(st), y0 - 4), (X(st), y1 + 4)], fill=teal, width=2)
+    d.text((X(st) - 6, y1 - 16), "12:21 p.m. ET statement", font=font(FONT_B, 11), fill=teal, anchor="ra")
+    d.text((x0 + 4, y1 - 16), "BTC on Kraken, Dec. 5: low $40,702", font=font(FONT_R, 11), fill=(254, 202, 202))
+    d.text((x1 - 4, y0 + 2), "high $44,999.90", font=font(FONT_B, 11), fill=(167, 243, 208), anchor="ra")
+    tiles = [("DEC. 2", "NSA advises an immediate", "move to post-quantum", red),
+             ("DEC. 5", "Flaws \"have always existed\";", "NIST PQC not affected", teal),
+             ("FIRST HALF 2027", "Labs move their own", "systems to post-quantum", amber)]
+    for i, (tag, a, b, col) in enumerate(tiles):
+        x = 24 + i * 200
+        d.rounded_rectangle([x, 236, x + 188, 314], radius=12, fill=(8, 36, 40), outline=col, width=2)
+        d.text((x + 12, 246), tag, font=font(FONT_B, 11), fill=col)
+        d.text((x + 12, 266), a, font=font(FONT_R, 11), fill=ink)
+        d.text((x + 12, 284), b, font=font(FONT_R, 11), fill=mute)
+    d.text((24, 328), "Sources: OpenAI and Anthropic joint statement (Dec. 5, 2026); Kraken XBT/USD 1-minute data; statement time per MLQ.ai.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Joint statement from OpenAI and Anthropic on recent advances in cryptography", "license": "Facts cited", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/", "credit": "OpenAI and Anthropic"},
+        {"file": "Kraken XBT/USD 1-minute OHLC, read Dec. 5, 2026, 19:01 UTC (tools/data/kraken-XBTUSD-1m-dec5-2026-pm.json)", "license": "Market data", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+        {"file": "MLQ.ai, Dec. 5, 2026 (statement posted 12:21 p.m. ET)", "license": "Facts cited", "url": "https://mlq.ai/news/anthropic-and-openai-say-unreleased-ai-models-found-encryption-flaws/", "credit": "MLQ.ai"},
+    ], "note": "Editorial chart and diagram; no company logos used."}
+
+
+def thumb_cftc_public_interest_final_rule():
+    """Turf-green card: CFTC seal (Wikimedia Commons, public domain) and the five activities named in CEA 5c(c)(5)(C)
+    covered by the Dec. 4, 2026 final rule, with the review deadlines (10 days to start, 90-day review, effective 60 days
+    after Federal Register publication), per the CFTC release 9334-26 and final rule text."""
+    cftc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/3/3e/Commodity_Futures_Trading_Commission_seal.svg", CACHE/"cftc-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(10, 62, 36), bottom=(4, 20, 12))
+    d = Draw(base)
+    ink, mute, lime, gold = (240, 253, 244), (187, 230, 200), (134, 239, 172), (250, 204, 21)
+    # pitch lines
+    for x in (160, 320, 480):
+        d.line([(x, 96), (x, 230)], fill=(22, 90, 54), width=2)
+    d.ellipse([280, 123, 360, 203], outline=(22, 90, 54), width=2)
+    paste_contain(base, cftc, (548, 10, 78, 78), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "CFTC FINAL RULE · DEC. 4, 2026", font=font(FONT_B, 12), fill=gold)
+    d.text((24, 40), "A public-interest test for", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 68), "prediction market contracts", font=font(FONT_B, 22), fill=ink)
+    chips = ["Terrorism", "Assassination", "War", "Gaming (incl. sports)", "Unlawful conduct"]
+    x, y = 24, 116
+    for c in chips:
+        w = d.textlength(c, font=font(FONT_B, 13)) + 24
+        if x + w > 616: x, y = 24, y + 42
+        d.rounded_rectangle([x, y, x + w, y + 32], radius=16, fill=(6, 40, 22), outline=lime, width=2)
+        d.text((x + 12, y + 8), c, font=font(FONT_B, 13), fill=ink)
+        x += w + 10
+    d.text((24, 206), "Contracts involving these activities can be blocked if found contrary to the public interest.", font=font(FONT_R, 11), fill=mute)
+    stats = [("10 days", "to start a review"), ("90 days", "review period"), ("60 days", "after Federal Register")]
+    for i, (big, small) in enumerate(stats):
+        x = 24 + i * 200
+        d.rounded_rectangle([x, 232, x + 188, 308], radius=12, fill=(255, 255, 255))
+        d.text((x + 14, 242), big, font=font(FONT_B, 28), fill=(21, 128, 61))
+        d.text((x + 14, 282), small, font=font(FONT_R, 12), fill=(30, 50, 40))
+    d.text((24, 324), "Sources: CFTC release 9334-26 and final rule text, Dec. 4, 2026. CFTC seal: Wikimedia Commons, public domain.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Commodity_Futures_Trading_Commission_seal.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Commodity_Futures_Trading_Commission_seal.svg", "credit": "CFTC"},
+        {"file": "CFTC release 9334-26, Dec. 4, 2026", "license": "Facts cited", "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26", "credit": "CFTC"},
+        {"file": "CFTC final rule, Prediction Markets; Public Interest Determinations", "license": "Facts cited", "url": "https://www.cftc.gov/media/15111/FinalRule_EventContracts120426/download", "credit": "CFTC"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement by the CFTC implied."}
+
+
 BUILDERS = {
+    "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026": thumb_oai_ant_crypto_statement,
+    "cftc-final-rule-prediction-markets-public-interest-test-sports-contracts-dec-2026": thumb_cftc_public_interest_final_rule,
     "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026": thumb_sc_forecast_cut_40700,
     "trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-dec-2026": thumb_tmtg_ltv_gauge,
     "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026": thumb_btc_crash_42500_candles,

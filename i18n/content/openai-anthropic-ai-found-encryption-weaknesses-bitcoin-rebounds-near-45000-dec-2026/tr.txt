@@ -1,0 +1,56 @@
+title: OpenAI ve Anthropic'in yapay zekânın bulduğu şifreleme açıklarının acil tehdit olmadığını söylemesinin ardından bitcoin 45.000 dolara doğru sıçradı
+page_title: OpenAI ve Anthropic şifreleme açıklarının acil tehdit olmadığını söyledi, bitcoin toparlandı
+description: OpenAI ve Anthropic, 5 Aralık 2026'da yayımlanmamış yapay zekâ modellerinin internet şifrelemesinin bir kısmında zayıflıklar bulduğunu ama bunun acil bir tehdit olmadığını söyledi. Bitcoin Kraken'de yaklaşık 43.300 dolardan 45.000 dolara yaklaştı.
+og_description: OpenAI ve Anthropic ortak açıklamada, modellerinin bulduğu şifreleme zayıflıklarının hep var olduğunu ve kuantum sonrası standartları etkilemediğini söyledi. Bitcoin Kraken'de 44.999,90 dolara çıktı.
+label: Piyasalar
+summary: OpenAI ve Anthropic, 5 Aralık Cumartesi günü henüz yayımlanmamış yapay zekâ modellerinin interneti koruyan şifrelemenin bir kısmında zayıflıklar bulduğunu, ancak bunların acil bir tehdit olmadığını söyledi. Açıklamanın ardından bitcoin Kraken'de yaklaşık 43.300 dolardan 44.999,90 dolara yükseldi.
+===
+
+ABD'nin en büyük yapay zekâ şirketlerinden OpenAI ve Anthropic, 5 Aralık 2026 Cumartesi günü ortak bir açıklama yayımladı. Açıklamaya göre iki şirketin araştırmacıları, henüz piyasaya sürülmemiş yapay zekâ modellerini test ederken interneti koruyan kriptografinin bir kısmında birbirinden bağımsız olarak zayıflıklar buldu. [Açıklama](L1), zayıflıkların "altta yatan matematikte olduğunu ve her zaman var olduğunu", ayrıca "NIST'in kuantum sonrası standartlarını etkilemediğini ve kamu için acil bir tehdit oluşturmadığını" söylüyor.
+
+Bitcoin dakikalar içinde tepki verdi. [MLQ.ai](L3)'ye göre Anthropic açıklamayı ABD Doğu saatiyle 12.21'de X'te paylaştı. [Kraken](L6)'de bitcoin bir dakika önce 43.288 dolardan işlem görüyordu, dört dakika sonra 44.593 dolara ulaştı. Saat 12.43'te <strong>44.999,90 dolarla</strong> zirve yaptı, ardından saat 14.00'e doğru yaklaşık 43.400 dolara geriledi. Cumartesi sabahı Kraken'de 40.702 dolara kadar düşmüştü; [CNBC](L4)'ye göre bu seviye Ocak 2024'ten beri görülmemişti.
+
+!takeaways
+- OpenAI ve Anthropic, yayımlanmamış yapay zekâ modellerinin internet şifrelemesinin bir kısmında zayıflıklar bulduğunu, ancak bunların kamu için acil tehdit olmadığını söyledi.
+- Şirketlere göre açıklar NIST'in kuantum sonrası standartlarını etkilemiyor; kendi sistemlerini 2027'nin ilk yarısında kuantum sonrası kriptografiye geçirecekler.
+- Bitcoin açıklamanın ardından Kraken'de yaklaşık 43.300 dolardan 44.999,90 dolarlık zirveye çıktı; bu, 40.702 dolarlık dipten birkaç saat sonra oldu.
+- Açıklama etkilenen şifreleme sistemlerini adlandırmıyor ve bitcoinden söz etmiyor.
+
+## İki şirket ne dedi
+
+Açıklamaya göre iki şirket de "bu zayıflıkları derhal ABD hükümetine bildirdi" ve neyin ne zaman açıklanacağı konusunda yetkililerle birlikte çalıştı. Hükümet bu keşiflere 2 Aralık'taki duyurusunda atıfta bulundu; o gün Ulusal Güvenlik Ajansı (NSA), kuantum sonrası kriptografiye hemen geçilmesini tavsiye etmişti. Bu uyarı, bitcoinde bu haftaki satış dalgasını tetikleyen etkenlerden biri oldu.
+
+Şirketler bu geçişin hızlandırılmasını destekliyor, çünkü yeni kuantum sonrası standartlar "aynı zayıflıkları paylaşmayan farklı matematik ilkelerine dayanıyor". Zayıflıkların Anthropic'in kafes tabanlı kriptografi üzerine son makaleleriyle de ilgisi olmadığını belirtiyorlar. OpenAI ve Anthropic kendi sistemlerinin geçişini "birkaç yıl sonrasından 2027'nin ilk yarısına" çekiyor, kritik sistemler daha erken tamamlanacak. Bulgulara erişimi kısıtladılar; yöntemlerini ve keşiflerin kesin zamanlarını yayımlamayacaklar.
+
+!figure:chart
+
+## Bitcoin yatırımcıları neden önemsedi
+
+Bitcoin, hangi coin'in kime ait olduğunu kanıtlamak için eliptik eğri matematiğine dayanan dijital imzalar kullanır. MLQ.ai'nin belirttiğine göre açıklama eliptik eğri kriptografisini, RSA'yı ya da başka bir sistemi adlandırmıyor. Yine de yapay zekânın veya kuantum bilgisayarların bu tür matematiği zayıflatabileceği korkusu hafta boyunca fiyatlara baskı yaptı. [CoinDesk](L2)'in aktardığı CoinGlass verilerine göre bitcoin haftalık bazda yaklaşık %25 düştü ve 24 saatte 4,48 milyar doları aşan kripto pozisyonu tasfiye edildi.
+
+CoinDesk ayrıca OpenAI bilim insanı Dan Roberts ile araştırma direktörü Mark Chen'in, şirketin sıradan bilgisayarların kuantum bilgisayarların işini yapmasını sağlayacak bir atılım hakkında ABD istihbaratını bilgilendirdiği yönündeki yatırımcı Martin Shkreli'nin iddialarını yalanladığını bildirdi.
+
+Cuma günü Standard Chartered, eski cüzdanlara yönelik bu riskleri gerekçe göstererek yıl sonu bitcoin tahminini 100.000 dolardan 60.000 dolara indirdi. Bankadan Geoffrey Kendrick, açık anahtarları blokzincirde zaten görünen kendi kendine saklama cüzdanlarında yaklaşık 2 milyon BTC bulunduğunu tahmin ediyor.
+
+!figure:fact
+
+!mid_cta
+
+## Sizin için ne anlama geliyor
+
+[Investing.com](L5)'un belirttiği gibi açıklamada bitcoinin kriptografisinin kırıldığına dair hiçbir şey yok ve bitcoin imzalarına yönelik pratik bir saldırı kamuya açık şekilde gösterilmedi. Analistlerin en çok konuştuğu risk, açık anahtarları zaten görünen eski adreslerdeki coin'lerle ilgili. Bitcoin geliştiricileri kuantum sonrası yükseltme önerileri üzerinde çalışıyor, ancak ağda yapılacak her değişiklik zaman alır.
+
+Yeniyseniz, bu kadar hızlı bir piyasada sosyal medya söylentilerine göre hareket etmeyin. Cumartesi gününün gösterdiği gibi fiyatlar dakikalar içinde binlerce dolar oynayabilir. Almaya karar verirseniz, [Coinbase](REF) gibi ABD'de düzenlenen bir platformdan küçük miktarlar almak bir seçenek; kurtarma ifadenizi çevrimdışı saklamak ise doğru anı yakalamaktan daha önemli. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neye bakmalı
+
+- ABD hükümetinin veya iki şirketin hangi şifreleme sistemlerinin etkilendiğini açıklayıp açıklamayacağı.
+- Bitcoin geliştiricilerinin Ocak 2027 sonuna hedeflenen kuantum sonrası yükseltme taslakları.
+- Bitcoinin bu haftaki diplerin ardından 40.000 doların üzerinde kalıp kalamayacağı.
+- ABD piyasaları pazartesi yeniden açıldığında spot bitcoin ETF akışları.
+
+!soft: Arka plan: [Bitcoin 40.700 dolara geriledi, Standard Chartered fiyat tahminlerini yarıya indirdi](/articles/bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026).
+
+!end_cta
+
+!disclosure

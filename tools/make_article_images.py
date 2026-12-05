@@ -9322,7 +9322,143 @@ def build_tmtg_margin_call_dec5():
     ]
 
 
+OAIANT_SLUG = "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026"
+CFTCPI_SLUG = "cftc-final-rule-prediction-markets-public-interest-test-sports-contracts-dec-2026"
+
+
+def build_oai_ant_crypto_dec5():
+    """Kraken XBT/USD 1-minute closes Dec. 5, 2026 07:01-19:01 UTC (frozen JSON read 19:01 UTC), times shown in ET:
+    low $40,702.6 at 13:09 UTC (8:09 a.m. ET), joint OpenAI/Anthropic statement posted on X 17:21 UTC (12:21 p.m. ET,
+    per MLQ.ai), high $44,999.90 at 17:43 UTC. Fact card: labs' own post-quantum migration moved to H1 2027 (statement)."""
+    from datetime import datetime, timezone, timedelta
+    import matplotlib.dates as mdates
+    d = OUT / OAIANT_SLUG
+    et = timezone(timedelta(hours=-5))
+    data = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1m-dec5-2026-pm.json").read_text())
+    rows = [(int(r[0]), float(r[2]), float(r[3]), float(r[4])) for r in data["result"]["XXBTZUSD"]]
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, 1-minute closes, Saturday Dec. 5, 2026 (US$, times in ET)")
+    ax.plot(xs, [r[3] for r in rows], color="#f59e0b", linewidth=1.8)
+    st = datetime(2026, 12, 5, 17, 21, tzinfo=timezone.utc)
+    lo = datetime(2026, 12, 5, 13, 9, tzinfo=timezone.utc)
+    hi = datetime(2026, 12, 5, 17, 43, tzinfo=timezone.utc)
+    ax.axvline(st, color="#34d399", linewidth=1.6, linestyle="--")
+    ax.text(st - timedelta(minutes=8), 45750, "12:21 p.m. ET: OpenAI and\nAnthropic statement posted", color="#a7f3d0",
+            fontsize=12, fontweight="bold", ha="right", va="top")
+    ax.scatter([lo], [40702.6], color="#ef4444", s=70, zorder=5)
+    ax.annotate("8:09 a.m. ET low: $40,702", (lo, 40702.6), xytext=(xs[30], 40150), color="#fecaca", fontsize=12,
+                fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.scatter([hi], [44999.9], color="#34d399", s=70, zorder=5)
+    ax.annotate("12:43 p.m. ET high: $44,999.90", (hi, 44999.9), xytext=(hi + timedelta(minutes=25), 45350),
+                color="#a7f3d0", fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#6ee7b7"))
+    ax.set_ylim(39600, 46000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%-I %p", tz=et))
+    fig.text(0.01, 0.01, "Data: Kraken XBT/USD 1-minute OHLC (close), read Dec. 5, 2026, 19:01 UTC; statement time per MLQ.ai", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-1-minute-dec-5-2026-openai-anthropic-statement")
+    fact = make_fact_card(
+        d / "fact-openai-anthropic-post-quantum-migration-first-half-2027",
+        "OpenAI and Anthropic · Dec. 5, 2026",
+        "First half of 2027",
+        "When both labs now plan to move their own systems to post-quantum cryptography, brought forward from several years out.",
+        footer="Source: joint statement from OpenAI and Anthropic, Dec. 5, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's 1-minute price on Kraken on Dec. 5, 2026: a low of $40,702 at 8:09 a.m. ET, then a jump from about $43,300 after OpenAI and Anthropic posted their statement at 12:21 p.m. ET, to a high of $44,999.90 at 12:43 p.m. ET, before easing to about $43,400", {
+            "es": "Gráfico de líneas del precio de bitcoin por minuto en Kraken el 5 de diciembre de 2026: un mínimo de 40.702 dólares a las 8:09 a. m. (hora del Este), luego un salto desde unos 43.300 dólares tras la publicación del comunicado de OpenAI y Anthropic a las 12:21 p. m., hasta un máximo de 44.999,90 dólares a las 12:43 p. m., antes de bajar a unos 43.400 dólares",
+            "pt": "Gráfico de linhas do preço do bitcoin minuto a minuto na Kraken em 5 de dezembro de 2026: mínima de US$ 40.702 às 8h09 (horário do leste dos EUA), depois um salto de cerca de US$ 43.300 após a publicação do comunicado da OpenAI e da Anthropic às 12h21, até a máxima de US$ 44.999,90 às 12h43, antes de recuar para cerca de US$ 43.400",
+            "fr": "Graphique en courbe du cours du bitcoin minute par minute sur Kraken le 5 décembre 2026 : un plus bas de 40 702 dollars à 8 h 09 (heure de l'Est), puis un bond depuis environ 43 300 dollars après la publication de la déclaration d'OpenAI et d'Anthropic à 12 h 21, jusqu'à un plus haut de 44 999,90 dollars à 12 h 43, avant un repli vers 43 400 dollars",
+            "de": "Liniendiagramm des Bitcoin-Kurses im Minutentakt bei Kraken am 5. Dezember 2026: ein Tief von 40.702 Dollar um 8:09 Uhr (US-Ostküstenzeit), dann ein Sprung von etwa 43.300 Dollar nach der Veröffentlichung der Erklärung von OpenAI und Anthropic um 12:21 Uhr bis auf ein Hoch von 44.999,90 Dollar um 12:43 Uhr, danach ein Rückgang auf etwa 43.400 Dollar",
+            "ru": "Линейный график поминутной цены биткоина на Kraken 5 декабря 2026 года: минимум 40 702 доллара в 8:09 по восточному времени США, затем рост примерно с 43 300 долларов после публикации заявления OpenAI и Anthropic в 12:21 до максимума 44 999,90 доллара в 12:43 и снижение примерно до 43 400 долларов",
+            "tr": "Bitcoin'in 5 Aralık 2026'da Kraken'deki dakikalık fiyatını gösteren çizgi grafik: ABD Doğu saatiyle 8.09'da 40.702 dolarlık dip, ardından OpenAI ve Anthropic'in açıklamayı 12.21'de yayımlamasıyla yaklaşık 43.300 dolardan sıçrama, 12.43'te 44.999,90 dolarlık zirve ve sonra yaklaşık 43.400 dolara geri çekilme",
+            "id": "Grafik garis harga bitcoin per menit di Kraken pada 5 Desember 2026: titik terendah 40.702 dolar pukul 8.09 waktu Timur AS, lalu lonjakan dari sekitar 43.300 dolar setelah OpenAI dan Anthropic merilis pernyataan pukul 12.21, hingga tertinggi 44.999,90 dolar pukul 12.43, sebelum turun ke sekitar 43.400 dolar",
+            "ja": "2026年12月5日のKrakenにおけるビットコインの1分足終値の折れ線グラフ。米東部時間午前8時09分に4万702ドルの安値をつけた後、午後0時21分にOpenAIとAnthropicの声明が公表されると約4万3300ドルから急伸し、午後0時43分に4万4999.90ドルの高値、その後は約4万3400ドルまで反落",
+            "ko": "2026년 12월 5일 크라켄의 비트코인 1분 단위 가격 선 그래프. 미 동부시간 오전 8시 9분 4만702달러 저점 이후 오후 12시 21분 OpenAI와 Anthropic의 공동 성명 공개 뒤 약 4만3300달러에서 급등해 오후 12시 43분 4만4999.90달러 고점을 찍고 약 4만3400달러로 되밀림",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD 1-minute candles, Dec. 5, 2026; statement time per MLQ.ai")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: OpenAI and Anthropic say they will move their own systems to post-quantum cryptography in the first half of 2027, brought forward from several years out", {
+            "es": "Tarjeta informativa: OpenAI y Anthropic dicen que migrarán sus propios sistemas a criptografía poscuántica en el primer semestre de 2027, un plan adelantado desde dentro de varios años",
+            "pt": "Cartão informativo: OpenAI e Anthropic dizem que vão migrar os próprios sistemas para criptografia pós-quântica no primeiro semestre de 2027, plano antecipado de vários anos à frente",
+            "fr": "Fiche : OpenAI et Anthropic disent qu'elles feront passer leurs propres systèmes à la cryptographie post-quantique au premier semestre 2027, au lieu d'ici plusieurs années",
+            "de": "Faktenkarte: OpenAI und Anthropic wollen ihre eigenen Systeme im ersten Halbjahr 2027 auf Post-Quanten-Kryptografie umstellen, statt erst in mehreren Jahren",
+            "ru": "Карточка: OpenAI и Anthropic заявили, что переведут собственные системы на постквантовую криптографию в первой половине 2027 года, а не через несколько лет, как планировалось",
+            "tr": "Bilgi kartı: OpenAI ve Anthropic, kendi sistemlerini birkaç yıl sonra yerine 2027'nin ilk yarısında kuantum sonrası kriptografiye geçireceklerini söylüyor",
+            "id": "Kartu fakta: OpenAI dan Anthropic menyatakan akan memindahkan sistem mereka sendiri ke kriptografi pascakuantum pada paruh pertama 2027, dipercepat dari beberapa tahun lagi",
+            "ja": "ファクトカード：OpenAIとAnthropicは、自社システムの耐量子暗号への移行を数年先から2027年前半に前倒しすると表明",
+            "ko": "팩트 카드: OpenAI와 Anthropic은 자사 시스템의 양자내성암호 전환을 몇 년 뒤에서 2027년 상반기로 앞당긴다고 밝힘",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Joint statement from OpenAI and Anthropic, Dec. 5, 2026")},
+    ]
+
+
+def build_cftc_public_interest_dec5():
+    """Timeline of the CFTC's public-interest review under the Dec. 4, 2026 final rule (review starts within 10 days of
+    listing; staff concerns by day 15; platform response by day 30; 90-day review; final rule text n.258) and a compare
+    card of sports-contract features weighing for or against a contrary-to-public-interest finding (rule text via Covers)."""
+    d = OUT / CFTCPI_SLUG
+    tl = make_timeline_card(
+        d / "timeline-cftc-public-interest-review-90-days",
+        "How a CFTC public-interest review works",
+        [
+            ("Day 0", "Prediction market lists the event contract", (96, 165, 250)),
+            ("By day 10", "CFTC must start any review, in writing", ORANGE),
+            ("Day 15", "Staff send a written statement of concerns", (251, 191, 36)),
+            ("Day 30", "Platform may respond and propose changes", (52, 211, 153)),
+            ("Day 90", "Review period ends", (248, 113, 113)),
+        ],
+        footer="Source: CFTC final rule, Dec. 4, 2026",
+        margin=150, wrap_w=200,
+    )
+    cmp_ = make_compare_card(
+        d / "compare-sports-contracts-favored-vs-concerns-cftc-rule",
+        "Sports contracts under the CFTC's Dec. 4, 2026 rule",
+        "Seen as lower risk", "May raise concerns",
+        [
+            ("Game result", "Final scores, point differentials, win-loss", "Officiating decisions"),
+            ("Players", "Individual or team statistics", "Player injuries"),
+            ("Scope", "Tournament advancement, season-long results", "Single actions, like the next pitch"),
+        ],
+        footer="Source: CFTC final rule text, Dec. 4, 2026, as quoted by Covers",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of a CFTC public-interest review under the Dec. 4, 2026 final rule: day 0 a prediction market lists a contract, by day 10 the CFTC must start any review in writing, by day 15 staff send a statement of concerns, by day 30 the platform may respond and propose changes, and the review period ends on day 90", {
+            "es": "Cronología de una revisión de interés público de la CFTC según la norma final del 4 de diciembre de 2026: el día 0 un mercado de predicción lista un contrato, antes del día 10 la CFTC debe iniciar cualquier revisión por escrito, antes del día 15 el personal envía una declaración de inquietudes, antes del día 30 la plataforma puede responder y proponer cambios, y la revisión termina el día 90",
+            "pt": "Linha do tempo de uma revisão de interesse público da CFTC pela regra final de 4 de dezembro de 2026: no dia 0 um mercado de previsão lista um contrato, até o dia 10 a CFTC deve abrir qualquer revisão por escrito, até o dia 15 a equipe envia uma declaração de preocupações, até o dia 30 a plataforma pode responder e propor mudanças, e a revisão termina no dia 90",
+            "fr": "Chronologie d'un examen d'intérêt public de la CFTC selon la règle finale du 4 décembre 2026 : jour 0, un marché prédictif liste un contrat ; avant le jour 10, la CFTC doit ouvrir tout examen par écrit ; avant le jour 15, ses services envoient une déclaration de préoccupations ; avant le jour 30, la plateforme peut répondre et proposer des modifications ; l'examen se termine au jour 90",
+            "de": "Zeitleiste einer Prüfung des öffentlichen Interesses durch die CFTC nach der endgültigen Regel vom 4. Dezember 2026: Tag 0 listet ein Prognosemarkt einen Kontrakt, bis Tag 10 muss die CFTC eine Prüfung schriftlich einleiten, bis Tag 15 schicken die Mitarbeiter eine Liste der Bedenken, bis Tag 30 kann die Plattform antworten und Änderungen vorschlagen, an Tag 90 endet die Prüfung",
+            "ru": "Хронология проверки CFTC на соответствие общественным интересам по окончательному правилу от 4 декабря 2026 года: в день 0 рынок прогнозов размещает контракт, до 10-го дня CFTC должна письменно начать проверку, до 15-го дня сотрудники направляют перечень претензий, до 30-го дня площадка может ответить и предложить изменения, на 90-й день проверка заканчивается",
+            "tr": "4 Aralık 2026 tarihli nihai kurala göre CFTC kamu yararı incelemesinin zaman çizelgesi: 0. gün bir tahmin piyasası sözleşmeyi listeler, 10. güne kadar CFTC incelemeyi yazılı olarak başlatmalıdır, 15. güne kadar personel endişelerini yazılı bildirir, 30. güne kadar platform yanıt verip değişiklik önerebilir ve inceleme 90. günde sona erer",
+            "id": "Linimasa peninjauan kepentingan publik CFTC menurut aturan final 4 Desember 2026: hari ke-0 pasar prediksi mencatatkan kontrak, paling lambat hari ke-10 CFTC harus memulai peninjauan secara tertulis, paling lambat hari ke-15 staf mengirim pernyataan kekhawatiran, paling lambat hari ke-30 platform dapat menanggapi dan mengusulkan perubahan, dan peninjauan berakhir pada hari ke-90",
+            "ja": "2026年12月4日の最終規則に基づくCFTCの公益審査の流れ：0日目に予測市場が契約を上場、10日目までにCFTCが書面で審査を開始、15日目までに職員が懸念事項を書面で通知、30日目までにプラットフォームが回答し変更を提案でき、90日目に審査期間が終了",
+            "ko": "2026년 12월 4일 최종 규칙에 따른 CFTC 공익 심사 일정: 0일차 예측시장이 계약을 상장, 10일차까지 CFTC가 서면으로 심사 개시, 15일차까지 직원이 우려 사항을 서면 통보, 30일차까지 플랫폼이 답변하고 수정안 제시 가능, 90일차에 심사 기간 종료",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CFTC final rule, Dec. 4, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card of sports contracts under the CFTC's Dec. 4, 2026 rule: final scores, point differentials, win-loss results, player or team statistics, tournament advancement and season-long results weigh against blocking; officiating, player injuries and single actions such as the next pitch may raise concerns", {
+            "es": "Tarjeta comparativa de los contratos deportivos según la norma de la CFTC del 4 de diciembre de 2026: los marcadores finales, las diferencias de puntos, las victorias y derrotas, las estadísticas de jugadores o equipos, el avance en torneos y los resultados de temporada pesan en contra del bloqueo; el arbitraje, las lesiones de jugadores y las acciones aisladas como el próximo lanzamiento pueden generar inquietudes",
+            "pt": "Cartão comparativo dos contratos esportivos pela regra da CFTC de 4 de dezembro de 2026: placares finais, diferenças de pontos, vitórias e derrotas, estatísticas de jogadores ou equipes, avanço em torneios e resultados da temporada pesam contra o bloqueio; arbitragem, lesões de jogadores e ações isoladas, como o próximo arremesso, podem gerar preocupações",
+            "fr": "Fiche comparative des contrats sportifs selon la règle de la CFTC du 4 décembre 2026 : scores finaux, écarts de points, victoires et défaites, statistiques de joueurs ou d'équipes, qualification en tournoi et résultats de saison pèsent contre un blocage ; l'arbitrage, les blessures de joueurs et les actions isolées comme le prochain lancer peuvent poser problème",
+            "de": "Vergleichskarte zu Sportkontrakten nach der CFTC-Regel vom 4. Dezember 2026: Endstände, Punktdifferenzen, Siege und Niederlagen, Spieler- oder Teamstatistiken, Weiterkommen im Turnier und Saisonergebnisse sprechen gegen ein Verbot; Schiedsrichterentscheidungen, Verletzungen und Einzelaktionen wie der nächste Wurf können Bedenken auslösen",
+            "ru": "Сравнительная карточка спортивных контрактов по правилу CFTC от 4 декабря 2026 года: итоговый счёт, разница очков, победы и поражения, статистика игроков или команд, выход в следующий раунд турнира и итоги сезона говорят против запрета; судейские решения, травмы игроков и отдельные действия вроде следующей подачи могут вызывать вопросы",
+            "tr": "CFTC'nin 4 Aralık 2026 kuralına göre spor sözleşmelerini karşılaştıran kart: final skorları, sayı farkları, galibiyet ve mağlubiyetler, oyuncu veya takım istatistikleri, turnuvada tur atlama ve sezon sonuçları yasaklamanın aleyhine sayılır; hakem kararları, oyuncu sakatlıkları ve bir sonraki atış gibi tekil hareketler endişe yaratabilir",
+            "id": "Kartu perbandingan kontrak olahraga menurut aturan CFTC 4 Desember 2026: skor akhir, selisih poin, hasil menang-kalah, statistik pemain atau tim, lolos ke babak berikutnya, dan hasil sepanjang musim menjadi alasan untuk tidak memblokir; keputusan wasit, cedera pemain, dan aksi tunggal seperti lemparan berikutnya dapat menimbulkan kekhawatiran",
+            "ja": "2026年12月4日のCFTC規則におけるスポーツ契約の比較カード。最終スコア、得点差、勝敗、選手やチームの成績、トーナメントの勝ち上がり、シーズン通算の結果は禁止に不利な要素とされ、審判の判定、選手のけが、次の投球のような単一のプレーは懸念を生む可能性がある",
+            "ko": "2026년 12월 4일 CFTC 규칙에 따른 스포츠 계약 비교 카드. 최종 점수, 점수 차, 승패, 선수나 팀 기록, 토너먼트 진출, 시즌 성적은 금지에 반대하는 요소이고, 심판 판정, 선수 부상, 다음 투구 같은 단일 플레이는 우려를 낳을 수 있음",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CFTC final rule text, Dec. 4, 2026, as quoted by Covers")},
+    ]
+
+
 BUILDERS = {
+    "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026": "oaiant1205",
+    "cftc-final-rule-prediction-markets-public-interest-test-sports-contracts-dec-2026": "cftcpi1205",
     "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026": "btc407sc1205",
     "trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-dec-2026": "tmtgmc1205",
     "bitcoin-crashes-to-42500-3-6-billion-liquidations-lowest-since-february-2024-dec-2026": "btc42k1204",
@@ -9482,7 +9618,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc407sc1205":
+    if key == "oaiant1205":
+        figs = build_oai_ant_crypto_dec5()
+    elif key == "cftcpi1205":
+        figs = build_cftc_public_interest_dec5()
+    elif key == "btc407sc1205":
         figs = build_btc_40700_sc_dec5()
     elif key == "tmtgmc1205":
         figs = build_tmtg_margin_call_dec5()
