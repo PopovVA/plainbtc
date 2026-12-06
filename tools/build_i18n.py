@@ -29,11 +29,11 @@ BMC_URL = "https://buymeacoffee.com/LeonRedfield"
 COMMUNITY = [
     ("discord", "https://discord.gg/EcuGXPDr2d", "community_discord"),
     ("facebook", "https://www.facebook.com/groups/1688106109771364", "community_facebook"),
-    ("x", "https://x.com/lean_redfield", "community_x"),
+    ("x", "https://x.com/PlainBTCnews", "community_x"),
 ]
 SAME_AS = [u for _, u, _ in COMMUNITY]
 ASSET_DIR = ROOT / "assets"
-TWITTER_SITE = "@lean_redfield"
+TWITTER_SITE = "@PlainBTCnews"
 LOGO_PNG = SITE + "/assets/logo-512.png"
 HOME_VISIBLE = 13      # cards shown on a home page before the "older articles" expander (1 lead + 4 rows of 3)
 
@@ -2112,6 +2112,9 @@ def replace_shell(h: str, lang: str, kind: str, slug: str, *, robots: str = ROBO
     if 'name="twitter:site"' not in h:
         h = re.sub(r'([ \t]*<meta name="twitter:card"[^>]*>\n)',
                    lambda m: m.group(1) + f'  <meta name="twitter:site" content="{TWITTER_SITE}">\n', h, count=1)
+    else:
+        h = re.sub(r'(<meta name="twitter:site" content=")[^"]*(">)',
+                   lambda m: m.group(1) + TWITTER_SITE + m.group(2), h, count=1)
     if 'property="og:locale"' not in h:
         h = re.sub(r'([ \t]*<meta property="og:site_name"[^>]*>\n)',
                    lambda m: m.group(1) + f'  <meta property="og:locale" content="{LANG[lang]["locale"]}">\n', h, count=1)
