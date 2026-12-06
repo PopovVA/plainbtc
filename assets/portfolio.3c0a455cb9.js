@@ -864,7 +864,6 @@
         </ol>
         <label class="pf-field"><span>API Key ID</span><input name="key_id" maxlength="200" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="organizations/…/apiKeys/… ${esc(T.or)} 1a2b3c4d-…"></label>
         <label class="pf-field"><span>API Key Secret</span><textarea name="key_secret" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="-----BEGIN EC PRIVATE KEY-----&#10;…&#10;-----END EC PRIVATE KEY-----"></textarea></label>
-        <label class="pf-link pf-file-link"><input type="file" accept=".json,application/json,text/plain" hidden>${ic("file")}${esc(T.cb_choose)}</label>
         ${pick("Coinbase")}
         <label class="pf-check" hidden><input type="checkbox" name="replace_csv" checked> <span>${esc(T.cb_replace)}</span></label>
         <p class="pf-note pf-safe">${ic("shield")}<span>${esc(T.cb_safety)}</span></p>
@@ -910,16 +909,6 @@
       f.portfolio.addEventListener("change", sync); sync();
     });
     const cb = forms[0], wf = forms[1];
-    const file = $("input[type=file]", cb);
-    // the cdp_api_key.json some Coinbase pages offer: {"name"|"id", "privateKey"}
-    file.addEventListener("change", async () => {
-      if (!file.files[0]) return;
-      try {
-        const j = JSON.parse((await file.files[0].text()).slice(0, 5000));
-        cb.key_id.value = j.name || j.id || "";
-        cb.key_secret.value = j.privateKey || j.private_key || "";
-      } catch (_) { $(".pf-msg", cb).textContent = T.err_key_format; }
-    });
     const chainName = () => (NETWORKS.find((n) => n[0] === wf.chain.value) || [])[1] || "";
     wf.chain.addEventListener("change", () => {
       wf.address.placeholder = (NETWORKS.find((n) => n[0] === wf.chain.value) || [])[2] || "";
