@@ -1,0 +1,57 @@
+title: River verlagert Bitcoin für 1,4 Milliarden Dollar in neue Cold Storage, während sich 38.955 lange ruhende Coins bewegen
+page_title: River verschiebt 32.231 BTC in neue Cold Storage, alte Coins regen sich
+description: Die Bitcoin-Firma River hat am 5. Dezember 2026 32.231 BTC (rund 1,4 Milliarden Dollar) auf neun neue Adressen verschoben und will keine Cold Coins mehr dort halten, wo der öffentliche Schlüssel sichtbar ist. CryptoQuant zählte diese Woche 38.955 bewegte ruhende BTC.
+og_description: River hat 32.231,62 BTC in einer einzigen Transaktion auf neun neue Adressen verteilt und will keine Cold Coins mehr auf Adressen mit offengelegtem öffentlichem Schlüssel halten. Laut dem CryptoQuant-Chef wurden diese Woche 38.955 BTC bewegt, die sieben Jahre oder älter waren, nur etwa 2 % davon gingen an Börsen.
+label: Sicherheit
+summary: River hat am Samstag 32.231 BTC im Wert von rund 1,4 Milliarden Dollar in ein neues Verwahrsystem verschoben und will keine Cold Coins mehr auf Adressen halten, deren öffentlicher Schlüssel bereits bekannt ist. Zudem zählte der CryptoQuant-Chef diese Woche 38.955 lange ruhende Bitcoin in Bewegung, nur etwa 2 % davon gingen an Börsen.
+===
+
+Das reine Bitcoin-Finanzunternehmen River hat am Samstag, 5. Dezember 2026, 32.231,62 BTC in ein neues Verwahrsystem verschoben und damit ein nach eigenen Angaben einjähriges Projekt abgeschlossen. Bei einem Bitcoin-Kurs von 43.390 Dollar war der Transfer rund 1,4 Milliarden Dollar wert, berichtete [Bitcoin.com News](L1). River-Gründer Alexander Leishman hatte den Schritt vorab angekündigt und erklärt, das Unternehmen werde „keine Cold Coins mehr auf Adressen halten, deren öffentliche Schlüssel offengelegt wurden“.
+
+Zeitgleich zeigt eine andere Zählung, dass auch viele lange vergessene Coins in Bewegung sind. CryptoQuant-Chef Ki Young Ju sagte am 6. Dezember, im Lauf der Woche seien 38.955 BTC bewegt worden, die mindestens sieben Jahre unangetastet waren, und nur etwa 2 % davon seien an Börsen gegangen, berichtete [crypto.news](L3). „Sieht so aus, als hätte die Wallet-Migration begonnen“, schrieb er.
+
+!takeaways
+- River hat 32.231,62 BTC in einer einzigen Transaktion in Bitcoin-Block 978.897 von einer Adresse auf neun neue Adressen geschickt.
+- Zwei der neuen Adressen halten zusammen 30.000 BTC, und Rivers aktualisierter Reservenachweis listet alle neun.
+- River will keine Cold Coins mehr auf Adressen halten, deren öffentlicher Schlüssel bereits on-chain erschienen ist.
+- CryptoQuant zählte diese Woche 38.955 bewegte BTC, die sieben Jahre oder älter waren, darunter 11.485 BTC mit 15 Jahren oder mehr.
+
+## Was River gemacht hat
+
+Die Transaktion gab Coins von einer einzigen River-Adresse aus und verteilte sie auf neun neue SegWit-Adressen. Eine erhielt 20.000 BTC, eine weitere 10.000 BTC, drei je 500 BTC, drei je 200 BTC und die letzte 131,62 BTC. Die Gebühr für den gesamten Transfer betrug 47.970 Satoshi, weniger als 0,0005 BTC, so [BitsDay](L4), das jede Ausgabe mit Rivers [Reserveliste](L2) abgeglichen hat.
+
+!figure:chart
+
+Leishman sagte, das neue System „umfasst unterirdische Bunker und kompromisslose Sicherheitstechnik“, und versprach später weitere technische Details. River erklärt, dass die Bitcoin der Kunden vollständig gedeckt sind und nicht verliehen werden. Nach dem Transfer zeigte die Seite mit dem Reservenachweis am 5. Dezember um 15:29 UTC ein Gesamtvermögen von ₿33.114,43, und River teilte den Kunden mit, dass sie die Plattform normal weiter nutzen können.
+
+## Warum öffentliche Schlüssel wichtig sind
+
+Wenn Bitcoin von einer Adresse ausgegeben wird, wird der öffentliche Schlüssel dieser Adresse in der Blockchain veröffentlicht. Heute kann niemand aus einem öffentlichen Schlüssel den privaten Schlüssel ableiten, der die Coins kontrolliert. Hinter den Verkäufen dieser Woche steht die Sorge, dass ein ausreichend starker Quantencomputer oder eine neue mathematische Abkürzung das eines Tages möglich machen könnte. Coins auf einer Adresse, die ihren öffentlichen Schlüssel nie preisgegeben hat, sind besser geschützt, weil es on-chain noch nichts anzugreifen gibt.
+
+Rivers Projekt lief bereits seit einem Jahr, bevor in dieser Woche die Alarmglocken schrillten. Am 2. Dezember forderte die US-Sicherheitsbehörde NSA einen schnelleren Umstieg auf Post-Quanten-Kryptografie. Am 5. Dezember erklärten OpenAI und Anthropic, unveröffentlichte KI-Modelle hätten Schwächen in Teilen der heutigen Kryptografie gefunden, die Funde seien aber keine unmittelbare Gefahr für die Öffentlichkeit. Keines der beiden Unternehmen sagte, dass die Kryptografie von Bitcoin geknackt sei.
+
+!mid_cta
+
+## Auch alte Coins bewegen sich
+
+Jus Zahlen deuten auf einen breiteren Trend hin. Von den 38.955 BTC mit sieben Jahren oder mehr, die diese Woche bewegt wurden, waren 11.485 BTC mindestens 15 Jahre unberührt, Coins, die er „Minern der ersten Stunde“ zuschrieb. Rund 779 BTC landeten laut crypto.news an Börsen, die meisten Coins gingen also an andere Wallets und nicht an eine Handelsplattform.
+
+!figure:fact
+
+Dass sich ein Coin bewegt, heißt nicht, dass er verkauft wurde. Transfers zwischen eigenen Wallets ändern den Besitzer nicht, und die Daten allein zeigen nicht, warum sich jemand bewegt hat. Der kleine Anteil, der an Börsen ging, passt dennoch zu Jus Deutung, dass Besitzer aus Sicherheitsgründen auf frische Adressen wechseln. Anfang der Woche hatte Galaxy Research 16 Mining-Belohnungen mit zusammen 800 BTC aus Blöcken von Dezember 2009 bis Januar 2010 entdeckt, die am 3. Dezember zum ersten Mal seit fast 17 Jahren bewegt wurden.
+
+## Was das für dich bedeutet
+
+Wenn du Bitcoin bei River oder einem anderen Verwahrer hältst, musst du wegen dieser Transfers nichts tun. Sei misstrauisch bei jeder Nachricht, die dich bittet, Coins zu senden oder deine Wiederherstellungsphrase für ein „Quanten-Upgrade“ zu teilen: Das ist ein typisches Betrugsmuster. Wenn du eine eigene Wallet nutzt, ist es eine einfache Gewohnheit, Adressen nicht wiederzuverwenden, denn eine Adresse, von der noch nie ausgegeben wurde, hält ihren öffentlichen Schlüssel aus der Blockchain heraus. Wenn du neu bist und mit einem kleinen Betrag anfangen willst, ist eine regulierte US-Börse wie [Coinbase](REF) ein üblicher erster Schritt. Dies ist keine Finanzberatung.
+
+## Worauf du achten solltest
+
+- Die von River angekündigten technischen Details zum neuen Verwahrsystem.
+- Ob andere große Verwahrer und Börsen ähnliche Schritte gehen und aktualisierte Reservenachweise veröffentlichen.
+- Weitere Bewegungen sehr alter Coins und ob mehr davon an Börsen gehen.
+
+!soft: Hintergrund: [Binance verlegt seine Cold Wallets wegen des Quantenrisikos auf neue Adressen](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026).
+
+!end_cta
+
+!disclosure

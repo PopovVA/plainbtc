@@ -9569,7 +9569,156 @@ def build_payward_pntc_dec5():
     ]
 
 
+RIVER_SLUG = "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026"
+BTC46_SLUG = "bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026"
+
+
+def build_river_migration_dec6():
+    """Bar chart of the nine outputs of River's Dec. 5, 2026 transaction in block 978,897 (20,000 / 10,000 / 3x500 /
+    3x200 / 131.62 BTC; River proof of reserves and BitsDay). Fact card: 38,955 BTC aged 7+ years moved in the week,
+    11,485 BTC aged 15+ years, about 2% to exchanges (Ki Young Ju, CryptoQuant, Dec. 6, 2026, via crypto.news)."""
+    d = OUT / RIVER_SLUG
+    labels = ["Address 1", "Address 2", "Address 3", "Address 4", "Address 5", "Address 6", "Address 7", "Address 8", "Address 9"]
+    vals = [20000, 10000, 500, 500, 500, 200, 200, 200, 131.62]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "River's Dec. 5, 2026 transfer: 32,231.62 BTC split across nine new addresses")
+    ax.set_axisbelow(True)
+    bars = ax.barh(range(len(vals))[::-1], vals, color=["#2dd4bf"] * 2 + ["#5eead4"] * 7)
+    for b, v in zip(bars, vals):
+        ax.text(v + 250, b.get_y() + b.get_height() / 2, f"{v:,.2f} BTC".replace(".00 BTC", " BTC"), va="center", color="#e2e8f0", fontsize=12, fontweight="bold")
+    ax.set_yticks(range(len(vals))[::-1], labels)
+    ax.tick_params(axis="y", labelsize=11, colors="#e2e8f0")
+    ax.set_xlim(0, 24000)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_xlabel("BTC", color="#94a3b8")
+    fig.text(0.01, 0.01, "Data: River proof of reserves (Dec. 5, 2026, 3:29 p.m. UTC) and transaction outputs in Bitcoin block 978,897, via BitsDay", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-river-32231-btc-nine-new-addresses-dec-5-2026")
+    fact = make_fact_card(
+        d / "fact-38955-btc-aged-7-years-moved-this-week",
+        "CryptoQuant · week to Dec. 6, 2026",
+        "38,955 BTC",
+        "Coins untouched for 7+ years moved this week, including 11,485 BTC aged 15+ years. Only about 2% went to exchanges.",
+        footer="Source: Ki Young Ju (CryptoQuant) on X, Dec. 6, 2026, via crypto.news",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Horizontal bar chart of River's Dec. 5, 2026 transfer of 32,231.62 BTC to nine new addresses: 20,000 BTC, 10,000 BTC, three of 500 BTC, three of 200 BTC and one of 131.62 BTC", {
+            "es": "Gráfico de barras horizontales de la transferencia de River del 5 de diciembre de 2026: 32.231,62 BTC repartidos en nueve direcciones nuevas, con 20.000 BTC, 10.000 BTC, tres de 500 BTC, tres de 200 BTC y una de 131,62 BTC",
+            "pt": "Gráfico de barras horizontais da transferência da River em 5 de dezembro de 2026: 32.231,62 BTC divididos em nove endereços novos, com 20.000 BTC, 10.000 BTC, três de 500 BTC, três de 200 BTC e um de 131,62 BTC",
+            "fr": "Graphique en barres horizontales du transfert de River du 5 décembre 2026 : 32 231,62 BTC répartis sur neuf nouvelles adresses, soit 20 000 BTC, 10 000 BTC, trois de 500 BTC, trois de 200 BTC et une de 131,62 BTC",
+            "de": "Horizontales Balkendiagramm von Rivers Transfer vom 5. Dezember 2026: 32.231,62 BTC auf neun neue Adressen verteilt, mit 20.000 BTC, 10.000 BTC, dreimal 500 BTC, dreimal 200 BTC und einmal 131,62 BTC",
+            "ru": "Горизонтальная столбчатая диаграмма перевода River от 5 декабря 2026 года: 32 231,62 BTC распределены по девяти новым адресам, 20 000 BTC, 10 000 BTC, три по 500 BTC, три по 200 BTC и один на 131,62 BTC",
+            "tr": "River'ın 5 Aralık 2026 transferinin yatay çubuk grafiği: 32.231,62 BTC dokuz yeni adrese bölündü, 20.000 BTC, 10.000 BTC, üç adet 500 BTC, üç adet 200 BTC ve bir adet 131,62 BTC",
+            "id": "Grafik batang horizontal transfer River pada 5 Desember 2026: 32.231,62 BTC dibagi ke sembilan alamat baru, yaitu 20.000 BTC, 10.000 BTC, tiga alamat 500 BTC, tiga alamat 200 BTC, dan satu alamat 131,62 BTC",
+            "ja": "2026年12月5日のRiverの送金を示す横棒グラフ：32,231.62 BTCを9つの新アドレスに分割。内訳は20,000 BTC、10,000 BTC、500 BTCが3つ、200 BTCが3つ、131.62 BTCが1つ",
+            "ko": "2026년 12월 5일 리버의 이체를 보여주는 가로 막대 그래프: 32,231.62 BTC를 9개의 새 주소로 나눴으며 20,000 BTC, 10,000 BTC, 500 BTC 3개, 200 BTC 3개, 131.62 BTC 1개",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="River proof of reserves and Bitcoin block 978,897 (via BitsDay), Dec. 5, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: 38,955 BTC that had not moved for seven years or more moved in the week to Dec. 6, 2026, including 11,485 BTC aged 15 years or more; only about 2% went to exchanges, according to CryptoQuant's Ki Young Ju", {
+            "es": "Tarjeta: 38.955 BTC que llevaban siete años o más sin moverse se movieron en la semana hasta el 6 de diciembre de 2026, entre ellos 11.485 BTC con 15 años o más; solo alrededor del 2% fue a exchanges, según Ki Young Ju, de CryptoQuant",
+            "pt": "Cartão: 38.955 BTC parados havia sete anos ou mais se movimentaram na semana até 6 de dezembro de 2026, incluindo 11.485 BTC com 15 anos ou mais; só cerca de 2% foi para corretoras, segundo Ki Young Ju, da CryptoQuant",
+            "fr": "Fiche : 38 955 BTC immobiles depuis au moins sept ans ont bougé dans la semaine jusqu'au 6 décembre 2026, dont 11 485 BTC vieux d'au moins 15 ans ; seulement 2 % environ sont allés vers des plateformes d'échange, selon Ki Young Ju, de CryptoQuant",
+            "de": "Faktenkarte: 38.955 BTC, die sieben Jahre oder länger unbewegt waren, wurden in der Woche bis zum 6. Dezember 2026 bewegt, darunter 11.485 BTC mit 15 Jahren oder mehr; nur etwa 2 % gingen an Börsen, so Ki Young Ju von CryptoQuant",
+            "ru": "Карточка: 38 955 BTC, которые не двигались семь лет и более, были переведены за неделю до 6 декабря 2026 года, в том числе 11 485 BTC возрастом от 15 лет; на биржи ушло лишь около 2%, по данным Ки Ён Чжу из CryptoQuant",
+            "tr": "Bilgi kartı: Yedi yıl veya daha uzun süre hareket etmemiş 38.955 BTC, 6 Aralık 2026'ya kadarki haftada hareket etti; bunların 11.485 BTC'si 15 yıl veya daha eski. CryptoQuant'tan Ki Young Ju'ya göre yalnızca yaklaşık %2'si borsalara gitti",
+            "id": "Kartu fakta: 38.955 BTC yang tidak bergerak selama tujuh tahun atau lebih berpindah dalam pekan hingga 6 Desember 2026, termasuk 11.485 BTC berusia 15 tahun atau lebih; hanya sekitar 2% yang masuk ke bursa, menurut Ki Young Ju dari CryptoQuant",
+            "ja": "ファクトカード：7年以上動いていなかった38,955 BTCが2026年12月6日までの1週間に移動。うち11,485 BTCは15年以上。取引所に送られたのは約2%にとどまったと、CryptoQuantのKi Young Ju氏",
+            "ko": "팩트 카드: 7년 이상 움직이지 않던 38,955 BTC가 2026년 12월 6일까지 한 주 동안 이동했으며, 이 중 11,485 BTC는 15년 이상 된 코인이다. 크립토퀀트의 주기영 대표에 따르면 거래소로 간 비중은 약 2%에 그쳤다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Ki Young Ju (CryptoQuant) on X, Dec. 6, 2026, via crypto.news")},
+    ]
+
+
+def build_btc_46k_etf_dec6():
+    """Kraken XBT/USD hourly candles Dec. 5 00:00 UTC to Dec. 6 14:00 UTC (frozen tools/data/kraken-XBTUSD-1h-dec5-6-2026.json,
+    read Dec. 6, 2026, 14:07 UTC): close line + high/low band, Saturday's low $40,702.60 and Sunday's high $47,288.80
+    (1-minute candle 12:42 UTC). Bar chart: Glassnode's estimated average cost per bitcoin for GBTC, FBTC, BITB,
+    VanEck and ARKB (Dec. 4 data via Bloomberg / crypto.news) against the Kraken price of $46,023.90 (Dec. 6, 14:07 UTC)."""
+    from datetime import datetime, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BTC46_SLUG
+    data = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec5-6-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    t0 = datetime(2026, 12, 5, 0, tzinfo=timezone.utc).timestamp()
+    rows = [(int(r[0]), float(r[1]), float(r[2]), float(r[3]), float(r[4])) for r in rows if r[0] >= t0]
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, hourly, Dec. 5 to Dec. 6, 2026 (US$, times in UTC)")
+    ax.fill_between(xs, [r[3] for r in rows], [r[2] for r in rows], color="#34d399", alpha=0.22, linewidth=0)
+    ax.plot(xs, [r[4] for r in rows], color="#f59e0b", linewidth=2.6)
+    lo_x = xs[min(range(len(rows)), key=lambda i: rows[i][3])]
+    hi_x = datetime(2026, 12, 6, 12, 42, tzinfo=timezone.utc)
+    ax.scatter([lo_x], [40702.6], color="#ef4444", s=80, zorder=5)
+    ax.scatter([hi_x], [47288.8], color="#10b981", s=80, zorder=5)
+    ax.annotate("Saturday low: $40,702.60", (lo_x, 40702.6), xytext=(xs[16], 41000), color="#fecaca", fontsize=12, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.annotate("Sunday 12:42 UTC: $47,288.80", (hi_x, 47288.8), xytext=(xs[14], 47000), color="#a7f3d0", fontsize=12, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#6ee7b7"))
+    ax.set_ylim(40000, 48000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d %H:%M", tz=timezone.utc))
+    fig.text(0.01, 0.01, "Data: Kraken XBT/USD hourly OHLC (shaded band = hourly high to low), read Dec. 6, 2026, 14:07 UTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-5-6-2026-rebound-47288")
+
+    names = ["GBTC\n(Grayscale)", "FBTC\n(Fidelity)", "BITB\n(Bitwise)", "HODL\n(VanEck)", "ARKB\n(ARK 21Shares)"]
+    costs = [17868, 77494, 78605, 78947, 80733]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Estimated average cost per bitcoin at US spot bitcoin ETFs (Glassnode, Dec. 4, 2026)")
+    ax.set_axisbelow(True)
+    bars = ax.bar(range(len(costs)), costs, 0.6, color=["#64748b"] + ["#f7931a"] * 4)
+    for b, v in zip(bars, costs):
+        ax.text(b.get_x() + b.get_width() / 2, v + 1500, f"${v:,.0f}", ha="center", va="bottom", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.axhline(46023.9, color="#34d399", linewidth=2, linestyle="--")
+    ax.text(0, 47600, "Bitcoin on Kraken:\n$46,023.90\n(Dec. 6, 14:07 UTC)", color="#a7f3d0", fontsize=12, ha="center", va="bottom", fontweight="bold")
+    ax.set_xticks(range(len(costs)), names)
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.set_ylim(0, 95000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x/1000:,.0f}K")
+    fig.text(0.01, 0.01, "Data: Glassnode estimates cited by Bloomberg (Dec. 5, 2026), as reported by crypto.news; price: Kraken public API", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    costs_img = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-etf-estimated-cost-basis-glassnode-dec-4-2026")
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken from Dec. 5 to Dec. 6, 2026: it falls from about $44,000 to a Saturday low of $40,702.60, then climbs to $47,288.80 at 12:42 UTC on Sunday and trades near $46,000", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken del 5 al 6 de diciembre de 2026: baja de unos 44.000 dólares a un mínimo de 40.702,60 dólares el sábado, luego sube a 47.288,80 dólares a las 12:42 UTC del domingo y cotiza cerca de 46.000 dólares",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken de 5 a 6 de dezembro de 2026: cai de cerca de US$ 44.000 até a mínima de US$ 40.702,60 no sábado, depois sobe a US$ 47.288,80 às 12h42 UTC de domingo e é negociado perto de US$ 46.000",
+            "fr": "Graphique en lignes du cours horaire du bitcoin sur Kraken du 5 au 6 décembre 2026 : il passe d'environ 44 000 dollars à un plus bas de 40 702,60 dollars samedi, puis grimpe à 47 288,80 dollars à 12 h 42 UTC dimanche et s'échange près de 46 000 dollars",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses auf Kraken vom 5. bis 6. Dezember 2026: Er fällt von etwa 44.000 Dollar auf ein Samstagstief von 40.702,60 Dollar, steigt dann am Sonntag um 12:42 UTC auf 47.288,80 Dollar und notiert nahe 46.000 Dollar",
+            "ru": "Линейный график почасовой цены биткоина на Kraken 5 и 6 декабря 2026 года: падение примерно с 44 000 долларов до субботнего минимума 40 702,60 доллара, затем рост до 47 288,80 доллара в 12:42 UTC в воскресенье и торговля около 46 000 долларов",
+            "tr": "Bitcoin'in 5 ve 6 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: yaklaşık 44.000 dolardan cumartesi günkü 40.702,60 dolarlık dibe iniyor, ardından pazar günü 12:42 UTC'de 47.288,80 dolara çıkıyor ve 46.000 dolar civarında işlem görüyor",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 5 hingga 6 Desember 2026: turun dari sekitar 44.000 dolar ke titik terendah Sabtu 40.702,60 dolar, lalu naik ke 47.288,80 dolar pada pukul 12.42 UTC hari Minggu dan diperdagangkan di dekat 46.000 dolar",
+            "ja": "2026年12月5日から6日までのKrakenにおけるビットコインの1時間ごとの価格の折れ線グラフ：約44,000ドルから土曜日の安値40,702.60ドルまで下落し、日曜日12時42分（UTC）に47,288.80ドルまで上昇、その後46,000ドル近辺で推移",
+            "ko": "2026년 12월 5일부터 6일까지 크라켄의 비트코인 시간별 가격 선 그래프: 약 44,000달러에서 토요일 저점 40,702.60달러까지 떨어진 뒤 일요일 12시 42분(UTC)에 47,288.80달러까지 올랐고 46,000달러 부근에서 거래되고 있다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD hourly OHLC, read Dec. 6, 2026, 14:07 UTC")},
+        {"id": "costs", "file": costs_img.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Glassnode's estimated average cost per bitcoin at US spot bitcoin ETFs as of Dec. 4, 2026: Grayscale GBTC $17,868, Fidelity FBTC $77,494, Bitwise BITB $78,605, VanEck HODL $78,947 and ARK 21Shares ARKB $80,733, against a Kraken bitcoin price of $46,023.90 on Dec. 6", {
+            "es": "Gráfico de barras con el coste medio estimado por bitcoin de los ETF de bitcoin al contado de EE. UU. según Glassnode, al 4 de diciembre de 2026: GBTC de Grayscale 17.868 dólares, FBTC de Fidelity 77.494, BITB de Bitwise 78.605, HODL de VanEck 78.947 y ARKB de ARK 21Shares 80.733, frente a un precio de bitcoin en Kraken de 46.023,90 dólares el 6 de diciembre",
+            "pt": "Gráfico de barras com o custo médio estimado por bitcoin dos ETFs de bitcoin à vista dos EUA segundo a Glassnode, em 4 de dezembro de 2026: GBTC da Grayscale US$ 17.868, FBTC da Fidelity US$ 77.494, BITB da Bitwise US$ 78.605, HODL da VanEck US$ 78.947 e ARKB da ARK 21Shares US$ 80.733, contra um preço do bitcoin na Kraken de US$ 46.023,90 em 6 de dezembro",
+            "fr": "Graphique en barres du coût moyen estimé par bitcoin des ETF bitcoin au comptant américains selon Glassnode, au 4 décembre 2026 : GBTC de Grayscale 17 868 dollars, FBTC de Fidelity 77 494, BITB de Bitwise 78 605, HODL de VanEck 78 947 et ARKB d'ARK 21Shares 80 733, face à un cours du bitcoin sur Kraken de 46 023,90 dollars le 6 décembre",
+            "de": "Balkendiagramm der von Glassnode geschätzten durchschnittlichen Kosten pro Bitcoin bei US-Spot-Bitcoin-ETFs zum 4. Dezember 2026: Grayscale GBTC 17.868 Dollar, Fidelity FBTC 77.494, Bitwise BITB 78.605, VanEck HODL 78.947 und ARK 21Shares ARKB 80.733, verglichen mit einem Bitcoin-Kurs auf Kraken von 46.023,90 Dollar am 6. Dezember",
+            "ru": "Столбчатая диаграмма средней оценочной стоимости покупки одного биткоина американскими спотовыми биткоин-ETF по данным Glassnode на 4 декабря 2026 года: GBTC от Grayscale 17 868 долларов, FBTC от Fidelity 77 494, BITB от Bitwise 78 605, HODL от VanEck 78 947 и ARKB от ARK 21Shares 80 733 при цене биткоина на Kraken 46 023,90 доллара 6 декабря",
+            "tr": "Glassnode'a göre 4 Aralık 2026 itibarıyla ABD spot bitcoin ETF'lerinin bitcoin başına tahmini ortalama maliyetini gösteren çubuk grafik: Grayscale GBTC 17.868 dolar, Fidelity FBTC 77.494, Bitwise BITB 78.605, VanEck HODL 78.947 ve ARK 21Shares ARKB 80.733 dolar; 6 Aralık'ta Kraken'de bitcoin fiyatı 46.023,90 dolar",
+            "id": "Grafik batang perkiraan biaya rata-rata per bitcoin pada ETF bitcoin spot AS menurut Glassnode per 4 Desember 2026: GBTC Grayscale 17.868 dolar, FBTC Fidelity 77.494, BITB Bitwise 78.605, HODL VanEck 78.947, dan ARKB ARK 21Shares 80.733, dibandingkan harga bitcoin di Kraken 46.023,90 dolar pada 6 Desember",
+            "ja": "Glassnodeによる2026年12月4日時点の米国現物ビットコインETFの1ビットコイン当たり推定平均取得価格の棒グラフ：GrayscaleのGBTCが17,868ドル、FidelityのFBTCが77,494ドル、BitwiseのBITBが78,605ドル、VanEckのHODLが78,947ドル、ARK 21SharesのARKBが80,733ドル。12月6日のKrakenのビットコイン価格は46,023.90ドル",
+            "ko": "글래스노드가 추정한 2026년 12월 4일 기준 미국 현물 비트코인 ETF의 비트코인당 평균 매입 단가 막대 그래프: 그레이스케일 GBTC 17,868달러, 피델리티 FBTC 77,494달러, 비트와이즈 BITB 78,605달러, 반에크 HODL 78,947달러, ARK 21셰어스 ARKB 80,733달러. 12월 6일 크라켄의 비트코인 가격은 46,023.90달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Glassnode estimates cited by Bloomberg (Dec. 5, 2026) via crypto.news; Kraken")},
+    ]
+
+
 BUILDERS = {
+    "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026": "river1206",
+    "bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026": "btc46etf1206",
     "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026": "bnpq1205",
     "kraken-payward-occ-conditional-approval-national-trust-bank-dec-2026": "pntc1205",
     "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026": "oaiant1205",
@@ -9733,7 +9882,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "bnpq1205":
+    if key == "river1206":
+        figs = build_river_migration_dec6()
+    elif key == "btc46etf1206":
+        figs = build_btc_46k_etf_dec6()
+    elif key == "bnpq1205":
         figs = build_binance_pq_dec5()
     elif key == "pntc1205":
         figs = build_payward_pntc_dec5()

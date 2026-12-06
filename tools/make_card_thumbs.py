@@ -5559,7 +5559,101 @@ def thumb_payward_pntc_occ():
     ], "note": "Editorial diagram; icon for identification only."}
 
 
+def thumb_river_cold_migration():
+    """Deep 'bunker' navy card: one River address sending 32,231.62 BTC in Bitcoin block 978,897 to nine new SegWit
+    addresses (bars sized by amount: 20,000 / 10,000 / 3x500 / 3x200 / 131.62 BTC, from River's proof of reserves and
+    BitsDay), plus CryptoQuant's weekly count of 38,955 BTC aged 7+ years moving (about 2% to exchanges)."""
+    base = gradient_bg(top=(16, 32, 48), bottom=(6, 12, 20))
+    d = Draw(base)
+    ink, mute, teal, amber, slate = (236, 244, 250), (148, 170, 190), (45, 212, 191), (251, 191, 36), (30, 48, 66)
+    d.text((24, 18), "RIVER · COLD WALLET MIGRATION · DEC. 5, 2026", font=font(FONT_B, 12), fill=teal)
+    d.text((24, 38), "One transaction, nine new addresses", font=font(FONT_B, 21), fill=ink)
+    # vault (source)
+    d.rounded_rectangle([24, 84, 196, 262], radius=16, fill=slate, outline=amber, width=3)
+    cx, cy = 110, 140
+    d.ellipse([cx - 34, cy - 34, cx + 34, cy + 34], outline=amber, width=5)
+    d.ellipse([cx - 8, cy - 8, cx + 8, cy + 8], fill=amber)
+    for ang in range(0, 360, 60):
+        import math
+        x2, y2 = cx + 26 * math.cos(math.radians(ang)), cy + 26 * math.sin(math.radians(ang))
+        d.line([(cx, cy), (x2, y2)], fill=amber, width=3)
+    d.text((110, 188), "32,231.62 BTC", font=font(FONT_B, 17), fill=ink, anchor="ma")
+    d.text((110, 212), "from 1 address", font=font(FONT_R, 12), fill=mute, anchor="ma")
+    d.text((110, 230), "block 978,897", font=font(FONT_R, 12), fill=mute, anchor="ma")
+    # outputs
+    outs = [(20000, "20,000"), (10000, "10,000"), (500, "500"), (500, "500"), (500, "500"),
+            (200, "200"), (200, "200"), (200, "200"), (131.62, "131.62")]
+    x0, y0, rowh, maxw = 262, 84, 19.8, 250
+    for i, (v, lab) in enumerate(outs):
+        y = y0 + i * rowh
+        d.line([(198, 173), (x0 - 6, y + 7)], fill=(60, 90, 110), width=1)
+        bw = max(4, maxw * (v / 20000) ** 0.5)
+        d.rounded_rectangle([x0, y, x0 + bw, y + 14], radius=4, fill=teal if i < 2 else (94, 234, 212))
+        d.text((x0 + bw + 8, y), f"{lab} BTC", font=font(FONT_B if i < 2 else FONT_R, 12), fill=ink)
+    d.text((x0, 266), "bar length scaled by square root of amount", font=font(FONT_R, 9), fill=mute)
+    # strip
+    d.rounded_rectangle([24, 284, 616, 316], radius=10, fill=(10, 22, 34), outline=(60, 90, 110), width=1)
+    d.text((36, 292), "38,955 BTC", font=font(FONT_B, 15), fill=amber)
+    d.text((136, 294), "aged 7+ years moved this week, about 2% to exchanges (CryptoQuant)", font=font(FONT_R, 11.5), fill=ink)
+    d.text((24, 326), "Sources: River proof of reserves (Dec. 5, 2026, 3:29 p.m. UTC), BitsDay, Bitcoin.com News; Ki Young Ju (CryptoQuant) via crypto.news.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "River: Proof of Reserves, total assets", "license": "Facts cited", "url": "https://river.com/reserves/assets", "credit": "River"},
+        {"file": "BitsDay: River moved 32,231 BTC (transaction outputs)", "license": "Facts cited", "url": "https://bitsday.com/en/river-bitcoin-custody-nine-addresses/", "credit": "BitsDay"},
+        {"file": "crypto.news: 38,955 dormant BTC moved (Ki Young Ju, CryptoQuant)", "license": "Facts cited", "url": "https://crypto.news/bitcoin-wallet-migration-dormant-btc-quantum-security/", "credit": "crypto.news / CryptoQuant"},
+    ], "note": "Editorial diagram drawn by PlainBTC; no logos used."}
+
+
+def thumb_btc_46k_etf_paper_losses():
+    """Kraken XBT/USD hourly closes Dec. 5 00:00 UTC to Dec. 6 14:00 UTC (frozen tools/data/kraken-XBTUSD-1h-dec5-6-2026.json,
+    read Dec. 6, 2026, 14:07 UTC), Saturday's low $40,702.60 and Sunday's high $47,288.80 marked, next to Glassnode's
+    estimate (via Bloomberg / crypto.news) of US spot bitcoin ETFs ex-GBTC: cost $87.5B vs value $52.5B."""
+    data = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec5-6-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    t0 = datetime(2026, 12, 5, 0, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in rows if r[0] >= t0]
+    base = gradient_bg(top=(9, 30, 26), bottom=(4, 12, 12))
+    d = Draw(base)
+    ink, mute, green, red, orange = (236, 253, 245), (148, 184, 170), (52, 211, 153), (248, 113, 113), (247, 147, 26)
+    d.text((24, 18), "BITCOIN · KRAKEN HOURLY · DEC. 5 TO DEC. 6, 2026", font=font(FONT_B, 12), fill=green)
+    d.text((24, 38), "A 16% bounce, but ETFs are still deep in the red", font=font(FONT_B, 19), fill=ink)
+    # chart area
+    cx0, cy0, cx1, cy1 = 56, 80, 392, 300
+    lo_p, hi_p = 40000, 48000
+    for p in range(40000, 48001, 2000):
+        y = cy1 - (p - lo_p) / (hi_p - lo_p) * (cy1 - cy0)
+        d.line([(cx0, y), (cx1, y)], fill=(30, 60, 52), width=1)
+        d.text((cx0 - 6, y - 6), f"${p//1000}k", font=font(FONT_R, 9.5), fill=mute, anchor="ra")
+    n = len(rows)
+    def px(i): return cx0 + i / (n - 1) * (cx1 - cx0)
+    def py(p): return cy1 - (p - lo_p) / (hi_p - lo_p) * (cy1 - cy0)
+    band = [(px(i), py(float(r[2]))) for i, r in enumerate(rows)] + [(px(i), py(float(r[3]))) for i, r in reversed(list(enumerate(rows)))]
+    d.polygon(band, fill=(20, 83, 70))
+    d.line([(px(i), py(float(r[4]))) for i, r in enumerate(rows)], fill=orange, width=3)
+    i_lo = min(range(n), key=lambda i: float(rows[i][3])); i_hi = max(range(n), key=lambda i: float(rows[i][2]))
+    lx, ly = px(i_lo), py(40702.6); hx, hy = px(i_hi), py(47288.8)
+    d.ellipse([lx - 5, ly - 5, lx + 5, ly + 5], fill=red); d.text((lx + 8, ly - 16), "$40,702.60 Sat.", font=font(FONT_B, 11), fill=(254, 202, 202))
+    d.ellipse([hx - 5, hy - 5, hx + 5, hy + 5], fill=green); d.text((hx - 6, hy - 22), "$47,288.80 Sun.", font=font(FONT_B, 11), fill=(167, 243, 208), anchor="ra")
+    # ETF panel
+    d.rounded_rectangle([412, 80, 616, 300], radius=14, fill=(8, 22, 20), outline=(40, 80, 70), width=2)
+    d.text((514, 90), "US SPOT BITCOIN ETFs", font=font(FONT_B, 11), fill=mute, anchor="ma")
+    d.text((514, 106), "excluding GBTC (Glassnode)", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    bx0, by1, bh = 444, 262, 108
+    for j, (lab, v, col) in enumerate([("Cost", 87.5, (148, 163, 184)), ("Value", 52.5, red)]):
+        x = bx0 + j * 78
+        h = bh * v / 87.5
+        d.rounded_rectangle([x, by1 - h, x + 56, by1], radius=6, fill=col)
+        d.text((x + 28, by1 - h - 20), f"${v}B", font=font(FONT_B, 14), fill=ink, anchor="ma")
+        d.text((x + 28, by1 + 6), lab, font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((24, 326), "Data: Kraken XBT/USD hourly OHLC (read Dec. 6, 2026, 14:07 UTC); Glassnode via Bloomberg, as reported by crypto.news.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "chart", "sources": [
+        {"file": "Kraken OHLC XBTUSD interval=60 (frozen Dec. 6, 2026, 14:07 UTC)", "license": "Kraken public API", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Hourly BTC/USD from Kraken"},
+        {"file": "crypto.news: Bitcoin ETFs face $35B in paper losses (Bloomberg, Glassnode)", "license": "Facts cited", "url": "https://crypto.news/bitcoin-etf-losses-35b-wall-street-quantum-fears/", "credit": "Glassnode via Bloomberg / crypto.news"},
+    ], "note": "Editorial chart drawn by PlainBTC."}
+
+
 BUILDERS = {
+    "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026": thumb_river_cold_migration,
+    "bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026": thumb_btc_46k_etf_paper_losses,
     "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026": thumb_binance_pq_cold_wallets,
     "kraken-payward-occ-conditional-approval-national-trust-bank-dec-2026": thumb_payward_pntc_occ,
     "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026": thumb_oai_ant_crypto_statement,

@@ -1,0 +1,28 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "file": "Kraken OHLC XBTUSD interval=60 (frozen Dec. 6, 2026, 14:07 UTC)",
+      "license": "Kraken public API",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data",
+      "credit": "Hourly BTC/USD from Kraken"
+    },
+    {
+      "file": "crypto.news: Bitcoin ETFs face $35B in paper losses (Bloomberg, Glassnode)",
+      "license": "Facts cited",
+      "url": "https://crypto.news/bitcoin-etf-losses-35b-wall-street-quantum-fears/",
+      "credit": "Glassnode via Bloomberg / crypto.news"
+    }
+  ],
+  "note": "Editorial chart drawn by PlainBTC.",
+  "slug": "bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026",
+  "generated": "2026-12-06T14:10Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

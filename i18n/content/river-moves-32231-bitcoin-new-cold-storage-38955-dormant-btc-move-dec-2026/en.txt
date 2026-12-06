@@ -1,0 +1,57 @@
+title: River moves $1.4 billion in bitcoin to new cold storage as 38,955 long-dormant coins stir
+page_title: River moves 32,231 BTC to new cold storage as old coins stir
+description: Bitcoin firm River moved 32,231 BTC (about $1.4 billion) into nine new addresses on Dec. 5, 2026, and will no longer keep cold coins where public keys are revealed. CryptoQuant counted 38,955 dormant BTC moving this week.
+og_description: River split 32,231.62 BTC across nine new addresses in one transaction and says it will stop holding cold coins at addresses with revealed public keys. CryptoQuant's CEO says 38,955 BTC aged seven years or more moved this week, with only about 2% sent to exchanges.
+label: Security
+summary: River moved 32,231 BTC, worth about $1.4 billion, into a new custody system on Saturday and said it will stop holding cold coins at addresses whose public keys are already public. Separately, CryptoQuant's CEO counted 38,955 long-dormant bitcoin moving this week, with only about 2% going to exchanges.
+===
+
+Bitcoin-only financial company River moved 32,231.62 BTC into a new custody system on Saturday, Dec. 5, 2026, finishing what it described as a yearlong project. At a bitcoin price of $43,390, the transfer was worth about $1.4 billion, [Bitcoin.com News](L1) reported. River founder Alexander Leishman had announced the move in advance and said the company "will no longer hold cold coins in addresses where pubkeys have been revealed."
+
+The move came as a separate count showed that many long-forgotten coins are also on the move. CryptoQuant CEO Ki Young Ju said on Dec. 6 that 38,955 BTC that had sat untouched for at least seven years moved during the week, with only about 2% sent to exchanges, [crypto.news](L3) reported. "Looks like wallet migration has begun," he wrote.
+
+!takeaways
+- River sent 32,231.62 BTC from one address to nine new addresses in a single transaction in Bitcoin block 978,897.
+- Two of the new addresses hold 30,000 BTC between them, and River's updated proof of reserves lists all nine.
+- River says it will no longer keep cold coins at addresses whose public keys have already appeared on-chain.
+- CryptoQuant counted 38,955 BTC aged seven years or more moving this week, including 11,485 BTC aged 15 years or more.
+
+## What River did
+
+The transaction spent coins from a single River address and split them across nine new SegWit addresses. One received 20,000 BTC, another 10,000 BTC, three received 500 BTC each, three received 200 BTC each and the last received 131.62 BTC. The fee for the whole transfer was 47,970 satoshis, less than 0.0005 BTC, according to [BitsDay](L4), which matched every output to River's [reserve list](L2).
+
+!figure:chart
+
+Leishman said the new system "involves underground bunkers and hardcore security engineering" and promised more technical details later. River says client bitcoin is fully backed and is not lent out. After the move, its proof of reserves page showed total assets of ₿33,114.43 as of 3:29 p.m. UTC on Dec. 5, and River told customers they could keep using the platform as normal.
+
+## Why public keys matter
+
+When bitcoin is spent from an address, the public key for that address is published on the blockchain. Today, nobody can work backward from a public key to the private key that controls the coins. The fear behind this week's selling is that a powerful enough quantum computer, or a new mathematical shortcut, might one day make that possible. Coins at an address that has never revealed its public key are better shielded, because there is nothing on-chain to attack yet.
+
+River's project was already a year in the making before this week's alarm. On Dec. 2, the U.S. National Security Agency urged faster adoption of post-quantum cryptography. On Dec. 5, OpenAI and Anthropic said unreleased AI models had found weaknesses in some existing cryptography, while adding that the findings were not an immediate threat to the public. Neither company said Bitcoin's cryptography had been broken.
+
+!mid_cta
+
+## Old coins are moving too
+
+Ju's numbers point to a wider trend. Of the 38,955 BTC aged seven years or more that moved this week, 11,485 BTC had been untouched for at least 15 years, coins he credited to "ancient miners." Roughly 779 BTC reached exchanges, according to crypto.news, so most of the coins went to other wallets rather than to a trading platform.
+
+!figure:fact
+
+A coin moving does not mean it was sold. Transfers between a holder's own wallets do not change ownership, and the data alone cannot show why each holder moved. Still, the small share heading to exchanges fits Ju's reading that owners are rotating to fresh addresses for safety. Earlier in the week, Galaxy Research flagged 16 mining rewards totaling 800 BTC, from blocks mined between December 2009 and January 2010, that moved on Dec. 3 for the first time in nearly 17 years.
+
+## What it means for you
+
+If you keep bitcoin with River or another custodian, you do not need to do anything because of these moves. Be wary of any message asking you to send coins or share your recovery phrase for a "quantum upgrade": that is a common scam pattern. If you hold your own wallet, a simple habit is to avoid reusing addresses, since an address that has never spent keeps its public key off the chain. If you are new and want to start with a small amount, a regulated U.S. exchange such as [Coinbase](REF) is a common first step. This is not financial advice.
+
+## What to watch next
+
+- River's promised technical details on its new custody system.
+- Whether other large custodians and exchanges make similar moves and publish updated proof of reserves.
+- Further movements of very old coins, and whether more of them start heading to exchanges.
+
+!soft: Background: [Binance moves its cold wallets to fresh addresses over quantum risk](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026).
+
+!end_cta
+
+!disclosure

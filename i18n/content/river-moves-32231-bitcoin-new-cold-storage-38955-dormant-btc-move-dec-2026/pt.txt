@@ -1,0 +1,57 @@
+title: River transfere US$ 1,4 bilhão em bitcoin para um novo armazenamento a frio enquanto 38.955 moedas adormecidas despertam
+page_title: River move 32.231 BTC para novo armazenamento a frio enquanto moedas antigas despertam
+description: A empresa de bitcoin River moveu 32.231 BTC (cerca de US$ 1,4 bilhão) para nove endereços novos em 5 de dezembro de 2026 e deixará de guardar moedas a frio onde a chave pública já foi revelada. A CryptoQuant contou 38.955 BTC adormecidos em movimento nesta semana.
+og_description: A River dividiu 32.231,62 BTC entre nove endereços novos em uma única transação e diz que deixará de manter moedas a frio em endereços com chave pública revelada. O CEO da CryptoQuant diz que 38.955 BTC com sete anos ou mais se movimentaram nesta semana, e só cerca de 2% foi para corretoras.
+label: Segurança
+summary: A River moveu no sábado 32.231 BTC, cerca de US$ 1,4 bilhão, para um novo sistema de custódia e disse que deixará de guardar moedas a frio em endereços cuja chave pública já é conhecida. Em paralelo, o CEO da CryptoQuant contou 38.955 bitcoins parados havia anos que se movimentaram nesta semana, e só cerca de 2% foi para corretoras.
+===
+
+A River, empresa financeira dedicada apenas ao bitcoin, transferiu 32.231,62 BTC para um novo sistema de custódia no sábado, 5 de dezembro de 2026, concluindo o que descreveu como um projeto de um ano. Com o bitcoin a US$ 43.390, a transferência valia cerca de US$ 1,4 bilhão, segundo o [Bitcoin.com News](L1). O fundador da River, Alexander Leishman, havia anunciado a mudança com antecedência e disse que a empresa "não vai mais manter moedas a frio em endereços cujas chaves públicas foram reveladas".
+
+A mudança coincidiu com outro dado: muitas moedas esquecidas há anos também estão se movendo. Ki Young Ju, CEO da CryptoQuant, disse em 6 de dezembro que 38.955 BTC parados havia pelo menos sete anos se movimentaram durante a semana, e só cerca de 2% foi enviado a corretoras, informou o [crypto.news](L3). "Parece que a migração de carteiras começou", escreveu.
+
+!takeaways
+- A River enviou 32.231,62 BTC de um endereço para nove endereços novos em uma única transação, no bloco 978.897 do Bitcoin.
+- Dois dos novos endereços somam 30.000 BTC, e a prova de reservas atualizada da River lista os nove.
+- A River diz que não vai mais guardar moedas a frio em endereços cuja chave pública já apareceu na blockchain.
+- A CryptoQuant contou 38.955 BTC com sete anos ou mais em movimento nesta semana, incluindo 11.485 BTC com 15 anos ou mais.
+
+## O que a River fez
+
+A transação gastou moedas de um único endereço da River e as dividiu entre nove endereços SegWit novos. Um recebeu 20.000 BTC, outro 10.000 BTC, três receberam 500 BTC cada, três receberam 200 BTC cada e o último recebeu 131,62 BTC. A taxa de toda a transferência foi de 47.970 satoshis, menos de 0,0005 BTC, segundo o [BitsDay](L4), que conferiu cada saída com a [lista de reservas](L2) da River.
+
+!figure:chart
+
+Leishman disse que o novo sistema "envolve bunkers subterrâneos e engenharia de segurança pesada" e prometeu mais detalhes técnicos depois. A River afirma que o bitcoin dos clientes é totalmente lastreado e não é emprestado. Após a mudança, a página de prova de reservas mostrava ativos totais de ₿33.114,43 às 15h29 UTC de 5 de dezembro, e a River disse aos clientes que podiam continuar usando a plataforma normalmente.
+
+## Por que as chaves públicas importam
+
+Quando um bitcoin é gasto a partir de um endereço, a chave pública desse endereço é publicada na blockchain. Hoje ninguém consegue descobrir, a partir de uma chave pública, a chave privada que controla as moedas. O medo por trás das vendas desta semana é que um computador quântico poderoso o bastante, ou um novo atalho matemático, torne isso possível um dia. Moedas em um endereço que nunca revelou sua chave pública ficam mais protegidas, porque ainda não há nada na blockchain para atacar.
+
+O projeto da River já estava em andamento havia um ano antes do alarme desta semana. Em 2 de dezembro, a Agência de Segurança Nacional dos EUA pediu uma adoção mais rápida da criptografia pós-quântica. Em 5 de dezembro, a OpenAI e a Anthropic disseram que modelos de IA ainda não lançados encontraram fraquezas em parte da criptografia atual, mas acrescentaram que as descobertas não são uma ameaça imediata ao público. Nenhuma das duas disse que a criptografia do Bitcoin foi quebrada.
+
+!mid_cta
+
+## Moedas antigas também estão se movendo
+
+Os números de Ju apontam para uma tendência maior. Dos 38.955 BTC com sete anos ou mais que se movimentaram nesta semana, 11.485 BTC estavam intocados havia pelo menos 15 anos, moedas que ele atribuiu a "mineradores antigos". Cerca de 779 BTC chegaram a corretoras, segundo o crypto.news, então a maior parte foi para outras carteiras, e não para uma plataforma de negociação.
+
+!figure:fact
+
+Uma moeda se mover não significa que ela foi vendida. Transferências entre carteiras do mesmo dono não mudam a propriedade, e os dados sozinhos não mostram por que cada um se mexeu. Ainda assim, a pequena fatia que foi para corretoras combina com a leitura de Ju de que os donos estão migrando para endereços novos por segurança. No início da semana, a Galaxy Research identificou 16 recompensas de mineração somando 800 BTC, de blocos minerados entre dezembro de 2009 e janeiro de 2010, que se moveram em 3 de dezembro pela primeira vez em quase 17 anos.
+
+## O que isso significa para você
+
+Se você guarda bitcoin na River ou em outro custodiante, não precisa fazer nada por causa dessas mudanças. Desconfie de qualquer mensagem pedindo para enviar moedas ou compartilhar sua frase de recuperação para uma "atualização quântica": é um padrão comum de golpe. Se você usa sua própria carteira, um hábito simples é não reutilizar endereços, já que um endereço que nunca gastou mantém a chave pública fora da blockchain. Se você está começando e quer investir pouco, uma corretora regulada nos EUA como a [Coinbase](REF) é um primeiro passo comum. Isto não é recomendação financeira.
+
+## O que acompanhar
+
+- Os detalhes técnicos prometidos pela River sobre o novo sistema de custódia.
+- Se outros grandes custodiantes e corretoras farão mudanças parecidas e publicarão provas de reservas atualizadas.
+- Novos movimentos de moedas muito antigas, e se mais delas começarem a ir para corretoras.
+
+!soft: Contexto: [Binance transfere suas carteiras frias para endereços novos por causa do risco quântico](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026).
+
+!end_cta
+
+!disclosure

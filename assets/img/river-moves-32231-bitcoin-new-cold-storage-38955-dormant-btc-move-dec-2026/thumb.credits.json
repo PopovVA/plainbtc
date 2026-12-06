@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "River: Proof of Reserves, total assets",
+      "license": "Facts cited",
+      "url": "https://river.com/reserves/assets",
+      "credit": "River"
+    },
+    {
+      "file": "BitsDay: River moved 32,231 BTC (transaction outputs)",
+      "license": "Facts cited",
+      "url": "https://bitsday.com/en/river-bitcoin-custody-nine-addresses/",
+      "credit": "BitsDay"
+    },
+    {
+      "file": "crypto.news: 38,955 dormant BTC moved (Ki Young Ju, CryptoQuant)",
+      "license": "Facts cited",
+      "url": "https://crypto.news/bitcoin-wallet-migration-dormant-btc-quantum-security/",
+      "credit": "crypto.news / CryptoQuant"
+    }
+  ],
+  "note": "Editorial diagram drawn by PlainBTC; no logos used.",
+  "slug": "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026",
+  "generated": "2026-12-06T14:10Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}
