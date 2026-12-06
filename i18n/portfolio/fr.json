@@ -6,11 +6,26 @@
   "h1": "Suivi de portefeuille crypto",
   "lead": "Ajoutez vos achats, ventes et transferts, ou importez-les depuis Coinbase ou CoinMarketCap, et voyez ce que valent vos cryptos maintenant, ce que vous les avez payées et combien vous avez gagné ou perdu.",
   "features": [
-    ["Cours en direct d'environ 400 cryptos", "Toutes les cryptos cotées en dollars sur Coinbase, du Bitcoin et de l'Ether aux nouvelles cotations, mises à jour toutes les 30 secondes."],
-    ["Plus-values bien calculées", "Prix moyen d'achat, plus-value réalisée sur les ventes et latente sur ce que vous détenez encore, par crypto et pour tout le portefeuille."],
-    ["Import depuis Coinbase et CoinMarketCap", "Envoyez le CSV téléchargé sur Coinbase ou exporté de CoinMarketCap ; d'autres CSV fonctionnent aussi, il suffit d'associer les colonnes."],
-    ["Plusieurs portefeuilles", "Séparez plateformes, wallets ou stratégies et voyez-les tous ensemble."],
-    ["Export à tout moment", "Téléchargez vos transactions et vos avoirs en CSV. Vos données restent à vous, et le compte se supprime en un clic."]
+    [
+      "Cours en direct d'environ 400 cryptos",
+      "Toutes les cryptos cotées en dollars sur Coinbase, du Bitcoin et de l'Ether aux nouvelles cotations, mises à jour toutes les 30 secondes."
+    ],
+    [
+      "Plus-values bien calculées",
+      "Prix moyen d'achat, plus-value réalisée sur les ventes et latente sur ce que vous détenez encore, par crypto et pour tout le portefeuille."
+    ],
+    [
+      "Import automatique depuis Coinbase et les portefeuilles",
+      "Connectez Coinbase avec une clé en lecture seule ou ajoutez une adresse Bitcoin, Ethereum ou de couche 2, et les nouvelles opérations arrivent toutes seules. Les CSV de Coinbase, CoinMarketCap et autres fonctionnent toujours."
+    ],
+    [
+      "Plusieurs portefeuilles",
+      "Séparez plateformes, wallets ou stratégies et voyez-les tous ensemble."
+    ],
+    [
+      "Export à tout moment",
+      "Téléchargez vos transactions et vos avoirs en CSV. Vos données restent à vous, et le compte se supprime en un clic."
+    ]
   ],
   "h2_how": "Comment importer vos transactions",
   "how": [
@@ -20,11 +35,26 @@
   ],
   "h2_faq": "Questions et réponses",
   "faq": [
-    ["Le suivi de portefeuille est-il gratuit ?", "Oui. Il n'y a ni offre payante ni publicité dans le suivi. Il suffit d'une adresse e-mail pour se connecter."],
-    ["Avez-vous besoin d'accéder à mon compte sur une plateforme ?", "Non. Vous ne nous donnez jamais de clé API ni de mot de passe. Vous ajoutez les transactions vous-même ou envoyez un CSV téléchargé."],
-    ["Comment les plus-values sont-elles calculées ?", "Avec la méthode du coût moyen, comme CoinMarketCap : chaque achat ajuste votre prix moyen d'achat, une vente enregistre l'écart entre le prix de vente et cette moyenne comme plus-value réalisée, et ce que vous détenez encore est valorisé au cours actuel."],
-    ["D'où viennent les cours ?", "Des données de marché publiques de Coinbase, mises à jour toutes les 30 secondes. Les graphiques utilisent des bougies journalières et horaires d'OKX, Binance et Coinbase."],
-    ["Comment supprimer mes données ?", "Connectez-vous et appuyez sur Supprimer le compte : le compte, ses portefeuilles et toutes les transactions sont effacés définitivement."]
+    [
+      "Le suivi de portefeuille est-il gratuit ?",
+      "Oui. Il n'y a ni offre payante ni publicité dans le suivi. Il suffit d'une adresse e-mail pour se connecter."
+    ],
+    [
+      "Avez-vous besoin d'accéder à mon compte sur une plateforme ?",
+      "Jamais de mot de passe. Pour l'import automatique depuis Coinbase, vous pouvez fournir une clé API en lecture seule : nous vérifions qu'elle ne peut ni trader ni transférer et la stockons chiffrée. Un portefeuille n'a besoin que de son adresse publique. Ou ajoutez vous-même les transactions, ou importez un CSV."
+    ],
+    [
+      "Comment les plus-values sont-elles calculées ?",
+      "Avec la méthode du coût moyen, comme CoinMarketCap : chaque achat ajuste votre prix moyen d'achat, une vente enregistre l'écart entre le prix de vente et cette moyenne comme plus-value réalisée, et ce que vous détenez encore est valorisé au cours actuel."
+    ],
+    [
+      "D'où viennent les cours ?",
+      "Des données de marché publiques de Coinbase, mises à jour toutes les 30 secondes. Les graphiques utilisent des bougies journalières et horaires d'OKX, Binance et Coinbase."
+    ],
+    [
+      "Comment supprimer mes données ?",
+      "Connectez-vous et appuyez sur Supprimer le compte : le compte, ses portefeuilles et toutes les transactions sont effacés définitivement."
+    ]
   ],
   "not_advice": "<strong>Ceci n'est pas un conseil financier ou fiscal.</strong> Les chiffres sont des estimations fondées sur les transactions saisies et sur des cours qui peuvent avoir du retard. Vérifiez les montants importants avec les relevés de votre plateforme.",
   "app": {
@@ -67,7 +97,11 @@
     "allocation": "Répartition",
     "other": "Autres",
     "chart_empty": "Le graphique apparaît dès que vous ajoutez des transactions.",
-    "p_24h": "24 h", "p_7d": "7 j", "p_30d": "30 j", "p_90d": "90 j", "p_1y": "1 an",
+    "p_24h": "24 h",
+    "p_7d": "7 j",
+    "p_30d": "30 j",
+    "p_90d": "90 j",
+    "p_1y": "1 an",
     "assets": "Actifs",
     "col_name": "Nom",
     "col_price": "Cours",
@@ -112,7 +146,14 @@
     "choose_file": "Choisissez un fichier CSV ou déposez-le ici",
     "detected": "Format : {source}, {rows} lignes.",
     "columns": "Colonnes",
-    "map_sym": "Crypto", "map_type": "Type", "map_qty": "Quantité", "map_price": "Prix par unité", "map_total": "Total", "map_fee": "Frais", "map_date": "Date", "map_note": "Note",
+    "map_sym": "Crypto",
+    "map_type": "Type",
+    "map_qty": "Quantité",
+    "map_price": "Prix par unité",
+    "map_total": "Total",
+    "map_fee": "Frais",
+    "map_date": "Date",
+    "map_note": "Note",
     "will_import": "transactions à importer",
     "coins_found": "Cryptos",
     "unknown_coins": "Pas de cours en direct pour : {coins}. Elles sont importées, mais leur valeur s'affiche à 0 tant que Coinbase ne les cote pas.",
@@ -154,6 +195,45 @@
     "err_number": "Vérifiez les nombres.",
     "err_price": "Saisissez le prix par unité.",
     "err_csv": "Ce fichier ne ressemble pas à un CSV de transactions.",
-    "err_mapping": "Choisissez au moins les colonnes crypto, quantité et date."
+    "err_mapping": "Choisissez au moins les colonnes crypto, quantité et date.",
+    "connect": "Connecter",
+    "connect_title": "Connecter une plateforme ou un portefeuille",
+    "connect_text": "Les nouvelles opérations et transferts arrivent tout seuls : à chaque ouverture de cette page et quand vous appuyez sur Synchroniser.",
+    "tab_wallet": "Adresse de portefeuille",
+    "cb_step1": "Ouvrez {portal}, connectez-vous avec votre compte Coinbase et allez dans API Keys → Secret API Keys → Create API key.",
+    "cb_step2": "Dans Advanced settings, choisissez l'algorithme de signature ECDSA et ne gardez que la permission View. Les clés qui peuvent trader ou transférer sont refusées.",
+    "cb_step3": "Appuyez sur Create et téléchargez le fichier de la clé (cdp_api_key.json).",
+    "cb_step4": "Choisissez ce fichier ci-dessous ou collez son contenu.",
+    "cb_choose": "Choisir cdp_api_key.json",
+    "cb_file": "Contenu du fichier de clé",
+    "cb_replace": "Retirer de ce portefeuille les opérations Coinbase importées par CSV (sinon elles seraient comptées deux fois)",
+    "cb_safety": "Nous vérifions que la clé ne peut que consulter, puis nous la stockons chiffrée. Elle ne peut ni trader ni déplacer de fonds. La déconnexion la supprime, et vous pouvez aussi la révoquer sur Coinbase à tout moment.",
+    "wallet": "Portefeuille",
+    "wallet_network": "Réseau",
+    "wallet_address": "Adresse",
+    "wallet_label": "Nom (facultatif)",
+    "wallet_note": "Seulement l'adresse publique, jamais une phrase de récupération ni une clé privée. Bitcoin et Litecoin : une adresse (xpub n'est pas encore pris en charge). Ethereum et réseaux de couche 2 : la cryptomonnaie du réseau et les jetons qui ont un prix de marché.",
+    "connect_into": "Portefeuille",
+    "connect_btn": "Connecter et charger",
+    "checking": "Vérification…",
+    "connections": "Connexions",
+    "sync": "Synchroniser",
+    "syncing": "Synchronisation… {n} ajoutées",
+    "synced_n": "Synchronisation terminée : {n} nouvelles transactions.",
+    "synced_ago": "mis à jour {time}",
+    "synced_never": "pas encore synchronisé",
+    "disconnect": "Déconnecter",
+    "confirm_disconnect": "Déconnecter « {name} » ? La clé enregistrée sera supprimée.",
+    "purge_too": "Supprimer aussi les transactions importées par cette connexion ?",
+    "status_auth_failed": "Coinbase a refusé la clé, reconnectez-la",
+    "status_error": "La synchronisation a échoué, nous réessaierons plus tard",
+    "err_key_format": "Impossible de lire la clé. Utilisez le fichier cdp_api_key.json d'une clé ECDSA.",
+    "err_key_rejected": "Coinbase n'a pas accepté cette clé. Vérifiez qu'elle existe encore et qu'elle a été créée avec l'algorithme ECDSA.",
+    "err_key_not_readonly": "Cette clé peut trader ou transférer des fonds. Créez une clé avec la seule permission View.",
+    "err_bad_address": "Cela ne ressemble pas à une adresse du réseau choisi.",
+    "err_exists": "C'est déjà connecté.",
+    "err_too_many_connections": "Vous pouvez connecter jusqu'à 10 plateformes et portefeuilles.",
+    "err_sync_not_configured": "L'import automatique n'est pas disponible pour le moment.",
+    "err_upstream": "Coinbase n'a pas répondu. Réessayez dans une minute."
   }
 }

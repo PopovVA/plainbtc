@@ -15,8 +15,8 @@
       "Average buy price, realised profit from sales and unrealised profit on what you still hold, per coin and for the whole portfolio."
     ],
     [
-      "Import from Coinbase and CoinMarketCap",
-      "Upload the CSV you download from Coinbase or export from CoinMarketCap; other CSV files work too, you just match the columns."
+      "Automatic import from Coinbase and wallets",
+      "Connect Coinbase with a read-only key or add a Bitcoin, Ethereum or layer-2 wallet address, and new trades arrive by themselves. CSV files from Coinbase, CoinMarketCap and others still work."
     ],
     [
       "Several portfolios",
@@ -41,7 +41,7 @@
     ],
     [
       "Do you need access to my exchange account?",
-      "No. You never give us an API key or a password. You add transactions yourself or upload a CSV file you downloaded."
+      "No password, ever. For automatic import from Coinbase you can give a read-only API key: we check that it cannot trade or transfer and store it encrypted. Wallets need only their public address. Or simply add transactions yourself or upload a CSV file."
     ],
     [
       "How is profit and loss calculated?",
@@ -195,6 +195,45 @@
     "err_number": "Check the numbers.",
     "err_price": "Enter the price per coin.",
     "err_csv": "This does not look like a transactions CSV.",
-    "err_mapping": "Choose at least the coin, quantity and date columns."
+    "err_mapping": "Choose at least the coin, quantity and date columns.",
+    "connect": "Connect",
+    "connect_title": "Connect an exchange or a wallet",
+    "connect_text": "New trades and transfers come in by themselves: every time you open this page and when you press Sync.",
+    "tab_wallet": "Wallet address",
+    "cb_step1": "Open {portal}, sign in with your Coinbase account and go to API Keys → Secret API Keys → Create API key.",
+    "cb_step2": "Under Advanced settings choose the ECDSA signature algorithm and leave only the View permission. Keys that can trade or transfer are refused.",
+    "cb_step3": "Press Create and download the key file (cdp_api_key.json).",
+    "cb_step4": "Choose that file below or paste its contents.",
+    "cb_choose": "Choose cdp_api_key.json",
+    "cb_file": "Key file contents",
+    "cb_replace": "Remove the Coinbase CSV imports from this portfolio (otherwise they would be counted twice)",
+    "cb_safety": "We check that the key can only view, then store it encrypted. It cannot trade or move funds. Disconnecting deletes it, and you can also revoke it on Coinbase at any time.",
+    "wallet": "Wallet",
+    "wallet_network": "Network",
+    "wallet_address": "Address",
+    "wallet_label": "Name (optional)",
+    "wallet_note": "Only the public address, never a seed phrase or a private key. Bitcoin and Litecoin: one address (xpub is not supported yet). Ethereum and layer-2 networks: the network's coin and tokens that have a market price.",
+    "connect_into": "Portfolio",
+    "connect_btn": "Connect and load",
+    "checking": "Checking…",
+    "connections": "Connections",
+    "sync": "Sync",
+    "syncing": "Syncing… {n} added",
+    "synced_n": "Sync finished: {n} new transactions.",
+    "synced_ago": "updated {time}",
+    "synced_never": "not synced yet",
+    "disconnect": "Disconnect",
+    "confirm_disconnect": "Disconnect \"{name}\"? Its saved key is deleted.",
+    "purge_too": "Also delete the transactions this connection imported?",
+    "status_auth_failed": "Coinbase refused the key, connect it again",
+    "status_error": "Sync failed, we will try again later",
+    "err_key_format": "Could not read the key. Use the cdp_api_key.json file of an ECDSA key.",
+    "err_key_rejected": "Coinbase did not accept this key. Check that it still exists and was created with the ECDSA algorithm.",
+    "err_key_not_readonly": "This key can trade or transfer funds. Create a key with the View permission only.",
+    "err_bad_address": "This does not look like an address on the selected network.",
+    "err_exists": "This is already connected.",
+    "err_too_many_connections": "You can connect up to 10 exchanges and wallets.",
+    "err_sync_not_configured": "Automatic import is not available right now.",
+    "err_upstream": "Coinbase did not answer. Please try again in a minute."
   }
 }
