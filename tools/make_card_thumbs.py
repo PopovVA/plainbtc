@@ -5473,7 +5473,95 @@ def thumb_cftc_public_interest_final_rule():
     ], "note": "Editorial diagram; seal shown for identification only, no endorsement by the CFTC implied."}
 
 
+def thumb_binance_pq_cold_wallets():
+    """Binance-yellow on near-black: diagram of the precautionary cold-wallet move from addresses whose public key is
+    already on-chain to new addresses whose public key has never appeared on-chain, then a Proof of Reserves update,
+    plus the Post-Quantum Support Program (no less than $10 million). Facts only from Binance's Dec. 5, 2026
+    announcement. Binance logo: Wikimedia Commons (identification only)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(30, 32, 38), bottom=(11, 14, 17))
+    d = Draw(base)
+    ink, mute, gold, red, green = (234, 236, 239), (148, 155, 166), (240, 185, 11), (246, 70, 93), (14, 203, 129)
+    paste_contain(base, logo, (470, 14, 150, 40), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "BINANCE · POST-QUANTUM PLAN · DEC. 5, 2026", font=font(FONT_B, 12), fill=gold)
+    d.text((24, 40), "Cold wallets move to fresh addresses", font=font(FONT_B, 21), fill=ink)
+    # old address box
+    d.rounded_rectangle([24, 86, 236, 210], radius=14, fill=(43, 47, 54), outline=red, width=3)
+    d.text((130, 98), "CURRENT COLD WALLETS", font=font(FONT_B, 12), fill=mute, anchor="ma")
+    for k in range(3):
+        y = 124 + k * 18
+        d.rounded_rectangle([44, y, 216, y + 10], radius=5, fill=(70, 75, 84))
+    d.text((130, 186), "public key already on-chain", font=font(FONT_R, 11), fill=(254, 202, 202), anchor="ma")
+    # arrow
+    d.line([(246, 148), (390, 148)], fill=gold, width=5)
+    d.polygon([(390, 136), (410, 148), (390, 160)], fill=gold)
+    d.text((326, 118), "moved in batches", font=font(FONT_B, 12), fill=gold, anchor="ma")
+    d.text((326, 166), "large transfers visible", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.text((326, 181), "on-chain", font=font(FONT_R, 11), fill=mute, anchor="ma")
+    # new address box
+    d.rounded_rectangle([418, 86, 616, 210], radius=14, fill=(43, 47, 54), outline=green, width=3)
+    d.text((517, 98), "NEW ADDRESSES", font=font(FONT_B, 12), fill=mute, anchor="ma")
+    cx, cy = 517, 146
+    d.rounded_rectangle([cx - 22, cy - 6, cx + 22, cy + 26], radius=6, fill=gold)
+    d.arc([cx - 15, cy - 28, cx + 15, cy + 2], 180, 360, fill=gold, width=6)
+    d.text((517, 186), "public key never on-chain", font=font(FONT_R, 11), fill=(167, 243, 208), anchor="ma")
+    tiles = [("$10M+", "Post-Quantum Support", "Program, first commitment"),
+             ("No action", "needed from users,", "Binance says"),
+             ("Then", "Proof of Reserves", "is updated")]
+    for i, (big, a, b) in enumerate(tiles):
+        x = 24 + i * 200
+        d.rounded_rectangle([x, 228, x + 188, 310], radius=12, fill=(24, 26, 32), outline=gold if i == 0 else (70, 75, 84), width=2)
+        d.text((x + 12, 236), big, font=font(FONT_B, 24), fill=gold if i == 0 else ink)
+        d.text((x + 12, 270), a, font=font(FONT_R, 12), fill=ink)
+        d.text((x + 12, 287), b, font=font(FONT_R, 12), fill=mute)
+    d.text((24, 324), "Source: Binance announcement, Dec. 5, 2026. Binance logo: Wikimedia Commons, for identification only.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance, via Wikimedia Commons"},
+        {"file": "Binance: Advancing Security Together, Initial Post-Quantum Actions and Industry Support Plan (Dec. 5, 2026)", "license": "Facts cited", "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a", "credit": "Binance"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement by Binance implied."}
+
+
+def thumb_payward_pntc_occ():
+    """Deep-violet card: Kraken app icon (official press asset) above two 'pillars' for Payward's charters, Kraken
+    Financial (Wyoming SPDI, Fed master account since March 2026) and Payward National Trust Company (OCC conditional
+    approval, Dec. 4, 2026, no launch date), plus Q3 2026 averages ($43B assets on platform, 7.1M funded accounts)
+    quoted in Payward's press release."""
+    icon = Image.open(fetch(KRAKEN_ICON, CACHE/"kraken-app-icon-purple.svg")).convert("RGBA")
+    base = gradient_bg(top=(46, 16, 101), bottom=(14, 6, 32))
+    d = Draw(base)
+    ink, mute, lav, mint, amber = (245, 243, 255), (196, 181, 253), (167, 139, 250), (110, 231, 183), (251, 191, 36)
+    paste_contain(base, icon, (24, 18, 64, 64), pad=0)
+    d = Draw(base)
+    d.text((102, 22), "PAYWARD (KRAKEN) · OCC · DEC. 4, 2026", font=font(FONT_B, 12), fill=lav)
+    d.text((102, 42), "Conditional approval for a national trust bank", font=font(FONT_B, 18), fill=ink)
+    # roof
+    d.polygon([(40, 128), (320, 92), (600, 128)], fill=(76, 29, 149))
+    d.text((320, 108), "PAYWARD", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    cols = [(56, "Kraken Financial", "Wyoming SPDI bank", "Operating", "Fed master account since March", mint),
+            (336, "PNTC", "National trust bank (OCC)", "Conditionally approved", "No launch date yet", amber)]
+    for x, name, kind, status, note, col in cols:
+        d.rounded_rectangle([x, 136, x + 248, 236], radius=12, fill=(30, 12, 64), outline=col, width=3)
+        d.text((x + 14, 146), name, font=font(FONT_B, 18), fill=ink)
+        d.text((x + 14, 172), kind, font=font(FONT_R, 12), fill=mute)
+        d.text((x + 14, 194), status, font=font(FONT_B, 13), fill=col)
+        d.text((x + 14, 213), note, font=font(FONT_R, 11), fill=mute)
+    stats = [("$43B", "average assets on platform, Q3 2026"), ("7.1M", "funded accounts, Q3 2026")]
+    for i, (big, small) in enumerate(stats):
+        x = 56 + i * 280
+        d.text((x, 248), big, font=font(FONT_B, 28), fill=ink)
+        d.text((x, 284), small, font=font(FONT_R, 12), fill=mute)
+    d.text((24, 324), "Sources: Payward press release (Dec. 4, 2026); Kraken blog. Kraken icon: official press asset.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Kraken app icon (SVG)", "license": "Official press asset", "url": "https://www.kraken.com/press/kraken-images", "credit": "Kraken / Payward"},
+        {"file": "Payward receives conditional approval to charter Payward National Trust Company (Dec. 4, 2026)", "license": "Facts cited", "url": "https://www.payward.com/press-release/payward-conditional-approval-national-trust-charter", "credit": "Payward"},
+        {"file": "Kraken blog: Kraken Prime to add federally chartered custody through PNTC", "license": "Facts cited", "url": "https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company", "credit": "Kraken"},
+    ], "note": "Editorial diagram; icon for identification only."}
+
+
 BUILDERS = {
+    "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026": thumb_binance_pq_cold_wallets,
+    "kraken-payward-occ-conditional-approval-national-trust-bank-dec-2026": thumb_payward_pntc_occ,
     "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026": thumb_oai_ant_crypto_statement,
     "cftc-final-rule-prediction-markets-public-interest-test-sports-contracts-dec-2026": thumb_cftc_public_interest_final_rule,
     "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026": thumb_sc_forecast_cut_40700,

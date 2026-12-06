@@ -1,0 +1,61 @@
+title: Binance verlegt seine Cold Wallets wegen des Quantenrisikos auf neue Adressen und sagt mindestens 10 Millionen Dollar für Forschung zu
+page_title: Binance verlegt Cold Wallets wegen Quantenrisiko und sagt 10 Millionen Dollar zu
+description: Binance kündigte am 5. Dezember 2026 an, Guthaben aus Cold Wallets auf Adressen zu verschieben, deren öffentlicher Schlüssel nie on-chain erschienen ist, und mindestens 10 Millionen Dollar in Post-Quanten-Sicherheit zu stecken. Nutzer müssen nichts tun.
+og_description: Binance legt die Bestände seiner Cold Wallets auf neuen Adressen zusammen, aktualisiert danach den Reservenachweis und startet ein Post-Quantum-Förderprogramm mit mindestens 10 Millionen Dollar. Nutzer müssen nichts unternehmen.
+label: Sicherheit
+summary: Binance will die Kryptowerte in seinen Cold Wallets schrittweise auf neue Adressen verschieben, deren öffentlicher Schlüssel nie on-chain offengelegt wurde, und hat ein Förderprogramm mit mindestens 10 Millionen Dollar aufgelegt. Kunden müssen laut der Börse nichts tun.
+===
+
+Binance hat am Samstag, dem 5. Dezember 2026, angekündigt, die in seinen Cold Wallets verwahrten Kryptowerte in Etappen auf neue Adressen zu verschieben, deren öffentlicher Schlüssel nie auf einer Blockchain erschienen ist. In derselben [Mitteilung](L1) startete die Börse ein Post-Quantum-Förderprogramm mit einer anfänglichen Zusage von mindestens 10 Millionen Dollar für Open-Source-Entwickler, Kryptografie-Forscher und gemeinsame Migrationswerkzeuge. Kunden müssten nichts unternehmen, so Binance.
+
+Der Plan kommt am Ende einer Woche, in der die Angst vor Quantencomputern und KI-gestütztem Knacken von Verschlüsselung schwer auf den Kryptokursen lastete. Bitcoin lag auf Wochensicht rund 25 % im Minus, berichtete [CoinDesk](L3) am Samstag. Am Samstagabend notierte er auf Kraken bei etwa 43.250 Dollar, nachdem er früher am Tag bis auf 40.702,60 Dollar gefallen war, wie der [öffentliche Ticker](L4) von Kraken zeigt.
+
+!takeaways
+- Binance legt die Bestände seiner Cold Wallets in Etappen auf neuen Adressen zusammen, deren öffentlicher Schlüssel nie on-chain erschienen ist, und aktualisiert danach den Reservenachweis.
+- Laut der Börse gibt es keinen öffentlichen Beleg dafür, dass ein Quantencomputer die Signaturen von Bitcoin, Ethereum oder anderen großen Netzwerken brechen kann; Nutzer müssten ihre Werte nicht verschieben.
+- Das neue Post-Quantum-Förderprogramm startet mit mindestens 10 Millionen Dollar und steht Mitwirkenden an Bitcoin Core, Ethereum und anderen großen Blockchains offen.
+- Binance warnt vor Betrügern, die "Quanten-Upgrades" oder eine "Wallet-Migration" als Vorwand nutzen.
+
+## Warum neue Adressen wichtig sind
+
+Wenn Coins von einer Bitcoin-Adresse ausgegeben werden, wird der öffentliche Schlüssel dieser Adresse auf der Blockchain veröffentlicht. Mit heutigen Computern kann niemand aus einem öffentlichen Schlüssel den privaten Schlüssel errechnen, der die Coins kontrolliert. Die Sorge ist, dass ein ausreichend großer Quantencomputer oder ein neuer mathematischer Trick das eines Tages möglich macht. Coins auf Adressen, die ihren öffentlichen Schlüssel nie preisgegeben haben, sind besser geschützt, weil es on-chain noch nichts anzugreifen gibt.
+
+Binance nannte den Schritt eine Vorsichtsmaßnahme und eine "in der gesamten Branche übliche Praxis der Adressverwaltung". Das Thema reicht weit über eine einzelne Börse hinaus. Geoffrey Kendrick von Standard Chartered schätzt, dass rund 2 Millionen BTC in selbst verwahrten Wallets liegen, deren öffentliche Schlüssel bereits sichtbar sind, berichtete CoinDesk. Um diese Coins zu verschieben, müssten ihre Besitzer selbst handeln.
+
+!figure:fact
+
+## Was Kunden sehen werden
+
+Während der Umstellung werden große Transfers zwischen Cold-Wallet-Adressen von Binance on-chain sichtbar, teilte die Börse mit. Nach Abschluss wird Binance den Reservenachweis aktualisieren, damit Nutzer prüfen können, dass ihre Werte weiterhin voll gedeckt sind. Einen Zeitplan nannte Binance nicht; Fahrplan, Meilensteine und ein erster Fortschrittsbericht sollen über die offiziellen Kanäle folgen.
+
+Binance erklärte außerdem, dass volle Quantenresistenz für Bitcoin davon abhängt, dass Post-Quanten-Signaturen auf Protokollebene eingeführt werden, und dass die Börse die nötige Migration vornehmen wird, sobald solche Upgrades verfügbar sind.
+
+!figure:steps
+
+!mid_cta
+
+## Das 10-Millionen-Dollar-Programm
+
+Das Post-Quantum-Förderprogramm beginnt mit mindestens 10 Millionen Dollar, weitere Mittel sollen je nach Fortschritt geprüft werden, so Binance. Gefördert werden Open-Source-Entwickler und Kryptografie-Forscher, darunter Mitwirkende an Bitcoin Core, Ethereum und anderen großen Blockchains, außerdem Migrationswerkzeuge wie technische Leitfäden, Kompatibilitätstests und Prüfmethoden sowie Pilotprojekte, die die Migration an laufenden Projekten testen. [Cointelegraph](L2) wies darauf hin, dass das Programm auch gemeinsame Migrationswerkzeuge für die ganze Branche abdeckt.
+
+Die Förderung sei an keine Bedingungen zu technischen Positionen oder Protokollentscheidungen der Empfänger geknüpft, so Binance. Über die Vergabe entscheidet ein unabhängiges Gremium, das überwiegend aus externen Fachleuten besteht und Befangenheitsregeln hat. Geförderte Projekte und Summen werden veröffentlicht, und ein externer Prüfer kontrolliert das Programm jedes Jahr. Die Börse will zudem mit bestehenden Initiativen zusammenarbeiten, etwa denen der Ethereum Foundation, und gelisteten Projekten bei technischen Analysen, Schlüsselmigration und Wallet-Kompatibilität helfen.
+
+## Eine Woche voller Quantensorgen
+
+Anfang der Woche hatte die US-Sicherheitsbehörde NSA Organisationen, die nationale Sicherheitssysteme betreiben, aufgefordert, so schnell wie möglich quantenresistente Technik einzuführen, berichtete Cointelegraph. Am Samstag erklärten OpenAI und Anthropic, ihre Forscher hätten Schwächen in der Mathematik hinter Teilen der Internetverschlüsselung gefunden, die Ergebnisse seien aber "keine unmittelbare Gefahr für die Öffentlichkeit", so CoinDesk.
+
+## Was das für dich bedeutet
+
+Wenn du Kryptowerte bei Binance hältst, musst du laut der Börse nichts tun. Kein seriöses Unternehmen wird dich bitten, für ein "Quanten-Upgrade" Coins zu senden oder deine Wiederherstellungsphrase zu teilen; behandle solche Nachrichten als Betrug. Wenn du eine eigene Wallet nutzt, ist es eine übliche Vorsichtsmaßnahme, Adressen nicht wiederzuverwenden, denn eine Adresse, von der nie etwas ausgegeben wurde, hält ihren öffentlichen Schlüssel von der Blockchain fern. Wer gerade anfängt und etwas Bitcoin kaufen möchte, beginnt oft bei einer regulierten US-Börse wie [Coinbase](REF). Dies ist keine Finanzberatung.
+
+## Worauf jetzt zu achten ist
+
+- Der Fahrplan von Binance und der erste Fortschrittsbericht zur Migration.
+- Große On-Chain-Transfers zwischen Cold Wallets von Binance, gefolgt von einem aktualisierten Reservenachweis.
+- Die Mitglieder des unabhängigen Gremiums und die ersten veröffentlichten Förderungen.
+
+!soft: Hintergrund: [Bitcoin-Core-Entwickler planen Post-Quanten-Vorschläge bis Januar 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

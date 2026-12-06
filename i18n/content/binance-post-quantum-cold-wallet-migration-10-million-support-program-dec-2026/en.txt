@@ -1,0 +1,61 @@
+title: Binance moves its cold wallets to fresh addresses over quantum risk and pledges at least $10 million for research
+page_title: Binance plans post-quantum cold wallet move, pledges $10 million
+description: Binance said on Dec. 5, 2026, it will move cold-wallet funds to addresses whose public keys have never appeared on-chain and fund post-quantum work with at least $10 million. Users do not need to act.
+og_description: Binance will consolidate its cold-wallet assets into new addresses, update its proof of reserves afterward and start a Post-Quantum Support Program with at least $10 million. No user action is needed.
+label: Security
+summary: Binance said on Saturday it will move the crypto in its cold wallets, in batches, to new addresses whose public keys have never been revealed on-chain, and set up a support program starting with at least $10 million. The exchange says customers do not need to do anything.
+===
+
+Binance said on Saturday, Dec. 5, 2026, that it will move the crypto held in its cold wallets, in batches, to new addresses whose public keys have never appeared on a blockchain. In the same [announcement](L1), the exchange set up a Post-Quantum Support Program with an initial commitment of no less than $10 million for open-source developers, cryptography researchers and shared migration tools. Binance said customers do not need to take any action.
+
+The plan lands at the end of a week in which fears about quantum computers and AI-assisted code-breaking weighed heavily on crypto prices. Bitcoin was down around 25% for the week, [CoinDesk](L3) reported on Saturday. It traded near $43,250 on Kraken late Saturday after touching $40,702.60 earlier in the day, according to Kraken's [public ticker](L4).
+
+!takeaways
+- Binance will consolidate cold-wallet assets in batches into new addresses whose public keys have never appeared on-chain, then update its proof of reserves.
+- The exchange says there is no public evidence that any quantum computer can break the signatures used by Bitcoin, Ethereum or other major networks, and that users do not need to move their assets.
+- A new Post-Quantum Support Program starts with at least $10 million and is open to contributors to Bitcoin Core, Ethereum and other major blockchains.
+- Binance warned users about scams that use "quantum upgrades" or "wallet migration" as a pretext.
+
+## Why fresh addresses matter
+
+When coins are spent from a bitcoin address, the public key for that address is published on the blockchain. With today's computers, nobody can work backward from a public key to the private key that controls the coins. The worry is that a large enough quantum computer, or a new mathematical shortcut, could one day make that possible. Coins sitting at addresses that have never revealed their public key are better shielded, because there is nothing on-chain to attack yet.
+
+Binance called the move a precaution and said it is "standard address management practice across the industry." The issue is much bigger than one exchange. Standard Chartered's Geoffrey Kendrick estimated that about 2 million BTC sit in self-custodied wallets whose public keys are already visible, CoinDesk reported. Moving those coins would require their owners to act.
+
+!figure:fact
+
+## What customers will see
+
+While the move is underway, large transfers between Binance cold wallet addresses will show up on-chain, the exchange said. Once the adjustments are complete, Binance will update its proof of reserves so users can check that their assets are still fully backed. It did not give a timetable and said it will share a roadmap, milestones and a first progress report through its official channels.
+
+Binance also said that full quantum resistance for Bitcoin depends on post-quantum signatures being added at the protocol level, and that it will complete the necessary migration once such upgrades become available.
+
+!figure:steps
+
+!mid_cta
+
+## The $10 million program
+
+The Post-Quantum Support Program starts with at least $10 million, with further funding to be assessed based on progress, Binance said. It will fund open-source developers and cryptography researchers, including contributors to Bitcoin Core, Ethereum and other major blockchains, as well as migration tools such as engineering guides, compatibility testing and audit methods, and pilots that test migration on live projects. [Cointelegraph](L2) noted the program also covers shared migration tools for the whole industry.
+
+Binance said funding comes with no conditions on recipients' technical positions or protocol decisions. Grants will be chosen by an independent review committee made up mainly of outside experts, with a conflict-of-interest recusal policy. Funded projects and grant amounts will be published, and the program will be audited by a third party every year. The exchange said it will also work with existing efforts, including those of the Ethereum Foundation, and help listed projects with technical assessments, key migration and wallet compatibility.
+
+## A week of quantum worries
+
+Earlier in the week, the U.S. National Security Agency urged organizations that run national security systems to adopt quantum-resistant technology as soon as possible, Cointelegraph reported. On Saturday, OpenAI and Anthropic said their researchers had found weaknesses in the mathematics behind some internet encryption, but that the findings "aren't an immediate threat to the public," according to CoinDesk.
+
+## What it means for you
+
+If you keep crypto on Binance, the exchange says you do not need to do anything. No legitimate company will ask you to send coins or share your recovery phrase for a "quantum upgrade," so treat any such message as a scam. If you hold your own wallet, a common precaution is to avoid reusing addresses, since an address that has never spent keeps its public key off the chain. If you are just starting out and want to buy a small amount of bitcoin, a regulated U.S. exchange such as [Coinbase](REF) is a common first step. This is not financial advice.
+
+## What to watch next
+
+- Binance's roadmap and first progress report on the migration.
+- Large on-chain transfers between Binance cold wallets, followed by an updated proof of reserves.
+- The members of the independent review committee and the first published grants.
+
+!soft: Background: [Bitcoin Core developers plan post-quantum proposals by January 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

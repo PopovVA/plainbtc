@@ -1,0 +1,61 @@
+title: Binance transfere suas carteiras frias para endereços novos por causa do risco quântico e promete pelo menos US$ 10 milhões para pesquisa
+page_title: Binance vai mover carteiras frias por risco quântico e promete US$ 10 milhões
+description: A Binance disse em 5 de dezembro de 2026 que vai mover os fundos das carteiras frias para endereços cuja chave pública nunca apareceu na blockchain e destinar pelo menos US$ 10 milhões à segurança pós-quântica. Os usuários não precisam fazer nada.
+og_description: A Binance vai consolidar os ativos das carteiras frias em endereços novos, atualizar depois sua prova de reservas e lançar um Programa de Apoio Pós-Quântico com pelo menos US$ 10 milhões. Nenhuma ação dos usuários é necessária.
+label: Segurança
+summary: A Binance disse no sábado que vai mover, em lotes, as criptomoedas de suas carteiras frias para endereços novos cuja chave pública nunca foi revelada na blockchain, e criou um programa de apoio que começa com pelo menos US$ 10 milhões. Segundo a corretora, os clientes não precisam fazer nada.
+===
+
+A Binance disse no sábado, 5 de dezembro de 2026, que vai mover em lotes as criptomoedas guardadas em suas carteiras frias para endereços novos cuja chave pública nunca apareceu em uma blockchain. No mesmo [comunicado](L1), a corretora criou um Programa de Apoio Pós-Quântico com compromisso inicial de no mínimo US$ 10 milhões para desenvolvedores de código aberto, pesquisadores de criptografia e ferramentas de migração compartilhadas. A Binance afirmou que os clientes não precisam tomar nenhuma providência.
+
+O plano chega no fim de uma semana em que o medo de computadores quânticos e da quebra de códigos com ajuda de IA pesou bastante sobre os preços das criptomoedas. O bitcoin acumulava queda de cerca de 25% na semana, informou o [CoinDesk](L3) no sábado. Ele era negociado perto de US$ 43.250 na Kraken no fim do sábado, depois de tocar US$ 40.702,60 mais cedo no mesmo dia, segundo o [ticker público](L4) da Kraken.
+
+!takeaways
+- A Binance vai consolidar em lotes os ativos das carteiras frias em endereços novos cuja chave pública nunca apareceu na blockchain e depois atualizar sua prova de reservas.
+- A corretora diz que não há evidência pública de que algum computador quântico consiga quebrar as assinaturas usadas por Bitcoin, Ethereum ou outras grandes redes, e que os usuários não precisam mover seus ativos.
+- O novo Programa de Apoio Pós-Quântico começa com pelo menos US$ 10 milhões e está aberto a colaboradores do Bitcoin Core, do Ethereum e de outras blockchains importantes.
+- A Binance alertou para golpes que usam "atualizações quânticas" ou "migração de carteira" como pretexto.
+
+## Por que endereços novos importam
+
+Quando moedas são gastas a partir de um endereço de bitcoin, a chave pública desse endereço é publicada na blockchain. Com os computadores atuais, ninguém consegue partir de uma chave pública e chegar à chave privada que controla as moedas. O receio é que um computador quântico grande o bastante, ou um novo atalho matemático, torne isso possível um dia. Moedas paradas em endereços que nunca revelaram a chave pública ficam mais protegidas, porque ainda não há nada na blockchain para atacar.
+
+A Binance chamou a mudança de precaução e disse que se trata de uma "prática padrão de gestão de endereços em todo o setor". A questão é muito maior do que uma corretora. Geoffrey Kendrick, do Standard Chartered, estima que cerca de 2 milhões de BTC estão em carteiras de autocustódia cujas chaves públicas já estão visíveis, segundo o CoinDesk. Para mover essas moedas, os donos teriam de agir.
+
+!figure:fact
+
+## O que os clientes vão ver
+
+Enquanto a mudança estiver em andamento, grandes transferências entre endereços de carteiras frias da Binance vão aparecer na blockchain, disse a corretora. Quando os ajustes terminarem, a Binance vai atualizar a prova de reservas para que os usuários confirmem que seus ativos continuam totalmente lastreados. Não houve cronograma; a empresa disse que vai divulgar um roteiro, metas e um primeiro relatório de progresso pelos canais oficiais.
+
+A Binance também disse que a resistência quântica completa do Bitcoin depende da adoção de assinaturas pós-quânticas no nível do protocolo, e que fará a migração necessária quando essas atualizações estiverem disponíveis.
+
+!figure:steps
+
+!mid_cta
+
+## O programa de US$ 10 milhões
+
+O Programa de Apoio Pós-Quântico começa com pelo menos US$ 10 milhões, e mais recursos serão avaliados conforme o progresso, disse a Binance. Ele vai financiar desenvolvedores de código aberto e pesquisadores de criptografia, incluindo colaboradores do Bitcoin Core, do Ethereum e de outras blockchains importantes, além de ferramentas de migração como guias de engenharia, testes de compatibilidade e métodos de auditoria, e projetos-piloto que testam a migração em projetos reais. O [Cointelegraph](L2) observou que o programa também cobre ferramentas de migração compartilhadas para todo o setor.
+
+A Binance disse que o dinheiro não impõe condições sobre as posições técnicas dos beneficiários nem sobre suas decisões de protocolo. Os apoios serão escolhidos por um comitê de revisão independente formado principalmente por especialistas externos, com regra de afastamento em caso de conflito de interesses. Os projetos financiados e os valores serão divulgados, e o programa passará por auditoria externa todo ano. A corretora disse que também vai colaborar com iniciativas existentes, como as da Ethereum Foundation, e ajudar projetos listados com avaliações técnicas, migração de chaves e compatibilidade de carteiras.
+
+## Uma semana de temores quânticos
+
+No início da semana, a Agência de Segurança Nacional dos EUA (NSA) pediu às organizações que operam sistemas de segurança nacional que adotem o quanto antes tecnologias resistentes à computação quântica, informou o Cointelegraph. No sábado, OpenAI e Anthropic disseram que seus pesquisadores encontraram fraquezas na matemática por trás de parte da criptografia da internet, mas que as descobertas "não são uma ameaça imediata ao público", segundo o CoinDesk.
+
+## O que isso significa para você
+
+Se você mantém criptomoedas na Binance, a corretora diz que não é preciso fazer nada. Nenhuma empresa séria vai pedir que você envie moedas ou compartilhe sua frase de recuperação por causa de uma "atualização quântica", então trate qualquer mensagem assim como golpe. Se você usa sua própria carteira, uma precaução comum é não reutilizar endereços, já que um endereço que nunca fez gastos mantém a chave pública fora da blockchain. Se você está começando e quer comprar uma pequena quantia de bitcoin, uma corretora regulada dos EUA como a [Coinbase](REF) é um primeiro passo comum. Isto não é recomendação financeira.
+
+## O que acompanhar
+
+- O roteiro da Binance e o primeiro relatório de progresso da migração.
+- Grandes transferências na blockchain entre carteiras frias da Binance, seguidas de uma prova de reservas atualizada.
+- Os integrantes do comitê de revisão independente e os primeiros apoios divulgados.
+
+!soft: Contexto: [Desenvolvedores do Bitcoin Core planejam propostas pós-quânticas até janeiro de 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -9456,7 +9456,122 @@ def build_cftc_public_interest_dec5():
     ]
 
 
+BNPQ_SLUG = "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026"
+PNTC_SLUG = "kraken-payward-occ-conditional-approval-national-trust-bank-dec-2026"
+
+
+def build_binance_pq_dec5():
+    """Fact card: Post-Quantum Support Program, initial commitment of no less than $10 million; timeline card of the
+    cold-wallet plan (consolidate into new addresses, large on-chain transfers, Proof of Reserves update, protocol-level
+    post-quantum signatures later). All from Binance's Dec. 5, 2026 announcement."""
+    d = OUT / BNPQ_SLUG
+    fact = make_fact_card(
+        d / "fact-binance-post-quantum-support-program-10-million",
+        "Binance · Post-Quantum Support Program",
+        "$10 million+",
+        "Initial commitment for Bitcoin Core, Ethereum and other contributors, cryptography researchers, migration tools and pilots",
+        footer="Source: Binance announcement (Dec. 5, 2026)",
+    )
+    tl = make_timeline_card(
+        d / "timeline-binance-cold-wallet-post-quantum-steps",
+        "Binance's cold-wallet plan, step by step",
+        [
+            ("Step 1", "Consolidate cold-wallet assets in batches", (96, 165, 250)),
+            ("Step 2", "Into new addresses never seen on-chain", ORANGE),
+            ("Step 3", "Large transfers appear on-chain", (251, 191, 36)),
+            ("Step 4", "Proof of Reserves is updated", (52, 211, 153)),
+            ("Later", "Migrate again once Bitcoin adds post-quantum signatures", (248, 113, 113)),
+        ],
+        footer="Source: Binance announcement, Dec. 5, 2026. No timetable given.",
+        margin=150, wrap_w=200,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Binance's Post-Quantum Support Program starts with an initial commitment of no less than $10 million for Bitcoin Core, Ethereum and other contributors, cryptography researchers, migration tools and pilots", {
+            "es": "Tarjeta: el Programa de Apoyo Poscuántico de Binance arranca con un compromiso inicial de al menos 10 millones de dólares para colaboradores de Bitcoin Core, Ethereum y otras redes, investigadores en criptografía, herramientas de migración y pruebas piloto",
+            "pt": "Cartão: o Programa de Apoio Pós-Quântico da Binance começa com um compromisso inicial de pelo menos US$ 10 milhões para colaboradores do Bitcoin Core, do Ethereum e de outras redes, pesquisadores de criptografia, ferramentas de migração e projetos-piloto",
+            "fr": "Fiche : le programme de soutien post-quantique de Binance démarre avec un engagement initial d'au moins 10 millions de dollars pour les contributeurs de Bitcoin Core, d'Ethereum et d'autres réseaux, les chercheurs en cryptographie, les outils de migration et des projets pilotes",
+            "de": "Faktenkarte: Das Post-Quantum-Förderprogramm von Binance startet mit einer anfänglichen Zusage von mindestens 10 Millionen Dollar für Mitwirkende an Bitcoin Core, Ethereum und anderen Netzwerken, Kryptografie-Forscher, Migrationswerkzeuge und Pilotprojekte",
+            "ru": "Карточка: программа Binance по поддержке постквантовой безопасности стартует с первоначальным взносом не менее 10 млн долларов для разработчиков Bitcoin Core, Ethereum и других сетей, криптографов, инструментов миграции и пилотных проектов",
+            "tr": "Bilgi kartı: Binance'in Kuantum Sonrası Destek Programı, Bitcoin Core, Ethereum ve diğer ağların katkıcıları, kriptografi araştırmacıları, geçiş araçları ve pilot projeler için en az 10 milyon dolarlık ilk taahhütle başlıyor",
+            "id": "Kartu fakta: Program Dukungan Pascakuantum Binance dimulai dengan komitmen awal sedikitnya 10 juta dolar untuk kontributor Bitcoin Core, Ethereum, dan jaringan lain, peneliti kriptografi, alat migrasi, serta proyek percontohan",
+            "ja": "ファクトカード：Binanceのポスト量子サポートプログラムは、Bitcoin CoreやEthereumなどの貢献者、暗号研究者、移行ツール、試験導入に向けて最低1000万ドルの初期資金で始まる",
+            "ko": "팩트 카드: 바이낸스의 포스트 양자 지원 프로그램은 비트코인 코어와 이더리움 등 기여자, 암호학 연구자, 마이그레이션 도구, 시범 사업을 위해 최소 1,000만 달러의 초기 자금으로 시작한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Binance announcement, Dec. 5, 2026")},
+        {"id": "steps", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of Binance's cold-wallet plan: step 1 consolidate cold-wallet assets in batches, step 2 into new addresses whose public keys have never appeared on-chain, step 3 large transfers appear on-chain, step 4 Proof of Reserves is updated; later, migrate again once Bitcoin adds post-quantum signatures. No timetable was given", {
+            "es": "Cronología del plan de Binance para sus monederos fríos: paso 1, consolidar los activos por lotes; paso 2, en direcciones nuevas cuya clave pública nunca apareció en la cadena; paso 3, grandes transferencias visibles en la cadena; paso 4, actualización de la prueba de reservas; más adelante, nueva migración cuando Bitcoin incorpore firmas poscuánticas. No se dio un calendario",
+            "pt": "Linha do tempo do plano da Binance para as carteiras frias: passo 1, consolidar os ativos em lotes; passo 2, em endereços novos cuja chave pública nunca apareceu na blockchain; passo 3, grandes transferências visíveis na rede; passo 4, atualização da prova de reservas; depois, nova migração quando o Bitcoin adotar assinaturas pós-quânticas. Não foi divulgado um cronograma",
+            "fr": "Chronologie du plan de Binance pour ses portefeuilles froids : étape 1, regrouper les actifs par lots ; étape 2, vers de nouvelles adresses dont la clé publique n'est jamais apparue sur la chaîne ; étape 3, de gros transferts visibles sur la chaîne ; étape 4, mise à jour de la preuve de réserves ; plus tard, nouvelle migration quand Bitcoin adoptera des signatures post-quantiques. Aucun calendrier n'a été donné",
+            "de": "Zeitleiste des Cold-Wallet-Plans von Binance: Schritt 1 Bestände in Etappen zusammenlegen, Schritt 2 auf neue Adressen, deren öffentlicher Schlüssel nie on-chain erschienen ist, Schritt 3 große Transfers werden on-chain sichtbar, Schritt 4 der Reservenachweis wird aktualisiert; später erneute Migration, sobald Bitcoin Post-Quanten-Signaturen einführt. Einen Zeitplan nannte Binance nicht",
+            "ru": "Схема плана Binance для холодных кошельков: шаг 1, объединить активы партиями; шаг 2, на новые адреса, чьи публичные ключи никогда не появлялись в блокчейне; шаг 3, в сети будут видны крупные переводы; шаг 4, обновление подтверждения резервов; позже, повторная миграция, когда в Bitcoin появятся постквантовые подписи. Сроки не названы",
+            "tr": "Binance'in soğuk cüzdan planının zaman çizelgesi: 1. adım varlıkları gruplar halinde birleştirmek, 2. adım açık anahtarı zincirde hiç görünmemiş yeni adreslere taşımak, 3. adım büyük transferlerin zincirde görünmesi, 4. adım rezerv kanıtının güncellenmesi; daha sonra Bitcoin kuantum sonrası imzaları eklediğinde yeniden geçiş. Takvim verilmedi",
+            "id": "Linimasa rencana dompet dingin Binance: langkah 1 menggabungkan aset secara bertahap, langkah 2 ke alamat baru yang kunci publiknya belum pernah muncul di blockchain, langkah 3 transfer besar terlihat di blockchain, langkah 4 bukti cadangan diperbarui; kemudian migrasi lagi setelah Bitcoin menambahkan tanda tangan pascakuantum. Tidak ada jadwal yang diumumkan",
+            "ja": "Binanceのコールドウォレット計画の流れ：ステップ1で資産を段階的に集約、ステップ2で公開鍵が一度もオンチェーンに出ていない新アドレスへ移す、ステップ3で大口送金がオンチェーンに表示、ステップ4でプルーフ・オブ・リザーブを更新、その後ビットコインにポスト量子署名が導入されれば再移行。日程は示されていない",
+            "ko": "바이낸스 콜드월렛 계획 단계: 1단계 자산을 여러 차례에 나눠 통합, 2단계 공개키가 한 번도 온체인에 나타나지 않은 새 주소로 이동, 3단계 대규모 이체가 온체인에 표시, 4단계 준비금 증명 갱신, 이후 비트코인에 포스트 양자 서명이 도입되면 다시 이전. 일정은 제시되지 않았다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Binance announcement, Dec. 5, 2026")},
+    ]
+
+
+def build_payward_pntc_dec5():
+    """Fact card: $43 billion average assets on platform in Q3 2026 across 7.1 million funded accounts (Payward press
+    release, Dec. 4, 2026); timeline of OCC national trust charter decisions for crypto firms (The Block, CoinDesk)."""
+    d = OUT / PNTC_SLUG
+    fact = make_fact_card(
+        d / "fact-payward-43-billion-assets-7-1-million-accounts",
+        "Payward (Kraken) · Q3 2026",
+        "$43 billion",
+        "Average assets on platform in the third quarter of 2026, across 7.1 million funded accounts",
+        footer="Source: Payward press release (Dec. 4, 2026)",
+    )
+    tl = make_timeline_card(
+        d / "timeline-occ-crypto-national-trust-charters-2025-2026",
+        "OCC trust charters for crypto firms, 2025-2026",
+        [
+            ("Dec. 2025", "Conditional: Ripple, Circle, BitGo, Fidelity Digital Assets, Paxos", (96, 165, 250)),
+            ("Apr. 2026", "Conditional: Coinbase", (52, 211, 153)),
+            ("Jul. 2026", "Final: Circle", (251, 191, 36)),
+            ("Oct./Nov.", "Final: Ripple (Oct.), Coinbase (Nov.)", (167, 139, 250)),
+            ("Dec. 4", "Conditional: Payward (Kraken)", ORANGE),
+        ],
+        footer="Sources: The Block (Dec. 5, 2026); CoinDesk (Dec. 4, 2026)",
+        margin=150, wrap_w=200,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Payward, Kraken's parent, averaged $43 billion in assets on platform in the third quarter of 2026, across 7.1 million funded accounts", {
+            "es": "Tarjeta: Payward, matriz de Kraken, promedió 43.000 millones de dólares en activos en su plataforma en el tercer trimestre de 2026, repartidos en 7,1 millones de cuentas con fondos",
+            "pt": "Cartão: a Payward, controladora da Kraken, teve em média US$ 43 bilhões em ativos na plataforma no terceiro trimestre de 2026, distribuídos em 7,1 milhões de contas com saldo",
+            "fr": "Fiche : Payward, maison mère de Kraken, a détenu en moyenne 43 milliards de dollars d'actifs sur sa plateforme au troisième trimestre 2026, répartis sur 7,1 millions de comptes approvisionnés",
+            "de": "Faktenkarte: Payward, die Muttergesellschaft von Kraken, verwaltete im dritten Quartal 2026 durchschnittlich 43 Milliarden Dollar an Vermögen auf der Plattform, verteilt auf 7,1 Millionen eingezahlte Konten",
+            "ru": "Карточка: у Payward, материнской компании Kraken, в третьем квартале 2026 года на платформе в среднем находилось 43 млрд долларов активов на 7,1 млн пополненных счетов",
+            "tr": "Bilgi kartı: Kraken'in ana şirketi Payward'ın platformundaki varlıklar 2026'nın üçüncü çeyreğinde ortalama 43 milyar dolar oldu; bu varlıklar 7,1 milyon fonlanmış hesaba dağılıyor",
+            "id": "Kartu fakta: Payward, induk Kraken, rata-rata mengelola aset 43 miliar dolar di platformnya pada kuartal ketiga 2026, tersebar di 7,1 juta akun yang sudah didanai",
+            "ja": "ファクトカード：Krakenの親会社Paywardのプラットフォーム上の資産は、2026年第3四半期に平均430億ドル、入金済み口座は710万",
+            "ko": "팩트 카드: 크라켄 모회사 페이워드의 플랫폼 자산은 2026년 3분기 평균 430억 달러였으며, 입금된 계좌는 710만 개였다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Payward press release, Dec. 4, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of OCC national trust charter decisions for crypto firms: conditional approvals for Ripple, Circle, BitGo, Fidelity Digital Assets and Paxos on Dec. 12, 2025; Coinbase conditional in April 2026; Circle final in July 2026; Ripple final in October and Coinbase final in November 2026; Payward (Kraken) conditional on Dec. 4, 2026", {
+            "es": "Cronología de las decisiones de la OCC sobre licencias de banco fiduciario nacional para empresas cripto: aprobaciones condicionales para Ripple, Circle, BitGo, Fidelity Digital Assets y Paxos el 12 de diciembre de 2025; Coinbase condicional en abril de 2026; Circle definitiva en julio de 2026; Ripple definitiva en octubre y Coinbase en noviembre de 2026; Payward (Kraken) condicional el 4 de diciembre de 2026",
+            "pt": "Linha do tempo das decisões do OCC sobre licenças de banco fiduciário nacional para empresas cripto: aprovações condicionais para Ripple, Circle, BitGo, Fidelity Digital Assets e Paxos em 12 de dezembro de 2025; Coinbase condicional em abril de 2026; Circle definitiva em julho de 2026; Ripple definitiva em outubro e Coinbase em novembro de 2026; Payward (Kraken) condicional em 4 de dezembro de 2026",
+            "fr": "Chronologie des décisions de l'OCC sur les chartes de banque fiduciaire nationale pour les sociétés crypto : approbations conditionnelles pour Ripple, Circle, BitGo, Fidelity Digital Assets et Paxos le 12 décembre 2025 ; Coinbase conditionnelle en avril 2026 ; Circle définitive en juillet 2026 ; Ripple définitive en octobre et Coinbase en novembre 2026 ; Payward (Kraken) conditionnelle le 4 décembre 2026",
+            "de": "Zeitleiste der OCC-Entscheidungen über nationale Treuhandbank-Lizenzen für Kryptofirmen: bedingte Zusagen für Ripple, Circle, BitGo, Fidelity Digital Assets und Paxos am 12. Dezember 2025; Coinbase bedingt im April 2026; Circle endgültig im Juli 2026; Ripple endgültig im Oktober und Coinbase im November 2026; Payward (Kraken) bedingt am 4. Dezember 2026",
+            "ru": "Хронология решений OCC о лицензиях национального трастового банка для криптокомпаний: условные одобрения для Ripple, Circle, BitGo, Fidelity Digital Assets и Paxos 12 декабря 2025 года; Coinbase условно в апреле 2026 года; Circle окончательно в июле 2026 года; Ripple окончательно в октябре и Coinbase в ноябре 2026 года; Payward (Kraken) условно 4 декабря 2026 года",
+            "tr": "OCC'nin kripto şirketlerine ulusal güven bankası lisansı kararlarının zaman çizelgesi: 12 Aralık 2025'te Ripple, Circle, BitGo, Fidelity Digital Assets ve Paxos'a şartlı onay; Nisan 2026'da Coinbase'e şartlı onay; Temmuz 2026'da Circle'a nihai onay; Ekim'de Ripple'a ve Kasım 2026'da Coinbase'e nihai onay; 4 Aralık 2026'da Payward'a (Kraken) şartlı onay",
+            "id": "Linimasa keputusan OCC soal izin bank perwalian nasional untuk perusahaan kripto: persetujuan bersyarat untuk Ripple, Circle, BitGo, Fidelity Digital Assets, dan Paxos pada 12 Desember 2025; Coinbase bersyarat pada April 2026; Circle final pada Juli 2026; Ripple final pada Oktober dan Coinbase pada November 2026; Payward (Kraken) bersyarat pada 4 Desember 2026",
+            "ja": "暗号資産企業に対するOCCの国法信託銀行免許の判断の流れ：2025年12月12日にRipple、Circle、BitGo、Fidelity Digital Assets、Paxosが条件付き承認、2026年4月にCoinbaseが条件付き承認、2026年7月にCircleが最終承認、2026年10月にRipple、11月にCoinbaseが最終承認、2026年12月4日にPayward（Kraken）が条件付き承認",
+            "ko": "암호화폐 기업에 대한 OCC 국가 신탁은행 인가 결정 일지: 2025년 12월 12일 리플, 서클, 비트고, 피델리티 디지털 애셋, 팍소스 조건부 승인, 2026년 4월 코인베이스 조건부 승인, 2026년 7월 서클 최종 승인, 2026년 10월 리플과 11월 코인베이스 최종 승인, 2026년 12월 4일 페이워드(크라켄) 조건부 승인",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="The Block, Dec. 5, 2026; CoinDesk, Dec. 4, 2026")},
+    ]
+
+
 BUILDERS = {
+    "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026": "bnpq1205",
+    "kraken-payward-occ-conditional-approval-national-trust-bank-dec-2026": "pntc1205",
     "openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026": "oaiant1205",
     "cftc-final-rule-prediction-markets-public-interest-test-sports-contracts-dec-2026": "cftcpi1205",
     "bitcoin-falls-to-40700-standard-chartered-halves-price-forecasts-dec-2026": "btc407sc1205",
@@ -9618,7 +9733,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "oaiant1205":
+    if key == "bnpq1205":
+        figs = build_binance_pq_dec5()
+    elif key == "pntc1205":
+        figs = build_payward_pntc_dec5()
+    elif key == "oaiant1205":
         figs = build_oai_ant_crypto_dec5()
     elif key == "cftcpi1205":
         figs = build_cftc_public_interest_dec5()

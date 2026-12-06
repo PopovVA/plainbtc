@@ -1,0 +1,61 @@
+title: Binance traslada sus monederos fríos a direcciones nuevas por el riesgo cuántico y compromete al menos 10 millones de dólares para investigación
+page_title: Binance trasladará sus monederos fríos por el riesgo cuántico y aporta 10 millones de dólares
+description: Binance anunció el 5 de diciembre de 2026 que moverá los fondos de sus monederos fríos a direcciones cuya clave pública nunca apareció en la cadena y destinará al menos 10 millones de dólares a la seguridad poscuántica. Los usuarios no tienen que hacer nada.
+og_description: Binance consolidará los activos de sus monederos fríos en direcciones nuevas, actualizará después su prueba de reservas y lanza un Programa de Apoyo Poscuántico con al menos 10 millones de dólares. Los usuarios no deben hacer nada.
+label: Seguridad
+summary: Binance anunció el sábado que trasladará por lotes las criptomonedas de sus monederos fríos a direcciones nuevas cuya clave pública nunca se ha revelado en la cadena, y creó un programa de apoyo que arranca con al menos 10 millones de dólares. Según el exchange, los clientes no tienen que hacer nada.
+===
+
+Binance anunció el sábado 5 de diciembre de 2026 que trasladará por lotes las criptomonedas guardadas en sus monederos fríos a direcciones nuevas cuya clave pública nunca ha aparecido en una blockchain. En el mismo [anuncio](L1), el exchange creó un Programa de Apoyo Poscuántico con un compromiso inicial de no menos de 10 millones de dólares para desarrolladores de código abierto, investigadores en criptografía y herramientas de migración compartidas. Binance aseguró que los clientes no necesitan hacer nada.
+
+El plan llega al final de una semana en la que el temor a los ordenadores cuánticos y al descifrado de códigos con ayuda de la IA pesó con fuerza sobre los precios cripto. Bitcoin acumulaba una caída de alrededor del 25% en la semana, informó [CoinDesk](L3) el sábado. Cotizaba cerca de 43.250 dólares en Kraken el sábado por la noche, después de tocar 40.702,60 dólares ese mismo día, según el [ticker público](L4) de Kraken.
+
+!takeaways
+- Binance consolidará por lotes los activos de sus monederos fríos en direcciones nuevas cuya clave pública nunca apareció en la cadena y después actualizará su prueba de reservas.
+- El exchange afirma que no hay pruebas públicas de que algún ordenador cuántico pueda romper las firmas de Bitcoin, Ethereum u otras redes grandes, y que los usuarios no necesitan mover sus activos.
+- El nuevo Programa de Apoyo Poscuántico arranca con al menos 10 millones de dólares y está abierto a colaboradores de Bitcoin Core, Ethereum y otras blockchains importantes.
+- Binance advirtió sobre estafas que usan como pretexto "actualizaciones cuánticas" o "migraciones de monederos".
+
+## Por qué importan las direcciones nuevas
+
+Cuando se gastan monedas desde una dirección de bitcoin, la clave pública de esa dirección queda publicada en la blockchain. Con los ordenadores actuales, nadie puede deducir a partir de una clave pública la clave privada que controla las monedas. El temor es que un ordenador cuántico lo bastante grande, o un nuevo atajo matemático, lo haga posible algún día. Las monedas guardadas en direcciones que nunca han revelado su clave pública están mejor protegidas, porque todavía no hay nada en la cadena que atacar.
+
+Binance calificó la medida de precaución y dijo que es una "práctica estándar de gestión de direcciones en toda la industria". El problema va mucho más allá de un solo exchange. Geoffrey Kendrick, de Standard Chartered, calcula que unos 2 millones de BTC están en monederos de autocustodia cuyas claves públicas ya son visibles, según CoinDesk. Para moverlos, sus dueños tendrían que actuar.
+
+!figure:fact
+
+## Qué verán los clientes
+
+Mientras dure el traslado, aparecerán en la cadena grandes transferencias entre direcciones de monederos fríos de Binance, explicó el exchange. Cuando terminen los ajustes, Binance actualizará su prueba de reservas para que los usuarios puedan comprobar que sus activos siguen plenamente respaldados. No dio un calendario y dijo que publicará una hoja de ruta, hitos y un primer informe de avances por sus canales oficiales.
+
+Binance añadió que la resistencia cuántica completa de Bitcoin depende de que se incorporen firmas poscuánticas a nivel de protocolo, y que hará la migración necesaria cuando esas mejoras estén disponibles.
+
+!figure:steps
+
+!mid_cta
+
+## El programa de 10 millones de dólares
+
+El Programa de Apoyo Poscuántico arranca con al menos 10 millones de dólares, y la financiación adicional se evaluará según los avances, indicó Binance. Financiará a desarrolladores de código abierto e investigadores en criptografía, incluidos colaboradores de Bitcoin Core, Ethereum y otras blockchains importantes, además de herramientas de migración como guías de ingeniería, pruebas de compatibilidad y métodos de auditoría, y pruebas piloto de migración en proyectos reales. [Cointelegraph](L2) señaló que el programa también cubre herramientas de migración compartidas para toda la industria.
+
+Binance dijo que los fondos no imponen condiciones sobre las posturas técnicas de los beneficiarios ni sobre sus decisiones de protocolo. Las ayudas las elegirá un comité de revisión independiente formado sobre todo por expertos externos, con una política de abstención por conflicto de intereses. Los proyectos financiados y los importes se publicarán, y un tercero auditará el programa cada año. El exchange afirmó que también colaborará con iniciativas existentes, como las de la Ethereum Foundation, y ayudará a los proyectos listados con evaluaciones técnicas, migración de claves y compatibilidad de monederos.
+
+## Una semana de temores cuánticos
+
+A principios de semana, la Agencia de Seguridad Nacional de EE. UU. (NSA) instó a las organizaciones que gestionan sistemas de seguridad nacional a adoptar cuanto antes tecnología resistente a la computación cuántica, informó Cointelegraph. El sábado, OpenAI y Anthropic dijeron que sus investigadores habían encontrado debilidades en las matemáticas de parte del cifrado de internet, pero que esos hallazgos "no son una amenaza inmediata para el público", según CoinDesk.
+
+## Qué significa para ti
+
+Si guardas criptomonedas en Binance, el exchange dice que no tienes que hacer nada. Ninguna empresa legítima te pedirá que envíes monedas o compartas tu frase de recuperación por una "actualización cuántica", así que trata cualquier mensaje así como una estafa. Si usas tu propio monedero, una precaución habitual es no reutilizar direcciones, porque una dirección desde la que nunca se ha gastado mantiene su clave pública fuera de la cadena. Si estás empezando y quieres comprar una pequeña cantidad de bitcoin, un exchange regulado de EE. UU. como [Coinbase](REF) es un primer paso habitual. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- La hoja de ruta de Binance y su primer informe de avances sobre la migración.
+- Grandes transferencias en la cadena entre monederos fríos de Binance, seguidas de una prueba de reservas actualizada.
+- Los miembros del comité de revisión independiente y las primeras ayudas publicadas.
+
+!soft: Contexto: [Los desarrolladores de Bitcoin Core preparan propuestas poscuánticas para enero de 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure
