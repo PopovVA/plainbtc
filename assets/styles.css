@@ -1334,3 +1334,13 @@ tr.row-link:focus-within { background: color-mix(in srgb, var(--accent) 8%, tran
   .pf-grid2, .pf-grid3 { grid-template-columns: minmax(0, 1fr); }
   .pf-buttons .btn { flex: 1 1 auto; }
 }
+.pf-brand { width: 18px; height: 18px; flex: none; display: block; }
+.pf-marks { display: inline-flex; align-items: center; margin-right: 0.15rem; }
+.pf-marks .pf-brand { border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px #fff; }
+.pf-marks .pf-brand + .pf-brand { margin-left: -5px; }
+.pf-tabs-brand button { text-transform: none; letter-spacing: 0; font-size: 0.85rem; line-height: 1.1; }
+.pf-tabs-brand .pf-brand { width: 16px; height: 16px; }
+.pf-file-link { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.5rem; cursor: pointer; }
+.pf-info { padding: 0.75rem 0.9rem; border-radius: 10px; background: var(--paper-2); line-height: 1.45; }
+.pf-info .pf-ic { color: var(--accent-ink); }
+@media (max-width: 520px) { .pf-tabs-brand button { font-size: 0.75rem; padding: 0.55rem 0.3rem; gap: 0.3rem; } }

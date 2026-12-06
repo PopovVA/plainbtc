@@ -72,17 +72,21 @@ async function unseal(env, id, s) {
 }
 
 /* ------------------------------------------------------------------ Coinbase key + JWT */
-/* Accepts the cdp_api_key.json Coinbase offers for download ({"name"|"id", "privateKey"}) or name + PEM. */
+/* Accepts what the CDP portal shows ("API Key ID" + "API Key Secret": a PEM EC key for ECDSA keys, base64 for
+   Ed25519 keys) or the cdp_api_key.json it offers for download ({"name"|"id", "privateKey"}). */
 export function parseCoinbaseKey(b) {
-  let name = String(b.name || "").trim(), pem = String(b.private_key || "");
+  let name = String(b.key_id || b.name || "").trim(), pem = String(b.key_secret || b.private_key || "");
   const raw = String(b.key_json || "").trim();
   if (raw) {
     try { const j = JSON.parse(raw); name = String(j.name || j.id || name).trim(); pem = String(j.privateKey || j.private_key || pem); } catch (_) { /* not JSON */ }
   }
   pem = pem.replace(/\\n/g, "\n").trim();
   if (!name || name.length > 200 || !/^[\w/.-]+$/.test(name)) return null;
-  if (pem.length > 3000 || !/-----BEGIN (EC )?PRIVATE KEY-----/.test(pem)) return null;
-  return { name, pem };
+  if (pem.length > 3000) return null;
+  if (/-----BEGIN (EC )?PRIVATE KEY-----/.test(pem)) return { name, pem };
+  const b64key = pem.replace(/\s+/g, "");
+  if (/^[A-Za-z0-9+/]{86}={0,2}$/.test(b64key) || /^[A-Za-z0-9+/]{43}=?$/.test(b64key)) return { name, pem: b64key }; // Ed25519
+  return null;
 }
 
 function tlv(buf, i) {
@@ -93,9 +97,18 @@ function tlv(buf, i) {
 }
 
 async function signingKey(pem) {
+  if (!pem.includes("-----")) {
+    // Ed25519 secret: base64 of seed (32 bytes) + public key (32 bytes); PKCS#8 = fixed prefix + seed
+    const raw = unb64(pem);
+    if (raw.length !== 64 && raw.length !== 32) throw new SyncError("key_format");
+    const der = new Uint8Array(48);
+    der.set([0x30, 0x2e, 0x02, 0x01, 0x00, 0x30, 0x05, 0x06, 0x03, 0x2b, 0x65, 0x70, 0x04, 0x22, 0x04, 0x20]);
+    der.set(raw.slice(0, 32), 16);
+    return { ed: true, key: await crypto.subtle.importKey("pkcs8", der, { name: "Ed25519" }, false, ["sign"]) };
+  }
   const der = unb64(pem.replace(/-----[^-]+-----/g, "").replace(/\s+/g, ""));
   const alg = { name: "ECDSA", namedCurve: "P-256" };
-  if (/BEGIN PRIVATE KEY/.test(pem)) return crypto.subtle.importKey("pkcs8", der, alg, false, ["sign"]);
+  if (/BEGIN PRIVATE KEY/.test(pem)) return { key: await crypto.subtle.importKey("pkcs8", der, alg, false, ["sign"]) };
   // SEC1 ECPrivateKey: SEQUENCE { INTEGER 1, OCTET STRING d, [0] curve, [1] BIT STRING public key }
   const seq = tlv(der, 0);
   let i = tlv(der, seq.start).end;
@@ -110,18 +123,18 @@ async function signingKey(pem) {
   let dd = der.slice(d.start, d.end);
   if (dd.length < 32) { const p = new Uint8Array(32); p.set(dd, 32 - dd.length); dd = p; }
   const jwk = { kty: "EC", crv: "P-256", d: b64u(dd.slice(-32)), x: b64u(pub.slice(1, 33)), y: b64u(pub.slice(33)), ext: true };
-  return crypto.subtle.importKey("jwk", jwk, alg, false, ["sign"]);
+  return { key: await crypto.subtle.importKey("jwk", jwk, alg, false, ["sign"]) };
 }
 
 export async function coinbaseKey(cred) {
   try { return await signingKey(cred.pem); } catch (e) { throw e instanceof SyncError ? e : new SyncError("key_format"); }
 }
 
-async function jwt(key, name, method, path) {
+async function jwt(k, name, method, path) {
   const t = now();
-  const head = b64uStr(JSON.stringify({ alg: "ES256", kid: name, nonce: randomHex(16), typ: "JWT" }));
+  const head = b64uStr(JSON.stringify({ alg: k.ed ? "EdDSA" : "ES256", kid: name, nonce: randomHex(16), typ: "JWT" }));
   const body = b64uStr(JSON.stringify({ sub: name, iss: "cdp", nbf: t, exp: t + 120, uri: `${method} api.coinbase.com${path}` }));
-  const sig = await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, key, new TextEncoder().encode(`${head}.${body}`));
+  const sig = await crypto.subtle.sign(k.ed ? { name: "Ed25519" } : { name: "ECDSA", hash: "SHA-256" }, k.key, new TextEncoder().encode(`${head}.${body}`));
   return `${head}.${body}.${b64u(new Uint8Array(sig))}`;
 }
 
@@ -148,7 +161,11 @@ export async function checkCoinbaseKey(cred) {
   const ctx = { calls: 0, t0: Date.now(), key: await coinbaseKey(cred), name: cred.name };
   let p;
   try { p = await coinbaseGet(ctx, "/api/v3/brokerage/key_permissions"); } catch (e) {
-    throw new SyncError(e.code === "auth_failed" ? "key_rejected" : e.code === "budget" ? "upstream" : e.code);
+    throw new SyncError(e.code === "auth_failed" ? (ctx.key.ed ? "key_ed25519" : "key_rejected") : e.code === "budget" ? "upstream" : e.code);
+  }
+  // Coinbase App (v2) endpoints the sync reads must answer too
+  try { await coinbaseGet(ctx, "/v2/accounts?limit=1"); } catch (e) {
+    throw new SyncError(e.code === "auth_failed" ? (ctx.key.ed ? "key_ed25519" : "key_rejected") : "upstream");
   }
   if (p.can_trade || p.can_transfer) throw new SyncError("key_not_readonly");
   if (p.can_view === false) throw new SyncError("key_rejected");

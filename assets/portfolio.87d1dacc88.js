@@ -67,6 +67,13 @@
     file: '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/>',
   };
   const ic = (n) => `<svg class="pf-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[n] || ""}</svg>`;
+  /* Marks of the services the tracker syncs with, to name them (CoinMarketCap: Simple Icons, CC0) */
+  const BRANDS = {
+    coinbase: '<circle cx="12" cy="12" r="12" fill="#0052FF"/><path fill="#fff" d="M12 5.4a6.6 6.6 0 1 0 6.5 7.7h-3.3a3.4 3.4 0 1 1 0-2.2h3.3A6.6 6.6 0 0 0 12 5.4z"/>',
+    cmc: '<path fill="#3861FB" d="M20.738 14.341c-.419.265-.912.298-1.286.087-.476-.27-.738-.898-.738-1.774v-2.618c0-1.264-.5-2.164-1.336-2.407-1.416-.413-2.482 1.32-2.882 1.972l-2.498 4.05v-4.95c-.028-1.14-.398-1.821-1.1-2.027-.466-.135-1.161-.081-1.837.953l-5.597 8.987A9.875 9.875 0 0 1 2.326 12c0-5.414 4.339-9.818 9.672-9.818 5.332 0 9.67 4.404 9.67 9.818.004.018.002.034.003.053.05 1.049-.29 1.883-.933 2.29zm3.08-2.34-.001-.055C23.787 5.353 18.497 0 11.997 0 5.48 0 .177 5.383.177 12c0 6.616 5.303 12 11.82 12 2.991 0 5.846-1.137 8.037-3.2.435-.41.46-1.1.057-1.541a1.064 1.064 0 0 0-1.519-.059 9.56 9.56 0 0 1-6.574 2.618c-2.856 0-5.425-1.263-7.197-3.268l5.048-8.105v3.737c0 1.794.696 2.374 1.28 2.544.584.17 1.476.054 2.413-1.468.998-1.614 2.025-3.297 3.023-4.88v2.276c0 1.678.672 3.02 1.843 3.68 1.056.597 2.384.543 3.465-.14 1.312-.828 2.018-2.354 1.944-4.193z"/>',
+  };
+  const brand = (n) => `<svg class="pf-brand" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${BRANDS[n]}</svg>`;
+  const syncMarks = () => `<span class="pf-marks">${brand("coinbase")}${brand("cmc")}</span>`;
 
   async function api(path, opts = {}) {
     const r = await fetch(path, {
@@ -243,7 +250,7 @@
   function connRow(c) {
     const st = connStatus(c);
     return `<li class="pf-conn" data-cid="${esc(c.id)}" data-state="${st.cls}">
-      <span class="pf-conn-ic">${ic(c.kind === "coinbase" ? "bank" : "wallet")}</span>
+      <span class="pf-conn-ic">${c.kind === "coinbase" ? brand("coinbase") : ic("wallet")}</span>
       <span class="pf-conn-main"><strong>${esc(c.label)}</strong><small>${esc(st.text)}</small></span>
       <button class="pf-icon pf-icon-sm" data-act="sync-conn" title="${esc(T.sync)}" aria-label="${esc(T.sync)}: ${esc(c.label)}"${st.cls === "busy" ? " disabled" : ""}>${ic("refresh")}</button>
       <button class="pf-icon pf-icon-sm" data-act="del-conn" title="${esc(T.disconnect)}" aria-label="${esc(T.disconnect)}: ${esc(c.label)}">${ic("trash")}</button></li>`;
@@ -281,7 +288,7 @@
           <button class="pf-link" data-act="new-portfolio">${ic("folder")}${esc(T.create_portfolio)}</button>
           <p class="pf-side-head pf-side-gap">${esc(T.connections)}</p>
           ${conns.length ? `<ul class="pf-conns">${conns.map(connRow).join("")}</ul>` : ""}
-          <button class="pf-link" data-act="connect">${ic("link")}${esc(T.connect)}</button>
+          <button class="pf-link" data-act="connect">${ic("refresh")}${esc(T.connect_more)}</button>
           <div class="pf-account"><span class="pf-muted">${esc(state.user.email)}</span>
             <button class="pf-link" data-act="logout">${ic("logout")}${esc(T.sign_out)}</button>
             <button class="pf-link pf-danger" data-act="delete-account">${ic("userx")}${esc(T.delete_account)}</button></div>
@@ -295,7 +302,7 @@
             </div>
             <div class="pf-buttons">
               <button class="btn btn-primary" data-act="add">${ic("plus")}${esc(T.add_transaction)}</button>
-              <button class="btn btn-ghost" data-act="connect">${ic("link")}${esc(T.connect)}</button>
+              <button class="btn btn-ghost" data-act="connect">${syncMarks()}${esc(T.connect)}</button>
               ${conns.length ? `<button class="btn btn-ghost" data-act="sync-all"${Object.keys(syncing).length ? " disabled" : ""}>${ic("refresh")}${esc(T.sync)}</button>` : ""}
               <button class="btn btn-ghost" data-act="import">${ic("upload")}${esc(T.import)}</button>
               <button class="btn btn-ghost" data-act="export">${ic("download")}${esc(T.export)}</button>
@@ -319,7 +326,7 @@
           <div class="pf-table-head"><h2>${esc(T.assets)}</h2></div>
           ${held.length ? `<div class="table-scroll"><table class="price-table pf-table">
             <thead><tr><th scope="col">${esc(T.col_name)}</th><th scope="col" class="num">${esc(T.col_price)}</th><th scope="col" class="num">${esc(T.h24)}</th><th scope="col" class="num">${esc(T.col_holdings)}</th><th scope="col" class="num hide-sm">${esc(T.col_avg)}</th><th scope="col" class="num">${esc(T.col_pl)}</th><th scope="col"><span class="visually-hidden">${esc(T.col_actions)}</span></th></tr></thead>
-            <tbody>${rows}</tbody></table></div>` : `<div class="pf-empty card-like"><p>${esc(T.empty)}</p><div class="pf-buttons"><button class="btn btn-primary" data-act="add">${ic("plus")}${esc(T.add_transaction)}</button><button class="btn btn-ghost" data-act="connect">${ic("link")}${esc(T.connect)}</button><button class="btn btn-ghost" data-act="import">${ic("upload")}${esc(T.import)}</button></div></div>`}
+            <tbody>${rows}</tbody></table></div>` : `<div class="pf-empty card-like"><p>${esc(T.empty)}</p><div class="pf-buttons"><button class="btn btn-primary" data-act="add">${ic("plus")}${esc(T.add_transaction)}</button><button class="btn btn-ghost" data-act="connect">${syncMarks()}${esc(T.connect)}</button><button class="btn btn-ghost" data-act="import">${ic("upload")}${esc(T.import)}</button></div></div>`}
         </section>
       </div>`;
     drawAllocation(list.filter((p) => p.value > 0), tot.value);
@@ -841,10 +848,11 @@
         <label class="pf-field pf-newname"><span>${esc(T.portfolio_name)}</span><input name="new_name" maxlength="60" value="${esc(name)}"></label>`;
     const portal = `<a href="https://portal.cdp.coinbase.com/" target="_blank" rel="noopener">portal.cdp.coinbase.com</a>`;
     const d = dialog(`
-      <h2>${ic("link")}${esc(T.connect_title)}</h2>
+      <h2>${ic("refresh")}${esc(T.connect_title)}</h2>
       <p class="pf-muted">${esc(T.connect_text)}</p>
-      <div class="pf-tabs" role="tablist">
-        <button type="button" role="tab" data-k="coinbase">${ic("bank")}Coinbase</button>
+      <div class="pf-tabs pf-tabs-brand" role="tablist">
+        <button type="button" role="tab" data-k="coinbase">${brand("coinbase")}Coinbase</button>
+        <button type="button" role="tab" data-k="cmc">${brand("cmc")}CoinMarketCap</button>
         <button type="button" role="tab" data-k="wallet">${ic("wallet")}${esc(T.tab_wallet)}</button>
       </div>
       <form class="pf-form" data-k="coinbase" novalidate>
@@ -854,14 +862,25 @@
           <li>${esc(T.cb_step3)}</li>
           <li>${esc(T.cb_step4)}</li>
         </ol>
-        <label class="pf-drop pf-drop-sm"><input type="file" accept=".json,application/json,text/plain" hidden><span>${ic("file")}${esc(T.cb_choose)}</span></label>
-        <label class="pf-field"><span>${esc(T.cb_file)}</span><textarea name="key_json" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder='{"name": "organizations/…/apiKeys/…", "privateKey": "-----BEGIN EC PRIVATE KEY-----…"}'></textarea></label>
+        <label class="pf-field"><span>API Key ID</span><input name="key_id" maxlength="200" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="organizations/…/apiKeys/… ${esc(T.or)} 1a2b3c4d-…"></label>
+        <label class="pf-field"><span>API Key Secret</span><textarea name="key_secret" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="-----BEGIN EC PRIVATE KEY-----&#10;…&#10;-----END EC PRIVATE KEY-----"></textarea></label>
+        <label class="pf-link pf-file-link"><input type="file" accept=".json,application/json,text/plain" hidden>${ic("file")}${esc(T.cb_choose)}</label>
         ${pick("Coinbase")}
         <label class="pf-check" hidden><input type="checkbox" name="replace_csv" checked> <span>${esc(T.cb_replace)}</span></label>
         <p class="pf-note pf-safe">${ic("shield")}<span>${esc(T.cb_safety)}</span></p>
         <p class="pf-msg" role="status"></p>
         <div class="pf-row"><button class="btn btn-primary" type="submit">${ic("link")}${esc(T.connect_btn)}</button></div>
       </form>
+      <div class="pf-form" data-k="cmc" hidden>
+        <p class="pf-note pf-safe pf-info">${ic("alert")}<span>${esc(T.cmc_text)}</span></p>
+        <ol class="pf-steps">
+          <li>${esc(T.cmc_step1)}</li>
+          <li>${esc(T.cmc_step2)}</li>
+        </ol>
+        <div class="pf-row"><button class="btn btn-primary" type="button" data-act="cmc-import">${ic("upload")}${esc(T.cmc_import)}</button>
+          <button class="btn btn-ghost" type="button" data-go="coinbase">${brand("coinbase")}Coinbase</button>
+          <button class="btn btn-ghost" type="button" data-go="wallet">${ic("wallet")}${esc(T.tab_wallet)}</button></div>
+      </div>
       <form class="pf-form" data-k="wallet" novalidate hidden>
         <div class="pf-grid2">
           <label class="pf-field"><span>${esc(T.wallet_network)}</span><select name="chain">${NETWORKS.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("")}</select></label>
@@ -876,9 +895,11 @@
     const forms = $$("form", d);
     const setKind = (k) => {
       $$(".pf-tabs button", d).forEach((b) => b.setAttribute("aria-selected", String(b.dataset.k === k)));
-      forms.forEach((f) => { f.hidden = f.dataset.k !== k; });
+      $$(".pf-form[data-k]", d).forEach((f) => { f.hidden = f.dataset.k !== k; });
     };
     $$(".pf-tabs button", d).forEach((b) => b.addEventListener("click", () => setKind(b.dataset.k)));
+    $$("[data-go]", d).forEach((b) => b.addEventListener("click", () => setKind(b.dataset.go)));
+    $('[data-act="cmc-import"]', d).addEventListener("click", () => { d.close(); importDialog(); });
     setKind(kind);
     forms.forEach((f) => {
       const sync = () => {
@@ -890,7 +911,15 @@
     });
     const cb = forms[0], wf = forms[1];
     const file = $("input[type=file]", cb);
-    file.addEventListener("change", async () => { if (file.files[0]) cb.key_json.value = (await file.files[0].text()).slice(0, 5000); });
+    // the cdp_api_key.json some Coinbase pages offer: {"name"|"id", "privateKey"}
+    file.addEventListener("change", async () => {
+      if (!file.files[0]) return;
+      try {
+        const j = JSON.parse((await file.files[0].text()).slice(0, 5000));
+        cb.key_id.value = j.name || j.id || "";
+        cb.key_secret.value = j.privateKey || j.private_key || "";
+      } catch (_) { $(".pf-msg", cb).textContent = T.err_key_format; }
+    });
     const chainName = () => (NETWORKS.find((n) => n[0] === wf.chain.value) || [])[1] || "";
     wf.chain.addEventListener("change", () => {
       wf.address.placeholder = (NETWORKS.find((n) => n[0] === wf.chain.value) || [])[2] || "";
@@ -907,7 +936,7 @@
       btn.disabled = true; m.textContent = T.checking;
       try {
         const c = await api("/api/portfolio/connections", { method: "POST", body: b });
-        if (f === cb) cb.key_json.value = "";
+        if (f === cb) cb.key_secret.value = "";
         d.close();
         current = c.portfolio_id;
         await reload();
@@ -918,9 +947,9 @@
       }
     };
     cb.addEventListener("submit", submit(cb, () => {
-      const v = cb.key_json.value.trim();
-      if (!v) { $(".pf-msg", cb).textContent = T.err_key_format; return null; }
-      return { kind: "coinbase", key_json: v, replace_csv: !$(".pf-check", cb).hidden && cb.replace_csv.checked };
+      const id = cb.key_id.value.trim(), secret = cb.key_secret.value.trim();
+      if (!id || !secret) { $(".pf-msg", cb).textContent = T.err_key_format; return null; }
+      return { kind: "coinbase", key_id: id, key_secret: secret, replace_csv: !$(".pf-check", cb).hidden && cb.replace_csv.checked };
     }));
     wf.addEventListener("submit", submit(wf, () => {
       const a = wf.address.value.trim();
