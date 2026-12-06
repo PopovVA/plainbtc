@@ -1,0 +1,57 @@
+title: CEO StarkWare bagikan 3 tips keamanan dompet terkait rumor serangan AI terhadap kunci kripto, STRK melonjak 64%
+page_title: 3 tips keamanan dompet dari CEO StarkWare saat STRK melonjak 64%
+description: CEO StarkWare Eli Ben-Sasson pada 6 Desember 2026 meminta pemilik kripto tetap tenang, membagi dana, dan memakai alamat baru di tengah rumor serangan AI yang belum terverifikasi, sementara STRK milik Starknet naik 63,79% dalam sehari.
+og_description: Menurut CEO StarkWare, metode AI yang dirumorkan bisa memangkas kerja untuk membobol kunci dompet kripto dari sekitar 2^128 menjadi 2^85 operasi, meski belum terbukti dan tetap butuh biaya jutaan dolar per kunci. Tiga tipsnya, dan mengapa STRK naik lebih dari dua kali lipat dalam sepekan.
+label: Keamanan
+summary: CEO StarkWare Eli Ben-Sasson memberikan tiga langkah kehati-hatian bagi pemilik kripto yang khawatir akan serangan AI yang belum terverifikasi terhadap kunci dompet: tetap tenang dan abaikan tautan yang memanfaatkan rasa takut, bagi dana ke beberapa alamat, dan pertimbangkan alamat yang belum pernah mengirim transaksi. Token STRK milik Starknet melonjak 63,79% dalam 24 jam pada Minggu.
+===
+
+CEO StarkWare Eli Ben-Sasson pada Minggu, 6 Desember, memaparkan tiga langkah kehati-hatian bagi pemilik kripto di tengah rumor yang belum terverifikasi bahwa metode berbantuan AI bisa membuat pembobolan kunci privat yang melindungi sebagian besar dompet jauh lebih murah, lapor [crypto.news](L1). Pada saat yang sama, token perusahaannya melonjak: STRK milik Starknet naik 63,79% dalam 24 jam menjadi sekitar 0,0648 dolar, menurut [data pasar crypto.news](L3).
+
+Ben-Sasson menegaskan bahwa serangan yang dirumorkan itu belum pernah diperlihatkan secara publik. Tips pertamanya, dan yang paling mendesak, bukan soal matematika melainkan soal manusia: jangan biarkan rasa takut mendorong Anda bertindak gegabah.
+
+!takeaways
+- Ben-Sasson mengatakan metode AI yang dirumorkan bisa memangkas kerja untuk membobol kunci kurva eliptik 256 bit dari sekitar 2^128 operasi menjadi sekitar 2^85, yang menurut perkiraannya tetap butuh biaya setidaknya beberapa juta dolar per kunci.
+- Tiga tipsnya: tetap tenang dan hindari tautan atau "pembaruan" dompet yang memanfaatkan rasa takut, bagi dana ke beberapa alamat, dan pertimbangkan alamat yang belum pernah mengirim transaksi.
+- STRK naik 63,79% dalam 24 jam dan 131,23% dalam tujuh hari, menurut data crypto.news.
+- StarkWare merencanakan blockchain dasar yang tahan komputasi kuantum, dengan testnet ditargetkan dalam 45 hari sejak 3 Desember dan mainnet pada kuartal pertama 2027.
+
+## Rumor dan matematikanya
+
+Bitcoin, Ethereum, dan banyak blockchain lain memakai Elliptic Curve Digital Signature Algorithm (ECDSA) untuk mengesahkan transaksi. Dalam unggahan di X, Ben-Sasson menjelaskan bahwa membobol kunci 256 bit dengan metode yang dikenal butuh sekitar 2^128 operasi, angka yang jauh di luar jangkauan komputer mana pun. Metode yang dirumorkan akan menurunkannya menjadi sekitar 2^85. Itu pelemahan serius, tetapi ia memperkirakan serangan tetap butuh biaya setidaknya beberapa juta dolar per kunci, menurut [TokenPost](L2).
+
+Rumor ini muncul setelah pekan yang menegangkan. Pada 5 Desember, OpenAI dan Anthropic mengatakan para peneliti mereka menemukan kelemahan pada sebagian kriptografi internet, tetapi temuan itu bukan ancaman langsung bagi publik. Kedua perusahaan tidak menyebut kriptografi Bitcoin telah dibobol.
+
+!figure:fact
+
+## Tiga tips
+
+- <strong>Tetap tenang.</strong> Ben-Sasson memperkirakan penipuan akan menimbulkan kerugian terbesar: pembaruan keamanan palsu, peniruan penyedia dompet, dan tekanan untuk memindahkan dana "demi perlindungan". "Saya cukup yakin kerugian dana terburuk dan terbesar dalam beberapa pekan ke depan akan datang dari serangan semacam ini," katanya. Ia menyarankan untuk mengandalkan produk dompet yang sudah mapan dan panduan dari tim resmi.
+- <strong>Bagi dana Anda.</strong> Jika membobol tiap kunci butuh biaya jutaan dolar, alamat yang isinya jauh lebih kecil tidak layak diserang. Ia memakai biaya serangan hipotetis 10 juta dolar sebagai ilustrasi; crypto.news mencatat angka itu contoh, bukan biaya yang terkonfirmasi. Alamat yang dibuat dari frasa pemulihan yang sama tetap rentan jika seseorang mendapatkan frasa tersebut.
+- <strong>Gunakan alamat baru.</strong> Sebagian besar blockchain menyimpan hash dari kunci publik, bukan kuncinya sendiri, dan Ben-Sasson mengatakan serangan yang dirumorkan tidak memengaruhi mekanisme itu. Memindahkan dana ke alamat yang belum pernah mengirim transaksi adalah langkah kehati-hatian lain yang ia sarankan.
+
+!mid_cta
+
+## Mengapa STRK melonjak
+
+Kenaikan STRK terkait rencana StarkWare membangun blockchain dasar baru yang tahan komputasi kuantum. Pada 3 Desember, perusahaan itu mengusulkan layer 1 yang akan menyimpan dan memindahkan STRK serta menggantikan Ethereum sebagai lapisan penyelesaian Starknet, lapor [The Block](L4). Jaringan itu akan memakai tanda tangan berbasis hash dan memungkinkan pengguna mengatur penundaan penarikan agar bisa membatalkan transfer mencurigakan. StarkWare menargetkan testnet publik dalam 45 hari dan mainnet pada kuartal pertama 2027, tetapi setiap perpindahan ke layer 1 sendiri akan melalui pemungutan suara komunitas yang mengikat, menurut [peta jalannya](L5). Mantan kepala produk X, Nikita Bier, bergabung dengan Starknet sebagai penasihat.
+
+!figure:chart
+
+Di Kraken, STRK diperdagangkan di sekitar 0,026 dolar pada akhir 2 Desember (UTC), turun ke 0,0245 dolar pada awal 3 Desember, dan menyentuh 0,0727 dolar pada Minggu sebelum melandai ke sekitar 0,065 dolar. Bahkan setelah lonjakan itu, nilai pasar STRK sekitar 512 juta dolar, peringkat ke-93 di antara mata uang kripto, menurut crypto.news. ALGO milik Algorand, yang sudah mendukung akun pascakuantum, naik 14,6% hari itu.
+
+## Apa artinya bagi Anda
+
+Jangan bertindak karena panik. Tidak ada pembuat dompet atau bursa resmi yang akan meminta frasa pemulihan Anda atau mengirim tautan ke dompet "tahan kuantum"; Binance menyatakan tidak akan pernah melakukannya. Jika ingin mengikuti tips Ben-Sasson, buat alamat penerimaan baru di dalam aplikasi dompet Anda sendiri, jangan pernah lewat tautan yang dikirim orang lain. Mengejar token karena naik akibat sebuah berita utama itu berisiko: STRK naik lebih dari dua kali lipat dalam sepekan dan bisa turun secepat itu pula. Jika Anda pemula, bursa teregulasi di AS seperti [Coinbase](REF) adalah tempat umum untuk mulai dengan jumlah kecil. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah serangan ECDSA yang dirumorkan akan diperlihatkan secara publik atau dipastikan tidak ada.
+- Kode sumber terbuka StarkWare dan testnet layer 1-nya, yang ditargetkan dalam 45 hari sejak 3 Desember.
+- Panduan pembuat dompet tentang cara membuat alamat baru dengan aman.
+
+!soft: Latar belakang: [OpenAI dan Anthropic: kelemahan enkripsi yang ditemukan AI bukan ancaman langsung](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

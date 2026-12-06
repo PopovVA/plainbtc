@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "crypto.news: 3 ways to protect your crypto from potential AI attacks, according to StarkWare CEO",
+      "license": "Facts cited",
+      "url": "https://crypto.news/starkware-ceo-crypto-wallet-security-ai-attack/",
+      "credit": "crypto.news"
+    },
+    {
+      "file": "TokenPost: StarkWare CEO urges crypto users to move funds to addresses that have never initiated transactions",
+      "license": "Facts cited",
+      "url": "https://www.tokenpost.com/news/technology/69822",
+      "credit": "TokenPost"
+    },
+    {
+      "file": "Kraken OHLC STRKUSD interval=60 (frozen Dec. 6, 2026, 19:05 UTC)",
+      "license": "Kraken public API",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data",
+      "credit": "Hourly STRK/USD from Kraken"
+    }
+  ],
+  "note": "Editorial diagram drawn by PlainBTC; no logos used.",
+  "slug": "starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026",
+  "generated": "2026-12-06T19:08Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

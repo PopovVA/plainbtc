@@ -1,0 +1,55 @@
+title: Bitcoin-Miner verdienen erstmals weniger als 2 Cent pro Terahash und Tag
+page_title: Bitcoin-Hashprice fällt erstmals unter 2 Cent pro Terahash
+description: Der Bitcoin-Hashprice fiel Anfang Dezember 2026 auf rund 19,28 Dollar pro PH/s und Tag, erstmals unter 0,02 Dollar pro TH/s, nachdem der Kurs in einem Monat um mehr als 42 % gefallen und die Difficulty um 7,6 % gestiegen war.
+og_description: Der Spot-Hashprice, also der Tagesertrag einer Einheit Mining-Leistung, sank auf rund 19,28 Dollar pro PH/s und damit erstmals unter 0,02 Dollar pro TH/s. Ein Kursrutsch um 42 % in einem Monat und ein Difficulty-Anstieg um 7,6 % trafen die Miner gleichzeitig; mempool.space schätzt nun eine Senkung der Difficulty um 6,7 % um den 12. Dezember.
+label: Märkte
+summary: Bitcoin-Miner verdienen pro Einheit Rechenleistung so wenig wie nie. Der Hashprice fiel auf rund 19,28 Dollar pro PH/s und Tag, erstmals unter 0,02 Dollar pro TH/s, nachdem der Kurs in einem Monat um mehr als 42 % gefallen und die Mining-Difficulty um 7,6 % auf rund 145,09 Billionen gestiegen war.
+===
+
+Bitcoin-Miner verdienen pro Einheit Rechenleistung so wenig wie nie zuvor in der Geschichte des Netzwerks. Der Spot-Hashprice, also der erwartete Tagesertrag einer festen Menge Mining-Leistung, lag in der ersten Dezemberwoche bei rund 19,28 Dollar pro Petahash pro Sekunde (PH/s) und Tag, wie [Bitcoin.com News](L1) unter Berufung auf Daten von Hashrate Index berichtete. Das entspricht etwa 0,019 bis 0,02 Dollar pro Terahash pro Sekunde (TH/s) und Tag. Damit liegt der Wert erstmals unter zwei Cent.
+
+Zwei Kräfte trafen die Miner zugleich. Der Bitcoin-Kurs fiel im vergangenen Monat um mehr als 42 % und erreichte am Samstag 40.782 Dollar, bevor er sich erholte, berichtete [Investing.com](L3). Gleichzeitig stieg die Mining-Difficulty bei der letzten Anpassung um 7,6 % auf rund 145,09 Billionen.
+
+!takeaways
+- Der Spot-Hashprice lag Anfang Dezember bei rund 19,28 Dollar pro PH/s und Tag, erstmals unter 0,02 Dollar pro TH/s.
+- Der Bitcoin-Kurs fiel in einem Monat um mehr als 42 %, während die Mining-Difficulty um 7,6 % auf rund 145,09 Billionen stieg.
+- Frühere Zyklustiefs lagen bei 0,16 Dollar pro TH/s im Dezember 2018 und 0,055 Dollar Ende 2022.
+- Am 6. Dezember schätzte mempool.space für die nächste Anpassung, erwartet um den 12. Dezember, eine Senkung der Difficulty um rund 6,7 %.
+
+## Was der Hashprice misst
+
+Miner betreiben spezialisierte Computer, die darum wetteifern, den nächsten Block mit Transaktionen anzuhängen. Der Gewinner erhält die Blockbelohnung, derzeit 3,125 BTC, plus Gebühren. Der Hashprice macht daraus einen einfachen Maßstab: wie viele Dollar eine feste Menge Rechenleistung pro Tag voraussichtlich einbringt. Er sinkt, wenn der Bitcoin-Kurs fällt, und er sinkt auch, wenn die Difficulty steigt, weil jede Maschine dann einen kleineren Anteil der Belohnungen gewinnt.
+
+Die Difficulty wird alle 2.016 Blöcke angepasst, also etwa alle zwei Wochen, damit ungefähr alle 10 Minuten ein Block entsteht. Die letzte Änderung am 27. November bei Block 977.760 hob sie laut Daten von [mempool.space](L4) um rund 7,6 % auf etwa 145,09 Billionen. In den Tagen danach beschleunigte sich der Kursrutsch.
+
+!figure:chart
+
+## Von 2.490 Dollar am Tag zu ein paar Cent
+
+Der lange Blick zeigt, wie stark die Einnahmen der Miner mit dem Wachstum des Netzwerks gesunken sind. Bitcoin.com News schätzt, dass im Januar 2013, als das gesamte Netzwerk mit rund 22,1 TH/s lief, ein einzelnes TH/s etwa 2.490 Dollar am Tag einbrachte. Zwischen 2014 und 2017 pendelte der Hashprice um 1 Dollar pro TH/s. Frühere Tiefs lagen laut [TokenPost](L2) bei 0,16 Dollar im Dezember 2018 und 0,055 Dollar Ende 2022. Das Halving 2024, das die Blocksubvention auf 3,125 BTC senkte, drückte ihn unter 0,05 Dollar.
+
+!mid_cta
+
+## Warum das wichtig ist
+
+Die Einnahmen allein entscheiden nicht, ob ein Miner Geld verdient. Es kommt auch darauf an, wie effizient seine Maschinen sind, was er für Strom zahlt und wie viel er an Gebühren einnimmt. Trotzdem lässt ein Rekordtief älterer, weniger effizienter Hardware deutlich weniger Spielraum. Investing.com wies darauf hin, dass die fallenden Kurse den Druck auf Miner und auf Unternehmen mit Bitcoin in der Bilanz wie Strategy erhöhen.
+
+!figure:fact
+
+Etwas Entlastung könnte kommen. Stand Sonntag, 6. Dezember, schätzte mempool.space, dass die nächste Anpassung bei Block 979.776, erwartet um den 12. Dezember, die Difficulty um rund 6,7 % senken wird, weil Blöcke derzeit langsamer kommen als das Ziel von 10 Minuten. Diese Schätzung kann sich mit neuen Blöcken ändern. Auch die Erholung des Bitcoin-Kurses auf rund 46.000 Dollar am Sonntagnachmittag laut [CoinDesk](L5) hilft, denn der Hashprice bewegt sich mit dem Kurs.
+
+## Was das für Sie bedeutet
+
+Wenn Sie Bitcoin einfach kaufen und halten, ändert ein niedriger Hashprice nichts an der Funktionsweise Ihrer Coins. Das Netzwerk produziert weiter Blöcke, und die Difficulty ist so angelegt, dass sie sich anpasst, wenn einige Miner ihre Maschinen abschalten. Druck auf die Miner kann trotzdem auf den Markt wirken, weil Miner Coins verkaufen können, um ihre Kosten zu decken. Wenn Sie neu sind und mit einem kleinen Betrag anfangen möchten, ist eine regulierte US-Börse wie [Coinbase](REF) ein üblicher Weg zum Kauf. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Die nächste Difficulty-Anpassung um den 12. Dezember und ob die geschätzte Senkung eintritt.
+- Ob sich der Hashprice mit dem Bitcoin-Kurs erholt oder neue Tiefs markiert.
+- Meldungen börsennotierter Miner über abgeschaltete ältere Maschinen oder Bitcoin-Verkäufe.
+
+!soft: Hintergrund: [Bitcoin steigt wieder über 46.000 Dollar, US-Bitcoin-ETFs sitzen auf rund 30 Milliarden Dollar Buchverlusten](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

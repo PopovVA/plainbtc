@@ -1,0 +1,34 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "file": "Bitcoin.com News: Bitcoin miners face their bleakest revenue era in history (Hashrate Index data)",
+      "license": "Facts cited",
+      "url": "https://news.bitcoin.com/mining/bitcoin-miners-face-their-bleakest-revenue-era-in-history/",
+      "credit": "Bitcoin.com News / Hashrate Index"
+    },
+    {
+      "file": "TokenPost: Bitcoin mining hashprice falls below $0.02 per TH/s for first time",
+      "license": "Facts cited",
+      "url": "https://www.tokenpost.com/news/investing/69521",
+      "credit": "TokenPost"
+    },
+    {
+      "file": "mempool.space difficulty adjustments (frozen tools/data/mempool-difficulty-adjustments-1y-dec6-2026.json)",
+      "license": "Public API",
+      "url": "https://mempool.space/mining",
+      "credit": "mempool.space"
+    }
+  ],
+  "note": "Editorial chart drawn by PlainBTC; bar heights on a log scale from cited figures.",
+  "slug": "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026",
+  "generated": "2026-12-06T19:08Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

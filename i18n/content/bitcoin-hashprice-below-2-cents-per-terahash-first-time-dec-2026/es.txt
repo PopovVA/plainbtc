@@ -1,0 +1,55 @@
+title: Los mineros de bitcoin ya ganan menos de 2 centavos por terahash al día, algo nunca visto en la historia de Bitcoin
+page_title: El hashprice de bitcoin cae por debajo de 2 centavos por terahash por primera vez
+description: El hashprice de bitcoin cayó a unos 19,28 dólares por PH/s al día a principios de diciembre de 2026, por debajo de 0,02 dólares por TH/s por primera vez, tras una caída del precio de más del 42% en un mes y una subida del 7,6% en la dificultad.
+og_description: El hashprice spot, lo que gana al día una unidad de potencia de minería, bajó a unos 19,28 dólares por PH/s, por debajo de 0,02 dólares por TH/s por primera vez. Una caída mensual del precio del 42% y un aumento de la dificultad del 7,6% golpearon a la vez; mempool.space estima ahora un recorte de dificultad del 6,7% hacia el 12 de diciembre.
+label: Mercados
+summary: Los mineros de bitcoin ganan menos que nunca por cada unidad de potencia de cálculo. El hashprice bajó a unos 19,28 dólares por PH/s al día, por debajo de 0,02 dólares por TH/s por primera vez, después de que el precio cayera más del 42% en un mes y la dificultad de minería subiera un 7,6% hasta unos 145,09 billones.
+===
+
+Los mineros de bitcoin ganan menos por cada unidad de potencia de cálculo que en cualquier otro momento de la historia de la red. El hashprice spot, el ingreso diario esperado de una cantidad fija de potencia de minería, rondaba los 19,28 dólares por petahash por segundo (PH/s) al día en la primera semana de diciembre, según datos de Hashrate Index citados por [Bitcoin.com News](L1). Eso equivale a unos 0,019 a 0,02 dólares por terahash por segundo (TH/s) al día, la primera vez que la cifra baja de dos centavos.
+
+Dos fuerzas golpearon a los mineros a la vez. El precio de bitcoin cayó más del 42% en el último mes y tocó los 40.782 dólares el sábado antes de rebotar, informó [Investing.com](L3), mientras que la dificultad de minería subió un 7,6% en su último ajuste, hasta unos 145,09 billones.
+
+!takeaways
+- El hashprice spot rondaba los 19,28 dólares por PH/s al día a principios de diciembre, por debajo de 0,02 dólares por TH/s por primera vez.
+- El precio de bitcoin cayó más del 42% en un mes mientras la dificultad de minería subía un 7,6% hasta unos 145,09 billones.
+- Los mínimos de ciclos anteriores fueron 0,16 dólares por TH/s en diciembre de 2018 y 0,055 dólares a finales de 2022.
+- El 6 de diciembre, mempool.space estimaba un recorte de dificultad de alrededor del 6,7% en el próximo ajuste, previsto hacia el 12 de diciembre.
+
+## Qué mide el hashprice
+
+Los mineros usan computadoras especializadas que compiten por añadir el siguiente bloque de transacciones. El ganador se lleva la recompensa del bloque, hoy de 3,125 BTC, más las comisiones. El hashprice convierte eso en una vara de medir sencilla: cuántos dólares se espera que gane al día una cantidad fija de potencia de cálculo. Baja cuando cae el precio de bitcoin y también cuando sube la dificultad, porque entonces cada máquina gana una parte menor de las recompensas.
+
+La dificultad se ajusta cada 2.016 bloques, más o menos cada dos semanas, para que los bloques lleguen cada 10 minutos aproximadamente. El último cambio, el 27 de noviembre en el bloque 977.760, la elevó alrededor de un 7,6% hasta unos 145,09 billones, según datos de [mempool.space](L4). La caída de bitcoin se agravó en los días siguientes.
+
+!figure:chart
+
+## De 2.490 dólares al día a unos centavos
+
+La perspectiva larga muestra cuánto han caído los ingresos de los mineros a medida que crecía la red. Bitcoin.com News calcula que en enero de 2013, cuando toda la red funcionaba con unos 22,1 TH/s, un solo TH/s ganaba unos 2.490 dólares al día. Entre 2014 y 2017, el hashprice rondó 1 dólar por TH/s. Los mínimos anteriores llegaron a 0,16 dólares en diciembre de 2018 y a 0,055 dólares a finales de 2022, según [TokenPost](L2). El halving de 2024, que redujo el subsidio por bloque a 3,125 BTC, lo llevó por debajo de 0,05 dólares.
+
+!mid_cta
+
+## Por qué importa
+
+Los ingresos por sí solos no deciden si un minero gana dinero. El resultado también depende de la eficiencia de sus máquinas, de lo que paga por la electricidad y de cuánto cobra en comisiones. Aun así, un mínimo histórico deja mucho menos margen al hardware más antiguo y menos eficiente. Investing.com señaló que la caída de precios aumenta la presión sobre los mineros y sobre empresas que tienen bitcoin en su balance, como Strategy.
+
+!figure:fact
+
+Puede llegar algo de alivio. El domingo 6 de diciembre, mempool.space estimaba que el próximo ajuste, en el bloque 979.776 y previsto hacia el 12 de diciembre, reduciría la dificultad alrededor de un 6,7%, porque los bloques están llegando más despacio que el objetivo de 10 minutos. Esa estimación puede cambiar a medida que se minan nuevos bloques. El rebote de bitcoin hasta unos 46.000 dólares el domingo por la tarde, según [CoinDesk](L5), también ayuda, ya que el hashprice se mueve con el precio de la moneda.
+
+## Qué significa para ti
+
+Si simplemente compras y guardas bitcoin, un hashprice bajo no cambia cómo funcionan tus monedas. La red sigue produciendo bloques y la dificultad está diseñada para ajustarse si algunos mineros apagan sus máquinas. Aun así, las dificultades de los mineros pueden pesar en el mercado, porque pueden vender monedas para cubrir sus costos. Si eres nuevo y quieres empezar con poco dinero, un exchange regulado en EE. UU. como [Coinbase](REF) es una forma habitual de comprar. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- El próximo ajuste de dificultad hacia el 12 de diciembre y si se confirma el recorte estimado.
+- Si el hashprice se recupera junto con el precio de bitcoin o marca nuevos mínimos.
+- Si alguna minera cotizada anuncia que apaga máquinas antiguas o vende parte de sus bitcoin.
+
+!soft: Contexto: [Bitcoin rebota por encima de 46.000 dólares mientras los ETF de bitcoin de EE. UU. acumulan unos 30.000 millones en pérdidas latentes](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

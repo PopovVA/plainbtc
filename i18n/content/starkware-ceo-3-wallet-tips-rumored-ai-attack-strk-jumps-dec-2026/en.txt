@@ -1,0 +1,57 @@
+title: StarkWare CEO shares 3 wallet safety tips over a rumored AI attack on crypto keys as STRK jumps 64%
+page_title: StarkWare CEO's 3 wallet safety tips as STRK jumps 64%
+description: StarkWare CEO Eli Ben-Sasson on Dec. 6, 2026 urged crypto holders to stay calm, split funds and use fresh addresses amid an unverified AI attack rumor, as Starknet's STRK rose 63.79% in a day.
+og_description: A rumored AI method could cut the work to crack a crypto wallet key from about 2^128 to 2^85 operations, StarkWare's CEO says, though it is unproven and would still cost millions per key. His three tips, and why STRK more than doubled in a week.
+label: Security
+summary: StarkWare CEO Eli Ben-Sasson gave three precautions for crypto holders worried about an unverified AI attack on wallet keys: stay calm and ignore fear-driven links, split funds across several addresses, and consider addresses that have never sent a transaction. Starknet's STRK token jumped 63.79% in 24 hours on Sunday.
+===
+
+StarkWare CEO Eli Ben-Sasson on Sunday, Dec. 6, laid out three precautions crypto holders can take amid unverified rumors that an AI-assisted method could make it far cheaper to crack the private keys that protect most wallets, [crypto.news](L1) reported. At the same time, his company's token was surging: Starknet's STRK jumped 63.79% in 24 hours to about $0.0648, according to [crypto.news market data](L3).
+
+Ben-Sasson stressed that the rumored attack has not been publicly demonstrated. His first and most urgent tip was about people, not math: do not let fear push you into a hasty move.
+
+!takeaways
+- Ben-Sasson said a rumored AI method could cut the work needed to crack a 256-bit elliptic curve key from about 2^128 operations to about 2^85, which he estimated would still cost at least several million dollars per key.
+- His three tips: stay calm and avoid fear-driven links or wallet "upgrades," split funds across several addresses, and consider addresses that have never sent a transaction.
+- STRK rose 63.79% in 24 hours and 131.23% over seven days, according to crypto.news data.
+- StarkWare plans a quantum-resistant base blockchain, with a testnet targeted within 45 days of Dec. 3 and a mainnet in the first quarter of 2027.
+
+## The rumor and the math
+
+Bitcoin, Ethereum and many other blockchains use the Elliptic Curve Digital Signature Algorithm (ECDSA) to authorize transactions. In an X post, Ben-Sasson explained that cracking a 256-bit key with known methods takes roughly 2^128 operations, a number far beyond any computer. The rumored method would bring that down to about 2^85. That would be a serious weakening, but he estimated an attack would still cost at least several million dollars per key, according to [TokenPost](L2).
+
+The rumors follow a tense week. On Dec. 5, OpenAI and Anthropic said their researchers had found weaknesses in some internet cryptography but that the findings were not an immediate threat to the public. Neither company said Bitcoin's cryptography had been broken.
+
+!figure:fact
+
+## The three tips
+
+- <strong>Stay calm.</strong> Ben-Sasson expects scams to do the most damage: fake security updates, impersonated wallet providers and pressure to move funds "for protection." "I'm pretty sure that the worst and biggest loss of funds in the coming weeks will come from these kinds of attacks," he said. He advised relying on established wallet products and guidance from official teams.
+- <strong>Split your funds.</strong> If cracking each key costs millions, an address holding far less is not worth attacking. He used a hypothetical $10 million attack cost to illustrate the idea; crypto.news noted that number is an example, not a confirmed cost. Addresses created from the same recovery seed are still exposed if someone obtains that seed.
+- <strong>Use fresh addresses.</strong> Most blockchains store a hash of a public key rather than the key itself, and Ben-Sasson said the rumored attack does not affect that mechanism. Moving funds to an address that has never sent a transaction is another precaution he recommended.
+
+!mid_cta
+
+## Why STRK is rallying
+
+STRK's run is tied to StarkWare's plan for a new quantum-resistant base blockchain. On Dec. 3, the company proposed a layer 1 that would hold and move STRK and replace Ethereum as Starknet's settlement layer, [The Block](L4) reported. It would use hash-based signatures and let users set withdrawal delays so they can cancel suspicious transfers. StarkWare is targeting a public testnet within 45 days and a mainnet in the first quarter of 2027, but any move to its own layer 1 will go to a binding community vote, according to its [roadmap](L5). Former X product chief Nikita Bier joined Starknet as an adviser.
+
+!figure:chart
+
+On Kraken, STRK traded near $0.026 late on Dec. 2 (UTC), dipped to $0.0245 early on Dec. 3, and hit $0.0727 on Sunday before easing to about $0.065. Even after the jump, STRK's market value was about $512 million, ranking 93rd among cryptocurrencies, per crypto.news. Algorand's ALGO, which already supports post-quantum accounts, rose 14.6% on the day.
+
+## What it means for you
+
+Do not act out of panic. No legitimate wallet maker or exchange will ask for your recovery phrase or send you a link to a "quantum-safe" wallet; Binance has said it will never do so. If you want to follow Ben-Sasson's tips, create new receiving addresses inside your own wallet app, never through a link someone sends you. Chasing a token because it rallied on a headline is risky: STRK more than doubled in a week and can fall just as fast. If you are new, a regulated U.S. exchange such as [Coinbase](REF) is one common place to start with a small amount. This is not financial advice.
+
+## What to watch next
+
+- Whether the rumored ECDSA attack is ever shown publicly or ruled out.
+- StarkWare's open-source code and its layer 1 testnet, targeted within 45 days of Dec. 3.
+- Guidance from wallet makers on creating fresh addresses safely.
+
+!soft: Background: [OpenAI and Anthropic say AI-found encryption weaknesses are no immediate threat](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure
