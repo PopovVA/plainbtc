@@ -9716,7 +9716,148 @@ def build_btc_46k_etf_dec6():
     ]
 
 
+HASH_SLUG = "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026"
+STRK_SLUG = "starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026"
+
+
+def build_hashprice_dec6():
+    """Step chart of Bitcoin mining difficulty at each adjustment over the past year (mempool.space
+    /api/v1/mining/difficulty-adjustments/1y, frozen Dec. 6, 2026 in tools/data), last change +7.6% to 145.09T at block
+    977,760 (Nov. 27). Fact card: spot hashprice $19.28 per PH/s per day (Hashrate Index via Bitcoin.com News)."""
+    import datetime as _dt
+    d = OUT / HASH_SLUG
+    rows = json.loads((ROOT / "tools" / "data" / "mempool-difficulty-adjustments-1y-dec6-2026.json").read_text())
+    rows = sorted(rows, key=lambda r: r[0])
+    xs = [_dt.datetime.fromtimestamp(r[0], _dt.timezone.utc) for r in rows]
+    ys = [r[2] / 1e12 for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin mining difficulty at each adjustment, past 12 months (trillions)")
+    ax.step(xs, ys, where="post", color="#f7931a", linewidth=2.6)
+    ax.fill_between(xs, ys, step="post", color="#f7931a", alpha=0.12)
+    ax.scatter([xs[-1]], [ys[-1]], color="#fbbf24", zorder=5, s=60)
+    ax.annotate(f"Nov. 27, 2026: {ys[-1]:.2f}T (+7.6%)", (xs[-1], ys[-1]), xytext=(-330, 18), textcoords="offset points",
+                color="#fde68a", fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fde68a"))
+    ax.set_ylim(min(ys) * 0.9, max(ys) * 1.08)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}T")
+    import matplotlib.dates as _md
+    ax.xaxis.set_major_formatter(_md.DateFormatter("%b %Y"))
+    fig.text(0.01, 0.01, "Data: mempool.space difficulty adjustments (read Dec. 6, 2026)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-mining-difficulty-12-months-145-trillion-dec-2026")
+    fact = make_fact_card(
+        d / "fact-hashprice-19-28-dollars-per-petahash-per-day",
+        "Bitcoin spot hashprice · early Dec. 2026",
+        "$19.28",
+        "Per PH/s per day, or under $0.02 per TH/s per day for the first time in Bitcoin's history",
+        footer="Source: Hashrate Index data via Bitcoin.com News (Dec. 5, 2026)",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Step chart of Bitcoin mining difficulty at each adjustment over the past 12 months, ending at about 145.09 trillion after a 7.6% rise on Nov. 27, 2026", {
+            "es": "Gráfico escalonado de la dificultad de minería de Bitcoin en cada ajuste de los últimos 12 meses, que termina en unos 145,09 billones tras una subida del 7,6% el 27 de noviembre de 2026",
+            "pt": "Gráfico em degraus da dificuldade de mineração do Bitcoin a cada ajuste nos últimos 12 meses, terminando em cerca de 145,09 trilhões após alta de 7,6% em 27 de novembro de 2026",
+            "fr": "Graphique en escalier de la difficulté de minage de Bitcoin à chaque ajustement sur les 12 derniers mois, qui finit à environ 145,09 billions après une hausse de 7,6 % le 27 novembre 2026",
+            "de": "Stufendiagramm der Bitcoin-Mining-Difficulty bei jeder Anpassung der vergangenen 12 Monate, zuletzt rund 145,09 Billionen nach einem Anstieg um 7,6 % am 27. November 2026",
+            "ru": "Ступенчатый график сложности майнинга биткоина при каждой корректировке за последние 12 месяцев: последнее значение около 145,09 трлн после роста на 7,6% 27 ноября 2026 года",
+            "tr": "Son 12 ayda her ayarlamada Bitcoin madencilik zorluğunu gösteren basamaklı grafik; 27 Kasım 2026'daki %7,6'lık artışın ardından yaklaşık 145,09 trilyonda",
+            "id": "Grafik bertingkat tingkat kesulitan penambangan Bitcoin pada setiap penyesuaian selama 12 bulan terakhir, berakhir di sekitar 145,09 triliun setelah naik 7,6% pada 27 November 2026",
+            "ja": "過去12か月の調整ごとのビットコイン採掘難易度を示す階段グラフ。2026年11月27日に7.6%上昇し、約145.09兆に",
+            "ko": "지난 12개월 동안 조정 때마다의 비트코인 채굴 난이도를 보여주는 계단형 차트. 2026년 11월 27일 7.6% 상승해 약 145.09조로 끝난다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="mempool.space, read Dec. 6, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Bitcoin spot hashprice was about $19.28 per PH/s per day in early December 2026, under $0.02 per TH/s per day for the first time", {
+            "es": "Tarjeta: el hashprice spot de Bitcoin rondaba los 19,28 dólares por PH/s al día a principios de diciembre de 2026, por debajo de 0,02 dólares por TH/s al día por primera vez",
+            "pt": "Cartão: o hashprice spot do Bitcoin estava em cerca de US$ 19,28 por PH/s por dia no início de dezembro de 2026, abaixo de US$ 0,02 por TH/s por dia pela primeira vez",
+            "fr": "Fiche : le hashprice spot de Bitcoin était d'environ 19,28 dollars par PH/s et par jour début décembre 2026, sous 0,02 dollar par TH/s et par jour pour la première fois",
+            "de": "Faktenkarte: Der Spot-Hashprice von Bitcoin lag Anfang Dezember 2026 bei rund 19,28 Dollar pro PH/s und Tag, erstmals unter 0,02 Dollar pro TH/s und Tag",
+            "ru": "Карточка: спотовый hashprice биткоина в начале декабря 2026 года составлял около 19,28 доллара за PH/s в сутки, впервые меньше 0,02 доллара за TH/s в сутки",
+            "tr": "Bilgi kartı: Bitcoin'in anlık hashprice değeri Aralık 2026 başında günlük PH/s başına yaklaşık 19,28 dolardı; ilk kez günlük TH/s başına 0,02 doların altında",
+            "id": "Kartu fakta: hashprice spot Bitcoin sekitar 19,28 dolar per PH/s per hari pada awal Desember 2026, pertama kalinya di bawah 0,02 dolar per TH/s per hari",
+            "ja": "ファクトカード：2026年12月初めのビットコインのスポットハッシュプライスは1日1PH/s当たり約19.28ドル。1TH/s当たりで初めて0.02ドルを下回った",
+            "ko": "팩트 카드: 2026년 12월 초 비트코인 스팟 해시프라이스는 하루 PH/s당 약 19.28달러로, 처음으로 하루 TH/s당 0.02달러 아래로 내려갔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Hashrate Index via Bitcoin.com News, Dec. 5, 2026")},
+    ]
+
+
+def build_strk_tips_dec6():
+    """Line chart of Kraken STRK/USD hourly closes Dec. 2, 20:00 UTC to Dec. 6, 19:00 UTC (frozen
+    tools/data/kraken-STRKUSD-1h-dec2-6-2026.json, read Dec. 6, 2026, 19:0x UTC; low 0.02447 Dec. 3, high 0.07272
+    Dec. 6). Timeline card of Eli Ben-Sasson's three precautions (Dec. 6 X post, via crypto.news / TokenPost)."""
+    import datetime as _dt
+    import matplotlib.dates as _md
+    d = OUT / STRK_SLUG
+    data = json.loads((ROOT / "tools" / "data" / "kraken-STRKUSD-1h-dec2-6-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    xs = [_dt.datetime.fromtimestamp(r[0], _dt.timezone.utc) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    lo = min(rows, key=lambda r: float(r[3])); hi = max(rows, key=lambda r: float(r[2]))
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "STRK/USD on Kraken, hourly closes, Dec. 2 to Dec. 6, 2026 (UTC)")
+    ax.plot(xs, ys, color="#a78bfa", linewidth=2.4)
+    ax.fill_between(xs, ys, min(ys) * 0.9, color="#a78bfa", alpha=0.12)
+    lx = _dt.datetime.fromtimestamp(lo[0], _dt.timezone.utc); hx = _dt.datetime.fromtimestamp(hi[0], _dt.timezone.utc)
+    ax.scatter([lx], [float(lo[3])], color="#f87171", zorder=5, s=50)
+    ax.scatter([hx], [float(hi[2])], color="#34d399", zorder=5, s=50)
+    ax.annotate(f"Low ${float(lo[3]):.4f} (Dec. 3)", (lx, float(lo[3])), xytext=(14, 30), textcoords="offset points", color="#fecaca", fontsize=12, fontweight="bold")
+    ax.annotate(f"High ${float(hi[2]):.4f} (Dec. 6)", (hx, float(hi[2])), xytext=(-250, -8), textcoords="offset points", color="#bbf7d0", fontsize=12, fontweight="bold")
+    ax.set_ylim(min(ys) * 0.85, float(hi[2]) * 1.1)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:.3f}")
+    ax.xaxis.set_major_locator(_md.DayLocator())
+    ax.xaxis.set_major_formatter(_md.DateFormatter("%b %d"))
+    fig.text(0.01, 0.01, "Data: Kraken STRK/USD hourly OHLC (read Dec. 6, 2026, 19:05 UTC)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-strk-usd-kraken-hourly-dec-2-6-2026")
+    tl = make_timeline_card(
+        d / "timeline-starkware-ceo-three-wallet-precautions",
+        "StarkWare CEO's three precautions",
+        [
+            ("Tip 1", "Stay calm: avoid fear-driven links and wallet upgrades", (248, 113, 113)),
+            ("Tip 2", "Split funds across several addresses", (251, 191, 36)),
+            ("Tip 3", "Consider addresses that have never sent a transaction", (52, 211, 153)),
+        ],
+        footer="Source: Eli Ben-Sasson on X, Dec. 6, 2026, via crypto.news and TokenPost",
+        margin=150, wrap_w=230,
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of STRK/USD hourly closes on Kraken from Dec. 2 to Dec. 6, 2026, with a low of $0.0245 on Dec. 3 and a high of $0.0727 on Dec. 6", {
+            "es": "Gráfico de líneas de los cierres horarios de STRK/USD en Kraken del 2 al 6 de diciembre de 2026, con un mínimo de 0,0245 dólares el 3 de diciembre y un máximo de 0,0727 dólares el 6 de diciembre",
+            "pt": "Gráfico de linha dos fechamentos por hora de STRK/USD na Kraken de 2 a 6 de dezembro de 2026, com mínima de US$ 0,0245 em 3 de dezembro e máxima de US$ 0,0727 em 6 de dezembro",
+            "fr": "Graphique des clôtures horaires de STRK/USD sur Kraken du 2 au 6 décembre 2026, avec un plus bas de 0,0245 dollar le 3 décembre et un plus haut de 0,0727 dollar le 6 décembre",
+            "de": "Liniendiagramm der stündlichen STRK/USD-Schlusskurse bei Kraken vom 2. bis 6. Dezember 2026, mit einem Tief von 0,0245 Dollar am 3. Dezember und einem Hoch von 0,0727 Dollar am 6. Dezember",
+            "ru": "Линейный график часовых цен закрытия STRK/USD на Kraken со 2 по 6 декабря 2026 года: минимум 0,0245 доллара 3 декабря и максимум 0,0727 доллара 6 декабря",
+            "tr": "Kraken'de 2-6 Aralık 2026 arasında STRK/USD saatlik kapanışlarını gösteren çizgi grafik; 3 Aralık'ta en düşük 0,0245 dolar, 6 Aralık'ta en yüksek 0,0727 dolar",
+            "id": "Grafik garis harga penutupan per jam STRK/USD di Kraken pada 2 hingga 6 Desember 2026, dengan titik terendah 0,0245 dolar pada 3 Desember dan tertinggi 0,0727 dolar pada 6 Desember",
+            "ja": "2026年12月2日から6日までのKrakenにおけるSTRK/USDの1時間足終値の折れ線グラフ。安値は12月3日の0.0245ドル、高値は12月6日の0.0727ドル",
+            "ko": "2026년 12월 2일부터 6일까지 크라켄의 STRK/USD 시간별 종가 꺾은선 차트. 12월 3일 저점 0.0245달러, 12월 6일 고점 0.0727달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken STRK/USD hourly, read Dec. 6, 2026")},
+        {"id": "fact", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Card listing StarkWare CEO Eli Ben-Sasson's three precautions: stay calm and avoid links, wallet upgrades or emergency moves pushed by fear; split funds across several addresses; consider addresses that have never sent a transaction", {
+            "es": "Tarjeta con las tres precauciones del CEO de StarkWare, Eli Ben-Sasson: mantener la calma y evitar enlaces, actualizaciones de monedero o movimientos de emergencia impulsados por el miedo; repartir los fondos entre varias direcciones; considerar direcciones que nunca han enviado una transacción",
+            "pt": "Cartão com as três precauções do CEO da StarkWare, Eli Ben-Sasson: manter a calma e evitar links, atualizações de carteira ou ações de emergência movidas pelo medo; dividir os fundos entre vários endereços; considerar endereços que nunca enviaram uma transação",
+            "fr": "Fiche des trois précautions du PDG de StarkWare, Eli Ben-Sasson : rester calme et éviter liens, mises à jour de portefeuille ou gestes d'urgence dictés par la peur ; répartir les fonds sur plusieurs adresses ; envisager des adresses qui n'ont jamais envoyé de transaction",
+            "de": "Karte mit den drei Vorsichtsmaßnahmen von StarkWare-Chef Eli Ben-Sasson: ruhig bleiben und keine Links, Wallet-Upgrades oder Notfallaktionen aus Angst; Guthaben auf mehrere Adressen verteilen; Adressen erwägen, die noch nie eine Transaktion gesendet haben",
+            "ru": "Карточка с тремя советами главы StarkWare Эли Бен-Сассона: сохранять спокойствие и не поддаваться ссылкам, «обновлениям» кошелька и срочным действиям на волне страха; распределить средства по нескольким адресам; рассмотреть адреса, с которых ещё не отправлялись транзакции",
+            "tr": "StarkWare CEO'su Eli Ben-Sasson'un üç önlemini gösteren kart: sakin kalın, korkuyla dayatılan bağlantılardan, cüzdan güncellemelerinden ve acil işlemlerden kaçının; fonları birkaç adrese bölün; hiç işlem göndermemiş adresleri değerlendirin",
+            "id": "Kartu berisi tiga langkah kehati-hatian dari CEO StarkWare Eli Ben-Sasson: tetap tenang dan hindari tautan, pembaruan dompet, atau tindakan darurat yang didorong rasa takut; bagi dana ke beberapa alamat; pertimbangkan alamat yang belum pernah mengirim transaksi",
+            "ja": "StarkWareのEli Ben-Sasson CEOによる3つの注意点のカード：落ち着いて、恐怖をあおるリンクやウォレットの更新、緊急操作に乗らない／資金を複数のアドレスに分ける／一度も送金していないアドレスの利用を検討する",
+            "ko": "스타크웨어 엘리 벤사손 CEO의 세 가지 주의 사항 카드: 침착하게 공포를 부추기는 링크, 지갑 업그레이드, 긴급 조치를 피할 것, 자금을 여러 주소에 나눌 것, 한 번도 거래를 보낸 적 없는 주소를 고려할 것",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Eli Ben-Sasson on X, Dec. 6, 2026, via crypto.news and TokenPost")},
+    ]
+
+
+
 BUILDERS = {
+    "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026": "hash1206",
+    "starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026": "strk1206",
     "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026": "river1206",
     "bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026": "btc46etf1206",
     "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026": "bnpq1205",
@@ -9882,7 +10023,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "river1206":
+    if key == "hash1206":
+        figs = build_hashprice_dec6()
+    elif key == "strk1206":
+        figs = build_strk_tips_dec6()
+    elif key == "river1206":
         figs = build_river_migration_dec6()
     elif key == "btc46etf1206":
         figs = build_btc_46k_etf_dec6()

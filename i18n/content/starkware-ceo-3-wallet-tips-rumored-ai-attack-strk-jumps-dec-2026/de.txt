@@ -1,0 +1,57 @@
+title: StarkWare-Chef gibt 3 Wallet-Tipps wegen eines Gerüchts über einen KI-Angriff auf Krypto-Schlüssel, STRK springt um 64 %
+page_title: Drei Wallet-Tipps vom StarkWare-Chef, STRK springt um 64 %
+description: StarkWare-Chef Eli Ben-Sasson rief am 6. Dezember 2026 dazu auf, ruhig zu bleiben, Guthaben aufzuteilen und neue Adressen zu nutzen, als ein unbestätigtes Gerücht über einen KI-Angriff kursierte. Starknets STRK stieg an einem Tag um 63,79 %.
+og_description: Eine gerüchteweise KI-Methode könnte den Aufwand, einen Wallet-Schlüssel zu knacken, von etwa 2^128 auf 2^85 Rechenschritte senken, sagt der StarkWare-Chef. Sie ist aber unbewiesen und würde pro Schlüssel immer noch Millionen kosten. Seine drei Tipps und warum sich STRK in einer Woche mehr als verdoppelt hat.
+label: Sicherheit
+summary: StarkWare-Chef Eli Ben-Sasson nannte drei Vorsichtsmaßnahmen für Krypto-Besitzer, die sich wegen eines unbestätigten KI-Angriffs auf Wallet-Schlüssel sorgen: ruhig bleiben und Links ignorieren, die mit Angst arbeiten, Guthaben auf mehrere Adressen verteilen und Adressen erwägen, die noch nie eine Transaktion gesendet haben. Starknets Token STRK stieg am Sonntag binnen 24 Stunden um 63,79 %.
+===
+
+StarkWare-Chef Eli Ben-Sasson hat am Sonntag, 6. Dezember, drei Vorsichtsmaßnahmen für Krypto-Besitzer vorgestellt. Hintergrund sind unbestätigte Gerüchte, wonach eine KI-gestützte Methode das Knacken der privaten Schlüssel, die die meisten Wallets schützen, deutlich billiger machen könnte, berichtete [crypto.news](L1). Zur gleichen Zeit legte der Token seines Unternehmens kräftig zu: Starknets STRK stieg binnen 24 Stunden um 63,79 % auf rund 0,0648 Dollar, wie [Marktdaten von crypto.news](L3) zeigen.
+
+Ben-Sasson betonte, dass der angebliche Angriff nicht öffentlich vorgeführt wurde. Sein erster und dringendster Tipp betraf Menschen, nicht Mathematik: Lassen Sie sich von Angst nicht zu überstürzten Schritten drängen.
+
+!takeaways
+- Laut Ben-Sasson könnte eine gerüchteweise KI-Methode den Aufwand, einen 256-Bit-Schlüssel auf elliptischen Kurven zu knacken, von etwa 2^128 Rechenschritten auf etwa 2^85 senken. Nach seiner Schätzung würde das pro Schlüssel immer noch mindestens mehrere Millionen Dollar kosten.
+- Seine drei Tipps: ruhig bleiben und Links oder Wallet-"Upgrades" meiden, die mit Angst arbeiten, Guthaben auf mehrere Adressen verteilen und Adressen erwägen, die noch nie eine Transaktion gesendet haben.
+- STRK stieg laut crypto.news binnen 24 Stunden um 63,79 % und in sieben Tagen um 131,23 %.
+- StarkWare plant eine quantenresistente Basis-Blockchain. Ein Testnetz ist innerhalb von 45 Tagen ab dem 3. Dezember geplant, ein Mainnet im ersten Quartal 2027.
+
+## Das Gerücht und die Mathematik
+
+Bitcoin, Ethereum und viele andere Blockchains nutzen den Elliptic Curve Digital Signature Algorithm (ECDSA), um Transaktionen zu autorisieren. In einem Beitrag auf X erklärte Ben-Sasson, dass das Knacken eines 256-Bit-Schlüssels mit bekannten Methoden rund 2^128 Rechenschritte erfordert, eine Zahl weit jenseits jedes Computers. Die angebliche Methode würde das auf etwa 2^85 senken. Das wäre eine ernste Schwächung, doch ein Angriff würde nach seiner Schätzung immer noch mindestens mehrere Millionen Dollar pro Schlüssel kosten, berichtete [TokenPost](L2).
+
+Die Gerüchte folgen auf eine angespannte Woche. Am 5. Dezember erklärten OpenAI und Anthropic, ihre Forscher hätten Schwächen in Teilen der Internet-Kryptografie gefunden, die Erkenntnisse seien aber keine unmittelbare Gefahr für die Öffentlichkeit. Keines der Unternehmen sagte, Bitcoins Kryptografie sei geknackt.
+
+!figure:fact
+
+## Die drei Tipps
+
+- <strong>Ruhig bleiben.</strong> Ben-Sasson erwartet den größten Schaden durch Betrug: gefälschte Sicherheitsupdates, nachgeahmte Wallet-Anbieter und Druck, Guthaben "zum Schutz" zu verschieben. "Ich bin ziemlich sicher, dass die schlimmsten und größten Verluste in den kommenden Wochen durch solche Angriffe entstehen werden", sagte er. Er rät, sich auf etablierte Wallet-Produkte und Hinweise offizieller Teams zu verlassen.
+- <strong>Guthaben aufteilen.</strong> Wenn das Knacken jedes Schlüssels Millionen kostet, lohnt sich ein Angriff auf eine Adresse mit viel weniger Guthaben nicht. Zur Veranschaulichung nannte er hypothetische Angriffskosten von 10 Millionen Dollar; crypto.news wies darauf hin, dass diese Zahl ein Beispiel und keine bestätigten Kosten ist. Adressen aus derselben Wiederherstellungsphrase bleiben angreifbar, wenn jemand diese Phrase erlangt.
+- <strong>Neue Adressen nutzen.</strong> Die meisten Blockchains speichern einen Hash des öffentlichen Schlüssels statt des Schlüssels selbst, und laut Ben-Sasson betrifft der angebliche Angriff diesen Mechanismus nicht. Guthaben auf eine Adresse zu verschieben, die noch nie eine Transaktion gesendet hat, ist eine weitere Vorsichtsmaßnahme, die er empfiehlt.
+
+!mid_cta
+
+## Warum STRK steigt
+
+Der Höhenflug von STRK hängt mit StarkWares Plan für eine neue, quantenresistente Basis-Blockchain zusammen. Am 3. Dezember schlug das Unternehmen einen Layer 1 vor, der STRK verwahren und übertragen und Ethereum als Settlement-Layer von Starknet ablösen soll, berichtete [The Block](L4). Er soll hashbasierte Signaturen nutzen und Nutzern erlauben, Auszahlungsverzögerungen festzulegen, um verdächtige Überweisungen zu stoppen. StarkWare peilt ein öffentliches Testnetz in 45 Tagen und ein Mainnet im ersten Quartal 2027 an. Ein Wechsel auf einen eigenen Layer 1 kommt laut [Fahrplan](L5) aber zu einer verbindlichen Abstimmung der Community. Der frühere Produktchef von X, Nikita Bier, ist Starknet als Berater beigetreten.
+
+!figure:chart
+
+Bei Kraken notierte STRK spät am 2. Dezember (UTC) bei rund 0,026 Dollar, fiel früh am 3. Dezember auf 0,0245 Dollar und erreichte am Sonntag 0,0727 Dollar, bevor der Kurs auf etwa 0,065 Dollar nachgab. Selbst nach dem Sprung lag der Marktwert von STRK laut crypto.news bei rund 512 Millionen Dollar, Platz 93 unter den Kryptowährungen. Algorands ALGO, das bereits Post-Quanten-Konten unterstützt, stieg an dem Tag um 14,6 %.
+
+## Was das für Sie bedeutet
+
+Handeln Sie nicht aus Panik. Kein seriöser Wallet-Anbieter und keine seriöse Börse wird nach Ihrer Wiederherstellungsphrase fragen oder Ihnen einen Link zu einer "quantensicheren" Wallet schicken; Binance hat erklärt, dies nie zu tun. Wenn Sie Ben-Sassons Tipps folgen möchten, erstellen Sie neue Empfangsadressen in der App Ihrer eigenen Wallet, niemals über einen Link, den Ihnen jemand schickt. Einem Token hinterherzulaufen, weil er nach einer Schlagzeile gestiegen ist, ist riskant: STRK hat sich in einer Woche mehr als verdoppelt und kann genauso schnell fallen. Wenn Sie neu sind, ist eine regulierte US-Börse wie [Coinbase](REF) ein üblicher Einstieg mit kleinem Betrag. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Ob der angebliche ECDSA-Angriff jemals öffentlich gezeigt oder ausgeschlossen wird.
+- StarkWares Open-Source-Code und das Layer-1-Testnetz, geplant innerhalb von 45 Tagen ab dem 3. Dezember.
+- Hinweise von Wallet-Anbietern, wie man neue Adressen sicher erstellt.
+
+!soft: Hintergrund: [OpenAI und Anthropic: Mit KI gefundene Verschlüsselungsschwächen sind keine unmittelbare Gefahr](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

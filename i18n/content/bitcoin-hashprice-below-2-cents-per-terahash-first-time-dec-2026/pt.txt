@@ -1,0 +1,55 @@
+title: Mineradores de bitcoin agora ganham menos de 2 centavos por terahash ao dia, algo inédito na história do Bitcoin
+page_title: Hashprice do bitcoin cai abaixo de 2 centavos por terahash pela primeira vez
+description: O hashprice do bitcoin caiu para cerca de US$ 19,28 por PH/s por dia no início de dezembro de 2026, abaixo de US$ 0,02 por TH/s pela primeira vez, após o preço recuar mais de 42% em um mês e a dificuldade subir 7,6%.
+og_description: O hashprice spot, a receita diária de uma unidade de poder de mineração, caiu para cerca de US$ 19,28 por PH/s, abaixo de US$ 0,02 por TH/s pela primeira vez. Uma queda mensal de 42% no preço e uma alta de 7,6% na dificuldade atingiram os mineradores ao mesmo tempo; o mempool.space agora estima um corte de 6,7% na dificuldade por volta de 12 de dezembro.
+label: Mercados
+summary: Os mineradores de bitcoin estão ganhando menos do que nunca por unidade de poder computacional. O hashprice caiu para cerca de US$ 19,28 por PH/s por dia, abaixo de US$ 0,02 por TH/s pela primeira vez, depois que o preço caiu mais de 42% em um mês e a dificuldade de mineração subiu 7,6%, para cerca de 145,09 trilhões.
+===
+
+Os mineradores de bitcoin estão ganhando menos por unidade de poder computacional do que em qualquer outro momento da história da rede. O hashprice spot, a receita diária esperada de uma quantidade fixa de poder de mineração, estava em cerca de US$ 19,28 por petahash por segundo (PH/s) por dia na primeira semana de dezembro, segundo dados da Hashrate Index citados pelo [Bitcoin.com News](L1). Isso equivale a algo entre US$ 0,019 e US$ 0,02 por terahash por segundo (TH/s) por dia, a primeira vez que o número fica abaixo de dois centavos.
+
+Duas forças atingiram os mineradores ao mesmo tempo. O preço do bitcoin caiu mais de 42% no último mês e tocou US$ 40.782 no sábado antes de se recuperar, informou o [Investing.com](L3), enquanto a dificuldade de mineração subiu 7,6% no último ajuste, para cerca de 145,09 trilhões.
+
+!takeaways
+- O hashprice spot estava em cerca de US$ 19,28 por PH/s por dia no início de dezembro, abaixo de US$ 0,02 por TH/s pela primeira vez.
+- O preço do bitcoin caiu mais de 42% em um mês, enquanto a dificuldade de mineração subiu 7,6%, para cerca de 145,09 trilhões.
+- As mínimas de ciclos anteriores foram US$ 0,16 por TH/s em dezembro de 2018 e US$ 0,055 no fim de 2022.
+- Em 6 de dezembro, o mempool.space estimava um corte de cerca de 6,7% na dificuldade no próximo ajuste, previsto para por volta de 12 de dezembro.
+
+## O que o hashprice mede
+
+Mineradores usam computadores especializados que competem para adicionar o próximo bloco de transações. O vencedor leva a recompensa do bloco, hoje de 3,125 BTC, mais as taxas. O hashprice transforma isso em uma régua simples: quantos dólares uma quantidade fixa de poder computacional deve render por dia. Ele cai quando o preço do bitcoin cai e também quando a dificuldade sobe, porque cada máquina passa a ganhar uma fatia menor das recompensas.
+
+A dificuldade é ajustada a cada 2.016 blocos, mais ou menos a cada duas semanas, para que os blocos saiam a cada 10 minutos, em média. A última mudança, em 27 de novembro no bloco 977.760, elevou a dificuldade em cerca de 7,6%, para aproximadamente 145,09 trilhões, segundo dados do [mempool.space](L4). A queda do bitcoin se aprofundou nos dias seguintes.
+
+!figure:chart
+
+## De US$ 2.490 por dia a centavos
+
+A visão de longo prazo mostra o quanto a receita dos mineradores caiu à medida que a rede cresceu. O Bitcoin.com News estima que, em janeiro de 2013, quando a rede inteira operava com cerca de 22,1 TH/s, um único TH/s rendia cerca de US$ 2.490 por dia. Entre 2014 e 2017, o hashprice ficou perto de US$ 1 por TH/s. As mínimas anteriores foram de US$ 0,16 em dezembro de 2018 e US$ 0,055 no fim de 2022, segundo o [TokenPost](L2). O halving de 2024, que reduziu o subsídio por bloco para 3,125 BTC, levou o indicador para baixo de US$ 0,05.
+
+!mid_cta
+
+## Por que isso importa
+
+A receita sozinha não define se um minerador tem lucro. O resultado também depende da eficiência das máquinas, do custo da eletricidade e do quanto ele recebe em taxas. Ainda assim, uma mínima recorde deixa bem menos espaço para equipamentos mais antigos e menos eficientes. O Investing.com observou que a queda dos preços aumenta a pressão sobre mineradores e sobre empresas que mantêm bitcoin no balanço, como a Strategy.
+
+!figure:fact
+
+Algum alívio pode estar a caminho. No domingo, 6 de dezembro, o mempool.space estimava que o próximo ajuste, no bloco 979.776 e previsto para por volta de 12 de dezembro, reduziria a dificuldade em cerca de 6,7%, porque os blocos estão saindo mais devagar que a meta de 10 minutos. Essa estimativa pode mudar conforme novos blocos chegam. A recuperação do bitcoin para perto de US$ 46.000 na tarde de domingo, segundo a [CoinDesk](L5), também ajuda, já que o hashprice acompanha o preço da moeda.
+
+## O que isso significa para você
+
+Se você apenas compra e guarda bitcoin, um hashprice baixo não muda o funcionamento das suas moedas. A rede continua produzindo blocos, e a dificuldade foi feita para se ajustar se alguns mineradores desligarem as máquinas. Mesmo assim, o aperto entre mineradores pode pesar no mercado, porque eles podem vender moedas para cobrir custos. Se você está começando e quer investir pouco, uma corretora regulada nos EUA como a [Coinbase](REF) é um caminho comum para comprar. Isto não é recomendação financeira.
+
+## O que acompanhar
+
+- O próximo ajuste de dificuldade, por volta de 12 de dezembro, e se o corte estimado se confirma.
+- Se o hashprice se recupera junto com o preço do bitcoin ou marca novas mínimas.
+- Se mineradoras de capital aberto anunciam o desligamento de máquinas antigas ou a venda de bitcoin.
+
+!soft: Contexto: [Bitcoin volta a superar US$ 46.000 enquanto ETFs de bitcoin dos EUA acumulam cerca de US$ 30 bilhões em perdas no papel](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

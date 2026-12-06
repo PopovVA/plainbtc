@@ -5651,7 +5651,91 @@ def thumb_btc_46k_etf_paper_losses():
     ], "note": "Editorial chart drawn by PlainBTC."}
 
 
+def thumb_hashprice_lows():
+    """Copper-on-graphite card: bitcoin hashprice cycle lows in USD per TH/s per day on a log scale (Dec. 2018 $0.16,
+    late 2022 $0.055, after the 2024 halving under $0.05, early Dec. 2026 about $0.019 from $19.28 per PH/s), plus the
+    Nov. 27 difficulty rise of 7.6% to about 145.09T. Figures: Bitcoin.com News / TokenPost (Hashrate Index), mempool.space."""
+    import math
+    base = gradient_bg(top=(38, 30, 24), bottom=(12, 10, 9))
+    d = Draw(base)
+    ink, mute, copper, red, steel = (245, 238, 230), (176, 160, 146), (232, 140, 64), (248, 113, 113), (60, 52, 46)
+    d.text((24, 18), "BITCOIN HASHPRICE · USD PER TH/S PER DAY", font=font(FONT_B, 12), fill=copper)
+    d.text((24, 38), "Mining revenue hits a record low", font=font(FONT_B, 21), fill=ink)
+    bars = [("Dec. 2018", 0.16, "$0.16"), ("Late 2022", 0.055, "$0.055"), ("After 2024", 0.05, "under $0.05"), ("Dec. 2026", 0.0193, "$0.019")]
+    x0, yb, top, bwid, gap = 36, 270, 104, 74, 22
+    lo, hi = math.log10(0.01), math.log10(0.2)
+    for i, (lab, v, txt) in enumerate(bars):
+        x = x0 + i * (bwid + gap)
+        h = (yb - top) * (math.log10(v) - lo) / (hi - lo)
+        col = red if i == 3 else copper
+        d.rounded_rectangle([x, yb - h, x + bwid, yb], radius=6, fill=col)
+        d.text((x + bwid / 2, yb - h - 18), txt, font=font(FONT_B, 12 if i != 2 else 10.5), fill=ink, anchor="ma")
+        d.text((x + bwid / 2, yb + 6), lab, font=font(FONT_R, 11), fill=mute, anchor="ma")
+    d.line([(x0 - 6, yb), (x0 + 4 * (bwid + gap) - gap + 6, yb)], fill=steel, width=2)
+    d.text((x0, yb + 24), "log scale", font=font(FONT_R, 9), fill=mute)
+    # right tiles
+    tiles = [("$19.28", "per PH/s per day,", "early December 2026", red), ("+7.6%", "difficulty, Nov. 27,", "to about 145.09T", copper)]
+    for j, (big, a, b, col) in enumerate(tiles):
+        y = 92 + j * 102
+        d.rounded_rectangle([420, y, 616, y + 88], radius=12, fill=(28, 23, 20), outline=col, width=2)
+        d.text((434, y + 8), big, font=font(FONT_B, 28), fill=col)
+        d.text((434, y + 46), a, font=font(FONT_R, 12), fill=ink)
+        d.text((434, y + 64), b, font=font(FONT_R, 12), fill=mute)
+    d.text((24, 326), "Sources: Hashrate Index via Bitcoin.com News and TokenPost (Dec. 5, 2026); mempool.space difficulty data.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "chart", "sources": [
+        {"file": "Bitcoin.com News: Bitcoin miners face their bleakest revenue era in history (Hashrate Index data)", "license": "Facts cited", "url": "https://news.bitcoin.com/mining/bitcoin-miners-face-their-bleakest-revenue-era-in-history/", "credit": "Bitcoin.com News / Hashrate Index"},
+        {"file": "TokenPost: Bitcoin mining hashprice falls below $0.02 per TH/s for first time", "license": "Facts cited", "url": "https://www.tokenpost.com/news/investing/69521", "credit": "TokenPost"},
+        {"file": "mempool.space difficulty adjustments (frozen tools/data/mempool-difficulty-adjustments-1y-dec6-2026.json)", "license": "Public API", "url": "https://mempool.space/mining", "credit": "mempool.space"},
+    ], "note": "Editorial chart drawn by PlainBTC; bar heights on a log scale from cited figures."}
+
+
+def thumb_strk_ecdsa_tips():
+    """Indigo card: rumored (unverified) AI attack on ECDSA would cut work from 2^128 to 2^85 operations (Eli Ben-Sasson,
+    Dec. 6, 2026, via crypto.news / TokenPost), his three precautions as tiles, and a STRK/USD Kraken hourly sparkline
+    Dec. 2 to Dec. 6 (frozen tools/data/kraken-STRKUSD-1h-dec2-6-2026.json)."""
+    data = json.loads((ROOT / "tools" / "data" / "kraken-STRKUSD-1h-dec2-6-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    ys = [float(r[4]) for r in rows]
+    base = gradient_bg(top=(30, 22, 74), bottom=(9, 8, 28))
+    d = Draw(base)
+    ink, mute, lav, pink, mint, amber = (240, 238, 255), (170, 165, 210), (167, 139, 250), (244, 114, 182), (110, 231, 183), (251, 191, 36)
+    d.text((24, 18), "RUMORED AI ATTACK ON WALLET KEYS · UNVERIFIED", font=font(FONT_B, 12), fill=pink)
+    d.text((24, 38), "StarkWare CEO: 3 ways to stay safe", font=font(FONT_B, 21), fill=ink)
+    d.rounded_rectangle([24, 80, 300, 176], radius=14, fill=(24, 18, 60), outline=lav, width=2)
+    d.text((40, 88), "Work to crack one key (ECDSA)", font=font(FONT_R, 11.5), fill=mute)
+    d.text((40, 110), "2\u00b9\u00b2\u2078  \u2192  2\u2078\u2075", font=font(FONT_B, 34), fill=ink)
+    d.text((40, 154), "still millions of dollars per key, he says", font=font(FONT_R, 10.5), fill=mute)
+    # sparkline
+    sx0, sy0, sw, sh = 324, 92, 292, 74
+    mn, mx = min(ys), max(ys)
+    pts = [(sx0 + sw * i / (len(ys) - 1), sy0 + sh - sh * (v - mn) / (mx - mn)) for i, v in enumerate(ys)]
+    d.rounded_rectangle([316, 80, 616, 176], radius=14, fill=(24, 18, 60), outline=(70, 60, 130), width=1)
+    d.line(pts, fill=mint, width=3)
+    d.text((328, 84), "STRK, Kraken hourly, Dec. 2 to 6", font=font(FONT_R, 10), fill=mute)
+    d.text((606, 150), f"${ys[-1]:.3f}", font=font(FONT_B, 13), fill=mint, anchor="ra")
+    tips = [("1", "Stay calm", "ignore fear-driven links", "and \"upgrades\"", pink),
+            ("2", "Split funds", "across several", "addresses", amber),
+            ("3", "Fresh addresses", "that never sent", "a transaction", mint)]
+    for i, (n, a, b, c, col) in enumerate(tips):
+        x = 24 + i * 200
+        d.rounded_rectangle([x, 192, x + 188, 308], radius=12, fill=(20, 16, 50), outline=col, width=2)
+        d.ellipse([x + 12, 202, x + 44, 234], fill=col)
+        d.text((x + 28, 207), n, font=font(FONT_B, 17), fill=(20, 16, 50), anchor="ma")
+        d.text((x + 54, 208), a, font=font(FONT_B, 14.5 if len(a) < 12 else 12.5), fill=ink)
+        d.text((x + 14, 250), b, font=font(FONT_R, 12), fill=ink)
+        d.text((x + 14, 270), c, font=font(FONT_R, 12), fill=mute)
+    d.text((24, 326), "Sources: Eli Ben-Sasson on X (Dec. 6, 2026) via crypto.news and TokenPost; STRK/USD hourly closes from Kraken.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "crypto.news: 3 ways to protect your crypto from potential AI attacks, according to StarkWare CEO", "license": "Facts cited", "url": "https://crypto.news/starkware-ceo-crypto-wallet-security-ai-attack/", "credit": "crypto.news"},
+        {"file": "TokenPost: StarkWare CEO urges crypto users to move funds to addresses that have never initiated transactions", "license": "Facts cited", "url": "https://www.tokenpost.com/news/technology/69822", "credit": "TokenPost"},
+        {"file": "Kraken OHLC STRKUSD interval=60 (frozen Dec. 6, 2026, 19:05 UTC)", "license": "Kraken public API", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Hourly STRK/USD from Kraken"},
+    ], "note": "Editorial diagram drawn by PlainBTC; no logos used."}
+
+
+
 BUILDERS = {
+    "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026": thumb_hashprice_lows,
+    "starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026": thumb_strk_ecdsa_tips,
     "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026": thumb_river_cold_migration,
     "bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026": thumb_btc_46k_etf_paper_losses,
     "binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026": thumb_binance_pq_cold_wallets,

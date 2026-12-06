@@ -1,0 +1,55 @@
+title: Bitcoin miners now earn less than 2 cents per terahash a day, a first in Bitcoin's history
+page_title: Bitcoin hashprice falls below 2 cents per terahash for the first time
+description: Bitcoin hashprice fell to about $19.28 per PH/s per day in early December 2026, under $0.02 per TH/s for the first time, as the price slid more than 42% in a month and difficulty rose 7.6%.
+og_description: Spot hashprice, the daily revenue a unit of mining power earns, dropped to about $19.28 per PH/s, below $0.02 per TH/s for the first time. A 42% monthly price slide and a 7.6% difficulty rise hit miners at once; mempool.space now estimates a 6.7% difficulty cut around Dec. 12.
+label: Markets
+summary: Bitcoin miners are earning less per unit of computing power than ever. Hashprice fell to about $19.28 per PH/s per day, or under $0.02 per TH/s for the first time, after the price fell more than 42% in a month and mining difficulty rose 7.6% to about 145.09 trillion.
+===
+
+Bitcoin miners are earning less for each unit of computing power than at any time in the network's history. Spot hashprice, the expected daily revenue from a fixed amount of mining power, stood at about $19.28 per petahash per second (PH/s) per day in the first week of December, according to Hashrate Index data cited by [Bitcoin.com News](L1). That works out to roughly $0.019 to $0.02 per terahash per second (TH/s) a day, the first time the figure has dropped below two cents.
+
+Two forces hit miners at once. Bitcoin's price fell more than 42% over the past month and touched $40,782 on Saturday before bouncing, [Investing.com](L3) reported, while mining difficulty rose 7.6% at its last adjustment to about 145.09 trillion.
+
+!takeaways
+- Spot hashprice was about $19.28 per PH/s per day in early December, below $0.02 per TH/s for the first time.
+- Bitcoin's price fell more than 42% in a month while mining difficulty rose 7.6% to about 145.09 trillion.
+- Earlier cycle lows were $0.16 per TH/s in December 2018 and $0.055 in late 2022.
+- On Dec. 6, mempool.space estimated a difficulty cut of about 6.7% at the next adjustment, expected around Dec. 12.
+
+## What hashprice measures
+
+Miners run specialized computers that compete to add the next block of transactions. The winner collects the block reward, currently 3.125 BTC, plus fees. Hashprice turns that into a simple yardstick: how many dollars a fixed amount of computing power is expected to earn per day. It falls when the bitcoin price drops, and it also falls when difficulty rises, because each machine then wins a smaller share of the rewards.
+
+Difficulty adjusts every 2,016 blocks, roughly every two weeks, to keep blocks arriving about every 10 minutes. The last change, on Nov. 27 at block 977,760, lifted it by about 7.6% to roughly 145.09 trillion, according to [mempool.space](L4) data. Bitcoin's slide deepened in the days that followed.
+
+!figure:chart
+
+## From $2,490 a day to pennies
+
+The long view shows how far miner revenue has fallen as the network grew. Bitcoin.com News estimates that in January 2013, when the whole network ran at about 22.1 TH/s, a single TH/s earned about $2,490 a day. Hashprice hovered around $1 per TH/s between 2014 and 2017. Earlier lows came at $0.16 in December 2018 and $0.055 in late 2022, according to [TokenPost](L2). The 2024 halving, which cut the block subsidy to 3.125 BTC, pushed it below $0.05.
+
+!mid_cta
+
+## Why it matters
+
+Revenue alone does not decide whether a miner makes money. Results also depend on how efficient its machines are, what it pays for electricity and how much it collects in fees. Still, a record low leaves far less room for older, less efficient hardware. Investing.com noted that falling prices are adding pressure on miners and on companies that hold bitcoin on their balance sheets, such as Strategy.
+
+!figure:fact
+
+Some relief may be coming. As of Sunday, Dec. 6, mempool.space estimated that the next adjustment, at block 979,776 and expected around Dec. 12, would lower difficulty by about 6.7%, because blocks have been arriving more slowly than the 10-minute target. That estimate can change as new blocks come in. Bitcoin's bounce to around $46,000 on Sunday afternoon, according to [CoinDesk](L5), also helps, since hashprice moves with the coin's price.
+
+## What it means for you
+
+If you simply buy and hold bitcoin, a low hashprice does not change how your coins work. The network keeps producing blocks, and difficulty is designed to adjust if some miners switch off their machines. Stress among miners can still matter for the market, because miners may sell coins to cover their costs. If you are new and want to start with a small amount, a regulated U.S. exchange such as [Coinbase](REF) is one common way to buy. This is not financial advice.
+
+## What to watch next
+
+- The next difficulty adjustment around Dec. 12 and whether the estimated cut holds.
+- Whether hashprice recovers along with the bitcoin price or sets new lows.
+- Any public mining companies reporting shutdowns of older machines or sales of their bitcoin.
+
+!soft: Background: [Bitcoin rebounds above $46,000 as US bitcoin ETFs sit on about $30 billion in paper losses](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

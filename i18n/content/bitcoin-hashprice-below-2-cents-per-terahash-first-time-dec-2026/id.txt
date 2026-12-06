@@ -1,0 +1,55 @@
+title: Penambang bitcoin kini meraup kurang dari 2 sen per terahash per hari, pertama kali dalam sejarah Bitcoin
+page_title: Hashprice bitcoin turun di bawah 2 sen per terahash untuk pertama kalinya
+description: Hashprice bitcoin turun ke sekitar 19,28 dolar per PH/s per hari pada awal Desember 2026, pertama kalinya di bawah 0,02 dolar per TH/s, setelah harga merosot lebih dari 42% dalam sebulan dan tingkat kesulitan naik 7,6%.
+og_description: Hashprice spot, pendapatan harian satu unit daya penambangan, turun ke sekitar 19,28 dolar per PH/s, pertama kalinya di bawah 0,02 dolar per TH/s. Penurunan harga 42% dalam sebulan dan kenaikan tingkat kesulitan 7,6% memukul penambang sekaligus; mempool.space kini memperkirakan tingkat kesulitan turun 6,7% sekitar 12 Desember.
+label: Pasar
+summary: Penambang bitcoin kini menghasilkan lebih sedikit per unit daya komputasi daripada sebelumnya. Hashprice turun ke sekitar 19,28 dolar per PH/s per hari, pertama kalinya di bawah 0,02 dolar per TH/s, setelah harga jatuh lebih dari 42% dalam sebulan dan tingkat kesulitan penambangan naik 7,6% menjadi sekitar 145,09 triliun.
+===
+
+Penambang bitcoin kini memperoleh lebih sedikit untuk setiap unit daya komputasi dibanding kapan pun dalam sejarah jaringan. Hashprice spot, perkiraan pendapatan harian dari daya penambangan dalam jumlah tetap, berada di sekitar 19,28 dolar per petahash per detik (PH/s) per hari pada pekan pertama Desember, menurut data Hashrate Index yang dikutip [Bitcoin.com News](L1). Itu setara sekitar 0,019 hingga 0,02 dolar per terahash per detik (TH/s) per hari, pertama kalinya angka ini turun di bawah dua sen.
+
+Dua tekanan menghantam penambang sekaligus. Harga bitcoin turun lebih dari 42% dalam sebulan terakhir dan menyentuh 40.782 dolar pada Sabtu sebelum memantul, lapor [Investing.com](L3), sementara tingkat kesulitan penambangan naik 7,6% pada penyesuaian terakhir menjadi sekitar 145,09 triliun.
+
+!takeaways
+- Hashprice spot sekitar 19,28 dolar per PH/s per hari pada awal Desember, pertama kalinya di bawah 0,02 dolar per TH/s.
+- Harga bitcoin turun lebih dari 42% dalam sebulan, sementara tingkat kesulitan penambangan naik 7,6% menjadi sekitar 145,09 triliun.
+- Titik terendah siklus sebelumnya adalah 0,16 dolar per TH/s pada Desember 2018 dan 0,055 dolar pada akhir 2022.
+- Pada 6 Desember, mempool.space memperkirakan tingkat kesulitan turun sekitar 6,7% pada penyesuaian berikutnya, yang diperkirakan sekitar 12 Desember.
+
+## Apa yang diukur hashprice
+
+Penambang menjalankan komputer khusus yang bersaing untuk menambahkan blok transaksi berikutnya. Pemenangnya mendapat imbalan blok, saat ini 3,125 BTC, ditambah biaya transaksi. Hashprice mengubah hal itu menjadi tolok ukur sederhana: berapa dolar yang diperkirakan dihasilkan sejumlah daya komputasi tetap per hari. Nilainya turun saat harga bitcoin turun, dan juga turun saat tingkat kesulitan naik, karena setiap mesin lalu mendapat bagian imbalan yang lebih kecil.
+
+Tingkat kesulitan disesuaikan setiap 2.016 blok, kira-kira setiap dua minggu, agar blok muncul sekitar setiap 10 menit. Perubahan terakhir, pada 27 November di blok 977.760, menaikkannya sekitar 7,6% menjadi kira-kira 145,09 triliun, menurut data [mempool.space](L4). Penurunan bitcoin makin dalam pada hari-hari berikutnya.
+
+!figure:chart
+
+## Dari 2.490 dolar per hari menjadi beberapa sen
+
+Gambaran jangka panjang menunjukkan seberapa jauh pendapatan penambang turun seiring tumbuhnya jaringan. Bitcoin.com News memperkirakan pada Januari 2013, ketika seluruh jaringan berjalan di sekitar 22,1 TH/s, satu TH/s menghasilkan sekitar 2.490 dolar per hari. Antara 2014 dan 2017, hashprice berkisar di sekitar 1 dolar per TH/s. Titik terendah sebelumnya adalah 0,16 dolar pada Desember 2018 dan 0,055 dolar pada akhir 2022, menurut [TokenPost](L2). Halving 2024, yang memangkas subsidi blok menjadi 3,125 BTC, mendorongnya ke bawah 0,05 dolar.
+
+!mid_cta
+
+## Mengapa ini penting
+
+Pendapatan saja tidak menentukan apakah penambang untung. Hasilnya juga bergantung pada efisiensi mesin, biaya listrik, dan berapa banyak biaya transaksi yang didapat. Meski begitu, rekor terendah menyisakan ruang yang jauh lebih sempit bagi perangkat lama yang kurang efisien. Investing.com mencatat bahwa harga yang turun menambah tekanan bagi penambang dan perusahaan yang menyimpan bitcoin di neraca mereka, seperti Strategy.
+
+!figure:fact
+
+Sedikit kelegaan mungkin datang. Per Minggu, 6 Desember, mempool.space memperkirakan penyesuaian berikutnya, di blok 979.776 dan diperkirakan sekitar 12 Desember, akan menurunkan tingkat kesulitan sekitar 6,7%, karena blok muncul lebih lambat dari target 10 menit. Perkiraan itu bisa berubah seiring datangnya blok baru. Pantulan bitcoin ke sekitar 46.000 dolar pada Minggu sore, menurut [CoinDesk](L5), juga membantu, karena hashprice bergerak mengikuti harga koin.
+
+## Apa artinya bagi Anda
+
+Jika Anda hanya membeli dan menyimpan bitcoin, hashprice yang rendah tidak mengubah cara kerja koin Anda. Jaringan tetap menghasilkan blok, dan tingkat kesulitan dirancang untuk menyesuaikan diri jika sebagian penambang mematikan mesin. Meski begitu, tekanan pada penambang tetap bisa memengaruhi pasar, karena penambang mungkin menjual koin untuk menutup biaya. Jika Anda pemula dan ingin mulai dengan jumlah kecil, bursa teregulasi di AS seperti [Coinbase](REF) adalah salah satu cara umum untuk membeli. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Penyesuaian tingkat kesulitan berikutnya sekitar 12 Desember dan apakah penurunan yang diperkirakan terjadi.
+- Apakah hashprice pulih bersama harga bitcoin atau mencetak titik terendah baru.
+- Kabar dari perusahaan penambangan publik tentang mematikan mesin lama atau menjual bitcoin mereka.
+
+!soft: Latar belakang: [Bitcoin kembali di atas 46.000 dolar saat ETF bitcoin AS menanggung sekitar 30 miliar dolar kerugian di atas kertas](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

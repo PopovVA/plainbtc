@@ -1,0 +1,57 @@
+title: CEO da StarkWare dá 3 dicas de segurança para carteiras diante de suposto ataque com IA a chaves cripto, enquanto STRK sobe 64%
+page_title: As 3 dicas do CEO da StarkWare enquanto STRK sobe 64%
+description: O CEO da StarkWare, Eli Ben-Sasson, pediu em 6 de dezembro de 2026 que investidores mantenham a calma, dividam os fundos e usem endereços novos diante do boato não verificado de um ataque com IA, enquanto o STRK da Starknet subia 63,79% em um dia.
+og_description: Um suposto método com IA poderia reduzir o trabalho para quebrar a chave de uma carteira cripto de cerca de 2^128 para 2^85 operações, diz o CEO da StarkWare, embora não esteja comprovado e ainda custaria milhões por chave. Suas três dicas e por que o STRK mais que dobrou em uma semana.
+label: Segurança
+summary: O CEO da StarkWare, Eli Ben-Sasson, deu três precauções para quem teme um ataque não verificado com IA contra chaves de carteiras: manter a calma e ignorar links que exploram o medo, dividir os fundos entre vários endereços e considerar endereços que nunca enviaram uma transação. O token STRK da Starknet subiu 63,79% em 24 horas no domingo.
+===
+
+O CEO da StarkWare, Eli Ben-Sasson, apresentou no domingo, 6 de dezembro, três precauções que donos de criptomoedas podem tomar diante de boatos não verificados de que um método assistido por IA poderia baratear muito a quebra das chaves privadas que protegem a maioria das carteiras, informou o [crypto.news](L1). Ao mesmo tempo, o token da empresa disparava: o STRK da Starknet subiu 63,79% em 24 horas, para cerca de US$ 0,0648, segundo [dados de mercado do crypto.news](L3).
+
+Ben-Sasson ressaltou que o suposto ataque não foi demonstrado publicamente. Sua primeira e mais urgente dica tratava de pessoas, não de matemática: não deixe o medo empurrar você para uma decisão apressada.
+
+!takeaways
+- Ben-Sasson disse que um suposto método com IA poderia reduzir o trabalho para quebrar uma chave de curva elíptica de 256 bits de cerca de 2^128 operações para cerca de 2^85, o que, pelas contas dele, ainda custaria pelo menos vários milhões de dólares por chave.
+- Suas três dicas: manter a calma e evitar links ou "atualizações" de carteira movidos pelo medo, dividir os fundos entre vários endereços e considerar endereços que nunca enviaram uma transação.
+- O STRK subiu 63,79% em 24 horas e 131,23% em sete dias, segundo dados do crypto.news.
+- A StarkWare planeja uma blockchain base resistente à computação quântica, com uma rede de testes prevista em até 45 dias a partir de 3 de dezembro e uma rede principal no primeiro trimestre de 2027.
+
+## O boato e a matemática
+
+Bitcoin, Ethereum e muitas outras blockchains usam o algoritmo de assinatura digital de curva elíptica (ECDSA) para autorizar transações. Em uma publicação no X, Ben-Sasson explicou que quebrar uma chave de 256 bits com os métodos conhecidos exige cerca de 2^128 operações, um número muito além de qualquer computador. O suposto método reduziria isso para cerca de 2^85. Seria um enfraquecimento sério, mas ele estimou que um ataque ainda custaria pelo menos vários milhões de dólares por chave, segundo o [TokenPost](L2).
+
+Os boatos vêm depois de uma semana tensa. Em 5 de dezembro, OpenAI e Anthropic disseram que seus pesquisadores encontraram fraquezas em parte da criptografia da internet, mas que as descobertas não representavam ameaça imediata ao público. Nenhuma das empresas disse que a criptografia do Bitcoin foi quebrada.
+
+!figure:fact
+
+## As três dicas
+
+- <strong>Mantenha a calma.</strong> Ben-Sasson espera que golpes causem o maior estrago: falsas atualizações de segurança, provedores de carteira falsificados e pressão para mover fundos "por proteção". "Tenho quase certeza de que a pior e maior perda de fundos nas próximas semanas virá desse tipo de ataque", disse. Ele recomendou confiar em carteiras consolidadas e nas orientações das equipes oficiais.
+- <strong>Divida seus fundos.</strong> Se quebrar cada chave custa milhões, um endereço com muito menos não vale o ataque. Ele usou um custo hipotético de ataque de US$ 10 milhões para ilustrar a ideia; o crypto.news observou que esse número é um exemplo, não um custo confirmado. Endereços criados a partir da mesma frase-semente continuam expostos se alguém obtiver essa frase.
+- <strong>Use endereços novos.</strong> A maioria das blockchains guarda um hash da chave pública, e não a chave em si, e Ben-Sasson disse que o suposto ataque não afeta esse mecanismo. Mover fundos para um endereço que nunca enviou uma transação é outra precaução que ele recomendou.
+
+!mid_cta
+
+## Por que o STRK está subindo
+
+A alta do STRK está ligada ao plano da StarkWare de uma nova blockchain base resistente à computação quântica. Em 3 de dezembro, a empresa propôs uma camada 1 que guardaria e moveria STRK e substituiria o Ethereum como camada de liquidação da Starknet, informou o [The Block](L4). Ela usaria assinaturas baseadas em hash e permitiria definir atrasos nos saques para cancelar transferências suspeitas. A StarkWare mira uma rede de testes pública em 45 dias e uma rede principal no primeiro trimestre de 2027, mas qualquer mudança para a própria camada 1 irá a uma votação vinculante da comunidade, segundo seu [roteiro](L5). Nikita Bier, ex-chefe de produto do X, entrou na Starknet como consultor.
+
+!figure:chart
+
+Na Kraken, o STRK era negociado perto de US$ 0,026 no fim de 2 de dezembro (UTC), caiu para US$ 0,0245 no início de 3 de dezembro e chegou a US$ 0,0727 no domingo antes de recuar para cerca de US$ 0,065. Mesmo após o salto, o valor de mercado do STRK era de cerca de US$ 512 milhões, 93º lugar entre as criptomoedas, segundo o crypto.news. O ALGO, da Algorand, que já oferece contas pós-quânticas, subiu 14,6% no dia.
+
+## O que isso significa para você
+
+Não aja por pânico. Nenhuma fabricante de carteiras ou corretora legítima vai pedir sua frase de recuperação ou mandar um link para uma carteira "à prova de computação quântica"; a Binance já disse que nunca fará isso. Se quiser seguir as dicas de Ben-Sasson, crie endereços de recebimento novos dentro do aplicativo da sua própria carteira, nunca por um link que alguém lhe enviou. Correr atrás de um token porque ele disparou com uma manchete é arriscado: o STRK mais que dobrou em uma semana e pode cair na mesma velocidade. Se você está começando, uma corretora regulada nos EUA como a [Coinbase](REF) é um lugar comum para começar com pouco dinheiro. Isto não é recomendação financeira.
+
+## O que acompanhar
+
+- Se o suposto ataque ao ECDSA será demonstrado publicamente ou descartado.
+- O código aberto da StarkWare e sua rede de testes de camada 1, prevista em até 45 dias a partir de 3 de dezembro.
+- Orientações de fabricantes de carteiras sobre como criar endereços novos com segurança.
+
+!soft: Contexto: [OpenAI e Anthropic dizem que fraquezas de criptografia encontradas com IA não são ameaça imediata](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

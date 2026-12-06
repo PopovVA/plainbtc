@@ -1,0 +1,55 @@
+title: Les mineurs de bitcoin gagnent désormais moins de 2 cents par térahash et par jour, une première dans l'histoire de Bitcoin
+page_title: Le hashprice de bitcoin passe sous 2 cents par térahash pour la première fois
+description: Le hashprice de bitcoin est tombé à environ 19,28 dollars par PH/s et par jour début décembre 2026, sous 0,02 dollar par TH/s pour la première fois, après une chute du prix de plus de 42 % en un mois et une hausse de 7,6 % de la difficulté.
+og_description: Le hashprice spot, le revenu quotidien d'une unité de puissance de minage, est tombé à environ 19,28 dollars par PH/s, sous 0,02 dollar par TH/s pour la première fois. Une chute mensuelle du prix de 42 % et une hausse de 7,6 % de la difficulté ont frappé en même temps ; mempool.space prévoit désormais une baisse de difficulté de 6,7 % vers le 12 décembre.
+label: Marchés
+summary: Les mineurs de bitcoin gagnent moins que jamais par unité de puissance de calcul. Le hashprice est tombé à environ 19,28 dollars par PH/s et par jour, soit sous 0,02 dollar par TH/s pour la première fois, après une chute du prix de plus de 42 % en un mois et une hausse de 7,6 % de la difficulté, à environ 145,09 billions.
+===
+
+Les mineurs de bitcoin gagnent moins par unité de puissance de calcul qu'à aucun autre moment de l'histoire du réseau. Le hashprice spot, le revenu quotidien attendu d'une quantité fixe de puissance de minage, s'établissait à environ 19,28 dollars par pétahash par seconde (PH/s) et par jour la première semaine de décembre, selon des données de Hashrate Index citées par [Bitcoin.com News](L1). Cela représente environ 0,019 à 0,02 dollar par térahash par seconde (TH/s) et par jour, la première fois que ce chiffre passe sous deux cents.
+
+Deux forces ont frappé les mineurs en même temps. Le prix du bitcoin a chuté de plus de 42 % sur le dernier mois et touché 40 782 dollars samedi avant de rebondir, selon [Investing.com](L3), tandis que la difficulté de minage a augmenté de 7,6 % lors de son dernier ajustement, à environ 145,09 billions.
+
+!takeaways
+- Le hashprice spot était d'environ 19,28 dollars par PH/s et par jour début décembre, sous 0,02 dollar par TH/s pour la première fois.
+- Le prix du bitcoin a chuté de plus de 42 % en un mois tandis que la difficulté de minage montait de 7,6 %, à environ 145,09 billions.
+- Les plus bas des cycles précédents étaient de 0,16 dollar par TH/s en décembre 2018 et de 0,055 dollar fin 2022.
+- Le 6 décembre, mempool.space prévoyait une baisse de la difficulté d'environ 6,7 % au prochain ajustement, attendu vers le 12 décembre.
+
+## Ce que mesure le hashprice
+
+Les mineurs font tourner des ordinateurs spécialisés qui rivalisent pour ajouter le prochain bloc de transactions. Le gagnant empoche la récompense de bloc, actuellement 3,125 BTC, plus les frais. Le hashprice en fait un étalon simple : combien de dollars une quantité fixe de puissance de calcul doit rapporter par jour. Il baisse quand le prix du bitcoin recule, et aussi quand la difficulté augmente, car chaque machine remporte alors une plus petite part des récompenses.
+
+La difficulté s'ajuste tous les 2 016 blocs, soit environ toutes les deux semaines, pour qu'un bloc arrive à peu près toutes les 10 minutes. Le dernier changement, le 27 novembre au bloc 977 760, l'a relevée d'environ 7,6 %, à près de 145,09 billions, selon les données de [mempool.space](L4). La chute du bitcoin s'est accentuée dans les jours qui ont suivi.
+
+!figure:chart
+
+## De 2 490 dollars par jour à quelques centimes
+
+Sur le long terme, on voit à quel point le revenu des mineurs a fondu à mesure que le réseau grandissait. Bitcoin.com News estime qu'en janvier 2013, quand tout le réseau tournait à environ 22,1 TH/s, un seul TH/s rapportait environ 2 490 dollars par jour. Entre 2014 et 2017, le hashprice tournait autour de 1 dollar par TH/s. Les plus bas précédents ont été atteints à 0,16 dollar en décembre 2018 et à 0,055 dollar fin 2022, selon [TokenPost](L2). Le halving de 2024, qui a réduit la subvention par bloc à 3,125 BTC, l'a fait passer sous 0,05 dollar.
+
+!mid_cta
+
+## Pourquoi c'est important
+
+Le revenu seul ne dit pas si un mineur gagne de l'argent. Le résultat dépend aussi de l'efficacité de ses machines, du prix de son électricité et de ce qu'il perçoit en frais. Reste qu'un plus bas historique laisse beaucoup moins de marge au matériel ancien et moins efficace. Investing.com relève que la baisse des prix accroît la pression sur les mineurs et sur les entreprises qui détiennent du bitcoin à leur bilan, comme Strategy.
+
+!figure:fact
+
+Un peu de répit pourrait arriver. Au dimanche 6 décembre, mempool.space estimait que le prochain ajustement, au bloc 979 776 et attendu vers le 12 décembre, abaisserait la difficulté d'environ 6,7 %, car les blocs arrivent plus lentement que l'objectif de 10 minutes. Cette estimation peut évoluer au fil des nouveaux blocs. Le rebond du bitcoin vers 46 000 dollars dimanche après-midi, selon [CoinDesk](L5), aide aussi, puisque le hashprice suit le prix de la cryptomonnaie.
+
+## Ce que cela signifie pour vous
+
+Si vous achetez simplement du bitcoin pour le conserver, un hashprice bas ne change rien au fonctionnement de vos coins. Le réseau continue de produire des blocs, et la difficulté est conçue pour s'ajuster si certains mineurs éteignent leurs machines. Les difficultés des mineurs peuvent tout de même peser sur le marché, car ils peuvent vendre des bitcoins pour couvrir leurs coûts. Si vous débutez et voulez commencer avec une petite somme, une plateforme américaine réglementée comme [Coinbase](REF) est un moyen courant d'acheter. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Le prochain ajustement de difficulté vers le 12 décembre, et si la baisse estimée se confirme.
+- Si le hashprice remonte avec le prix du bitcoin ou atteint de nouveaux plus bas.
+- Les annonces de mineurs cotés sur l'arrêt de machines anciennes ou la vente de leurs bitcoins.
+
+!soft: Contexte : [Le bitcoin repasse au-dessus de 46 000 dollars, les ETF bitcoin américains affichent environ 30 milliards de pertes latentes](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

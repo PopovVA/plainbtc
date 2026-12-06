@@ -1,0 +1,55 @@
+title: Bitcoin madencileri artık terahash başına günde 2 sentten az kazanıyor, Bitcoin tarihinde bir ilk
+page_title: Bitcoin hashprice ilk kez terahash başına 2 sentin altına düştü
+description: Bitcoin hashprice, Aralık 2026 başında günlük PH/s başına yaklaşık 19,28 dolara geriledi ve ilk kez TH/s başına 0,02 doların altına indi; fiyat bir ayda yüzde 42'den fazla düştü, zorluk ise yüzde 7,6 arttı.
+og_description: Bir birim madencilik gücünün günlük geliri olan anlık hashprice, PH/s başına yaklaşık 19,28 dolara düşerek ilk kez TH/s başına 0,02 doların altına indi. Aylık yüzde 42'lik fiyat düşüşü ve yüzde 7,6'lık zorluk artışı madencileri aynı anda vurdu; mempool.space şimdi 12 Aralık civarında zorlukta yüzde 6,7'lik bir düşüş öngörüyor.
+label: Piyasalar
+summary: Bitcoin madencileri birim işlem gücü başına hiç olmadığı kadar az kazanıyor. Hashprice, fiyatın bir ayda yüzde 42'den fazla düşmesi ve madencilik zorluğunun yüzde 7,6 artarak yaklaşık 145,09 trilyona çıkmasının ardından günlük PH/s başına yaklaşık 19,28 dolara, yani ilk kez TH/s başına 0,02 doların altına indi.
+===
+
+Bitcoin madencileri, birim işlem gücü başına ağın tarihindeki her dönemden daha az kazanıyor. Sabit bir madencilik gücünün beklenen günlük geliri olan anlık hashprice, aralığın ilk haftasında saniyede petahash (PH/s) başına günde yaklaşık 19,28 dolardı; [Bitcoin.com News](L1) bu bilgiyi Hashrate Index verilerine dayanarak aktardı. Bu, saniyede terahash (TH/s) başına günde kabaca 0,019 ila 0,02 dolar ediyor ve rakam ilk kez iki sentin altına inmiş oluyor.
+
+Madencileri iki etken aynı anda vurdu. [Investing.com](L3) haberine göre bitcoin fiyatı son bir ayda yüzde 42'den fazla düştü ve cumartesi günü toparlanmadan önce 40.782 dolara kadar indi. Madencilik zorluğu ise son ayarlamada yüzde 7,6 artarak yaklaşık 145,09 trilyona çıktı.
+
+!takeaways
+- Anlık hashprice aralık başında günlük PH/s başına yaklaşık 19,28 dolardı; ilk kez TH/s başına 0,02 doların altında.
+- Bitcoin fiyatı bir ayda yüzde 42'den fazla düşerken madencilik zorluğu yüzde 7,6 artarak yaklaşık 145,09 trilyona çıktı.
+- Önceki döngülerin dipleri Aralık 2018'de TH/s başına 0,16 dolar ve 2022 sonunda 0,055 dolardı.
+- mempool.space, 6 Aralık itibarıyla 12 Aralık civarında beklenen bir sonraki ayarlamada zorluğun yaklaşık yüzde 6,7 düşeceğini tahmin ediyordu.
+
+## Hashprice neyi ölçüyor
+
+Madenciler, bir sonraki işlem bloğunu eklemek için yarışan özel bilgisayarlar çalıştırır. Kazanan, şu anda 3,125 BTC olan blok ödülünü ve işlem ücretlerini alır. Hashprice bunu basit bir ölçüte çevirir: sabit bir işlem gücünün günde kaç dolar kazanmasının beklendiği. Bitcoin fiyatı düştüğünde azalır, zorluk arttığında da azalır, çünkü o zaman her makine ödüllerden daha küçük bir pay kazanır.
+
+Zorluk, blokların yaklaşık her 10 dakikada bir gelmesi için her 2.016 blokta bir, kabaca iki haftada bir ayarlanır. [mempool.space](L4) verilerine göre son değişiklik 27 Kasım'da 977.760 numaralı blokta yapıldı ve zorluğu yaklaşık yüzde 7,6 artırarak 145,09 trilyon civarına çıkardı. Bitcoin'deki düşüş sonraki günlerde derinleşti.
+
+!figure:chart
+
+## Günde 2.490 dolardan sentlere
+
+Uzun vadeli tablo, ağ büyüdükçe madenci gelirinin ne kadar düştüğünü gösteriyor. Bitcoin.com News'in tahminine göre, tüm ağın yaklaşık 22,1 TH/s ile çalıştığı Ocak 2013'te tek bir TH/s günde yaklaşık 2.490 dolar kazandırıyordu. 2014 ile 2017 arasında hashprice TH/s başına 1 dolar civarında seyretti. [TokenPost](L2) verilerine göre önceki dipler Aralık 2018'de 0,16 dolar ve 2022 sonunda 0,055 dolar oldu. Blok sübvansiyonunu 3,125 BTC'ye indiren 2024 yarılanması ise değeri 0,05 doların altına itti.
+
+!mid_cta
+
+## Neden önemli
+
+Gelir tek başına bir madencinin kâr edip etmediğini belirlemez. Sonuç; makinelerin verimliliğine, elektriğe ödenen bedele ve toplanan işlem ücretlerine de bağlıdır. Yine de rekor bir dip, eski ve daha az verimli donanıma çok daha az alan bırakıyor. Investing.com, düşen fiyatların madenciler ve Strategy gibi bilançosunda bitcoin tutan şirketler üzerindeki baskıyı artırdığını belirtti.
+
+!figure:fact
+
+Biraz rahatlama gelebilir. mempool.space, 6 Aralık pazar günü itibarıyla, 979.776 numaralı blokta yapılacak ve 12 Aralık civarında beklenen bir sonraki ayarlamanın zorluğu yaklaşık yüzde 6,7 düşüreceğini tahmin ediyordu; çünkü bloklar 10 dakikalık hedeften daha yavaş geliyor. Bu tahmin yeni bloklar geldikçe değişebilir. [CoinDesk](L5) verilerine göre bitcoinin pazar öğleden sonra 46.000 dolar civarına toparlanması da yardımcı oluyor, çünkü hashprice coinin fiyatıyla birlikte hareket ediyor.
+
+## Sizin için ne anlama geliyor
+
+Bitcoin'i yalnızca alıp tutuyorsanız, düşük hashprice coinlerinizin çalışma şeklini değiştirmez. Ağ blok üretmeye devam eder ve zorluk, bazı madenciler makinelerini kapatırsa ayarlanacak şekilde tasarlanmıştır. Yine de madencilerdeki sıkışma piyasayı etkileyebilir, çünkü madenciler masraflarını karşılamak için coin satabilir. Yeniyseniz ve küçük bir tutarla başlamak istiyorsanız, [Coinbase](REF) gibi ABD'de düzenlenen bir borsa yaygın bir alım yoludur. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- 12 Aralık civarındaki bir sonraki zorluk ayarlaması ve tahmin edilen düşüşün gerçekleşip gerçekleşmediği.
+- Hashprice'ın bitcoin fiyatıyla birlikte toparlanıp toparlanmayacağı ya da yeni dipler görüp görmeyeceği.
+- Halka açık madencilik şirketlerinden eski makineleri kapattıklarına veya bitcoin sattıklarına dair açıklamalar.
+
+!soft: Arka plan: [Bitcoin 46.000 doların üzerine döndü, ABD bitcoin ETF'leri yaklaşık 30 milyar dolarlık kâğıt zararda](/articles/bitcoin-rebounds-above-46000-us-bitcoin-etfs-30-billion-paper-losses-dec-2026).
+
+!end_cta
+
+!disclosure

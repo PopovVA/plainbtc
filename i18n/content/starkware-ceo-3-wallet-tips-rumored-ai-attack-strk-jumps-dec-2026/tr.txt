@@ -1,0 +1,57 @@
+title: StarkWare CEO'su, kripto anahtarlarına yönelik söylenti niteliğindeki yapay zekâ saldırısına karşı 3 cüzdan güvenliği önerisi paylaştı, STRK yüzde 64 sıçradı
+page_title: StarkWare CEO'sundan 3 cüzdan güvenliği önerisi, STRK yüzde 64 yükseldi
+description: StarkWare CEO'su Eli Ben-Sasson, 6 Aralık 2026'da doğrulanmamış bir yapay zekâ saldırısı söylentisi karşısında sakin kalmayı, fonları bölmeyi ve yeni adresler kullanmayı önerdi; Starknet'in STRK tokeni bir günde yüzde 63,79 yükseldi.
+og_description: StarkWare CEO'suna göre söylenti niteliğindeki bir yapay zekâ yöntemi, bir kripto cüzdan anahtarını kırmak için gereken işlemi yaklaşık 2^128'den 2^85'e indirebilir; ancak yöntem kanıtlanmadı ve anahtar başına yine milyonlarca dolara mal olur. Üç önerisi ve STRK'nın bir haftada neden iki katından fazla arttığı.
+label: Güvenlik
+summary: StarkWare CEO'su Eli Ben-Sasson, cüzdan anahtarlarına yönelik doğrulanmamış bir yapay zekâ saldırısından endişe edenler için üç önlem sıraladı: sakin kalın ve korkuyu kullanan bağlantıları yok sayın, fonları birkaç adrese bölün ve hiç işlem göndermemiş adresleri değerlendirin. Starknet'in STRK tokeni pazar günü 24 saatte yüzde 63,79 yükseldi.
+===
+
+StarkWare CEO'su Eli Ben-Sasson, 6 Aralık pazar günü, yapay zekâ destekli bir yöntemin çoğu cüzdanı koruyan özel anahtarları kırmayı çok daha ucuz hâle getirebileceğine dair doğrulanmamış söylentiler karşısında kripto sahiplerinin alabileceği üç önlemi sıraladı; haberi [crypto.news](L1) verdi. Aynı sırada şirketinin tokeni hızla yükseliyordu: [crypto.news piyasa verilerine](L3) göre Starknet'in STRK tokeni 24 saatte yüzde 63,79 artarak yaklaşık 0,0648 dolara çıktı.
+
+Ben-Sasson, söz konusu saldırının kamuya açık şekilde gösterilmediğinin altını çizdi. İlk ve en acil önerisi matematikle değil insanlarla ilgiliydi: korkunun sizi aceleci bir adıma itmesine izin vermeyin.
+
+!takeaways
+- Ben-Sasson'a göre söylenti niteliğindeki bir yapay zekâ yöntemi, 256 bitlik bir eliptik eğri anahtarını kırmak için gereken işlemi yaklaşık 2^128'den yaklaşık 2^85'e indirebilir; onun tahminine göre bu yine de anahtar başına en az birkaç milyon dolara mal olur.
+- Üç önerisi: sakin kalın ve korkuyla dayatılan bağlantılardan ya da cüzdan "güncellemelerinden" kaçının, fonlarınızı birkaç adrese bölün ve hiç işlem göndermemiş adresleri değerlendirin.
+- crypto.news verilerine göre STRK 24 saatte yüzde 63,79, yedi günde yüzde 131,23 yükseldi.
+- StarkWare, kuantuma dayanıklı bir temel blokzincir planlıyor; test ağı 3 Aralık'tan itibaren 45 gün içinde, ana ağ ise 2027'nin ilk çeyreğinde hedefleniyor.
+
+## Söylenti ve matematik
+
+Bitcoin, Ethereum ve diğer pek çok blokzincir, işlemleri onaylamak için Eliptik Eğri Dijital İmza Algoritması'nı (ECDSA) kullanır. Ben-Sasson, X'teki paylaşımında bilinen yöntemlerle 256 bitlik bir anahtarı kırmanın yaklaşık 2^128 işlem gerektirdiğini, bunun da hiçbir bilgisayarın ulaşamayacağı bir sayı olduğunu açıkladı. Söylentideki yöntem bunu yaklaşık 2^85'e indirecek. Bu ciddi bir zayıflama olur; ancak [TokenPost](L2) haberine göre o, bir saldırının yine de anahtar başına en az birkaç milyon dolara mal olacağını tahmin ediyor.
+
+Söylentiler gergin bir haftanın ardından geldi. 5 Aralık'ta OpenAI ve Anthropic, araştırmacılarının internet şifrelemesinin bir kısmında zayıflıklar bulduğunu, ancak bulguların kamu için acil bir tehdit oluşturmadığını açıkladı. İki şirket de Bitcoin'in şifrelemesinin kırıldığını söylemedi.
+
+!figure:fact
+
+## Üç öneri
+
+- <strong>Sakin kalın.</strong> Ben-Sasson en büyük zararın dolandırıcılıklardan geleceğini düşünüyor: sahte güvenlik güncellemeleri, cüzdan sağlayıcılarını taklit edenler ve fonları "korumak için" taşıma baskısı. "Önümüzdeki haftalarda en kötü ve en büyük fon kaybının bu tür saldırılardan geleceğinden oldukça eminim" dedi. Köklü cüzdan ürünlerine ve resmî ekiplerin yönlendirmelerine güvenmeyi önerdi.
+- <strong>Fonlarınızı bölün.</strong> Her anahtarı kırmak milyonlarca dolara mal oluyorsa, çok daha az tutar barındıran bir adres saldırıya değmez. Fikri anlatmak için 10 milyon dolarlık varsayımsal bir saldırı maliyeti kullandı; crypto.news bu rakamın doğrulanmış bir maliyet değil, bir örnek olduğunu belirtti. Aynı kurtarma ifadesinden üretilen adresler, biri bu ifadeyi ele geçirirse yine risk altındadır.
+- <strong>Yeni adresler kullanın.</strong> Çoğu blokzincir açık anahtarın kendisini değil, özetini (hash) saklar ve Ben-Sasson'a göre söylentideki saldırı bu mekanizmayı etkilemiyor. Fonları hiç işlem göndermemiş bir adrese taşımak, önerdiği bir diğer önlem.
+
+!mid_cta
+
+## STRK neden yükseliyor
+
+STRK'daki yükseliş, StarkWare'in kuantuma dayanıklı yeni bir temel blokzincir planına bağlı. [The Block](L4) haberine göre şirket 3 Aralık'ta STRK'yı tutup aktaracak ve Starknet'in uzlaşma katmanı olarak Ethereum'un yerini alacak bir katman 1 önerdi. Bu ağ hash tabanlı imzalar kullanacak ve kullanıcıların şüpheli transferleri iptal edebilmesi için çekim gecikmeleri belirlemesine izin verecek. StarkWare, 45 gün içinde herkese açık bir test ağı ve 2027'nin ilk çeyreğinde ana ağ hedefliyor; ancak [yol haritasına](L5) göre kendi katman 1'ine geçiş bağlayıcı bir topluluk oylamasına sunulacak. X'in eski ürün sorumlusu Nikita Bier, Starknet'e danışman olarak katıldı.
+
+!figure:chart
+
+Kraken'de STRK, 2 Aralık'ın geç saatlerinde (UTC) 0,026 dolar civarında işlem gördü, 3 Aralık sabahının erken saatlerinde 0,0245 dolara indi ve pazar günü 0,0727 dolara ulaştıktan sonra yaklaşık 0,065 dolara geriledi. crypto.news'e göre sıçramadan sonra bile STRK'nın piyasa değeri yaklaşık 512 milyon dolardı ve kripto paralar arasında 93. sıradaydı. Kuantum sonrası hesapları zaten destekleyen Algorand'ın ALGO tokeni gün içinde yüzde 14,6 yükseldi.
+
+## Sizin için ne anlama geliyor
+
+Panikle hareket etmeyin. Hiçbir meşru cüzdan üreticisi veya borsa kurtarma ifadenizi istemez ya da size "kuantuma dayanıklı" bir cüzdan bağlantısı göndermez; Binance bunu asla yapmayacağını söyledi. Ben-Sasson'un önerilerini uygulamak isterseniz, yeni alım adreslerini birinin gönderdiği bağlantıyla değil, kendi cüzdan uygulamanızın içinde oluşturun. Bir manşetle yükselen bir tokeni kovalamak risklidir: STRK bir haftada iki katından fazla arttı ve aynı hızla düşebilir. Yeniyseniz, [Coinbase](REF) gibi ABD'de düzenlenen bir borsa küçük bir tutarla başlamak için yaygın bir yerdir. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- Söylentideki ECDSA saldırısının bir gün kamuya açık şekilde gösterilip gösterilmeyeceği ya da çürütülüp çürütülmeyeceği.
+- StarkWare'in açık kaynak kodu ve 3 Aralık'tan itibaren 45 gün içinde hedeflenen katman 1 test ağı.
+- Cüzdan üreticilerinin yeni adresleri güvenli şekilde oluşturma konusundaki yönlendirmeleri.
+
+!soft: Arka plan: [OpenAI ve Anthropic: Yapay zekâyla bulunan şifreleme zayıflıkları acil bir tehdit değil](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure
