@@ -5903,7 +5903,93 @@ def thumb_btc_nine_week_streak_fed():
     ], "note": "Editorial chart from public market data; no logos."}
 
 
+def thumb_bsc_members_board():
+    """Cream 'members board' card: Bitcoin logo (Wikimedia Commons, public domain), the nine Bitcoin Security
+    Consortium members, the fund/review/test pledge (Dec. 7, 2026), developers' end-of-January-2027 drafting target
+    and the $15M three-year pledge from the July 23, 2026 launch. No company logos."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(252, 248, 240), bottom=(236, 226, 206))
+    d = Draw(base)
+    ink, mute, brown, orange = (33, 28, 22), (110, 96, 78), (146, 64, 14), (234, 108, 10)
+    paste_contain(base, btc, (20, 14, 50, 50), pad=1)
+    d = Draw(base)
+    d.text((84, 18), "BITCOIN SECURITY CONSORTIUM · DEC. 7, 2026", font=font(FONT_B, 11), fill=brown)
+    d.text((84, 36), "Nine firms back the post-quantum plan", font=font(FONT_B, 20), fill=ink)
+    names = [("Anchorage", "Digital"), ("ARK Invest", ""), ("BlackRock", ""), ("Block", ""), ("Blockstream", ""),
+             ("Coinbase", ""), ("Fidelity", "Digital Assets"), ("Galaxy", ""), ("Strategy", "")]
+    for i, (a, b) in enumerate(names):
+        cx, cy = 20 + (i % 3) * 134, 80 + (i // 3) * 70
+        d.rounded_rectangle([cx, cy, cx + 126, cy + 60], radius=10, fill=(255, 255, 255), outline=(214, 200, 176), width=1)
+        f = font(FONT_B, 13)
+        if b:
+            for j, t in enumerate((a, b)):
+                ff = f if j == 0 else font(FONT_R, 11)
+                tw = d.textlength(t, font=ff)
+                d.text((cx + 63 - tw / 2, cy + 14 + j * 19), t, font=ff, fill=ink)
+        else:
+            tw = d.textlength(a, font=f)
+            d.text((cx + 63 - tw / 2, cy + 22), a, font=f, fill=ink)
+    d.rounded_rectangle([428, 80, 620, 160], radius=12, fill=(33, 28, 22))
+    d.text((442, 90), "THEIR PLEDGE", font=font(FONT_B, 10), fill=(253, 186, 116))
+    d.text((442, 108), "Fund · review · test", font=font(FONT_B, 15), fill=(255, 250, 240))
+    d.text((442, 132), "and ready own systems", font=font(FONT_R, 11), fill=(214, 200, 176))
+    d.rounded_rectangle([428, 168, 620, 240], radius=12, fill=orange)
+    d.text((442, 176), "DEVELOPER DRAFTS DUE", font=font(FONT_B, 10), fill=(67, 20, 7))
+    d.text((442, 194), "end of Jan. 2027", font=font(FONT_B, 18), fill=(255, 255, 255))
+    d.text((442, 220), "not an activation date", font=font(FONT_R, 10), fill=(67, 20, 7))
+    d.rounded_rectangle([428, 248, 620, 290], radius=12, fill=(255, 255, 255), outline=orange, width=2)
+    d.text((442, 254), "$15M", font=font(FONT_B, 16), fill=brown)
+    d.text((500, 258), "pledged over 3 years", font=font(FONT_R, 10), fill=mute)
+    d.text((442, 274), "at launch, July 2026", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 312), "Sources: Bitcoin Magazine, The Block (Dec. 7, 2026); consortium launch release (July 23, 2026)", font=font(FONT_R, 9), fill=mute)
+    d.text((20, 328), "Bitcoin logo: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Bitcoin Magazine, Dec. 7, 2026", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum", "credit": "Bitcoin Magazine"},
+        {"file": "Bitcoin Security Consortium launch release, July 23, 2026", "license": "Facts cited", "url": "https://www.strategy.com/press/leading-financial-institutions-bitcoin-companies-launch-the-bitcoin-security-consortium_07-23-2026", "credit": "Strategy press release"},
+    ], "note": "Editorial diagram; logo for identification only, no endorsement implied."}
+
+
+def thumb_nsa_ai_crypto_rules():
+    """Amber/charcoal 'proposals under consideration' card: NSA seal (Wikimedia Commons, public domain U.S. government
+    insignia), the three ideas Reuters reported (security clearances, limits on commercial AI users, NSA first look)
+    and the labs that paused AI cryptography research at the NSA's request (Reuters, Dec. 6, 2026)."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/8/8d/Seal_of_the_U.S._National_Security_Agency.svg", CACHE/"nsa-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(54, 42, 18), bottom=(18, 14, 8))
+    d = Draw(base)
+    ink, mute, amber, dim = (255, 250, 235), (230, 210, 160), (251, 191, 36), (120, 96, 48)
+    paste_contain(base, seal, (16, 12, 72, 72), pad=2)
+    d = Draw(base)
+    d.text((98, 16), "REUTERS, DEC. 6, 2026 · TWO SOURCES", font=font(FONT_B, 11), fill=amber)
+    d.text((98, 34), "NSA weighs limits on", font=font(FONT_B, 20), fill=ink)
+    d.text((98, 60), "AI cryptography research", font=font(FONT_B, 20), fill=ink)
+    ideas = [("Security clearances", "for sensitive AI crypto work"), ("Limits on commercial", "AI users finding flaws"), ("NSA first look", "at major code-breaking finds")]
+    for i, (a, b) in enumerate(ideas):
+        y = 100 + i * 64
+        d.rounded_rectangle([16, y, 394, y + 56], radius=10, fill=(36, 28, 12), outline=dim, width=1)
+        d.rounded_rectangle([28, y + 12, 60, y + 44], radius=6, fill=amber)
+        d.text((44, y + 28), str(i + 1), font=font(FONT_B, 18), fill=(36, 28, 12), anchor="mm")
+        d.text((74, y + 9), a, font=font(FONT_B, 15), fill=ink)
+        d.text((74, y + 31), b, font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([408, 100, 624, 276], radius=12, fill=(255, 247, 220))
+    d.text((422, 110), "PAUSED AT NSA REQUEST", font=font(FONT_B, 10), fill=(120, 53, 15))
+    rows = [("Google", "since November"), ("Anthropic", "on hold since October"), ("OpenAI", "paused, per sources")]
+    for i, (a, b) in enumerate(rows):
+        y = 132 + i * 46
+        d.text((422, y), a, font=font(FONT_B, 16), fill=(40, 30, 10))
+        d.text((422, y + 21), b, font=font(FONT_R, 11), fill=(120, 96, 48))
+    d.rounded_rectangle([16, 292, 624, 314], radius=6, fill=amber)
+    d.text((28, 296), "PROPOSALS ONLY: NOT A FORMAL RULE YET, ENFORCEMENT UNCLEAR", font=font(FONT_B, 11), fill=(36, 28, 12))
+    d.text((16, 326), "Source: Reuters, Dec. 6, 2026. NSA seal: Wikimedia Commons, public domain U.S. government insignia", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_U.S._National_Security_Agency.svg", "license": "Public domain (U.S. government insignia)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._National_Security_Agency.svg", "credit": "National Security Agency"},
+        {"file": "Reuters, Dec. 6, 2026", "license": "Facts cited", "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735", "credit": "Reuters"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026": thumb_bsc_members_board,
+    "nsa-weighs-security-clearances-limits-ai-cryptography-research-dec-2026": thumb_nsa_ai_crypto_rules,
     "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026": thumb_mstr_500_strc_split,
     "bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026": thumb_btc_nine_week_streak_fed,
     "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026": thumb_bn254_tornado_warning,

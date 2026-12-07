@@ -1,0 +1,59 @@
+title: NSA weighs security clearances and other limits on AI cryptography research, Reuters reports
+page_title: NSA weighs limits on AI cryptography research, Reuters says
+description: The NSA is weighing rules that could require security clearances for AI cryptography work and give it a first look at major code-breaking findings, Reuters reported. Google, OpenAI and Anthropic have paused such research.
+og_description: Ideas include government security clearances, limits on commercial AI users probing encryption, and an NSA first look at significant findings, two sources told Reuters. Bitcoin's encryption scare is the backdrop.
+label: Regulation
+summary: The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research, including security clearances and a first look at major findings, Reuters reported. Google, OpenAI and Anthropic have already paused such work at the agency's request, the sources said.
+===
+
+The U.S. National Security Agency is weighing <strong>sweeping restrictions</strong> on cryptography research done with artificial intelligence, [Reuters](L1) reported on Dec. 6, citing two people familiar with the matter. The report adds a new layer to the encryption worries that have shaken bitcoin over the past week.
+
+According to the sources, Alphabet's Google, OpenAI and Anthropic have already <strong>paused</strong> AI-powered cryptography research at the NSA's request. Google effectively brought its work to a standstill in November, and Anthropic has been in a holding pattern since October, one source said.
+
+!takeaways
+- The NSA is weighing rules for AI cryptography research, including government security clearances for sensitive work, Reuters reported.
+- Other ideas: limits on commercial AI users finding weaknesses in encryption, and an NSA first look at significant code-breaking findings.
+- Google, OpenAI and Anthropic have paused such research at the agency's request, the sources said.
+- Reuters could not determine whether the proposals would become formal requirements or who would enforce them.
+
+## What the NSA is considering
+
+The potential rules include requiring U.S. government-issued security clearances for people in the AI industry doing sensitive cryptography work, and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, Reuters reported. The agency is also considering a requirement that it get a first look at any significant findings from AI-backed code-breaking.
+
+The NSA has shared its proposed rules with AI companies, the sources said. Reuters could not determine whether they are meant as formal requirements, how they would be imposed, which agency would police them, or how widely they would apply. The NSA, Anthropic and Google did not respond to Reuters' requests for comment.
+
+!figure:timeline
+
+## Why this matters for crypto
+
+Bitcoin and most crypto wallets rely on cryptography to prove who owns which coins. On Dec. 2, the NSA and U.S. tech firms said one or more important cryptographic protocols were weaker than previously believed and urged a faster move to post-quantum cryptography. Bitcoin fell sharply in the days that followed. [CoinDesk](L2) reported a weekend low near $40,800, its weakest level since January 2024, before a rebound on Monday.
+
+On Dec. 5, OpenAI and Anthropic said in a joint statement that their researchers had found weaknesses in the math behind some internet cryptography, but that the findings "aren't an immediate threat to the public," [Cointelegraph](L3) reported. They did not name the affected algorithms.
+
+!mid_cta
+
+## What the AI companies say
+
+OpenAI referred Reuters to that joint statement, in which both companies said they were restricting customers' ability to find weaknesses in widely used cryptography. OpenAI CEO Sam Altman said on "The a16z Show" that the government was right to call the shots on code-breaking research.
+
+!figure:quote
+
+The two companies also warned in their statement that "slowing legitimate research will not prevent adversaries from making similar discoveries," according to [RTÉ](L4), which carried the Reuters report.
+
+If the U.S. does require clearances for this work, it would be the strictest U.S. limit on cryptographic technology since the 1990s, when the government tried and failed to control the use and export of many encryption programs, Reuters noted.
+
+## What it means for regular holders
+
+For now this is a report about proposals, not a new rule, and it does not change how bitcoin works. Bitcoin developers say they know of no concrete attack on the network and plan to draft post-quantum upgrade proposals by the end of January 2027. The best steps are the usual ones: keep wallet software updated, ignore anyone urging you to "upgrade" your coins through a link, and if you buy, use a regulated exchange such as [Coinbase](REF). Prices can swing hard, so only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Whether the NSA or another agency formally announces rules for AI cryptography research.
+- Whether more AI labs confirm pauses, and how rules would treat researchers outside the U.S.
+- Progress on Bitcoin's post-quantum proposals, now backed by a group of nine large firms.
+
+!soft: Background: [OpenAI and Anthropic say AI found weaknesses in encryption](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

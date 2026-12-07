@@ -1,0 +1,59 @@
+title: Reuters: NSA, yapay zekâyla kriptografi araştırmalarına güvenlik izni şartı ve başka sınırlar getirmeyi değerlendiriyor
+page_title: Reuters: NSA, yapay zekâyla kriptografi araştırmalarına sınır getirmeyi değerlendiriyor
+description: Reuters'a göre NSA, yapay zekâyla yapılan kriptografi çalışmaları için güvenlik izni isteyebilecek ve önemli şifre kırma bulgularını ilk görme hakkı verebilecek kuralları değerlendiriyor. Google, OpenAI ve Anthropic bu araştırmaları durdurdu.
+og_description: İki kaynağın Reuters'a anlattığına göre fikirler arasında devlet güvenlik izinleri, şifrelemede zayıflık arayan ticari yapay zekâ kullanıcılarına sınırlar ve önemli bulguları NSA'nın ilk görmesi var. Arka planda bitcoindeki şifreleme korkusu bulunuyor.
+label: Düzenleme
+summary: Reuters'a göre ABD Ulusal Güvenlik Ajansı, güvenlik izinleri ve önemli bulguları ilk görme hakkı dahil, yapay zekâyla yapılan kriptografi araştırmalarına kapsamlı kısıtlamalar getirmeyi değerlendiriyor. Kaynaklara göre Google, OpenAI ve Anthropic bu çalışmaları ajansın talebiyle zaten durdurdu.
+===
+
+[Reuters](L1), konuya yakın iki kişiye dayandırdığı 6 Aralık tarihli haberinde ABD Ulusal Güvenlik Ajansı'nın (NSA) yapay zekâyla yapılan kriptografi araştırmalarına <strong>kapsamlı kısıtlamalar</strong> getirmeyi değerlendirdiğini bildirdi. Haber, geçen hafta bitcoini sarsan şifreleme endişelerine yeni bir katman ekliyor.
+
+Kaynaklara göre Alphabet'e ait Google, OpenAI ve Anthropic, yapay zekâ destekli kriptografi araştırmalarını NSA'nın talebi üzerine zaten <strong>durdurdu</strong>. Kaynaklardan biri, Google'ın bu çalışmaları kasımda fiilen durma noktasına getirdiğini, Anthropic'in ise ekimden beri beklemede olduğunu söyledi.
+
+!takeaways
+- Reuters'a göre NSA, hassas çalışmalar için devlet güvenlik izni dahil, yapay zekâyla kriptografi araştırmalarına yönelik kurallar değerlendiriyor.
+- Diğer fikirler: ticari yapay zekâ kullanıcılarının şifrelemede zayıflık bulmasına sınır getirmek ve önemli şifre kırma bulgularını NSA'nın ilk görmesi.
+- Kaynaklara göre Google, OpenAI ve Anthropic bu araştırmaları ajansın talebiyle durdurdu.
+- Reuters, önerilerin resmi zorunluluğa dönüşüp dönüşmeyeceğini veya kimin uygulayacağını belirleyemedi.
+
+## NSA neyi değerlendiriyor
+
+Reuters'a göre olası kurallar arasında, hassas kriptografi çalışması yapan yapay zekâ sektörü çalışanları için ABD hükümetince verilen güvenlik izni şartı ve ticari yapay zekâ kullanıcılarının kriptografik algoritmalarda zayıflık bulma imkânını sınırlayan adımlar var. Ajans ayrıca yapay zekâ destekli şifre kırma çalışmalarındaki önemli bulguları ilk kendisinin görmesini şart koşmayı da değerlendiriyor.
+
+Kaynaklara göre NSA, önerdiği kuralları yapay zekâ şirketleriyle paylaştı. Reuters, bunların resmi zorunluluk olarak mı tasarlandığını, nasıl uygulanacağını, hangi kurumun denetleyeceğini veya ne kadar geniş kapsamlı olacağını belirleyemedi. NSA, Anthropic ve Google, Reuters'ın yorum taleplerine yanıt vermedi.
+
+!figure:timeline
+
+## Kripto için neden önemli
+
+Bitcoin ve kripto cüzdanlarının çoğu, hangi coinin kime ait olduğunu kanıtlamak için kriptografiye dayanıyor. 2 Aralık'ta NSA ve ABD'li teknoloji şirketleri, bir veya daha fazla önemli kriptografik protokolün sanılandan zayıf olduğunu söyledi ve kuantum sonrası kriptografiye daha hızlı geçilmesi çağrısında bulundu. Bitcoin sonraki günlerde sert düştü. [CoinDesk](L2), pazartesi günkü toparlanmadan önce hafta sonu dip seviyenin Ocak 2024'ten bu yana en zayıf seviye olan 40.800 dolar civarında olduğunu bildirdi.
+
+[Cointelegraph](L3)'e göre OpenAI ve Anthropic 5 Aralık'ta ortak bir açıklamayla, araştırmacılarının internet kriptografisinin bir kısmının altındaki matematikte zayıflıklar bulduğunu, ancak bulguların "kamu için acil bir tehdit olmadığını" söyledi. Etkilenen algoritmaların adını vermediler.
+
+!mid_cta
+
+## Yapay zekâ şirketleri ne diyor
+
+OpenAI, Reuters'ı bu ortak açıklamaya yönlendirdi. Açıklamada iki şirket, müşterilerinin yaygın kullanılan kriptografide zayıflık bulma imkânını kısıtladıklarını söylemişti. OpenAI CEO'su Sam Altman, "The a16z Show" programında şifre kırma araştırmalarında son sözün hükümette olmasının doğru olduğunu söyledi.
+
+!figure:quote
+
+Reuters haberini yayımlayan [RTÉ](L4)'ye göre iki şirket açıklamalarında ayrıca "meşru araştırmaları yavaşlatmanın, rakiplerin benzer keşifler yapmasını engellemeyeceği" uyarısında bulundu.
+
+Reuters'ın belirttiğine göre ABD bu çalışmalar için güvenlik izni şartı getirirse, bu, hükümetin birçok şifreleme programının kullanımını ve ihracatını denetlemeye çalışıp başarısız olduğu 1990'lardan bu yana kriptografi teknolojisine getirilen en sıkı ABD sınırı olacak.
+
+## Sıradan yatırımcılar için anlamı
+
+Şimdilik bu, yeni bir kural değil önerilerle ilgili bir haber ve bitcoinin işleyişini değiştirmiyor. Bitcoin geliştiricileri ağa yönelik somut bir saldırı bilmediklerini söylüyor ve Ocak 2027 sonuna kadar kuantum sonrası yükseltme önerileri hazırlamayı planlıyor. En iyi adımlar her zamanki gibi: cüzdan yazılımınızı güncel tutun, coinlerinizi bir bağlantı üzerinden "yükseltmeniz" için sizi sıkıştıranları dikkate almayın ve alım yapacaksanız [Coinbase](REF) gibi düzenlenmiş bir borsa kullanın. Fiyatlar sert dalgalanabilir; yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Neleri izlemeli
+
+- NSA'nın veya başka bir kurumun yapay zekâyla kriptografi araştırmaları için resmi kurallar açıklayıp açıklamayacağı.
+- Başka yapay zekâ laboratuvarlarının duraklamaları doğrulayıp doğrulamayacağı ve kuralların ABD dışındaki araştırmacılara nasıl uygulanacağı.
+- Artık dokuz büyük şirketten oluşan bir grubun desteklediği Bitcoin kuantum sonrası önerilerindeki ilerleme.
+
+!soft: Arka plan: [OpenAI ve Anthropic: Yapay zekâ şifrelemede zayıflıklar buldu](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -10143,7 +10143,140 @@ def build_btc_9wk_fed_dec7():
 
 
 
+BSC_SLUG = "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026"
+NSAAI_SLUG = "nsa-weighs-security-clearances-limits-ai-cryptography-research-dec-2026"
+
+
+def _n_dot(v): return f"{v:,}".replace(",", ".")
+def _n_sp(v): return f"{v:,}".replace(",", " ")
+
+
+def build_bsc_pq_dec7():
+    """Kraken hourly BTC/USD closes Dec. 4 00:00 to Dec. 7 19:00 UTC (frozen in tools/data) + 9-member fact card."""
+    from datetime import datetime, timedelta, timezone
+    import matplotlib.dates as mdates
+    d = OUT / BSC_SLUG
+    rows = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec4-7-2026-pm.json").read_text())["result"]["XXBTZUSD"]
+    rows = [r for r in rows if r[0] <= int(datetime(2026, 12, 7, 19, tzinfo=timezone.utc).timestamp())]
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) + timedelta(hours=1) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    lo_i = min(range(len(rows)), key=lambda i: float(rows[i][3]))
+    lo = round(float(rows[lo_i][3])); lo_t = xs[lo_i] - timedelta(minutes=30)
+    last = round(ys[-1])
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, Dec. 4 to Dec. 7, 2026 (BTC/USD hourly closes, times in ET)")
+    ax.plot(xs, ys, color="#f7931a", linewidth=2.4)
+    ax.fill_between(xs, ys, 39000, color="#f7931a", alpha=0.10)
+    ax.set_ylim(39000, 55000)
+    ax.scatter([lo_t], [lo], color="#ef4444", s=36, zorder=5)
+    ax.annotate(f"Weekend hourly low about ${lo:,}", (lo_t, lo), xytext=(lo_t - timedelta(hours=26), 40200),
+                color="#fca5a5", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.scatter([xs[-1]], [ys[-1]], color="#e2e8f0", s=30, zorder=5)
+    ax.annotate(f"Mon., Dec. 7, 2 p.m. ET\nabout ${last:,}", (xs[-1], ys[-1]), xytext=(xs[-1] - timedelta(hours=22), 52500),
+                color="#e2e8f0", fontsize=11, arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    et = timezone(timedelta(hours=-5))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %-d", tz=et))
+    ax.xaxis.set_major_locator(mdates.DayLocator(tz=et))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-4-7-2026-consortium")
+    fact = make_fact_card(
+        d / "fact-bitcoin-security-consortium-nine-members",
+        "Bitcoin Security Consortium · Dec. 7, 2026",
+        "9 members",
+        "Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy, Strategy",
+        footer="Sources: Bitcoin Magazine, The Block, Dec. 7, 2026; launch release, July 23, 2026",
+    )
+    L, D, S_ = f"${lo:,}", _n_dot(lo), _n_sp(lo)
+    T, TD, TS = f"${last:,}", _n_dot(last), _n_sp(last)
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts(f"Line chart of bitcoin's hourly price on Kraken from Dec. 4 to Dec. 7, 2026: a slide from above $52,000 to a weekend hourly low of about {L}, then a rebound to about {T} on Monday afternoon, Dec. 7", {
+            "es": f"Gráfico de líneas del precio horario de bitcoin en Kraken del 4 al 7 de diciembre de 2026: una caída desde más de 52.000 dólares hasta un mínimo horario el fin de semana de unos {D} dólares y un rebote hasta unos {TD} dólares el lunes 7 de diciembre por la tarde",
+            "pt": f"Gráfico de linhas do preço horário do bitcoin na Kraken de 4 a 7 de dezembro de 2026: queda de mais de US$ 52.000 até uma mínima horária no fim de semana de cerca de US$ {D} e recuperação para cerca de US$ {TD} na tarde de segunda-feira, 7 de dezembro",
+            "fr": f"Graphique linéaire du prix horaire du bitcoin sur Kraken du 4 au 7 décembre 2026 : une chute de plus de 52 000 dollars à un plus bas horaire d'environ {S_} dollars pendant le week-end, puis un rebond à environ {TS} dollars le lundi 7 décembre après-midi",
+            "de": f"Liniendiagramm des stündlichen Bitcoin-Kurses auf Kraken vom 4. bis 7. Dezember 2026: ein Rückgang von über 52.000 Dollar auf ein Stundentief von etwa {D} Dollar am Wochenende, dann eine Erholung auf etwa {TD} Dollar am Montagnachmittag, 7. Dezember",
+            "ru": f"Линейный график почасовой цены биткоина на Kraken с 4 по 7 декабря 2026 года: падение с уровня выше $52 000 до почасового минимума выходных около ${S_}, затем отскок примерно до ${TS} в понедельник, 7 декабря, днём",
+            "tr": f"Kraken'de 4-7 Aralık 2026 arasında bitcoinin saatlik fiyatını gösteren çizgi grafik: 52.000 doların üzerinden hafta sonu yaklaşık {D} dolarlık saatlik dibe düşüş, ardından 7 Aralık pazartesi öğleden sonra yaklaşık {TD} dolara toparlanma",
+            "id": f"Grafik garis harga bitcoin per jam di Kraken pada 4 sampai 7 Desember 2026: turun dari atas 52.000 dolar ke titik terendah per jam akhir pekan sekitar {D} dolar, lalu pulih ke sekitar {TD} dolar pada Senin sore, 7 Desember",
+            "ja": f"2026年12月4日から7日までのKrakenにおけるビットコインの1時間ごとの価格の折れ線グラフ：52,000ドル超から週末の1時間足安値の約{lo:,}ドルまで下落し、12月7日（月）午後に約{last:,}ドルまで反発",
+            "ko": f"2026년 12월 4일부터 7일까지 Kraken의 비트코인 시간별 가격 선 그래프: 52,000달러 이상에서 주말 시간봉 저점 약 {lo:,}달러까지 하락한 뒤 12월 7일(월) 오후 약 {last:,}달러로 반등",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD hourly candles, Dec. 4 to Dec. 7, 2026 (read Dec. 7, 19:02 UTC)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Bitcoin Security Consortium has nine members: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy and Strategy", {
+            "es": "Tarjeta: el Bitcoin Security Consortium tiene nueve miembros: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy y Strategy",
+            "pt": "Cartão: o Bitcoin Security Consortium tem nove membros: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy e Strategy",
+            "fr": "Encadré : le Bitcoin Security Consortium compte neuf membres : Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy et Strategy",
+            "de": "Faktenkarte: Das Bitcoin Security Consortium hat neun Mitglieder: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy und Strategy",
+            "ru": "Карточка: в Bitcoin Security Consortium девять участников: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy и Strategy",
+            "tr": "Kart: Bitcoin Security Consortium'un dokuz üyesi var: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy ve Strategy",
+            "id": "Kartu fakta: Bitcoin Security Consortium punya sembilan anggota: Anchorage Digital, ARK Invest, BlackRock, Block, Blockstream, Coinbase, Fidelity Digital Assets, Galaxy, dan Strategy",
+            "ja": "ファクトカード：ビットコイン・セキュリティ・コンソーシアムのメンバーは9社。アンカレッジ・デジタル、ARKインベスト、ブラックロック、ブロック、ブロックストリーム、コインベース、フィデリティ・デジタル・アセッツ、ギャラクシー、ストラテジー",
+            "ko": "팩트 카드: 비트코인 보안 컨소시엄 회원사는 9곳: 앵커리지 디지털, ARK 인베스트, 블랙록, 블록, 블록스트림, 코인베이스, 피델리티 디지털 애셋, 갤럭시, 스트래티지",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Bitcoin Magazine and The Block, Dec. 7, 2026; Bitcoin Security Consortium launch release, July 23, 2026")},
+    ]
+
+
+def build_nsa_ai_crypto_dec7():
+    """Timeline of the AI-cryptography pauses and statements (Reuters, Dec. 6) + Sam Altman quote card."""
+    d = OUT / NSAAI_SLUG
+    tl = make_timeline_card(
+        d / "timeline-nsa-ai-cryptography-research-pauses-oct-dec-2026",
+        "AI cryptography research and the NSA",
+        [
+            ("Oct.", "Anthropic puts AI cryptography work on hold, a source says", (167, 139, 250)),
+            ("Nov.", "Google effectively halts its cryptography research", (96, 165, 250)),
+            ("Dec. 2", "NSA and tech firms: key protocols weaker than believed", (248, 113, 113)),
+            ("Dec. 5", "OpenAI and Anthropic: no immediate public threat", (52, 211, 153)),
+            ("Dec. 6", "Reuters: NSA weighs clearances and a first look at findings", ORANGE),
+        ],
+        footer="Sources: Reuters, Dec. 6, 2026; Cointelegraph, Dec. 7, 2026",
+        margin=130, wrap_w=200,
+    )
+    quote = make_quote_card(
+        d / "quote-sam-altman-encryption-special-case-government",
+        "Sam Altman, OpenAI CEO · The a16z Show, Dec. 6, 2026",
+        "Encryption is a little bit of special case because the government has such a strong interest here.",
+        "Sam Altman, CEO of OpenAI",
+        footer="Source: Reuters, Dec. 6, 2026",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: October, Anthropic puts AI cryptography work on hold, a source says; November, Google effectively halts its cryptography research; Dec. 2, the NSA and tech firms say key cryptographic protocols are weaker than believed; Dec. 5, OpenAI and Anthropic say their findings are no immediate public threat; Dec. 6, Reuters reports the NSA is weighing security clearances and a first look at findings", {
+            "es": "Cronología: octubre, Anthropic pone en espera su trabajo criptográfico con IA, según una fuente; noviembre, Google prácticamente paraliza su investigación criptográfica; 2 de diciembre, la NSA y empresas tecnológicas dicen que protocolos clave son más débiles de lo que se creía; 5 de diciembre, OpenAI y Anthropic dicen que sus hallazgos no son una amenaza inmediata; 6 de diciembre, Reuters informa que la NSA estudia autorizaciones de seguridad y un primer vistazo a los hallazgos",
+            "pt": "Linha do tempo: outubro, a Anthropic coloca em espera seu trabalho de criptografia com IA, segundo uma fonte; novembro, o Google praticamente paralisa sua pesquisa de criptografia; 2 de dezembro, a NSA e empresas de tecnologia dizem que protocolos importantes são mais fracos do que se pensava; 5 de dezembro, OpenAI e Anthropic dizem que as descobertas não são ameaça imediata; 6 de dezembro, a Reuters informa que a NSA estuda credenciais de segurança e uma primeira análise das descobertas",
+            "fr": "Chronologie : octobre, Anthropic met en attente ses travaux cryptographiques par IA, selon une source ; novembre, Google met pratiquement à l'arrêt sa recherche cryptographique ; 2 décembre, la NSA et des entreprises technologiques disent que des protocoles clés sont plus faibles qu'on ne le pensait ; 5 décembre, OpenAI et Anthropic disent que leurs découvertes ne sont pas une menace immédiate ; 6 décembre, Reuters rapporte que la NSA envisage des habilitations de sécurité et la primeur des découvertes",
+            "de": "Zeitleiste: Oktober, Anthropic legt KI-Kryptografiearbeit laut einer Quelle auf Eis; November, Google bringt seine Kryptografieforschung praktisch zum Stillstand; 2. Dezember, NSA und Techfirmen erklären, wichtige Protokolle seien schwächer als gedacht; 5. Dezember, OpenAI und Anthropic sehen keine unmittelbare Gefahr; 6. Dezember, Reuters berichtet, die NSA erwäge Sicherheitsfreigaben und einen ersten Blick auf Funde",
+            "ru": "Хронология: октябрь, Anthropic ставит работу по криптографии с ИИ на паузу, по словам источника; ноябрь, Google фактически останавливает свои исследования криптографии; 2 декабря АНБ и технологические компании заявляют, что ключевые протоколы слабее, чем считалось; 5 декабря OpenAI и Anthropic говорят, что их находки не несут непосредственной угрозы; 6 декабря Reuters сообщает, что АНБ рассматривает допуски и право первым видеть находки",
+            "tr": "Zaman çizelgesi: ekim, bir kaynağa göre Anthropic yapay zekâyla kriptografi çalışmalarını beklemeye alıyor; kasım, Google kriptografi araştırmalarını fiilen durduruyor; 2 Aralık, NSA ve teknoloji şirketleri önemli protokollerin sanılandan zayıf olduğunu söylüyor; 5 Aralık, OpenAI ve Anthropic bulguların acil tehdit olmadığını söylüyor; 6 Aralık, Reuters NSA'nın güvenlik izinlerini ve bulguları ilk görmeyi değerlendirdiğini bildiriyor",
+            "id": "Linimasa: Oktober, Anthropic menahan pekerjaan kriptografi berbasis AI, kata sumber; November, Google praktis menghentikan riset kriptografinya; 2 Desember, NSA dan perusahaan teknologi menyatakan protokol penting lebih lemah dari perkiraan; 5 Desember, OpenAI dan Anthropic menyatakan temuan mereka bukan ancaman langsung; 6 Desember, Reuters melaporkan NSA mempertimbangkan izin keamanan dan hak melihat temuan lebih dulu",
+            "ja": "時系列：10月、関係者によるとAnthropicがAI暗号研究を保留。11月、グーグルが暗号研究を事実上停止。12月2日、NSAとテック企業が重要なプロトコルは想定より弱いと発表。12月5日、OpenAIとAnthropicが差し迫った脅威ではないと説明。12月6日、ロイターがNSAによるセキュリティクリアランスや発見の事前確認の検討を報道",
+            "ko": "타임라인: 10월, 소식통에 따르면 Anthropic이 AI 암호 연구를 보류; 11월, 구글이 암호 연구를 사실상 중단; 12월 2일, NSA와 기술 기업들이 주요 프로토콜이 생각보다 약하다고 발표; 12월 5일, OpenAI와 Anthropic이 즉각적인 위협은 아니라고 설명; 12월 6일, 로이터가 NSA의 보안 인가 및 발견 사전 확인 검토를 보도",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Reuters, Dec. 6, 2026; Cointelegraph, Dec. 7, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Quote card: OpenAI CEO Sam Altman on The a16z Show: \"Encryption is a little bit of special case because the government has such a strong interest here\"", {
+            "es": "Tarjeta con cita del director ejecutivo de OpenAI, Sam Altman, en The a16z Show: \"El cifrado es un caso un poco especial porque el Gobierno tiene un interés muy fuerte aquí\"",
+            "pt": "Cartão com citação do CEO da OpenAI, Sam Altman, no The a16z Show: \"A criptografia é um caso um pouco especial porque o governo tem um interesse muito forte aqui\"",
+            "fr": "Citation du PDG d'OpenAI, Sam Altman, dans The a16z Show : « Le chiffrement est un cas un peu particulier parce que le gouvernement y a un intérêt très fort »",
+            "de": "Zitatkarte: OpenAI-Chef Sam Altman in The a16z Show: „Verschlüsselung ist ein kleiner Sonderfall, weil die Regierung hier ein so starkes Interesse hat“",
+            "ru": "Карточка с цитатой главы OpenAI Сэма Альтмана в The a16z Show: «Шифрование это немного особый случай, потому что у правительства здесь очень сильный интерес»",
+            "tr": "OpenAI CEO'su Sam Altman'ın The a16z Show'daki sözlerini gösteren kart: \"Şifreleme biraz özel bir durum, çünkü hükümetin burada çok güçlü bir çıkarı var\"",
+            "id": "Kartu kutipan CEO OpenAI Sam Altman di The a16z Show: \"Enkripsi adalah kasus yang sedikit istimewa karena pemerintah punya kepentingan yang sangat kuat di sini\"",
+            "ja": "OpenAIのサム・アルトマンCEOが「The a16z Show」で語った言葉の引用カード：「暗号は少し特別なケースだ。政府がここに非常に強い関心を持っているからだ」",
+            "ko": "샘 올트먼 OpenAI 최고경영자의 \"The a16z Show\" 발언 인용 카드: \"암호화는 조금 특별한 경우다. 정부가 이 분야에 매우 강한 이해관계를 갖고 있기 때문이다\"",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Reuters, Dec. 6, 2026 (The a16z Show)")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026": "bsc1207",
+    "nsa-weighs-security-clearances-limits-ai-cryptography-research-dec-2026": "nsaai1207",
     "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026": "mstr1207",
     "bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026": "btc9wk1207",
     "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026": "bn1206",
@@ -10315,7 +10448,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "mstr1207":
+    if key == "bsc1207":
+        figs = build_bsc_pq_dec7()
+    elif key == "nsaai1207":
+        figs = build_nsa_ai_crypto_dec7()
+    elif key == "mstr1207":
         figs = build_mstr_500_dec7()
     elif key == "btc9wk1207":
         figs = build_btc_9wk_fed_dec7()
