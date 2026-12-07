@@ -1,0 +1,28 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Kraken XBT/USD daily OHLC, Sept. 28 to Dec. 6, 2026",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+      "credit": "Kraken"
+    },
+    {
+      "file": "CME Group: A 94.6% hike probability sets the stage for the Fed and CPI",
+      "license": "Facts cited",
+      "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
+      "credit": "CME Group"
+    }
+  ],
+  "note": "Editorial chart from public market data; no logos.",
+  "slug": "bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026",
+  "generated": "2026-12-07T14:05Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

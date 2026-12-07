@@ -9994,8 +9994,158 @@ def build_pqsb_pools_dec6():
     ]
 
 
+MSTR500_SLUG = "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026"
+BTC9WK_SLUG = "bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026"
+
+
+def _kraken_weekly_dec7():
+    """Monday-to-Sunday (UTC) weekly changes from Kraken daily XBT/USD candles frozen in tools/data."""
+    import datetime as _dt
+    rows = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1d-sep28-dec7-2026.json").read_text())["result"]["XXBTZUSD"]
+    wk = {}
+    for r in rows:
+        t = _dt.datetime.fromtimestamp(r[0], _dt.UTC)
+        mon = (t - _dt.timedelta(days=t.weekday())).date()
+        wk.setdefault(mon, []).append(r)
+    out = []
+    for mon, rs in sorted(wk.items()):
+        if len(rs) < 7:
+            continue
+        o, c = float(rs[0][1]), float(rs[-1][4])
+        out.append((mon, o, c, (c / o - 1) * 100))
+    return out
+
+
+def build_mstr_500_dec7():
+    """Weekly purchases from Strategy's Form 8-K filings (Oct. 12 to Dec. 6, 2026) + fact card."""
+    d = OUT / MSTR500_SLUG
+    weeks = ["Oct 12-18", "Oct 19-25", "Oct 26-\nNov 1", "Nov 2-8", "Nov 9-15", "Nov 16-22", "Nov 23-29", "Nov 30-\nDec 6"]
+    btc = [267, 0, 811, 1036, 485, 457, 1195, 500]
+    avg = [82900, None, 80846, 79012, 68887, 64898, 59842, 48270]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Strategy's weekly bitcoin purchases and average price paid (Form 8-K filings)")
+    ax.set_axisbelow(True)
+    cols = ["#a78bfa"] * 7 + ["#f7931a"]
+    bars = ax.bar(weeks, btc, color=cols, width=0.58, edgecolor="#0b1630")
+    for b_, v, a in zip(bars, btc, avg):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + 25, f"{v:,} BTC" if v else "none", ha="center", va="bottom", color="#e2e8f0", fontsize=12, fontweight="bold")
+        if a:
+            ax.text(x, max(v, 0) + 105, f"avg ${a:,}", ha="center", va="bottom", color="#94a3b8", fontsize=10)
+    ax.set_ylim(0, 1450)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_ylabel("BTC bought per week", color="#94a3b8")
+    ax.tick_params(axis="x", labelsize=10, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-strategy-weekly-btc-buys-oct-dec-2026")
+    fact = make_fact_card(
+        d / "fact-strategy-853000-btc",
+        "Strategy Form 8-K · Dec. 7, 2026",
+        "853,000 BTC",
+        "Total holdings after buying 500 BTC at $48,270 each. Average cost of all coins: $75,409. STRC buybacks: $292.7 million",
+        footer="Source: Strategy Inc, Form 8-K filed with the SEC, Dec. 7, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Strategy's weekly bitcoin purchases from its SEC filings: 267 BTC at an average of $82,900 in Oct. 12-18, none in Oct. 19-25, 811 BTC at $80,846, 1,036 BTC at $79,012, 485 BTC at $68,887, 457 BTC at $64,898, 1,195 BTC at $59,842 and 500 BTC at $48,270 in Nov. 30 to Dec. 6", {
+            "es": "Gráfico de barras de las compras semanales de bitcoin de Strategy según sus informes a la SEC: 267 BTC a un promedio de 82.900 dólares del 12 al 18 de octubre, ninguna del 19 al 25 de octubre, 811 BTC a 80.846, 1.036 BTC a 79.012, 485 BTC a 68.887, 457 BTC a 64.898, 1.195 BTC a 59.842 y 500 BTC a 48.270 dólares del 30 de noviembre al 6 de diciembre",
+            "pt": "Gráfico de barras das compras semanais de bitcoin da Strategy segundo seus relatórios à SEC: 267 BTC a uma média de US$ 82.900 de 12 a 18 de outubro, nenhuma de 19 a 25 de outubro, 811 BTC a US$ 80.846, 1.036 BTC a US$ 79.012, 485 BTC a US$ 68.887, 457 BTC a US$ 64.898, 1.195 BTC a US$ 59.842 e 500 BTC a US$ 48.270 de 30 de novembro a 6 de dezembro",
+            "fr": "Graphique en barres des achats hebdomadaires de bitcoins de Strategy d'après ses déclarations à la SEC : 267 BTC à 82 900 dollars en moyenne du 12 au 18 octobre, aucun du 19 au 25 octobre, 811 BTC à 80 846, 1 036 BTC à 79 012, 485 BTC à 68 887, 457 BTC à 64 898, 1 195 BTC à 59 842 et 500 BTC à 48 270 dollars du 30 novembre au 6 décembre",
+            "de": "Balkendiagramm der wöchentlichen Bitcoin-Käufe von Strategy laut SEC-Meldungen: 267 BTC zu durchschnittlich 82.900 Dollar vom 12. bis 18. Oktober, keine vom 19. bis 25. Oktober, 811 BTC zu 80.846, 1.036 BTC zu 79.012, 485 BTC zu 68.887, 457 BTC zu 64.898, 1.195 BTC zu 59.842 und 500 BTC zu 48.270 Dollar vom 30. November bis 6. Dezember",
+            "ru": "Столбчатая диаграмма еженедельных покупок биткоина компанией Strategy по её отчётам в SEC: 267 BTC по средней цене $82 900 с 12 по 18 октября, ни одной покупки с 19 по 25 октября, 811 BTC по $80 846, 1036 BTC по $79 012, 485 BTC по $68 887, 457 BTC по $64 898, 1195 BTC по $59 842 и 500 BTC по $48 270 с 30 ноября по 6 декабря",
+            "tr": "Strategy'nin SEC bildirimlerine göre haftalık bitcoin alımlarını gösteren çubuk grafik: 12-18 Ekim'de ortalama 82.900 dolardan 267 BTC, 19-25 Ekim'de alım yok, 80.846 dolardan 811 BTC, 79.012 dolardan 1.036 BTC, 68.887 dolardan 485 BTC, 64.898 dolardan 457 BTC, 59.842 dolardan 1.195 BTC ve 30 Kasım-6 Aralık'ta 48.270 dolardan 500 BTC",
+            "id": "Grafik batang pembelian bitcoin mingguan Strategy menurut laporan ke SEC: 267 BTC dengan rata-rata 82.900 dolar pada 12-18 Oktober, tidak ada pada 19-25 Oktober, 811 BTC di 80.846, 1.036 BTC di 79.012, 485 BTC di 68.887, 457 BTC di 64.898, 1.195 BTC di 59.842, dan 500 BTC di 48.270 dolar pada 30 November sampai 6 Desember",
+            "ja": "SECへの届出に基づくStrategyの週ごとのビットコイン購入の棒グラフ：10月12〜18日に平均82,900ドルで267 BTC、10月19〜25日は購入なし、80,846ドルで811 BTC、79,012ドルで1,036 BTC、68,887ドルで485 BTC、64,898ドルで457 BTC、59,842ドルで1,195 BTC、11月30日〜12月6日に48,270ドルで500 BTC",
+            "ko": "SEC 공시에 따른 스트래티지의 주간 비트코인 매입 막대그래프: 10월 12~18일 평균 82,900달러에 267 BTC, 10월 19~25일 매입 없음, 80,846달러에 811 BTC, 79,012달러에 1,036 BTC, 68,887달러에 485 BTC, 64,898달러에 457 BTC, 59,842달러에 1,195 BTC, 11월 30일~12월 6일 48,270달러에 500 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Strategy Inc Form 8-K filings (SEC), Oct. 19 to Dec. 7, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Strategy holds 853,000 BTC after buying 500 BTC at $48,270 each; average cost of all coins $75,409; STRC buybacks $292.7 million", {
+            "es": "Tarjeta: Strategy tiene 853.000 BTC tras comprar 500 BTC a 48.270 dólares cada uno; costo promedio de todas sus monedas 75.409 dólares; recompras de STRC por 292,7 millones de dólares",
+            "pt": "Cartão: a Strategy tem 853.000 BTC após comprar 500 BTC a US$ 48.270 cada; custo médio de todas as moedas US$ 75.409; recompras de STRC de US$ 292,7 milhões",
+            "fr": "Encadré : Strategy détient 853 000 BTC après l'achat de 500 BTC à 48 270 dollars pièce ; coût moyen de tous ses bitcoins 75 409 dollars ; rachats de STRC pour 292,7 millions de dollars",
+            "de": "Faktenkarte: Strategy hält 853.000 BTC nach dem Kauf von 500 BTC zu je 48.270 Dollar; Durchschnittskosten aller Coins 75.409 Dollar; STRC-Rückkäufe 292,7 Millionen Dollar",
+            "ru": "Карточка: у Strategy 853 000 BTC после покупки 500 BTC по $48 270; средняя цена всех монет $75 409; выкуп STRC на $292,7 млн",
+            "tr": "Kart: Strategy, tanesi 48.270 dolardan 500 BTC aldıktan sonra 853.000 BTC tutuyor; tüm coinlerin ortalama maliyeti 75.409 dolar; STRC geri alımları 292,7 milyon dolar",
+            "id": "Kartu fakta: Strategy memegang 853.000 BTC setelah membeli 500 BTC seharga 48.270 dolar per koin; biaya rata-rata semua koin 75.409 dolar; pembelian kembali STRC 292,7 juta dolar",
+            "ja": "ファクトカード：Strategyは1枚48,270ドルで500 BTCを購入し保有は853,000 BTCに。全保有の平均取得単価は75,409ドル、STRCの買い戻しは2億9,270万ドル",
+            "ko": "팩트 카드: 스트래티지는 개당 48,270달러에 500 BTC를 사들여 853,000 BTC를 보유, 전체 평균 매입 단가 75,409달러, STRC 자사주 매입 2억 9,270만 달러",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Strategy Inc, Form 8-K, Dec. 7, 2026")},
+    ]
+
+
+def build_btc_9wk_fed_dec7():
+    """Weekly BTC changes (Kraken daily candles, Mon-Sun UTC) + 94.6% Fed hike odds fact card (CME Group, Dec. 4)."""
+    d = OUT / BTC9WK_SLUG
+    wk = _kraken_weekly_dec7()
+    labels = [m.strftime("%b %d").replace(" 0", " ") for m, *_ in wk]
+    vals = [round(p, 1) for *_, p in wk]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin's weekly price change, Monday open to Sunday close (Kraken XBT/USD)")
+    ax.set_axisbelow(True)
+    cols = ["#22c55e" if v >= 0 else ("#f7931a" if i == len(vals) - 1 else "#ef4444") for i, v in enumerate(vals)]
+    bars = ax.bar(labels, vals, color=cols, width=0.6, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + (0.5 if v >= 0 else -0.6), f"{v:+.1f}%", ha="center", va="bottom" if v >= 0 else "top", color="#e2e8f0", fontsize=11, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(min(vals) - 4, max(4, max(vals) + 3))
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    ax.set_ylabel("Change in the week", color="#94a3b8")
+    ax.set_xlabel("Week starting (UTC)", color="#94a3b8")
+    ax.tick_params(axis="x", labelsize=10, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    reds = sum(1 for v in vals[-9:] if v < 0)
+    ax.text(0.99, 0.90, f"{reds} losing weeks in a row", transform=ax.transAxes, ha="right", color="#fca5a5", fontsize=13, fontweight="bold")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-weekly-change-oct-dec-2026")
+    fact = make_fact_card(
+        d / "fact-fed-hike-odds-94-6-percent",
+        "CME FedWatch · as of Dec. 4, 2026",
+        "94.6%",
+        "Market-implied chance of a quarter-point Fed rate hike on Wednesday, Dec. 9, to a 4.00%-4.25% target range",
+        footer="Source: CME Group, Dec. 4, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of bitcoin's weekly price change on Kraken: up 2.4% in the week of Sept. 28, then nine losing weeks in a row from Oct. 5 to Dec. 6, ending with a 22.6% drop in the week of Nov. 30", {
+            "es": "Gráfico de barras del cambio semanal del precio de bitcoin en Kraken: subida del 2,4% en la semana del 28 de septiembre y luego nueve semanas seguidas de pérdidas del 5 de octubre al 6 de diciembre, terminando con una caída del 22,6% en la semana del 30 de noviembre",
+            "pt": "Gráfico de barras da variação semanal do preço do bitcoin na Kraken: alta de 2,4% na semana de 28 de setembro e depois nove semanas seguidas de queda de 5 de outubro a 6 de dezembro, terminando com recuo de 22,6% na semana de 30 de novembro",
+            "fr": "Graphique en barres de la variation hebdomadaire du bitcoin sur Kraken : hausse de 2,4 % la semaine du 28 septembre, puis neuf semaines de baisse d'affilée du 5 octobre au 6 décembre, dont une chute de 22,6 % la semaine du 30 novembre",
+            "de": "Balkendiagramm der wöchentlichen Bitcoin-Kursänderung bei Kraken: plus 2,4 % in der Woche ab 28. September, danach neun Verlustwochen in Folge vom 5. Oktober bis 6. Dezember, zuletzt minus 22,6 % in der Woche ab 30. November",
+            "ru": "Столбчатая диаграмма недельного изменения цены биткоина на Kraken: рост на 2,4% на неделе с 28 сентября, затем девять убыточных недель подряд с 5 октября по 6 декабря, последняя с падением на 22,6% на неделе с 30 ноября",
+            "tr": "Kraken'de bitcoin'in haftalık fiyat değişimini gösteren çubuk grafik: 28 Eylül haftasında %2,4 artış, ardından 5 Ekim-6 Aralık arasında üst üste dokuz kayıp haftası; son olarak 30 Kasım haftasında %22,6 düşüş",
+            "id": "Grafik batang perubahan harga bitcoin mingguan di Kraken: naik 2,4% pada pekan 28 September, lalu sembilan pekan turun berturut-turut dari 5 Oktober hingga 6 Desember, ditutup penurunan 22,6% pada pekan 30 November",
+            "ja": "Krakenでのビットコイン価格の週間変化の棒グラフ：9月28日の週は2.4%上昇、その後10月5日から12月6日まで9週連続で下落し、11月30日の週は22.6%下落",
+            "ko": "크라켄 기준 비트코인 주간 가격 변화 막대그래프: 9월 28일 주간 2.4% 상승 후 10월 5일부터 12월 6일까지 9주 연속 하락, 마지막 11월 30일 주간 22.6% 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD daily candles, weeks Monday to Sunday UTC, Sept. 28 to Dec. 6, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: futures implied a 94.6% chance of a quarter-point Fed rate hike on Dec. 9, 2026, to a 4.00%-4.25% target range, according to CME Group", {
+            "es": "Tarjeta: los futuros implicaban un 94,6% de probabilidad de una subida de un cuarto de punto de la Fed el 9 de diciembre de 2026, a un rango de 4,00%-4,25%, según CME Group",
+            "pt": "Cartão: os futuros indicavam 94,6% de chance de alta de um quarto de ponto do Fed em 9 de dezembro de 2026, para a faixa de 4,00%-4,25%, segundo o CME Group",
+            "fr": "Encadré : les contrats à terme donnaient 94,6 % de chances d'une hausse d'un quart de point de la Fed le 9 décembre 2026, vers une fourchette de 4,00 %-4,25 %, selon CME Group",
+            "de": "Faktenkarte: Futures preisten laut CME Group eine Wahrscheinlichkeit von 94,6 % für eine Fed-Zinserhöhung um einen Viertelpunkt am 9. Dezember 2026 auf 4,00 %-4,25 % ein",
+            "ru": "Карточка: по данным CME Group, фьючерсы закладывали вероятность 94,6% повышения ставки ФРС на четверть пункта 9 декабря 2026 года, до диапазона 4,00%-4,25%",
+            "tr": "Kart: CME Group'a göre vadeli işlemler, Fed'in 9 Aralık 2026'da faizi çeyrek puan artırarak %4,00-%4,25 aralığına çıkarması için %94,6 olasılık fiyatlıyordu",
+            "id": "Kartu fakta: menurut CME Group, kontrak berjangka menyiratkan peluang 94,6% kenaikan suku bunga Fed seperempat poin pada 9 Desember 2026 ke kisaran 4,00%-4,25%",
+            "ja": "ファクトカード：CMEグループによると、先物市場は2026年12月9日にFRBが0.25ポイント利上げし誘導目標を4.00%〜4.25%とする確率を94.6%と織り込んでいた",
+            "ko": "팩트 카드: CME 그룹에 따르면 선물 시장은 연준이 2026년 12월 9일 기준금리를 0.25%포인트 올려 4.00%~4.25%로 정할 확률을 94.6%로 반영",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CME Group (FedWatch), Dec. 4, 2026")},
+    ]
+
+
 
 BUILDERS = {
+    "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026": "mstr1207",
+    "bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026": "btc9wk1207",
     "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026": "bn1206",
     "espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026": "pqsb1206",
     "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026": "hash1206",
@@ -10165,7 +10315,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "hash1206":
+    if key == "mstr1207":
+        figs = build_mstr_500_dec7()
+    elif key == "btc9wk1207":
+        figs = build_btc_9wk_fed_dec7()
+    elif key == "hash1206":
         figs = build_hashprice_dec6()
     elif key == "bn1206":
         figs = build_bn254_tornado_dec6()

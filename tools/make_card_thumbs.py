@@ -5806,7 +5806,106 @@ def thumb_pqsb_four_pools():
 
 
 
+
+def thumb_mstr_500_strc_split():
+    """Plum 'where the money went' board from Strategy's Form 8-K (Dec. 7, 2026): $319.7M net proceeds from MSTR
+    sales split into $292.7M STRC buybacks, $24.1M bitcoin (500 BTC at $48,270) and $2.9M USD Cash; 853,000 BTC held.
+    Strategy logo (Wikimedia Commons)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/3/3e/Strategy_logo_%282025%29.svg", CACHE/"strategy-logo-2025.svg")).convert("RGBA")
+    base = gradient_bg(top=(46, 16, 72), bottom=(18, 8, 32))
+    d = Draw(base)
+    ink, mute, gold, lilac = (250, 245, 255), (205, 190, 230), (250, 204, 21), (196, 181, 253)
+    d.rounded_rectangle([18, 16, 200, 64], radius=10, fill=(255, 255, 255))
+    paste_contain(base, logo, (24, 18, 170, 44), pad=3)
+    d = Draw(base)
+    d.text((214, 20), "Where last week's $319.7M went", font=font(FONT_B, 18), fill=ink)
+    d.text((214, 46), "Raised by selling MSTR shares, Nov. 30 to Dec. 6, 2026", font=font(FONT_R, 11), fill=mute)
+    # donut
+    cx, cy, r = 150, 200, 104
+    parts = [(292.7, (247, 147, 26)), (24.1, gold), (2.9, lilac)]
+    tot = sum(p for p, _ in parts); a0 = -90
+    for v, col in parts:
+        a1 = a0 + 360 * v / tot
+        d.pieslice([cx - r, cy - r, cx + r, cy + r], a0, a1, fill=col)
+        a0 = a1
+    d.ellipse([cx - 62, cy - 62, cx + 62, cy + 62], fill=(32, 12, 52))
+    t = "$319.7M"; tw = d.textlength(t, font=font(FONT_B, 20))
+    d.text((cx - tw / 2, cy - 18), t, font=font(FONT_B, 20), fill=ink)
+    t = "net proceeds"; tw = d.textlength(t, font=font(FONT_R, 11))
+    d.text((cx - tw / 2, cy + 8), t, font=font(FONT_R, 11), fill=mute)
+    # legend rows
+    rows = [((247, 147, 26), "$292.7M", "STRC preferred buybacks"), (gold, "$24.1M", "500 BTC at $48,270 each"), (lilac, "$2.9M", "added to USD Cash")]
+    for i, (col, big, small) in enumerate(rows):
+        y = 92 + i * 62
+        d.rounded_rectangle([290, y, 622, y + 52], radius=12, fill=(32, 12, 52), outline=(88, 52, 120), width=1)
+        d.rounded_rectangle([302, y + 14, 326, y + 38], radius=6, fill=col)
+        d.text((338, y + 8), big, font=font(FONT_B, 20), fill=ink)
+        d.text((338, y + 33), small, font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([290, 280, 622, 316], radius=12, fill=(247, 147, 26))
+    d.text((304, 289), "Now holds 853,000 BTC  ·  avg cost $75,409", font=font(FONT_B, 13), fill=(48, 14, 4))
+    d.text((20, 330), "Source: Strategy Inc Form 8-K (SEC), Dec. 7, 2026 · Logo: Strategy via Wikimedia Commons", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Strategy_logo_(2025).svg", "license": "Public domain (logo, text only)", "url": "https://commons.wikimedia.org/wiki/File:Strategy_logo_(2025).svg", "credit": "Strategy logo via Wikimedia Commons"},
+        {"file": "Strategy Form 8-K, Dec. 7, 2026", "license": "U.S. SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm", "credit": "Strategy Inc"},
+    ], "note": "Editorial chart from a company filing; logo for identification only, no endorsement implied."}
+
+
+def thumb_btc_nine_week_streak_fed():
+    """Charcoal/crimson 'nine red weeks' strip: Kraken XBT/USD Monday-open to Sunday-close changes, Sept. 28 to
+    Dec. 6, 2026 (frozen daily candles in tools/data), plus the Dec. 9 FOMC tile with CME FedWatch's 94.6% odds of a
+    quarter-point hike (CME Group, Dec. 4, 2026). No logos."""
+    import datetime as _dt
+    rows = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1d-sep28-dec7-2026.json").read_text())["result"]["XXBTZUSD"]
+    wk = {}
+    for r in rows:
+        t = _dt.datetime.fromtimestamp(r[0], _dt.UTC)
+        wk.setdefault((t - _dt.timedelta(days=t.weekday())).date(), []).append(r)
+    weeks = [(m, (float(rs[-1][4]) / float(rs[0][1]) - 1) * 100) for m, rs in sorted(wk.items()) if len(rs) == 7]
+    base = gradient_bg(top=(38, 20, 24), bottom=(14, 10, 12))
+    d = Draw(base)
+    ink, mute, red, green = (254, 242, 242), (214, 180, 184), (239, 68, 68), (34, 197, 94)
+    d.text((22, 16), "Nine losing weeks in a row", font=font(FONT_B, 22), fill=ink)
+    d.text((22, 46), "Bitcoin's weekly change on Kraken, Monday open to Sunday close", font=font(FONT_R, 12), fill=mute)
+    x0, x1, yz = 30, 410, 112
+    lo = min(p for _, p in weeks)
+    scale = 175 / abs(lo)
+    bw = (x1 - x0) / len(weeks)
+    d.line([(x0 - 6, yz), (x1 + 4, yz)], fill=(120, 90, 96), width=1)
+    for i, (m, p) in enumerate(weeks):
+        bx = x0 + i * bw + 5
+        h = max(3, abs(p) * scale)
+        last = i == len(weeks) - 1
+        col = green if p >= 0 else ((247, 147, 26) if last else red)
+        if p >= 0: d.rectangle([bx, yz - h, bx + bw - 10, yz], fill=col)
+        else: d.rectangle([bx, yz, bx + bw - 10, yz + h], fill=col)
+        t = f"{p:+.1f}%"
+        f_ = font(FONT_B, 10 if not last else 12)
+        tw = d.textlength(t, font=f_)
+        ty = (yz - h - 16) if p >= 0 else (yz + h + 4)
+        d.text((bx + (bw - 10) / 2 - tw / 2, ty), t, font=f_, fill=ink)
+        lab = m.strftime("%b %d").replace(" 0", " ")
+        tw = d.textlength(lab, font=font(FONT_R, 9))
+        d.text((bx + (bw - 10) / 2 - tw / 2, yz - 14 if p < 0 else yz + 4), lab, font=font(FONT_R, 9), fill=mute)
+    # right: Fed tile
+    d.rounded_rectangle([432, 80, 622, 236], radius=14, fill=(247, 147, 26))
+    d.text((448, 92), "FED DECISION · WED DEC. 9", font=font(FONT_B, 10), fill=(67, 20, 7))
+    d.text((446, 110), "94.6%", font=font(FONT_B, 40), fill=(255, 255, 255))
+    d.text((448, 160), "odds of a quarter-point", font=font(FONT_B, 12), fill=(67, 20, 7))
+    d.text((448, 178), "hike to 4.00%-4.25%", font=font(FONT_B, 12), fill=(67, 20, 7))
+    d.text((448, 206), "CME FedWatch, Dec. 4", font=font(FONT_R, 10), fill=(67, 20, 7))
+    d.rounded_rectangle([432, 246, 622, 316], radius=12, fill=(30, 18, 20), outline=(100, 60, 66), width=1)
+    d.text((446, 254), "Weekend low (Kraken)", font=font(FONT_R, 11), fill=mute)
+    d.text((446, 272), "$40,702", font=font(FONT_B, 24), fill=ink)
+    d.text((20, 330), "Sources: Kraken XBT/USD daily candles (UTC weeks); CME Group, Dec. 4, 2026; streak record: CoinDesk, Dec. 7, 2026", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Kraken XBT/USD daily OHLC, Sept. 28 to Dec. 6, 2026", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440", "credit": "Kraken"},
+        {"file": "CME Group: A 94.6% hike probability sets the stage for the Fed and CPI", "license": "Facts cited", "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html", "credit": "CME Group"},
+    ], "note": "Editorial chart from public market data; no logos."}
+
+
 BUILDERS = {
+    "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026": thumb_mstr_500_strc_split,
+    "bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026": thumb_btc_nine_week_streak_fed,
     "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026": thumb_bn254_tornado_warning,
     "espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026": thumb_pqsb_four_pools,
     "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026": thumb_hashprice_lows,
