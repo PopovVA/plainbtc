@@ -1,0 +1,66 @@
+title: Ethereum Foundation menyatakan kurva BN254 tidak aman; pool ETH Tornado Cash berkurang sekitar 12.926 ETH
+page_title: Ethereum Foundation: kurva BN254 kini tidak aman, pengguna Tornado Cash diminta menarik dana
+description: Ethereum Foundation pada 6 Desember 2026 mengatakan BN254, kurva di balik bukti Tornado Cash, harus dianggap tidak aman. Ethereum sendiri tidak berisiko. Pool ETH Tornado Cash berkurang sekitar 12.926 ETH dalam 10 jam.
+og_description: Peneliti Ethereum Foundation meminta pengguna Tornado Cash menarik dana dengan tenang dalam beberapa minggu ke depan setelah menyatakan kurva BN254 tidak aman, bahkan terhadap penyerang non-kuantum. ETH di dompet biasa tidak perlu tindakan apa pun. Vitalik Buterin mengatakan kriptografi validator "tidak lagi aman dengan nyaman".
+label: Keamanan
+summary: Ethereum Foundation mengatakan BN254, kurva yang dipakai Tornado Cash dan alat privasi lain, kini harus dianggap tidak aman, tetapi Ethereum sendiri dan ETH di dompet biasa tidak terdampak. Empat pool ETH Tornado Cash berkurang sekitar 12.926 ETH dalam 10 jam setelah peringatan itu.
+===
+
+Ethereum Foundation memperingatkan pada Minggu, 6 Desember, bahwa BN254, komponen kriptografi yang dipakai alat privasi Tornado Cash dan banyak sistem bukti tanpa pengetahuan (zero-knowledge), "kini harus dianggap tidak aman, termasuk terhadap penyerang klasik non-kuantum". Peringatan itu muncul dalam [tulisan blog](L1) peneliti yayasan Justin Drake dan Antonio Sanso serta unggahan di X pada pukul 14.12 UTC.
+
+Kalimat terpenting bagi pengguna biasa datang berikutnya: "Ethereum L1 tidak berisiko. ETH dan token yang disimpan di dompet biasa tidak terdampak dan tidak perlu tindakan apa pun."
+
+!takeaways
+- BN254 adalah kurva eliptik yang dipakai untuk memeriksa bukti zero-knowledge di Tornado Cash, RAILGUN, Privacy Pools, serta sejumlah rollup dan bridge. Yayasan mengatakan kurva ini kini harus dianggap tidak aman.
+- Menurut yayasan, jaringan utama Ethereum serta ETH atau token di dompet biasa tidak terdampak.
+- Pengguna Tornado Cash diminta menarik dana "dengan tenang" dalam beberapa minggu ke depan, satu transaksi per setoran, dan mewaspadai situs palsu serta layanan pemulihan palsu.
+- Empat pool ETH Tornado Cash di Ethereum turun dari sekitar 311.606 ETH pada 14.00 UTC menjadi sekitar 298.680 ETH pada 23.59 UTC, penurunan bersih sekitar 12.926 ETH, menurut pembacaan saldo on-chain oleh PlainBTC.
+
+## Apa itu BN254 dan mengapa penting
+
+Sebagian besar dompet kripto menandatangani transaksi dengan kurva lain, secp256k1, baik di Bitcoin maupun Ethereum. BN254 dipakai untuk bukti "berbasis pairing", jenis matematika yang memungkinkan aplikasi membuktikan sesuatu benar tanpa membuka detailnya. Tornado Cash memakainya agar orang bisa menyetor ETH lalu menariknya ke alamat baru tanpa kaitan publik di antara keduanya.
+
+Jika matematika di balik bukti itu cukup melemah, penyerang secara teori bisa memalsukan bukti dan menarik uang yang bukan miliknya. Tulisan itu tidak menjelaskan serangannya, tidak menyebut siapa yang menemukannya, dan tidak melaporkan kehilangan dana, catat [Decrypt](L2). Disebutkan bahwa "sebagian besar aplikasi Ethereum tetap tidak terdampak", tetapi rollup, bridge, dan aplikasi yang memakai bukti BN254 "di jaringan mana pun" sebaiknya "meninjau ulang pertahanan berlapis mereka".
+
+!figure:chart
+
+## Apa yang disampaikan kepada pengguna Tornado Cash
+
+Para peneliti meminta pengguna tidak panik. "Jangan panik dan jangan terburu-buru: penarikan adalah satu transaksi per setoran," tulis mereka. Saran mereka:
+
+- Tarik ke dompet yang Anda kendalikan.
+- Untuk privasi lebih baik, pakai alamat baru untuk setiap penarikan.
+- Jangan pernah membagikan note Anda, rahasia yang membuka setoran. Tidak ada pihak sah yang akan memintanya.
+- Waspadai situs palsu dan layanan pemulihan palsu, dan masukkan note hanya ke antarmuka Tornado Cash yang Anda percayai.
+
+Pengguna RAILGUN dan Privacy Pools, yang juga bergantung pada BN254, sebaiknya mengikuti arahan dari proyek-proyek tersebut, menurut tulisan itu.
+
+Saldo on-chain menunjukkan sebagian pengguna sudah mulai keluar. PlainBTC membaca saldo pool 0,1, 1, 10, dan 100 ETH milik Tornado Cash dari node Ethereum setiap jam. [Pool 100 ETH](L4), yang menampung sebagian besar dana, turun dari 283.200 ETH pada 14.00 UTC menjadi 271.400 ETH pada 23.59 UTC, setara bersih 118 setoran. Dengan harga ether di Kraken sekitar 1.434,77 dolar, sekitar 298.680 ETH yang masih tersisa di empat pool bernilai sekitar 428,5 juta dolar. Angka ini tidak mencakup pool token Tornado Cash maupun jaringan lain.
+
+!mid_cta
+
+## Vitalik Buterin memperluas peringatan
+
+Pada pukul 16.50 UTC, salah satu pendiri Ethereum Vitalik Buterin menulis di X bahwa BLS12-381, kurva di balik tanda tangan yang dipakai validator Ethereum untuk menyepakati blok, "mungkin sudah dalam jangkauan negara, bagaimanapun tidak lagi aman dengan nyaman", lapor [OnchainBeat](L3). Ia mengatakan BN254 bahkan sebelum ada serangan baru "hanya punya sekitar 78 bit keamanan" dan bisa turun ke sekitar 60 bit, "mungkin lebih, mungkin kurang", sehingga "aman untuk uang receh tetapi bisa dibobol dengan biaya sangat tinggi".
+
+Buterin tidak menyebut serangan atau peneliti tertentu dan mengatakan pandangannya sebagian berdasar pada "jaringan bisik-bisik". Ia menulis bahwa para pengembang sedang menyempurnakan "rencana yang lebih dipercepat lagi untuk transisi sederhana ke konsensus PQ", yaitu tanda tangan validator berbasis matematika hash pascakuantum. Ia tidak memberi tanggal dan tidak mengatakan dana di jaringan utama Ethereum berisiko saat ini.
+
+!figure:fact
+
+Peringatan ini muncul setelah sepekan kekhawatiran soal kriptografi. Pada 5 Desember, OpenAI dan Anthropic mengatakan peneliti mereka menemukan kelemahan di sebagian kriptografi internet, tetapi temuan itu bukan ancaman langsung bagi publik. Ether tetap naik pada Minggu dan diperdagangkan di sekitar 1.434 dolar di Kraken, naik sekitar 8% dalam 24 jam.
+
+## Apa artinya bagi Anda
+
+Jika Anda hanya menyimpan ETH atau token di dompet biasa atau di bursa, yayasan mengatakan Anda tidak perlu melakukan apa pun. Bahaya terbesar pekan ini adalah penipuan: pesan yang mendesak Anda "memigrasikan", "memperbarui", atau "memulihkan" dana lewat tautan. Abaikan saja. Jika Anda pernah memakai Tornado Cash, ikuti langkah di atas dengan santai dan jangan pernah mengetik note Anda di situs yang Anda buka dari iklan atau pesan langsung. Jika Anda pemula dan ingin membeli sedikit kripto, bursa teregulasi di AS seperti [Coinbase](REF) adalah salah satu titik awal yang umum. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah para peneliti atau perusahaan AI akan merilis detail kelemahan ini.
+- Arahan dari RAILGUN, Privacy Pools, dan rollup yang memakai BN254.
+- Rencana dan jaringan uji Ethereum untuk tanda tangan validator pascakuantum.
+
+!soft: Latar belakang: [OpenAI dan Anthropic: kelemahan enkripsi yang ditemukan AI bukan ancaman langsung](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

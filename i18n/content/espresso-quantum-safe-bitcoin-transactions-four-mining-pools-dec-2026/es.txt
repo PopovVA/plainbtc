@@ -1,0 +1,59 @@
+title: Cuatro grandes pools de minería de Bitcoin confirman las transacciones de prueba cuántico-seguras de Espresso
+page_title: Cuatro pools de minería de Bitcoin confirman transacciones PQSB cuántico-seguras de Espresso
+description: Siete transacciones con el diseño experimental cuántico-seguro de Espresso Systems entraron en los bloques 978.971 a 978.983 de Bitcoin el 6 de diciembre de 2026, minados por Foundry USA, F2Pool, AntPool y ViaBTC. No hizo falta un soft fork.
+og_description: Las transacciones Practical Quantum Safe Bitcoin (PQSB) de Espresso fueron minadas por cuatro pools que encontraron cerca del 70% de los bloques de Bitcoin la última semana. El diseño usa bloqueos de un solo uso basados en hashes con las reglas actuales, pero su código es experimental y no está auditado.
+label: Seguridad
+summary: Siete transacciones de Bitcoin creadas con el diseño experimental cuántico-seguro de Espresso Systems fueron minadas el 6 de diciembre por Foundry USA, F2Pool, AntPool y ViaBTC, pools que encontraron cerca del 70% de los bloques en la última semana. El diseño no requiere cambiar las reglas de Bitcoin, pero su código no está auditado.
+===
+
+Siete transacciones de Bitcoin creadas con un diseño experimental resistente a la computación cuántica de Espresso Systems fueron incluidas en bloques por cuatro de los mayores pools de minería de la red el domingo 6 de diciembre, informó [crypto.news](L1), citando una captura del PQSB Explorer compartida por Solid Intel. Las transacciones quedaron entre los bloques 978.971 y 978.983.
+
+Según [mempool.space](L3), Foundry USA minó el bloque 978.971 a las 04:48 UTC, y dos de las transacciones estaban en él. Después, F2Pool, AntPool y ViaBTC minaron los bloques 978.975, 978.976 y 978.979, con una cada uno. Las otras dos llegaron en bloques posteriores del mismo rango. No hizo falta cambiar las reglas de Bitcoin.
+
+!takeaways
+- Siete transacciones con el diseño Practical Quantum Safe Bitcoin (PQSB) de Espresso se minaron entre los bloques 978.971 y 978.983 el 6 de diciembre de 2026.
+- Foundry USA, F2Pool, AntPool y ViaBTC encontraron juntos 668 de 957 bloques, cerca del 69,8%, en la semana hasta el 6 de diciembre, según mempool.space.
+- El diseño funciona con las reglas actuales de Bitcoin, sin soft fork, bloqueando las monedas tras secretos de un solo uso basados en hashes.
+- El código de Espresso es experimental y no está auditado, y el equipo advierte que no se use con monedas que no puedas permitirte perder.
+
+## Qué es PQSB
+
+Hoy, bitcoin está protegido por firmas digitales basadas en curvas elípticas. Un ordenador cuántico lo bastante grande podría, en teoría, deducir la clave privada a partir de una clave pública. Esa preocupación ha crecido este mes tras las advertencias de la NSA y de laboratorios de IA sobre la criptografía en general.
+
+PQSB, siglas de Practical Quantum Safe Bitcoin, es un diseño de investigación de Ben Fisch, profesor de Yale y consejero delegado de Espresso, Benedikt Bünz, de la Universidad de Nueva York, y un investigador de Espresso conocido como "gets". En lugar de depender solo de una firma de curva elíptica, las monedas quedan bloqueadas tras secretos de un solo uso comprometidos con hashes, un tipo de matemática que no se sabe que los ordenadores cuánticos puedan romper rápido. Los investigadores estiman unos 150 bits de seguridad clásica mientras las monedas no se gastan.
+
+!figure:chart
+
+## Dos versiones, dos caminos hacia un bloque
+
+El artículo describe dos versiones, según crypto.news. La versión "legacy" apunta a 124 bits de resistencia a la falsificación mientras un pago espera en la mempool, pero su formato no es estándar, así que hay que enviarla directamente a un minero dispuesto. MARA Pool minó un gasto de ese tipo en el bloque 978.560. En un Apple M3 MacBook Pro, la firma tardó 17,1 segundos de media.
+
+La versión SegWit cumple las reglas normales de retransmisión de Bitcoin Core, así que los nodos comunes pueden reenviarla como cualquier otro pago. El 4 de diciembre, Espresso confirmó que un gasto inusual detectado por Mononaut, desarrollador de mempool.space, y minado por Luxor en el bloque 978.456, era su prueba.
+
+La lista pública de bloques no muestra qué versión usaron las transacciones del 6 de diciembre ni quién las envió, señaló [Coindoo](L2). Si usaron la versión SegWit, llegaron a los mayores pools por la vía normal: esos cuatro pools encontraron 668 de los últimos 957 bloques, según los [datos de minería de mempool.space](L5).
+
+!mid_cta
+
+!figure:fact
+
+## Límites y advertencias
+
+Cada bloqueo solo puede gastarse una vez. "Reutilizar direcciones no es seguro", escribieron los investigadores. El [repositorio de GitHub](L4) de Espresso califica el software de experimental y no auditado, y el equipo ha dicho que guarda los secretos sin cifrar, así que no está pensado para proteger grandes cantidades. Los investigadores también dicen que "no sustituye a un soft fork poscuántico limpio".
+
+Otros equipos trabajan en el mismo problema. Fireblocks publicó un formato Post-Quantum Bitcoin el 1 de diciembre, y nueve desarrolladores de Bitcoin, entre ellos Pieter Wuille y Matt Corallo, se han fijado finales de enero de 2027 para redactar propuestas de actualización poscuántica. Bitcoin cotizaba cerca de 46.500 dólares en Kraken el domingo por la tarde, alrededor de un 8% más en 24 horas.
+
+## Qué significa para ti
+
+Nada de esto exige que los poseedores normales de bitcoin hagan algo, y ningún monedero popular ofrece hoy PQSB. Desconfía de quien venda un monedero "cuántico-seguro" o te pida mover monedas mediante un enlace: esto es investigación experimental, no un producto. Si eres nuevo y quieres empezar con poco, un exchange regulado de EE. UU. como [Coinbase](REF) es una opción habitual. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Si Espresso revela quién envió las transacciones del 6 de diciembre y qué versión usaron.
+- Una auditoría independiente del código PQSB.
+- Las propuestas poscuánticas de los desarrolladores de Bitcoin, previstas para finales de enero de 2027.
+
+!soft: Relacionado: [Los desarrolladores de Bitcoin Core apuntan a propuestas poscuánticas para enero de 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart",
+    "file": "chart-bitcoin-mining-pool-share-week-to-dec-6-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Bar chart of Bitcoin mining pool shares in the week to Dec. 6, 2026: AntPool 21.8%, Foundry USA 21.0%, F2Pool 17.7% and ViaBTC 9.3%, together about 69.8% of 957 blocks",
+      "es": "Gráfico de barras con la cuota de bloques de Bitcoin por pool en la semana hasta el 6 de diciembre de 2026: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7% y ViaBTC 9,3%, en total cerca del 69,8% de 957 bloques",
+      "pt": "Gráfico de barras com a fatia de blocos do Bitcoin por pool na semana até 6 de dezembro de 2026: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7% e ViaBTC 9,3%, juntos cerca de 69,8% de 957 blocos",
+      "fr": "Graphique en barres des parts de blocs Bitcoin par pool sur la semaine au 6 décembre 2026 : AntPool 21,8 %, Foundry USA 21,0 %, F2Pool 17,7 % et ViaBTC 9,3 %, soit environ 69,8 % de 957 blocs",
+      "de": "Balkendiagramm der Bitcoin-Blockanteile nach Mining-Pool in der Woche bis 6. Dezember 2026: AntPool 21,8 %, Foundry USA 21,0 %, F2Pool 17,7 % und ViaBTC 9,3 %, zusammen rund 69,8 % von 957 Blöcken",
+      "ru": "Столбчатая диаграмма долей майнинг-пулов в блоках Bitcoin за неделю по 6 декабря 2026 года: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7% и ViaBTC 9,3%, вместе около 69,8% из 957 блоков",
+      "tr": "6 Aralık 2026'ya kadarki haftada madencilik havuzlarının Bitcoin blok paylarını gösteren çubuk grafik: AntPool %21,8, Foundry USA %21,0, F2Pool %17,7 ve ViaBTC %9,3; toplam 957 bloğun yaklaşık %69,8'i",
+      "id": "Grafik batang pangsa blok Bitcoin per pool penambangan dalam sepekan hingga 6 Desember 2026: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7%, dan ViaBTC 9,3%, bersama sekitar 69,8% dari 957 blok",
+      "ja": "2026年12月6日までの1週間のビットコインのマイニングプール別ブロックシェアの棒グラフ：AntPool 21.8%、Foundry USA 21.0%、F2Pool 17.7%、ViaBTC 9.3%で、合計957ブロックの約69.8%",
+      "ko": "2026년 12월 6일까지 1주일간 비트코인 채굴 풀별 블록 점유율 막대 그래프: 앤트풀 21.8%, 파운드리 USA 21.0%, F2풀 17.7%, 비아BTC 9.3%로 합계 957개 블록의 약 69.8%"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "es": "Gráfico: PlainBTC, datos: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "pt": "Gráfico: PlainBTC, dados: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "fr": "Graphique : PlainBTC, données : mempool.space mining pools, past week, read Dec. 6, 2026",
+      "de": "Chart: PlainBTC, Daten: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "ru": "График: PlainBTC, данные: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "tr": "Grafik: PlainBTC, veri: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "id": "Grafik: PlainBTC, data: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "ja": "チャート: PlainBTC、データ: mempool.space mining pools, past week, read Dec. 6, 2026",
+      "ko": "차트: PlainBTC, 데이터: mempool.space mining pools, past week, read Dec. 6, 2026"
+    }
+  },
+  {
+    "id": "fact",
+    "file": "timeline-espresso-pqsb-spends-on-bitcoin-mainnet.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Timeline of Espresso PQSB spends on Bitcoin mainnet: Luxor mined a SegWit spend in block 978,456 on Dec. 4, MARA Pool mined a legacy spend in block 978,560, and on Dec. 6 Foundry USA, F2Pool, AntPool and ViaBTC mined seven spends in blocks 978,971 to 978,983",
+      "es": "Cronología de los gastos PQSB de Espresso en la red principal de Bitcoin: Luxor minó un gasto SegWit en el bloque 978.456 el 4 de diciembre, MARA Pool minó uno legacy en el bloque 978.560 y el 6 de diciembre Foundry USA, F2Pool, AntPool y ViaBTC minaron siete en los bloques 978.971 a 978.983",
+      "pt": "Linha do tempo dos gastos PQSB da Espresso na rede principal do Bitcoin: a Luxor minerou um gasto SegWit no bloco 978.456 em 4 de dezembro, a MARA Pool minerou um legacy no bloco 978.560 e, em 6 de dezembro, Foundry USA, F2Pool, AntPool e ViaBTC mineraram sete nos blocos 978.971 a 978.983",
+      "fr": "Chronologie des dépenses PQSB d'Espresso sur le réseau principal de Bitcoin : Luxor a miné une dépense SegWit au bloc 978 456 le 4 décembre, MARA Pool une dépense legacy au bloc 978 560, puis le 6 décembre Foundry USA, F2Pool, AntPool et ViaBTC en ont miné sept dans les blocs 978 971 à 978 983",
+      "de": "Zeitleiste der PQSB-Ausgaben von Espresso im Bitcoin-Mainnet: Luxor minte am 4. Dezember eine SegWit-Ausgabe in Block 978.456, MARA Pool eine Legacy-Ausgabe in Block 978.560, und am 6. Dezember minten Foundry USA, F2Pool, AntPool und ViaBTC sieben in den Blöcken 978.971 bis 978.983",
+      "ru": "Хронология PQSB-транзакций Espresso в основной сети Bitcoin: 4 декабря Luxor добыл SegWit-транзакцию в блоке 978 456, MARA Pool добыл legacy-транзакцию в блоке 978 560, а 6 декабря Foundry USA, F2Pool, AntPool и ViaBTC включили семь транзакций в блоки с 978 971 по 978 983",
+      "tr": "Espresso PQSB harcamalarının Bitcoin ana ağındaki zaman çizelgesi: Luxor 4 Aralık'ta 978.456 numaralı blokta bir SegWit harcaması kazdı, MARA Pool 978.560 numaralı blokta bir legacy harcama kazdı ve 6 Aralık'ta Foundry USA, F2Pool, AntPool ve ViaBTC 978.971 ile 978.983 arasındaki bloklarda yedi harcama kazdı",
+      "id": "Linimasa transaksi PQSB Espresso di mainnet Bitcoin: Luxor menambang transaksi SegWit di blok 978.456 pada 4 Desember, MARA Pool menambang transaksi legacy di blok 978.560, dan pada 6 Desember Foundry USA, F2Pool, AntPool, serta ViaBTC menambang tujuh transaksi di blok 978.971 hingga 978.983",
+      "ja": "ビットコインのメインネットでのEspresso PQSB送金の時系列：12月4日にLuxorがブロック978,456でSegWit版を採掘、MARA Poolがブロック978,560でレガシー版を採掘、12月6日にFoundry USA、F2Pool、AntPool、ViaBTCがブロック978,971〜978,983で7件を採掘",
+      "ko": "비트코인 메인넷의 에스프레소 PQSB 거래 타임라인: 12월 4일 럭서가 블록 978,456에서 SegWit 거래를 채굴했고, MARA 풀이 블록 978,560에서 레거시 거래를 채굴했으며, 12월 6일 파운드리 USA, F2풀, 앤트풀, 비아BTC가 블록 978,971~978,983에서 7건을 채굴"
+    },
+    "caption": {
+      "en": "Source: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "es": "Fuente: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "pt": "Fonte: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "fr": "Source : crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "de": "Quelle: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "ru": "Источник: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "tr": "Kaynak: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "id": "Sumber: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "ja": "出典: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026",
+      "ko": "출처: crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026"
+    }
+  }
+]

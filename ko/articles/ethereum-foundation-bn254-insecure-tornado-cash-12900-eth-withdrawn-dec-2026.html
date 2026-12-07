@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.ad75349a4e.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (한국어)" href="/ko/feed.xml">
+  <title>이더리움 재단, BN254 곡선 이제 안전하지 않다며 토네이도 캐시 사용자에 출금 권고 | PlainBTC</title>
+  <meta name="description" content="이더리움 재단은 2026년 12월 6일 토네이도 캐시 증명에 쓰이는 BN254 곡선을 안전하지 않은 것으로 간주해야 한다고 밝혔다. 이더리움 자체는 위험하지 않다. 토네이도 캐시의 ETH 풀은 10시간 동안 약 12,926 ETH 줄었다.">
+  <link rel="canonical" href="https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="이더리움 재단 &quot;BN254 곡선은 안전하지 않다&quot;… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져">
+  <meta property="og:description" content="이더리움 재단 연구원들은 BN254 곡선이 양자 컴퓨터가 아닌 공격자에게도 안전하지 않다고 밝히며 토네이도 캐시 사용자들에게 앞으로 몇 주 동안 차분하게 출금하라고 권고했다. 일반 지갑의 ETH는 아무 조치도 필요 없다. 비탈릭 부테린은 검증자 암호가 &quot;더 이상 넉넉하게 안전하지 않다&quot;고 말했다.">
+  <meta property="og:url" content="https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:modified_time" content="2026-12-06">
+  <meta property="article:section" content="보안">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="이더리움 재단 &quot;BN254 곡선은 안전하지 않다&quot;… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PlainBTCnews">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026-v2.jpg">
+  <meta name="twitter:title" content="이더리움 재단 &quot;BN254 곡선은 안전하지 않다&quot;… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져">
+  <meta name="twitter:description" content="이더리움 재단 연구원들은 BN254 곡선이 양자 컴퓨터가 아닌 공격자에게도 안전하지 않다고 밝히며 토네이도 캐시 사용자들에게 앞으로 몇 주 동안 차분하게 출금하라고 권고했다. 일반 지갑의 ETH는 아무 조치도 필요 없다. 비탈릭 부테린은 검증자 암호가 &quot;더 이상 넉넉하게 안전하지 않다&quot;고 말했다.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "이더리움 재단 \"BN254 곡선은 안전하지 않다\"… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져",
+    "name": "이더리움 재단, BN254 곡선 이제 안전하지 않다며 토네이도 캐시 사용자에 출금 권고 | PlainBTC",
+    "description": "이더리움 재단은 2026년 12월 6일 토네이도 캐시 증명에 쓰이는 BN254 곡선을 안전하지 않은 것으로 간주해야 한다고 밝혔다. 이더리움 자체는 위험하지 않다. 토네이도 캐시의 ETH 풀은 10시간 동안 약 12,926 ETH 줄었다.",
+    "datePublished": "2026-12-06T12:00:00+00:00",
+    "dateModified": "2026-12-06T12:00:00+00:00",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/PlainBTCnews"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026"
+    },
+    "url": "https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "보안",
+    "isAccessibleForFree": true,
+    "inLanguage": "ko"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://plainbtc.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "이더리움 재단 \"BN254 곡선은 안전하지 않다\"… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져",
+        "item": "https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="메뉴">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ko/#articles">기사</a>
+        <a href="/ko/#guides">가이드</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="이 페이지에서" data-nl="새 글을 이메일로 받아보세요" data-nl-cta="구독하기" data-close="닫기">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ko/#articles">기사</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">보안</div>
+        <h1>이더리움 재단 "BN254 곡선은 안전하지 않다"… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져</h1>
+        <div class="meta">게시일 <time datetime="2026-12-06">2026년 12월 6일</time> · PlainBTC · 미국<span class="meta-read"> · 약 5분 소요</span></div>
+        <nav class="coin-chips" aria-label="시세"><a class="coin-chip" href="/ko/prices/ethereum" data-chip="ETH"><img class="coin-logo" src="/assets/img/coins/eth.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">오늘의 이더리움 시세</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="공유">
+          <span class="share-label">공유</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Fethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%20%EC%9E%AC%EB%8B%A8%20%22BN254%20%EA%B3%A1%EC%84%A0%EC%9D%80%20%EC%95%88%EC%A0%84%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8B%A4%22%E2%80%A6%20%ED%86%A0%EB%84%A4%EC%9D%B4%EB%8F%84%20%EC%BA%90%EC%8B%9C%20ETH%20%ED%92%80%EC%97%90%EC%84%9C%20%EC%95%BD%2012%2C926%20ETH%20%EB%B9%A0%EC%A0%B8" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Fethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" data-copied="링크를 복사했습니다" aria-label="링크 복사" title="링크 복사" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026-v2.jpg" width="1200" height="630" alt="이더리움 재단 &quot;BN254 곡선은 안전하지 않다&quot;… 토네이도 캐시 ETH 풀에서 약 12,926 ETH 빠져" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>이더리움 재단은 12월 6일 일요일, 프라이버시 도구 토네이도 캐시와 많은 영지식 증명 시스템이 쓰는 암호 요소 BN254를 "이제 양자가 아닌 고전적 공격자에 대해서도 안전하지 않은 것으로 간주해야 한다"고 경고했다. 경고는 재단 연구원 저스틴 드레이크와 안토니오 산소의 <a href="https://blog.ethereum.org/2026/12/06/bn254-security-warning" target="_blank" rel="noopener">블로그 글</a>과 14시 12분(UTC) X 게시물로 나왔다.</p>
+      <p>일반 사용자에게 가장 중요한 문장은 그다음에 나왔다. "이더리움 L1은 위험하지 않다. 일반 지갑에 보관된 ETH와 토큰은 영향을 받지 않으며 아무 조치도 필요 없다."</p>
+
+      <div class="takeaways">
+        <h2>핵심 요약</h2>
+        <ul>
+          <li>BN254는 토네이도 캐시, RAILGUN, Privacy Pools, 일부 롤업과 브리지에서 영지식 증명을 검증하는 데 쓰이는 타원곡선이다. 재단은 이제 안전하지 않은 것으로 간주해야 한다고 밝혔다.</li>
+          <li>재단에 따르면 이더리움 메인넷과 일반 지갑의 ETH나 토큰은 영향을 받지 않는다.</li>
+          <li>토네이도 캐시 사용자들은 앞으로 몇 주 동안 입금 1건당 거래 1건으로 "차분하게" 출금하고, 가짜 사이트와 가짜 복구 서비스를 조심하라는 권고를 받았다.</li>
+          <li>PlainBTC가 온체인 잔액을 읽은 결과, 이더리움의 토네이도 캐시 ETH 풀 4곳은 14시(UTC) 약 311,606 ETH에서 23시 59분 약 298,680 ETH로 줄어 순감소가 약 12,926 ETH였다.</li>
+        </ul>
+      </div>
+
+      <h2>BN254란 무엇이고 왜 중요한가</h2>
+      <p>대부분의 암호화폐 지갑은 비트코인과 이더리움 모두에서 secp256k1이라는 다른 곡선으로 거래에 서명한다. BN254는 "페어링 기반" 증명에 쓰이는데, 앱이 세부 내용을 드러내지 않고도 어떤 사실이 참임을 증명하게 해 주는 수학이다. 토네이도 캐시는 이를 이용해 사람들이 ETH를 입금한 뒤 두 주소 사이의 공개적 연결 없이 새 주소로 출금할 수 있게 한다.</p>
+      <p>이런 증명의 수학이 충분히 약해지면 공격자가 이론적으로 증명을 위조해 남의 돈을 출금할 수 있다. <a href="https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw" target="_blank" rel="noopener">디크립트</a>에 따르면 글은 공격 방식이나 발견자를 밝히지 않았고 자금 손실도 보고하지 않았다. 글은 "대부분의 이더리움 애플리케이션은 영향을 받지 않는다"면서도 BN254 증명을 쓰는 롤업, 브리지, 앱은 "어느 체인에서든" "심층 방어를 다시 점검해야 한다"고 밝혔다.</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026/chart-tornado-cash-eth-pools-balance-dec-6-2026.webp" width="1200" height="630" alt="2026년 12월 6일 이더리움의 토네이도 캐시 ETH 풀 4곳에 예치된 ETH 추이를 보여주는 꺾은선 그래프. BN254 경고 이후 14시(UTC) 약 311,606 ETH에서 23시 59분 약 298,680 ETH로 감소" loading="lazy" decoding="async">
+        <figcaption>차트: PlainBTC, 데이터: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026</figcaption>
+      </figure>
+
+      <h2>토네이도 캐시 사용자에게 전한 내용</h2>
+      <p>연구원들은 당황하지 말라고 당부했다. "당황하지도, 서두르지도 마라. 출금은 입금 1건당 거래 1건이다"라고 썼다. 권고 사항은 다음과 같다.</p>
+      <ul>
+        <li>본인이 관리하는 지갑으로 출금한다.</li>
+        <li>프라이버시를 높이려면 출금할 때마다 새 주소를 쓴다.</li>
+        <li>입금을 여는 비밀 정보인 노트를 절대 공유하지 않는다. 정당한 상대라면 노트를 요구하지 않는다.</li>
+        <li>가짜 사이트와 가짜 복구 서비스가 나타날 것으로 예상하고, 노트는 신뢰하는 토네이도 캐시 인터페이스에만 입력한다.</li>
+      </ul>
+      <p>역시 BN254에 의존하는 RAILGUN과 Privacy Pools 사용자는 각 프로젝트의 안내를 따라야 한다고 글은 밝혔다.</p>
+      <p>온체인 잔액을 보면 일부 사용자는 이미 빠져나가고 있다. PlainBTC는 토네이도 캐시의 0.1, 1, 10, 100 ETH 풀 잔액을 매시간 이더리움 노드에서 읽었다. 자금 대부분이 모인 <a href="https://etherscan.io/address/0xA160cdAB225685dA1d56aa342Ad8841c3b53f291" target="_blank" rel="noopener">100 ETH 풀</a>은 14시(UTC) 283,200 ETH에서 23시 59분 271,400 ETH로 줄었는데, 순으로 입금 118건에 해당한다. 크라켄의 이더 가격 약 1,434.77달러로 환산하면 4개 풀에 남은 약 298,680 ETH의 가치는 약 4억 2,850만 달러다. 이 수치에는 토네이도 캐시의 토큰 풀과 다른 네트워크는 포함되지 않았다.</p>
+
+      <h2>비탈릭 부테린, 경고 범위를 넓히다</h2>
+      <p><a href="https://onchainbeat.com/news/2026/12/vitalik-buterin-says-bls12-381-is-no-longer-comfortably-safe/" target="_blank" rel="noopener">OnchainBeat</a>에 따르면 이더리움 공동 창업자 비탈릭 부테린은 16시 50분(UTC) X에 이더리움 검증자들이 블록에 합의할 때 쓰는 서명의 바탕인 BLS12-381 곡선이 "어쩌면 국가 수준이면 닿을 수 있고, 어쨌든 더 이상 넉넉하게 안전하지 않다"고 썼다. 그는 BN254가 새로운 공격 이전에도 "약 78비트 보안에 불과했다"며 약 60비트로, "더 높을 수도, 낮을 수도 있지만", 떨어질 수 있다고 했다. 그래서 "잔돈에는 안전하지만 매우 큰 비용을 들이면 깨질 수 있다"는 것이다.</p>
+      <p>부테린은 특정 공격이나 연구자를 거론하지 않았고, 자신의 판단이 부분적으로 "물밑 정보망"에 근거한다고 말했다. 그는 개발자들이 "PQ 합의로의 최소한의 전환을 한층 더 앞당기는 계획"을 다듬고 있다고 썼다. 양자 내성을 갖춘 해시 기반 수학으로 만든 검증자 서명을 뜻한다. 시점은 밝히지 않았고, 이더리움 메인넷의 자금이 지금 위험하다고 말하지도 않았다.</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026/fact-bn254-about-78-bits-of-security.webp" width="1200" height="630" alt="팩트 카드: 비탈릭 부테린은 BN254 곡선이 새로운 공격 이전에도 약 78비트 보안에 불과했고 약 60비트까지 떨어질 수 있다며, 잔돈에는 안전하지만 매우 큰 비용을 들이면 깨질 수 있다고 말했다" loading="lazy" decoding="async">
+        <figcaption>출처: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat</figcaption>
+      </figure>
+
+      <p>이번 경고는 암호 기술을 둘러싼 우려가 이어진 한 주 끝에 나왔다. 12월 5일 OpenAI와 앤트로픽은 자사 연구원들이 인터넷 암호의 일부에서 약점을 찾았지만 대중에게 즉각적인 위협은 아니라고 밝혔다. 그럼에도 이더는 일요일 상승해 크라켄에서 약 1,434달러에 거래됐고, 24시간 동안 약 8% 올랐다.</p>
+      <h2>나에게 어떤 의미인가</h2>
+      <p>ETH나 토큰을 일반 지갑이나 거래소에 보관만 하고 있다면, 재단에 따르면 아무것도 할 필요가 없다. 이번 주 가장 큰 위험은 사기다. 링크를 통해 자금을 "이전", "업그레이드", "복구"하라고 재촉하는 메시지는 무시하자. 토네이도 캐시를 써 본 적이 있다면 위의 절차를 자신의 속도에 맞춰 따르고, 광고나 다이렉트 메시지로 연 사이트에는 절대 노트를 입력하지 말자. 초보자로서 소액의 암호화폐를 사고 싶다면 코인베이스 같은 미국 규제 거래소가 흔한 출발점 중 하나다. 이 글은 투자 조언이 아니다.</p>
+      <h2>앞으로 지켜볼 점</h2>
+      <ul>
+        <li>연구자나 AI 기업이 약점의 세부 내용을 공개할지 여부.</li>
+        <li>RAILGUN, Privacy Pools, BN254를 쓰는 롤업의 안내.</li>
+        <li>양자 내성 검증자 서명을 위한 이더리움의 계획과 테스트넷.</li>
+      </ul>
+
+      <p class="soft-guide">배경: <a href="/ko/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026">OpenAI와 앤트로픽 "AI가 찾은 암호 약점, 즉각적 위협은 아니다"</a></p>
+
+      <div class="cta">
+        <h2>초보자를 위한 가이드를 더 보시겠어요?</h2>
+        <p>이 페이지에서 뉴스레터를 구독하거나 아래 PlainBTC 커뮤니티에 참여해 보세요. 관련 기사는 그 아래에 있습니다.</p>
+      </div>
+
+      <div class="disclosure">
+        <strong>투자 조언이 아닙니다.</strong> 이 기사는 정보 제공과 교육만을 목적으로 합니다. 투자, 거래, 법률 또는 세무 조언이 아닙니다. 암호화폐는 변동성이 크며 원금을 잃을 수 있습니다. 직접 조사하시고, 금융 결정을 내리기 전에 필요하면 자격을 갖춘 전문가와 상담하세요.
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="PlainBTC 후원">
+        <p>도움이 되셨나요? PlainBTC는 유료 장벽과 과장 없이 운영되는 무료 독립 미디어입니다. 응원하고 싶으시다면 커피 한 잔을 사 주세요.</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ 커피 사 주기</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="커뮤니티 링크">
+        <h2>커뮤니티에 참여하세요</h2>
+        <p>뉴스, 초보 질문, 설문: Discord·Facebook·X에서 PlainBTC를 팔로우하세요.</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">새 글을 이메일로 받아보세요</h2>
+        <p>초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스를 글이 올라올 때마다 이메일로 보내드립니다. 스팸 없이, 언제든 구독 해지할 수 있습니다.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="거의 끝났습니다. 받은편지함에서 확인 링크를 눌러 주세요." data-invalid="올바른 이메일 주소를 입력해 주세요." data-rate="시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요." data-error="문제가 발생했습니다. 다시 시도해 주세요." data-sending="전송 중…">
+          <input type="hidden" name="lang" value="ko">
+          <input type="hidden" name="source" value="/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">이메일 주소</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">구독하기</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">이메일 주소는 PlainBTC 새 글 알림 발송에만 사용합니다. 확인 절차가 필요합니다. <a href="/ko/disclosure">개인정보 안내</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="관련 기사">
+        <h2>관련 기사</h2>
+        <ul>
+          <li><a href="/ko/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026">OpenAI·Anthropic "AI가 찾은 암호 약점, 당장의 위협 아니다"…비트코인 4만5000달러 근처로 반등</a></li>
+          <li><a href="/ko/articles/starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026">스타크웨어 CEO, AI의 암호 키 공격 소문에 지갑 보안 3가지 조언… STRK 64% 급등</a></li>
+          <li><a href="/ko/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026">코인베이스, 양자 내성 보호를 앞당기려 "Code Red" 선언… 주가는 약 10% 하락</a></li>
+          <li><a href="/ko/articles/espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026">비트코인 대형 채굴 풀 4곳, 에스프레소의 양자 내성 테스트 거래를 블록에 담다</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="출처">
+        <h2>출처</h2>
+        <ol>
+          <li><a href="https://blog.ethereum.org/2026/12/06/bn254-security-warning" target="_blank" rel="noopener">Ethereum Foundation Blog: A security warning about the BN254 curve (Justin Drake, Antonio Sanso)</a> (2026년 12월 6일)</li>
+          <li><a href="https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw" target="_blank" rel="noopener">Decrypt: Tornado Cash users told to 'calmly' withdraw funds as Ethereum Foundation flags BN254 flaw</a> (2026년 12월 6일)</li>
+          <li><a href="https://onchainbeat.com/news/2026/12/vitalik-buterin-says-bls12-381-is-no-longer-comfortably-safe/" target="_blank" rel="noopener">OnchainBeat: Vitalik Buterin says BLS12-381 is no longer comfortably safe</a> (2026년 12월 6일)</li>
+          <li><a href="https://etherscan.io/address/0xA160cdAB225685dA1d56aa342Ad8841c3b53f291" target="_blank" rel="noopener">Etherscan: Tornado Cash 100 ETH pool contract</a> (2026년 12월 6일)</li>
+          <li><a href="https://onchainbeat.com/news/2026/12/ethereum-foundation-warns-bn254-curve-is-now-insecure/" target="_blank" rel="noopener">OnchainBeat: Ethereum Foundation warns BN254 curve is now insecure</a> (2026년 12월 6일)</li>
+        </ol>
+        <p class="sources-note">출처 제목은 원문 언어로 표시됩니다.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ko/">홈</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+        <a href="/ko/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="커뮤니티 링크"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

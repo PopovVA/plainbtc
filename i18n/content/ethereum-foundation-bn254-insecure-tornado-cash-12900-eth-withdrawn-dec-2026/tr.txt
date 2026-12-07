@@ -1,0 +1,66 @@
+title: Ethereum Vakfı BN254 eğrisinin güvensiz olduğunu açıkladı; Tornado Cash ETH havuzlarından yaklaşık 12.926 ETH çıktı
+page_title: Ethereum Vakfı: BN254 eğrisi artık güvensiz, Tornado Cash kullanıcılarına çekim tavsiyesi
+description: Ethereum Vakfı 6 Aralık 2026'da Tornado Cash kanıtlarının dayandığı BN254 eğrisinin güvensiz kabul edilmesi gerektiğini söyledi. Ethereum'un kendisi risk altında değil. Tornado Cash'in ETH havuzları 10 saatte yaklaşık 12.926 ETH azaldı.
+og_description: Ethereum Vakfı araştırmacıları, BN254 eğrisinin kuantum dışı saldırganlara karşı bile güvensiz olduğunu belirttikten sonra Tornado Cash kullanıcılarına önümüzdeki haftalarda fonlarını sakin şekilde çekmelerini önerdi. Sıradan cüzdanlardaki ETH için bir şey yapmaya gerek yok. Vitalik Buterin doğrulayıcı kriptografisinin "artık rahatça güvenli olmadığını" söylüyor.
+label: Güvenlik
+summary: Ethereum Vakfı, Tornado Cash ve başka gizlilik araçlarının kullandığı BN254 eğrisinin artık güvensiz kabul edilmesi gerektiğini söyledi; ancak Ethereum'un kendisi ve sıradan cüzdanlardaki ETH etkilenmiyor. Tornado Cash'in dört ETH havuzu uyarıdan sonraki 10 saatte yaklaşık 12.926 ETH kaybetti.
+===
+
+Ethereum Vakfı 6 Aralık Pazar günü, gizlilik aracı Tornado Cash ile birçok sıfır bilgi kanıtı sisteminin kullandığı kriptografik yapı taşı BN254'ün "klasik, kuantum dışı saldırganlara karşı da dahil olmak üzere artık güvensiz kabul edilmesi gerektiği" uyarısını yaptı. Uyarı, vakıf araştırmacıları Justin Drake ve Antonio Sanso'nun bir [blog yazısında](L1) ve 14:12 UTC'de X'teki bir paylaşımda yer aldı.
+
+Sıradan kullanıcılar için en önemli cümle hemen ardından geldi: "Ethereum L1 risk altında değil. Sıradan cüzdanlarda tutulan ETH ve tokenlar etkilenmiyor ve herhangi bir işlem gerektirmiyor."
+
+!takeaways
+- BN254, Tornado Cash, RAILGUN, Privacy Pools ve bazı rollup ile köprülerde sıfır bilgi kanıtlarını doğrulamak için kullanılan bir eliptik eğri. Vakıf artık güvensiz kabul edilmesi gerektiğini söylüyor.
+- Vakfa göre Ethereum ana ağı ve normal cüzdanlardaki ETH ya da tokenlar etkilenmiyor.
+- Tornado Cash kullanıcılarına önümüzdeki haftalarda fonlarını "sakin şekilde", her yatırım için bir işlemle çekmeleri ve sahte siteler ile sahte kurtarma hizmetlerine karşı hazırlıklı olmaları söylendi.
+- PlainBTC'nin zincir üstü bakiye okumasına göre Tornado Cash'in Ethereum'daki dört ETH havuzu 14:00 UTC'deki yaklaşık 311.606 ETH'den 23:59 UTC'de yaklaşık 298.680 ETH'ye geriledi; net düşüş yaklaşık 12.926 ETH.
+
+## BN254 nedir ve neden önemli
+
+Çoğu kripto cüzdan, hem Bitcoin'de hem Ethereum'da işlemleri farklı bir eğriyle, secp256k1 ile imzalar. BN254 ise "eşleme tabanlı" kanıtlarda kullanılır; bu matematik, bir uygulamanın ayrıntıları göstermeden bir şeyin doğru olduğunu kanıtlamasını sağlar. Tornado Cash bunu, insanların ETH yatırıp daha sonra ikisi arasında herkese açık bir bağ olmadan yeni bir adrese çekebilmesi için kullanır.
+
+Bu kanıtların arkasındaki matematik yeterince zayıflarsa, bir saldırgan teoride sahte bir kanıt üretip kendisine ait olmayan parayı çekebilir. [Decrypt](L2)'in belirttiğine göre yazı saldırıyı tarif etmedi, kimin bulduğunu söylemedi ve fon kaybı bildirmedi. Yazıda "Ethereum uygulamalarının çoğunun etkilenmediği" ancak BN254 kanıtları kullanan rollup, köprü ve uygulamaların "hangi zincirde olursa olsun" "katmanlı savunmalarını yeniden incelemeleri" gerektiği belirtildi.
+
+!figure:chart
+
+## Tornado Cash kullanıcılarına ne söylendi
+
+Araştırmacılar paniğe kapılmamayı istedi. "Panik yapmayın, acele etmeyin: çekim, her yatırım için bir işlemdir," diye yazdılar. Tavsiyeleri:
+
+- Kontrolünüzdeki bir cüzdana çekin.
+- Daha fazla gizlilik için her çekimde yeni bir adres kullanın.
+- Bir yatırımın kilidini açan gizli bilgi olan notunuzu asla paylaşmayın. Meşru hiç kimse onu istemez.
+- Sahte siteler ve sahte kurtarma hizmetleri bekleyin; notunuzu yalnızca güvendiğiniz bir Tornado Cash arayüzüne girin.
+
+Yazıya göre BN254'e bağlı olan RAILGUN ve Privacy Pools kullanıcıları da bu projelerin yönlendirmelerini takip etmeli.
+
+Zincir üstü bakiyeler bazı kullanıcıların şimdiden çıktığını gösteriyor. PlainBTC, Tornado Cash'in 0,1, 1, 10 ve 100 ETH'lik havuzlarının bakiyelerini her saat bir Ethereum düğümünden okudu. Paranın çoğunu tutan [100 ETH havuzu](L4), 14:00 UTC'de 283.200 ETH iken 23:59 UTC'de 271.400 ETH'ye indi; bu net olarak 118 yatırıma denk geliyor. Kraken'deki yaklaşık 1.434,77 dolarlık ether fiyatıyla, dört havuzda kalan yaklaşık 298.680 ETH'nin değeri 428,5 milyon dolar civarındaydı. Bu rakamlara Tornado Cash'in token havuzları ve diğer ağlar dahil değil.
+
+!mid_cta
+
+## Vitalik Buterin uyarıyı genişletti
+
+Ethereum'un kurucu ortağı Vitalik Buterin 16:50 UTC'de X'te, Ethereum doğrulayıcılarının bloklarda uzlaşmak için kullandığı imzaların dayandığı BLS12-381 eğrisinin "belki bir devletin erişebileceği düzeyde, her halükârda artık rahatça güvenli değil" olduğunu yazdı, diye aktardı [OnchainBeat](L3). Buterin'e göre BN254 yeni bir saldırıdan önce bile "yalnızca yaklaşık 78 bit güvenliğe" sahipti ve yaklaşık 60 bite, "belki daha fazla, belki daha az", inebilir; bu da onu "bozuk para için güvenli, ama çok yüksek maliyetle kırılabilir" hale getiriyor.
+
+Buterin hiçbir saldırı ya da araştırmacı adı vermedi ve görüşünün kısmen "kulis ağlarına" dayandığını söyledi. Geliştiricilerin "PQ uzlaşmasına yalın bir geçiş için daha da hızlandırılmış planlar" üzerinde çalıştığını, yani kuantum sonrası, hash tabanlı matematiğe dayanan doğrulayıcı imzalarını yazdı. Tarih vermedi ve Ethereum ana ağındaki fonların bugün risk altında olduğunu söylemedi.
+
+!figure:fact
+
+Uyarılar, kriptografiyle ilgili endişelerle geçen bir haftanın ardından geldi. 5 Aralık'ta OpenAI ve Anthropic, araştırmacılarının internet kriptografisinin bir kısmında zayıflıklar bulduğunu ancak bunların kamu için acil bir tehdit olmadığını söyledi. Ether yine de Pazar günü yükseldi ve Kraken'de 24 saatte yaklaşık %8 artışla 1.434 dolar civarında işlem gördü.
+
+## Sizin için ne anlama geliyor
+
+Vakfa göre ETH ya da tokenlarınızı normal bir cüzdanda veya bir borsada tutuyorsanız hiçbir şey yapmanız gerekmiyor. Bu haftanın asıl tehlikesi dolandırıcılık: fonlarınızı bir bağlantı üzerinden "taşımanızı", "güncellemenizi" ya da "kurtarmanızı" isteyen mesajlar. Bunları görmezden gelin. Tornado Cash kullandıysanız yukarıdaki adımları kendi hızınızda izleyin ve notunuzu bir reklamdan ya da doğrudan mesajdan ulaştığınız bir siteye asla yazmayın. Yeniyseniz ve az miktarda kripto almak istiyorsanız, [Coinbase](REF) gibi ABD'de düzenlemeye tabi bir borsa yaygın bir başlangıç noktasıdır. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- Araştırmacıların ya da yapay zekâ şirketlerinin zayıflığın ayrıntılarını yayımlayıp yayımlamayacağını.
+- RAILGUN, Privacy Pools ve BN254 kullanan rollup'ların yönlendirmelerini.
+- Ethereum'un kuantum sonrası doğrulayıcı imzaları için planlarını ve test ağlarını.
+
+!soft: Arka plan: [OpenAI ve Anthropic, yapay zekânın bulduğu şifreleme zayıflıklarının acil bir tehdit olmadığını söylüyor](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

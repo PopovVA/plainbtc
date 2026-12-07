@@ -1,0 +1,59 @@
+title: Quatro grandes pools de mineração de Bitcoin confirmam transações de teste à prova de quântica da Espresso
+page_title: Quatro pools de mineração de Bitcoin confirmam transações PQSB da Espresso
+description: Sete transações com o design experimental à prova de computação quântica da Espresso Systems entraram nos blocos 978.971 a 978.983 do Bitcoin em 6 de dezembro de 2026, mineradas por Foundry USA, F2Pool, AntPool e ViaBTC. Não foi preciso soft fork.
+og_description: As transações Practical Quantum Safe Bitcoin (PQSB) da Espresso foram mineradas por quatro pools que encontraram cerca de 70% dos blocos do Bitcoin na última semana. O design usa travas de uso único baseadas em hash com as regras atuais, mas o código é experimental e não auditado.
+label: Segurança
+summary: Sete transações de Bitcoin criadas com o design experimental à prova de quântica da Espresso Systems foram mineradas em 6 de dezembro por Foundry USA, F2Pool, AntPool e ViaBTC, pools que encontraram cerca de 70% dos blocos na última semana. O design não exige mudar as regras do Bitcoin, mas o código não foi auditado.
+===
+
+Sete transações de Bitcoin criadas com um design experimental resistente à computação quântica da Espresso Systems foram incluídas em blocos por quatro dos maiores pools de mineração da rede no domingo, 6 de dezembro, informou o [crypto.news](L1), citando uma captura do PQSB Explorer compartilhada pela Solid Intel. As transações ficaram entre os blocos 978.971 e 978.983.
+
+Segundo o [mempool.space](L3), a Foundry USA minerou o bloco 978.971 às 04h48 UTC, e duas das transações estavam nele. Depois, F2Pool, AntPool e ViaBTC mineraram os blocos 978.975, 978.976 e 978.979, com uma cada. As outras duas entraram em blocos posteriores do mesmo intervalo. Não foi preciso mudar as regras do Bitcoin.
+
+!takeaways
+- Sete transações com o design Practical Quantum Safe Bitcoin (PQSB) da Espresso foram mineradas entre os blocos 978.971 e 978.983 em 6 de dezembro de 2026.
+- Foundry USA, F2Pool, AntPool e ViaBTC encontraram juntos 668 de 957 blocos, cerca de 69,8%, na semana até 6 de dezembro, segundo o mempool.space.
+- O design funciona com as regras atuais do Bitcoin, sem soft fork, travando as moedas atrás de segredos de uso único baseados em hash.
+- O código da Espresso é experimental e não auditado, e a equipe alerta para não usá-lo com moedas que você não pode perder.
+
+## O que é o PQSB
+
+Hoje, o bitcoin é protegido por assinaturas digitais baseadas em curvas elípticas. Um computador quântico grande o bastante poderia, em teoria, chegar à chave privada a partir de uma chave pública. Essa preocupação cresceu neste mês depois de alertas da NSA e de laboratórios de IA sobre criptografia em geral.
+
+PQSB, sigla de Practical Quantum Safe Bitcoin, é um design de pesquisa de Ben Fisch, professor de Yale e CEO da Espresso, Benedikt Bünz, da Universidade de Nova York, e um pesquisador da Espresso conhecido como "gets". Em vez de depender só de uma assinatura de curva elíptica, as moedas ficam travadas atrás de segredos de uso único comprometidos com hashes, um tipo de matemática que computadores quânticos não são conhecidos por quebrar rápido. Os pesquisadores estimam cerca de 150 bits de segurança clássica enquanto as moedas não são gastas.
+
+!figure:chart
+
+## Duas versões, dois caminhos até um bloco
+
+O artigo descreve duas versões, segundo o crypto.news. A versão "legacy" mira 124 bits de resistência à falsificação enquanto um pagamento espera na mempool, mas seu formato não é padrão, então precisa ser enviada direto a um minerador disposto. A MARA Pool minerou um gasto desse tipo no bloco 978.560. Em um Apple M3 MacBook Pro, a assinatura levou 17,1 segundos em média.
+
+A versão SegWit segue as regras normais de retransmissão do Bitcoin Core, então nós comuns podem repassá-la como qualquer outro pagamento. Em 4 de dezembro, a Espresso confirmou que um gasto incomum apontado por Mononaut, desenvolvedor do mempool.space, e minerado pela Luxor no bloco 978.456, era um teste seu.
+
+A lista pública de blocos não mostra qual versão as transações de 6 de dezembro usaram nem quem as enviou, observou o [Coindoo](L2). Se usaram a versão SegWit, chegaram aos maiores pools pelo caminho normal: esses quatro pools encontraram 668 dos últimos 957 blocos, segundo os [dados de mineração do mempool.space](L5).
+
+!mid_cta
+
+!figure:fact
+
+## Limites e alertas
+
+Cada trava só pode ser gasta uma vez. "Reutilizar endereços não é seguro", escreveram os pesquisadores. O [repositório no GitHub](L4) da Espresso classifica o software como experimental e não auditado, e a equipe disse que ele guarda segredos sem criptografia, então não serve para proteger grandes quantias. Os pesquisadores também dizem que ele "não substitui um soft fork pós-quântico limpo".
+
+Outras equipes trabalham no mesmo problema. A Fireblocks lançou um formato Post-Quantum Bitcoin em 1º de dezembro, e nove desenvolvedores do Bitcoin, entre eles Pieter Wuille e Matt Corallo, miram o fim de janeiro de 2027 para redigir propostas de atualização pós-quântica. O bitcoin era negociado perto de US$ 46.500 na Kraken no domingo à noite, alta de cerca de 8% em 24 horas.
+
+## O que isso significa para você
+
+Nada disso exige ação de quem simplesmente tem bitcoin, e nenhuma carteira popular oferece PQSB hoje. Desconfie de quem vende uma carteira "à prova de quântica" ou pede para você mover moedas por um link: isto é pesquisa experimental, não um produto. Se você é iniciante e quer começar com pouco, uma corretora regulada nos EUA como a [Coinbase](REF) é uma opção comum. Isto não é aconselhamento financeiro.
+
+## O que acompanhar
+
+- Se a Espresso vai revelar quem enviou as transações de 6 de dezembro e qual versão usaram.
+- Uma auditoria independente do código PQSB.
+- As propostas pós-quânticas dos desenvolvedores do Bitcoin, previstas para o fim de janeiro de 2027.
+
+!soft: Relacionado: [Desenvolvedores do Bitcoin Core miram propostas pós-quânticas até janeiro de 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

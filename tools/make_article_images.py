@@ -9855,7 +9855,149 @@ def build_strk_tips_dec6():
 
 
 
+BN_SLUG = "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026"
+PQSB_SLUG = "espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026"
+
+
+def build_bn254_tornado_dec6():
+    """Line chart of the summed ETH balance of Tornado Cash's four ETH pools (0.1/1/10/100 ETH) on Ethereum, hourly
+    from 14:00 UTC to 23:59 UTC Dec. 6, 2026 (eth_getBalance at the first block of each hour via eth.drpc.org, frozen
+    tools/data/tornado-eth-pools-dec6-2026.json). Fact card: BN254 ~78 bits (Vitalik Buterin on X, via OnchainBeat)."""
+    import datetime as _dt
+    import matplotlib.dates as _md
+    d = OUT / BN_SLUG
+    rows = json.loads((ROOT / "tools" / "data" / "tornado-eth-pools-dec6-2026.json").read_text())["rows"]
+    xs = [_dt.datetime.fromtimestamp(r["t"], _dt.timezone.utc) for r in rows]
+    ys = [r["0.1"] + r["1"] + r["10"] + r["100"] for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "ETH held in Tornado Cash's four ETH pools on Ethereum, Dec. 6, 2026 (UTC)")
+    ax.plot(xs, ys, color="#a78bfa", linewidth=2.6, marker="o", markersize=5)
+    ax.fill_between(xs, ys, min(ys) * 0.99, color="#a78bfa", alpha=0.12)
+    ax.annotate(f"14:00: {ys[0]:,.1f} ETH", (xs[0], ys[0]), xytext=(12, 14), textcoords="offset points",
+                color="#ddd6fe", fontsize=12, fontweight="bold")
+    ax.annotate(f"23:59: {ys[-1]:,.1f} ETH", (xs[-1], ys[-1]), xytext=(-190, -28), textcoords="offset points",
+                color="#fecaca", fontsize=12, fontweight="bold")
+    ax.axvline(_dt.datetime(2026, 12, 6, 14, 12, tzinfo=_dt.timezone.utc), color="#f7931a", linestyle="--", linewidth=1.2)
+    ax.text(_dt.datetime(2026, 12, 6, 14, 20, tzinfo=_dt.timezone.utc), min(ys) * 0.995, "BN254 warning 14:12", color="#fdba74", fontsize=10)
+    ax.set_ylim(min(ys) * 0.99, max(ys) * 1.01)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.xaxis.set_major_formatter(_md.DateFormatter("%H:%M"))
+    fig.text(0.01, 0.01, "Data: Ethereum mainnet balances of the 0.1, 1, 10 and 100 ETH pools, read hourly by PlainBTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-tornado-cash-eth-pools-balance-dec-6-2026")
+    fact = make_fact_card(
+        d / "fact-bn254-about-78-bits-of-security",
+        "BN254 curve · Vitalik Buterin, Dec. 6, 2026",
+        "~78 bits",
+        "BN254's security before any new attack; he says it might drop to around 60 bits: safe for pocket change, breakable at very high cost",
+        footer="Source: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of the ETH held in Tornado Cash's four ETH pools on Ethereum on Dec. 6, 2026, falling from about 311,606 ETH at 14:00 UTC to about 298,680 ETH at 23:59 UTC after the BN254 warning", {
+            "es": "Gráfico de líneas del ETH depositado en los cuatro fondos de ETH de Tornado Cash en Ethereum el 6 de diciembre de 2026, que baja de unos 311.606 ETH a las 14:00 UTC a unos 298.680 ETH a las 23:59 UTC tras el aviso sobre BN254",
+            "pt": "Gráfico de linha do ETH depositado nos quatro pools de ETH do Tornado Cash na Ethereum em 6 de dezembro de 2026, caindo de cerca de 311.606 ETH às 14h UTC para cerca de 298.680 ETH às 23h59 UTC após o alerta sobre o BN254",
+            "fr": "Graphique de l'ETH détenu dans les quatre pools ETH de Tornado Cash sur Ethereum le 6 décembre 2026, passé d'environ 311 606 ETH à 14 h UTC à environ 298 680 ETH à 23 h 59 UTC après l'alerte sur BN254",
+            "de": "Liniendiagramm der ETH in den vier ETH-Pools von Tornado Cash auf Ethereum am 6. Dezember 2026: Rückgang von rund 311.606 ETH um 14:00 UTC auf rund 298.680 ETH um 23:59 UTC nach der BN254-Warnung",
+            "ru": "Линейный график ETH в четырёх ETH-пулах Tornado Cash в сети Ethereum 6 декабря 2026 года: снижение примерно с 311 606 ETH в 14:00 UTC до примерно 298 680 ETH в 23:59 UTC после предупреждения о BN254",
+            "tr": "6 Aralık 2026'da Ethereum'daki dört Tornado Cash ETH havuzundaki ETH miktarının çizgi grafiği: BN254 uyarısının ardından 14:00 UTC'de yaklaşık 311.606 ETH'den 23:59 UTC'de yaklaşık 298.680 ETH'ye düştü",
+            "id": "Grafik garis jumlah ETH di empat pool ETH Tornado Cash di Ethereum pada 6 Desember 2026, turun dari sekitar 311.606 ETH pada 14.00 UTC menjadi sekitar 298.680 ETH pada 23.59 UTC setelah peringatan BN254",
+            "ja": "2026年12月6日、Ethereum上のTornado Cashの4つのETHプールに預けられたETHの推移を示す折れ線グラフ。BN254の警告後、14時（UTC）の約311,606 ETHから23時59分の約298,680 ETHに減少",
+            "ko": "2026년 12월 6일 이더리움의 토네이도 캐시 ETH 풀 4곳에 예치된 ETH 추이를 보여주는 꺾은선 그래프. BN254 경고 이후 14시(UTC) 약 311,606 ETH에서 23시 59분 약 298,680 ETH로 감소",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Vitalik Buterin says the BN254 curve had only about 78 bits of security before any new attack and might drop to around 60 bits, safe for pocket change but breakable at very high cost", {
+            "es": "Tarjeta: Vitalik Buterin dice que la curva BN254 tenía solo unos 78 bits de seguridad antes de cualquier ataque nuevo y podría bajar a unos 60 bits, segura para calderilla pero rompible con un coste muy alto",
+            "pt": "Cartão: Vitalik Buterin diz que a curva BN254 tinha só cerca de 78 bits de segurança antes de qualquer novo ataque e pode cair para uns 60 bits, segura para trocados mas quebrável a um custo muito alto",
+            "fr": "Fiche : selon Vitalik Buterin, la courbe BN254 n'offrait déjà qu'environ 78 bits de sécurité avant toute nouvelle attaque et pourrait tomber vers 60 bits, sûre pour de la petite monnaie mais cassable à très grand coût",
+            "de": "Faktenkarte: Laut Vitalik Buterin hatte die Kurve BN254 schon vor einem neuen Angriff nur etwa 78 Bit Sicherheit und könnte auf rund 60 Bit fallen, sicher für Kleingeld, aber mit sehr hohem Aufwand knackbar",
+            "ru": "Карточка: по словам Виталика Бутерина, кривая BN254 и до новой атаки давала лишь около 78 бит защиты и может опуститься примерно до 60 бит: годится для мелочи, но взламывается при очень больших затратах",
+            "tr": "Bilgi kartı: Vitalik Buterin'e göre BN254 eğrisi yeni bir saldırıdan önce bile yalnızca yaklaşık 78 bit güvenlik sunuyordu ve 60 bit civarına inebilir; bozuk para için güvenli, çok yüksek maliyetle kırılabilir",
+            "id": "Kartu fakta: Vitalik Buterin mengatakan kurva BN254 hanya memiliki sekitar 78 bit keamanan bahkan sebelum serangan baru dan bisa turun ke sekitar 60 bit, aman untuk uang receh tetapi bisa dibobol dengan biaya sangat tinggi",
+            "ja": "ファクトカード：Vitalik Buterin氏によると、BN254曲線は新たな攻撃以前から約78ビットの安全性しかなく、約60ビットまで下がる可能性がある。小銭なら安全だが、非常に高いコストをかければ破られうる",
+            "ko": "팩트 카드: 비탈릭 부테린은 BN254 곡선이 새로운 공격 이전에도 약 78비트 보안에 불과했고 약 60비트까지 떨어질 수 있다며, 잔돈에는 안전하지만 매우 큰 비용을 들이면 깨질 수 있다고 말했다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat")},
+    ]
+
+
+def build_pqsb_pools_dec6():
+    """Bar chart of mempool.space pool shares over the week to Dec. 6, 2026 (frozen
+    tools/data/mempool-mining-pools-1w-dec6-2026.json; 957 blocks), the four pools that mined PQSB spends highlighted.
+    Timeline card: Luxor block 978,456 (Dec. 4), MARA block 978,560 (legacy), four pools blocks 978,971 to 978,983 (Dec. 6)."""
+    d = OUT / PQSB_SLUG
+    data = json.loads((ROOT / "tools" / "data" / "mempool-mining-pools-1w-dec6-2026.json").read_text())
+    tot = data["blockCount"]
+    pools = data["pools"][:8]
+    names = [p["name"] for p in pools] + ["Others"]
+    vals = [100 * p["blockCount"] / tot for p in pools]
+    vals.append(100 - sum(vals))
+    hl = {"Foundry USA", "F2Pool", "AntPool", "ViaBTC"}
+    cols = ["#f7931a" if n in hl else "#475569" for n in names]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, f"Share of Bitcoin blocks found in the past week ({tot} blocks, to Dec. 6, 2026)")
+    bars = ax.bar(names, vals, color=cols)
+    for b, v in zip(bars, vals):
+        ax.text(b.get_x() + b.get_width() / 2, v + 0.4, f"{v:.1f}%", ha="center", color="#e2e8f0", fontsize=11, fontweight="bold")
+    four = sum(v for n, v in zip(names, vals) if n in hl)
+    ax.text(0.98, 0.9, f"Orange: pools that mined PQSB spends on Dec. 6\ntogether {four:.1f}% of blocks", transform=ax.transAxes,
+            ha="right", va="top", color="#fdba74", fontsize=12, fontweight="bold")
+    ax.set_ylim(0, max(vals) * 1.2)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    ax.tick_params(axis="x", labelsize=10)
+    fig.text(0.01, 0.01, "Data: mempool.space mining pools, 1 week (read Dec. 6, 2026, 23:5x UTC)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-mining-pool-share-week-to-dec-6-2026")
+    tl = make_timeline_card(
+        d / "timeline-espresso-pqsb-spends-on-bitcoin-mainnet",
+        "Espresso PQSB on Bitcoin mainnet",
+        [
+            ("Dec. 4", "Luxor mines a SegWit PQSB spend in block 978,456", (52, 211, 153)),
+            ("Legacy", "MARA Pool mines a legacy PQSB spend in block 978,560", (251, 191, 36)),
+            ("Dec. 6", "Foundry, F2Pool, AntPool, ViaBTC: 7 spends, blocks 978,971 to 978,983", (247, 147, 26)),
+        ],
+        footer="Sources: crypto.news, Coindoo (PQSB Explorer via Solid Intel), mempool.space",
+        margin=150, wrap_w=230,
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Bitcoin mining pool shares in the week to Dec. 6, 2026: AntPool 21.8%, Foundry USA 21.0%, F2Pool 17.7% and ViaBTC 9.3%, together about 69.8% of 957 blocks", {
+            "es": "Gráfico de barras con la cuota de bloques de Bitcoin por pool en la semana hasta el 6 de diciembre de 2026: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7% y ViaBTC 9,3%, en total cerca del 69,8% de 957 bloques",
+            "pt": "Gráfico de barras com a fatia de blocos do Bitcoin por pool na semana até 6 de dezembro de 2026: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7% e ViaBTC 9,3%, juntos cerca de 69,8% de 957 blocos",
+            "fr": "Graphique en barres des parts de blocs Bitcoin par pool sur la semaine au 6 décembre 2026 : AntPool 21,8 %, Foundry USA 21,0 %, F2Pool 17,7 % et ViaBTC 9,3 %, soit environ 69,8 % de 957 blocs",
+            "de": "Balkendiagramm der Bitcoin-Blockanteile nach Mining-Pool in der Woche bis 6. Dezember 2026: AntPool 21,8 %, Foundry USA 21,0 %, F2Pool 17,7 % und ViaBTC 9,3 %, zusammen rund 69,8 % von 957 Blöcken",
+            "ru": "Столбчатая диаграмма долей майнинг-пулов в блоках Bitcoin за неделю по 6 декабря 2026 года: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7% и ViaBTC 9,3%, вместе около 69,8% из 957 блоков",
+            "tr": "6 Aralık 2026'ya kadarki haftada madencilik havuzlarının Bitcoin blok paylarını gösteren çubuk grafik: AntPool %21,8, Foundry USA %21,0, F2Pool %17,7 ve ViaBTC %9,3; toplam 957 bloğun yaklaşık %69,8'i",
+            "id": "Grafik batang pangsa blok Bitcoin per pool penambangan dalam sepekan hingga 6 Desember 2026: AntPool 21,8%, Foundry USA 21,0%, F2Pool 17,7%, dan ViaBTC 9,3%, bersama sekitar 69,8% dari 957 blok",
+            "ja": "2026年12月6日までの1週間のビットコインのマイニングプール別ブロックシェアの棒グラフ：AntPool 21.8%、Foundry USA 21.0%、F2Pool 17.7%、ViaBTC 9.3%で、合計957ブロックの約69.8%",
+            "ko": "2026년 12월 6일까지 1주일간 비트코인 채굴 풀별 블록 점유율 막대 그래프: 앤트풀 21.8%, 파운드리 USA 21.0%, F2풀 17.7%, 비아BTC 9.3%로 합계 957개 블록의 약 69.8%",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="mempool.space mining pools, past week, read Dec. 6, 2026")},
+        {"id": "fact", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of Espresso PQSB spends on Bitcoin mainnet: Luxor mined a SegWit spend in block 978,456 on Dec. 4, MARA Pool mined a legacy spend in block 978,560, and on Dec. 6 Foundry USA, F2Pool, AntPool and ViaBTC mined seven spends in blocks 978,971 to 978,983", {
+            "es": "Cronología de los gastos PQSB de Espresso en la red principal de Bitcoin: Luxor minó un gasto SegWit en el bloque 978.456 el 4 de diciembre, MARA Pool minó uno legacy en el bloque 978.560 y el 6 de diciembre Foundry USA, F2Pool, AntPool y ViaBTC minaron siete en los bloques 978.971 a 978.983",
+            "pt": "Linha do tempo dos gastos PQSB da Espresso na rede principal do Bitcoin: a Luxor minerou um gasto SegWit no bloco 978.456 em 4 de dezembro, a MARA Pool minerou um legacy no bloco 978.560 e, em 6 de dezembro, Foundry USA, F2Pool, AntPool e ViaBTC mineraram sete nos blocos 978.971 a 978.983",
+            "fr": "Chronologie des dépenses PQSB d'Espresso sur le réseau principal de Bitcoin : Luxor a miné une dépense SegWit au bloc 978 456 le 4 décembre, MARA Pool une dépense legacy au bloc 978 560, puis le 6 décembre Foundry USA, F2Pool, AntPool et ViaBTC en ont miné sept dans les blocs 978 971 à 978 983",
+            "de": "Zeitleiste der PQSB-Ausgaben von Espresso im Bitcoin-Mainnet: Luxor minte am 4. Dezember eine SegWit-Ausgabe in Block 978.456, MARA Pool eine Legacy-Ausgabe in Block 978.560, und am 6. Dezember minten Foundry USA, F2Pool, AntPool und ViaBTC sieben in den Blöcken 978.971 bis 978.983",
+            "ru": "Хронология PQSB-транзакций Espresso в основной сети Bitcoin: 4 декабря Luxor добыл SegWit-транзакцию в блоке 978 456, MARA Pool добыл legacy-транзакцию в блоке 978 560, а 6 декабря Foundry USA, F2Pool, AntPool и ViaBTC включили семь транзакций в блоки с 978 971 по 978 983",
+            "tr": "Espresso PQSB harcamalarının Bitcoin ana ağındaki zaman çizelgesi: Luxor 4 Aralık'ta 978.456 numaralı blokta bir SegWit harcaması kazdı, MARA Pool 978.560 numaralı blokta bir legacy harcama kazdı ve 6 Aralık'ta Foundry USA, F2Pool, AntPool ve ViaBTC 978.971 ile 978.983 arasındaki bloklarda yedi harcama kazdı",
+            "id": "Linimasa transaksi PQSB Espresso di mainnet Bitcoin: Luxor menambang transaksi SegWit di blok 978.456 pada 4 Desember, MARA Pool menambang transaksi legacy di blok 978.560, dan pada 6 Desember Foundry USA, F2Pool, AntPool, serta ViaBTC menambang tujuh transaksi di blok 978.971 hingga 978.983",
+            "ja": "ビットコインのメインネットでのEspresso PQSB送金の時系列：12月4日にLuxorがブロック978,456でSegWit版を採掘、MARA Poolがブロック978,560でレガシー版を採掘、12月6日にFoundry USA、F2Pool、AntPool、ViaBTCがブロック978,971〜978,983で7件を採掘",
+            "ko": "비트코인 메인넷의 에스프레소 PQSB 거래 타임라인: 12월 4일 럭서가 블록 978,456에서 SegWit 거래를 채굴했고, MARA 풀이 블록 978,560에서 레거시 거래를 채굴했으며, 12월 6일 파운드리 USA, F2풀, 앤트풀, 비아BTC가 블록 978,971~978,983에서 7건을 채굴",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="crypto.news; Coindoo (PQSB Explorer snapshot via Solid Intel); mempool.space, Dec. 6, 2026")},
+    ]
+
+
+
 BUILDERS = {
+    "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026": "bn1206",
+    "espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026": "pqsb1206",
     "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026": "hash1206",
     "starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026": "strk1206",
     "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026": "river1206",
@@ -10025,6 +10167,10 @@ def build_slug(slug: str, btc=None):
     key = BUILDERS[slug]
     if key == "hash1206":
         figs = build_hashprice_dec6()
+    elif key == "bn1206":
+        figs = build_bn254_tornado_dec6()
+    elif key == "pqsb1206":
+        figs = build_pqsb_pools_dec6()
     elif key == "strk1206":
         figs = build_strk_tips_dec6()
     elif key == "river1206":

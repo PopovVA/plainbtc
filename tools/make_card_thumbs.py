@@ -5733,7 +5733,82 @@ def thumb_strk_ecdsa_tips():
 
 
 
+def thumb_bn254_tornado_warning():
+    """Ink-violet card: 'BN254: treat as insecure' badge, Ethereum L1 / ordinary wallets 'not affected' vs
+    privacy apps 'withdraw calmly', plus the summed Tornado Cash ETH-pool balance 14:00 vs 23:59 UTC Dec. 6
+    (frozen tools/data/tornado-eth-pools-dec6-2026.json, read from Ethereum mainnet by PlainBTC)."""
+    rows = json.loads((ROOT / "tools" / "data" / "tornado-eth-pools-dec6-2026.json").read_text())["rows"]
+    tot = [r["0.1"] + r["1"] + r["10"] + r["100"] for r in rows]
+    base = gradient_bg(top=(36, 16, 58), bottom=(10, 6, 22))
+    d = Draw(base)
+    ink, mute, vio, red, mint, amber = (245, 240, 255), (180, 168, 214), (196, 181, 253), (248, 113, 113), (110, 231, 183), (251, 191, 36)
+    d.text((24, 18), "ETHEREUM FOUNDATION SECURITY WARNING · DEC. 6, 2026", font=font(FONT_B, 12), fill=amber)
+    d.text((24, 38), "BN254 curve: \"treat as insecure\"", font=font(FONT_B, 22), fill=ink)
+    d.rounded_rectangle([24, 84, 300, 186], radius=14, fill=(18, 40, 34), outline=mint, width=2)
+    d.text((40, 94), "NOT AFFECTED", font=font(FONT_B, 12), fill=mint)
+    d.text((40, 118), "Ethereum L1, ETH and tokens", font=font(FONT_R, 13), fill=ink)
+    d.text((40, 138), "in ordinary wallets", font=font(FONT_R, 13), fill=ink)
+    d.text((40, 162), "no action needed", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([24, 200, 300, 306], radius=14, fill=(50, 18, 28), outline=red, width=2)
+    d.text((40, 210), "USES BN254", font=font(FONT_B, 12), fill=red)
+    d.text((40, 234), "Tornado Cash, RAILGUN,", font=font(FONT_R, 13), fill=ink)
+    d.text((40, 254), "Privacy Pools, some rollups", font=font(FONT_R, 13), fill=ink)
+    d.text((40, 278), "Tornado: withdraw calmly", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([318, 84, 616, 306], radius=14, fill=(22, 14, 44), outline=(90, 70, 150), width=2)
+    d.text((467, 94), "TORNADO CASH ETH POOLS", font=font(FONT_B, 11.5), fill=vio, anchor="ma")
+    bx, by1, bh = 356, 262, 128
+    for j, (lab, v, col) in enumerate([("14:00 UTC", tot[0], vio), ("23:59 UTC", tot[-1], red)]):
+        x = bx + j * 130
+        h = bh * (v - 280000) / (tot[0] - 280000)
+        d.rounded_rectangle([x, by1 - h, x + 92, by1], radius=8, fill=col)
+        d.text((x + 46, by1 - h - 20), f"{v:,.0f}", font=font(FONT_B, 13), fill=ink, anchor="ma")
+        d.text((x + 46, by1 + 6), lab, font=font(FONT_R, 10.5), fill=mute, anchor="ma")
+    d.text((467, 286), f"net -{tot[0] - tot[-1]:,.0f} ETH (axis starts at 280k)", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    d.text((24, 326), "Sources: Ethereum Foundation blog (Drake, Sanso), Dec. 6, 2026; pool balances read from Ethereum mainnet by PlainBTC.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Ethereum Foundation Blog: A security warning about the BN254 curve", "license": "Facts cited", "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning", "credit": "Ethereum Foundation"},
+        {"file": "eth_getBalance of Tornado Cash 0.1/1/10/100 ETH pools, hourly Dec. 6, 2026 (frozen)", "license": "Public blockchain data", "url": "https://etherscan.io/address/0xA160cdAB225685dA1d56aa342Ad8841c3b53f291", "credit": "Ethereum mainnet via eth.drpc.org"},
+    ], "note": "Editorial diagram drawn by PlainBTC; no logos used."}
+
+
+def thumb_pqsb_four_pools():
+    """Teal-on-slate card: a strip of the four Bitcoin blocks (978,971 Foundry USA x2, 978,975 F2Pool, 978,976 AntPool,
+    978,979 ViaBTC) that carried Espresso PQSB spends on Dec. 6, 2026, and the four pools' 69.8% share of 957 blocks in the
+    past week (frozen tools/data/mempool-mining-pools-1w-dec6-2026.json)."""
+    data = json.loads((ROOT / "tools" / "data" / "mempool-mining-pools-1w-dec6-2026.json").read_text())
+    tot = data["blockCount"]
+    four = sum(p["blockCount"] for p in data["pools"] if p["name"] in ("Foundry USA", "F2Pool", "AntPool", "ViaBTC"))
+    base = gradient_bg(top=(8, 36, 44), bottom=(4, 14, 20))
+    d = Draw(base)
+    ink, mute, teal, orange = (236, 254, 255), (148, 190, 200), (45, 212, 191), (247, 147, 26)
+    d.text((24, 18), "BITCOIN MAINNET · DEC. 6, 2026 · NO SOFT FORK", font=font(FONT_B, 12), fill=teal)
+    d.text((24, 38), "Quantum-safe test spends in 4 big pools", font=font(FONT_B, 21), fill=ink)
+    blocks = [("978,971", "Foundry USA", "2 spends"), ("978,975", "F2Pool", "1 spend"), ("978,976", "AntPool", "1 spend"), ("978,979", "ViaBTC", "1 spend")]
+    for i, (h, pool, n) in enumerate(blocks):
+        x = 24 + i * 152
+        d.rounded_rectangle([x, 86, x + 136, 206], radius=10, fill=(10, 52, 60), outline=teal, width=2)
+        d.text((x + 68, 98), "BLOCK", font=font(FONT_R, 10), fill=mute, anchor="ma")
+        d.text((x + 68, 114), h, font=font(FONT_B, 18), fill=ink, anchor="ma")
+        d.text((x + 68, 148), pool, font=font(FONT_B, 13), fill=orange, anchor="ma")
+        d.text((x + 68, 174), n, font=font(FONT_R, 11.5), fill=mute, anchor="ma")
+        if i < 3:
+            d.line([(x + 136, 146), (x + 152, 146)], fill=teal, width=3)
+    d.rounded_rectangle([24, 222, 616, 306], radius=12, fill=(6, 26, 32), outline=(40, 90, 100), width=1)
+    d.text((40, 232), "These 4 pools found", font=font(FONT_R, 12), fill=mute)
+    d.text((40, 252), f"{100 * four / tot:.1f}%", font=font(FONT_B, 34), fill=orange)
+    d.text((176, 262), f"of {tot} blocks in the past week", font=font(FONT_R, 13), fill=ink)
+    d.text((176, 282), "7 PQSB spends in blocks 978,971 to 978,983", font=font(FONT_R, 11), fill=mute)
+    d.text((24, 326), "Sources: crypto.news / Coindoo (PQSB Explorer via Solid Intel); mempool.space blocks and 1-week pool ranking.", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "crypto.news: Four major Bitcoin mining pools include Espresso's quantum-resistant transactions", "license": "Facts cited", "url": "https://crypto.news/bitcoin-mining-pools-espresso-quantum-resistant-transactions/", "credit": "crypto.news"},
+        {"file": "mempool.space mining pools 1w (frozen Dec. 6, 2026)", "license": "Public blockchain data", "url": "https://mempool.space/mining", "credit": "mempool.space"},
+    ], "note": "Editorial diagram drawn by PlainBTC; no logos used."}
+
+
+
 BUILDERS = {
+    "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026": thumb_bn254_tornado_warning,
+    "espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026": thumb_pqsb_four_pools,
     "bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026": thumb_hashprice_lows,
     "starkware-ceo-3-wallet-tips-rumored-ai-attack-strk-jumps-dec-2026": thumb_strk_ecdsa_tips,
     "river-moves-32231-bitcoin-new-cold-storage-38955-dormant-btc-move-dec-2026": thumb_river_cold_migration,

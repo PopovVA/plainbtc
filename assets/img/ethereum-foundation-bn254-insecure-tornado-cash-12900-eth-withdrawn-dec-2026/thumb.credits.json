@@ -1,0 +1,28 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Ethereum Foundation Blog: A security warning about the BN254 curve",
+      "license": "Facts cited",
+      "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+      "credit": "Ethereum Foundation"
+    },
+    {
+      "file": "eth_getBalance of Tornado Cash 0.1/1/10/100 ETH pools, hourly Dec. 6, 2026 (frozen)",
+      "license": "Public blockchain data",
+      "url": "https://etherscan.io/address/0xA160cdAB225685dA1d56aa342Ad8841c3b53f291",
+      "credit": "Ethereum mainnet via eth.drpc.org"
+    }
+  ],
+  "note": "Editorial diagram drawn by PlainBTC; no logos used.",
+  "slug": "ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026",
+  "generated": "2026-12-07T00:04Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

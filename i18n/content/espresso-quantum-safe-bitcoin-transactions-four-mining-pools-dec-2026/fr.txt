@@ -1,0 +1,59 @@
+title: Quatre grands pools de minage Bitcoin confirment les transactions test résistantes au quantique d'Espresso
+page_title: Quatre pools de minage Bitcoin confirment les transactions PQSB d'Espresso
+description: Sept transactions utilisant le design expérimental résistant au quantique d'Espresso Systems sont entrées dans les blocs Bitcoin 978 971 à 978 983 le 6 décembre 2026, minées par Foundry USA, F2Pool, AntPool et ViaBTC. Aucun soft fork n'a été nécessaire.
+og_description: Les transactions Practical Quantum Safe Bitcoin (PQSB) d'Espresso ont été minées par quatre pools qui ont trouvé environ 70 % des blocs Bitcoin la semaine passée. Le design utilise des verrous à usage unique fondés sur le hachage avec les règles actuelles, mais son code est expérimental et non audité.
+label: Sécurité
+summary: Sept transactions Bitcoin construites avec le design expérimental résistant au quantique d'Espresso Systems ont été minées le 6 décembre par Foundry USA, F2Pool, AntPool et ViaBTC, des pools qui ont trouvé environ 70 % des blocs la semaine passée. Le design ne demande aucun changement des règles de Bitcoin, mais son code n'est pas audité.
+===
+
+Sept transactions Bitcoin construites avec un design expérimental résistant à l'informatique quantique d'Espresso Systems ont été incluses dans des blocs par quatre des plus grands pools de minage du réseau le dimanche 6 décembre, a rapporté [crypto.news](L1), citant une capture du PQSB Explorer partagée par Solid Intel. Les transactions se situent entre les blocs 978 971 et 978 983.
+
+D'après [mempool.space](L3), Foundry USA a miné le bloc 978 971 à 4 h 48 UTC, qui contenait deux de ces transactions. F2Pool, AntPool et ViaBTC ont ensuite miné les blocs 978 975, 978 976 et 978 979, avec une transaction chacun. Les deux autres sont arrivées dans des blocs suivants de la même plage. Aucun changement des règles de Bitcoin n'a été nécessaire.
+
+!takeaways
+- Sept transactions utilisant le design Practical Quantum Safe Bitcoin (PQSB) d'Espresso ont été minées entre les blocs 978 971 et 978 983 le 6 décembre 2026.
+- Foundry USA, F2Pool, AntPool et ViaBTC ont trouvé ensemble 668 des 957 blocs, soit environ 69,8 %, sur la semaine au 6 décembre, selon mempool.space.
+- Le design fonctionne avec les règles actuelles de Bitcoin, sans soft fork, en verrouillant les pièces derrière des secrets à usage unique fondés sur le hachage.
+- Le code d'Espresso est expérimental et non audité, et l'équipe déconseille de l'utiliser pour des pièces que vous ne pouvez pas vous permettre de perdre.
+
+## Ce qu'est PQSB
+
+Aujourd'hui, le bitcoin est protégé par des signatures numériques fondées sur des courbes elliptiques. Un ordinateur quantique assez puissant pourrait, en théorie, retrouver une clé privée à partir d'une clé publique. Cette inquiétude a grandi ce mois-ci après des avertissements de la NSA et de laboratoires d'IA sur la cryptographie en général.
+
+PQSB, pour Practical Quantum Safe Bitcoin, est un design de recherche signé Ben Fisch, professeur à Yale et PDG d'Espresso, Benedikt Bünz, de l'université de New York, et un chercheur d'Espresso qui se fait appeler « gets ». Au lieu de reposer seulement sur une signature à courbe elliptique, les pièces sont verrouillées derrière des secrets à usage unique engagés par hachage, un type de mathématiques que les ordinateurs quantiques ne savent pas casser rapidement à ce jour. Les chercheurs estiment environ 150 bits de sécurité classique tant que les pièces ne sont pas dépensées.
+
+!figure:chart
+
+## Deux versions, deux chemins vers un bloc
+
+L'article décrit deux versions, selon crypto.news. La version « legacy » vise 124 bits de résistance à la falsification pendant qu'un paiement attend dans la mempool, mais son format n'est pas standard : il faut l'envoyer directement à un mineur disposé à l'inclure. MARA Pool a miné une telle dépense dans le bloc 978 560. Sur un MacBook Pro Apple M3, la signature a pris 17,1 secondes en moyenne.
+
+La version SegWit respecte les règles de relais habituelles de Bitcoin Core, si bien que des nœuds ordinaires peuvent la transmettre comme n'importe quel paiement. Le 4 décembre, Espresso a confirmé qu'une dépense inhabituelle repérée par Mononaut, développeur de mempool.space, et minée par Luxor dans le bloc 978 456, était son test.
+
+La liste publique des blocs ne dit pas quelle version les transactions du 6 décembre ont utilisée ni qui les a envoyées, a noté [Coindoo](L2). Si c'était la version SegWit, elles ont atteint les plus grands pools par la voie normale : ces quatre pools ont trouvé 668 des 957 derniers blocs, selon les [données de minage de mempool.space](L5).
+
+!mid_cta
+
+!figure:fact
+
+## Limites et mises en garde
+
+Chaque verrou ne peut être dépensé qu'une fois. « Réutiliser une adresse n'est pas sûr », ont écrit les chercheurs. Le [dépôt GitHub](L4) d'Espresso qualifie le logiciel d'expérimental et non audité, et l'équipe a indiqué qu'il stocke les secrets sans chiffrement : il n'est donc pas fait pour protéger de gros montants. Les chercheurs précisent aussi qu'il « ne remplace pas un soft fork post-quantique propre ».
+
+D'autres équipes travaillent sur le même problème. Fireblocks a publié un format Post-Quantum Bitcoin le 1er décembre, et neuf développeurs Bitcoin, dont Pieter Wuille et Matt Corallo, visent fin janvier 2027 pour rédiger des propositions de mise à niveau post-quantique. Le bitcoin s'échangeait autour de 46 500 dollars sur Kraken dimanche soir, en hausse d'environ 8 % sur 24 heures.
+
+## Ce que cela change pour vous
+
+Rien de tout cela n'exige d'action de la part des détenteurs ordinaires de bitcoin, et aucun portefeuille grand public ne propose PQSB aujourd'hui. Méfiez-vous de quiconque vend un portefeuille « résistant au quantique » ou vous demande de déplacer vos pièces via un lien : il s'agit de recherche expérimentale, pas d'un produit. Si vous débutez et voulez commencer petit, une plateforme américaine réglementée comme [Coinbase](REF) est une option courante. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si Espresso révèle qui a envoyé les transactions du 6 décembre et quelle version elles utilisaient.
+- Un audit indépendant du code PQSB.
+- Les propositions post-quantiques des développeurs Bitcoin, attendues pour fin janvier 2027.
+
+!soft: À lire aussi : [Les développeurs de Bitcoin Core visent des propositions post-quantiques d'ici janvier 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

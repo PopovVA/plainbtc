@@ -1,0 +1,59 @@
+title: Dört büyük Bitcoin madencilik havuzu Espresso'nun kuantuma dayanıklı test işlemlerini onayladı
+page_title: Dört Bitcoin madencilik havuzu Espresso'nun PQSB işlemlerini onayladı
+description: Espresso Systems'in deneysel kuantuma dayanıklı tasarımını kullanan yedi işlem, 6 Aralık 2026'da Foundry USA, F2Pool, AntPool ve ViaBTC tarafından kazılan 978.971 ile 978.983 arasındaki Bitcoin bloklarına girdi. Soft fork gerekmedi.
+og_description: Espresso'nun Practical Quantum Safe Bitcoin (PQSB) işlemleri, geçen hafta Bitcoin bloklarının yaklaşık %70'ini bulan dört havuz tarafından kazıldı. Tasarım bugünkü kurallarla hash tabanlı tek kullanımlık kilitler kullanıyor, ancak kodu deneysel ve denetlenmemiş.
+label: Güvenlik
+summary: Espresso Systems'in deneysel kuantuma dayanıklı tasarımıyla oluşturulan yedi Bitcoin işlemi 6 Aralık'ta, geçen hafta blokların yaklaşık %70'ini bulan Foundry USA, F2Pool, AntPool ve ViaBTC tarafından kazıldı. Tasarım Bitcoin kurallarında değişiklik gerektirmiyor, ancak kodu denetlenmemiş.
+===
+
+Espresso Systems'in deneysel kuantuma dayanıklı tasarımıyla oluşturulan yedi Bitcoin işlemi, 6 Aralık Pazar günü ağın en büyük dört madencilik havuzu tarafından bloklara eklendi; [crypto.news](L1) bunu Solid Intel'in paylaştığı bir PQSB Explorer ekran görüntüsüne dayanarak aktardı. İşlemler 978.971 ile 978.983 numaralı bloklar arasında yer aldı.
+
+[mempool.space](L3)'e göre Foundry USA 978.971 numaralı bloğu 04:48 UTC'de kazdı ve işlemlerden ikisi bu bloktaydı. Ardından F2Pool, AntPool ve ViaBTC, her birinde bir işlem bulunan 978.975, 978.976 ve 978.979 numaralı blokları kazdı. Diğer iki işlem aynı aralıktaki sonraki bloklara girdi. Bitcoin kurallarını değiştirmek gerekmedi.
+
+!takeaways
+- Espresso'nun Practical Quantum Safe Bitcoin (PQSB) tasarımını kullanan yedi işlem, 6 Aralık 2026'da 978.971 ile 978.983 arasındaki bloklarda kazıldı.
+- mempool.space verilerine göre Foundry USA, F2Pool, AntPool ve ViaBTC, 6 Aralık'a kadarki haftada 957 bloğun 668'ini, yani yaklaşık %69,8'ini birlikte buldu.
+- Tasarım, coinleri hash tabanlı tek kullanımlık sırların arkasına kilitleyerek soft fork olmadan Bitcoin'in bugünkü kurallarıyla çalışıyor.
+- Espresso'nun kodu deneysel ve denetlenmemiş; ekip, kaybetmeyi göze alamayacağınız coinler için kullanılmaması uyarısını yapıyor.
+
+## PQSB nedir
+
+Bitcoin bugün eliptik eğrilere dayanan dijital imzalarla korunuyor. Yeterince büyük bir kuantum bilgisayar, teoride açık anahtardan geriye doğru giderek özel anahtarı bulabilir. Bu endişe, NSA'nın ve yapay zekâ laboratuvarlarının genel olarak kriptografi hakkındaki uyarılarının ardından bu ay arttı.
+
+Practical Quantum Safe Bitcoin'in kısaltması olan PQSB; Yale profesörü ve Espresso CEO'su Ben Fisch, New York Üniversitesi'nden Benedikt Bünz ve "gets" adını kullanan bir Espresso araştırmacısının geliştirdiği bir araştırma tasarımı. Yalnızca eliptik eğri imzasına güvenmek yerine coinler, hash'lerle taahhüt edilen tek kullanımlık sırların arkasına kilitleniyor; kuantum bilgisayarların bu tür matematiği hızla kırdığı bilinmiyor. Araştırmacılar, coinler harcanmadığı sürece yaklaşık 150 bit klasik güvenlik öngörüyor.
+
+!figure:chart
+
+## İki sürüm, bloğa giden iki yol
+
+crypto.news'e göre makale iki sürüm anlatıyor. "Legacy" sürüm, bir ödeme mempool'da beklerken 124 bit sahteciliğe karşı direnç hedefliyor, ancak formatı standart dışı olduğu için doğrudan istekli bir madenciye gönderilmesi gerekiyor. MARA Pool böyle bir harcamayı 978.560 numaralı blokta kazdı. Apple M3 MacBook Pro'da imzalama ortalama 17,1 saniye sürdü.
+
+SegWit sürümü Bitcoin Core'un normal aktarım kurallarına uyuyor, bu yüzden sıradan düğümler onu diğer ödemeler gibi iletebiliyor. Espresso 4 Aralık'ta, mempool.space geliştiricisi Mononaut'un fark ettiği ve Luxor'un 978.456 numaralı blokta kazdığı sıra dışı harcamanın kendi testi olduğunu doğruladı.
+
+[Coindoo](L2)'nun belirttiğine göre herkese açık blok listesi, 6 Aralık işlemlerinin hangi sürümü kullandığını ya da kimin gönderdiğini göstermiyor. SegWit sürümünü kullandılarsa en büyük havuzlara normal yoldan ulaştılar: [mempool.space madencilik verilerine](L5) göre bu dört havuz son 957 bloğun 668'ini buldu.
+
+!mid_cta
+
+!figure:fact
+
+## Sınırlar ve uyarılar
+
+Her kilit yalnızca bir kez harcanabiliyor. Araştırmacılar "Adres yeniden kullanımı güvenli değil" diye yazdı. Espresso'nun [GitHub deposu](L4) yazılımı deneysel ve denetlenmemiş olarak tanımlıyor; ekip, sırları şifrelemeden sakladığını söyledi, yani büyük varlıkları korumak için tasarlanmadı. Araştırmacılar ayrıca bunun "temiz bir kuantum sonrası soft fork'un yerini tutmadığını" belirtiyor.
+
+Başka ekipler de aynı sorun üzerinde çalışıyor. Fireblocks 1 Aralık'ta bir Post-Quantum Bitcoin formatı yayımladı; aralarında Pieter Wuille ve Matt Corallo'nun da bulunduğu dokuz Bitcoin geliştiricisi, kuantum sonrası yükseltme önerilerini taslak haline getirmek için Ocak 2027 sonunu hedefliyor. Bitcoin Pazar akşamı Kraken'de 24 saatte yaklaşık %8 artışla 46.500 dolar civarında işlem gördü.
+
+## Sizin için ne anlama geliyor
+
+Sıradan bitcoin sahiplerinin bir şey yapması gerekmiyor ve bugün hiçbir yaygın cüzdan PQSB sunmuyor. Size "kuantum güvenli" cüzdan satmaya çalışan ya da coinlerinizi bir bağlantı üzerinden taşımanızı isteyen kişilere karşı dikkatli olun: bu bir ürün değil, deneysel bir araştırma. Yeniyseniz ve küçük başlamak istiyorsanız, [Coinbase](REF) gibi ABD'de düzenlemeye tabi bir borsa yaygın seçeneklerden biri. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- Espresso'nun 6 Aralık işlemlerini kimin gönderdiğini ve hangi sürümü kullandıklarını açıklayıp açıklamayacağını.
+- PQSB kodunun bağımsız bir denetimini.
+- Bitcoin geliştiricilerinin Ocak 2027 sonu için hedeflenen kuantum sonrası önerilerini.
+
+!soft: İlgili: [Bitcoin Core geliştiricileri Ocak 2027'ye kadar kuantum sonrası öneriler hedefliyor](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure

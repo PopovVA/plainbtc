@@ -1,0 +1,66 @@
+title: Ethereum Foundation diz que a curva BN254 é insegura; pools de ETH do Tornado Cash perdem cerca de 12.926 ETH
+page_title: Ethereum Foundation: curva BN254 agora é insegura e usuários do Tornado Cash devem sacar
+description: A Ethereum Foundation disse em 6 de dezembro de 2026 que a BN254, curva por trás das provas do Tornado Cash, deve ser tratada como insegura. A própria Ethereum não corre risco. Os pools de ETH do Tornado Cash caíram cerca de 12.926 ETH em 10 horas.
+og_description: Pesquisadores da Ethereum Foundation pediram aos usuários do Tornado Cash que saquem com calma nas próximas semanas depois de apontar a curva BN254 como insegura, mesmo contra atacantes não quânticos. ETH em carteiras comuns não precisa de nenhuma ação. Vitalik Buterin diz que a criptografia dos validadores "já não é confortavelmente segura".
+label: Segurança
+summary: A Ethereum Foundation disse que a BN254, curva usada pelo Tornado Cash e outras ferramentas de privacidade, deve ser tratada como insegura, mas a Ethereum e o ETH em carteiras comuns não são afetados. Os quatro pools de ETH do Tornado Cash perderam cerca de 12.926 ETH nas 10 horas após o alerta.
+===
+
+A Ethereum Foundation alertou no domingo, 6 de dezembro, que a BN254, peça de criptografia usada pela ferramenta de privacidade Tornado Cash e por muitos sistemas de provas de conhecimento zero, "deve agora ser tratada como insegura, inclusive contra atacantes clássicos, não quânticos". O alerta veio em um [post no blog](L1) dos pesquisadores da fundação Justin Drake e Antonio Sanso e em uma publicação no X às 14h12 UTC.
+
+A frase mais importante para usuários comuns veio em seguida: "A camada 1 da Ethereum não corre risco. ETH e tokens mantidos em carteiras comuns não são afetados e não precisam de nenhuma ação".
+
+!takeaways
+- BN254 é uma curva elíptica usada para verificar provas de conhecimento zero no Tornado Cash, RAILGUN, Privacy Pools e em alguns rollups e pontes. A fundação diz que ela deve agora ser tratada como insegura.
+- A rede principal da Ethereum e o ETH ou tokens em carteiras comuns não são afetados, segundo a fundação.
+- Os usuários do Tornado Cash foram orientados a sacar "com calma" nas próximas semanas, uma transação por depósito, e a esperar sites falsos e falsos serviços de recuperação.
+- Os quatro pools de ETH do Tornado Cash na Ethereum caíram de cerca de 311.606 ETH às 14h UTC para cerca de 298.680 ETH às 23h59 UTC, queda líquida de cerca de 12.926 ETH, segundo a leitura de saldos on-chain feita pelo PlainBTC.
+
+## O que é a BN254 e por que ela importa
+
+A maioria das carteiras assina transações com outra curva, a secp256k1, tanto no Bitcoin quanto na Ethereum. A BN254 é usada em provas "baseadas em emparelhamento", um tipo de matemática que permite a um app provar que algo é verdade sem revelar os detalhes. O Tornado Cash a usa para que as pessoas depositem ETH e depois saquem para um endereço novo sem um vínculo público entre os dois.
+
+Se a matemática dessas provas ficar fraca o bastante, um atacante poderia, em teoria, falsificar uma prova e sacar dinheiro que não é dele. O post não descreveu o ataque, não disse quem o encontrou nem relatou perdas de fundos, observou o [Decrypt](L2). Ele disse que "a maioria das aplicações da Ethereum continua sem ser afetada", mas que rollups, pontes e apps que usam provas BN254 "em qualquer rede" devem "reexaminar sua defesa em profundidade".
+
+!figure:chart
+
+## O que foi dito aos usuários do Tornado Cash
+
+Os pesquisadores pediram que ninguém entre em pânico. "Não entrem em pânico e não tenham pressa: o saque é uma transação por depósito", escreveram. As orientações:
+
+- Saque para uma carteira que você controla.
+- Para mais privacidade, use um endereço novo em cada saque.
+- Nunca compartilhe sua nota, o segredo que libera um depósito. Ninguém legítimo deve pedi-la.
+- Espere sites falsos e falsos serviços de recuperação, e só digite sua nota em uma interface do Tornado Cash em que você confia.
+
+Usuários do RAILGUN e do Privacy Pools, que também dependem da BN254, devem seguir as orientações desses projetos, disse o post.
+
+Os saldos on-chain mostram que alguns usuários já estão saindo. O PlainBTC leu a cada hora, a partir de um nó da Ethereum, os saldos dos pools de 0,1, 1, 10 e 100 ETH do Tornado Cash. O [pool de 100 ETH](L4), que concentra a maior parte do dinheiro, passou de 283.200 ETH às 14h UTC para 271.400 ETH às 23h59 UTC, o equivalente líquido a 118 depósitos. Ao preço do ether na Kraken, de cerca de US$ 1.434,77, os quase 298.680 ETH que continuam nos quatro pools valiam cerca de US$ 428,5 milhões. Esses números não incluem os pools de tokens do Tornado Cash nem outras redes.
+
+!mid_cta
+
+## Vitalik Buterin amplia o alerta
+
+Às 16h50 UTC, o cofundador da Ethereum Vitalik Buterin escreveu no X que a BLS12-381, curva por trás das assinaturas que os validadores da Ethereum usam para chegar a acordo sobre os blocos, está "talvez ao alcance de um Estado, de todo modo já não é confortavelmente segura", informou o [OnchainBeat](L3). Ele disse que a BN254 já tinha "só cerca de 78 bits de segurança" antes de qualquer novo ataque e pode cair para uns 60 bits, "talvez mais, talvez menos", o que a tornaria "segura para trocados, mas quebrável a um custo muito alto".
+
+Buterin não citou nenhum ataque ou pesquisador e disse que sua visão se apoia em parte em "redes de bastidores". Ele escreveu que os desenvolvedores vêm refinando "planos ainda mais acelerados para uma transição enxuta para um consenso pós-quântico", ou seja, assinaturas de validadores baseadas em matemática pós-quântica de hashes. Não deu data nem disse que fundos na rede principal da Ethereum estão em risco hoje.
+
+!figure:fact
+
+Os alertas vêm depois de uma semana de preocupação com criptografia. Em 5 de dezembro, OpenAI e Anthropic disseram que seus pesquisadores encontraram fraquezas em parte da criptografia da internet, mas que elas não eram uma ameaça imediata ao público. Mesmo assim, o ether subiu no domingo e era negociado perto de US$ 1.434 na Kraken, alta de cerca de 8% em 24 horas.
+
+## O que isso significa para você
+
+Se você só guarda ETH ou tokens em uma carteira comum ou em uma corretora, a fundação diz que não é preciso fazer nada. O maior perigo nesta semana são golpes: mensagens pedindo para "migrar", "atualizar" ou "recuperar" fundos por meio de um link. Ignore-as. Se você usou o Tornado Cash, siga os passos acima no seu ritmo e nunca digite sua nota em um site que você abriu a partir de um anúncio ou mensagem direta. Se você é iniciante e quer comprar um pouco de cripto, uma corretora regulada nos EUA como a [Coinbase](REF) é um ponto de partida comum. Isto não é aconselhamento financeiro.
+
+## O que acompanhar
+
+- Se os pesquisadores ou as empresas de IA vão publicar detalhes da fraqueza.
+- Orientações do RAILGUN, do Privacy Pools e dos rollups que usam a BN254.
+- Os planos e redes de teste da Ethereum para assinaturas de validadores pós-quânticas.
+
+!soft: Contexto: [OpenAI e Anthropic dizem que fraquezas de criptografia achadas por IA não são ameaça imediata](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

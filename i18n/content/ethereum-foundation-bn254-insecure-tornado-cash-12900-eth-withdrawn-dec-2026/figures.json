@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart",
+    "file": "chart-tornado-cash-eth-pools-balance-dec-6-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Line chart of the ETH held in Tornado Cash's four ETH pools on Ethereum on Dec. 6, 2026, falling from about 311,606 ETH at 14:00 UTC to about 298,680 ETH at 23:59 UTC after the BN254 warning",
+      "es": "Gráfico de líneas del ETH depositado en los cuatro fondos de ETH de Tornado Cash en Ethereum el 6 de diciembre de 2026, que baja de unos 311.606 ETH a las 14:00 UTC a unos 298.680 ETH a las 23:59 UTC tras el aviso sobre BN254",
+      "pt": "Gráfico de linha do ETH depositado nos quatro pools de ETH do Tornado Cash na Ethereum em 6 de dezembro de 2026, caindo de cerca de 311.606 ETH às 14h UTC para cerca de 298.680 ETH às 23h59 UTC após o alerta sobre o BN254",
+      "fr": "Graphique de l'ETH détenu dans les quatre pools ETH de Tornado Cash sur Ethereum le 6 décembre 2026, passé d'environ 311 606 ETH à 14 h UTC à environ 298 680 ETH à 23 h 59 UTC après l'alerte sur BN254",
+      "de": "Liniendiagramm der ETH in den vier ETH-Pools von Tornado Cash auf Ethereum am 6. Dezember 2026: Rückgang von rund 311.606 ETH um 14:00 UTC auf rund 298.680 ETH um 23:59 UTC nach der BN254-Warnung",
+      "ru": "Линейный график ETH в четырёх ETH-пулах Tornado Cash в сети Ethereum 6 декабря 2026 года: снижение примерно с 311 606 ETH в 14:00 UTC до примерно 298 680 ETH в 23:59 UTC после предупреждения о BN254",
+      "tr": "6 Aralık 2026'da Ethereum'daki dört Tornado Cash ETH havuzundaki ETH miktarının çizgi grafiği: BN254 uyarısının ardından 14:00 UTC'de yaklaşık 311.606 ETH'den 23:59 UTC'de yaklaşık 298.680 ETH'ye düştü",
+      "id": "Grafik garis jumlah ETH di empat pool ETH Tornado Cash di Ethereum pada 6 Desember 2026, turun dari sekitar 311.606 ETH pada 14.00 UTC menjadi sekitar 298.680 ETH pada 23.59 UTC setelah peringatan BN254",
+      "ja": "2026年12月6日、Ethereum上のTornado Cashの4つのETHプールに預けられたETHの推移を示す折れ線グラフ。BN254の警告後、14時（UTC）の約311,606 ETHから23時59分の約298,680 ETHに減少",
+      "ko": "2026년 12월 6일 이더리움의 토네이도 캐시 ETH 풀 4곳에 예치된 ETH 추이를 보여주는 꺾은선 그래프. BN254 경고 이후 14시(UTC) 약 311,606 ETH에서 23시 59분 약 298,680 ETH로 감소"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "es": "Gráfico: PlainBTC, datos: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "pt": "Gráfico: PlainBTC, dados: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "fr": "Graphique : PlainBTC, données : Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "de": "Chart: PlainBTC, Daten: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "ru": "График: PlainBTC, данные: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "tr": "Grafik: PlainBTC, veri: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "id": "Grafik: PlainBTC, data: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "ja": "チャート: PlainBTC、データ: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026",
+      "ko": "차트: PlainBTC, 데이터: Ethereum mainnet balances of Tornado Cash's 0.1, 1, 10 and 100 ETH pools, read hourly Dec. 6, 2026"
+    }
+  },
+  {
+    "id": "fact",
+    "file": "fact-bn254-about-78-bits-of-security.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: Vitalik Buterin says the BN254 curve had only about 78 bits of security before any new attack and might drop to around 60 bits, safe for pocket change but breakable at very high cost",
+      "es": "Tarjeta: Vitalik Buterin dice que la curva BN254 tenía solo unos 78 bits de seguridad antes de cualquier ataque nuevo y podría bajar a unos 60 bits, segura para calderilla pero rompible con un coste muy alto",
+      "pt": "Cartão: Vitalik Buterin diz que a curva BN254 tinha só cerca de 78 bits de segurança antes de qualquer novo ataque e pode cair para uns 60 bits, segura para trocados mas quebrável a um custo muito alto",
+      "fr": "Fiche : selon Vitalik Buterin, la courbe BN254 n'offrait déjà qu'environ 78 bits de sécurité avant toute nouvelle attaque et pourrait tomber vers 60 bits, sûre pour de la petite monnaie mais cassable à très grand coût",
+      "de": "Faktenkarte: Laut Vitalik Buterin hatte die Kurve BN254 schon vor einem neuen Angriff nur etwa 78 Bit Sicherheit und könnte auf rund 60 Bit fallen, sicher für Kleingeld, aber mit sehr hohem Aufwand knackbar",
+      "ru": "Карточка: по словам Виталика Бутерина, кривая BN254 и до новой атаки давала лишь около 78 бит защиты и может опуститься примерно до 60 бит: годится для мелочи, но взламывается при очень больших затратах",
+      "tr": "Bilgi kartı: Vitalik Buterin'e göre BN254 eğrisi yeni bir saldırıdan önce bile yalnızca yaklaşık 78 bit güvenlik sunuyordu ve 60 bit civarına inebilir; bozuk para için güvenli, çok yüksek maliyetle kırılabilir",
+      "id": "Kartu fakta: Vitalik Buterin mengatakan kurva BN254 hanya memiliki sekitar 78 bit keamanan bahkan sebelum serangan baru dan bisa turun ke sekitar 60 bit, aman untuk uang receh tetapi bisa dibobol dengan biaya sangat tinggi",
+      "ja": "ファクトカード：Vitalik Buterin氏によると、BN254曲線は新たな攻撃以前から約78ビットの安全性しかなく、約60ビットまで下がる可能性がある。小銭なら安全だが、非常に高いコストをかければ破られうる",
+      "ko": "팩트 카드: 비탈릭 부테린은 BN254 곡선이 새로운 공격 이전에도 약 78비트 보안에 불과했고 약 60비트까지 떨어질 수 있다며, 잔돈에는 안전하지만 매우 큰 비용을 들이면 깨질 수 있다고 말했다"
+    },
+    "caption": {
+      "en": "Source: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "es": "Fuente: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "pt": "Fonte: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "fr": "Source : Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "de": "Quelle: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "ru": "Источник: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "tr": "Kaynak: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "id": "Sumber: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "ja": "出典: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat",
+      "ko": "출처: Vitalik Buterin on X, Dec. 6, 2026, via OnchainBeat"
+    }
+  }
+]

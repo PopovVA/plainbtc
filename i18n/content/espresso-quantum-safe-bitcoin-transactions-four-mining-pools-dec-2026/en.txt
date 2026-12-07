@@ -1,0 +1,59 @@
+title: Four big Bitcoin mining pools confirm Espresso's quantum-safe test transactions
+page_title: Four Bitcoin mining pools confirm Espresso's quantum-safe PQSB transactions
+description: Seven transactions using Espresso Systems' experimental quantum-safe design landed in Bitcoin blocks 978,971 to 978,983 on Dec. 6, 2026, mined by Foundry USA, F2Pool, AntPool and ViaBTC. No soft fork was needed.
+og_description: Espresso's Practical Quantum Safe Bitcoin (PQSB) transactions were mined by four pools that found about 70% of Bitcoin's blocks in the past week. The design uses hash-based one-time locks under today's rules, but its code is experimental and unaudited.
+label: Security
+summary: Seven Bitcoin transactions built with Espresso Systems' experimental quantum-safe design were mined on Dec. 6 by Foundry USA, F2Pool, AntPool and ViaBTC, pools that found about 70% of blocks in the past week. The design needs no change to Bitcoin's rules, but its code is unaudited.
+===
+
+Seven Bitcoin transactions built with an experimental quantum-resistant design from Espresso Systems were included in blocks by four of the network's biggest mining pools on Sunday, Dec. 6, [crypto.news](L1) reported, citing a snapshot of the PQSB Explorer shared by Solid Intel. The transactions sat between blocks 978,971 and 978,983.
+
+According to [mempool.space](L3), Foundry USA mined block 978,971 at 04:48 UTC, and two of the transactions were in it. F2Pool, AntPool and ViaBTC then mined blocks 978,975, 978,976 and 978,979, each carrying one. The other two landed in later blocks in the range. No change to Bitcoin's rules was needed.
+
+!takeaways
+- Seven transactions using Espresso's Practical Quantum Safe Bitcoin (PQSB) design were mined between blocks 978,971 and 978,983 on Dec. 6, 2026.
+- Foundry USA, F2Pool, AntPool and ViaBTC together found 668 of 957 blocks, or about 69.8%, in the week to Dec. 6, according to mempool.space.
+- The design works under Bitcoin's current rules, with no soft fork, by locking coins behind hash-based one-time secrets.
+- Espresso's code is experimental and unaudited, and the team warns against using it for coins you cannot afford to lose.
+
+## What PQSB is
+
+Today, bitcoin is protected by digital signatures based on elliptic curves. A large enough quantum computer could, in theory, work backward from a public key to the private key. That worry has grown this month after warnings from the NSA and from AI labs about cryptography in general.
+
+PQSB, short for Practical Quantum Safe Bitcoin, is a research design by Yale professor and Espresso chief executive Ben Fisch, New York University's Benedikt Bünz and an Espresso researcher who goes by "gets." Instead of relying only on an elliptic curve signature, coins are locked behind one-time secrets committed to with hashes, a kind of math that quantum computers are not known to break quickly. The researchers estimate about 150 bits of classical security while the coins sit unspent.
+
+!figure:chart
+
+## Two versions, two routes into a block
+
+The paper describes two versions, according to crypto.news. The "legacy" version targets 124 bits of forgery resistance while a payment waits in the mempool, but its format is nonstandard, so it must be sent straight to a willing miner. MARA Pool mined one such spend in block 978,560. On an Apple M3 MacBook Pro, signing took 17.1 seconds on average.
+
+The SegWit version follows Bitcoin Core's normal relay rules, so ordinary nodes can pass it along like any other payment. On Dec. 4, Espresso confirmed that an unusual spend flagged by mempool.space developer Mononaut, mined by Luxor in block 978,456, was its test.
+
+The public block list does not show which version the Dec. 6 transactions used or who sent them, [Coindoo](L2) noted. If they used the SegWit version, they reached the biggest pools through the normal path: those four pools found 668 of the last 957 blocks, according to [mempool.space mining data](L5).
+
+!mid_cta
+
+!figure:fact
+
+## Limits and warnings
+
+Each lock can be spent only once. "Address reuse is unsafe," the researchers wrote. Espresso's [GitHub repository](L4) labels the software experimental and unaudited, and the team has said it stores secrets without encryption, so it is not meant to protect large holdings. The researchers also call it "not a replacement for a clean post-quantum soft fork."
+
+Other teams are working on the same problem. Fireblocks released a Post-Quantum Bitcoin format on Dec. 1, and nine Bitcoin developers, including Pieter Wuille and Matt Corallo, are targeting the end of January 2027 to draft post-quantum upgrade proposals. Bitcoin traded near $46,500 on Kraken on Sunday evening, up about 8% in 24 hours.
+
+## What it means for you
+
+Nothing here requires action from regular bitcoin holders, and no mainstream wallet offers PQSB today. Be wary of anyone selling a "quantum-safe" wallet or asking you to move coins through a link: this is experimental research, not a product. If you are new and want to start small, a regulated U.S. exchange such as [Coinbase](REF) is one common option. This is not financial advice.
+
+## What to watch next
+
+- Whether Espresso shares who sent the Dec. 6 transactions and which version they used.
+- An independent audit of the PQSB code.
+- Bitcoin developers' post-quantum proposals, targeted for the end of January 2027.
+
+!soft: Related: [Bitcoin Core developers aim for post-quantum proposals by January 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026).
+
+!end_cta
+
+!disclosure
