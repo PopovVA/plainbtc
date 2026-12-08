@@ -5987,7 +5987,84 @@ def thumb_nsa_ai_crypto_rules():
     ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
 
 
+def thumb_treasury_split_dec7():
+    """Teal 'same week, opposite moves' board from company filings of Dec. 7, 2026: Strive +757.85 BTC (8-K, 44,210.2 BTC),
+    Smarter Web -805 BTC (RNS, 2,100 BTC left, Coinbase loan repaid), Empery Digital sold all (8-K, $72M cash, no debt).
+    No logos; text and numbers only from the filings."""
+    base = gradient_bg(top=(8, 52, 56), bottom=(6, 18, 22))
+    d = Draw(base)
+    ink, mute = (236, 253, 250), (153, 204, 200)
+    green, red = (52, 211, 153), (248, 113, 113)
+    d.text((20, 16), "Same week, opposite moves", font=font(FONT_B, 22), fill=ink)
+    d.text((20, 46), "Bitcoin treasury companies, filings and statements of Dec. 7, 2026", font=font(FONT_R, 11), fill=mute)
+    tiles = [
+        ("Strive", "+757.85 BTC", green, "\u25b2 bought", ["now 44,210.2 BTC", "No. 2 public holder", "after Strategy"]),
+        ("Smarter Web", "\u2212805 BTC", red, "\u25bc sold", ["now 2,100 BTC", "repaid its Coinbase", "credit facility"]),
+        ("Empery Digital", "all sold", red, "\u25bc sold", ["now 0 BTC", "$72M cash, no debt", "focus: AI data centers"]),
+    ]
+    for i, (name, big, col, tag, lines) in enumerate(tiles):
+        x = 20 + i * 204
+        d.rounded_rectangle([x, 76, x + 192, 272], radius=14, fill=(10, 40, 44), outline=(36, 96, 100), width=1)
+        d.rounded_rectangle([x, 76, x + 192, 82], radius=3, fill=col)
+        d.text((x + 14, 92), name, font=font(FONT_B, 15), fill=ink)
+        d.text((x + 14, 116), tag, font=font(FONT_B, 11), fill=col)
+        d.text((x + 14, 136), big, font=font(FONT_B, 22), fill=col)
+        for j, ln in enumerate(lines):
+            d.text((x + 14, 184 + j * 26), ln, font=font(FONT_R if j else FONT_B, 12), fill=ink if j == 0 else mute)
+    d.rounded_rectangle([20, 286, 620, 320], radius=12, fill=(247, 147, 26))
+    d.text((34, 294), "Strategy still leads with 853,000 BTC (Form 8-K, Dec. 7, 2026)", font=font(FONT_B, 13), fill=(40, 16, 2))
+    d.text((20, 332), "Sources: Strive Form 8-K; Smarter Web RNS; Empery Digital Form 8-K; Strategy Form 8-K (all Dec. 7, 2026)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Strive, Inc. Form 8-K, Dec. 7, 2026", "license": "U.S. SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm", "credit": "Strive, Inc."},
+        {"file": "Smarter Web Company RNS, Dec. 7, 2026", "license": "Company statement", "url": "https://data.fca.org.uk/artefacts/NSM/RNS/867183a8-a646-4e19-a425-73d7262fae2c.html", "credit": "The Smarter Web Company PLC"},
+        {"file": "Empery Digital Form 8-K, Dec. 7, 2026", "license": "U.S. SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009330/empery_8k.htm", "credit": "Empery Digital Inc."},
+    ], "note": "Editorial diagram from company filings; no logos."}
+
+
+def thumb_binance_fsra_hot_cold():
+    """Black/amber regulator-review board: Binance logo (Wikimedia Commons), hot vs cold wallet schematic, the three
+    areas Abu Dhabi's FSRA is reviewing (governance, outsourcing, hot/cold wallet ratio) and the $6.3B / $2.85B figures
+    (Reuters, Dec. 7, 2026)."""
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg", CACHE/"binance-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(30, 26, 12), bottom=(10, 10, 12))
+    d = Draw(base)
+    ink, mute, amber, red, blue = (254, 252, 232), (214, 204, 160), (240, 185, 11), (248, 113, 113), (96, 165, 250)
+    d.rounded_rectangle([18, 16, 186, 62], radius=10, fill=(18, 18, 20), outline=(70, 60, 20), width=1)
+    paste_contain(base, logo, (24, 19, 156, 40), pad=3)
+    d = Draw(base)
+    d.text((200, 18), "Regulator review after the hack", font=font(FONT_B, 19), fill=ink)
+    d.text((200, 45), "Abu Dhabi FSRA, Binance's chief regulator (Reuters, Dec. 7, 2026)", font=font(FONT_R, 11), fill=mute)
+    # hot vs cold schematic
+    d.rounded_rectangle([20, 84, 300, 160], radius=12, fill=(48, 18, 18), outline=red, width=2)
+    d.text((34, 94), "HOT WALLETS", font=font(FONT_B, 15), fill=red)
+    d.text((34, 118), "connected to the internet", font=font(FONT_R, 11), fill=ink)
+    d.text((34, 136), "all stolen funds came from here", font=font(FONT_B, 11), fill=red)
+    d.rounded_rectangle([20, 174, 300, 250], radius=12, fill=(14, 28, 52), outline=blue, width=2)
+    d.text((34, 184), "COLD WALLETS", font=font(FONT_B, 15), fill=blue)
+    d.text((34, 208), "offline storage", font=font(FONT_R, 11), fill=ink)
+    d.text((34, 226), "the regulator asks: is the ratio right?", font=font(FONT_B, 11), fill=blue)
+    # review areas
+    d.text((322, 86), "Under review", font=font(FONT_B, 14), fill=amber)
+    for i, t in enumerate(["Governance", "Outsourcing and vendors", "Hot to cold wallet ratio"]):
+        y = 112 + i * 46
+        d.rounded_rectangle([322, y, 620, y + 36], radius=10, fill=(40, 34, 14), outline=(110, 90, 30), width=1)
+        d.ellipse([334, y + 10, 350, y + 26], fill=amber)
+        d.text((360, y + 9), t, font=font(FONT_B, 14), fill=ink)
+    d.rounded_rectangle([20, 266, 620, 316], radius=12, fill=amber)
+    d.text((34, 274), "$6.3B", font=font(FONT_B, 22), fill=(30, 22, 2))
+    d.text((112, 280), "attempted theft in October", font=font(FONT_R, 12), fill=(30, 22, 2))
+    d.text((340, 274), "$2.85B", font=font(FONT_B, 22), fill=(30, 22, 2))
+    d.text((432, 280), "frozen by token issuers", font=font(FONT_R, 12), fill=(30, 22, 2))
+    d.text((20, 330), "Source: Reuters, Dec. 7, 2026 \u00b7 Logo: Binance via Wikimedia Commons (identification only)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Binance_Logo.svg", "license": "Logo", "url": "https://commons.wikimedia.org/wiki/File:Binance_Logo.svg", "credit": "Binance"},
+        {"file": "Reuters, Dec. 7, 2026", "license": "Facts cited", "url": "https://www.investing.com/news/economy-news/binances-chief-regulator-says-it-is-reviewing-exchangesgovernance-and-outsourcing-after-hack-5071337", "credit": "Reuters"},
+    ], "note": "Editorial diagram; logo shown for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026": thumb_treasury_split_dec7,
+    "binance-abu-dhabi-regulator-reviews-governance-hot-wallets-after-6-3-billion-hack-dec-2026": thumb_binance_fsra_hot_cold,
     "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026": thumb_bsc_members_board,
     "nsa-weighs-security-clearances-limits-ai-cryptography-research-dec-2026": thumb_nsa_ai_crypto_rules,
     "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026": thumb_mstr_500_strc_split,

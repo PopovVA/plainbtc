@@ -10274,7 +10274,119 @@ def build_nsa_ai_crypto_dec7():
     ]
 
 
+TREAS_SLUG = "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026"
+BNFSRA_SLUG = "binance-abu-dhabi-regulator-reviews-governance-hot-wallets-after-6-3-billion-hack-dec-2026"
+
+
+def build_treasury_split_dec7():
+    """Largest public bitcoin holders after Strategy (Bitcoin Treasuries data via The Block, Dec. 7, 2026) + Smarter Web fact card."""
+    d = OUT / TREAS_SLUG
+    names = ["Bullish", "Metaplanet", "Twenty One", "Strive"]
+    vals = [22000, 44000, 44035, 44210]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Largest public company bitcoin holders after Strategy (853,000 BTC), Dec. 7, 2026")
+    ax.set_axisbelow(True)
+    cols = ["#64748b", "#94a3b8", "#94a3b8", "#f7931a"]
+    bars = ax.barh(names, vals, color=cols, height=0.55, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        ax.text(v + 600, b_.get_y() + b_.get_height() / 2, f"{v:,} BTC", va="center", ha="left", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.set_xlim(0, 52000)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_xlabel("Bitcoin held (BTC)", color="#94a3b8")
+    ax.tick_params(axis="y", labelsize=13, colors="#e2e8f0")
+    ax.grid(True, axis="x"); ax.grid(False, axis="y")
+    fig.text(0.01, 0.01, "Data: Bitcoin Treasuries via The Block; Strive Form 8-K", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-public-bitcoin-holders-after-strategy-dec-7-2026")
+    fact = make_fact_card(
+        d / "fact-smarter-web-805-btc-sold-34184",
+        "Smarter Web statement \u00b7 Dec. 7, 2026",
+        "805 BTC sold",
+        "Average sale price \u00a334,184 (about $44,400) per bitcoin, against a net average purchase price of \u00a399,270. Holdings now: 2,100 BTC",
+        footer="Source: The Smarter Web Company PLC, Dec. 7, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Horizontal bar chart of the largest public company bitcoin holders after Strategy on Dec. 7, 2026: Strive 44,210 BTC, Twenty One 44,035 BTC, Metaplanet 44,000 BTC and Bullish 22,000 BTC", {
+            "es": "Gráfico de barras horizontales de las mayores empresas cotizadas con bitcoin después de Strategy el 7 de diciembre de 2026: Strive 44.210 BTC, Twenty One 44.035 BTC, Metaplanet 44.000 BTC y Bullish 22.000 BTC",
+            "pt": "Gráfico de barras horizontais das maiores empresas de capital aberto com bitcoin depois da Strategy em 7 de dezembro de 2026: Strive 44.210 BTC, Twenty One 44.035 BTC, Metaplanet 44.000 BTC e Bullish 22.000 BTC",
+            "fr": "Graphique en barres horizontales des plus grandes sociétés cotées détentrices de bitcoins après Strategy au 7 décembre 2026 : Strive 44 210 BTC, Twenty One 44 035 BTC, Metaplanet 44 000 BTC et Bullish 22 000 BTC",
+            "de": "Balkendiagramm der größten börsennotierten Bitcoin-Halter nach Strategy am 7. Dezember 2026: Strive 44.210 BTC, Twenty One 44.035 BTC, Metaplanet 44.000 BTC und Bullish 22.000 BTC",
+            "ru": "Горизонтальная диаграмма крупнейших публичных компаний-держателей биткоина после Strategy на 7 декабря 2026 года: Strive 44 210 BTC, Twenty One 44 035 BTC, Metaplanet 44 000 BTC и Bullish 22 000 BTC",
+            "tr": "7 Aralık 2026 itibarıyla Strategy'den sonra en çok bitcoin tutan halka açık şirketlerin yatay çubuk grafiği: Strive 44.210 BTC, Twenty One 44.035 BTC, Metaplanet 44.000 BTC ve Bullish 22.000 BTC",
+            "id": "Grafik batang horizontal perusahaan publik pemegang bitcoin terbesar setelah Strategy per 7 Desember 2026: Strive 44.210 BTC, Twenty One 44.035 BTC, Metaplanet 44.000 BTC, dan Bullish 22.000 BTC",
+            "ja": "2026年12月7日時点でストラテジーに次ぐ上場企業のビットコイン保有量の横棒グラフ：Strive 44,210 BTC、Twenty One 44,035 BTC、メタプラネット 44,000 BTC、Bullish 22,000 BTC",
+            "ko": "2026년 12월 7일 기준 스트래티지 다음으로 비트코인을 많이 보유한 상장사 가로 막대그래프: Strive 44,210 BTC, Twenty One 44,035 BTC, 메타플래닛 44,000 BTC, Bullish 22,000 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Bitcoin Treasuries via The Block; Strive Form 8-K, Dec. 7, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Smarter Web sold 805 BTC at an average of 34,184 pounds (about 44,400 dollars) per bitcoin, against a net average purchase price of 99,270 pounds, and now holds 2,100 BTC", {
+            "es": "Tarjeta: Smarter Web vendió 805 BTC a un promedio de 34.184 libras (unos 44.400 dólares) por bitcoin, frente a un precio medio neto de compra de 99.270 libras, y ahora tiene 2.100 BTC",
+            "pt": "Cartão: a Smarter Web vendeu 805 BTC a uma média de 34.184 libras (cerca de US$ 44.400) por bitcoin, contra um preço médio líquido de compra de 99.270 libras, e agora tem 2.100 BTC",
+            "fr": "Fiche : Smarter Web a vendu 805 BTC à 34 184 livres en moyenne (environ 44 400 dollars) par bitcoin, contre un prix d'achat moyen net de 99 270 livres, et détient désormais 2 100 BTC",
+            "de": "Faktenkarte: Smarter Web verkaufte 805 BTC zu durchschnittlich 34.184 Pfund (etwa 44.400 Dollar) je Bitcoin, bei einem durchschnittlichen Nettokaufpreis von 99.270 Pfund, und hält nun 2.100 BTC",
+            "ru": "Карточка: Smarter Web продала 805 BTC в среднем по 34 184 фунта (около 44 400 долларов) за биткоин при средней чистой цене покупки 99 270 фунтов и теперь владеет 2 100 BTC",
+            "tr": "Bilgi kartı: Smarter Web 805 BTC'yi bitcoin başına ortalama 34.184 sterlinden (yaklaşık 44.400 dolar) sattı; net ortalama alış fiyatı 99.270 sterlindi; şirketin elinde artık 2.100 BTC var",
+            "id": "Kartu fakta: Smarter Web menjual 805 BTC dengan rata-rata 34.184 pound (sekitar 44.400 dolar) per bitcoin, dibandingkan harga beli rata-rata bersih 99.270 pound, dan kini memegang 2.100 BTC",
+            "ja": "ファクトカード：Smarter Webは805 BTCを1BTCあたり平均34,184ポンド（約44,400ドル）で売却。純平均取得価格は99,270ポンドで、保有量は2,100 BTCに",
+            "ko": "팩트 카드: Smarter Web은 805 BTC를 개당 평균 34,184파운드(약 44,400달러)에 매도. 순평균 매입가는 99,270파운드이며 보유량은 2,100 BTC로 감소",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="The Smarter Web Company PLC, Dec. 7, 2026")},
+    ]
+
+
+def build_binance_fsra_dec7():
+    """Quote card (FSRA's Wai Lum Kwok on hot/cold wallet ratio) + fact card ($2.85B frozen of $6.3B), Reuters Dec. 7, 2026."""
+    d = OUT / BNFSRA_SLUG
+    quote = make_quote_card(
+        d / "quote-fsra-kwok-hot-cold-wallet-ratio",
+        "Abu Dhabi FSRA \u00b7 Reuters interview, Dec. 2026",
+        "So it goes into question again, is that ratio of hot wallets to cold wallet right?",
+        "Wai Lum Kwok, senior executive director,\nAbu Dhabi Financial Services Regulatory Authority",
+        footer="Source: Reuters, Dec. 7, 2026",
+    )
+    fact = make_fact_card(
+        d / "fact-binance-hack-2-85-billion-frozen",
+        "Binance hack \u00b7 Reuters, Dec. 7, 2026",
+        "$2.85 billion",
+        "Tokens frozen by their issuers after the attempted theft of $6.3 billion in October. The rest is still in circulation",
+        footer="Source: Reuters, Dec. 7, 2026",
+    )
+    return [
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Quote card: Wai Lum Kwok of Abu Dhabi's Financial Services Regulatory Authority: \"So it goes into question again, is that ratio of hot wallets to cold wallet right?\"", {
+            "es": "Tarjeta con cita de Wai Lum Kwok, de la Autoridad Reguladora de Servicios Financieros de Abu Dabi: \"Así que vuelve a plantearse la pregunta: ¿es correcta esa proporción entre billeteras calientes y frías?\"",
+            "pt": "Cartão com citação de Wai Lum Kwok, da Autoridade Reguladora de Serviços Financeiros de Abu Dhabi: \"Então volta a pergunta: essa proporção entre carteiras quentes e frias está certa?\"",
+            "fr": "Citation de Wai Lum Kwok, de l'Autorité de régulation des services financiers d'Abou Dhabi : « La question se pose donc à nouveau : ce ratio entre portefeuilles chauds et froids est-il le bon ? »",
+            "de": "Zitatkarte: Wai Lum Kwok von der Finanzaufsicht FSRA in Abu Dhabi: „Es stellt sich also wieder die Frage: Stimmt das Verhältnis von Hot Wallets zu Cold Wallets?“",
+            "ru": "Карточка с цитатой Вай Лум Квока из Управления по регулированию финансовых услуг Абу-Даби: «Снова встает вопрос: правильно ли это соотношение горячих и холодных кошельков?»",
+            "tr": "Abu Dabi Finansal Hizmetler Düzenleme Kurumu'ndan Wai Lum Kwok'un sözlerini gösteren kart: \"Yani yine şu soru gündeme geliyor: sıcak cüzdanların soğuk cüzdanlara oranı doğru mu?\"",
+            "id": "Kartu kutipan Wai Lum Kwok dari Otoritas Pengatur Jasa Keuangan Abu Dhabi: \"Jadi muncul lagi pertanyaan, apakah rasio dompet panas terhadap dompet dingin itu sudah tepat?\"",
+            "ja": "アブダビ金融サービス規制庁のワイ・ラム・クォック氏の引用カード：「だから改めて問われる。ホットウォレットとコールドウォレットの比率は適切なのか」",
+            "ko": "아부다비 금융서비스규제청 와이 럼 콱의 인용 카드: \"그래서 다시 묻게 된다. 핫월렛과 콜드월렛의 비율이 적절한가?\"",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Reuters, Dec. 7, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: 2.85 billion dollars in tokens frozen by their issuers after the attempted theft of 6.3 billion dollars from Binance in October; the rest is still in circulation", {
+            "es": "Tarjeta: 2.850 millones de dólares en tokens congelados por sus emisores tras el intento de robo de 6.300 millones de dólares a Binance en octubre; el resto sigue en circulación",
+            "pt": "Cartão: US$ 2,85 bilhões em tokens congelados pelos emissores após a tentativa de roubo de US$ 6,3 bilhões da Binance em outubro; o restante segue em circulação",
+            "fr": "Fiche : 2,85 milliards de dollars de jetons gelés par leurs émetteurs après la tentative de vol de 6,3 milliards de dollars chez Binance en octobre ; le reste circule toujours",
+            "de": "Faktenkarte: Token im Wert von 2,85 Milliarden Dollar von ihren Emittenten eingefroren nach dem versuchten Diebstahl von 6,3 Milliarden Dollar bei Binance im Oktober; der Rest ist weiter im Umlauf",
+            "ru": "Карточка: токены на 2,85 млрд долларов заморожены эмитентами после попытки кражи 6,3 млрд долларов у Binance в октябре; остальное все еще в обращении",
+            "tr": "Bilgi kartı: Ekimde Binance'ten 6,3 milyar dolarlık hırsızlık girişiminin ardından ihraççılar 2,85 milyar dolarlık token dondurdu; geri kalanı hâlâ dolaşımda",
+            "id": "Kartu fakta: token senilai 2,85 miliar dolar dibekukan penerbitnya setelah upaya pencurian 6,3 miliar dolar dari Binance pada Oktober; sisanya masih beredar",
+            "ja": "ファクトカード：10月のバイナンスからの63億ドル窃取未遂の後、発行体が28.5億ドル相当のトークンを凍結。残りはなお流通している",
+            "ko": "팩트 카드: 10월 바이낸스에서 63억 달러 탈취 시도 이후 발행사들이 28억 5,000만 달러어치 토큰을 동결. 나머지는 여전히 유통 중",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Reuters, Dec. 7, 2026")},
+    ]
+
+
 BUILDERS = {
+    "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026": "treas1207",
+    "binance-abu-dhabi-regulator-reviews-governance-hot-wallets-after-6-3-billion-hack-dec-2026": "bnfsra1207",
     "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026": "bsc1207",
     "nsa-weighs-security-clearances-limits-ai-cryptography-research-dec-2026": "nsaai1207",
     "strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026": "mstr1207",
@@ -10448,7 +10560,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "bsc1207":
+    if key == "treas1207":
+        figs = build_treasury_split_dec7()
+    elif key == "bnfsra1207":
+        figs = build_binance_fsra_dec7()
+    elif key == "bsc1207":
         figs = build_bsc_pq_dec7()
     elif key == "nsaai1207":
         figs = build_nsa_ai_crypto_dec7()
