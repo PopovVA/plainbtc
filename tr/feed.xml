@@ -5,8 +5,40 @@
     <link>https://plainbtc.com/tr/</link>
     <description>Yeni başlayanlar için sade bir dille Bitcoin ve kripto haberleri</description>
     <language>tr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/tr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ABD Çalışma Bakanlığı, özel varlıklara ve kripto fonlarına kapı açabilecek 401(k) kuralını kesinleştirdi</title>
+      <link>https://plainbtc.com/tr/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/tr/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Düzenleme</category>
+      <description>ABD Çalışma Bakanlığı, 401(k) yatırımlarını dikkatli bir süreçle seçen işverenleri koruyan bir kuralı kesinleştirdi. Bu, özel sermaye ve kripto fonlarına kapı açabilir. Kural 13 Şubat 2027'de yürürlüğe giriyor.</description>
+    </item>
+    <item>
+      <title>SEC, aracı kurumların müşteriler adına kripto saklamasına izin verecek kurallar önerdi; stablecoin'lere %2 sermaye indirimi</title>
+      <link>https://plainbtc.com/tr/articles/sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/tr/articles/sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Düzenleme</category>
+      <description>SEC, tek bir aracı kurumun müşteriler adına hisse senedi, tokenize menkul kıymet ve bitcoin gibi kripto tutabilmesini sağlayacak sermaye ve saklama kuralları önerdi. Kriterleri karşılayan kriptolar %20, GENIUS Yasası stablecoin'leri %2 sermaye indirimi alacak. Yorum süresi 60 gün.</description>
+    </item>
+    <item>
+      <title>Bitcoin geliştiricileri kriptografi yükseltme tasarımını açıkladı: SHRINCS imzaları, P-521 eğrisi ve bir "tripwire"</title>
+      <link>https://plainbtc.com/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Güvenlik</category>
+      <description>On Bitcoin geliştiricisi Delving Bitcoin'de somut bir tasarım paylaştı: SHRINCS imzalarına dayanan yeni bir çıktı türü ve daha sonra kapatılabilecek isteğe bağlı bir P-521 eliptik eğri yolu. Henüz kod ya da etkinleştirme tarihi yok.</description>
+    </item>
+    <item>
+      <title>Bitcoin ETF'lerine 214 milyon dolar giriş, çarşambadan beri ilk; Ionic Digital tüm bitcoinlerini sattı</title>
+      <link>https://plainbtc.com/tr/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/tr/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Piyasa</category>
+      <description>ABD spot bitcoin fonları çarşambadan beri ilk net girişlerini, 214,0 milyon doları gördü; Fidelity'nin FBTC'si BlackRock'ın IBIT'indeki çıkışları fazlasıyla telafi etti. Madenci Ionic Digital kalan 2.991 BTC'sini veri merkezlerini finanse etmek için sattı. Fed faiz kararını çarşamba açıklayacak.</description>
+    </item>
     <item>
       <title>Bitcoin hazinesi tutan şirketler ayrıştı: Strive 758 BTC aldı, Smarter Web 805 sattı, Empery Digital çıktı</title>
       <link>https://plainbtc.com/tr/articles/bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026</link>
@@ -1318,22 +1350,6 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <category>Güvenlik</category>
       <description>StarkWare CEO'su Eli Ben-Sasson, cüzdan anahtarlarına yönelik doğrulanmamış bir yapay zekâ saldırısından endişe edenler için üç önlem sıraladı: sakin kalın ve korkuyu kullanan bağlantıları yok sayın, fonları birkaç adrese bölün ve hiç işlem göndermemiş adresleri değerlendirin. Starknet'in STRK tokeni pazar günü 24 saatte yüzde 63,79 yükseldi.</description>
-    </item>
-    <item>
-      <title>Bitcoin geliştiricileri kriptografi yükseltme tasarımını açıkladı: SHRINCS imzaları, P-521 eğrisi ve bir "tripwire"</title>
-      <link>https://plainbtc.com/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Güvenlik</category>
-      <description>On Bitcoin geliştiricisi Delving Bitcoin'de somut bir tasarım paylaştı: SHRINCS imzalarına dayanan yeni bir çıktı türü ve daha sonra kapatılabilecek isteğe bağlı bir P-521 eliptik eğri yolu. Henüz kod ya da etkinleştirme tarihi yok.</description>
-    </item>
-    <item>
-      <title>Bitcoin ETF'lerine 214 milyon dolar giriş, çarşambadan beri ilk; Ionic Digital tüm bitcoinlerini sattı</title>
-      <link>https://plainbtc.com/tr/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/tr/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Piyasa</category>
-      <description>ABD spot bitcoin fonları çarşambadan beri ilk net girişlerini, 214,0 milyon doları gördü; Fidelity'nin FBTC'si BlackRock'ın IBIT'indeki çıkışları fazlasıyla telafi etti. Madenci Ionic Digital kalan 2.991 BTC'sini veri merkezlerini finanse etmek için sattı. Fed faiz kararını çarşamba açıklayacak.</description>
     </item>
   </channel>
 </rss>

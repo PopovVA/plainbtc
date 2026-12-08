@@ -5,8 +5,40 @@
     <link>https://plainbtc.com/</link>
     <description>Plain-English Bitcoin &amp; crypto news for beginners</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Labor Department finalizes 401(k) rule that could open the door to private assets and crypto funds</title>
+      <link>https://plainbtc.com/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Regulation</category>
+      <description>The U.S. Labor Department finalized a rule that shields employers who follow a careful process when they pick 401(k) investments, which could open the door to private equity and crypto funds. It takes effect Feb. 13, 2027.</description>
+    </item>
+    <item>
+      <title>SEC proposes rules that would let brokers hold crypto for customers, with a 2% capital haircut for stablecoins</title>
+      <link>https://plainbtc.com/articles/sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Regulation</category>
+      <description>The SEC proposed capital and custody rules that would let a single broker-dealer hold stocks, tokenized securities and crypto such as bitcoin for customers. Qualifying crypto would get a 20% capital haircut and GENIUS Act stablecoins 2%. Comments are open for 60 days.</description>
+    </item>
+    <item>
+      <title>Bitcoin developers unveil cryptography upgrade design: SHRINCS signatures, the P-521 curve and a "tripwire"</title>
+      <link>https://plainbtc.com/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Ten Bitcoin developers posted a concrete design on Delving Bitcoin: a new output type built on hash-based SHRINCS signatures, with an optional P-521 elliptic curve path that could later be switched off. There is no code or activation date yet.</description>
+    </item>
+    <item>
+      <title>Bitcoin ETFs take in $214 million, first inflow since Wednesday, as Ionic Digital sells all its bitcoin</title>
+      <link>https://plainbtc.com/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Market news</category>
+      <description>U.S. spot bitcoin funds had their first net inflow since Wednesday, $214.0 million, as Fidelity's FBTC more than offset outflows from BlackRock's IBIT. Miner Ionic Digital sold its remaining 2,991 BTC to fund data centers. The Fed decides on rates Wednesday.</description>
+    </item>
     <item>
       <title>Bitcoin treasury firms split: Strive buys 758 BTC as Smarter Web sells 805 and Empery Digital exits</title>
       <link>https://plainbtc.com/articles/bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026</link>
@@ -1334,22 +1366,6 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <category>Security</category>
       <description>StarkWare CEO Eli Ben-Sasson gave three precautions for crypto holders worried about an unverified AI attack on wallet keys: stay calm and ignore fear-driven links, split funds across several addresses, and consider addresses that have never sent a transaction. Starknet's STRK token jumped 63.79% in 24 hours on Sunday.</description>
-    </item>
-    <item>
-      <title>Bitcoin developers unveil cryptography upgrade design: SHRINCS signatures, the P-521 curve and a "tripwire"</title>
-      <link>https://plainbtc.com/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Ten Bitcoin developers posted a concrete design on Delving Bitcoin: a new output type built on hash-based SHRINCS signatures, with an optional P-521 elliptic curve path that could later be switched off. There is no code or activation date yet.</description>
-    </item>
-    <item>
-      <title>Bitcoin ETFs take in $214 million, first inflow since Wednesday, as Ionic Digital sells all its bitcoin</title>
-      <link>https://plainbtc.com/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Market news</category>
-      <description>U.S. spot bitcoin funds had their first net inflow since Wednesday, $214.0 million, as Fidelity's FBTC more than offset outflows from BlackRock's IBIT. Miner Ionic Digital sold its remaining 2,991 BTC to fund data centers. The Fed decides on rates Wednesday.</description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,40 @@
     <link>https://plainbtc.com/ja/</link>
     <description>初心者向けに、やさしい言葉でお届けするビットコイン＆暗号資産ニュース</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>米労働省、401(k)の新規則を最終決定　プライベート資産や暗号資産ファンドへの道を開く可能性</title>
+      <link>https://plainbtc.com/ja/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>規制</category>
+      <description>米労働省は、慎重な手続きで401(k)の投資先を選ぶ雇用主を守る規則を最終決定した。プライベート・エクイティや暗号資産ファンドへの道が開かれる可能性がある。施行は2027年2月13日。</description>
+    </item>
+    <item>
+      <title>SEC、証券会社が顧客の暗号資産を保管できるようにする規則案　ステーブルコインの資本ヘアカットは2%</title>
+      <link>https://plainbtc.com/ja/articles/sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>規制</category>
+      <description>SECは、一つの証券会社が株式、トークン化証券、ビットコインなどの暗号資産を顧客のためにまとめて保有できるようにする資本・保管規則案を公表した。要件を満たす暗号資産のヘアカットは20%、GENIUS法準拠のステーブルコインは2%。意見募集は60日間。</description>
+    </item>
+    <item>
+      <title>ビットコイン開発者が暗号アップグレードの設計案を公表：SHRINCS署名、P-521曲線、そして「トリップワイヤー」</title>
+      <link>https://plainbtc.com/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>10人のビットコイン開発者がDelving Bitcoinに具体的な設計案を投稿した。SHRINCS署名を土台とする新しい出力タイプで、後で無効化できる任意のP-521楕円曲線の経路を持つ。コードや有効化の日程はまだない。</description>
+    </item>
+    <item>
+      <title>ビットコインETFに2億1400万ドルが流入、水曜以来の流入　アイオニック・デジタルは保有ビットコインを全て売却</title>
+      <link>https://plainbtc.com/ja/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>マーケット</category>
+      <description>米国の現物ビットコインファンドに水曜日以来初めて2億1400万ドルの純流入があった。フィデリティのFBTCがブラックロックのIBITからの流出を上回った。マイナーのアイオニック・デジタルは残る2,991 BTCを売却し、データセンターの資金に充てる。FRBは水曜日に金利を決める。</description>
+    </item>
     <item>
       <title>ビットコイン保有企業の対応が分かれる：Striveは758 BTCを購入、Smarter Webは805 BTCを売却、Empery Digitalは全売却</title>
       <link>https://plainbtc.com/ja/articles/bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026</link>
@@ -1318,22 +1350,6 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <category>セキュリティ</category>
       <description>StarkWareのEli Ben-Sasson CEOは、ウォレットの鍵を狙う未確認のAI攻撃を心配する保有者に向け、3つの注意点を示した。落ち着いて恐怖をあおるリンクを無視する、資金を複数のアドレスに分ける、一度も送金していないアドレスの利用を検討する。StarknetのSTRKトークンは日曜日、24時間で63.79%上昇した。</description>
-    </item>
-    <item>
-      <title>ビットコイン開発者が暗号アップグレードの設計案を公表：SHRINCS署名、P-521曲線、そして「トリップワイヤー」</title>
-      <link>https://plainbtc.com/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <category>セキュリティ</category>
-      <description>10人のビットコイン開発者がDelving Bitcoinに具体的な設計案を投稿した。SHRINCS署名を土台とする新しい出力タイプで、後で無効化できる任意のP-521楕円曲線の経路を持つ。コードや有効化の日程はまだない。</description>
-    </item>
-    <item>
-      <title>ビットコインETFに2億1400万ドルが流入、水曜以来の流入　アイオニック・デジタルは保有ビットコインを全て売却</title>
-      <link>https://plainbtc.com/ja/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <category>マーケット</category>
-      <description>米国の現物ビットコインファンドに水曜日以来初めて2億1400万ドルの純流入があった。フィデリティのFBTCがブラックロックのIBITからの流出を上回った。マイナーのアイオニック・デジタルは残る2,991 BTCを売却し、データセンターの資金に充てる。FRBは水曜日に金利を決める。</description>
     </item>
   </channel>
 </rss>

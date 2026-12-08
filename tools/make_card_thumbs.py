@@ -6147,7 +6147,72 @@ def thumb_etf214_inflow_board():
 
 
 
+def thumb_dol_401k_six_factors():
+    """Warm cream card: U.S. Department of Labor seal (Wikimedia Commons, public domain), the six factors of the
+    final 401(k) investment selection rule (DOL / CNBC, Dec. 8, 2026) and the Feb. 13, 2027 effective date
+    (401k Specialist). Numbers only from the article."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/c/c1/Seal_of_the_United_States_Department_of_Labor.svg", CACHE/"dol-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(254, 249, 238), bottom=(243, 228, 200))
+    ink, mute, navy, green, orange = (28, 25, 23), (87, 83, 78), (30, 58, 138), (21, 128, 61), (194, 65, 12)
+    paste_contain(base, seal, (532, 12, 92, 92), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "U.S. LABOR DEPT \u00b7 FINAL RULE \u00b7 DEC. 8, 2026", font=font(FONT_B, 12), fill=navy)
+    d.text((24, 40), "401(k) safe harbor:", font=font(FONT_B, 24), fill=ink)
+    d.text((24, 72), "six factors to weigh", font=font(FONT_B, 24), fill=ink)
+    factors = ["Performance", "Fees", "Liquidity", "Valuation", "Benchmarks", "Complexity"]
+    for i, f_ in enumerate(factors):
+        col, row = i % 3, i // 3
+        x, y = 24 + col * 202, 120 + row * 62
+        d.rounded_rectangle([x, y, x + 190, y + 50], radius=12, fill=(255, 255, 255), outline=navy, width=2)
+        d.text((x + 14, y + 25), f"{i + 1}", font=font(FONT_B, 20), fill=orange, anchor="lm")
+        d.text((x + 40, y + 25), f_, font=font(FONT_B, 16), fill=ink, anchor="lm")
+    d.rounded_rectangle([24, 252, 616, 306], radius=12, fill=navy)
+    d.text((40, 262), "90 MILLION+", font=font(FONT_B, 18), fill=(255, 255, 255))
+    d.text((40, 284), "Americans, says the department", font=font(FONT_R, 11), fill=(219, 234, 254))
+    d.text((300, 262), "IN EFFECT FEB. 13, 2027", font=font(FONT_B, 14), fill=(254, 215, 170))
+    d.text((300, 284), "no standalone crypto allocation", font=font(FONT_R, 11), fill=(219, 234, 254))
+    d.text((24, 320), "Sources: U.S. Department of Labor, Dec. 8, 2026; CNBC; 401k Specialist. DOL seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Department_of_Labor.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Labor.svg", "credit": "U.S. Department of Labor"},
+        {"file": "DOL press release, Dec. 8, 2026", "license": "Facts cited", "url": "https://www.dol.gov/newsroom/releases/ebsa", "credit": "U.S. Department of Labor"},
+        {"file": "CNBC, Dec. 8, 2026", "license": "Facts cited", "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html", "credit": "CNBC"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
+
+
+def thumb_sec_haircut_bars():
+    """Deep plum card: SEC seal (Wikimedia Commons, public domain) and two bars showing how much a $100 position
+    counts toward broker-dealer net capital under the proposal: $80 (20% haircut, qualifying non-security crypto)
+    vs $98 (2% haircut, GENIUS Act payment stablecoins). Atkins statement, Dec. 8, 2026; crypto.news example."""
+    sec = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", CACHE/"sec-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(59, 7, 100), bottom=(24, 4, 40))
+    ink, mute, lav, gold, mint = (250, 245, 255), (216, 180, 254), (192, 132, 252), (251, 191, 36), (110, 231, 183)
+    paste_contain(base, sec, (540, 12, 84, 84), pad=2)
+    d = Draw(base)
+    d.text((24, 20), "SEC PROPOSAL \u00b7 DEC. 8, 2026 \u00b7 BROKER-DEALER NET CAPITAL", font=font(FONT_B, 11), fill=lav)
+    d.text((24, 40), "How much $100 of crypto", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 68), "would count toward capital", font=font(FONT_B, 22), fill=ink)
+    x0, full = 24, 470
+    for y, label, kept, pct, col in ((118, "Qualifying non-security crypto asset", 80, "20% haircut", gold),
+                                     (196, "GENIUS Act payment stablecoin", 98, "2% haircut", mint)):
+        d.text((x0, y), label, font=font(FONT_B, 13), fill=ink)
+        d.rounded_rectangle([x0, y + 22, x0 + full, y + 56], radius=8, fill=(76, 29, 149))
+        d.rounded_rectangle([x0, y + 22, x0 + int(full * kept / 100), y + 56], radius=8, fill=col)
+        d.text((x0 + 12, y + 39), f"${kept}", font=font(FONT_B, 18), fill=(24, 4, 40), anchor="lm")
+        d.text((x0 + full + 12, y + 39), pct, font=font(FONT_B, 14), fill=col, anchor="lm")
+    d.rounded_rectangle([24, 272, 616, 306], radius=10, fill=(88, 28, 135))
+    d.text((38, 289), "New Rule 15c3-6: custody + separate reserves  \u00b7  60-day comment period", font=font(FONT_B, 12), fill=ink, anchor="lm")
+    d.text((24, 320), "Sources: SEC Chairman Paul Atkins statement, Dec. 8, 2026; crypto.news. SEC seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "chart", "sources": [
+        {"file": "Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "credit": "SEC"},
+        {"file": "SEC Chairman Atkins statement, Dec. 8, 2026", "license": "Facts cited", "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets", "credit": "SEC"},
+        {"file": "crypto.news, Dec. 8, 2026", "license": "Facts cited", "url": "https://crypto.news/sec-broker-dealer-crypto-custody/", "credit": "crypto.news"},
+    ], "note": "Editorial chart from published figures; seal for identification only."}
+
+
+
 BUILDERS = {
+    "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026": thumb_dol_401k_six_factors,
+    "sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026": thumb_sec_haircut_bars,
     "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026": thumb_shrincs_output_tree,
     "bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026": thumb_etf214_inflow_board,
     "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026": thumb_treasury_split_dec7,

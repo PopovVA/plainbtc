@@ -1,0 +1,53 @@
+title: SEC, aracı kurumların müşteriler adına kripto saklamasına izin verecek kurallar önerdi; stablecoin'lere %2 sermaye indirimi
+page_title: SEC aracı kurumlar için kripto saklama ve sermaye kuralları önerdi
+description: SEC 8 Aralık 2026'da aracı kurumların bitcoin ve menkul kıymet olmayan diğer kripto varlıkları müşteriler adına nasıl saklayabileceğini önerdi: %20 sermaye indirimi için kriterler ve GENIUS Yasası stablecoin'leri için %2 indirim.
+og_description: Yeni Kural 15c3-6, aracı kurumlardaki müşteri kriptoları için saklama ve rezerv kuralları getirecek. Kamuoyu, Federal Register'da yayımlandıktan sonra 60 gün yorum yapabilecek.
+label: Düzenleme
+summary: SEC, tek bir aracı kurumun müşteriler adına hisse senedi, tokenize menkul kıymet ve bitcoin gibi kripto tutabilmesini sağlayacak sermaye ve saklama kuralları önerdi. Kriterleri karşılayan kriptolar %20, GENIUS Yasası stablecoin'leri %2 sermaye indirimi alacak. Yorum süresi 60 gün.
+===
+
+ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) 8 Aralık Salı günü, aracı kurumlara müşterileri adına kripto varlık saklamak için "net bir yol" sunacak kurallar önerdi; bunu SEC Başkanı Paul Atkins bir [açıklamada](L2) söyledi. [Öneri](L1), ABD'li aracı kurumların (broker-dealer) zaten uyduğu sermaye ve müşteri koruma kurallarını güncelliyor ve bitcoin gibi menkul kıymet olmayan kripto varlıklar için ayrı bir kural ekliyor.
+
+!takeaways
+- Yeni nesnel kriterleri karşılayan, menkul kıymet olmayan kripto varlıklar, kolayca alınıp satılabilen spot emtialara uygulanan mevcut <strong>%20</strong> sermaye "indirimini" alacak.
+- GENIUS Yasası'na uyan ödeme stablecoin'leri <strong>%2</strong> indirim alacak.
+- Önerilen yeni Kural 15c3-6, müşteri kriptoları için zilyetlik, kontrol ve ayrı rezerv şartları getirecek.
+- Kamuoyu, öneri Federal Register'da yayımlandıktan sonra 60 gün boyunca yorum gönderebilecek.
+
+!figure:fact
+
+## Sermaye "indirimi" nedir
+
+Aracı kurumlar, şirket batarsa müşterilerine ödeme yapabilmek için likit bir sermaye tamponu tutmak zorunda. Bu tampon hesaplanırken riskli varlıklar piyasa değerinden daha az sayılır. Bu kesintiye indirim (haircut) deniyor. [crypto.news](L4)'in açıkladığı gibi, %20 indirimli 100 dolarlık bir pozisyon 80 dolar, %2 indirimli 100 dolarlık bir pozisyon ise 98 dolar sayılır.
+
+Öneri, menkul kıymet olmayan hangi kripto varlıkların, kolayca alınıp satılabilen spot emtialara zaten uygulanan %20 indirimi alabileceğini belirleyen nesnel kriterler koyuyor. [The Block](L3)'un aktardığına göre SEC personeli şubatta aracı kurumların kendi ödeme stablecoin pozisyonlarına %2 indirim uygulayabileceğini söylemişti. Öneri, GENIUS Yasası stablecoin'leri için bu %2 oranını kurallara yazacak.
+
+[CoinDesk](L5)'in aktardığına göre Atkins Salı günü Washington'da bir Blockchain Association etkinliğinde "Düzenleyici sermaye uygulaması teknolojik yeniliği değil, ekonomik riski yansıtmalı" dedi.
+
+## Hisseler, tokenlar ve bitcoin tek çatı altında
+
+Atkins'e göre SEC'in müşteri koruma kuralı olan Kural 15c3-3'te önerilen değişiklikler ve yeni Kural 15c3-6, tek bir kayıtlı aracı kurumun geleneksel menkul kıymetleri, tokenize menkul kıymetleri ve menkul kıymet olmayan kripto varlıkları aynı şirkette tutmasını sağlayacak.
+
+Ancak korumalar aynı değil. Menkul kıymet olmayan kripto varlıklar, batan bir aracı kurumdaki menkul kıymetler için SIPC korumasının dayandığı Menkul Kıymet Yatırımcılarını Koruma Yasası (SIPA) kapsamında değil. Bu yüzden Kural 15c3-6, aracı kurumun müşteri kriptoları üzerinde zilyetlik ve kontrolü korumasını, kripto müşterilerinin nakdi için ayrı rezerv tutmasını ve bu müşterilere "belirli korumalar" sağlamak için Tekdüzen Ticaret Kanunu'nun (UCC) 8. maddesini kullanmasını şart koşacak.
+
+!figure:compare
+
+!mid_cta
+
+Öneri ayrıca kayıt tutma, raporlama, bildirim ve menkul kıymet sayım kurallarını kripto ve tokenize menkul kıymetleri kapsayacak şekilde güncelliyor. SEC'in Alım Satım ve Piyasalar Bölümü Direktörü Jamie Selway, önerinin kuralları kriptoya genişleteceğini "ve bunu yaparken kripto varlıklarla çalışmak için esneklik sağlayacağını" söyledi.
+
+## Yeni başlayanlar için anlamı
+
+Bu bir öneri, nihai kural değil; hesaplarınızda şimdilik hiçbir şey değişmiyor. Kabul edilirse, daha fazla geleneksel aracı kurum SEC'in sermaye ve saklama kuralları altında hisse senetlerinin yanında bitcoin ve diğer kriptoları sunabilir. O durumda bile hangi korumaların geçerli olduğunu kontrol edin, çünkü menkul kıymetler için SIPC koruması kendiliğinden kriptoyu kapsamaz. Bugün [Coinbase](REF) gibi düzenlenmiş bir borsadan kripto alabilir veya bir aracı kurum hesabında spot ETF ile bitcoin'e yatırım yapabilirsiniz. Yalnızca kaybetmeyi göze alabileceğiniz parayı yatırın. Bu bir yatırım tavsiyesi değildir.
+
+## Takip edilecekler
+
+- 60 günlük yorum süresini başlatacak Federal Register yayını.
+- Aracı kurumların ve kripto şirketlerinin %20 indirim kriterlerine dair yorumları.
+- Atkins'in 3 Aralık'ta önümüzdeki aylarda gelebileceğini söylediği, tokenize hisseler için daha kapsamlı SEC kuralları ([haberimiz](/articles/sec-atkins-tokenized-stocks-rulemaking-beyond-innovation-exemption-dec-2026)).
+
+!soft: Bugün ayrıca: [ABD Çalışma Bakanlığı özel varlıklar ve kripto fonları için 401(k) kuralını kesinleştirdi](/articles/labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026).
+
+!end_cta
+
+!disclosure

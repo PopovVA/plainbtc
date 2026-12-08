@@ -10511,7 +10511,113 @@ def build_etf214_dec8():
 
 
 
+
+DOL401K_SLUG = "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026"
+SECBD_SLUG = "sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026"
+
+
+def build_dol_401k_dec8():
+    """Fact card (DOL press release, Dec. 8, 2026: more than 90 million Americans) + timeline from the Aug. 2025
+    executive order to the Feb. 13, 2027 effective date (DOL; CNBC; 401k Specialist)."""
+    d = OUT / DOL401K_SLUG
+    fact = make_fact_card(
+        d / "fact-dol-401k-rule-90-million-americans",
+        "U.S. Labor Department \u00b7 Dec. 8, 2026",
+        "90 million+",
+        "Americans whose potential 401(k) investment options the final rule could widen, the department says. Six factors, one legal safe harbor",
+        footer="Source: U.S. Department of Labor press release, Dec. 8, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-dol-401k-alternatives-rule-2025-2027",
+        "The 401(k) alternatives rule, step by step",
+        [("Aug. 2025", "Executive order on alternative assets in 401(k)s", (100, 116, 139)),
+         ("Mar. 31, 2026", "Proposed rule; more than 47,000 comments", (59, 130, 246)),
+         ("Dec. 8, 2026", "Final rule issued with six-factor safe harbor", (234, 179, 8)),
+         ("Feb. 13, 2027", "Takes effect, 65 days after Dec. 10 publication", ORANGE)],
+        footer="Sources: U.S. Department of Labor; CNBC; 401k Specialist",
+        margin=150, wrap_w=220,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Labor Department says its final 401(k) rule could widen potential retirement investment options for more than 90 million Americans, with six factors and a legal safe harbor", {
+            "es": "Tarjeta: el Departamento de Trabajo dice que su norma final del 401(k) podría ampliar las opciones de inversión para la jubilación de más de 90 millones de estadounidenses, con seis factores y un puerto seguro legal",
+            "pt": "Cartão: o Departamento do Trabalho diz que sua regra final do 401(k) pode ampliar as opções de investimento para a aposentadoria de mais de 90 milhões de americanos, com seis fatores e um porto seguro legal",
+            "fr": "Fiche : le département du Travail affirme que sa règle définitive sur le 401(k) pourrait élargir les options d'investissement retraite de plus de 90 millions d'Américains, avec six critères et une protection juridique",
+            "de": "Faktenkarte: Das Arbeitsministerium sagt, seine endgültige 401(k)-Regel könne die möglichen Anlageoptionen für die Altersvorsorge von mehr als 90 Millionen Amerikanern erweitern, mit sechs Faktoren und einem rechtlichen Safe Harbor",
+            "ru": "Карточка: Министерство труда США заявляет, что его окончательное правило для планов 401(k) может расширить пенсионные инвестиционные возможности более чем 90 млн американцев; шесть факторов и юридическая «тихая гавань»",
+            "tr": "Bilgi kartı: Çalışma Bakanlığı, nihai 401(k) kuralının 90 milyondan fazla Amerikalının olası emeklilik yatırım seçeneklerini genişletebileceğini söylüyor; altı faktör ve yasal güvenli liman",
+            "id": "Kartu fakta: Departemen Tenaga Kerja menyatakan aturan final 401(k) dapat memperluas pilihan investasi pensiun bagi lebih dari 90 juta warga Amerika, dengan enam faktor dan safe harbor hukum",
+            "ja": "ファクトカード：米労働省は、401(k)の最終規則により9000万人を超える米国人の退職投資の選択肢が広がり得るとしている。6つの要素と法的なセーフハーバー",
+            "ko": "팩트 카드: 미국 노동부는 401(k) 최종 규칙이 9,000만 명이 넘는 미국인의 퇴직 투자 선택지를 넓힐 수 있다고 밝혔다. 6가지 요소와 법적 세이프 하버",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="U.S. Department of Labor press release, Dec. 8, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of the 401(k) alternatives rule: an executive order in August 2025, the proposed rule on March 31, 2026 with more than 47,000 comments, the final rule on Dec. 8, 2026, and the effective date of Feb. 13, 2027, 65 days after publication on Dec. 10", {
+            "es": "Cronología de la norma de alternativas en el 401(k): una orden ejecutiva en agosto de 2025, la propuesta del 31 de marzo de 2026 con más de 47.000 comentarios, la norma final del 8 de diciembre de 2026 y la entrada en vigor el 13 de febrero de 2027, 65 días después de su publicación el 10 de diciembre",
+            "pt": "Linha do tempo da regra de alternativas no 401(k): uma ordem executiva em agosto de 2025, a proposta de 31 de março de 2026 com mais de 47.000 comentários, a regra final de 8 de dezembro de 2026 e a vigência em 13 de fevereiro de 2027, 65 dias após a publicação em 10 de dezembro",
+            "fr": "Chronologie de la règle sur les actifs alternatifs dans le 401(k) : un décret en août 2025, la proposition du 31 mars 2026 avec plus de 47 000 commentaires, la règle définitive du 8 décembre 2026 et l'entrée en vigueur le 13 février 2027, 65 jours après sa publication le 10 décembre",
+            "de": "Zeitstrahl der 401(k)-Regel für alternative Anlagen: ein Präsidialerlass im August 2025, der Entwurf vom 31. März 2026 mit mehr als 47.000 Kommentaren, die endgültige Regel vom 8. Dezember 2026 und das Inkrafttreten am 13. Februar 2027, 65 Tage nach der Veröffentlichung am 10. Dezember",
+            "ru": "Хронология правила об альтернативных активах в 401(k): указ в августе 2025 года, проект 31 марта 2026 года с более чем 47 000 комментариев, окончательное правило 8 декабря 2026 года и вступление в силу 13 февраля 2027 года, через 65 дней после публикации 10 декабря",
+            "tr": "401(k) alternatif varlık kuralının zaman çizelgesi: Ağustos 2025'te başkanlık kararnamesi, 47.000'den fazla yorum alan 31 Mart 2026 tarihli taslak, 8 Aralık 2026'da nihai kural ve 10 Aralık'taki yayından 65 gün sonra, 13 Şubat 2027'de yürürlük",
+            "id": "Linimasa aturan aset alternatif 401(k): perintah eksekutif pada Agustus 2025, usulan aturan 31 Maret 2026 dengan lebih dari 47.000 komentar, aturan final 8 Desember 2026, dan mulai berlaku 13 Februari 2027, 65 hari setelah terbit pada 10 Desember",
+            "ja": "401(k)の代替資産規則の流れ：2025年8月の大統領令、4万7000件超の意見が寄せられた2026年3月31日の規則案、2026年12月8日の最終規則、12月10日の公布から65日後の2027年2月13日の施行",
+            "ko": "401(k) 대체자산 규칙 타임라인: 2025년 8월 행정명령, 4만 7,000건이 넘는 의견이 접수된 2026년 3월 31일 규칙안, 2026년 12월 8일 최종 규칙, 12월 10일 공표 후 65일 뒤인 2027년 2월 13일 시행",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="U.S. Department of Labor; CNBC; 401k Specialist, Dec. 8, 2026")},
+    ]
+
+
+def build_sec_bd_crypto_dec8():
+    """Fact card (Atkins statement, Dec. 8, 2026: 2% haircut for GENIUS Act stablecoins vs 20% for qualifying
+    non-security crypto) + comparison of amended Rule 15c3-3 and proposed Rule 15c3-6 (SEC; Atkins statement)."""
+    d = OUT / SECBD_SLUG
+    fact = make_fact_card(
+        d / "fact-sec-2-percent-haircut-genius-act-stablecoins",
+        "SEC proposal \u00b7 Dec. 8, 2026",
+        "2% vs. 20%",
+        "Proposed capital haircut for GENIUS Act payment stablecoins, vs. 20% for qualifying non-security crypto. A $100 position counts as $98 or $80",
+        footer="Sources: SEC Chairman Paul Atkins statement, Dec. 8, 2026; crypto.news",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-sec-rule-15c3-3-vs-15c3-6",
+        "Customer protection at a broker-dealer", "Rule 15c3-3", "New Rule 15c3-6",
+        [("Covers", "Securities, incl. tokenized", "Non-security crypto + funds"),
+         ("Investor law", "SIPA (SIPC protection)", "Not SIPA; UCC Article 8"),
+         ("Custody", "Possession and control", "Control + separate reserves")],
+        footer="Source: SEC, Dec. 8, 2026 (proposal, not final)")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the SEC proposes a 2% capital haircut for GENIUS Act payment stablecoins and 20% for qualifying non-security crypto assets, so a 100 dollar position would count as 98 or 80 dollars", {
+            "es": "Tarjeta: la SEC propone un descuento de capital del 2% para las stablecoins de pago conformes con la Ley GENIUS y del 20% para los criptoactivos no valores que cumplan los criterios; una posición de 100 dólares contaría como 98 u 80 dólares",
+            "pt": "Cartão: a SEC propõe um desconto de capital de 2% para stablecoins de pagamento em conformidade com a Lei GENIUS e de 20% para criptoativos que não são valores mobiliários e cumprem os critérios; uma posição de US$ 100 contaria como US$ 98 ou US$ 80",
+            "fr": "Fiche : la SEC propose une décote de capital de 2 % pour les stablecoins de paiement conformes au GENIUS Act et de 20 % pour les cryptoactifs non financiers éligibles ; une position de 100 dollars compterait pour 98 ou 80 dollars",
+            "de": "Faktenkarte: Die SEC schlägt einen Kapitalabschlag von 2 % für GENIUS-Act-konforme Zahlungs-Stablecoins und 20 % für qualifizierte Krypto-Assets ohne Wertpapiercharakter vor; eine Position von 100 Dollar zählte als 98 oder 80 Dollar",
+            "ru": "Карточка: SEC предлагает дисконт капитала 2% для платёжных стейблкоинов, соответствующих закону GENIUS, и 20% для подходящих криптоактивов, не являющихся ценными бумагами; позиция в 100 долларов учитывалась бы как 98 или 80 долларов",
+            "tr": "Bilgi kartı: SEC, GENIUS Yasası'na uyan ödeme stablecoin'leri için %2, kriterleri karşılayan menkul kıymet olmayan kripto varlıklar için %20 sermaye indirimi öneriyor; 100 dolarlık bir pozisyon 98 veya 80 dolar sayılır",
+            "id": "Kartu fakta: SEC mengusulkan potongan modal 2% untuk stablecoin pembayaran yang patuh UU GENIUS dan 20% untuk aset kripto nonsekuritas yang memenuhi kriteria; posisi 100 dolar dihitung 98 atau 80 dolar",
+            "ja": "ファクトカード：SECはGENIUS法に準拠する決済用ステーブルコインに2%、要件を満たす非証券の暗号資産に20%の資本ヘアカットを提案。100ドルのポジションは98ドルまたは80ドルとして計算される",
+            "ko": "팩트 카드: SEC는 GENIUS법을 준수하는 결제용 스테이블코인에 2%, 요건을 충족하는 비증권 암호자산에 20%의 자본 헤어컷을 제안했다. 100달러 포지션은 98달러 또는 80달러로 계산된다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC Chairman Paul Atkins statement, Dec. 8, 2026; crypto.news")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: amended SEC Rule 15c3-3 covers securities, including tokenized securities, under the SIPA framework, while proposed Rule 15c3-6 covers non-security crypto assets and related funds, which are not covered by SIPA, with possession and control, separate reserves and UCC Article 8 protections", {
+            "es": "Tarjeta comparativa: la Regla 15c3-3 modificada de la SEC cubre valores, incluidos los tokenizados, en el marco de la SIPA, mientras que la propuesta Regla 15c3-6 cubre criptoactivos no valores y fondos relacionados, que no están cubiertos por la SIPA, con posesión y control, reservas separadas y protecciones del Artículo 8 del UCC",
+            "pt": "Cartão comparativo: a Regra 15c3-3 alterada da SEC cobre valores mobiliários, incluindo os tokenizados, no âmbito da SIPA, enquanto a proposta Regra 15c3-6 cobre criptoativos que não são valores mobiliários e recursos relacionados, sem cobertura da SIPA, com posse e controle, reservas separadas e proteções do Artigo 8 do UCC",
+            "fr": "Fiche comparative : la règle 15c3-3 modifiée de la SEC couvre les titres, y compris tokenisés, dans le cadre du SIPA, tandis que la règle 15c3-6 proposée couvre les cryptoactifs non financiers et les fonds associés, non couverts par le SIPA, avec possession et contrôle, réserves séparées et protections de l'article 8 de l'UCC",
+            "de": "Vergleichskarte: Die geänderte SEC-Regel 15c3-3 deckt Wertpapiere einschließlich tokenisierter Wertpapiere im Rahmen des SIPA ab, die vorgeschlagene Regel 15c3-6 dagegen Krypto-Assets ohne Wertpapiercharakter und zugehörige Gelder, die nicht unter den SIPA fallen, mit Besitz und Kontrolle, getrennten Reserven und Schutz nach Artikel 8 des UCC",
+            "ru": "Сравнительная карточка: изменённое правило SEC 15c3-3 охватывает ценные бумаги, включая токенизированные, в рамках закона SIPA, а предлагаемое правило 15c3-6 охватывает криптоактивы, не являющиеся ценными бумагами, и связанные средства, на которые SIPA не распространяется: владение и контроль, отдельные резервы и защита по статье 8 UCC",
+            "tr": "Karşılaştırma kartı: değiştirilen SEC Kuralı 15c3-3, tokenize olanlar dahil menkul kıymetleri SIPA çerçevesinde kapsarken, önerilen Kural 15c3-6 SIPA kapsamında olmayan menkul kıymet niteliği taşımayan kripto varlıkları ve ilgili fonları; zilyetlik ve kontrol, ayrı rezervler ve UCC Madde 8 korumalarıyla kapsıyor",
+            "id": "Kartu perbandingan: Aturan SEC 15c3-3 yang diubah mencakup sekuritas, termasuk sekuritas tokenisasi, di bawah kerangka SIPA, sedangkan usulan Aturan 15c3-6 mencakup aset kripto nonsekuritas dan dana terkait yang tidak dilindungi SIPA, dengan penguasaan dan kendali, cadangan terpisah, serta perlindungan Pasal 8 UCC",
+            "ja": "比較カード：改正されるSEC規則15c3-3はトークン化証券を含む証券をSIPAの枠組みで扱い、新たに提案された規則15c3-6はSIPAの対象外である非証券の暗号資産と関連資金を、占有・管理、分別準備金、UCC第8編の保護によって扱う",
+            "ko": "비교 카드: 개정되는 SEC 규칙 15c3-3은 토큰화 증권을 포함한 증권을 SIPA 체계에서 다루고, 새로 제안된 규칙 15c3-6은 SIPA 보호 대상이 아닌 비증권 암호자산과 관련 자금을 점유와 통제, 별도 준비금, UCC 제8편 보호로 다룬다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC press release and Chairman Atkins statement, Dec. 8, 2026")},
+    ]
+
+
 BUILDERS = {
+    "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026": "dol401k1208",
+    "sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026": "secbd1208",
     "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026": "shrincs1208",
     "bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026": "etf2141208",
     "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026": "treas1207",
@@ -10689,7 +10795,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "shrincs1208":
+    if key == "dol401k1208":
+        figs = build_dol_401k_dec8()
+    elif key == "secbd1208":
+        figs = build_sec_bd_crypto_dec8()
+    elif key == "shrincs1208":
         figs = build_shrincs_dec8()
     elif key == "etf2141208":
         figs = build_etf214_dec8()
