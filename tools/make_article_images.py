@@ -10384,7 +10384,136 @@ def build_binance_fsra_dec7():
     ]
 
 
+SHRINCS_SLUG = "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026"
+ETF214_SLUG = "bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026"
+
+
+def build_shrincs_dec8():
+    """Quote card from the Delving Bitcoin design post + signature size chart (post figures; BIP-340 for Schnorr)."""
+    d = OUT / SHRINCS_SLUG
+    quote = make_quote_card(
+        d / "quote-delving-bitcoin-no-assumption-ever-removed",
+        "Delving Bitcoin \u00b7 Dec. 7, 2026",
+        "Bitcoin was created with a set of cryptographic assumptions, and none has ever been removed.",
+        "Antoine Poinsot and nine co-authors",
+        "Source: Delving Bitcoin, Dec. 7, 2026",
+    )
+    names = ["Schnorr today\n(BIP-340)", "SHRINCS,\nstateful signer", "SHRINCS\n(maximum)", "SLH-DSA-SHA2-128s\n(NIST FIPS 205)"]
+    vals = [64, 548, 5777, 7856]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Signature size in bytes: today's Schnorr vs. proposed SHRINCS")
+    ax.set_axisbelow(True)
+    cols = ["#64748b", "#34d399", "#f7931a", "#94a3b8"]
+    bars = ax.barh(names, vals, color=cols, height=0.55, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        ax.text(v + 90, b_.get_y() + b_.get_height() / 2, f"{v:,} bytes", va="center", ha="left", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.set_xlim(0, 9300)
+    ax.invert_yaxis()
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_xlabel("Bytes per signature", color="#94a3b8")
+    ax.tick_params(axis="y", labelsize=12, colors="#e2e8f0")
+    ax.grid(True, axis="x"); ax.grid(False, axis="y")
+    fig.text(0.01, 0.01, "Data: Delving Bitcoin design post (Dec. 7, 2026); BIP-340", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-signature-sizes-schnorr-shrincs-slh-dsa")
+    return [
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: \"Bitcoin was created with a set of cryptographic assumptions, and none has ever been removed,\" from the design for a Bitcoin cryptography upgrade by Antoine Poinsot and nine co-authors on Delving Bitcoin", {
+            "es": "Tarjeta con cita: \"Bitcoin se creó con un conjunto de supuestos criptográficos, y nunca se ha eliminado ninguno\", del diseño para una mejora criptográfica de Bitcoin de Antoine Poinsot y nueve coautores en Delving Bitcoin",
+            "pt": "Cartão com citação: \"O Bitcoin foi criado com um conjunto de premissas criptográficas, e nenhuma jamais foi removida\", do projeto de atualização criptográfica do Bitcoin de Antoine Poinsot e nove coautores no Delving Bitcoin",
+            "fr": "Citation : « Bitcoin a été créé avec un ensemble d'hypothèses cryptographiques, et aucune n'a jamais été retirée », extraite du projet de mise à niveau cryptographique de Bitcoin d'Antoine Poinsot et neuf coauteurs sur Delving Bitcoin",
+            "de": "Zitatkarte: „Bitcoin wurde mit einer Reihe kryptografischer Annahmen geschaffen, und keine davon wurde je entfernt“, aus dem Entwurf für ein Kryptografie-Upgrade von Antoine Poinsot und neun Mitautoren auf Delving Bitcoin",
+            "ru": "Карточка с цитатой: «Биткоин был создан на наборе криптографических допущений, и ни одно из них никогда не убирали», из проекта обновления криптографии биткоина Антуана Пуансо и девяти соавторов на Delving Bitcoin",
+            "tr": "Alıntı kartı: \"Bitcoin bir dizi kriptografik varsayımla yaratıldı ve bunların hiçbiri şimdiye kadar kaldırılmadı\", Antoine Poinsot ve dokuz ortak yazarın Delving Bitcoin'deki Bitcoin kriptografi yükseltmesi tasarımından",
+            "id": "Kartu kutipan: \"Bitcoin diciptakan dengan seperangkat asumsi kriptografi, dan tidak satu pun pernah dihapus\", dari rancangan peningkatan kriptografi Bitcoin oleh Antoine Poinsot dan sembilan rekan penulis di Delving Bitcoin",
+            "ja": "引用カード：「ビットコインは一連の暗号上の前提の上に作られ、そのうち一つとして取り除かれたことはない」。アントワーヌ・ポアンソ氏ら10人がDelving Bitcoinに投稿した暗号アップグレード設計案より",
+            "ko": "인용 카드: \"비트코인은 일련의 암호학적 가정 위에 만들어졌고, 그중 어느 것도 제거된 적이 없다\". 앙투안 푸앵소 등 10명이 Delving Bitcoin에 올린 비트코인 암호 업그레이드 설계안에서",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Delving Bitcoin, Dec. 7, 2026")},
+        {"id": "sizes", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Horizontal bar chart of signature sizes: Schnorr today 64 bytes, SHRINCS with a stateful signer 548 bytes, SHRINCS maximum 5,777 bytes and the NIST standard SLH-DSA-SHA2-128s 7,856 bytes", {
+            "es": "Gráfico de barras horizontales del tamaño de las firmas: Schnorr actual 64 bytes, SHRINCS con firmante con estado 548 bytes, SHRINCS máximo 5.777 bytes y el estándar del NIST SLH-DSA-SHA2-128s 7.856 bytes",
+            "pt": "Gráfico de barras horizontais do tamanho das assinaturas: Schnorr atual 64 bytes, SHRINCS com assinante com estado 548 bytes, SHRINCS no máximo 5.777 bytes e o padrão do NIST SLH-DSA-SHA2-128s 7.856 bytes",
+            "fr": "Graphique en barres horizontales de la taille des signatures : Schnorr actuel 64 octets, SHRINCS avec signataire à état 548 octets, SHRINCS au maximum 5 777 octets et la norme du NIST SLH-DSA-SHA2-128s 7 856 octets",
+            "de": "Balkendiagramm der Signaturgrößen: heutiges Schnorr 64 Byte, SHRINCS mit zustandsbehaftetem Signierer 548 Byte, SHRINCS maximal 5.777 Byte und der NIST-Standard SLH-DSA-SHA2-128s 7.856 Byte",
+            "ru": "Горизонтальная диаграмма размеров подписей: нынешняя Schnorr 64 байта, SHRINCS с учетом состояния 548 байт, SHRINCS максимум 5 777 байт и стандарт NIST SLH-DSA-SHA2-128s 7 856 байт",
+            "tr": "İmza boyutlarının yatay çubuk grafiği: bugünkü Schnorr 64 bayt, durum takipli imzalayıcıyla SHRINCS 548 bayt, en fazla SHRINCS 5.777 bayt ve NIST standardı SLH-DSA-SHA2-128s 7.856 bayt",
+            "id": "Grafik batang horizontal ukuran tanda tangan: Schnorr saat ini 64 byte, SHRINCS dengan penanda tangan berstatus 548 byte, SHRINCS maksimum 5.777 byte, dan standar NIST SLH-DSA-SHA2-128s 7.856 byte",
+            "ja": "署名サイズの横棒グラフ：現在のシュノア署名64バイト、状態を管理する署名者のSHRINCS 548バイト、SHRINCS最大5,777バイト、NIST標準のSLH-DSA-SHA2-128s 7,856バイト",
+            "ko": "서명 크기 가로 막대그래프: 현재 슈노르 서명 64바이트, 상태를 관리하는 서명자의 SHRINCS 548바이트, SHRINCS 최대 5,777바이트, NIST 표준 SLH-DSA-SHA2-128s 7,856바이트",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Delving Bitcoin design post, Dec. 7, 2026; BIP-340")},
+    ]
+
+
+ETF214_DAYS = ["Nov 19", "Nov 20", "Nov 23", "Nov 24", "Nov 25", "Nov 27", "Nov 30", "Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 7"]
+ETF214_FLOWS = [-582.3, -669.2, -569.7, -231.4, -453.0, -389.0, -423.5, -314.4, 190.2, -715.6, -535.7, 214.0]
+
+
+def build_etf214_dec8():
+    """Farside daily net flows of U.S. spot bitcoin ETFs (Nov 19 to Dec 7, 2026) + Ionic Digital fact card."""
+    d = OUT / ETF214_SLUG
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs, daily net flows (US$ million), Nov. 19 to Dec. 7, 2026")
+    ax.set_axisbelow(True)
+    cols = ["#34d399" if v > 0 else "#f87171" for v in ETF214_FLOWS]
+    bars = ax.bar(ETF214_DAYS, ETF214_FLOWS, color=cols, width=0.62, edgecolor="#0b1630")
+    for b_, v in zip(bars, ETF214_FLOWS):
+        y = v + (22 if v > 0 else -22)
+        ax.text(b_.get_x() + b_.get_width() / 2, y, f"{v:+,.1f}", ha="center", va="bottom" if v > 0 else "top", color="#e2e8f0", fontsize=11, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(-850, 330)
+    ax.set_ylabel("US$ million", color="#94a3b8")
+    ax.tick_params(axis="x", labelsize=11, colors="#e2e8f0")
+    ax.grid(True, axis="y"); ax.grid(False, axis="x")
+    fig.text(0.01, 0.01, "Data: Farside Investors (trading days only)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-etf-daily-flows-nov-19-dec-7-2026")
+    fact = make_fact_card(
+        d / "fact-ionic-digital-2991-btc-sold-175-million",
+        "Ionic Digital \u00b7 Dec. 7, 2026",
+        "2,991 BTC sold",
+        "Net proceeds $175 million, an average of $58,446 per bitcoin after trading costs. Now $561 million in cash and short-term investments, no borrowings",
+        footer="Source: Ionic Digital press release, Dec. 7, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows into U.S. spot bitcoin ETFs from Nov. 19 to Dec. 7, 2026: outflows on most days, including minus 715.6 million dollars on Dec. 3, and inflows of 190.2 million on Dec. 2 and 214.0 million on Dec. 7", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. del 19 de noviembre al 7 de diciembre de 2026: salidas la mayoría de los días, incluidos 715,6 millones de dólares el 3 de diciembre, y entradas de 190,2 millones el 2 de diciembre y 214,0 millones el 7 de diciembre",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA de 19 de novembro a 7 de dezembro de 2026: saídas na maioria dos dias, incluindo US$ 715,6 milhões em 3 de dezembro, e entradas de US$ 190,2 milhões em 2 de dezembro e US$ 214,0 milhões em 7 de dezembro",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains du 19 novembre au 7 décembre 2026 : sorties la plupart des jours, dont 715,6 millions de dollars le 3 décembre, et entrées de 190,2 millions le 2 décembre et de 214,0 millions le 7 décembre",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs vom 19. November bis 7. Dezember 2026: an den meisten Tagen Abflüsse, darunter 715,6 Millionen Dollar am 3. Dezember, und Zuflüsse von 190,2 Millionen am 2. Dezember und 214,0 Millionen am 7. Dezember",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков спотовых биткоин-ETF в США с 19 ноября по 7 декабря 2026 года: оттоки в большинство дней, включая 715,6 млн долларов 3 декабря, и притоки 190,2 млн 2 декабря и 214,0 млн 7 декабря",
+            "tr": "ABD spot bitcoin ETF'lerinin 19 Kasım-7 Aralık 2026 günlük net akışlarının çubuk grafiği: çoğu gün çıkış, 3 Aralık'ta 715,6 milyon dolar dahil; 2 Aralık'ta 190,2 milyon ve 7 Aralık'ta 214,0 milyon dolar giriş",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS dari 19 November hingga 7 Desember 2026: arus keluar hampir setiap hari, termasuk 715,6 juta dolar pada 3 Desember, serta arus masuk 190,2 juta pada 2 Desember dan 214,0 juta pada 7 Desember",
+            "ja": "2026年11月19日から12月7日までの米国現物ビットコインETFの日次純流出入の棒グラフ：12月3日の7億1560万ドルを含め大半の日が流出。12月2日に1億9020万ドル、12月7日に2億1400万ドルの流入",
+            "ko": "2026년 11월 19일부터 12월 7일까지 미국 현물 비트코인 ETF 일일 순유출입 막대그래프: 12월 3일 7억 1,560만 달러를 포함해 대부분 순유출, 12월 2일 1억 9,020만 달러와 12월 7일 2억 1,400만 달러 순유입",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors, Dec. 8, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Ionic Digital sold 2,991 BTC for net proceeds of 175 million dollars, an average of 58,446 dollars per bitcoin, and now holds 561 million dollars in cash and short-term investments with no borrowings", {
+            "es": "Tarjeta: Ionic Digital vendió 2.991 BTC por unos ingresos netos de 175 millones de dólares, un promedio de 58.446 dólares por bitcoin, y ahora tiene 561 millones de dólares en efectivo e inversiones a corto plazo, sin deuda",
+            "pt": "Cartão: a Ionic Digital vendeu 2.991 BTC por receita líquida de US$ 175 milhões, média de US$ 58.446 por bitcoin, e agora tem US$ 561 milhões em caixa e investimentos de curto prazo, sem empréstimos",
+            "fr": "Fiche : Ionic Digital a vendu 2 991 BTC pour un produit net de 175 millions de dollars, soit 58 446 dollars en moyenne par bitcoin, et dispose désormais de 561 millions de dollars de trésorerie et placements à court terme, sans emprunt",
+            "de": "Faktenkarte: Ionic Digital verkaufte 2.991 BTC für einen Nettoerlös von 175 Millionen Dollar, im Schnitt 58.446 Dollar je Bitcoin, und hält nun 561 Millionen Dollar an Barmitteln und kurzfristigen Anlagen, ohne Kredite",
+            "ru": "Карточка: Ionic Digital продала 2 991 BTC с чистой выручкой 175 млн долларов, в среднем по 58 446 долларов за биткоин, и теперь имеет 561 млн долларов денежных средств и краткосрочных вложений без долгов",
+            "tr": "Bilgi kartı: Ionic Digital 2.991 BTC'yi 175 milyon dolar net gelirle, bitcoin başına ortalama 58.446 dolardan sattı; şimdi borçsuz olarak 561 milyon dolar nakit ve kısa vadeli yatırıma sahip",
+            "id": "Kartu fakta: Ionic Digital menjual 2.991 BTC dengan hasil bersih 175 juta dolar, rata-rata 58.446 dolar per bitcoin, dan kini memegang 561 juta dolar kas dan investasi jangka pendek tanpa pinjaman",
+            "ja": "ファクトカード：アイオニック・デジタルは2,991 BTCを売却し、純手取りは1億7500万ドル、1BTCあたり平均58,446ドル。現金と短期投資は5億6100万ドルで借入はない",
+            "ko": "팩트 카드: 아이오닉 디지털은 2,991 BTC를 매각해 순수익 1억 7,500만 달러, 비트코인당 평균 58,446달러를 얻었고, 현재 현금과 단기 투자 5억 6,100만 달러를 보유하며 차입금은 없다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Ionic Digital press release (GlobeNewswire), Dec. 7, 2026")},
+    ]
+
+
+
 BUILDERS = {
+    "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026": "shrincs1208",
+    "bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026": "etf2141208",
     "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026": "treas1207",
     "binance-abu-dhabi-regulator-reviews-governance-hot-wallets-after-6-3-billion-hack-dec-2026": "bnfsra1207",
     "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026": "bsc1207",
@@ -10560,7 +10689,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "treas1207":
+    if key == "shrincs1208":
+        figs = build_shrincs_dec8()
+    elif key == "etf2141208":
+        figs = build_etf214_dec8()
+    elif key == "treas1207":
         figs = build_treasury_split_dec7()
     elif key == "bnfsra1207":
         figs = build_binance_fsra_dec7()

@@ -1,0 +1,64 @@
+title: Des développeurs Bitcoin dévoilent un projet de mise à niveau cryptographique : signatures SHRINCS, courbe P-521 et « tripwire »
+page_title: Des développeurs Bitcoin dévoilent le projet de mise à niveau SHRINCS et P-521
+description: Dix développeurs Bitcoin menés par Antoine Poinsot ont publié le plan d'un nouveau type de sortie fondé sur des signatures SHRINCS, avec une voie P-521 optionnelle et sans secp256k1. Ce que cela change pour les détenteurs.
+og_description: Un nouveau type de sortie Bitcoin avec des signatures SHRINCS (jusqu'à 5 777 octets), une voie P-521 optionnelle et un tripwire pour la désactiver. C'est un projet, pas encore un BIP.
+label: Sécurité
+summary: Dix développeurs Bitcoin ont publié sur Delving Bitcoin un plan concret : un nouveau type de sortie fondé sur des signatures SHRINCS, avec une voie optionnelle sur la courbe elliptique P-521 qui pourrait être désactivée plus tard. Il n'y a encore ni code ni date d'activation.
+===
+
+Un groupe de 10 développeurs Bitcoin a publié le premier projet concret de mise à niveau de la cryptographie qui protège le bitcoin. Le plan, mis en ligne tard le 7 décembre sur le forum de développeurs [Delving Bitcoin](L1), ajouterait un nouveau type de sortie bitcoin (ce vers quoi pointe une adresse) fondé sur <strong>SHRINCS</strong>, un schéma de signature à base de hachage, avec une voie optionnelle utilisant la courbe elliptique plus grande <strong>P-521</strong>.
+
+Le texte est signé Antoine Poinsot avec neuf coauteurs, dont Pieter Wuille, Jonas Nick, Matt Corallo et Tim Ruffing, selon [ForkLog](L2). Le groupe indique que la prochaine étape sera des projets de propositions d'amélioration de Bitcoin (BIP) accompagnés de code. Le bitcoin évoluait entre environ 46 000 et 48 000 dollars mardi matin, a rapporté [CoinDesk](L3).
+
+!takeaways
+- Le projet ajoute un nouveau type de sortie, avec les signatures SHRINCS comme socle permanent et P-521 comme voie optionnelle plus facile à adopter.
+- Il laisse de côté secp256k1, la courbe utilisée aujourd'hui par le bitcoin, car selon les auteurs la confiance en elle « semble s'éroder ».
+- Un « tripwire » intégré pose l'attente que les chemins de dépense reposant uniquement sur P-521 soient désactivés si cette courbe est un jour cassée : les portefeuilles devraient donc prévoir un chemin de secours SHRINCS.
+- Il s'agit d'un plan de haut niveau, pas d'une proposition finie. Tout changement exige un large accord du réseau avant de pouvoir s'activer.
+
+!figure:quote
+
+## Pourquoi les développeurs veulent de nouvelles signatures
+
+Chaque transaction bitcoin est validée par une signature numérique. Aujourd'hui, ces signatures reposent sur un problème mathématique lié à une courbe elliptique appelée secp256k1 : retrouver une clé privée à partir d'une clé publique est censé être pratiquement impossible. « La confiance dans l'une de ces hypothèses, l'ECDLP de secp256k1, semble s'éroder aujourd'hui, ce qui pourrait fragiliser la proposition de valeur de Bitcoin », écrivent les auteurs.
+
+Cette inquiétude fait suite à des informations parues ce mois-ci selon lesquelles des chercheurs d'Anthropic et d'OpenAI ont trouvé des faiblesses dans les mathématiques d'une partie de la cryptographie qui protège Internet. Les deux entreprises ont assuré que leurs découvertes ne représentaient pas de menace immédiate pour le public, a rapporté [Cointelegraph](L4). Les plans quantiques précédents gardaient secp256k1 à côté d'une solution de secours résistante au quantique. Le nouveau projet l'abandonne, estimant que cette approche « ne tient plus » si la courbe peut être affaiblie par des ordinateurs ordinaires plutôt que par de futures machines quantiques.
+
+## Comment fonctionnerait le nouveau type de sortie
+
+Les pièces envoyées vers ce nouveau type de sortie seraient verrouillées par un arbre d'options de dépense, proche d'une conception appelée Pay-to-Merkle-Root (BIP-360). Il existe deux sortes de branches :
+
+- <strong>Branches PQC</strong> : elles utilisent des signatures SHRINCS, ou un hybride SHRINCS plus P-521. SHRINCS est conçu pour résister aux ordinateurs quantiques et ne repose que sur SHA-256, la fonction de hachage dont le bitcoin dépend déjà.
+- <strong>Branches ECC</strong> : elles utilisent uniquement des signatures P-521. P-521 est la plus grande courbe elliptique normalisée sur un corps premier. Elle ne résiste pas au quantique, mais conserve des signatures compactes et des fonctions de portefeuille familières comme la dérivation de clés xpub.
+
+Le prix à payer, c'est la taille. Une signature SHRINCS peut atteindre 5 777 octets selon le texte, même si les portefeuilles qui suivent soigneusement les clés déjà utilisées peuvent la ramener à 548 octets. Une signature Schnorr fait aujourd'hui 64 octets ([BIP-340](L5)). Des signatures plus lourdes prennent plus de place dans les blocs, ce qui peut signifier des frais plus élevés par transaction.
+
+!figure:sizes
+
+!mid_cta
+
+## À quoi sert le « tripwire »
+
+Les auteurs admettent que P-521 pourrait elle aussi être cassée un jour, par un ordinateur quantique ou par de nouvelles mathématiques. Si les pièces protégées uniquement par P-521 couraient un risque réel, un soft fork ultérieur pourrait désactiver ces branches. Le tripwire inscrit cette attente dans les règles dès le premier jour. Pieter Wuille a écrit sur le forum qu'il « n'est pas conçu comme une fonction de sécurité », mais comme un moyen de « poser une attente sans ambiguïté » que les dépenses par courbe elliptique seront désactivées quand la courbe sera cassée. C'est pourquoi chaque portefeuille aurait besoin d'une branche de secours SHRINCS, afin que les pièces ne deviennent jamais indépensables.
+
+Le groupe précise que la question du gel ou de la destruction des pièces situées aujourd'hui dans des sorties vulnérables est un sujet distinct, sur lequel il ne prend pas position.
+
+## Des premières réactions partagées
+
+Certains développeurs ont exprimé des réserves sur le forum. James O'Beirne a jugé l'absence de secp256k1 « très surprenante » et averti que beaucoup pourraient hésiter à migrer sans elle. D'autres ont demandé quel examen indépendant SHRINCS avait déjà subi. Adam Back, PDG de Blockstream, société qui a travaillé sur SHRINCS, a évoqué sur X 2028 comme date d'arrivée possible. Les auteurs de la proposition n'ont donné aucun calendrier.
+
+## Ce que cela signifie pour vous
+
+Rien ne change aujourd'hui pour vos bitcoins. Le projet n'a ni code, ni numéro de BIP, ni date d'activation. Si une mise à niveau est adoptée, il faudrait probablement déplacer ses pièces vers le nouveau type de sortie une fois que son portefeuille ou sa plateforme le prendra en charge. Méfiez-vous de quiconque vous demande d'envoyer vos pièces dès maintenant vers un portefeuille « résistant au quantique » : c'est un argument d'arnaque courant. Si vous débutez, une plateforme régulée comme [Coinbase](REF) peut conserver des bitcoins pour vous pendant que le secteur travaille sur ces mises à niveau. N'investissez que l'argent que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Les projets de BIP avec code du groupe. Les développeurs qui se sont engagés au début du mois à donner la priorité aux signatures post-quantiques visent des propositions d'ici fin janvier 2027.
+- Une éventuelle évolution du projet après les retours du forum, par exemple l'ajout de secp256k1 en option.
+- Le soutien des portefeuilles, plateformes et dépositaires, indispensable à tout nouveau type de sortie avant que la plupart des détenteurs puissent l'utiliser.
+
+!soft: Contexte : [Le Bitcoin Security Consortium soutient le plan post-quantique des développeurs](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure

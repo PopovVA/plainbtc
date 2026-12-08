@@ -1,0 +1,21 @@
+{
+ "slug": "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026",
+ "date": "2026-12-08",
+ "readtime": 5,
+ "primary_partner": "coinbase",
+ "related": [
+  "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026",
+  "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026",
+  "espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026",
+  "what-is-a-crypto-wallet-custodial-vs-self-custody"
+ ],
+ "sources": [
+  {"url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338", "title": "Delving Bitcoin: Design for a Bitcoin cryptography upgrade (Antoine Poinsot and co-authors)", "date": "Dec 7, 2026"},
+  {"url": "https://forklog.com/en/bitcoin-developers-outline-post-quantum-upgrade-with-shrincs-p-521/", "title": "ForkLog: Bitcoin developers outline post-quantum upgrade with SHRINCS, P-521", "date": "Dec 8, 2026"},
+  {"url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography", "title": "Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin's cryptography", "date": "Dec 8, 2026"},
+  {"url": "https://cointelegraph.com/news/what-happened-in-crypto-today", "title": "Cointelegraph: Today in Crypto (AI and quantum threats to Bitcoin's cryptography)", "date": "Dec 8, 2026"},
+  {"url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated", "title": "CoinDesk live updates: Bitcoin holding near $47,000 as quantum upgrade proposal gets debated", "date": "Dec 8, 2026"},
+  {"url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki", "title": "BIP-340: Schnorr Signatures for secp256k1", "date": "2020"}
+ ],
+ "disclosure_variant": "std"
+}

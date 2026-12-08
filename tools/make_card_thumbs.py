@@ -6062,7 +6062,94 @@ def thumb_binance_fsra_hot_cold():
     ], "note": "Editorial diagram; logo shown for identification only, no endorsement implied."}
 
 
+def thumb_shrincs_output_tree():
+    """Indigo diagram of the proposed output type (Delving Bitcoin design post, Dec. 7, 2026): a Merkle root with a
+    PQC leaf (SHRINCS or SHRINCS+P-521) and an ECC leaf (P-521 only) guarded by a tripwire; secp256k1 not included.
+    Bitcoin logo from Wikimedia Commons (public domain). Numbers only from the post."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(30, 27, 75), bottom=(12, 10, 32))
+    ink, mute, green, orange, red, lav = (238, 242, 255), (165, 180, 252), (52, 211, 153), (247, 147, 26), (248, 113, 113), (129, 140, 248)
+    paste_contain(base, btc, (16, 12, 46, 46), pad=1)
+    d = Draw(base)
+    d.text((72, 14), "DELVING BITCOIN \u00b7 DEC. 7, 2026 \u00b7 DESIGN, NOT YET A BIP", font=font(FONT_B, 10), fill=lav)
+    d.text((72, 30), "Proposed new Bitcoin output type", font=font(FONT_B, 20), fill=ink)
+    # root
+    d.rounded_rectangle([170, 70, 470, 110], radius=10, fill=(49, 46, 129), outline=lav, width=2)
+    d.text((320, 90), "Merkle root of scripts (P2MR-style)", font=font(FONT_B, 13), fill=ink, anchor="mm")
+    d.line([(250, 110), (150, 140)], fill=lav, width=2)
+    d.line([(390, 110), (470, 140)], fill=lav, width=2)
+    # PQC leaf
+    d.rounded_rectangle([20, 140, 300, 262], radius=12, fill=(6, 46, 38), outline=green, width=2)
+    d.text((34, 150), "PQC LEAF \u00b7 PERMANENT BASE", font=font(FONT_B, 11), fill=green)
+    d.text((34, 170), "SHRINCS", font=font(FONT_B, 22), fill=ink)
+    d.text((34, 198), "or hybrid SHRINCS + P-521", font=font(FONT_R, 12), fill=ink)
+    d.text((34, 218), "hash-based, relies only on SHA-256", font=font(FONT_R, 11), fill=(167, 243, 208))
+    d.text((34, 236), "signature up to 5,777 bytes", font=font(FONT_R, 11), fill=(167, 243, 208))
+    # ECC leaf
+    d.rounded_rectangle([340, 140, 620, 262], radius=12, fill=(60, 34, 8), outline=orange, width=2)
+    d.text((354, 150), "ECC LEAF \u00b7 OPTIONAL", font=font(FONT_B, 11), fill=orange)
+    d.text((354, 170), "P-521 only", font=font(FONT_B, 22), fill=ink)
+    d.text((354, 198), "small signatures, xpubs", font=font(FONT_R, 12), fill=ink)
+    # tripwire dashed line
+    for x in range(354, 606, 14):
+        d.line([(x, 226), (x + 8, 226)], fill=red, width=3)
+    d.text((354, 236), "tripwire: can be switched off", font=font(FONT_B, 11), fill=(254, 202, 202))
+    # bottom strip
+    d.rounded_rectangle([20, 276, 300, 312], radius=10, fill=(69, 10, 10), outline=red, width=1)
+    d.text((34, 286), "secp256k1 (used today): not included", font=font(FONT_B, 11), fill=(254, 202, 202))
+    d.rounded_rectangle([340, 276, 620, 312], radius=10, fill=(49, 46, 129))
+    d.text((354, 286), "Next: BIP drafts with code", font=font(FONT_B, 12), fill=ink)
+    d.text((20, 326), "Source: Delving Bitcoin design post (Antoine Poinsot and nine co-authors), Dec. 7, 2026 \u00b7 Bitcoin logo: Wikimedia Commons, public domain", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "Delving Bitcoin design post, Dec. 7, 2026", "license": "Facts cited", "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338", "credit": "Antoine Poinsot and co-authors"},
+    ], "note": "Editorial diagram redrawn by PlainBTC; logo for identification only."}
+
+
+def thumb_etf214_inflow_board():
+    """Dark green board: +$214.0M net inflow on Dec. 7 (Farside), mini bar chart of the 12 trading days Nov 19 to
+    Dec 7, FBTC +$340.4M vs IBIT -$119.6M, and Ionic Digital's sale of 2,991 BTC for $175M (press release)."""
+    base = gradient_bg(top=(6, 48, 34), bottom=(4, 16, 12))
+    d = Draw(base)
+    ink, mute, green, red = (236, 253, 245), (134, 199, 172), (52, 211, 153), (248, 113, 113)
+    d.text((20, 14), "U.S. SPOT BITCOIN ETFs \u00b7 MONDAY, DEC. 7, 2026", font=font(FONT_B, 11), fill=green)
+    d.text((20, 32), "+$214.0M", font=font(FONT_B, 44), fill=ink)
+    d.text((20, 88), "net inflow, the first since Wed., Dec. 2", font=font(FONT_R, 13), fill=mute)
+    # fund tiles
+    d.rounded_rectangle([20, 116, 196, 176], radius=10, fill=(8, 62, 44), outline=green, width=1)
+    d.text((32, 124), "Fidelity FBTC", font=font(FONT_B, 12), fill=ink)
+    d.text((32, 144), "+$340.4M", font=font(FONT_B, 20), fill=green)
+    d.rounded_rectangle([208, 116, 384, 176], radius=10, fill=(60, 16, 16), outline=red, width=1)
+    d.text((220, 124), "BlackRock IBIT", font=font(FONT_B, 12), fill=ink)
+    d.text((220, 144), "\u2212$119.6M", font=font(FONT_B, 20), fill=red)
+    # mini chart
+    flows = [-582.3, -669.2, -569.7, -231.4, -453.0, -389.0, -423.5, -314.4, 190.2, -715.6, -535.7, 214.0]
+    x0, y0, bw, gap, scale = 404, 126, 14, 4, 0.115
+    d.text((404, 18), "Daily net flows, $M", font=font(FONT_B, 11), fill=mute)
+    d.text((404, 34), "Nov. 19 to Dec. 7", font=font(FONT_R, 10), fill=mute)
+    d.line([(x0 - 4, y0), (x0 + 12 * (bw + gap), y0)], fill=(134, 199, 172), width=1)
+    for i, v in enumerate(flows):
+        x = x0 + i * (bw + gap); hpx = abs(v) * scale
+        if v > 0: d.rectangle([x, y0 - hpx, x + bw, y0], fill=green)
+        else: d.rectangle([x, y0, x + bw, y0 + hpx], fill=red)
+    d.text((x0 + 9 * (bw + gap) - 6, y0 + 715.6 * scale + 4), "\u2212715.6", font=font(FONT_B, 9), fill=red)
+    d.text((x0 + 11 * (bw + gap) - 10, y0 - 214 * scale - 14), "+214.0", font=font(FONT_B, 9), fill=green)
+    # Ionic strip
+    d.rounded_rectangle([20, 238, 620, 306], radius=12, fill=(247, 147, 26))
+    d.text((34, 246), "MINER IONIC DIGITAL (IOND) SOLD ALL ITS BITCOIN", font=font(FONT_B, 11), fill=(60, 24, 2))
+    d.text((34, 264), "2,991 BTC for $175M", font=font(FONT_B, 22), fill=(30, 12, 2))
+    d.text((330, 270), "avg $58,446 per BTC, net of costs", font=font(FONT_R, 12), fill=(60, 24, 2))
+    d.text((20, 326), "Sources: Farside Investors (Dec. 8, 2026); Ionic Digital press release (Dec. 7, 2026)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "chart", "sources": [
+        {"file": "Farside Investors Bitcoin ETF Flow", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "Ionic Digital press release, Dec. 7, 2026", "license": "Company statement", "url": "https://www.globenewswire.com/news-release/2026/12/07/3416867/0/en/ionic-digital-completes-sale-of-remaining-bitcoin-holdings.html", "credit": "Ionic Digital Inc."},
+    ], "note": "Editorial chart from published figures; no logos."}
+
+
+
 BUILDERS = {
+    "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026": thumb_shrincs_output_tree,
+    "bitcoin-etfs-214-million-inflows-ionic-digital-sells-all-bitcoin-dec-2026": thumb_etf214_inflow_board,
     "bitcoin-treasury-firms-split-strive-buys-758-btc-smarter-web-sells-805-empery-exits-dec-2026": thumb_treasury_split_dec7,
     "binance-abu-dhabi-regulator-reviews-governance-hot-wallets-after-6-3-billion-hack-dec-2026": thumb_binance_fsra_hot_cold,
     "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026": thumb_bsc_members_board,

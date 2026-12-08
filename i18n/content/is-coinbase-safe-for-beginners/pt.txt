@@ -26,6 +26,8 @@ A Coinbase diz usar dois tipos de armazenamento. Uma pequena parte fica em carte
 
 Quanto à conta, a Coinbase diz que a [verificação em duas etapas é obrigatória](L3) para acessá-la e recomenda chaves de segurança ou passkeys. São descrições da própria empresa, então trate-as como afirmações que você não consegue verificar de forma independente.
 
+<strong>Atualização, dezembro de 2026:</strong> Depois que a NSA pediu uma transição mais rápida para a criptografia pós-quântica, o CEO da Coinbase, Brian Armstrong, declarou em 3 de dezembro um "Code Red" em toda a empresa para acelerar as proteções pós-quânticas. Ele disse que não havia "nenhuma ameaça imediata" e que a maior parte do bitcoin guardado pela Coinbase está em endereços cujas chaves públicas não foram reveladas ([nossa reportagem](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). Desde então, desenvolvedores do Bitcoin publicaram um primeiro projeto de novas assinaturas resistentes à computação quântica, ainda longe de ser ativado ([nossa reportagem](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Desconfie de qualquer mensagem que peça para você mover moedas imediatamente para uma carteira "à prova de computação quântica": golpistas usam essa isca.
+
 !figure:cold
 
 ## O que é segurado e o que não é

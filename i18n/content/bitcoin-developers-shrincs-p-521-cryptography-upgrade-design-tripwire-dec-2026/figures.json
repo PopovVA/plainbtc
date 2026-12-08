@@ -1,0 +1,64 @@
+[
+  {
+    "id": "quote",
+    "file": "quote-delving-bitcoin-no-assumption-ever-removed.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "quote",
+    "alt": {
+      "en": "Quote card: \"Bitcoin was created with a set of cryptographic assumptions, and none has ever been removed,\" from the design for a Bitcoin cryptography upgrade by Antoine Poinsot and nine co-authors on Delving Bitcoin",
+      "es": "Tarjeta con cita: \"Bitcoin se creó con un conjunto de supuestos criptográficos, y nunca se ha eliminado ninguno\", del diseño para una mejora criptográfica de Bitcoin de Antoine Poinsot y nueve coautores en Delving Bitcoin",
+      "pt": "Cartão com citação: \"O Bitcoin foi criado com um conjunto de premissas criptográficas, e nenhuma jamais foi removida\", do projeto de atualização criptográfica do Bitcoin de Antoine Poinsot e nove coautores no Delving Bitcoin",
+      "fr": "Citation : « Bitcoin a été créé avec un ensemble d'hypothèses cryptographiques, et aucune n'a jamais été retirée », extraite du projet de mise à niveau cryptographique de Bitcoin d'Antoine Poinsot et neuf coauteurs sur Delving Bitcoin",
+      "de": "Zitatkarte: „Bitcoin wurde mit einer Reihe kryptografischer Annahmen geschaffen, und keine davon wurde je entfernt“, aus dem Entwurf für ein Kryptografie-Upgrade von Antoine Poinsot und neun Mitautoren auf Delving Bitcoin",
+      "ru": "Карточка с цитатой: «Биткоин был создан на наборе криптографических допущений, и ни одно из них никогда не убирали», из проекта обновления криптографии биткоина Антуана Пуансо и девяти соавторов на Delving Bitcoin",
+      "tr": "Alıntı kartı: \"Bitcoin bir dizi kriptografik varsayımla yaratıldı ve bunların hiçbiri şimdiye kadar kaldırılmadı\", Antoine Poinsot ve dokuz ortak yazarın Delving Bitcoin'deki Bitcoin kriptografi yükseltmesi tasarımından",
+      "id": "Kartu kutipan: \"Bitcoin diciptakan dengan seperangkat asumsi kriptografi, dan tidak satu pun pernah dihapus\", dari rancangan peningkatan kriptografi Bitcoin oleh Antoine Poinsot dan sembilan rekan penulis di Delving Bitcoin",
+      "ja": "引用カード：「ビットコインは一連の暗号上の前提の上に作られ、そのうち一つとして取り除かれたことはない」。アントワーヌ・ポアンソ氏ら10人がDelving Bitcoinに投稿した暗号アップグレード設計案より",
+      "ko": "인용 카드: \"비트코인은 일련의 암호학적 가정 위에 만들어졌고, 그중 어느 것도 제거된 적이 없다\". 앙투안 푸앵소 등 10명이 Delving Bitcoin에 올린 비트코인 암호 업그레이드 설계안에서"
+    },
+    "caption": {
+      "en": "Source: Delving Bitcoin, Dec. 7, 2026",
+      "es": "Fuente: Delving Bitcoin, Dec. 7, 2026",
+      "pt": "Fonte: Delving Bitcoin, Dec. 7, 2026",
+      "fr": "Source : Delving Bitcoin, Dec. 7, 2026",
+      "de": "Quelle: Delving Bitcoin, Dec. 7, 2026",
+      "ru": "Источник: Delving Bitcoin, Dec. 7, 2026",
+      "tr": "Kaynak: Delving Bitcoin, Dec. 7, 2026",
+      "id": "Sumber: Delving Bitcoin, Dec. 7, 2026",
+      "ja": "出典: Delving Bitcoin, Dec. 7, 2026",
+      "ko": "출처: Delving Bitcoin, Dec. 7, 2026"
+    }
+  },
+  {
+    "id": "sizes",
+    "file": "chart-signature-sizes-schnorr-shrincs-slh-dsa.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Horizontal bar chart of signature sizes: Schnorr today 64 bytes, SHRINCS with a stateful signer 548 bytes, SHRINCS maximum 5,777 bytes and the NIST standard SLH-DSA-SHA2-128s 7,856 bytes",
+      "es": "Gráfico de barras horizontales del tamaño de las firmas: Schnorr actual 64 bytes, SHRINCS con firmante con estado 548 bytes, SHRINCS máximo 5.777 bytes y el estándar del NIST SLH-DSA-SHA2-128s 7.856 bytes",
+      "pt": "Gráfico de barras horizontais do tamanho das assinaturas: Schnorr atual 64 bytes, SHRINCS com assinante com estado 548 bytes, SHRINCS no máximo 5.777 bytes e o padrão do NIST SLH-DSA-SHA2-128s 7.856 bytes",
+      "fr": "Graphique en barres horizontales de la taille des signatures : Schnorr actuel 64 octets, SHRINCS avec signataire à état 548 octets, SHRINCS au maximum 5 777 octets et la norme du NIST SLH-DSA-SHA2-128s 7 856 octets",
+      "de": "Balkendiagramm der Signaturgrößen: heutiges Schnorr 64 Byte, SHRINCS mit zustandsbehaftetem Signierer 548 Byte, SHRINCS maximal 5.777 Byte und der NIST-Standard SLH-DSA-SHA2-128s 7.856 Byte",
+      "ru": "Горизонтальная диаграмма размеров подписей: нынешняя Schnorr 64 байта, SHRINCS с учетом состояния 548 байт, SHRINCS максимум 5 777 байт и стандарт NIST SLH-DSA-SHA2-128s 7 856 байт",
+      "tr": "İmza boyutlarının yatay çubuk grafiği: bugünkü Schnorr 64 bayt, durum takipli imzalayıcıyla SHRINCS 548 bayt, en fazla SHRINCS 5.777 bayt ve NIST standardı SLH-DSA-SHA2-128s 7.856 bayt",
+      "id": "Grafik batang horizontal ukuran tanda tangan: Schnorr saat ini 64 byte, SHRINCS dengan penanda tangan berstatus 548 byte, SHRINCS maksimum 5.777 byte, dan standar NIST SLH-DSA-SHA2-128s 7.856 byte",
+      "ja": "署名サイズの横棒グラフ：現在のシュノア署名64バイト、状態を管理する署名者のSHRINCS 548バイト、SHRINCS最大5,777バイト、NIST標準のSLH-DSA-SHA2-128s 7,856バイト",
+      "ko": "서명 크기 가로 막대그래프: 현재 슈노르 서명 64바이트, 상태를 관리하는 서명자의 SHRINCS 548바이트, SHRINCS 최대 5,777바이트, NIST 표준 SLH-DSA-SHA2-128s 7,856바이트"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "es": "Gráfico: PlainBTC, datos: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "pt": "Gráfico: PlainBTC, dados: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "fr": "Graphique : PlainBTC, données : Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "de": "Chart: PlainBTC, Daten: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "ru": "График: PlainBTC, данные: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "tr": "Grafik: PlainBTC, veri: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "id": "Grafik: PlainBTC, data: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "ja": "チャート: PlainBTC、データ: Delving Bitcoin design post, Dec. 7, 2026; BIP-340",
+      "ko": "차트: PlainBTC, 데이터: Delving Bitcoin design post, Dec. 7, 2026; BIP-340"
+    }
+  }
+]

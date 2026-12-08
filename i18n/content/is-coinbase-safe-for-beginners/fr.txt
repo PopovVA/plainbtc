@@ -26,6 +26,8 @@ Coinbase indique utiliser deux types de stockage. Une petite part se trouve dans
 
 Côté compte, Coinbase indique que [la vérification en deux étapes est obligatoire](L3) pour y accéder et recommande les clés de sécurité ou les passkeys. Ce sont des descriptions de l’entreprise elle-même : considérez-les comme des affirmations que vous ne pouvez pas vérifier de façon indépendante.
 
+<strong>Mise à jour, décembre 2026 :</strong> Après que la NSA a appelé à accélérer le passage à la cryptographie post-quantique, le PDG de Coinbase, Brian Armstrong, a décrété le 3 décembre un « Code Red » dans toute l'entreprise pour accélérer les protections post-quantiques. Il a affirmé qu'il n'y avait « aucune menace immédiate » et que la plupart des bitcoins conservés par Coinbase se trouvent sur des adresses dont les clés publiques n'ont pas été révélées ([notre article](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). Depuis, des développeurs Bitcoin ont publié un premier plan de nouvelles signatures résistantes au quantique, encore loin d'une activation ([notre article](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Méfiez-vous de tout message qui vous demande de transférer immédiatement vos pièces vers un portefeuille « résistant au quantique » : c'est un argument d'escroc.
+
 !figure:cold
 
 ## Ce qui est assuré, et ce qui ne l’est pas

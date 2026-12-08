@@ -1,0 +1,64 @@
+title: Bitcoin-Entwickler stellen Entwurf für Kryptografie-Upgrade vor: SHRINCS-Signaturen, die Kurve P-521 und ein „Tripwire“
+page_title: Bitcoin-Entwickler stellen SHRINCS- und P-521-Upgrade-Entwurf vor
+description: Zehn Bitcoin-Entwickler um Antoine Poinsot haben einen Entwurf für einen neuen Output-Typ mit SHRINCS-Signaturen und optionalem P-521-Pfad veröffentlicht, ohne secp256k1. Was das für Bitcoin-Besitzer bedeutet.
+og_description: Ein neuer Bitcoin-Output-Typ mit SHRINCS-Signaturen (bis zu 5.777 Byte), einem optionalen P-521-Pfad und einem Tripwire zum Abschalten. Ein Entwurf, noch kein BIP.
+label: Sicherheit
+summary: Zehn Bitcoin-Entwickler haben auf Delving Bitcoin einen konkreten Entwurf veröffentlicht: einen neuen Output-Typ auf Basis von SHRINCS-Signaturen mit optionalem Pfad über die elliptische Kurve P-521, der später abgeschaltet werden könnte. Code oder ein Aktivierungsdatum gibt es noch nicht.
+===
+
+Eine Gruppe von 10 Bitcoin-Entwicklern hat den ersten konkreten Entwurf für ein Upgrade der Kryptografie vorgelegt, die Bitcoin schützt. Der Plan, spät am 7. Dezember im Entwicklerforum [Delving Bitcoin](L1) veröffentlicht, würde einen neuen Bitcoin-Output-Typ (das, worauf eine Adresse verweist) auf Basis von <strong>SHRINCS</strong> einführen, einem hashbasierten Signaturverfahren, mit einem optionalen Pfad über die größere elliptische Kurve <strong>P-521</strong>.
+
+Verfasst hat den Beitrag Antoine Poinsot mit neun Mitautoren, darunter Pieter Wuille, Jonas Nick, Matt Corallo und Tim Ruffing, wie [ForkLog](L2) berichtete. Als nächsten Schritt nennt die Gruppe Entwürfe für Bitcoin Improvement Proposals (BIP) mit Code. Bitcoin bewegte sich am Dienstagmorgen in einer Spanne von etwa 46.000 bis 48.000 Dollar, berichtete [CoinDesk](L3).
+
+!takeaways
+- Der Entwurf führt einen neuen Output-Typ ein: SHRINCS-Signaturen als dauerhafte Grundlage, P-521 als optionaler, leichter einführbarer Pfad.
+- secp256k1, die Kurve, die Bitcoin heute nutzt, ist nicht dabei, weil das Vertrauen in sie laut den Autoren „zu schwinden scheint“.
+- Ein eingebauter „Tripwire“ legt fest, dass Ausgabepfade nur mit P-521 abgeschaltet werden sollen, falls diese Kurve je gebrochen wird. Wallets bräuchten daher einen SHRINCS-Ersatzpfad.
+- Es ist ein grober Entwurf, kein fertiger Vorschlag. Jede Änderung braucht breite Zustimmung im Netzwerk, bevor sie aktiviert werden kann.
+
+!figure:quote
+
+## Warum die Entwickler neue Signaturen wollen
+
+Jede Bitcoin-Transaktion wird mit einer digitalen Signatur freigegeben. Diese Signaturen beruhen heute auf einem mathematischen Problem auf einer elliptischen Kurve namens secp256k1: Aus einem öffentlichen Schlüssel den privaten Schlüssel zu berechnen, soll praktisch unmöglich sein. „Das Vertrauen in eine dieser Annahmen, das ECDLP von secp256k1, scheint heute zu schwinden, was das Wertversprechen von Bitcoin untergraben könnte“, schrieben die Autoren.
+
+Die Sorge folgt auf Berichte aus diesem Monat, wonach Forscher von Anthropic und OpenAI Schwächen in der Mathematik hinter einem Teil der Kryptografie gefunden haben, die das Internet schützt. Beide Unternehmen erklärten, ihre Erkenntnisse stellten keine unmittelbare Gefahr für die Öffentlichkeit dar, berichtete [Cointelegraph](L4). Frühere Quantenpläne behielten secp256k1 neben einer quantenresistenten Absicherung bei. Der neue Entwurf streicht die Kurve, weil dieser Ansatz „nicht mehr trägt“, wenn sie durch gewöhnliche Computer statt durch künftige Quantenrechner geschwächt werden kann.
+
+## So würde der neue Output-Typ funktionieren
+
+Coins, die an den neuen Output-Typ gesendet werden, wären durch einen Baum von Ausgabeoptionen gesperrt, ähnlich einem Konzept namens Pay-to-Merkle-Root (BIP-360). Es gibt zwei Arten von Zweigen:
+
+- <strong>PQC-Zweige</strong> nutzen SHRINCS-Signaturen oder eine Mischung aus SHRINCS und P-521. SHRINCS soll Quantencomputern standhalten und stützt sich nur auf SHA-256, die Hashfunktion, auf die Bitcoin ohnehin angewiesen ist.
+- <strong>ECC-Zweige</strong> nutzen nur P-521-Signaturen. P-521 ist die größte standardisierte elliptische Kurve über einem Primkörper. Sie ist nicht quantenresistent, behält aber kleine Signaturen und vertraute Wallet-Funktionen wie die xpub-Schlüsselableitung.
+
+Der Preis ist die Größe. Eine SHRINCS-Signatur kann laut dem Beitrag bis zu 5.777 Byte groß sein, Wallets, die genau verfolgen, welche Schlüssel sie schon benutzt haben, kommen aber auf 548 Byte. Eine Schnorr-Signatur hat heute 64 Byte ([BIP-340](L5)). Größere Signaturen brauchen mehr Platz im Block, was höhere Gebühren pro Transaktion bedeuten kann.
+
+!figure:sizes
+
+!mid_cta
+
+## Was der „Tripwire“ bewirkt
+
+Die Autoren räumen ein, dass auch P-521 eines Tages gebrochen werden könnte, durch einen Quantencomputer oder durch neue Mathematik. Wären Coins, die nur durch P-521 geschützt sind, ernsthaft gefährdet, könnte ein späterer Soft Fork diese Zweige abschalten. Der Tripwire schreibt diese Erwartung vom ersten Tag an in die Regeln. Pieter Wuille schrieb im Forum, er sei „nicht als Sicherheitsfunktion gedacht“, sondern solle „eine eindeutige Erwartung setzen“, dass Ausgaben über elliptische Kurven abgeschaltet werden, wenn die Kurve gebrochen ist. Deshalb bräuchte jede Wallet einen SHRINCS-Ersatzzweig, damit Coins nie unbrauchbar werden.
+
+Die Frage, ob Coins in heute verwundbaren Outputs eingefroren oder vernichtet werden sollten, sei davon getrennt, erklärte die Gruppe, und sie beziehe dazu keine Stellung.
+
+## Erste Reaktionen fallen gemischt aus
+
+Einige Entwickler widersprachen im Forum. James O'Beirne nannte die fehlende Unterstützung für secp256k1 „sehr überraschend“ und warnte, viele könnten ohne sie vor einem Umstieg zurückschrecken. Andere fragten, wie viel unabhängige Prüfung SHRINCS bisher hatte. Blockstream-Chef Adam Back, dessen Firma an SHRINCS gearbeitet hat, nannte auf X 2028 als mögliches Startjahr. Die Autoren des Vorschlags nannten keinen Zeitplan.
+
+## Was das für Sie bedeutet
+
+Für Ihre Bitcoin ändert sich heute nichts. Der Entwurf hat keinen Code, keine BIP-Nummer und kein Aktivierungsdatum. Wird ein Upgrade angenommen, müssten Besitzer ihre Coins wohl auf den neuen Output-Typ umziehen, sobald ihre Wallet oder Börse ihn unterstützt. Seien Sie vorsichtig, wenn jemand Sie auffordert, Coins jetzt sofort an eine „quantensichere“ Wallet zu senden: Das ist eine gängige Betrugsmasche. Wer gerade anfängt, kann Bitcoin bei einer regulierten Börse wie [Coinbase](REF) verwahren lassen, während die Branche an diesen Upgrades arbeitet. Investieren Sie nur Geld, dessen Verlust Sie verkraften können. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- BIP-Entwürfe mit Code der Gruppe. Die Entwickler, die sich Anfang des Monats verpflichtet haben, Post-Quanten-Signaturen Vorrang zu geben, wollen bis Ende Januar 2027 Vorschläge vorlegen.
+- Ob sich der Entwurf nach den Rückmeldungen im Forum ändert, etwa durch secp256k1 als Option.
+- Unterstützung durch Wallets, Börsen und Verwahrer, die jeder neue Output-Typ braucht, bevor die meisten Besitzer ihn nutzen können.
+
+!soft: Hintergrund: [Bitcoin Security Consortium unterstützt den Post-Quanten-Plan der Entwickler](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure

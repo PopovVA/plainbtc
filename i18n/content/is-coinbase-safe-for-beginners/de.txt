@@ -26,6 +26,8 @@ Coinbase sagt, es nutze zwei Arten der Aufbewahrung. Ein kleiner Teil liegt in H
 
 Auf der Kontoseite sagt Coinbase, dass [die Zwei-Faktor-Bestätigung Pflicht ist](L3), und empfiehlt Sicherheitsschlüssel oder Passkeys. Das sind die eigenen Angaben des Unternehmens; behandeln Sie sie als Aussagen, die Sie nicht unabhängig prüfen können.
 
+<strong>Update, Dezember 2026:</strong> Nachdem die NSA einen schnelleren Umstieg auf Post-Quanten-Kryptografie gefordert hatte, rief Coinbase-Chef Brian Armstrong am 3. Dezember im ganzen Unternehmen einen „Code Red“ aus, um Post-Quanten-Schutzmaßnahmen zu beschleunigen. Er sagte, es gebe „keine unmittelbare Bedrohung“, und der Großteil der von Coinbase verwahrten Bitcoin liege auf Adressen, deren öffentliche Schlüssel nicht offengelegt sind ([unser Bericht](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). Inzwischen haben Bitcoin-Entwickler einen ersten Entwurf für neue quantenresistente Signaturen vorgelegt, der noch weit von einer Aktivierung entfernt ist ([unser Bericht](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Seien Sie misstrauisch bei jeder Nachricht, die Sie auffordert, Coins sofort in eine „quantensichere“ Wallet zu verschieben: Betrüger nutzen genau diese Masche.
+
 !figure:cold
 
 ## Was versichert ist und was nicht

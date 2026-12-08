@@ -1,0 +1,64 @@
+title: Desenvolvedores do Bitcoin apresentam projeto de atualização da criptografia: assinaturas SHRINCS, a curva P-521 e um "tripwire"
+page_title: Desenvolvedores do Bitcoin apresentam projeto de atualização SHRINCS e P-521
+description: Dez desenvolvedores do Bitcoin, liderados por Antoine Poinsot, publicaram o projeto de um novo tipo de saída baseado em assinaturas SHRINCS, com um caminho opcional P-521 e sem secp256k1. O que muda para quem tem bitcoin.
+og_description: Um novo tipo de saída do Bitcoin com assinaturas SHRINCS (de até 5.777 bytes), um caminho P-521 opcional e um tripwire para desligá-lo. É um projeto, ainda não um BIP.
+label: Segurança
+summary: Dez desenvolvedores do Bitcoin publicaram no Delving Bitcoin um projeto concreto: um novo tipo de saída baseado em assinaturas SHRINCS, com um caminho opcional de curva elíptica P-521 que poderia ser desligado mais tarde. Ainda não há código nem data de ativação.
+===
+
+Um grupo de 10 desenvolvedores do Bitcoin publicou o primeiro projeto concreto para atualizar a criptografia que protege o bitcoin. O plano, publicado no fim do dia 7 de dezembro no fórum de desenvolvedores [Delving Bitcoin](L1), criaria um novo tipo de saída de bitcoin (aquilo para onde um endereço aponta) baseado no <strong>SHRINCS</strong>, um esquema de assinaturas baseado em hash, com um caminho opcional que usa a curva elíptica maior <strong>P-521</strong>.
+
+O texto foi escrito por Antoine Poinsot com nove coautores, entre eles Pieter Wuille, Jonas Nick, Matt Corallo e Tim Ruffing, segundo o [ForkLog](L2). O grupo diz que o próximo passo são rascunhos de Propostas de Melhoria do Bitcoin (BIP) com código. O bitcoin oscilou numa faixa de cerca de US$ 46.000 a US$ 48.000 na manhã de terça-feira, informou o [CoinDesk](L3).
+
+!takeaways
+- O projeto cria um novo tipo de saída com assinaturas SHRINCS como base permanente e P-521 como caminho opcional, mais fácil de adotar.
+- Ele deixa de fora a secp256k1, a curva que o bitcoin usa hoje, porque os autores dizem que a confiança nela "parece estar se desgastando".
+- Um "tripwire" embutido estabelece a expectativa de que os caminhos de gasto só com P-521 sejam desligados se essa curva um dia for quebrada, então as carteiras precisariam de um caminho reserva SHRINCS.
+- É um projeto de alto nível, não uma proposta pronta. Qualquer mudança precisa de amplo acordo na rede antes de ser ativada.
+
+!figure:quote
+
+## Por que os desenvolvedores querem novas assinaturas
+
+Toda transação de bitcoin é aprovada com uma assinatura digital. Hoje essas assinaturas dependem de um problema matemático em uma curva elíptica chamada secp256k1: descobrir uma chave privada a partir de uma chave pública deveria ser praticamente impossível. "A confiança em uma dessas premissas, o ECDLP da secp256k1, parece estar se desgastando hoje, o que pode minar a proposta de valor do Bitcoin", escreveram os autores.
+
+A preocupação surge depois de relatos, neste mês, de que pesquisadores da Anthropic e da OpenAI encontraram fraquezas na matemática por trás de parte da criptografia que protege a internet. As duas empresas disseram que suas descobertas não representavam ameaça imediata ao público, informou o [Cointelegraph](L4). Planos quânticos anteriores mantinham a secp256k1 ao lado de uma reserva resistente à computação quântica. O novo projeto a abandona, dizendo que essa abordagem "não se sustenta mais" se a curva puder ser enfraquecida por computadores comuns, e não por futuras máquinas quânticas.
+
+## Como o novo tipo de saída funcionaria
+
+As moedas enviadas ao novo tipo de saída ficariam travadas por uma árvore de opções de gasto, parecida com um projeto conhecido como Pay-to-Merkle-Root (BIP-360). Há dois tipos de ramos:
+
+- <strong>Ramos PQC</strong>: usam assinaturas SHRINCS ou um híbrido de SHRINCS com P-521. O SHRINCS foi pensado para resistir a computadores quânticos e depende apenas do SHA-256, a função hash da qual o bitcoin já depende.
+- <strong>Ramos ECC</strong>: usam apenas assinaturas P-521. A P-521 é a maior curva elíptica padronizada sobre corpo primo. Ela não resiste à computação quântica, mas mantém assinaturas pequenas e recursos conhecidos das carteiras, como a derivação de chaves xpub.
+
+A contrapartida é o tamanho. Uma assinatura SHRINCS pode ocupar até 5.777 bytes, segundo o texto, embora carteiras que controlam com cuidado quais chaves já usaram possam reduzi-la a 548 bytes. Uma assinatura Schnorr hoje tem 64 bytes ([BIP-340](L5)). Assinaturas maiores ocupam mais espaço nos blocos, o que pode significar taxas mais altas por transação.
+
+!figure:sizes
+
+!mid_cta
+
+## O que o "tripwire" faz
+
+Os autores admitem que a P-521 também pode ser quebrada um dia, por um computador quântico ou por nova matemática. Se as moedas protegidas só pela P-521 correrem risco real, um soft fork posterior poderia desligar esses ramos. O tripwire grava essa expectativa nas regras desde o primeiro dia. Pieter Wuille escreveu no fórum que ele "não pretende ser um recurso de segurança", mas uma forma de "estabelecer uma expectativa inequívoca" de que o gasto com curvas elípticas será desligado quando a curva for quebrada. Por isso toda carteira precisaria de um ramo reserva SHRINCS, para que as moedas nunca fiquem impossíveis de gastar.
+
+O grupo disse que a questão de congelar ou queimar moedas que hoje estão em saídas vulneráveis é um assunto separado, e não tomou posição sobre ela.
+
+## Primeiras reações divididas
+
+Alguns desenvolvedores reagiram contra no fórum. James O'Beirne chamou de "muito surpreendente" a falta de suporte à secp256k1 e alertou que muita gente pode hesitar em migrar sem ela. Outros comentaristas perguntaram quanta revisão independente o SHRINCS já teve. Adam Back, CEO da Blockstream, empresa que trabalhou no SHRINCS, apontou no X 2028 como possível data de chegada. Os autores da proposta não deram nenhum cronograma.
+
+## O que isso significa para você
+
+Nada muda hoje para os seus bitcoins. O projeto não tem código, número de BIP nem data de ativação. Se uma atualização for adotada, provavelmente será preciso mover as moedas para o novo tipo de saída quando sua carteira ou corretora passar a suportá-lo. Desconfie de quem pedir para você enviar moedas agora para uma carteira "à prova de computação quântica": é uma isca comum de golpe. Se você está começando, uma corretora regulamentada como a [Coinbase](REF) pode guardar bitcoin para você enquanto o setor trabalha nessas atualizações. Invista apenas o dinheiro que você pode perder. Isto não é recomendação financeira.
+
+## O que acompanhar agora
+
+- Os rascunhos de BIP com código do grupo. Os desenvolvedores que se comprometeram no início deste mês a priorizar assinaturas pós-quânticas querem ter propostas até o fim de janeiro de 2027.
+- Se o projeto muda após os comentários do fórum, por exemplo incluindo a secp256k1 como opção.
+- O apoio de carteiras, corretoras e custodiantes, que qualquer novo tipo de saída precisa antes que a maioria possa usá-lo.
+
+!soft: Contexto: [Bitcoin Security Consortium apoia o plano pós-quântico dos desenvolvedores](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure

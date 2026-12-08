@@ -1,0 +1,64 @@
+title: Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un "tripwire"
+page_title: Desarrolladores de Bitcoin presentan el diseño de mejora SHRINCS y P-521
+description: Diez desarrolladores de Bitcoin, encabezados por Antoine Poinsot, publicaron el diseño de un nuevo tipo de salida basado en firmas SHRINCS con una vía opcional P-521 y sin secp256k1. Qué significa para quienes tienen bitcoin.
+og_description: Un nuevo tipo de salida de Bitcoin con firmas SHRINCS (de hasta 5.777 bytes), una vía P-521 opcional y un tripwire para desactivarla. Es un diseño, todavía no un BIP.
+label: Seguridad
+summary: Diez desarrolladores de Bitcoin publicaron en Delving Bitcoin un diseño concreto: un nuevo tipo de salida basado en firmas SHRINCS, con una vía opcional de curva elíptica P-521 que podría desactivarse más adelante. Todavía no hay código ni fecha de activación.
+===
+
+Un grupo de 10 desarrolladores de Bitcoin publicó el primer diseño concreto para actualizar la criptografía que protege a bitcoin. El plan, publicado a última hora del 7 de diciembre en el foro de desarrolladores [Delving Bitcoin](L1), añadiría un nuevo tipo de salida de bitcoin (aquello a lo que apunta una dirección) basado en <strong>SHRINCS</strong>, un esquema de firmas basado en hashes, con una vía opcional que usa la curva elíptica más grande <strong>P-521</strong>.
+
+La publicación la firmó Antoine Poinsot junto con nueve coautores, entre ellos Pieter Wuille, Jonas Nick, Matt Corallo y Tim Ruffing, según [ForkLog](L2). El grupo dice que su siguiente paso son borradores de propuestas de mejora de Bitcoin (BIP) con código. Bitcoin se movió en un rango de unos 46.000 a 48.000 dólares el martes por la mañana, informó [CoinDesk](L3).
+
+!takeaways
+- El diseño añade un nuevo tipo de salida con firmas SHRINCS como base permanente y P-521 como vía opcional, más fácil de adoptar.
+- Deja fuera secp256k1, la curva que bitcoin usa hoy, porque según los autores la confianza en ella "parece estar erosionándose".
+- Un "tripwire" integrado fija la expectativa de que las vías de gasto que solo usan P-521 se desactiven si esa curva llega a romperse, por lo que las billeteras necesitarían una vía de respaldo SHRINCS.
+- Es un diseño de alto nivel, no una propuesta terminada. Cualquier cambio necesita un amplio acuerdo en la red antes de activarse.
+
+!figure:quote
+
+## Por qué los desarrolladores quieren nuevas firmas
+
+Cada transacción de bitcoin se aprueba con una firma digital. Hoy esas firmas dependen de un problema matemático sobre una curva elíptica llamada secp256k1: deducir una clave privada a partir de una clave pública debería ser prácticamente imposible. "La confianza en uno de estos supuestos, el ECDLP de secp256k1, parece estar erosionándose hoy, lo que podría socavar la propuesta de valor de Bitcoin", escribieron los autores.
+
+La preocupación llega tras los informes de este mes según los cuales investigadores de Anthropic y OpenAI encontraron debilidades en las matemáticas de parte de la criptografía que protege internet. Ambas empresas dijeron que sus hallazgos no suponían una amenaza inmediata para el público, informó [Cointelegraph](L4). Los planes cuánticos anteriores mantenían secp256k1 junto a un respaldo resistente a la computación cuántica. El nuevo diseño la elimina y dice que ese enfoque "ya no se sostiene" si la curva puede debilitarse con ordenadores corrientes y no con futuras máquinas cuánticas.
+
+## Cómo funcionaría el nuevo tipo de salida
+
+Las monedas enviadas al nuevo tipo de salida quedarían bloqueadas por un árbol de opciones de gasto, parecido a un diseño conocido como Pay-to-Merkle-Root (BIP-360). Hay dos tipos de ramas:
+
+- <strong>Ramas PQC</strong>: usan firmas SHRINCS o un híbrido de SHRINCS y P-521. SHRINCS está pensado para resistir a los ordenadores cuánticos y depende solo de SHA-256, la función hash de la que bitcoin ya depende.
+- <strong>Ramas ECC</strong>: usan solo firmas P-521. P-521 es la mayor curva elíptica estandarizada sobre un cuerpo primo. No resiste a la computación cuántica, pero mantiene firmas pequeñas y funciones conocidas de las billeteras, como la derivación de claves xpub.
+
+La contrapartida es el tamaño. Una firma SHRINCS puede ocupar hasta 5.777 bytes, según la publicación, aunque las billeteras que controlan con cuidado qué claves ya usaron pueden bajarla a 548 bytes. Una firma Schnorr actual ocupa 64 bytes ([BIP-340](L5)). Las firmas más grandes ocupan más espacio en los bloques, lo que puede traducirse en comisiones más altas por transacción.
+
+!figure:sizes
+
+!mid_cta
+
+## Qué hace el "tripwire"
+
+Los autores aceptan que P-521 también podría romperse algún día, por un ordenador cuántico o por nuevas matemáticas. Si las monedas protegidas solo por P-521 llegaran a correr un riesgo real, un soft fork posterior podría desactivar esas ramas. El tripwire inscribe esa expectativa en las reglas desde el primer día. Pieter Wuille escribió en el foro que "no pretende ser una función de seguridad", sino una forma de "fijar una expectativa inequívoca" de que el gasto con curvas elípticas se desactivará cuando la curva se rompa. Por eso cada billetera necesitaría una rama de respaldo SHRINCS, para que las monedas nunca queden inutilizables.
+
+El grupo dijo que la cuestión de congelar o quemar las monedas que hoy están en salidas vulnerables es un asunto aparte, y no tomó postura al respecto.
+
+## Primeras reacciones divididas
+
+Algunos desarrolladores se opusieron en el foro. James O'Beirne calificó de "muy sorprendente" la falta de soporte para secp256k1 y advirtió que mucha gente podría dudar en migrar sin ella. Otros comentaristas preguntaron cuánta revisión independiente ha tenido SHRINCS. Adam Back, director ejecutivo de Blockstream, empresa que ha trabajado en SHRINCS, apuntó en X a 2028 como posible fecha de llegada. Los autores de la propuesta no dieron ningún calendario.
+
+## Qué significa para ti
+
+Hoy no cambia nada para tus bitcoins. El diseño no tiene código, ni número de BIP, ni fecha de activación. Si se adopta una mejora, probablemente habría que mover las monedas al nuevo tipo de salida cuando tu billetera o tu exchange lo admitan. Desconfía de cualquiera que te pida enviar tus monedas ahora mismo a una billetera "a prueba de computación cuántica": es un gancho habitual de estafa. Si estás empezando, un exchange regulado como [Coinbase](REF) puede custodiar bitcoin por ti mientras el sector trabaja en estas mejoras. Invierte solo dinero que puedas permitirte perder. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Los borradores de BIP con código del grupo. Los desarrolladores que se comprometieron a principios de este mes a priorizar las firmas poscuánticas quieren tener propuestas para finales de enero de 2027.
+- Si el diseño cambia tras los comentarios del foro, por ejemplo añadiendo secp256k1 como opción.
+- El apoyo de billeteras, exchanges y custodios, que cualquier nuevo tipo de salida necesita antes de que la mayoría pueda usarlo.
+
+!soft: Contexto: [El Bitcoin Security Consortium respalda el plan poscuántico de los desarrolladores](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure

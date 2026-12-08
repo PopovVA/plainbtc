@@ -26,6 +26,8 @@ Coinbase mengatakan menggunakan dua jenis penyimpanan. Sebagian kecil berada di 
 
 Dari sisi akun, Coinbase menyatakan [verifikasi dua langkah wajib](L3) untuk mengakses akun, dan merekomendasikan kunci keamanan atau passkey. Ini adalah penjelasan dari perusahaan sendiri, jadi anggaplah sebagai klaim yang tidak dapat Anda periksa secara independen.
 
+<strong>Pembaruan, Desember 2026:</strong> Setelah NSA mendesak peralihan yang lebih cepat ke kriptografi pascakuantum, CEO Coinbase Brian Armstrong menyatakan "Code Red" di seluruh perusahaan pada 3 Desember untuk mempercepat perlindungan pascakuantum. Ia mengatakan "tidak ada ancaman langsung" dan bahwa sebagian besar bitcoin yang disimpan Coinbase berada di alamat yang kunci publiknya belum terungkap ([laporan kami](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). Sejak itu, para pengembang Bitcoin menerbitkan rancangan pertama tanda tangan tahan kuantum yang baru, yang masih jauh dari aktivasi ([laporan kami](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Waspadai pesan apa pun yang meminta Anda segera memindahkan koin ke dompet "aman kuantum": penipu memakai modus itu.
+
 !figure:cold
 
 ## Apa yang diasuransikan dan apa yang tidak

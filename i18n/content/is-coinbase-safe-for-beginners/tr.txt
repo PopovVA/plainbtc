@@ -26,6 +26,8 @@ Coinbase iki tür saklama kullandığını söylüyor. Küçük bir kısım, mü
 
 Hesap tarafında Coinbase, hesaba erişim için [iki adımlı doğrulamanın zorunlu olduğunu](L3) söylüyor ve güvenlik anahtarlarını veya passkey’leri öneriyor. Bunlar şirketin kendi anlatımları; bağımsız olarak doğrulayamayacağınız iddialar olarak değerlendirin.
 
+<strong>Güncelleme, Aralık 2026:</strong> NSA kuantum sonrası kriptografiye daha hızlı geçilmesi çağrısında bulunduktan sonra Coinbase CEO'su Brian Armstrong, kuantum sonrası korumaları hızlandırmak için 3 Aralık'ta şirket genelinde "Code Red" ilan etti. Armstrong "acil bir tehdit olmadığını" ve Coinbase'in sakladığı bitcoinlerin çoğunun açık anahtarları ifşa edilmemiş adreslerde durduğunu söyledi ([haberimiz](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). O zamandan bu yana Bitcoin geliştiricileri, etkinleşmekten hâlâ uzak olan yeni kuantuma dayanıklı imzalar için ilk tasarımı yayımladı ([haberimiz](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Coinlerinizi hemen "kuantum güvenli" bir cüzdana taşımanızı isteyen her mesaja karşı dikkatli olun: dolandırıcılar bu taktiği kullanıyor.
+
 !figure:cold
 
 ## Nelerin sigortalı olduğu, nelerin olmadığı

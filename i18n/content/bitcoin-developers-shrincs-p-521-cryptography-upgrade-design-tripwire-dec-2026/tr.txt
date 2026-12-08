@@ -1,0 +1,64 @@
+title: Bitcoin geliştiricileri kriptografi yükseltme tasarımını açıkladı: SHRINCS imzaları, P-521 eğrisi ve bir "tripwire"
+page_title: Bitcoin geliştiricileri SHRINCS ve P-521 yükseltme tasarımını açıkladı
+description: Antoine Poinsot liderliğindeki on Bitcoin geliştiricisi, SHRINCS imzalarına dayanan, isteğe bağlı bir P-521 yolu bulunan ve secp256k1 içermeyen yeni bir çıktı türü tasarımı yayımladı. Bitcoin sahipleri için ne anlama geliyor?
+og_description: SHRINCS imzalı (5.777 bayta kadar) yeni bir Bitcoin çıktı türü, isteğe bağlı bir P-521 yolu ve bu yolu kapatmak için bir tripwire. Bu bir tasarım, henüz bir BIP değil.
+label: Güvenlik
+summary: On Bitcoin geliştiricisi Delving Bitcoin'de somut bir tasarım paylaştı: SHRINCS imzalarına dayanan yeni bir çıktı türü ve daha sonra kapatılabilecek isteğe bağlı bir P-521 eliptik eğri yolu. Henüz kod ya da etkinleştirme tarihi yok.
+===
+
+10 Bitcoin geliştiricisinden oluşan bir grup, bitcoini koruyan kriptografiyi yükseltmek için ilk somut tasarımı yayımladı. 7 Aralık gecesi geliştirici forumu [Delving Bitcoin](L1)'de paylaşılan plan, hash tabanlı bir imza şeması olan <strong>SHRINCS</strong> üzerine kurulu yeni bir bitcoin çıktı türü (bir adresin işaret ettiği şey) ekleyecek; daha büyük <strong>P-521</strong> eliptik eğrisini kullanan isteğe bağlı bir yol da sunacak.
+
+[ForkLog](L2)'un aktardığına göre yazıyı Antoine Poinsot, aralarında Pieter Wuille, Jonas Nick, Matt Corallo ve Tim Ruffing'in de bulunduğu dokuz ortak yazarla birlikte kaleme aldı. Grup bir sonraki adımın kodlu Bitcoin İyileştirme Önerisi (BIP) taslakları olduğunu söylüyor. [CoinDesk](L3)'in bildirdiğine göre bitcoin salı sabahı yaklaşık 46.000 ile 48.000 dolar arasında seyretti.
+
+!takeaways
+- Tasarım, kalıcı temel olarak SHRINCS imzalarını ve benimsenmesi daha kolay isteğe bağlı bir yol olarak P-521'i kullanan yeni bir çıktı türü ekliyor.
+- Bitcoinin bugün kullandığı secp256k1 eğrisi dışarıda bırakılıyor, çünkü yazarlara göre ona olan güven "aşınıyor gibi görünüyor."
+- Yerleşik bir "tripwire", bu eğri bir gün kırılırsa yalnızca P-521 kullanan harcama yollarının kapatılacağı beklentisini kuruyor; bu yüzden cüzdanların bir SHRINCS yedek yoluna ihtiyacı olacak.
+- Bu üst düzey bir tasarım, bitmiş bir öneri değil. Her değişikliğin etkinleşmeden önce ağda geniş bir uzlaşma bulması gerekiyor.
+
+!figure:quote
+
+## Geliştiriciler neden yeni imzalar istiyor?
+
+Her bitcoin işlemi dijital bir imzayla onaylanır. Bugün bu imzalar secp256k1 adlı bir eliptik eğri üzerindeki matematik problemine dayanıyor: açık anahtardan özel anahtarı bulmak pratikte imkânsız olmalı. Yazarlar, "Bu varsayımlardan birine, secp256k1'in ECDLP'sine olan güven bugün aşınıyor gibi görünüyor ve bu durum Bitcoin'in değer önerisini zayıflatabilir" diye yazdı.
+
+Endişe, bu ay Anthropic ve OpenAI araştırmacılarının interneti koruyan kriptografinin bir kısmının arkasındaki matematikte zayıflıklar bulduğuna dair haberlerin ardından geldi. [Cointelegraph](L4)'in aktardığına göre iki şirket de bulgularının kamu için acil bir tehdit oluşturmadığını söyledi. Önceki kuantum planları secp256k1'i kuantuma dayanıklı bir yedekle birlikte tutuyordu. Yeni tasarım ise eğri gelecekteki kuantum makineleri yerine sıradan bilgisayarlarla zayıflatılabiliyorsa bu yaklaşımın "artık geçerli olmadığını" söyleyerek onu çıkarıyor.
+
+## Yeni çıktı türü nasıl çalışacak?
+
+Yeni çıktı türüne gönderilen coinler, Pay-to-Merkle-Root (BIP-360) olarak bilinen tasarıma benzer bir harcama seçenekleri ağacıyla kilitlenecek. İki tür dal var:
+
+- <strong>PQC dalları</strong> SHRINCS imzalarını ya da SHRINCS ile P-521'in hibritini kullanıyor. SHRINCS kuantum bilgisayarlara dayanacak şekilde tasarlandı ve yalnızca bitcoinin zaten dayandığı hash fonksiyonu SHA-256'ya güveniyor.
+- <strong>ECC dalları</strong> yalnızca P-521 imzalarını kullanıyor. P-521, asal cisim üzerindeki en büyük standart eliptik eğri. Kuantuma dayanıklı değil, ancak küçük imzaları ve xpub anahtar türetme gibi tanıdık cüzdan özelliklerini koruyor.
+
+Bunun bedeli boyut. Yazıya göre bir SHRINCS imzası 5.777 bayta kadar çıkabiliyor; daha önce kullandıkları anahtarları dikkatle takip eden cüzdanlar ise bunu 548 bayta indirebiliyor. Bugünkü bir Schnorr imzası 64 bayt ([BIP-340](L5)). Daha büyük imzalar blokta daha fazla yer kaplar, bu da işlem başına daha yüksek ücret anlamına gelebilir.
+
+!figure:sizes
+
+!mid_cta
+
+## "Tripwire" ne işe yarıyor?
+
+Yazarlar P-521'in de bir gün bir kuantum bilgisayarla ya da yeni matematikle kırılabileceğini kabul ediyor. Yalnızca P-521 ile korunan coinler gerçek bir risk altına girerse, sonraki bir soft fork bu dalları kapatabilir. Tripwire bu beklentiyi ilk günden kurallara yazıyor. Pieter Wuille forumda bunun "bir güvenlik özelliği olarak tasarlanmadığını", eğri kırıldığında eliptik eğri harcamalarının kapatılacağına dair "net bir beklenti oluşturmanın" bir yolu olduğunu yazdı. Bu yüzden coinlerin hiçbir zaman harcanamaz hale gelmemesi için her cüzdanın bir SHRINCS yedek dalına ihtiyacı olacak.
+
+Grup, bugün savunmasız çıktılarda duran coinlerin dondurulması ya da yakılması meselesinin ayrı bir konu olduğunu ve bu konuda bir tutum almadığını söyledi.
+
+## İlk tepkiler karışık
+
+Bazı geliştiriciler forumda itiraz etti. James O'Beirne, secp256k1 desteğinin olmamasını "çok şaşırtıcı" buldu ve pek çok kişinin bu destek olmadan geçiş yapmaktan çekinebileceği uyarısında bulundu. Diğer yorumcular SHRINCS'in ne kadar bağımsız incelemeden geçtiğini sordu. SHRINCS üzerinde çalışmış olan Blockstream'in CEO'su Adam Back, X'te 2028'i olası bir çıkış tarihi olarak gösterdi. Önerinin yazarları ise bir takvim vermedi.
+
+## Bu sizin için ne anlama geliyor?
+
+Bugün bitcoinleriniz için hiçbir şey değişmiyor. Tasarımın kodu, BIP numarası ya da etkinleştirme tarihi yok. Bir yükseltme benimsenirse, sahiplerin cüzdanları ya da borsaları destek verdiğinde coinlerini yeni çıktı türüne taşımaları muhtemelen gerekecek. Coinlerinizi hemen "kuantum güvenli" bir cüzdana göndermenizi söyleyen herkese karşı dikkatli olun: bu yaygın bir dolandırıcılık taktiği. Yeni başlıyorsanız, sektör bu yükseltmeler üzerinde çalışırken [Coinbase](REF) gibi düzenlenmiş bir borsa bitcoininizi sizin yerinize saklayabilir. Yalnızca kaybetmeyi göze alabileceğiniz parayı yatırın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli?
+
+- Gruptan gelecek kodlu BIP taslakları. Bu ayın başında kuantum sonrası imzalara öncelik vereceklerini taahhüt eden geliştiriciler, önerileri Ocak 2027 sonuna kadar hazırlamayı hedefliyor.
+- Tasarımın forum geri bildirimlerinden sonra değişip değişmeyeceği, örneğin secp256k1'in bir seçenek olarak eklenip eklenmeyeceği.
+- Herhangi bir yeni çıktı türünün çoğu sahip tarafından kullanılabilmesi için gereken cüzdan, borsa ve saklama kuruluşu desteği.
+
+!soft: Arka plan: [Bitcoin Security Consortium geliştiricilerin kuantum sonrası planını destekliyor](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure

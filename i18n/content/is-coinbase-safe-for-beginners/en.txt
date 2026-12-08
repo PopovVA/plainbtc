@@ -26,6 +26,8 @@ Coinbase says it uses two kinds of storage. A small share sits in hot wallets so
 
 On the account side, Coinbase says [2-step verification is required](L3) to access your account, and it recommends security keys or passkeys. These are the company’s own descriptions, so treat them as claims you cannot independently check.
 
+<strong>Update, December 2026:</strong> After the NSA urged a faster move to post-quantum cryptography, Coinbase CEO Brian Armstrong called a company-wide "Code Red" on Dec. 3 to speed up post-quantum protections. He said there was "no immediate threat" and that most of the bitcoin Coinbase holds sits on addresses whose public keys have not been revealed ([our report](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). Bitcoin developers have since published a first design for new quantum-resistant signatures, which is still far from activation ([our report](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Be wary of any message that tells you to move coins to a "quantum-safe" wallet right away: scammers use that pitch.
+
 !figure:cold
 
 ## What is insured, and what isn’t

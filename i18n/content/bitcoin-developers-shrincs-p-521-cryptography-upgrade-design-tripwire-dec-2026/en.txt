@@ -1,0 +1,64 @@
+title: Bitcoin developers unveil cryptography upgrade design: SHRINCS signatures, the P-521 curve and a "tripwire"
+page_title: Bitcoin developers unveil SHRINCS and P-521 upgrade design
+description: Ten Bitcoin developers led by Antoine Poinsot posted a design for a new output type built on hash-based SHRINCS signatures with an optional P-521 path, and no secp256k1. What it means for holders.
+og_description: A new Bitcoin output type with SHRINCS signatures (up to 5,777 bytes), an optional P-521 path and a tripwire to switch that path off. It is a design, not yet a BIP.
+label: Security
+summary: Ten Bitcoin developers posted a concrete design on Delving Bitcoin: a new output type built on hash-based SHRINCS signatures, with an optional P-521 elliptic curve path that could later be switched off. There is no code or activation date yet.
+===
+
+A group of 10 Bitcoin developers has published the first concrete design for upgrading the cryptography that protects bitcoin. The plan, posted late on Dec. 7 on the developer forum [Delving Bitcoin](L1), would add a new type of bitcoin output (the thing an address points to) built on <strong>SHRINCS</strong>, a hash-based signature scheme, with an optional path that uses the larger <strong>P-521</strong> elliptic curve.
+
+The post was written by Antoine Poinsot with nine co-authors, among them Pieter Wuille, Jonas Nick, Matt Corallo and Tim Ruffing, [ForkLog](L2) reported. The group says its next step is Bitcoin Improvement Proposal (BIP) drafts with code. Bitcoin held in a range of about $46,000 to $48,000 on Tuesday morning, [CoinDesk](L3) reported.
+
+!takeaways
+- The design adds a new output type with SHRINCS signatures as the permanent base and P-521 as an optional path that is easier to adopt.
+- It leaves out secp256k1, the curve bitcoin uses today, because the authors say confidence in it "seems to be eroding."
+- A built-in "tripwire" sets the expectation that P-521-only spending paths get switched off if that curve is ever broken, so wallets would need a SHRINCS backup path.
+- This is a high-level design, not a finished proposal. Any change needs broad agreement across the network before it can activate.
+
+!figure:quote
+
+## Why developers want new signatures
+
+Every bitcoin transaction is approved with a digital signature. Today those signatures rely on a math problem on an elliptic curve called secp256k1: working out a private key from a public key is supposed to be practically impossible. "Confidence in one of these assumptions, secp256k1's ECDLP, seems to be eroding today, which may undermine Bitcoin's value proposition," the authors wrote.
+
+The worry follows reports this month that researchers at Anthropic and OpenAI found weaknesses in the math behind some of the cryptography that protects the internet. Both companies said their findings posed no immediate threat to the public, [Cointelegraph](L4) reported. Earlier quantum plans kept secp256k1 next to a quantum-resistant backup. The new design drops it, saying that approach "no longer holds" if the curve can be weakened by ordinary computers rather than future quantum machines.
+
+## How the new output type would work
+
+Coins sent to the new output type would be locked by a tree of spending options, similar to a design known as Pay-to-Merkle-Root (BIP-360). There are two kinds of branches:
+
+- <strong>PQC branches</strong> use SHRINCS signatures, or a hybrid of SHRINCS plus P-521. SHRINCS is meant to resist quantum computers and relies only on SHA-256, the hash function bitcoin already depends on.
+- <strong>ECC branches</strong> use P-521 signatures only. P-521 is the largest standardized prime-field elliptic curve. It is not quantum-resistant, but it keeps small signatures and familiar wallet features such as xpub key derivation.
+
+The trade-off is size. A SHRINCS signature can take up to 5,777 bytes, according to the post, though wallets that carefully track which keys they have already used can get it down to 548 bytes. A Schnorr signature today is 64 bytes ([BIP-340](L5)). Bigger signatures take more block space, which can mean higher fees per transaction.
+
+!figure:sizes
+
+!mid_cta
+
+## What the "tripwire" does
+
+The authors accept that P-521 could one day be broken too, by a quantum computer or by new math. If coins guarded only by P-521 are ever at real risk, a later soft fork could disable those branches. The tripwire writes that expectation into the rules from day one. Pieter Wuille wrote on the forum that it is "not intended as a security feature," but a way "to set an unambiguous expectation" that elliptic curve spending will be disabled when the curve is broken. That is why every wallet would need a SHRINCS backup branch, so coins never become unspendable.
+
+The group said the question of freezing or burning coins in today's vulnerable outputs is a separate matter, and it took no position on it.
+
+## Early reactions are mixed
+
+Some developers pushed back on the forum. James O'Beirne called the lack of secp256k1 support "very surprising" and warned that many people may be wary of migrating without it. Other commenters asked how much independent review SHRINCS has had. Blockstream CEO Adam Back, whose company has worked on SHRINCS, sketched 2028 on X as a possible arrival date. The authors of the proposal gave no timeline.
+
+## What this means for you
+
+Nothing changes for your bitcoin today. The design has no code, no BIP number and no activation date. If an upgrade is adopted, holders would probably need to move coins to the new output type once their wallet or exchange supports it. Be careful with anyone who tells you to send coins to a "quantum-safe" wallet right now: that is a common scam pitch. If you are just getting started, a regulated exchange such as [Coinbase](REF) can hold bitcoin for you while the industry works through these upgrades. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- BIP drafts with code from the group. Developers who pledged earlier this month to prioritize post-quantum signatures aim to have proposals by the end of January 2027.
+- Whether the design changes after forum feedback, for example by adding secp256k1 as an option.
+- Support from wallets, exchanges and custodians, which any new output type needs before most holders can use it.
+
+!soft: Background: [Bitcoin Security Consortium backs the developers' post-quantum plan](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure

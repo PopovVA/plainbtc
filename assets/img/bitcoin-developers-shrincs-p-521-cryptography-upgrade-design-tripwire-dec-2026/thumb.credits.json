@@ -1,0 +1,28 @@
+{
+  "kind": "diagram",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "Delving Bitcoin design post, Dec. 7, 2026",
+      "license": "Facts cited",
+      "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+      "credit": "Antoine Poinsot and co-authors"
+    }
+  ],
+  "note": "Editorial diagram redrawn by PlainBTC; logo for identification only.",
+  "slug": "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026",
+  "generated": "2026-12-08T14:13Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

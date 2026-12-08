@@ -26,6 +26,8 @@ Coinbase dice que usa dos tipos de almacenamiento. Una pequeña parte está en c
 
 En cuanto a la cuenta, Coinbase indica que [la verificación en dos pasos es obligatoria](L3) para acceder, y recomienda claves de seguridad o passkeys. Son descripciones de la propia empresa, así que trátalas como afirmaciones que no puedes comprobar de forma independiente.
 
+<strong>Actualización, diciembre de 2026:</strong> Después de que la NSA pidiera acelerar el paso a la criptografía poscuántica, el director ejecutivo de Coinbase, Brian Armstrong, declaró el 3 de diciembre un "Code Red" en toda la empresa para acelerar las protecciones poscuánticas. Dijo que no había "ninguna amenaza inmediata" y que la mayor parte del bitcoin que custodia Coinbase está en direcciones cuyas claves públicas no se han revelado ([nuestro artículo](/articles/coinbase-code-red-post-quantum-protections-coin-falls-10-percent-dec-2026)). Desde entonces, desarrolladores de Bitcoin han publicado un primer diseño de nuevas firmas resistentes a la computación cuántica, todavía lejos de activarse ([nuestro artículo](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)). Desconfía de cualquier mensaje que te pida mover tus monedas de inmediato a una billetera "a prueba de computación cuántica": es un gancho que usan los estafadores.
+
 !figure:cold
 
 ## Qué está asegurado y qué no

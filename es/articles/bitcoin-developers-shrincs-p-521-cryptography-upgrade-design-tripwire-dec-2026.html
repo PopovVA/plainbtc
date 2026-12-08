@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.ad75349a4e.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (Español)" href="/es/feed.xml">
+  <title>Desarrolladores de Bitcoin presentan el diseño de mejora SHRINCS y P-521 | PlainBTC</title>
+  <meta name="description" content="Diez desarrolladores de Bitcoin, encabezados por Antoine Poinsot, publicaron el diseño de un nuevo tipo de salida basado en firmas SHRINCS con una vía opcional P-521 y sin secp256k1. Qué significa para quienes tienen bitcoin.">
+  <link rel="canonical" href="https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un &quot;tripwire&quot;">
+  <meta property="og:description" content="Un nuevo tipo de salida de Bitcoin con firmas SHRINCS (de hasta 5.777 bytes), una vía P-521 opcional y un tripwire para desactivarla. Es un diseño, todavía no un BIP.">
+  <meta property="og:url" content="https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="es_ES">
+  <meta property="article:published_time" content="2026-12-08">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta property="article:section" content="Seguridad">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un &quot;tripwire&quot;">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PlainBTCnews">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026-v2.jpg">
+  <meta name="twitter:title" content="Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un &quot;tripwire&quot;">
+  <meta name="twitter:description" content="Un nuevo tipo de salida de Bitcoin con firmas SHRINCS (de hasta 5.777 bytes), una vía P-521 opcional y un tripwire para desactivarla. Es un diseño, todavía no un BIP.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un \"tripwire\"",
+    "name": "Desarrolladores de Bitcoin presentan el diseño de mejora SHRINCS y P-521 | PlainBTC",
+    "description": "Diez desarrolladores de Bitcoin, encabezados por Antoine Poinsot, publicaron el diseño de un nuevo tipo de salida basado en firmas SHRINCS con una vía opcional P-521 y sin secp256k1. Qué significa para quienes tienen bitcoin.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/PlainBTCnews"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026"
+    },
+    "url": "https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "Seguridad",
+    "isAccessibleForFree": true,
+    "inLanguage": "es"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://plainbtc.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un \"tripwire\"",
+        "item": "https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/es/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menú">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/es/#articles">Artículos</a>
+        <a href="/es/#guides">Guías</a>
+        <a href="/es/prices/">Precios</a>
+        <a href="/es/portfolio/">Portafolio</a>
+        <a href="/es/about">Acerca de</a>
+        <a href="/es/disclosure">Divulgación</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="Buscar" title="Buscar (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="Idioma"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">Español</span><span class="lang-code" aria-hidden="true">ES</span></summary><ul><li><a href="/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="es" hreflang="es" aria-current="true">Español</a></li><li><a href="/pt/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="ko" hreflang="ko">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="Buscar" data-index="/search-index/es.json" data-empty="Sin resultados. Prueba un ticker como BTC o una palabra como ETF." data-coins="Monedas" data-articles="Artículos">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Busca monedas y artículos: BTC, ETH, ETF…" aria-label="Buscar" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="Cerrar búsqueda">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="Buscar"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="En esta página" data-nl="Recibe los nuevos artículos por email" data-nl-cta="Suscribirme" data-close="Cerrar">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="Ruta de navegación"><a href="/es/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/es/#articles">Artículos</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">Seguridad</div>
+        <h1>Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un "tripwire"</h1>
+        <div class="meta">Publicado el <time datetime="2026-12-08">8 de diciembre de 2026</time> · PlainBTC · Estados Unidos<span class="meta-read"> · ~5 min de lectura</span></div>
+        <nav class="coin-chips" aria-label="Precios"><a class="coin-chip" href="/es/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">Precio de Bitcoin hoy</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="Compartir">
+          <span class="share-label">Compartir</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fes%2Farticles%2Fbitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=Desarrolladores%20de%20Bitcoin%20presentan%20un%20dise%C3%B1o%20para%20mejorar%20su%20criptograf%C3%ADa%3A%20firmas%20SHRINCS%2C%20la%20curva%20P-521%20y%20un%20%22tripwire%22" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fes%2Farticles%2Fbitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" data-copied="Enlace copiado" aria-label="Copiar enlace" title="Copiar enlace" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026-v2.jpg" width="1200" height="630" alt="Desarrolladores de Bitcoin presentan un diseño para mejorar su criptografía: firmas SHRINCS, la curva P-521 y un &quot;tripwire&quot;" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>Un grupo de 10 desarrolladores de Bitcoin publicó el primer diseño concreto para actualizar la criptografía que protege a bitcoin. El plan, publicado a última hora del 7 de diciembre en el foro de desarrolladores <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" target="_blank" rel="noopener">Delving Bitcoin</a>, añadiría un nuevo tipo de salida de bitcoin (aquello a lo que apunta una dirección) basado en <strong>SHRINCS</strong>, un esquema de firmas basado en hashes, con una vía opcional que usa la curva elíptica más grande <strong>P-521</strong>.</p>
+      <p>La publicación la firmó Antoine Poinsot junto con nueve coautores, entre ellos Pieter Wuille, Jonas Nick, Matt Corallo y Tim Ruffing, según <a href="https://forklog.com/en/bitcoin-developers-outline-post-quantum-upgrade-with-shrincs-p-521/" target="_blank" rel="noopener">ForkLog</a>. El grupo dice que su siguiente paso son borradores de propuestas de mejora de Bitcoin (BIP) con código. Bitcoin se movió en un rango de unos 46.000 a 48.000 dólares el martes por la mañana, informó <a href="https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated" target="_blank" rel="noopener">CoinDesk</a>.</p>
+
+      <div class="takeaways">
+        <h2>Claves del artículo</h2>
+        <ul>
+          <li>El diseño añade un nuevo tipo de salida con firmas SHRINCS como base permanente y P-521 como vía opcional, más fácil de adoptar.</li>
+          <li>Deja fuera secp256k1, la curva que bitcoin usa hoy, porque según los autores la confianza en ella "parece estar erosionándose".</li>
+          <li>Un "tripwire" integrado fija la expectativa de que las vías de gasto que solo usan P-521 se desactiven si esa curva llega a romperse, por lo que las billeteras necesitarían una vía de respaldo SHRINCS.</li>
+          <li>Es un diseño de alto nivel, no una propuesta terminada. Cualquier cambio necesita un amplio acuerdo en la red antes de activarse.</li>
+        </ul>
+      </div>
+
+      <figure class="article-figure">
+        <img src="/assets/img/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026/quote-delving-bitcoin-no-assumption-ever-removed.webp" width="1200" height="630" alt="Tarjeta con cita: &quot;Bitcoin se creó con un conjunto de supuestos criptográficos, y nunca se ha eliminado ninguno&quot;, del diseño para una mejora criptográfica de Bitcoin de Antoine Poinsot y nueve coautores en Delving Bitcoin" loading="lazy" decoding="async">
+        <figcaption>Fuente: Delving Bitcoin, Dec. 7, 2026</figcaption>
+      </figure>
+
+      <h2>Por qué los desarrolladores quieren nuevas firmas</h2>
+      <p>Cada transacción de bitcoin se aprueba con una firma digital. Hoy esas firmas dependen de un problema matemático sobre una curva elíptica llamada secp256k1: deducir una clave privada a partir de una clave pública debería ser prácticamente imposible. "La confianza en uno de estos supuestos, el ECDLP de secp256k1, parece estar erosionándose hoy, lo que podría socavar la propuesta de valor de Bitcoin", escribieron los autores.</p>
+      <p>La preocupación llega tras los informes de este mes según los cuales investigadores de Anthropic y OpenAI encontraron debilidades en las matemáticas de parte de la criptografía que protege internet. Ambas empresas dijeron que sus hallazgos no suponían una amenaza inmediata para el público, informó <a href="https://cointelegraph.com/news/what-happened-in-crypto-today" target="_blank" rel="noopener">Cointelegraph</a>. Los planes cuánticos anteriores mantenían secp256k1 junto a un respaldo resistente a la computación cuántica. El nuevo diseño la elimina y dice que ese enfoque "ya no se sostiene" si la curva puede debilitarse con ordenadores corrientes y no con futuras máquinas cuánticas.</p>
+      <h2>Cómo funcionaría el nuevo tipo de salida</h2>
+      <p>Las monedas enviadas al nuevo tipo de salida quedarían bloqueadas por un árbol de opciones de gasto, parecido a un diseño conocido como Pay-to-Merkle-Root (BIP-360). Hay dos tipos de ramas:</p>
+      <ul>
+        <li><strong>Ramas PQC</strong>: usan firmas SHRINCS o un híbrido de SHRINCS y P-521. SHRINCS está pensado para resistir a los ordenadores cuánticos y depende solo de SHA-256, la función hash de la que bitcoin ya depende.</li>
+        <li><strong>Ramas ECC</strong>: usan solo firmas P-521. P-521 es la mayor curva elíptica estandarizada sobre un cuerpo primo. No resiste a la computación cuántica, pero mantiene firmas pequeñas y funciones conocidas de las billeteras, como la derivación de claves xpub.</li>
+      </ul>
+      <p>La contrapartida es el tamaño. Una firma SHRINCS puede ocupar hasta 5.777 bytes, según la publicación, aunque las billeteras que controlan con cuidado qué claves ya usaron pueden bajarla a 548 bytes. Una firma Schnorr actual ocupa 64 bytes (<a href="https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki" target="_blank" rel="noopener">BIP-340</a>). Las firmas más grandes ocupan más espacio en los bloques, lo que puede traducirse en comisiones más altas por transacción.</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026/chart-signature-sizes-schnorr-shrincs-slh-dsa.webp" width="1200" height="630" alt="Gráfico de barras horizontales del tamaño de las firmas: Schnorr actual 64 bytes, SHRINCS con firmante con estado 548 bytes, SHRINCS máximo 5.777 bytes y el estándar del NIST SLH-DSA-SHA2-128s 7.856 bytes" loading="lazy" decoding="async">
+        <figcaption>Gráfico: PlainBTC, datos: Delving Bitcoin design post, Dec. 7, 2026; BIP-340</figcaption>
+      </figure>
+
+      <aside class="mid-cta ref-card" aria-label="Oferta de socio" data-partner-cta="uphold">
+        <span class="ref-icon" aria-hidden="true">₿</span>
+        <p class="ref-kicker"><span class="ref-badge">Bono</span> <span class="ref-label">Oferta de socio</span></p>
+        <p class="ref-amount">US$20 <span class="ref-unit">en bitcoin</span></p>
+        <a class="cta-button ref-button" href="https://wallet.uphold.com/signup?referral=91676790e3&amp;campaign=uw_p_d_w_acq_raf&amp;utm_source=raf&amp;utm_medium=referafriend" rel="sponsored noopener" target="_blank" data-partner="uphold">Recibe US$20 en bitcoin con Uphold</a>
+        <ul class="ref-steps">
+          <li><span class="ref-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.18"/><path d="M6 10.2l2.4 2.4L14.2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Verifica tu cuenta.</span></li>
+          <li><span class="ref-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.18"/><path d="M6 10.2l2.4 2.4L14.2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Deposita y compra al menos US$100 en cripto en tus primeros 30 días.</span></li>
+          <li><span class="ref-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.18"/><path d="M6 10.2l2.4 2.4L14.2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Recibe US$20 en bitcoin. Latinoamérica y EE. UU. (excepto Nueva York). Oferta vigente hasta el 31/12/2026.</span></li>
+        </ul>
+        <p class="ref-note">Enlace de referido: podemos recibir un bono. <a href="/es/disclosure">Detalles</a></p>
+      </aside>
+
+      <h2>Qué hace el "tripwire"</h2>
+      <p>Los autores aceptan que P-521 también podría romperse algún día, por un ordenador cuántico o por nuevas matemáticas. Si las monedas protegidas solo por P-521 llegaran a correr un riesgo real, un soft fork posterior podría desactivar esas ramas. El tripwire inscribe esa expectativa en las reglas desde el primer día. Pieter Wuille escribió en el foro que "no pretende ser una función de seguridad", sino una forma de "fijar una expectativa inequívoca" de que el gasto con curvas elípticas se desactivará cuando la curva se rompa. Por eso cada billetera necesitaría una rama de respaldo SHRINCS, para que las monedas nunca queden inutilizables.</p>
+      <p>El grupo dijo que la cuestión de congelar o quemar las monedas que hoy están en salidas vulnerables es un asunto aparte, y no tomó postura al respecto.</p>
+      <h2>Primeras reacciones divididas</h2>
+      <p>Algunos desarrolladores se opusieron en el foro. James O'Beirne calificó de "muy sorprendente" la falta de soporte para secp256k1 y advirtió que mucha gente podría dudar en migrar sin ella. Otros comentaristas preguntaron cuánta revisión independiente ha tenido SHRINCS. Adam Back, director ejecutivo de Blockstream, empresa que ha trabajado en SHRINCS, apuntó en X a 2028 como posible fecha de llegada. Los autores de la propuesta no dieron ningún calendario.</p>
+      <h2>Qué significa para ti</h2>
+      <p>Hoy no cambia nada para tus bitcoins. El diseño no tiene código, ni número de BIP, ni fecha de activación. Si se adopta una mejora, probablemente habría que mover las monedas al nuevo tipo de salida cuando tu billetera o tu exchange lo admitan. Desconfía de cualquiera que te pida enviar tus monedas ahora mismo a una billetera "a prueba de computación cuántica": es un gancho habitual de estafa. Si estás empezando, un exchange regulado como Coinbase puede custodiar bitcoin por ti mientras el sector trabaja en estas mejoras. Invierte solo dinero que puedas permitirte perder. Esto no es asesoramiento financiero.</p>
+      <h2>Qué vigilar ahora</h2>
+      <ul>
+        <li>Los borradores de BIP con código del grupo. Los desarrolladores que se comprometieron a principios de este mes a priorizar las firmas poscuánticas quieren tener propuestas para finales de enero de 2027.</li>
+        <li>Si el diseño cambia tras los comentarios del foro, por ejemplo añadiendo secp256k1 como opción.</li>
+        <li>El apoyo de billeteras, exchanges y custodios, que cualquier nuevo tipo de salida necesita antes de que la mayoría pueda usarlo.</li>
+      </ul>
+
+      <p class="soft-guide">Contexto: <a href="/es/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026">El Bitcoin Security Consortium respalda el plan poscuántico de los desarrolladores</a>.</p>
+
+      <div class="cta ref-card" data-partner-cta="uphold">
+        <span class="ref-icon" aria-hidden="true">₿</span>
+        <p class="ref-kicker"><span class="ref-badge">Bono</span> <span class="ref-label">Oferta de socio</span></p>
+        <p class="ref-amount">US$20 <span class="ref-unit">en bitcoin</span></p>
+        <a class="cta-button ref-button" href="https://wallet.uphold.com/signup?referral=91676790e3&amp;campaign=uw_p_d_w_acq_raf&amp;utm_source=raf&amp;utm_medium=referafriend" rel="sponsored noopener" target="_blank" data-partner="uphold">Abre tu cuenta en Uphold</a>
+        <ul class="ref-steps">
+          <li><span class="ref-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.18"/><path d="M6 10.2l2.4 2.4L14.2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Verifica tu cuenta.</span></li>
+          <li><span class="ref-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.18"/><path d="M6 10.2l2.4 2.4L14.2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Deposita y compra al menos US$100 en cripto en tus primeros 30 días.</span></li>
+          <li><span class="ref-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.18"/><path d="M6 10.2l2.4 2.4L14.2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Recibe US$20 en bitcoin. Latinoamérica y EE. UU. (excepto Nueva York). Oferta vigente hasta el 31/12/2026.</span></li>
+        </ul>
+        <p class="ref-note">Enlace de referido: podemos recibir un bono. <a href="/es/disclosure">Detalles</a></p>
+      </div>
+
+      <div class="disclosure">
+        <strong>Divulgación:</strong> esta página contiene un enlace de referido de Uphold. Si te registras a través de él y cumples las condiciones vigentes de Uphold, PlainBTC puede recibir una recompensa de referido sin coste adicional para ti. Consulta nuestra <a href="/es/disclosure">divulgación de afiliados completa</a>.<br><br>
+        <strong>Esto no es asesoramiento financiero.</strong> Este artículo tiene fines exclusivamente informativos y educativos. No constituye asesoramiento de inversión, de trading, legal ni fiscal. Las criptomonedas son volátiles y puedes perder dinero. Investiga por tu cuenta y valora consultar a un profesional cualificado antes de tomar decisiones financieras.
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="Apoyar PlainBTC">
+        <p>¿Te resultó útil? PlainBTC es gratuito e independiente, sin muros de pago y sin bombo. Si quieres apoyarlo, puedes invitarme a un café.</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ Invítame un café</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="Enlaces de la comunidad">
+        <h2>Únete a la comunidad</h2>
+        <p>Noticias, preguntas de principiantes y encuestas: sigue a PlainBTC en Discord, Facebook y X.</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">Recibe los nuevos artículos por email</h2>
+        <p>Noticias de Bitcoin y cripto en lenguaje sencillo para principiantes, en tu bandeja cuando las publicamos. Sin spam y puedes darte de baja cuando quieras.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="Casi listo: revisa tu bandeja de entrada y haz clic en el enlace de confirmación." data-invalid="Introduce un correo electrónico válido." data-rate="Demasiados intentos. Inténtalo de nuevo más tarde." data-error="Algo salió mal. Inténtalo de nuevo." data-sending="Enviando…">
+          <input type="hidden" name="lang" value="es">
+          <input type="hidden" name="source" value="/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">Correo electrónico</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="tu@ejemplo.com">
+          <button type="submit">Suscribirme</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">Solo usamos tu correo para enviarte novedades de PlainBTC. Hace falta confirmarlo. <a href="/es/disclosure">Detalles de privacidad</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="Lecturas relacionadas">
+        <h2>Lecturas relacionadas</h2>
+        <ul>
+          <li><a href="/es/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026">Un grupo con BlackRock, Coinbase y Fidelity promete financiar y probar la mejora poscuántica de Bitcoin</a></li>
+          <li><a href="/es/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026">Desarrolladores de Bitcoin Core prometen propuestas de mejora poscuántica para finales de enero de 2027</a></li>
+          <li><a href="/es/articles/espresso-quantum-safe-bitcoin-transactions-four-mining-pools-dec-2026">Cuatro grandes pools de minería de Bitcoin confirman las transacciones de prueba cuántico-seguras de Espresso</a></li>
+          <li><a href="/es/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">¿Qué es una cartera cripto? Custodia vs. autocustodia, explicado para principiantes</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="Fuentes">
+        <h2>Fuentes</h2>
+        <ol>
+          <li><a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" target="_blank" rel="noopener">Delving Bitcoin: Design for a Bitcoin cryptography upgrade (Antoine Poinsot and co-authors)</a> (7 de diciembre de 2026)</li>
+          <li><a href="https://forklog.com/en/bitcoin-developers-outline-post-quantum-upgrade-with-shrincs-p-521/" target="_blank" rel="noopener">ForkLog: Bitcoin developers outline post-quantum upgrade with SHRINCS, P-521</a> (8 de diciembre de 2026)</li>
+          <li><a href="https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography" target="_blank" rel="noopener">Cointelegraph: Bitcoin devs pitch high-level design for upgrading Bitcoin's cryptography</a> (8 de diciembre de 2026)</li>
+          <li><a href="https://cointelegraph.com/news/what-happened-in-crypto-today" target="_blank" rel="noopener">Cointelegraph: Today in Crypto (AI and quantum threats to Bitcoin's cryptography)</a> (8 de diciembre de 2026)</li>
+          <li><a href="https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated" target="_blank" rel="noopener">CoinDesk live updates: Bitcoin holding near $47,000 as quantum upgrade proposal gets debated</a> (8 de diciembre de 2026)</li>
+          <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki" target="_blank" rel="noopener">BIP-340: Schnorr Signatures for secp256k1</a> (2020)</li>
+        </ol>
+        <p class="sources-note">Los títulos de las fuentes se muestran en su idioma original.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/es/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · noticias de Bitcoin y criptomonedas en lenguaje sencillo para principiantes</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/es/">Inicio</a>
+        <a href="/es/prices/">Precios</a>
+        <a href="/es/portfolio/">Portafolio</a>
+        <a href="/es/about">Acerca de</a>
+        <a href="/es/disclosure">Divulgación</a>
+        <a href="/es/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="Enlaces de la comunidad"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">Volver arriba <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

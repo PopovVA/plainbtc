@@ -1,0 +1,64 @@
+title: Pengembang Bitcoin ungkap rancangan peningkatan kriptografi: tanda tangan SHRINCS, kurva P-521, dan sebuah "tripwire"
+page_title: Pengembang Bitcoin ungkap rancangan peningkatan SHRINCS dan P-521
+description: Sepuluh pengembang Bitcoin yang dipimpin Antoine Poinsot menerbitkan rancangan jenis output baru berbasis tanda tangan SHRINCS dengan jalur P-521 opsional dan tanpa secp256k1. Apa artinya bagi pemilik bitcoin.
+og_description: Jenis output Bitcoin baru dengan tanda tangan SHRINCS (hingga 5.777 byte), jalur P-521 opsional, dan tripwire untuk mematikan jalur itu. Ini rancangan, belum BIP.
+label: Keamanan
+summary: Sepuluh pengembang Bitcoin memasang rancangan konkret di Delving Bitcoin: jenis output baru berbasis tanda tangan SHRINCS, dengan jalur kurva eliptik P-521 opsional yang bisa dimatikan kelak. Belum ada kode atau tanggal aktivasi.
+===
+
+Sekelompok 10 pengembang Bitcoin menerbitkan rancangan konkret pertama untuk meningkatkan kriptografi yang melindungi bitcoin. Rencana yang diunggah pada larut 7 Desember di forum pengembang [Delving Bitcoin](L1) itu akan menambahkan jenis output bitcoin baru (hal yang ditunjuk oleh sebuah alamat) berbasis <strong>SHRINCS</strong>, skema tanda tangan berbasis hash, dengan jalur opsional yang memakai kurva eliptik yang lebih besar, <strong>P-521</strong>.
+
+Tulisan itu dibuat oleh Antoine Poinsot bersama sembilan rekan penulis, di antaranya Pieter Wuille, Jonas Nick, Matt Corallo, dan Tim Ruffing, lapor [ForkLog](L2). Kelompok itu mengatakan langkah berikutnya adalah draf Bitcoin Improvement Proposal (BIP) beserta kodenya. Bitcoin bergerak di kisaran sekitar 46.000 hingga 48.000 dolar pada Selasa pagi, lapor [CoinDesk](L3).
+
+!takeaways
+- Rancangan ini menambah jenis output baru dengan tanda tangan SHRINCS sebagai fondasi permanen dan P-521 sebagai jalur opsional yang lebih mudah diadopsi.
+- secp256k1, kurva yang dipakai bitcoin saat ini, tidak disertakan karena menurut para penulis kepercayaan padanya "tampaknya mulai terkikis."
+- "Tripwire" bawaan menetapkan harapan bahwa jalur pembelanjaan yang hanya memakai P-521 akan dimatikan jika kurva itu suatu saat dibobol, sehingga dompet memerlukan jalur cadangan SHRINCS.
+- Ini rancangan tingkat tinggi, bukan proposal jadi. Setiap perubahan butuh kesepakatan luas di jaringan sebelum bisa diaktifkan.
+
+!figure:quote
+
+## Mengapa pengembang menginginkan tanda tangan baru
+
+Setiap transaksi bitcoin disetujui dengan tanda tangan digital. Saat ini tanda tangan tersebut bergantung pada soal matematika di kurva eliptik bernama secp256k1: menghitung kunci privat dari kunci publik seharusnya praktis mustahil. "Kepercayaan pada salah satu asumsi ini, ECDLP secp256k1, tampaknya mulai terkikis hari ini, yang dapat merusak proposisi nilai Bitcoin," tulis para penulis.
+
+Kekhawatiran ini muncul setelah laporan bulan ini bahwa peneliti di Anthropic dan OpenAI menemukan kelemahan dalam matematika di balik sebagian kriptografi yang melindungi internet. Kedua perusahaan mengatakan temuan mereka bukan ancaman langsung bagi publik, lapor [Cointelegraph](L4). Rencana kuantum sebelumnya mempertahankan secp256k1 berdampingan dengan cadangan tahan kuantum. Rancangan baru ini membuangnya, dengan alasan pendekatan itu "tidak lagi berlaku" jika kurva tersebut bisa dilemahkan oleh komputer biasa, bukan oleh mesin kuantum di masa depan.
+
+## Cara kerja jenis output baru
+
+Koin yang dikirim ke jenis output baru akan dikunci oleh pohon pilihan pembelanjaan, mirip rancangan yang dikenal sebagai Pay-to-Merkle-Root (BIP-360). Ada dua jenis cabang:
+
+- <strong>Cabang PQC</strong> memakai tanda tangan SHRINCS, atau gabungan SHRINCS dan P-521. SHRINCS dirancang tahan terhadap komputer kuantum dan hanya mengandalkan SHA-256, fungsi hash yang sudah menjadi sandaran bitcoin.
+- <strong>Cabang ECC</strong> hanya memakai tanda tangan P-521. P-521 adalah kurva eliptik terstandar terbesar atas medan prima. Kurva ini tidak tahan kuantum, tetapi mempertahankan tanda tangan yang kecil dan fitur dompet yang sudah dikenal seperti penurunan kunci xpub.
+
+Kompromi utamanya adalah ukuran. Menurut tulisan itu, satu tanda tangan SHRINCS bisa mencapai 5.777 byte, meski dompet yang mencatat dengan cermat kunci mana yang sudah dipakai bisa menekannya hingga 548 byte. Tanda tangan Schnorr saat ini berukuran 64 byte ([BIP-340](L5)). Tanda tangan yang lebih besar memakan lebih banyak ruang blok, yang bisa berarti biaya per transaksi lebih tinggi.
+
+!figure:sizes
+
+!mid_cta
+
+## Apa fungsi "tripwire"
+
+Para penulis mengakui bahwa P-521 juga bisa dibobol suatu hari, oleh komputer kuantum atau matematika baru. Jika koin yang hanya dilindungi P-521 menghadapi risiko nyata, soft fork berikutnya dapat mematikan cabang-cabang itu. Tripwire menuliskan harapan itu ke dalam aturan sejak hari pertama. Pieter Wuille menulis di forum bahwa fitur ini "tidak dimaksudkan sebagai fitur keamanan", melainkan cara untuk "menetapkan harapan yang tegas" bahwa pembelanjaan dengan kurva eliptik akan dimatikan ketika kurva itu dibobol. Karena itu setiap dompet memerlukan cabang cadangan SHRINCS agar koin tidak pernah menjadi tak bisa dibelanjakan.
+
+Kelompok itu mengatakan soal membekukan atau membakar koin di output yang rentan saat ini adalah persoalan terpisah, dan mereka tidak mengambil sikap.
+
+## Reaksi awal beragam
+
+Sejumlah pengembang menyatakan keberatan di forum. James O'Beirne menyebut tidak adanya dukungan secp256k1 "sangat mengejutkan" dan memperingatkan bahwa banyak orang mungkin ragu bermigrasi tanpanya. Komentator lain bertanya seberapa banyak tinjauan independen yang sudah dilalui SHRINCS. CEO Blockstream Adam Back, yang perusahaannya ikut mengerjakan SHRINCS, menyebut 2028 di X sebagai kemungkinan waktu kehadirannya. Para penulis proposal tidak memberi jadwal.
+
+## Apa artinya bagi Anda
+
+Hari ini tidak ada yang berubah untuk bitcoin Anda. Rancangan ini belum punya kode, nomor BIP, maupun tanggal aktivasi. Jika peningkatan diadopsi, pemilik kemungkinan perlu memindahkan koin ke jenis output baru setelah dompet atau bursa mereka mendukungnya. Waspadai siapa pun yang meminta Anda segera mengirim koin ke dompet "aman kuantum": itu modus penipuan yang umum. Jika Anda baru mulai, bursa teregulasi seperti [Coinbase](REF) dapat menyimpan bitcoin untuk Anda selama industri mengerjakan peningkatan ini. Investasikan hanya uang yang sanggup Anda relakan. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Draf BIP beserta kode dari kelompok ini. Para pengembang yang awal bulan ini berjanji memprioritaskan tanda tangan pascakuantum menargetkan proposal paling lambat akhir Januari 2027.
+- Apakah rancangan berubah setelah masukan di forum, misalnya dengan menambahkan secp256k1 sebagai pilihan.
+- Dukungan dompet, bursa, dan kustodian, yang dibutuhkan jenis output baru apa pun sebelum sebagian besar pemilik bisa memakainya.
+
+!soft: Latar belakang: [Bitcoin Security Consortium dukung rencana pascakuantum para pengembang](/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026).
+
+!end_cta
+
+!disclosure
