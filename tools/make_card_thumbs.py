@@ -6308,7 +6308,103 @@ def thumb_nasdaq_latitude_settlement():
     ], "note": "Editorial composite; trademarks belong to their owners, shown for identification only."}
 
 
+def thumb_ledger_taproot_address_board():
+    """Light rose/cream 'which addresses are affected' board: Ledger logo (Wikimedia Commons, CC BY-SA 4.0) with the
+    address types from Ledger's Dec. 11, 2026 security update on X (bc1p accounts that sent with Bitcoin app < 2.6.0 at
+    risk; bc1q, nested SegWit, legacy and receive-only Taproot not at risk) and Galaxy Research's ~1,211 BTC estimate."""
+    lg = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/f/f0/Ledger-logo-long.svg", CACHE/"ledger-logo-long.svg")).convert("RGBA")
+    base = gradient_bg(top=(255, 247, 237), bottom=(254, 226, 226))
+    d = Draw(base)
+    ink, mute, red, green, deep = (28, 25, 23), (87, 83, 78), (185, 28, 28), (21, 128, 61), (127, 29, 29)
+    d.rounded_rectangle([18, 16, 196, 64], radius=12, fill=(255, 255, 255), outline=(254, 202, 202), width=2)
+    paste_contain(base, lg, (24, 20, 166, 40), pad=4)
+    d = Draw(base)
+    d.text((212, 20), "SECURITY UPDATE \u00b7 FRI., DEC. 11, 2026", font=font(FONT_B, 11), fill=deep)
+    d.text((212, 38), "Which bitcoin addresses are at risk?", font=font(FONT_B, 18), fill=ink)
+    rows = [
+        ("bc1p\u2026", "Taproot, sent with app below 2.6.0", "AT RISK", red),
+        ("bc1p\u2026", "Taproot, only received bitcoin", "not at risk", green),
+        ("bc1q\u2026", "Native SegWit", "not at risk", green),
+        ("3\u2026", "Nested SegWit", "not at risk", green),
+        ("1\u2026", "Legacy", "not at risk", green),
+    ]
+    y = 80
+    for i, (pre, desc, verdict, col) in enumerate(rows):
+        hot = i == 0
+        d.rounded_rectangle([18, y, 418, y + 38], radius=10, fill=(254, 242, 242) if hot else (255, 255, 255),
+                            outline=red if hot else (231, 229, 228), width=3 if hot else 1)
+        d.text((30, y + 9), pre, font=font(FONT_B, 16), fill=ink)
+        d.text((100, y + 11), desc, font=font(FONT_R, 11), fill=mute)
+        vw = d.textlength(verdict, font=font(FONT_B, 11))
+        d.rounded_rectangle([408 - vw - 16, y + 9, 408, y + 29], radius=8, fill=col)
+        d.text((408 - vw - 8, y + 12), verdict, font=font(FONT_B, 11), fill=(255, 255, 255))
+        y += 46
+    # right column
+    d.rounded_rectangle([434, 80, 622, 190], radius=14, fill=deep)
+    d.text((448, 90), "POTENTIAL EXPOSURE", font=font(FONT_B, 10), fill=(254, 202, 202))
+    d.text((448, 108), "~1,211 BTC", font=font(FONT_B, 26), fill=(255, 255, 255))
+    d.text((448, 146), "0.006% of all bitcoin", font=font(FONT_R, 11), fill=(254, 226, 226))
+    d.text((448, 164), "Galaxy Research estimate", font=font(FONT_R, 11), fill=(254, 226, 226))
+    d.rounded_rectangle([434, 200, 622, 304], radius=14, fill=(255, 255, 255), outline=(254, 202, 202), width=2)
+    d.text((448, 210), "WHAT LEDGER SAYS TO DO", font=font(FONT_B, 10), fill=mute)
+    d.text((448, 230), "1. Update app to 2.6.0", font=font(FONT_B, 12), fill=ink)
+    d.text((448, 252), "2. Move Taproot funds", font=font(FONT_B, 12), fill=ink)
+    d.text((448, 274), "Recovery phrase: OK", font=font(FONT_B, 12), fill=green)
+    d.text((18, 330), "Sources: Ledger on X, Dec. 11, 2026; Galaxy Research via Decrypt. Logo: Wikimedia Commons (CC BY-SA 4.0), identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Ledger-logo-long.svg", "license": "CC BY-SA 4.0 (logo, identification only)", "url": "https://commons.wikimedia.org/wiki/File:Ledger-logo-long.svg", "credit": "Ledger / Wikimedia Commons"},
+        {"file": "Ledger security update: Bitcoin Taproot, Dec. 11, 2026", "license": "Facts cited", "url": "https://x.com/Ledger/status/2131323321278943706", "credit": "Ledger"},
+        {"file": "Galaxy Research estimate via Decrypt, Dec. 11, 2026", "license": "Facts cited", "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw", "credit": "Galaxy Research / Decrypt"},
+    ], "note": "Editorial diagram; trademarks belong to their owners, shown for identification only."}
+
+
+def thumb_bith_3x_debut():
+    """Light teal 'leverage dial' card: Cboe Global Markets logo (Wikimedia Commons, public domain) with 1x/2x/3x daily
+    leverage steps and BITH first-day fund data from the Volatility Shares fund page (close $41.55, NAV $41.56, 1.85%
+    expense ratio, ~302% futures exposure, data as of Dec. 10-11, 2026)."""
+    cb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/8/8a/Cboe_Global_Markets_Logo.svg", CACHE/"cboe-global-markets-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(240, 253, 250), bottom=(204, 238, 233))
+    d = Draw(base)
+    ink, mute, teal, deep, red = (15, 23, 42), (71, 85, 105), (13, 148, 136), (17, 94, 89), (220, 38, 38)
+    d.rounded_rectangle([18, 16, 168, 64], radius=12, fill=(255, 255, 255), outline=(153, 213, 204), width=2)
+    paste_contain(base, cb, (24, 20, 138, 40), pad=4)
+    d = Draw(base)
+    d.text((184, 20), "CBOE BZX \u00b7 DEBUT THU., DEC. 10, 2026", font=font(FONT_B, 11), fill=deep)
+    d.text((184, 38), "BITH: 3x bitcoin's daily move", font=font(FONT_B, 18), fill=ink)
+    # leverage steps
+    d.text((18, 84), "DAILY LEVERAGE TARGET", font=font(FONT_B, 10), fill=mute)
+    steps = [("1x", "spot bitcoin ETF", 90, (148, 163, 184)), ("2x", "earlier leveraged funds", 180, (45, 212, 191)), ("3x", "BITH, new", 270, teal)]
+    y = 102
+    for lab, cap, wd, col in steps:
+        d.rounded_rectangle([18, y, 18 + wd, y + 30], radius=8, fill=col)
+        d.text((26, y + 6), lab, font=font(FONT_B, 15), fill=(255, 255, 255))
+        d.text((26 + wd, y + 8), "  " + cap, font=font(FONT_R, 11), fill=ink)
+        y += 40
+    d.rounded_rectangle([18, 232, 410, 304], radius=12, fill=(255, 255, 255), outline=(153, 213, 204), width=2)
+    d.text((30, 240), "THE CATCH", font=font(FONT_B, 10), fill=red)
+    d.text((30, 258), "Leverage resets every day; investors can lose", font=font(FONT_R, 12), fill=ink)
+    d.text((30, 278), "everything in a single day, the issuer warns", font=font(FONT_R, 12), fill=ink)
+    # right data tiles
+    tiles = [("FIRST-DAY CLOSE", "$41.55", "NAV $41.56"), ("EXPENSE RATIO", "1.85%", "per year"), ("HOLDS", "CME futures", "~302% of net assets")]
+    y = 84
+    for lab, big, sub in tiles:
+        d.rounded_rectangle([426, y, 622, y + 68], radius=12, fill=deep if lab == "FIRST-DAY CLOSE" else (255, 255, 255),
+                            outline=(153, 213, 204), width=2)
+        hot = lab == "FIRST-DAY CLOSE"
+        d.text((440, y + 8), lab, font=font(FONT_B, 10), fill=(153, 246, 228) if hot else mute)
+        d.text((440, y + 24), big, font=font(FONT_B, 20), fill=(255, 255, 255) if hot else ink)
+        d.text((440, y + 50), sub, font=font(FONT_R, 10), fill=(204, 251, 241) if hot else mute)
+        y += 74
+    d.text((18, 330), "Source: Volatility Shares BITH fund page, data as of Dec. 10-11, 2026. Logo: Wikimedia Commons (public domain), identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Cboe_Global_Markets_Logo.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:Cboe_Global_Markets_Logo.svg", "credit": "Cboe Global Markets"},
+        {"file": "BITH 3x Bitcoin ETF fund page (fund data as of Dec. 10, 2026; holdings as of Dec. 11, 2026)", "license": "Facts cited", "url": "https://www.volatilityshares.com/bith", "credit": "Volatility Shares"},
+    ], "note": "Editorial diagram; leverage bars show the daily targets (1x, 2x, 3x), not returns. Trademarks belong to their owners."}
+
+
 BUILDERS = {
+    "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026": thumb_ledger_taproot_address_board,
+    "first-3x-leveraged-bitcoin-etf-bith-drops-16-percent-in-debut-dec-2026": thumb_bith_3x_debut,
     "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026": thumb_fed_hike_dec9_btc_slide,
     "nasdaq-latitude-ats-tokenized-stocks-q2-2027-bny-kraken-parent-payward-dec-2026": thumb_nasdaq_latitude_settlement,
     "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026": thumb_dol_401k_six_factors,

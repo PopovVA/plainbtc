@@ -1,0 +1,64 @@
+title: Ledger confirma un fallo de Taproot en versiones antiguas de su app Bitcoin y pide a los afectados mover sus fondos hoy
+page_title: Fallo de Taproot en Ledger: piden mover los fondos
+description: Ledger dice que las cuentas Taproot (bc1p) que enviaron bitcoin con una app Bitcoin de Ledger anterior a la 2.6.0 pueden estar en riesgo. Galaxy Research estima la exposición potencial en unos 1.211 BTC.
+og_description: Las frases de recuperación y las direcciones bc1q, SegWit anidadas y legacy no están afectadas, según Ledger. Primero hay que actualizar la app Bitcoin a la 2.6.0 y después mover los fondos Taproot a otra cuenta.
+label: Seguridad
+summary: Ledger confirmó el viernes que versiones antiguas de su app Bitcoin podían exponer la clave privada de una dirección Taproot (bc1p) que haya enviado bitcoin. Pidió a los afectados actualizar a la versión 2.6.0 y mover sus fondos hoy mismo. Galaxy Research calcula que podrían estar expuestos unos 1.211 BTC.
+===
+
+El fabricante de billeteras físicas <strong>Ledger</strong> confirmó el viernes 11 de diciembre que versiones antiguas de su app Bitcoin tenían un fallo que podía exponer la clave privada de algunas direcciones <strong>Taproot</strong>, las direcciones de bitcoin que empiezan por <strong>bc1p</strong>. En una [actualización de seguridad en X](L1), la empresa pidió a quien haya enviado bitcoin desde una dirección Taproot con una app Bitcoin de Ledger <strong>anterior a la versión 2.6.0</strong> que "trate toda la cuenta como potencialmente en riesgo y mueva sus fondos hoy".
+
+Ledger subrayó que el problema es acotado. "Tu frase secreta de recuperación no está afectada", escribió. Las direcciones Native SegWit (que empiezan por bc1q), las SegWit anidadas (que empiezan por 3), las legacy (que empiezan por 1) y las cuentas Taproot que solo han recibido bitcoin no corren riesgo, según la empresa.
+
+!takeaways
+- Ledger dice que las cuentas Taproot (bc1p) que enviaron bitcoin con su app Bitcoin anterior a la 2.6.0 deben considerarse potencialmente en riesgo.
+- Según Ledger, no están afectadas las frases de recuperación, las direcciones bc1q, SegWit anidadas y legacy, ni las cuentas Taproot que solo recibieron fondos.
+- Galaxy Research estima la exposición potencial en unos 1.211 BTC, el 0,006% de todos los bitcoins.
+- La versión 2.6.0 de la app Bitcoin, publicada el 12 de noviembre, cerró el agujero, pero no puede borrar las firmas que ya están en la blockchain.
+
+!figure:fact
+
+## Cómo salió a la luz el problema
+
+La alerta la dio el investigador Robert Clarke, cofundador del mercado de bitcoin Satflow. El jueves contó que llevaba varios días ayudando a personas cuyas direcciones Taproot habían sido vaciadas. "En cada caso solo se llevaron la dirección Taproot", escribió, según [Decrypt](L2). "Los saldos de otras direcciones de la misma frase semilla quedaron intactos". Clarke dijo que compartió sus hallazgos con el equipo de seguridad de Ledger.
+
+Después, Ledger dijo a Decrypt que "una posible vía de explotación en la implementación de Bitcoin Taproot (bc1p) para firmar estaba presente en algunas versiones antiguas de la app Bitcoin". Un portavoz explicó a [The Block](L3) que la versión 2.6.0 fue una actualización general de refuerzo de seguridad, no una respuesta a un ataque conocido, y que "en consecuencia también cerró la vía de explotación". El registro de cambios de la 2.6.0, fechado el 12 de noviembre, no mencionaba Taproot, informó [Cointelegraph](L4).
+
+## Por qué una app antigua puede filtrar una clave
+
+Cada vez que una billetera envía bitcoin, firma la transacción con la clave privada de la dirección. Cada firma Taproot usa un número aleatorio de un solo uso llamado nonce. Galaxy Research afirmó que Ledger cambió la forma en que la app genera esos nonces en la versión 2.6.0 y pasó "al método que recomienda la propia especificación de Taproot". Si los nonces no se generan de forma segura, alguien que estudie suficientes firmas públicas podría llegar a deducir la clave privada.
+
+Por eso importan sobre todo las direcciones muy usadas. Galaxy dijo que el fallo parece afectar a direcciones Taproot que han firmado unas 55 entradas de transacción o más. Contó unas 52.000 direcciones de ese tipo con <strong>1.211 BTC</strong>, unos 57 millones de dólares al precio del viernes, cerca de 46.700 dólares, sin contar exchanges y otros servicios. Ese recuento incluye direcciones firmadas con cualquier dispositivo, no solo con Ledger. Galaxy también encontró 22 direcciones Taproot vaciadas entre el 1 y el 10 de diciembre de una forma que encaja con las denuncias, con cerca de 1,1 BTC en total. "Los datos no muestran quién las vació", señaló la firma, y añadió que el problema es "casi con certeza específico de la app Bitcoin de Ledger, no un fallo de Taproot ni del propio Bitcoin".
+
+!mid_cta
+
+## Qué pide Ledger a los usuarios afectados
+
+Para Ledger Nano S Plus, Nano X, Nano Gen5, Flex y Stax, Ledger indica estos pasos en orden:
+
+- Actualizar la app Bitcoin a la versión 2.6.0 en Ledger Wallet (antes, actualizar Ledger OS si hace falta).
+- Solo entonces mover los fondos Taproot, idealmente a una nueva frase de recuperación creada en el dispositivo actualizado.
+- Como mínimo, moverlos a otra cuenta o a una dirección bc1q. "La siguiente dirección de la misma cuenta Taproot no basta", dijo Ledger.
+- Comprobar siempre la dirección de destino en la pantalla del dispositivo.
+
+Quienes tengan el Ledger Nano S original deben mover ya sus fondos Taproot a una cuenta Native SegWit (bc1q), con una comisión suficientemente alta para que se confirme rápido, y no volver a usar Taproot en la cuenta anterior.
+
+!figure:timeline
+
+## Qué significa para principiantes
+
+Si no tienes un Ledger, o tus bitcoins en Ledger están solo en direcciones que empiezan por bc1q, 3 o 1, Ledger dice que no estás afectado. Si tienes dudas, abre Ledger Wallet y revisa el tipo de cuenta antes de enviar nada. Evita reutilizar la misma dirección para muchos pagos, porque la reutilización acumula firmas sobre una sola clave. Ledger también advirtió que "nunca llamará, enviará mensajes directos ni pedirá tu frase de recuperación de 24 palabras", así que cualquier mensaje que la pida es una estafa.
+
+Quien todavía no se siente preparado para gestionar una billetera física suele empezar en un exchange regulado como [Coinbase](REF) y aprende la autocustodia más adelante. Invierte solo dinero que puedas permitirte perder. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- El informe técnico de Clarke, que según él publicará cuando la gente haya tenido tiempo de mover sus fondos.
+- Si Galaxy u otros investigadores encuentran más direcciones Taproot vaciadas.
+- Cualquier nueva indicación de Ledger a través de sus canales oficiales.
+
+!soft: Contexto: [Qué es una billetera cripto: custodia frente a autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

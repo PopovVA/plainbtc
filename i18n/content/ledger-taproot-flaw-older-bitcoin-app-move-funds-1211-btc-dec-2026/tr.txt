@@ -1,0 +1,64 @@
+title: Ledger, eski Bitcoin uygulamasındaki Taproot açığını doğruladı ve etkilenen kullanıcılardan fonlarını bugün taşımalarını istedi
+page_title: Ledger Taproot açığı: etkilenenler fonlarını taşımalı
+description: Ledger, 2.6.0'dan eski bir Ledger Bitcoin uygulamasıyla bitcoin gönderen Taproot (bc1p) hesaplarının risk altında olabileceğini söylüyor. Galaxy Research olası riski yaklaşık 1.211 BTC olarak tahmin ediyor.
+og_description: Ledger'a göre kurtarma ifadeleri ile bc1q, iç içe SegWit ve legacy adresler etkilenmedi. Önce Bitcoin uygulamasını 2.6.0'a güncelleyin, sonra Taproot fonlarını yeni bir hesaba taşıyın.
+label: Güvenlik
+summary: Ledger cuma günü, Bitcoin uygulamasının eski sürümlerinin daha önce bitcoin göndermiş bir Taproot (bc1p) adresinin özel anahtarını açığa çıkarabileceğini doğruladı. Şirket etkilenen kullanıcılardan 2.6.0 sürümüne güncelleyip fonlarını bugün taşımalarını istedi. Galaxy Research yaklaşık 1.211 BTC'nin risk altında olabileceğini tahmin ediyor.
+===
+
+Donanım cüzdanı üreticisi <strong>Ledger</strong>, 11 Aralık cuma günü, Bitcoin uygulamasının eski sürümlerinde bazı <strong>Taproot</strong> adreslerinin, yani <strong>bc1p</strong> ile başlayan bitcoin adreslerinin özel anahtarını açığa çıkarabilecek bir açık bulunduğunu doğruladı. Şirket [X'te yayımladığı güvenlik güncellemesinde](L1), <strong>2.6.0 sürümünden eski</strong> bir Ledger Bitcoin uygulamasıyla bir Taproot adresinden bitcoin gönderen herkesin "tüm hesabı potansiyel olarak risk altında saymasını ve fonlarını bugün taşımasını" istedi.
+
+Ledger sorunun sınırlı olduğunu vurguladı. Şirket "Gizli kurtarma ifadeniz etkilenmedi" diye yazdı. Şirkete göre Native SegWit adresleri (bc1q ile başlayan), iç içe SegWit adresleri (3 ile başlayan), legacy adresler (1 ile başlayan) ve yalnızca bitcoin almış Taproot hesapları risk altında değil.
+
+!takeaways
+- Ledger, Bitcoin uygulamasının 2.6.0'dan eski sürümüyle bitcoin gönderen Taproot (bc1p) hesaplarının potansiyel olarak risk altında sayılması gerektiğini söylüyor.
+- Ledger'a göre kurtarma ifadeleri, bc1q, iç içe SegWit ve legacy adresler ile yalnızca fon almış Taproot hesapları etkilenmedi.
+- Galaxy Research olası riski yaklaşık 1.211 BTC, yani tüm bitcoin'lerin yüzde 0,006'sı olarak tahmin ediyor.
+- 12 Kasım'da yayımlanan Bitcoin uygulaması 2.6.0 sürümü açığı kapattı, ancak blokzincirde zaten bulunan imzaları geri alamıyor.
+
+!figure:fact
+
+## Sorun nasıl ortaya çıktı
+
+Uyarıyı bitcoin pazaryeri Satflow'un kurucu ortaklarından araştırmacı Robert Clarke yaptı. Clarke perşembe günü, birkaç gündür Taproot adresleri boşaltılan kişilere yardım ettiğini söyledi. [Decrypt](L2)'in aktardığına göre "Her vakada yalnızca Taproot adresi boşaltıldı" diye yazdı. "Aynı tohum ifadesine ait diğer adreslerdeki bakiyelere dokunulmadı." Clarke bulgularını Ledger'ın güvenlik ekibiyle paylaştığını söyledi.
+
+Ardından Ledger, Decrypt'e "imzalama için Bitcoin Taproot (bc1p) uygulamasında olası bir istismar yolunun Bitcoin uygulamasının bazı eski sürümlerinde bulunduğunu" söyledi. Bir sözcü [The Block](L3)'a 2.6.0 sürümünün bilinen bir saldırıya yanıt değil, genel bir güvenlik sağlamlaştırma güncellemesi olduğunu ve "sonuç olarak istismar yolunu da kapattığını" söyledi. [Cointelegraph](L4)'ın haberine göre 12 Kasım tarihli 2.6.0 değişiklik kaydında Taproot'tan söz edilmiyordu.
+
+## Eski bir uygulama neden anahtarı sızdırabilir
+
+Bir cüzdan her bitcoin gönderdiğinde işlemi adresin özel anahtarıyla imzalar. Her Taproot imzası, nonce adı verilen tek kullanımlık bir rastgele sayı kullanır. Galaxy Research'e göre Ledger, 2.6.0 sürümünde uygulamanın bu nonce'ları üretme biçimini değiştirerek "Taproot'un kendi spesifikasyonunun önerdiği yönteme" geçti. Nonce'lar güvenli şekilde üretilmezse, yeterince açık imzayı inceleyen biri özel anahtarı hesaplayabilir.
+
+Bu yüzden en çok yoğun kullanılan adresler önem taşıyor. Galaxy, açığın yaklaşık 55 veya daha fazla işlem girdisi imzalamış Taproot adreslerini etkilediğinin görüldüğünü söyledi. Şirket borsalar ve diğer hizmetler hariç bu türden yaklaşık 52.000 adres saydı; bu adreslerde <strong>1.211 BTC</strong> bulunuyor, cuma günkü yaklaşık 46.700 dolarlık fiyatla bu da yaklaşık 57 milyon dolar ediyor. Bu sayıma yalnızca Ledger değil, herhangi bir cihazla imzalanmış adresler de dahil. Galaxy ayrıca 1-10 Aralık arasında şikâyetlerle örtüşen biçimde boşaltılmış ve toplamda yaklaşık 1,1 BTC tutan 22 Taproot adresi buldu. Şirket "Veriler onları kimin boşalttığını göstermiyor" dedi ve sorunun "neredeyse kesinlikle Ledger'ın Bitcoin uygulamasına özgü olduğunu, Taproot'ta ya da Bitcoin'in kendisinde bir kusur olmadığını" ekledi.
+
+!mid_cta
+
+## Ledger etkilenen kullanıcılara ne öneriyor
+
+Ledger Nano S Plus, Nano X, Nano Gen5, Flex ve Stax için Ledger şu adımları sırasıyla sıralıyor:
+
+- Ledger Wallet'ta Bitcoin uygulamasını 2.6.0 sürümüne güncelleyin (gerekirse önce Ledger OS'i güncelleyin).
+- Ancak bundan sonra Taproot fonlarınızı taşıyın, tercihen güncellenmiş cihazda oluşturulan yeni bir kurtarma ifadesine.
+- En azından başka bir hesaba ya da bir bc1q adresine taşıyın. Ledger "Aynı Taproot hesabındaki bir sonraki adres yeterli değil" dedi.
+- Hedef adresi her zaman cihaz ekranında doğrulayın.
+
+Orijinal Ledger Nano S sahipleri Taproot fonlarını hızlı onay için yeterince yüksek bir ücretle hemen bir Native SegWit (bc1q) hesabına taşımalı ve eski hesapta Taproot'u bir daha kullanmamalı.
+
+!figure:timeline
+
+## Yeni başlayanlar için ne anlama geliyor
+
+Ledger'a göre bir Ledger cihazınız yoksa ya da Ledger'daki bitcoin'leriniz yalnızca bc1q, 3 veya 1 ile başlayan adreslerdeyse etkilenmiyorsunuz. Emin değilseniz, bir şey göndermeden önce Ledger Wallet'ı açıp hesap türünü kontrol edin. Aynı adresi çok sayıda ödeme için tekrar kullanmaktan kaçının, çünkü bu tek bir anahtar üzerinde imza biriktirir. Ledger ayrıca "asla aramayacağını, doğrudan mesaj atmayacağını ya da 24 kelimelik kurtarma ifadenizi istemeyeceğini" hatırlattı; bunu isteyen her mesaj dolandırıcılıktır.
+
+Donanım cüzdanı yönetmeye henüz hazır olmayan yeni başlayanlar genellikle [Coinbase](REF) gibi düzenlenmiş bir borsada başlayıp kendi kendine saklamayı sonra öğreniyor. Yalnızca kaybetmeyi göze alabileceğiniz parayı yatırın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra izlenecekler
+
+- Clarke'ın, insanlar fonlarını taşımak için zaman bulduktan sonra yayımlayacağını söylediği teknik rapor.
+- Galaxy'nin veya başka araştırmacıların boşaltılmış başka Taproot adresleri bulup bulmayacağı.
+- Ledger'ın resmi kanallarından gelecek yeni yönlendirmeler.
+
+!soft: Arka plan: [Kripto cüzdanı nedir? Emanetçi ve kendi kendine saklama](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

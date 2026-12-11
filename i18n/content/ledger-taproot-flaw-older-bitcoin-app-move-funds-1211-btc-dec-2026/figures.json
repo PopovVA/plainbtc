@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fact",
+    "file": "fact-ledger-taproot-1211-btc-potential-exposure-galaxy.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: Galaxy Research estimates the potential exposure from the Ledger Taproot flaw at about 1,211 BTC, held in about 52,000 heavily used Taproot (bc1p) addresses, or 0.006% of all bitcoin; Ledger says recovery phrases are not affected",
+      "es": "Tarjeta de datos: Galaxy Research calcula que la exposición potencial por el fallo de Taproot de Ledger ronda los 1.211 BTC, guardados en unas 52.000 direcciones Taproot (bc1p) muy usadas, el 0,006% de todos los bitcoins; Ledger dice que las frases de recuperación no están afectadas",
+      "pt": "Cartão de fatos: a Galaxy Research estima a exposição potencial da falha de Taproot da Ledger em cerca de 1.211 BTC, em cerca de 52.000 endereços Taproot (bc1p) muito usados, ou 0,006% de todos os bitcoins; a Ledger diz que as frases de recuperação não foram afetadas",
+      "fr": "Carte de faits : Galaxy Research estime l'exposition potentielle liée à la faille Taproot de Ledger à environ 1 211 BTC, détenus sur environ 52 000 adresses Taproot (bc1p) très utilisées, soit 0,006 % de tous les bitcoins ; Ledger affirme que les phrases de récupération ne sont pas touchées",
+      "de": "Faktenkarte: Galaxy Research schätzt das mögliche Risiko durch die Taproot-Lücke bei Ledger auf etwa 1.211 BTC auf rund 52.000 stark genutzten Taproot-Adressen (bc1p), 0,006 % aller Bitcoin; laut Ledger sind Wiederherstellungsphrasen nicht betroffen",
+      "ru": "Карточка с фактами: Galaxy Research оценивает потенциальный риск из-за уязвимости Taproot у Ledger примерно в 1211 BTC на почти 52 000 активно используемых адресах Taproot (bc1p), это 0,006% всех биткоинов; по словам Ledger, сид-фразы не затронуты",
+      "tr": "Bilgi kartı: Galaxy Research, Ledger'ın Taproot açığından kaynaklanan olası riski, yoğun kullanılan yaklaşık 52.000 Taproot (bc1p) adresindeki yaklaşık 1.211 BTC, yani tüm bitcoin'lerin yüzde 0,006'sı olarak tahmin ediyor; Ledger kurtarma ifadelerinin etkilenmediğini söylüyor",
+      "id": "Kartu fakta: Galaxy Research memperkirakan potensi paparan akibat celah Taproot Ledger sekitar 1.211 BTC di sekitar 52.000 alamat Taproot (bc1p) yang sering dipakai, atau 0,006% dari seluruh bitcoin; Ledger mengatakan frasa pemulihan tidak terdampak",
+      "ja": "ファクトカード：Galaxy Researchは、LedgerのTaproot脆弱性による潜在的な影響額を約1,211BTCと推計。頻繁に使われた約5万2,000のTaproot（bc1p）アドレスに保管され、全ビットコインの0.006％にあたる。Ledgerはリカバリーフレーズは影響を受けないとしている",
+      "ko": "팩트 카드: 갤럭시 리서치는 렛저 탭루트 결함으로 위험에 노출될 수 있는 규모를 약 1,211 BTC로 추산했다. 자주 쓰인 탭루트(bc1p) 주소 약 5만 2,000개에 보관된 물량으로 전체 비트코인의 0.006%다. 렛저는 복구 문구는 영향을 받지 않는다고 밝혔다"
+    },
+    "caption": {
+      "en": "Source: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "es": "Fuente: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "pt": "Fonte: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "fr": "Source : Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "de": "Quelle: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "ru": "Источник: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "tr": "Kaynak: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "id": "Sumber: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "ja": "出典: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026",
+      "ko": "출처: Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026"
+    }
+  },
+  {
+    "id": "timeline",
+    "file": "timeline-ledger-taproot-flaw-nov-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "timeline",
+    "alt": {
+      "en": "Timeline: Nov. 12, 2026, Ledger Bitcoin app 2.6.0 ships without mentioning Taproot; Dec. 1 to 10, Galaxy finds 22 Taproot addresses emptied in a way that fits the reports; Dec. 10, researcher Robert Clarke warns Ledger Taproot users; Dec. 11, Ledger confirms the flaw and tells affected users to update to 2.6.0 and move Taproot funds today",
+      "es": "Cronología: 12 de noviembre de 2026, sale la app Bitcoin 2.6.0 de Ledger sin mencionar Taproot; del 1 al 10 de diciembre, Galaxy detecta 22 direcciones Taproot vaciadas de forma compatible con las denuncias; 10 de diciembre, el investigador Robert Clarke alerta a los usuarios de Taproot en Ledger; 11 de diciembre, Ledger confirma el fallo y pide actualizar a 2.6.0 y mover hoy los fondos Taproot",
+      "pt": "Linha do tempo: 12 de novembro de 2026, sai o app Bitcoin 2.6.0 da Ledger sem mencionar Taproot; de 1 a 10 de dezembro, a Galaxy encontra 22 endereços Taproot esvaziados de forma compatível com os relatos; 10 de dezembro, o pesquisador Robert Clarke alerta usuários de Taproot da Ledger; 11 de dezembro, a Ledger confirma a falha e pede atualizar para 2.6.0 e mover hoje os fundos Taproot",
+      "fr": "Chronologie : 12 novembre 2026, sortie de l'application Bitcoin 2.6.0 de Ledger sans mention de Taproot ; du 1er au 10 décembre, Galaxy repère 22 adresses Taproot vidées d'une manière qui correspond aux signalements ; 10 décembre, le chercheur Robert Clarke alerte les utilisateurs Taproot de Ledger ; 11 décembre, Ledger confirme la faille et demande de passer à la 2.6.0 puis de déplacer les fonds Taproot dès aujourd'hui",
+      "de": "Zeitleiste: 12. November 2026, Ledgers Bitcoin-App 2.6.0 erscheint ohne Hinweis auf Taproot; 1. bis 10. Dezember, Galaxy findet 22 geleerte Taproot-Adressen, die zu den Berichten passen; 10. Dezember, Forscher Robert Clarke warnt Ledger-Taproot-Nutzer; 11. Dezember, Ledger bestätigt die Lücke und rät, auf 2.6.0 zu aktualisieren und Taproot-Guthaben noch heute zu verschieben",
+      "ru": "Хронология: 12 ноября 2026 года выходит приложение Bitcoin 2.6.0 от Ledger без упоминания Taproot; с 1 по 10 декабря Galaxy находит 22 опустошенных адреса Taproot, что совпадает с жалобами; 10 декабря исследователь Роберт Кларк предупреждает пользователей Taproot на Ledger; 11 декабря Ledger подтверждает уязвимость и призывает обновиться до 2.6.0 и сегодня же перевести средства с Taproot",
+      "tr": "Zaman çizelgesi: 12 Kasım 2026'da Ledger Bitcoin uygulaması 2.6.0, Taproot'tan söz edilmeden yayınlanıyor; 1-10 Aralık'ta Galaxy, şikâyetlerle örtüşen biçimde boşaltılmış 22 Taproot adresi buluyor; 10 Aralık'ta araştırmacı Robert Clarke Ledger Taproot kullanıcılarını uyarıyor; 11 Aralık'ta Ledger açığı doğruluyor ve 2.6.0'a güncelleyip Taproot fonlarını bugün taşımayı öneriyor",
+      "id": "Linimasa: 12 November 2026, aplikasi Bitcoin 2.6.0 Ledger dirilis tanpa menyebut Taproot; 1 sampai 10 Desember, Galaxy menemukan 22 alamat Taproot yang dikuras sesuai laporan; 10 Desember, peneliti Robert Clarke memperingatkan pengguna Taproot Ledger; 11 Desember, Ledger mengonfirmasi celah itu dan meminta pengguna memperbarui ke 2.6.0 lalu memindahkan dana Taproot hari ini",
+      "ja": "時系列：2026年11月12日、LedgerのBitcoinアプリ2.6.0が公開（Taprootへの言及なし）。12月1〜10日、Galaxyが報告と一致する形で空にされたTaprootアドレス22件を確認。12月10日、研究者ロバート・クラーク氏がLedgerのTaproot利用者に警告。12月11日、Ledgerが脆弱性を認め、2.6.0への更新とTaproot資金の即日移動を呼びかけ",
+      "ko": "타임라인: 2026년 11월 12일 렛저 비트코인 앱 2.6.0 출시(탭루트 언급 없음), 12월 1~10일 갤럭시가 제보와 일치하는 방식으로 비워진 탭루트 주소 22개 확인, 12월 10일 연구원 로버트 클라크가 렛저 탭루트 사용자에게 경고, 12월 11일 렛저가 결함을 인정하고 2.6.0 업데이트 후 탭루트 자금을 당일 옮기라고 권고"
+    },
+    "caption": {
+      "en": "Source: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "es": "Fuente: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "pt": "Fonte: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "fr": "Source : Ledger on X; Decrypt; Cointelegraph; The Block",
+      "de": "Quelle: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "ru": "Источник: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "tr": "Kaynak: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "id": "Sumber: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "ja": "出典: Ledger on X; Decrypt; Cointelegraph; The Block",
+      "ko": "출처: Ledger on X; Decrypt; Cointelegraph; The Block"
+    }
+  }
+]

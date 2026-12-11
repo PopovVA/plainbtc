@@ -1,0 +1,64 @@
+title: Ledger konfirmasi celah Taproot di aplikasi Bitcoin versi lama dan minta pengguna terdampak memindahkan dana hari ini
+page_title: Celah Taproot Ledger: pengguna diminta pindahkan dana
+description: Ledger mengatakan akun Taproot (bc1p) yang pernah mengirim bitcoin dengan aplikasi Bitcoin Ledger di bawah versi 2.6.0 bisa berisiko. Galaxy Research memperkirakan potensi paparan sekitar 1.211 BTC.
+og_description: Frasa pemulihan serta alamat bc1q, nested SegWit, dan legacy tidak terdampak, kata Ledger. Perbarui aplikasi Bitcoin ke 2.6.0 dulu, lalu pindahkan dana Taproot ke akun baru.
+label: Keamanan
+summary: Ledger pada Jumat mengonfirmasi bahwa versi lama aplikasi Bitcoin-nya bisa membocorkan kunci privat alamat Taproot (bc1p) yang pernah mengirim bitcoin. Perusahaan meminta pengguna terdampak memperbarui ke versi 2.6.0 dan memindahkan dana hari ini. Galaxy Research memperkirakan sekitar 1.211 BTC bisa terpapar.
+===
+
+Produsen dompet perangkat keras <strong>Ledger</strong> pada Jumat, 11 Desember, mengonfirmasi bahwa versi lama aplikasi Bitcoin-nya memiliki celah yang bisa membocorkan kunci privat sebagian alamat <strong>Taproot</strong>, yaitu alamat bitcoin yang diawali <strong>bc1p</strong>. Dalam [pembaruan keamanan di X](L1), perusahaan meminta siapa pun yang pernah mengirim bitcoin dari alamat Taproot menggunakan aplikasi Bitcoin Ledger <strong>di bawah versi 2.6.0</strong> untuk "menganggap seluruh akun berpotensi berisiko dan memindahkan dana hari ini."
+
+Ledger menegaskan bahwa masalahnya terbatas. "Frasa pemulihan rahasia Anda tidak terdampak," tulis perusahaan itu. Alamat Native SegWit (diawali bc1q), nested SegWit (diawali 3), legacy (diawali 1), dan akun Taproot yang hanya pernah menerima bitcoin tidak berisiko, menurut perusahaan.
+
+!takeaways
+- Ledger mengatakan akun Taproot (bc1p) yang mengirim bitcoin dengan aplikasi Bitcoin di bawah 2.6.0 harus dianggap berpotensi berisiko.
+- Menurut Ledger, frasa pemulihan, alamat bc1q, nested SegWit, dan legacy, serta akun Taproot yang hanya menerima dana tidak terdampak.
+- Galaxy Research memperkirakan potensi paparan sekitar 1.211 BTC, atau 0,006% dari seluruh bitcoin.
+- Aplikasi Bitcoin versi 2.6.0, yang dirilis 12 November, menutup celah itu, tetapi tidak bisa menghapus tanda tangan yang sudah tercatat di blockchain.
+
+!figure:fact
+
+## Bagaimana masalah ini terungkap
+
+Peringatan pertama datang dari peneliti Robert Clarke, salah satu pendiri pasar bitcoin Satflow. Pada Kamis, ia mengatakan sudah beberapa hari membantu orang-orang yang alamat Taproot-nya dikuras. "Dalam setiap kasus, hanya alamat Taproot yang diambil," tulisnya, menurut [Decrypt](L2). "Saldo di alamat lain dari frasa seed yang sama tidak tersentuh." Clarke mengatakan ia sudah membagikan temuannya kepada tim keamanan Ledger.
+
+Ledger kemudian mengatakan kepada Decrypt bahwa "potensi jalur eksploitasi dalam implementasi Bitcoin Taproot (bc1p) untuk penandatanganan ada di beberapa versi lama aplikasi Bitcoin." Seorang juru bicara mengatakan kepada [The Block](L3) bahwa versi 2.6.0 adalah pembaruan penguatan keamanan umum, bukan respons terhadap serangan yang sudah diketahui, dan bahwa pembaruan itu "dengan demikian juga menutup jalur eksploitasi." Catatan perubahan versi 2.6.0 bertanggal 12 November tidak menyebut Taproot, lapor [Cointelegraph](L4).
+
+## Mengapa aplikasi lama bisa membocorkan kunci
+
+Setiap kali dompet mengirim bitcoin, dompet menandatangani transaksi dengan kunci privat alamat tersebut. Setiap tanda tangan Taproot memakai angka acak sekali pakai yang disebut nonce. Galaxy Research mengatakan Ledger mengubah cara aplikasi membuat nonce ini di versi 2.6.0, beralih "ke metode yang direkomendasikan spesifikasi Taproot sendiri." Jika nonce tidak dibuat dengan aman, orang yang mempelajari cukup banyak tanda tangan publik bisa menghitung kunci privatnya.
+
+Karena itu, alamat yang sering dipakai paling berisiko. Galaxy mengatakan celah ini tampaknya memengaruhi alamat Taproot yang sudah menandatangani sekitar 55 input transaksi atau lebih. Galaxy menghitung sekitar 52.000 alamat seperti itu yang menyimpan <strong>1.211 BTC</strong>, sekitar 57 juta dolar pada harga Jumat di kisaran 46.700 dolar, tidak termasuk exchange dan layanan lain. Hitungan itu mencakup alamat yang ditandatangani perangkat apa pun, bukan hanya Ledger. Galaxy juga menemukan 22 alamat Taproot yang dikuras antara 1 dan 10 Desember dengan pola yang sesuai laporan, dengan total sekitar 1,1 BTC. "Data tidak menunjukkan siapa yang menguras alamat itu," kata perusahaan tersebut, seraya menambahkan bahwa masalah ini "hampir pasti khusus pada aplikasi Bitcoin Ledger, bukan cacat pada Taproot atau Bitcoin itu sendiri."
+
+!mid_cta
+
+## Apa yang diminta Ledger dari pengguna terdampak
+
+Untuk Ledger Nano S Plus, Nano X, Nano Gen5, Flex, dan Stax, Ledger mencantumkan langkah berikut secara berurutan:
+
+- Perbarui aplikasi Bitcoin ke versi 2.6.0 di Ledger Wallet (perbarui Ledger OS lebih dulu jika perlu).
+- Baru setelah itu pindahkan dana Taproot, sebaiknya ke frasa pemulihan baru yang dibuat di perangkat yang sudah diperbarui.
+- Paling tidak, pindahkan ke akun lain atau ke alamat bc1q. "Alamat berikutnya di akun Taproot yang sama tidak cukup," kata Ledger.
+- Selalu periksa alamat tujuan di layar perangkat.
+
+Pemilik Ledger Nano S generasi pertama sebaiknya segera memindahkan dana Taproot ke akun Native SegWit (bc1q) dengan biaya yang cukup tinggi agar cepat terkonfirmasi, dan tidak lagi memakai Taproot di akun lama.
+
+!figure:timeline
+
+## Apa artinya bagi pemula
+
+Jika Anda tidak punya Ledger, atau bitcoin Anda di Ledger hanya ada di alamat yang diawali bc1q, 3, atau 1, Ledger mengatakan Anda tidak terdampak. Jika ragu, buka Ledger Wallet dan periksa jenis akun sebelum mengirim apa pun. Hindari memakai alamat yang sama untuk banyak pembayaran, karena hal itu menumpuk tanda tangan pada satu kunci. Ledger juga mengingatkan bahwa mereka "tidak akan pernah menelepon, mengirim DM, atau meminta frasa pemulihan 24 kata Anda," jadi anggap setiap pesan yang memintanya sebagai penipuan.
+
+Pemula yang belum siap mengelola dompet perangkat keras biasanya memulai di exchange teregulasi seperti [Coinbase](REF) dan belajar menyimpan aset sendiri belakangan. Investasikan hanya uang yang sanggup Anda tanggung kehilangannya. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Laporan teknis Clarke, yang menurutnya akan diterbitkan setelah orang punya waktu untuk memindahkan dana.
+- Apakah Galaxy atau peneliti lain menemukan lebih banyak alamat Taproot yang dikuras.
+- Arahan lanjutan dari Ledger melalui saluran resminya.
+
+!soft: Latar belakang: [Apa itu dompet kripto? Kustodian vs simpan sendiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

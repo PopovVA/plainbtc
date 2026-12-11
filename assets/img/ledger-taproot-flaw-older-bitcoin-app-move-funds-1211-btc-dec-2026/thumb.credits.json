@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Ledger-logo-long.svg",
+      "license": "CC BY-SA 4.0 (logo, identification only)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ledger-logo-long.svg",
+      "credit": "Ledger / Wikimedia Commons"
+    },
+    {
+      "file": "Ledger security update: Bitcoin Taproot, Dec. 11, 2026",
+      "license": "Facts cited",
+      "url": "https://x.com/Ledger/status/2131323321278943706",
+      "credit": "Ledger"
+    },
+    {
+      "file": "Galaxy Research estimate via Decrypt, Dec. 11, 2026",
+      "license": "Facts cited",
+      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "credit": "Galaxy Research / Decrypt"
+    }
+  ],
+  "note": "Editorial diagram; trademarks belong to their owners, shown for identification only.",
+  "slug": "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026",
+  "generated": "2026-12-11T14:06Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

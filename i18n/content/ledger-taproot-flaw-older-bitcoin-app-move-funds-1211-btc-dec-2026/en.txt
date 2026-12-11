@@ -1,0 +1,64 @@
+title: Ledger confirms Taproot flaw in older Bitcoin app and tells affected users to move funds today
+page_title: Ledger Taproot flaw: affected users told to move funds
+description: Ledger says Taproot (bc1p) accounts that sent bitcoin with a Ledger Bitcoin app older than 2.6.0 may be at risk. Galaxy Research puts the potential exposure at about 1,211 BTC.
+og_description: Recovery phrases and bc1q, nested SegWit and legacy addresses are not affected, Ledger said. Update the Bitcoin app to 2.6.0 first, then move Taproot funds to a new account.
+label: Security
+summary: Ledger confirmed on Friday that older versions of its Bitcoin app could expose the private key of a Taproot (bc1p) address that has sent bitcoin. It told affected users to update to version 2.6.0 and move their funds today. Galaxy Research estimates that about 1,211 BTC could be exposed.
+===
+
+Hardware wallet maker <strong>Ledger</strong> confirmed on Friday, Dec. 11, that older versions of its Bitcoin app had a flaw that could expose the private key of some <strong>Taproot</strong> addresses, the bitcoin addresses that start with <strong>bc1p</strong>. In a [security update on X](L1), the company told anyone who has sent bitcoin from a Taproot address using a Ledger Bitcoin app <strong>older than version 2.6.0</strong> to "treat the whole account as potentially at risk and move your funds today."
+
+Ledger stressed that the problem is narrow. "Your secret recovery phrase is not affected," it wrote. Native SegWit addresses (starting with bc1q), nested SegWit addresses (starting with 3), legacy addresses (starting with 1) and Taproot accounts that have only received bitcoin are not at risk, the company said.
+
+!takeaways
+- Ledger says Taproot (bc1p) accounts that sent bitcoin with its Bitcoin app older than 2.6.0 should be treated as potentially at risk.
+- Recovery phrases, bc1q, nested SegWit and legacy addresses, and receive-only Taproot accounts are not affected, according to Ledger.
+- Galaxy Research estimates the potential exposure at about 1,211 BTC, or 0.006% of all bitcoin.
+- Version 2.6.0 of the Bitcoin app, released on Nov. 12, closed the hole, but it cannot undo signatures already on the blockchain.
+
+!figure:fact
+
+## How the problem came to light
+
+The warning started with researcher Robert Clarke, a co-founder of the bitcoin marketplace Satflow. On Thursday he said he had spent several days helping people whose Taproot addresses had been emptied. "In each case only the Taproot address was taken," he wrote, according to [Decrypt](L2). "Balances on other addresses from the same seed phrase were left untouched." Clarke said he shared his findings with Ledger's security team.
+
+Ledger then told Decrypt that "a potential avenue to exploitation in the implementation of Bitcoin Taproot (bc1p) for signing was present in some older versions of the Bitcoin app." A spokesperson told [The Block](L3) that version 2.6.0 was a general security hardening update, not a response to a known exploit, and that it "consequently also closed the avenue to exploitation." Ledger's changelog for 2.6.0, dated Nov. 12, did not mention Taproot, [Cointelegraph](L4) reported.
+
+## Why an old app can leak a key
+
+Every time a wallet sends bitcoin, it signs the transaction with the address's private key. Each Taproot signature uses a one-time random number called a nonce. Galaxy Research said Ledger changed how the app creates these nonces in version 2.6.0, switching "to the method Taproot's own spec recommends." If nonces are not generated safely, someone who studies enough public signatures may be able to work out the private key.
+
+That is why heavily used addresses matter most. Galaxy said the flaw appears to affect Taproot addresses that have signed around 55 or more transaction inputs. It counted about 52,000 such addresses holding <strong>1,211 BTC</strong>, about $57 million at Friday's price near $46,700, excluding exchanges and other services. That count includes addresses signed by any device, not only Ledger. Galaxy also found 22 Taproot addresses emptied between Dec. 1 and Dec. 10 in a way that fits the reports, together holding about 1.1 BTC. "The data does not show who emptied them," the firm said, adding that the issue is "almost certainly specific to Ledger's Bitcoin app, not a flaw in Taproot or in Bitcoin itself."
+
+!mid_cta
+
+## What Ledger tells affected users to do
+
+For the Ledger Nano S Plus, Nano X, Nano Gen5, Flex and Stax, Ledger lists these steps in order:
+
+- Update the Bitcoin app to version 2.6.0 in Ledger Wallet (update Ledger OS first if needed).
+- Only then move your Taproot funds, ideally to a new recovery phrase created on the updated device.
+- At minimum, move them to a different account or a bc1q address. "The next address in the same Taproot account is not enough," Ledger said.
+- Always check the destination address on the device screen.
+
+Owners of the original Ledger Nano S should move Taproot funds now to a Native SegWit (bc1q) account, with a fee high enough for quick confirmation, and not use Taproot on the old account again.
+
+!figure:timeline
+
+## What this means for beginners
+
+If you do not own a Ledger, or your Ledger bitcoin sits only in addresses starting with bc1q, 3 or 1, Ledger says you are not affected. If you are unsure, open Ledger Wallet and check the account type before you send anything. Avoid reusing the same address for many payments, since reuse piles signatures onto one key. Ledger also warned that it "will never call, DM, or ask for your 24-word recovery phrase," so treat any message asking for it as a scam.
+
+Beginners who are not ready to manage a hardware wallet often start on a regulated exchange such as [Coinbase](REF) and learn self-custody later. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Clarke's technical write-up, which he said he will publish once people have had time to move funds.
+- Whether Galaxy or other researchers find more drained Taproot addresses.
+- Any further guidance from Ledger through its official channels.
+
+!soft: Background: [What is a crypto wallet? Custodial vs self-custody explained](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

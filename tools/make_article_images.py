@@ -10616,6 +10616,8 @@ def build_sec_bd_crypto_dec8():
 
 
 BUILDERS = {
+    "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026": "ledgertr1211",
+    "first-3x-leveraged-bitcoin-etf-bith-drops-16-percent-in-debut-dec-2026": "bith1211",
     "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026": "fedhike1210",
     "nasdaq-latitude-ats-tokenized-stocks-q2-2027-bny-kraken-parent-payward-dec-2026": "latitude1210",
     "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026": "dol401k1208",
@@ -10917,6 +10919,110 @@ def build_latitude_dec10():
     ]
 
 
+LEDGERTR_SLUG = "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026"
+BITH_SLUG = "first-3x-leveraged-bitcoin-etf-bith-drops-16-percent-in-debut-dec-2026"
+
+
+def build_ledger_taproot_dec11():
+    """Fact card: ~1,211 BTC potential exposure, 0.006% of supply, ~52,000 heavily used Taproot addresses (Galaxy Research via
+    Decrypt / The Block, Dec. 11, 2026) + timeline Nov. 12 app 2.6.0, Dec. 1-10 drained addresses, Dec. 10 Clarke warning,
+    Dec. 11 Ledger security update (Ledger on X; Decrypt; Cointelegraph)."""
+    d = OUT / LEDGERTR_SLUG
+    fact = make_fact_card(
+        d / "fact-ledger-taproot-1211-btc-potential-exposure-galaxy",
+        "Galaxy Research \u00b7 Dec. 11, 2026",
+        "~1,211 BTC",
+        "Estimated potential exposure: about 52,000 Taproot (bc1p) addresses that signed around 55 or more inputs, 0.006% of all bitcoin. Recovery phrases are not affected, Ledger says",
+        footer="Sources: Galaxy Research via Decrypt and The Block; Ledger on X, Dec. 11, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-ledger-taproot-flaw-nov-dec-2026",
+        "Ledger Taproot flaw: how it unfolded",
+        [("Nov. 12", "Ledger Bitcoin app 2.6.0 ships; changelog does not mention Taproot", (100, 116, 139)),
+         ("Dec. 1-10", "Galaxy finds 22 Taproot addresses emptied in a way that fits the reports", (248, 113, 113)),
+         ("Dec. 10", "Researcher Robert Clarke warns Ledger Taproot users", (234, 179, 8)),
+         ("Dec. 11", "Ledger confirms: update to 2.6.0, then move Taproot funds today", ORANGE)],
+        footer="Sources: Ledger on X; Decrypt; Cointelegraph; The Block",
+        margin=150, wrap_w=220,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Galaxy Research estimates the potential exposure from the Ledger Taproot flaw at about 1,211 BTC, held in about 52,000 heavily used Taproot (bc1p) addresses, or 0.006% of all bitcoin; Ledger says recovery phrases are not affected", {
+            "es": "Tarjeta de datos: Galaxy Research calcula que la exposición potencial por el fallo de Taproot de Ledger ronda los 1.211 BTC, guardados en unas 52.000 direcciones Taproot (bc1p) muy usadas, el 0,006% de todos los bitcoins; Ledger dice que las frases de recuperación no están afectadas",
+            "pt": "Cartão de fatos: a Galaxy Research estima a exposição potencial da falha de Taproot da Ledger em cerca de 1.211 BTC, em cerca de 52.000 endereços Taproot (bc1p) muito usados, ou 0,006% de todos os bitcoins; a Ledger diz que as frases de recuperação não foram afetadas",
+            "fr": "Carte de faits : Galaxy Research estime l'exposition potentielle liée à la faille Taproot de Ledger à environ 1 211 BTC, détenus sur environ 52 000 adresses Taproot (bc1p) très utilisées, soit 0,006 % de tous les bitcoins ; Ledger affirme que les phrases de récupération ne sont pas touchées",
+            "de": "Faktenkarte: Galaxy Research schätzt das mögliche Risiko durch die Taproot-Lücke bei Ledger auf etwa 1.211 BTC auf rund 52.000 stark genutzten Taproot-Adressen (bc1p), 0,006 % aller Bitcoin; laut Ledger sind Wiederherstellungsphrasen nicht betroffen",
+            "ru": "Карточка с фактами: Galaxy Research оценивает потенциальный риск из-за уязвимости Taproot у Ledger примерно в 1211 BTC на почти 52 000 активно используемых адресах Taproot (bc1p), это 0,006% всех биткоинов; по словам Ledger, сид-фразы не затронуты",
+            "tr": "Bilgi kartı: Galaxy Research, Ledger'ın Taproot açığından kaynaklanan olası riski, yoğun kullanılan yaklaşık 52.000 Taproot (bc1p) adresindeki yaklaşık 1.211 BTC, yani tüm bitcoin'lerin yüzde 0,006'sı olarak tahmin ediyor; Ledger kurtarma ifadelerinin etkilenmediğini söylüyor",
+            "id": "Kartu fakta: Galaxy Research memperkirakan potensi paparan akibat celah Taproot Ledger sekitar 1.211 BTC di sekitar 52.000 alamat Taproot (bc1p) yang sering dipakai, atau 0,006% dari seluruh bitcoin; Ledger mengatakan frasa pemulihan tidak terdampak",
+            "ja": "ファクトカード：Galaxy Researchは、LedgerのTaproot脆弱性による潜在的な影響額を約1,211BTCと推計。頻繁に使われた約5万2,000のTaproot（bc1p）アドレスに保管され、全ビットコインの0.006％にあたる。Ledgerはリカバリーフレーズは影響を受けないとしている",
+            "ko": "팩트 카드: 갤럭시 리서치는 렛저 탭루트 결함으로 위험에 노출될 수 있는 규모를 약 1,211 BTC로 추산했다. 자주 쓰인 탭루트(bc1p) 주소 약 5만 2,000개에 보관된 물량으로 전체 비트코인의 0.006%다. 렛저는 복구 문구는 영향을 받지 않는다고 밝혔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Galaxy Research via Decrypt and The Block; Ledger, Dec. 11, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline: Nov. 12, 2026, Ledger Bitcoin app 2.6.0 ships without mentioning Taproot; Dec. 1 to 10, Galaxy finds 22 Taproot addresses emptied in a way that fits the reports; Dec. 10, researcher Robert Clarke warns Ledger Taproot users; Dec. 11, Ledger confirms the flaw and tells affected users to update to 2.6.0 and move Taproot funds today", {
+            "es": "Cronología: 12 de noviembre de 2026, sale la app Bitcoin 2.6.0 de Ledger sin mencionar Taproot; del 1 al 10 de diciembre, Galaxy detecta 22 direcciones Taproot vaciadas de forma compatible con las denuncias; 10 de diciembre, el investigador Robert Clarke alerta a los usuarios de Taproot en Ledger; 11 de diciembre, Ledger confirma el fallo y pide actualizar a 2.6.0 y mover hoy los fondos Taproot",
+            "pt": "Linha do tempo: 12 de novembro de 2026, sai o app Bitcoin 2.6.0 da Ledger sem mencionar Taproot; de 1 a 10 de dezembro, a Galaxy encontra 22 endereços Taproot esvaziados de forma compatível com os relatos; 10 de dezembro, o pesquisador Robert Clarke alerta usuários de Taproot da Ledger; 11 de dezembro, a Ledger confirma a falha e pede atualizar para 2.6.0 e mover hoje os fundos Taproot",
+            "fr": "Chronologie : 12 novembre 2026, sortie de l'application Bitcoin 2.6.0 de Ledger sans mention de Taproot ; du 1er au 10 décembre, Galaxy repère 22 adresses Taproot vidées d'une manière qui correspond aux signalements ; 10 décembre, le chercheur Robert Clarke alerte les utilisateurs Taproot de Ledger ; 11 décembre, Ledger confirme la faille et demande de passer à la 2.6.0 puis de déplacer les fonds Taproot dès aujourd'hui",
+            "de": "Zeitleiste: 12. November 2026, Ledgers Bitcoin-App 2.6.0 erscheint ohne Hinweis auf Taproot; 1. bis 10. Dezember, Galaxy findet 22 geleerte Taproot-Adressen, die zu den Berichten passen; 10. Dezember, Forscher Robert Clarke warnt Ledger-Taproot-Nutzer; 11. Dezember, Ledger bestätigt die Lücke und rät, auf 2.6.0 zu aktualisieren und Taproot-Guthaben noch heute zu verschieben",
+            "ru": "Хронология: 12 ноября 2026 года выходит приложение Bitcoin 2.6.0 от Ledger без упоминания Taproot; с 1 по 10 декабря Galaxy находит 22 опустошенных адреса Taproot, что совпадает с жалобами; 10 декабря исследователь Роберт Кларк предупреждает пользователей Taproot на Ledger; 11 декабря Ledger подтверждает уязвимость и призывает обновиться до 2.6.0 и сегодня же перевести средства с Taproot",
+            "tr": "Zaman çizelgesi: 12 Kasım 2026'da Ledger Bitcoin uygulaması 2.6.0, Taproot'tan söz edilmeden yayınlanıyor; 1-10 Aralık'ta Galaxy, şikâyetlerle örtüşen biçimde boşaltılmış 22 Taproot adresi buluyor; 10 Aralık'ta araştırmacı Robert Clarke Ledger Taproot kullanıcılarını uyarıyor; 11 Aralık'ta Ledger açığı doğruluyor ve 2.6.0'a güncelleyip Taproot fonlarını bugün taşımayı öneriyor",
+            "id": "Linimasa: 12 November 2026, aplikasi Bitcoin 2.6.0 Ledger dirilis tanpa menyebut Taproot; 1 sampai 10 Desember, Galaxy menemukan 22 alamat Taproot yang dikuras sesuai laporan; 10 Desember, peneliti Robert Clarke memperingatkan pengguna Taproot Ledger; 11 Desember, Ledger mengonfirmasi celah itu dan meminta pengguna memperbarui ke 2.6.0 lalu memindahkan dana Taproot hari ini",
+            "ja": "時系列：2026年11月12日、LedgerのBitcoinアプリ2.6.0が公開（Taprootへの言及なし）。12月1〜10日、Galaxyが報告と一致する形で空にされたTaprootアドレス22件を確認。12月10日、研究者ロバート・クラーク氏がLedgerのTaproot利用者に警告。12月11日、Ledgerが脆弱性を認め、2.6.0への更新とTaproot資金の即日移動を呼びかけ",
+            "ko": "타임라인: 2026년 11월 12일 렛저 비트코인 앱 2.6.0 출시(탭루트 언급 없음), 12월 1~10일 갤럭시가 제보와 일치하는 방식으로 비워진 탭루트 주소 22개 확인, 12월 10일 연구원 로버트 클라크가 렛저 탭루트 사용자에게 경고, 12월 11일 렛저가 결함을 인정하고 2.6.0 업데이트 후 탭루트 자금을 당일 옮기라고 권고",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Ledger on X; Decrypt; Cointelegraph; The Block")},
+    ]
+
+
+def build_bith_debut_dec11():
+    """Fact card: BITH first-day close $41.55, NAV $41.56, 1.85% expense ratio, CME futures (Volatility Shares fund page,
+    data as of Dec. 10, 2026) + quote card of the fund page risk warning."""
+    d = OUT / BITH_SLUG
+    fact = make_fact_card(
+        d / "fact-bith-first-day-close-41-55-expense-ratio-1-85",
+        "Volatility Shares BITH \u00b7 Dec. 10, 2026",
+        "$41.55",
+        "First-day closing price of the 3x Bitcoin ETF on Cboe BZX (NAV $41.56). It holds CME bitcoin futures, not bitcoin, resets daily and charges 1.85% a year",
+        footer="Source: Volatility Shares BITH fund page, data as of Dec. 10, 2026",
+    )
+    quote = make_quote_card(
+        d / "quote-bith-could-lose-full-principal-single-day",
+        "Volatility Shares on BITH risk",
+        "An investor in a Fund could lose the full principal value of their investment within a single day or overnight.",
+        "Volatility Shares, BITH fund page",
+        footer="Source: volatilityshares.com/bith, Dec. 11, 2026",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Volatility Shares' 3x Bitcoin ETF, BITH, closed its first trading day on Cboe BZX on Dec. 10, 2026, at $41.55, with a net asset value of $41.56; it holds CME bitcoin futures rather than bitcoin, resets its leverage daily and charges 1.85% a year", {
+            "es": "Tarjeta de datos: el 3x Bitcoin ETF de Volatility Shares, BITH, cerró su primera sesión en Cboe BZX el 10 de diciembre de 2026 a 41,55 dólares, con un valor liquidativo de 41,56 dólares; tiene futuros de bitcoin del CME en lugar de bitcoin, reajusta su apalancamiento cada día y cobra el 1,85% anual",
+            "pt": "Cartão de fatos: o 3x Bitcoin ETF da Volatility Shares, BITH, fechou seu primeiro pregão na Cboe BZX em 10 de dezembro de 2026 a US$ 41,55, com valor patrimonial de US$ 41,56 por cota; ele detém futuros de bitcoin da CME em vez de bitcoin, reajusta a alavancagem todo dia e cobra 1,85% ao ano",
+            "fr": "Carte de faits : le 3x Bitcoin ETF de Volatility Shares, BITH, a clôturé sa première séance sur Cboe BZX le 10 décembre 2026 à 41,55 dollars, pour une valeur liquidative de 41,56 dollars ; il détient des contrats à terme bitcoin du CME et non des bitcoins, réinitialise son levier chaque jour et facture 1,85 % par an",
+            "de": "Faktenkarte: Der 3x Bitcoin ETF von Volatility Shares, BITH, schloss seinen ersten Handelstag an der Cboe BZX am 10. Dezember 2026 bei 41,55 Dollar, bei einem Nettoinventarwert von 41,56 Dollar; er hält CME-Bitcoin-Futures statt Bitcoin, setzt seinen Hebel täglich zurück und kostet 1,85 % pro Jahr",
+            "ru": "Карточка с фактами: фонд 3x Bitcoin ETF от Volatility Shares, BITH, завершил первый торговый день на Cboe BZX 10 декабря 2026 года на уровне 41,55 доллара при стоимости чистых активов 41,56 доллара на пай; он держит фьючерсы CME на биткоин, а не сам биткоин, ежедневно обнуляет плечо и берет 1,85% в год",
+            "tr": "Bilgi kartı: Volatility Shares'in 3x Bitcoin ETF'i BITH, 10 Aralık 2026'da Cboe BZX'teki ilk işlem gününü 41,55 dolardan kapattı, net aktif değeri 41,56 dolardı; bitcoin yerine CME bitcoin vadeli işlemleri tutuyor, kaldıracını her gün sıfırlıyor ve yıllık yüzde 1,85 ücret alıyor",
+            "id": "Kartu fakta: 3x Bitcoin ETF milik Volatility Shares, BITH, menutup hari perdagangan pertamanya di Cboe BZX pada 10 Desember 2026 di 41,55 dolar, dengan nilai aset bersih 41,56 dolar; dana ini memegang kontrak berjangka bitcoin CME, bukan bitcoin, mengatur ulang leverage setiap hari, dan memungut biaya 1,85% per tahun",
+            "ja": "ファクトカード：Volatility Sharesの3倍ビットコインETF「BITH」は2026年12月10日、Cboe BZXでの初日を41.55ドルで終えた（基準価額41.56ドル）。ビットコインそのものではなくCMEのビットコイン先物を保有し、レバレッジを毎日リセットし、年1.85％の経費がかかる",
+            "ko": "팩트 카드: 볼래틸리티 셰어즈의 3배 비트코인 ETF BITH는 2026년 12월 10일 Cboe BZX 첫 거래일을 41.55달러에 마감했다(순자산가치 41.56달러). 비트코인이 아닌 CME 비트코인 선물을 보유하고, 레버리지를 매일 재조정하며, 연 1.85%의 보수를 받는다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Volatility Shares, BITH fund page, Dec. 10, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: Volatility Shares warns on the BITH fund page that an investor in a fund could lose the full principal value of their investment within a single day or overnight", {
+            "es": "Tarjeta de cita: Volatility Shares advierte en la página del fondo BITH que un inversor podría perder todo el capital invertido en un solo día o de la noche a la mañana",
+            "pt": "Cartão de citação: a Volatility Shares alerta na página do fundo BITH que um investidor pode perder todo o capital investido em um único dia ou de um dia para o outro",
+            "fr": "Carte de citation : Volatility Shares prévient sur la page du fonds BITH qu'un investisseur pourrait perdre la totalité du capital investi en une seule journée ou du jour au lendemain",
+            "de": "Zitatkarte: Volatility Shares warnt auf der BITH-Fondsseite, dass Anleger ihr gesamtes eingesetztes Kapital an einem einzigen Tag oder über Nacht verlieren können",
+            "ru": "Карточка с цитатой: Volatility Shares предупреждает на странице фонда BITH, что инвестор может потерять всю вложенную сумму за один день или за одну ночь",
+            "tr": "Alıntı kartı: Volatility Shares, BITH fon sayfasında yatırımcının tüm anaparasını tek bir günde ya da bir gecede kaybedebileceği uyarısını yapıyor",
+            "id": "Kartu kutipan: Volatility Shares memperingatkan di halaman dana BITH bahwa investor bisa kehilangan seluruh modal investasinya dalam satu hari atau dalam semalam",
+            "ja": "引用カード：Volatility SharesはBITHのファンドページで、投資家は1日のうちに、あるいは一晩で投資元本の全額を失う可能性があると警告している",
+            "ko": "인용 카드: 볼래틸리티 셰어즈는 BITH 펀드 페이지에서 투자자가 하루 만에 또는 하룻밤 사이에 투자 원금 전액을 잃을 수 있다고 경고한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Volatility Shares, BITH fund page, Dec. 11, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -10925,7 +11031,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "dol401k1208":
+    if key == "ledgertr1211":
+        figs = build_ledger_taproot_dec11()
+    elif key == "bith1211":
+        figs = build_bith_debut_dec11()
+    elif key == "dol401k1208":
         figs = build_dol_401k_dec8()
     elif key == "fedhike1210":
         figs = build_fedhike_dec10()

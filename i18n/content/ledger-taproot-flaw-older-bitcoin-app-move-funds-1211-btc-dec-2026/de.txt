@@ -1,0 +1,64 @@
+title: Ledger bestätigt Taproot-Lücke in älteren Versionen der Bitcoin-App und rät Betroffenen, ihr Guthaben noch heute zu verschieben
+page_title: Taproot-Lücke bei Ledger: Betroffene sollen Guthaben verschieben
+description: Laut Ledger können Taproot-Konten (bc1p), die mit einer Ledger-Bitcoin-App vor Version 2.6.0 Bitcoin gesendet haben, gefährdet sein. Galaxy Research schätzt das mögliche Risiko auf etwa 1.211 BTC.
+og_description: Wiederherstellungsphrasen sowie bc1q-, Nested-SegWit- und Legacy-Adressen sind laut Ledger nicht betroffen. Zuerst die Bitcoin-App auf 2.6.0 aktualisieren, dann Taproot-Guthaben auf ein neues Konto verschieben.
+label: Sicherheit
+summary: Ledger hat am Freitag bestätigt, dass ältere Versionen seiner Bitcoin-App den privaten Schlüssel einer Taproot-Adresse (bc1p), die bereits Bitcoin gesendet hat, offenlegen konnten. Betroffene sollen auf Version 2.6.0 aktualisieren und ihr Guthaben noch heute verschieben. Galaxy Research schätzt, dass etwa 1.211 BTC gefährdet sein könnten.
+===
+
+Der Hardware-Wallet-Hersteller <strong>Ledger</strong> hat am Freitag, 11. Dezember, bestätigt, dass ältere Versionen seiner Bitcoin-App eine Schwachstelle hatten, durch die der private Schlüssel mancher <strong>Taproot</strong>-Adressen offengelegt werden konnte. Das sind die Bitcoin-Adressen, die mit <strong>bc1p</strong> beginnen. In einem [Sicherheitsupdate auf X](L1) forderte das Unternehmen alle, die mit einer Ledger-Bitcoin-App <strong>vor Version 2.6.0</strong> Bitcoin von einer Taproot-Adresse gesendet haben, auf, „das gesamte Konto als potenziell gefährdet zu betrachten und das Guthaben noch heute zu verschieben“.
+
+Ledger betonte, dass das Problem eng begrenzt sei. „Ihre geheime Wiederherstellungsphrase ist nicht betroffen“, schrieb das Unternehmen. Native-SegWit-Adressen (beginnend mit bc1q), Nested-SegWit-Adressen (beginnend mit 3), Legacy-Adressen (beginnend mit 1) und Taproot-Konten, die nur Bitcoin empfangen haben, seien nicht gefährdet.
+
+!takeaways
+- Laut Ledger sollten Taproot-Konten (bc1p), die mit der Bitcoin-App vor Version 2.6.0 Bitcoin gesendet haben, als potenziell gefährdet gelten.
+- Wiederherstellungsphrasen, bc1q-, Nested-SegWit- und Legacy-Adressen sowie Taproot-Konten, die nur empfangen haben, sind laut Ledger nicht betroffen.
+- Galaxy Research schätzt das mögliche Risiko auf etwa 1.211 BTC, also 0,006 % aller Bitcoin.
+- Version 2.6.0 der Bitcoin-App, veröffentlicht am 12. November, hat die Lücke geschlossen, kann aber bereits auf der Blockchain gespeicherte Signaturen nicht rückgängig machen.
+
+!figure:fact
+
+## Wie das Problem ans Licht kam
+
+Die Warnung kam von dem Forscher Robert Clarke, Mitgründer des Bitcoin-Marktplatzes Satflow. Am Donnerstag schrieb er, er habe mehrere Tage lang Menschen geholfen, deren Taproot-Adressen leergeräumt worden waren. „In jedem Fall wurde nur die Taproot-Adresse geleert“, schrieb er laut [Decrypt](L2). „Guthaben auf anderen Adressen derselben Seed-Phrase blieben unberührt.“ Clarke sagte, er habe seine Ergebnisse dem Sicherheitsteam von Ledger mitgeteilt.
+
+Ledger erklärte Decrypt daraufhin, dass „ein möglicher Angriffsweg in der Umsetzung von Bitcoin Taproot (bc1p) beim Signieren in einigen älteren Versionen der Bitcoin-App vorhanden war“. Ein Sprecher sagte [The Block](L3), Version 2.6.0 sei ein allgemeines Update zur Härtung der Sicherheit gewesen, keine Reaktion auf einen bekannten Angriff, und habe „folglich auch den Angriffsweg geschlossen“. Das Änderungsprotokoll zu 2.6.0 vom 12. November erwähnte Taproot nicht, berichtete [Cointelegraph](L4).
+
+## Warum eine alte App einen Schlüssel verraten kann
+
+Jedes Mal, wenn eine Wallet Bitcoin sendet, signiert sie die Transaktion mit dem privaten Schlüssel der Adresse. Jede Taproot-Signatur nutzt eine einmalige Zufallszahl, eine sogenannte Nonce. Laut Galaxy Research hat Ledger in Version 2.6.0 geändert, wie die App diese Nonces erzeugt, und ist „auf die Methode umgestiegen, die Taproots eigene Spezifikation empfiehlt“. Werden Nonces nicht sicher erzeugt, kann jemand, der genug öffentliche Signaturen auswertet, unter Umständen den privaten Schlüssel errechnen.
+
+Deshalb sind stark genutzte Adressen besonders betroffen. Galaxy zufolge scheint die Lücke Taproot-Adressen zu treffen, die etwa 55 oder mehr Transaktions-Inputs signiert haben. Die Firma zählte rund 52.000 solcher Adressen mit <strong>1.211 BTC</strong>, beim Kurs vom Freitag von etwa 46.700 Dollar rund 57 Millionen Dollar, ohne Börsen und andere Dienste. Darin enthalten sind Adressen, die mit beliebigen Geräten signiert wurden, nicht nur mit Ledger. Galaxy fand außerdem 22 Taproot-Adressen, die zwischen dem 1. und 10. Dezember auf eine Weise geleert wurden, die zu den Berichten passt, mit zusammen etwa 1,1 BTC. „Die Daten zeigen nicht, wer sie geleert hat“, schrieb die Firma und fügte hinzu, das Problem sei „mit ziemlicher Sicherheit spezifisch für Ledgers Bitcoin-App, kein Fehler in Taproot oder in Bitcoin selbst“.
+
+!mid_cta
+
+## Was Ledger Betroffenen rät
+
+Für Ledger Nano S Plus, Nano X, Nano Gen5, Flex und Stax nennt Ledger diese Schritte in dieser Reihenfolge:
+
+- Die Bitcoin-App in Ledger Wallet auf Version 2.6.0 aktualisieren (falls nötig zuerst Ledger OS).
+- Erst dann das Taproot-Guthaben verschieben, am besten zu einer neuen Wiederherstellungsphrase, die auf dem aktualisierten Gerät erzeugt wurde.
+- Mindestens auf ein anderes Konto oder eine bc1q-Adresse verschieben. „Die nächste Adresse im selben Taproot-Konto reicht nicht“, so Ledger.
+- Die Zieladresse immer auf dem Display des Geräts prüfen.
+
+Besitzer des ursprünglichen Ledger Nano S sollen ihr Taproot-Guthaben sofort auf ein Native-SegWit-Konto (bc1q) verschieben, mit einer Gebühr, die hoch genug für eine schnelle Bestätigung ist, und Taproot auf dem alten Konto nicht mehr nutzen.
+
+!figure:timeline
+
+## Was das für Einsteiger bedeutet
+
+Wer keinen Ledger besitzt oder seine Bitcoin auf dem Ledger nur auf Adressen mit bc1q, 3 oder 1 hält, ist laut Ledger nicht betroffen. Im Zweifel Ledger Wallet öffnen und vor jeder Überweisung den Kontotyp prüfen. Dieselbe Adresse sollte nicht für viele Zahlungen wiederverwendet werden, denn so häufen sich Signaturen auf einem einzigen Schlüssel. Ledger warnte außerdem, man werde „niemals anrufen, Direktnachrichten schicken oder nach Ihrer 24-Wort-Wiederherstellungsphrase fragen“. Jede Nachricht, die danach fragt, ist Betrug.
+
+Wer sich noch nicht bereit fühlt, eine Hardware-Wallet zu verwalten, beginnt oft bei einer regulierten Börse wie [Coinbase](REF) und lernt die Selbstverwahrung später. Investieren Sie nur Geld, dessen Verlust Sie verkraften können. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Clarkes technischer Bericht, den er veröffentlichen will, sobald Betroffene Zeit hatten, ihr Guthaben zu verschieben.
+- Ob Galaxy oder andere Forscher weitere geleerte Taproot-Adressen finden.
+- Weitere Hinweise von Ledger über die offiziellen Kanäle.
+
+!soft: Hintergrund: [Was ist eine Krypto-Wallet? Verwahrt oder selbst verwahrt](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
