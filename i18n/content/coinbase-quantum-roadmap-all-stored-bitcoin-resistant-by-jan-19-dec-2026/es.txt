@@ -1,0 +1,65 @@
+title: Coinbase se fija el 19 de enero para que todo el bitcoin que guarda resista ataques cuánticos
+page_title: Coinbase fija el 19 de enero como meta cuántica para su bitcoin
+description: Coinbase dice que el 100% del bitcoin guardado en su plataforma resistirá ataques cuánticos y otros ataques criptográficos conocidos el 19 de enero de 2027, y el 85% de todos los activos a finales de febrero.
+og_description: El exchange pasa de monederos reutilizables a monederos de un solo uso y avisa de grandes transferencias en cadena desde sus monederos conocidos. Los clientes no tienen que hacer nada, según Coinbase.
+label: Seguridad
+summary: Coinbase dijo el jueves que todo el bitcoin que guarda resistirá ataques cuánticos y otros ataques criptográficos conocidos el 19 de enero de 2027, y el 85% de todos los activos a finales de febrero. La solución es pasar a monederos de un solo uso, y los clientes no tienen que actuar.
+===
+
+Coinbase dijo el jueves 10 de diciembre que todo el bitcoin guardado en su plataforma resistirá ataques cuánticos y otros ataques criptográficos conocidos el <strong>19 de enero de 2027</strong>. En una [publicación de su blog](L1), el exchange estadounidense dijo que espera que el 85% de todos los activos que custodia alcance el mismo nivel a finales de febrero de 2027, y se puso como objetivo acercarse lo más posible al 100% de los activos a finales de 2027.
+
+"No hay un riesgo inmediato, pero el momento de actualizar es ahora", escribió Coinbase. La empresa dijo que los clientes que guardan criptomonedas en Coinbase no tienen que hacer nada.
+
+!takeaways
+- Coinbase dice que el 100% del bitcoin que guarda resistirá ataques cuánticos y otros ataques criptográficos conocidos el 19 de enero de 2027.
+- Su meta es el 85% de todos los activos de la plataforma a finales de febrero de 2027 y lo más cerca posible del 100% a finales de 2027.
+- La solución es pasar de monederos reutilizables a monederos de un solo uso, no una criptografía nueva. Los clientes no tienen que actuar.
+- Habrá grandes transferencias en cadena desde monederos conocidos de Coinbase; la empresa dice que forman parte de la actualización.
+
+!figure:fact
+
+## Qué está cambiando Coinbase
+
+Muchas direcciones de bitcoin solo muestran una huella codificada (un hash) de la clave pública hasta que se envían monedas desde ellas. Cuando una dirección envía monedas, su clave pública queda visible en la blockchain. Un ordenador cuántico lo bastante potente, que hoy no existe, podría en teoría calcular la clave privada a partir de una clave pública visible. Coinbase dijo que ese mismo truco de ocultar la clave también protege frente a "los últimos hallazgos de IA" que la NSA, la CISA y la Casa Blanca señalaron el 2 de diciembre.
+
+Por eso Coinbase está pasando de monederos reutilizables a <strong>monederos de un solo uso</strong>. Desde cada dirección se envían fondos una sola vez y luego se descarta, así que las monedas no quedan detrás de una clave pública ya revelada. El director de seguridad, Jeff Lunglhofer, escribió en X que el trabajo empieza por "rotar los monederos fríos de bitcoin a claves de un solo uso", según [Unchained](L2). Coinbase dijo que la mayor parte del bitcoin que guarda ya está en direcciones cuyas claves públicas nunca se han revelado.
+
+La empresa eligió bien sus palabras. "Resistente" significa aquí medidas de mitigación "sin usar criptografía poscuántica completa", decía la publicación. Una solución completa requiere que blockchains como Bitcoin adopten nuevos esquemas de firma, y Coinbase dijo que está actualizando sus bóvedas para admitirlos cuando las redes den el paso.
+
+!mid_cta
+
+## El calendario, paso a paso
+
+- <strong>4 de diciembre:</strong> Coinbase empezó a actualizar sus monederos de bitcoin.
+- <strong>14 de diciembre:</strong> Empieza el trabajo con Bitcoin Cash, Dash, Dogecoin, Litecoin y Zcash, con el objetivo de terminar el 28 de febrero de 2027.
+- <strong>16 de diciembre:</strong> Empiezan a rotar más monederos de bitcoin, incluidos los de clientes institucionales de Prime Vault.
+- <strong>6 de enero:</strong> Empieza el trabajo con ETH no apostado, USDC y otros tokens en Ethereum, Base, XRP, Avalanche, Polygon y Arbitrum, también con plazo hasta el 28 de febrero.
+- <strong>19 de enero:</strong> La migración del bitcoin debería estar terminada.
+
+Los activos en staking llegarán después. Coinbase dijo que trabaja con las fundaciones de cada red y que trasladará sus operaciones de staking cuando cada red esté lista. También se ha unido a un grupo de trabajo poscuántico de Solana. La empresa señaló que su meta del 100% depende de que los protocolos estén preparados y de si los clientes de Prime e institucionales deciden no participar.
+
+!figure:timeline
+
+## Por qué importa
+
+Coinbase custodiaba unos 3 millones de bitcoins para sus clientes al 30 de septiembre de 2026, según su último informe trimestral, informó [Cointelegraph](L3). Eso convierte sus monederos en algunos de los más vigilados de la blockchain. Coinbase advirtió que la gente "verá grandes movimientos de BTC y otros activos en cadena desde monederos conocidos de Coinbase" y los calificó de "normales, seguros y parte de la ejecución de las actualizaciones". Es decir, una gran transferencia desde un monedero de Coinbase en las próximas semanas no es, por sí sola, señal de que los clientes estén huyendo.
+
+El plan llega una semana después de que el consejero delegado, Brian Armstrong, declarara un "Código Rojo" en toda la empresa por las nuevas amenazas criptográficas. Otros exchanges también se mueven: Bybit dijo que quiere completar su paso a la criptografía poscuántica a finales del tercer trimestre de 2027, según Cointelegraph. En cuanto al protocolo, nueve desarrolladores de Bitcoin se han comprometido a publicar borradores de propuestas para transacciones resistentes a la computación cuántica a finales de enero, informó [Decrypt](L4).
+
+## Qué significa para los principiantes
+
+Si tus criptomonedas están en una cuenta de Coinbase, la empresa dice que no tienes que hacer nada. Desconfía de cualquiera que te contacte por una "actualización cuántica" y te pida mover fondos, pulsar un enlace o compartir tu frase de recuperación. La publicación de Coinbase dice que los clientes no tienen que hacer nada, así que ese tipo de mensajes probablemente sean estafas.
+
+Si guardas bitcoin en tu propio monedero, hay un hábito sencillo que sigue la misma idea: usa una dirección de recepción nueva cada vez y evita reutilizar una misma dirección para muchos pagos. La mayoría de los monederos modernos lo hacen por ti. Si estás empezando, un exchange regulado como [Coinbase](REF) se encarga de la gestión de claves mientras aprendes. Invierte solo dinero que puedas permitirte perder. Esto no es asesoramiento financiero.
+
+## Qué vigilar a continuación
+
+- Si Coinbase cumple la meta del 19 de enero para el bitcoin y la de finales de febrero para el 85% de los activos.
+- Los borradores de propuestas resistentes a la computación cuántica que los desarrolladores de Bitcoin planean publicar a finales de enero.
+- Novedades sobre los activos en staking y los monederos calientes, que Coinbase dijo que compartirá cuando confirme sus planes.
+
+!soft: Contexto: [¿Es Coinbase segura para principiantes?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure

@@ -42,6 +42,12 @@ Saat menyiapkan dompet self-custody, Anda menerima <strong>frasa pemulihan</stro
 
 Ini pertanyaan terpisah dari kustodi. <strong>Dompet panas</strong> terhubung ke internet, seperti aplikasi ponsel atau ekstensi browser. <strong>Dompet dingin</strong> menyimpan kunci secara offline. Dompet perangkat keras adalah opsi dingin yang paling umum. Bitcoin.org menggambarkan [dompet perangkat keras](L7) sebagai salah satu metode paling aman dan cocok untuk jumlah besar, tetapi memperingatkan bahwa kehilangan perangkat tanpa cadangan yang layak dapat membuat dana tidak bisa dipulihkan. Dompet seluler dan desktop lebih praktis, tetapi ponsel yang hilang atau malware dapat membahayakan dana.
 
+## Jangan pakai alamat yang sama berulang kali
+
+Setiap kali Anda mengirim koin dari sebuah alamat, kunci publiknya menjadi terlihat di blockchain. Memakai satu alamat untuk banyak pembayaran membuat semakin banyak tanda tangan menumpuk pada kunci yang sama. Itu merugikan privasi Anda dan memberi penyerang lebih banyak bahan jika suatu hari ditemukan celah di sebuah dompet. Sebagian besar dompet modern membuat alamat penerimaan baru setiap kali, jadi gunakan itu alih-alih membagikan alamat lama yang sama berulang-ulang.
+
+<strong>Pembaruan, Desember 2026:</strong> Dua berita bulan ini menunjukkan mengapa kebiasaan ini penting. Pada 11 Desember, Ledger meminta pengguna versi lama aplikasi Bitcoin-nya memindahkan dana Taproot setelah celah yang terutama mengenai alamat yang sering dipakai ([laporan kami](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). Dan Coinbase memindahkan bitcoin yang disimpannya ke dompet sekali pakai, di mana setiap alamat hanya mengirim dana satu kali, untuk berjaga-jaga dari serangan kuantum di masa depan ([laporan kami](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Kustodian vs. self-custody sekilas
 
 - <strong>Siapa yang memegang kunci:</strong> penyedia kustodian memegangnya; pada self-custody, Anda.

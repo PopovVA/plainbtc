@@ -10616,6 +10616,8 @@ def build_sec_bd_crypto_dec8():
 
 
 BUILDERS = {
+    "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026": "cbq1210",
+    "fdic-final-genius-act-rule-stablecoins-not-fdic-insured-effective-jan-18-dec-2026": "fdicg1210",
     "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026": "ledgertr1211",
     "first-3x-leveraged-bitcoin-etf-bith-drops-16-percent-in-debut-dec-2026": "bith1211",
     "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026": "fedhike1210",
@@ -11023,6 +11025,110 @@ def build_bith_debut_dec11():
     ]
 
 
+CBQ_SLUG = "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026"
+FDICG_SLUG = "fdic-final-genius-act-rule-stablecoins-not-fdic-insured-effective-jan-18-dec-2026"
+
+
+def build_coinbase_quantum_dec10():
+    """Fact card: Jan. 19, 2027 target for 100% of BTC stored on Coinbase; 85% of all assets by end of Feb. 2027
+    (Coinbase blog, Dec. 10, 2026) + timeline of the migration dates from the same post."""
+    d = OUT / CBQ_SLUG
+    fact = make_fact_card(
+        d / "fact-coinbase-jan-19-2027-all-stored-bitcoin-quantum-resistant",
+        "Coinbase \u00b7 Dec. 10, 2026",
+        "Jan. 19, 2027",
+        "Target for 100% of the bitcoin stored on Coinbase to be resistant to quantum and other known cryptographic attacks. 85% of all assets by end of Feb. 2027",
+        footer="Source: Coinbase blog, Dec. 10, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-coinbase-single-use-wallet-migration-dec-2026-jan-2027",
+        "Coinbase wallet upgrade schedule",
+        [("Dec. 4", "Bitcoin wallet upgrades begin", (100, 116, 139)),
+         ("Dec. 14", "BCH, DASH, DOGE, LTC, ZEC start", (96, 165, 250)),
+         ("Dec. 16", "More BTC wallets, incl. Prime Vault", (34, 211, 238)),
+         ("Jan. 6", "Non-staked ETH, USDC and other tokens", (167, 139, 250)),
+         ("Jan. 19", "All stored bitcoin done (target)", ORANGE)],
+        footer="Source: Coinbase blog, Dec. 10, 2026. Other coins: goal Feb. 28, 2027",
+        margin=150, wrap_w=200,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Coinbase targets Jan. 19, 2027 for 100% of the bitcoin stored on its platform to be resistant to quantum and other known cryptographic attacks, and 85% of all assets by the end of February 2027", {
+            "es": "Tarjeta de datos: Coinbase se fija el 19 de enero de 2027 para que el 100% de los bitcoins guardados en su plataforma resista ataques cuánticos y otros ataques criptográficos conocidos, y el 85% de todos los activos a finales de febrero de 2027",
+            "pt": "Cartão de fatos: a Coinbase tem como meta 19 de janeiro de 2027 para que 100% dos bitcoins guardados na plataforma resistam a ataques quânticos e outros ataques criptográficos conhecidos, e 85% de todos os ativos até o fim de fevereiro de 2027",
+            "fr": "Carte de faits : Coinbase vise le 19 janvier 2027 pour que 100 % des bitcoins conservés sur sa plateforme résistent aux attaques quantiques et aux autres attaques cryptographiques connues, et 85 % de tous les actifs d'ici fin février 2027",
+            "de": "Faktenkarte: Coinbase peilt den 19. Januar 2027 an, damit 100 % der auf der Plattform verwahrten Bitcoin gegen Quanten- und andere bekannte kryptografische Angriffe resistent sind, und 85 % aller Vermögenswerte bis Ende Februar 2027",
+            "ru": "Карточка с фактами: Coinbase ставит цель к 19 января 2027 года сделать 100% хранящихся на платформе биткоинов устойчивыми к квантовым и другим известным криптографическим атакам, а 85% всех активов к концу февраля 2027 года",
+            "tr": "Bilgi kartı: Coinbase, platformunda saklanan bitcoin'lerin yüzde 100'ünü 19 Ocak 2027'ye kadar kuantum ve bilinen diğer kriptografik saldırılara dayanıklı hale getirmeyi, tüm varlıkların yüzde 85'ini ise Şubat 2027 sonuna kadar hedefliyor",
+            "id": "Kartu fakta: Coinbase menargetkan 19 Januari 2027 agar 100% bitcoin yang disimpan di platformnya tahan terhadap serangan kuantum dan serangan kriptografi lain yang diketahui, serta 85% dari seluruh aset pada akhir Februari 2027",
+            "ja": "ファクトカード：Coinbaseは、自社で保管するビットコインの100％を2027年1月19日までに量子攻撃などの既知の暗号攻撃に耐えられる状態にし、全資産の85％を2027年2月末までに同じ水準にする目標を掲げた",
+            "ko": "팩트 카드: 코인베이스는 플랫폼에 보관 중인 비트코인 100%를 2027년 1월 19일까지 양자 공격과 기타 알려진 암호 공격에 강한 상태로 만들고, 전체 자산의 85%는 2027년 2월 말까지 같은 수준으로 만드는 것을 목표로 한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog, Dec. 10, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of Coinbase's wallet upgrade: Dec. 4, 2026, bitcoin wallet upgrades begin; Dec. 14, Bitcoin Cash, Dash, Dogecoin, Litecoin and Zcash start; Dec. 16, more bitcoin wallets including Prime Vault; Jan. 6, 2027, non-staked ETH, USDC and other tokens; Jan. 19, target for all stored bitcoin", {
+            "es": "Cronología de la actualización de carteras de Coinbase: 4 de diciembre de 2026, empieza la actualización de las carteras de bitcoin; 14 de diciembre, arrancan Bitcoin Cash, Dash, Dogecoin, Litecoin y Zcash; 16 de diciembre, más carteras de bitcoin, incluidas las de Prime Vault; 6 de enero de 2027, ETH no apostado, USDC y otros tokens; 19 de enero, meta para todo el bitcoin guardado",
+            "pt": "Linha do tempo da atualização de carteiras da Coinbase: 4 de dezembro de 2026, começa a atualização das carteiras de bitcoin; 14 de dezembro, começam Bitcoin Cash, Dash, Dogecoin, Litecoin e Zcash; 16 de dezembro, mais carteiras de bitcoin, incluindo as do Prime Vault; 6 de janeiro de 2027, ETH fora de staking, USDC e outros tokens; 19 de janeiro, meta para todo o bitcoin guardado",
+            "fr": "Chronologie de la mise à niveau des portefeuilles de Coinbase : 4 décembre 2026, début de la mise à niveau des portefeuilles bitcoin ; 14 décembre, début pour Bitcoin Cash, Dash, Dogecoin, Litecoin et Zcash ; 16 décembre, d'autres portefeuilles bitcoin, dont ceux de Prime Vault ; 6 janvier 2027, ETH non staké, USDC et autres jetons ; 19 janvier, objectif pour tous les bitcoins conservés",
+            "de": "Zeitleiste des Wallet-Upgrades bei Coinbase: 4. Dezember 2026, Beginn bei den Bitcoin-Wallets; 14. Dezember, Start für Bitcoin Cash, Dash, Dogecoin, Litecoin und Zcash; 16. Dezember, weitere Bitcoin-Wallets inklusive Prime Vault; 6. Januar 2027, nicht gestaktes ETH, USDC und andere Token; 19. Januar, Ziel für alle verwahrten Bitcoin",
+            "ru": "Хронология обновления кошельков Coinbase: 4 декабря 2026 года начинается обновление биткоин-кошельков; 14 декабря стартуют Bitcoin Cash, Dash, Dogecoin, Litecoin и Zcash; 16 декабря еще часть биткоин-кошельков, включая Prime Vault; 6 января 2027 года ETH вне стейкинга, USDC и другие токены; 19 января цель для всех хранящихся биткоинов",
+            "tr": "Coinbase cüzdan yükseltmesinin zaman çizelgesi: 4 Aralık 2026'da bitcoin cüzdanlarının yükseltmesi başlıyor; 14 Aralık'ta Bitcoin Cash, Dash, Dogecoin, Litecoin ve Zcash başlıyor; 16 Aralık'ta Prime Vault dahil daha fazla bitcoin cüzdanı; 6 Ocak 2027'de stake edilmemiş ETH, USDC ve diğer tokenlar; 19 Ocak, saklanan tüm bitcoin'ler için hedef",
+            "id": "Linimasa peningkatan dompet Coinbase: 4 Desember 2026, peningkatan dompet bitcoin dimulai; 14 Desember, Bitcoin Cash, Dash, Dogecoin, Litecoin, dan Zcash dimulai; 16 Desember, lebih banyak dompet bitcoin termasuk Prime Vault; 6 Januari 2027, ETH yang tidak di-stake, USDC, dan token lain; 19 Januari, target untuk seluruh bitcoin yang disimpan",
+            "ja": "Coinbaseのウォレット更新スケジュール：2026年12月4日、ビットコインのウォレット更新を開始。12月14日、ビットコインキャッシュ、ダッシュ、ドージコイン、ライトコイン、ジーキャッシュを開始。12月16日、Prime Vaultを含むビットコインのウォレットを追加。2027年1月6日、ステーキングしていないETH、USDCなどのトークン。1月19日、保管中のビットコイン全体の目標日",
+            "ko": "코인베이스 지갑 업그레이드 일정: 2026년 12월 4일 비트코인 지갑 업그레이드 시작, 12월 14일 비트코인캐시·대시·도지코인·라이트코인·지캐시 시작, 12월 16일 프라임 볼트를 포함한 추가 비트코인 지갑, 2027년 1월 6일 스테이킹하지 않은 ETH·USDC 등 토큰, 1월 19일 보관 중인 비트코인 전체 목표일",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog, Dec. 10, 2026")},
+    ]
+
+
+def build_fdic_genius_dec10():
+    """Fact card: Jan. 18, 2027 effective date and no pass-through insurance (FDIC press release / FIL, Dec. 10, 2026)
+    + comparison card payment stablecoin vs tokenized deposit (same sources)."""
+    d = OUT / FDICG_SLUG
+    fact = make_fact_card(
+        d / "fact-fdic-genius-rule-effective-jan-18-2027-not-insured",
+        "FDIC final rule \u00b7 Dec. 10, 2026",
+        "Jan. 18, 2027",
+        "GENIUS Act rule takes effect. Payment stablecoins are not FDIC insured; bank deposits backing them count as the issuer's, not pass-through to holders",
+        footer="Source: FDIC press release and Financial Institution Letter, Dec. 10, 2026",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-fdic-stablecoin-vs-tokenized-deposit",
+        "Under the FDIC's GENIUS Act rule", "Payment stablecoin", "Tokenized deposit",
+        [("Insured?", "No. Not FDIC insured for holders", "Yes, like other deposits"),
+         ("Bank cash", "Issuer's corporate deposit", "Your deposit, on a ledger"),
+         ("Key rule", "Redeem within 2 business days", "Technology does not change it")],
+        footer="Source: FDIC, Dec. 10, 2026 (final rule, effective Jan. 18, 2027)")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the FDIC's final GENIUS Act rule takes effect on Jan. 18, 2027; payment stablecoins are not FDIC insured, and bank deposits backing them count as the issuer's own deposits, not pass-through insurance for holders", {
+            "es": "Tarjeta de datos: la norma final de la FDIC sobre la Ley GENIUS entra en vigor el 18 de enero de 2027; las stablecoins de pago no están aseguradas por la FDIC y los depósitos bancarios que las respaldan cuentan como depósitos del emisor, sin seguro transferido a los tenedores",
+            "pt": "Cartão de fatos: a regra final da FDIC sobre a Lei GENIUS entra em vigor em 18 de janeiro de 2027; stablecoins de pagamento não têm seguro da FDIC, e os depósitos bancários que as lastreiam contam como depósitos do emissor, sem seguro repassado aos detentores",
+            "fr": "Carte de faits : la règle finale de la FDIC sur le GENIUS Act entre en vigueur le 18 janvier 2027 ; les stablecoins de paiement ne sont pas assurés par la FDIC et les dépôts bancaires qui les adossent comptent comme dépôts de l'émetteur, sans assurance transmise aux détenteurs",
+            "de": "Faktenkarte: Die endgültige GENIUS-Act-Regel der FDIC tritt am 18. Januar 2027 in Kraft; Zahlungs-Stablecoins sind nicht von der FDIC versichert, und die Bankeinlagen dahinter gelten als Einlagen des Emittenten, ohne durchgereichte Versicherung für die Inhaber",
+            "ru": "Карточка с фактами: итоговое правило FDIC по закону GENIUS вступает в силу 18 января 2027 года; платежные стейблкоины не застрахованы FDIC, а банковские депозиты, которые их обеспечивают, считаются депозитами эмитента, без сквозной страховки для держателей",
+            "tr": "Bilgi kartı: FDIC'nin GENIUS Yasası nihai kuralı 18 Ocak 2027'de yürürlüğe giriyor; ödeme stablecoin'leri FDIC sigortalı değil ve onları destekleyen banka mevduatları ihraççının kendi mevduatı sayılıyor, sahiplere aktarılan bir sigorta yok",
+            "id": "Kartu fakta: aturan final FDIC tentang GENIUS Act berlaku pada 18 Januari 2027; stablecoin pembayaran tidak diasuransikan FDIC, dan simpanan bank yang mendukungnya dihitung sebagai simpanan penerbit, bukan asuransi yang diteruskan ke pemegang",
+            "ja": "ファクトカード：FDICのGENIUS法最終規則は2027年1月18日に施行。決済用ステーブルコインはFDIC保険の対象外で、裏付けとなる銀行預金は発行体自身の預金として扱われ、保有者へのパススルー保険は適用されない",
+            "ko": "팩트 카드: FDIC의 GENIUS법 최종 규칙은 2027년 1월 18일 시행된다. 결제용 스테이블코인은 FDIC 보험 대상이 아니며, 이를 뒷받침하는 은행 예금은 발행사 자체 예금으로 취급돼 보유자에게 보험이 이전되지 않는다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FDIC, Dec. 10, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card under the FDIC's GENIUS Act rule: a payment stablecoin is not FDIC insured for holders, the bank cash behind it is the issuer's corporate deposit, and the issuer must redeem within two business days; a tokenized deposit is insured like other deposits, it is your deposit recorded on a ledger, and the technology does not change its treatment", {
+            "es": "Tarjeta comparativa según la norma de la FDIC sobre la Ley GENIUS: una stablecoin de pago no está asegurada por la FDIC para sus tenedores, el efectivo bancario que la respalda es un depósito corporativo del emisor y el emisor debe reembolsar en dos días hábiles; un depósito tokenizado está asegurado como cualquier otro depósito, es tu depósito registrado en un libro contable y la tecnología no cambia su tratamiento",
+            "pt": "Cartão comparativo segundo a regra da FDIC sobre a Lei GENIUS: uma stablecoin de pagamento não tem seguro da FDIC para os detentores, o dinheiro bancário que a lastreia é depósito corporativo do emissor e o emissor deve resgatar em dois dias úteis; um depósito tokenizado tem seguro como os demais depósitos, é o seu depósito registrado em um livro-razão e a tecnologia não muda o tratamento",
+            "fr": "Fiche comparative selon la règle de la FDIC sur le GENIUS Act : un stablecoin de paiement n'est pas assuré par la FDIC pour ses détenteurs, l'argent bancaire qui l'adosse est un dépôt de l'émetteur et l'émetteur doit rembourser sous deux jours ouvrés ; un dépôt tokenisé est assuré comme les autres dépôts, c'est votre dépôt inscrit sur un registre et la technologie ne change pas son traitement",
+            "de": "Vergleichskarte nach der GENIUS-Act-Regel der FDIC: Ein Zahlungs-Stablecoin ist für Inhaber nicht von der FDIC versichert, das Bankgeld dahinter ist eine Einlage des Emittenten, und der Emittent muss binnen zwei Geschäftstagen zurücknehmen; eine tokenisierte Einlage ist wie andere Einlagen versichert, sie ist Ihre Einlage auf einem Ledger, und die Technik ändert die Behandlung nicht",
+            "ru": "Сравнительная карточка по правилу FDIC в рамках закона GENIUS: платежный стейблкоин не застрахован FDIC для держателей, банковские деньги за ним считаются корпоративным депозитом эмитента, а эмитент должен выкупить монеты за два рабочих дня; токенизированный депозит застрахован как любой другой депозит, это ваш депозит, записанный в реестре, и технология не меняет его статус",
+            "tr": "FDIC'nin GENIUS Yasası kuralına göre karşılaştırma kartı: ödeme stablecoin'i sahipleri için FDIC sigortalı değil, arkasındaki banka parası ihraççının kurumsal mevduatı ve ihraççı iki iş günü içinde geri ödemeli; tokenize mevduat diğer mevduatlar gibi sigortalı, deftere kaydedilmiş sizin mevduatınız ve teknoloji muameleyi değiştirmiyor",
+            "id": "Kartu perbandingan menurut aturan GENIUS Act dari FDIC: stablecoin pembayaran tidak diasuransikan FDIC bagi pemegangnya, uang bank di baliknya adalah simpanan korporat penerbit, dan penerbit wajib menebus dalam dua hari kerja; simpanan tokenisasi diasuransikan seperti simpanan lain, itu simpanan Anda yang dicatat di buku besar, dan teknologinya tidak mengubah perlakuannya",
+            "ja": "FDICのGENIUS法規則による比較カード：決済用ステーブルコインは保有者向けのFDIC保険の対象外で、裏付けの銀行資金は発行体の法人預金扱い、発行体は2営業日以内に償還しなければならない。トークン化預金は他の預金と同じく保険の対象で、台帳に記録されたあなたの預金であり、技術によって扱いは変わらない",
+            "ko": "FDIC의 GENIUS법 규칙에 따른 비교 카드: 결제용 스테이블코인은 보유자에게 FDIC 보험이 적용되지 않고, 이를 뒷받침하는 은행 자금은 발행사의 법인 예금이며, 발행사는 2영업일 안에 상환해야 한다. 토큰화 예금은 다른 예금처럼 보험이 적용되고, 원장에 기록된 본인 예금이며, 기술이 그 취급을 바꾸지 않는다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FDIC press release and Financial Institution Letter, Dec. 10, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11031,7 +11137,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "ledgertr1211":
+    if key == "cbq1210":
+        figs = build_coinbase_quantum_dec10()
+    elif key == "fdicg1210":
+        figs = build_fdic_genius_dec10()
+    elif key == "ledgertr1211":
         figs = build_ledger_taproot_dec11()
     elif key == "bith1211":
         figs = build_bith_debut_dec11()

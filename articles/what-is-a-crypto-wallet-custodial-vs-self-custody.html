@@ -332,6 +332,9 @@
 
       <h2>Hot wallets vs. cold wallets</h2>
       <p>This is a separate question from custody. A <strong>hot wallet</strong> is connected to the internet, like a phone app or browser extension. A <strong>cold wallet</strong> keeps the keys offline. A hardware wallet is the most common cold option. Bitcoin.org describes <a href="https://bitcoin.org/en/choose-your-wallet" target="_blank" rel="noopener">hardware wallets</a> as one of the most secure methods and well suited to larger amounts, but warns that losing the device without a proper backup can make funds unrecoverable. Mobile and desktop wallets are handier, but a lost phone or malware can put funds at risk.</p>
+      <h2>Don't reuse the same address</h2>
+      <p>Every time you send coins from an address, its public key becomes visible on the blockchain. Reusing one address for many payments piles more and more signatures onto the same key. That hurts your privacy, and it gives attackers more to work with if a flaw is ever found in a wallet. Most modern wallets create a fresh receiving address for you each time, so use it instead of sharing one old address again and again.</p>
+      <p><strong>Update, December 2026:</strong> Two stories this month show why this habit matters. On Dec. 11, Ledger told users of older versions of its Bitcoin app to move Taproot funds after a flaw that mainly hit heavily used addresses (<a href="/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026">our report</a>). And Coinbase is moving the bitcoin it stores to single-use wallets, where each address is spent from only once, to guard against future quantum attacks (<a href="/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026">our report</a>).</p>
       <h2>Custodial vs. self-custody at a glance</h2>
       <ul>
         <li><strong>Who holds the keys:</strong> a custodial provider holds them; in self-custody you do.</li>
@@ -423,6 +426,8 @@
       <aside class="related" aria-label="Related reading">
         <h2>Related reading</h2>
         <ul>
+          <li><a href="/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026">Coinbase sets Jan. 19 target to make all the bitcoin it stores quantum-resistant</a></li>
+          <li><a href="/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026">Ledger confirms Taproot flaw in older Bitcoin app and tells affected users to move funds today</a></li>
           <li><a href="/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">Ethereum Foundation says the BN254 curve is insecure; Tornado Cash ETH pools shed about 12,926 ETH</a></li>
           <li><a href="/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026">Coldcard maker publishes postmortem: weak recovery phrases let thieves take about 1,779 BTC, and no device was hacked</a></li>
           <li><a href="/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026">Bitcoin tops $61,500 as trackers say one fund pulled $1 billion in bitcoin off exchanges</a></li>

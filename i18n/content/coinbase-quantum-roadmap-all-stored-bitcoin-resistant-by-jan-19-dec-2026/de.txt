@@ -1,0 +1,65 @@
+title: Coinbase will bis 19. Januar alle verwahrten Bitcoin gegen Quantenangriffe absichern
+page_title: Coinbase setzt den 19. Januar als Quantenziel für verwahrte Bitcoin
+description: Coinbase sagt, dass 100 % der auf der Plattform verwahrten Bitcoin bis zum 19. Januar 2027 gegen Quanten- und andere bekannte kryptografische Angriffe resistent sein sollen, 85 % aller Vermögenswerte bis Ende Februar.
+og_description: Die Börse wechselt von wiederverwendbaren zu Einweg-Wallets und kündigt große On-Chain-Transfers aus ihren bekannten Wallets an. Kunden müssen laut Coinbase nichts tun.
+label: Sicherheit
+summary: Coinbase erklärte am Donnerstag, dass alle verwahrten Bitcoin bis zum 19. Januar 2027 gegen Quanten- und andere bekannte kryptografische Angriffe resistent sein sollen, 85 % aller Vermögenswerte bis Ende Februar. Der Weg dorthin sind Einweg-Wallets, Kunden müssen nicht handeln.
+===
+
+Coinbase hat am Donnerstag, dem 10. Dezember, erklärt, dass alle auf der Plattform verwahrten Bitcoin bis zum <strong>19. Januar 2027</strong> gegen Quanten- und andere bekannte kryptografische Angriffe resistent sein sollen. In einem [Blogbeitrag](L1) schreibt die US-Kryptobörse, sie erwarte, dass 85 % aller von ihr verwahrten Vermögenswerte dieses Niveau bis Ende Februar 2027 erreichen. Bis Ende 2027 will sie so nah wie möglich an 100 % aller Vermögenswerte herankommen.
+
+„Es gibt kein unmittelbares Risiko, aber jetzt ist die Zeit für das Update“, schrieb Coinbase. Kunden, die Krypto bei Coinbase aufbewahren, müssten nichts unternehmen.
+
+!takeaways
+- Coinbase sagt, dass 100 % der verwahrten Bitcoin bis zum 19. Januar 2027 gegen Quanten- und andere bekannte kryptografische Angriffe resistent sein sollen.
+- Ziel sind 85 % aller Vermögenswerte auf der Plattform bis Ende Februar 2027 und möglichst nahe 100 % bis Ende 2027.
+- Der Weg dorthin ist der Wechsel von wiederverwendbaren zu Einweg-Wallets, keine neue Kryptografie. Kunden müssen nichts tun.
+- Große On-Chain-Transfers aus bekannten Coinbase-Wallets sind zu erwarten; laut Coinbase gehören sie zum Upgrade.
+
+!figure:fact
+
+## Was Coinbase ändert
+
+Viele Bitcoin-Adressen zeigen nur einen verschlüsselten Fingerabdruck (einen Hash) des öffentlichen Schlüssels, bis Coins von ihnen gesendet werden. Sobald eine Adresse Coins sendet, wird ihr öffentlicher Schlüssel auf der Blockchain sichtbar. Ein ausreichend großer Quantencomputer, den es heute nicht gibt, könnte theoretisch aus einem sichtbaren öffentlichen Schlüssel den privaten Schlüssel errechnen. Laut Coinbase schützt derselbe Trick des Verbergens auch gegen „die neuesten KI-Erkenntnisse“, auf die NSA, CISA und das Weiße Haus am 2. Dezember hingewiesen hatten.
+
+Deshalb wechselt Coinbase von wiederverwendbaren zu <strong>Einweg-Wallets</strong>. Von jeder Adresse wird nur einmal gesendet, danach wird sie aufgegeben. So liegen Coins nie hinter einem bereits offengelegten öffentlichen Schlüssel. Sicherheitschef Jeff Lunglhofer schrieb auf X, die Arbeit beginne mit dem „Umstellen der Bitcoin-Cold-Wallets auf Einweg-Schlüssel“, berichtete [Unchained](L2). Laut Coinbase liegt der Großteil der verwahrten Bitcoin bereits auf Adressen, deren öffentliche Schlüssel nie offengelegt wurden.
+
+Das Unternehmen wählte seine Worte mit Bedacht. „Resistent“ bedeute hier Schutzmaßnahmen „ohne vollständige Post-Quanten-Kryptografie“, heißt es im Beitrag. Eine vollständige Lösung setzt voraus, dass Blockchains wie Bitcoin neue Signaturverfahren einführen. Coinbase rüstet nach eigenen Angaben seine Tresore auf, um diese zu unterstützen, sobald die Netzwerke umstellen.
+
+!mid_cta
+
+## Der Zeitplan Schritt für Schritt
+
+- <strong>4. Dezember:</strong> Coinbase begann mit dem Upgrade seiner Bitcoin-Wallets.
+- <strong>14. Dezember:</strong> Start für Bitcoin Cash, Dash, Dogecoin, Litecoin und Zcash, Ziel ist der 28. Februar 2027.
+- <strong>16. Dezember:</strong> Weitere Bitcoin-Wallets werden umgestellt, auch die institutioneller Prime-Vault-Kunden.
+- <strong>6. Januar:</strong> Start für nicht gestaktes ETH, USDC und andere Token auf Ethereum, Base, XRP, Avalanche, Polygon und Arbitrum, ebenfalls bis 28. Februar.
+- <strong>19. Januar:</strong> Die Bitcoin-Migration soll abgeschlossen sein.
+
+Gestakte Vermögenswerte folgen später. Coinbase arbeite mit den Stiftungen der Netzwerke zusammen und werde seinen Staking-Betrieb umstellen, sobald das jeweilige Netzwerk bereit sei. Zudem ist das Unternehmen einer Post-Quanten-Arbeitsgruppe von Solana beigetreten. Das 100-%-Ziel hänge davon ab, ob die Protokolle bereit sind und ob Prime- und institutionelle Kunden sich gegen die Umstellung entscheiden.
+
+!figure:timeline
+
+## Warum das wichtig ist
+
+Coinbase verwahrte laut seinem jüngsten Quartalsbericht zum 30. September 2026 rund 3 Millionen Bitcoin für Kunden, berichtete [Cointelegraph](L3). Damit gehören seine Wallets zu den am genauesten beobachteten auf der Blockchain. Coinbase warnte, man werde „große On-Chain-Bewegungen von BTC und anderen Vermögenswerten aus bekannten Coinbase-Wallets sehen“, und nannte sie „normal, sicher und Teil der Umsetzung der Upgrades“. Ein großer Transfer aus einer Coinbase-Wallet in den kommenden Wochen ist also für sich genommen kein Zeichen dafür, dass Kunden fluchtartig abziehen.
+
+Der Plan kommt eine Woche nachdem CEO Brian Armstrong wegen neuer kryptografischer Bedrohungen einen unternehmensweiten „Code Red“ ausgerufen hatte. Auch andere Börsen handeln: Bybit will seinen Wechsel zur Post-Quanten-Kryptografie bis Ende des dritten Quartals 2027 abschließen, berichtete Cointelegraph. Auf Protokollebene haben sich neun Bitcoin-Entwickler verpflichtet, bis Ende Januar Entwürfe für quantenresistente Transaktionen zu veröffentlichen, berichtete [Decrypt](L4).
+
+## Was das für Einsteiger bedeutet
+
+Wenn Ihre Kryptowerte auf einem Coinbase-Konto liegen, müssen Sie laut Coinbase nichts tun. Seien Sie misstrauisch, wenn sich jemand wegen eines „Quanten-Upgrades“ meldet und Sie bittet, Geld zu verschieben, auf einen Link zu klicken oder Ihre Wiederherstellungsphrase zu nennen. Laut dem Coinbase-Beitrag müssen Kunden nichts tun, solche Nachrichten sind also wahrscheinlich Betrug.
+
+Wenn Sie Bitcoin in einer eigenen Wallet halten, folgt eine einfache Gewohnheit derselben Idee: Nutzen Sie für jeden Empfang eine neue Adresse und verwenden Sie nicht eine Adresse für viele Zahlungen. Die meisten modernen Wallets erledigen das automatisch. Wer gerade anfängt, kann über eine regulierte Börse wie [Coinbase](REF) einsteigen, die sich um die Schlüsselverwaltung kümmert, während man lernt. Investieren Sie nur Geld, dessen Verlust Sie verkraften können. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Ob Coinbase das Bitcoin-Ziel vom 19. Januar und das Ziel von 85 % der Vermögenswerte bis Ende Februar erreicht.
+- Die Entwürfe für quantenresistente Verfahren, die Bitcoin-Entwickler bis Ende Januar veröffentlichen wollen.
+- Neuigkeiten zu gestakten Vermögenswerten und Hot Wallets, die Coinbase teilen will, sobald die Pläne feststehen.
+
+!soft: Hintergrund: [Ist Coinbase sicher für Einsteiger?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure

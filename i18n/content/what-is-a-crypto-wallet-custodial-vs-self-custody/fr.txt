@@ -42,6 +42,12 @@ Quand vous configurez un portefeuille en auto-conservation, vous recevez une <st
 
 C’est une question distincte de la conservation. Un <strong>portefeuille chaud</strong> est connecté à internet, comme une application mobile ou une extension de navigateur. Un <strong>portefeuille froid</strong> garde les clés hors ligne. Le portefeuille matériel est l’option froide la plus courante. Bitcoin.org décrit les [portefeuilles matériels](L7) comme l’une des méthodes les plus sûres et adaptées aux montants plus importants, mais prévient que perdre l’appareil sans sauvegarde adéquate peut rendre les fonds irrécupérables. Les portefeuilles mobiles et de bureau sont plus pratiques, mais un téléphone perdu ou un logiciel malveillant peut mettre les fonds en danger.
 
+## Ne réutilisez pas la même adresse
+
+Chaque fois que vous envoyez des cryptos depuis une adresse, sa clé publique devient visible sur la blockchain. Utiliser une seule adresse pour de nombreux paiements accumule de plus en plus de signatures sur la même clé. Cela nuit à votre confidentialité et donne plus de matière aux attaquants si une faille est un jour découverte dans un portefeuille. La plupart des portefeuilles modernes créent une nouvelle adresse de réception à chaque fois : utilisez-la plutôt que de partager encore et encore la même vieille adresse.
+
+<strong>Mise à jour, décembre 2026 :</strong> deux actualités de ce mois montrent pourquoi cette habitude compte. Le 11 décembre, Ledger a demandé aux utilisateurs d'anciennes versions de son application Bitcoin de déplacer leurs fonds Taproot après une faille qui touchait surtout des adresses très utilisées ([notre article](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). Et Coinbase transfère les bitcoins qu'elle conserve vers des portefeuilles à usage unique, où chaque adresse n'envoie des fonds qu'une seule fois, pour se prémunir contre de futures attaques quantiques ([notre article](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Custodial vs auto-conservation en un coup d’œil
 
 - <strong>Qui détient les clés :</strong> un prestataire custodial les détient ; en auto-conservation, c’est vous.

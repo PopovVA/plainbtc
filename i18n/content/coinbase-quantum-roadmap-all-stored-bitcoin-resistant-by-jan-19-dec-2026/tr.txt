@@ -1,0 +1,65 @@
+title: Coinbase, sakladığı tüm bitcoin'leri kuantum saldırılarına dayanıklı hale getirmek için 19 Ocak'ı hedefliyor
+page_title: Coinbase, saklanan bitcoin için 19 Ocak kuantum hedefini koydu
+description: Coinbase, platformunda saklanan bitcoin'lerin yüzde 100'ünün 19 Ocak 2027'ye kadar kuantum ve bilinen diğer kriptografik saldırılara dayanıklı olacağını, tüm varlıkların yüzde 85'inin ise şubat sonuna kadar bu seviyeye ulaşacağını söylüyor.
+og_description: Borsa, yeniden kullanılabilir cüzdanlardan tek kullanımlık cüzdanlara geçiyor ve bilinen cüzdanlarından büyük zincir üstü transferler olacağı uyarısını yapıyor. Coinbase'e göre müşterilerin bir şey yapmasına gerek yok.
+label: Güvenlik
+summary: Coinbase perşembe günü, sakladığı tüm bitcoin'lerin 19 Ocak 2027'ye kadar kuantum ve bilinen diğer kriptografik saldırılara dayanıklı olacağını, tüm varlıkların yüzde 85'inin ise şubat sonuna kadar bu seviyeye geleceğini açıkladı. Çözüm tek kullanımlık cüzdanlara geçmek; müşterilerin bir şey yapmasına gerek yok.
+===
+
+Coinbase 10 Aralık perşembe günü, platformunda saklanan tüm bitcoin'lerin <strong>19 Ocak 2027</strong>'ye kadar kuantum ve bilinen diğer kriptografik saldırılara dayanıklı olacağını açıkladı. ABD merkezli kripto borsası bir [blog yazısında](L1), sakladığı tüm varlıkların yüzde 85'inin şubat 2027 sonuna kadar aynı seviyeye ulaşmasını beklediğini ve 2027 sonuna kadar varlıkların yüzde 100'üne olabildiğince yaklaşmayı hedeflediğini söyledi.
+
+Coinbase, "Acil bir risk yok, ama güncelleme zamanı şimdi" diye yazdı. Şirket, kriptolarını Coinbase'te tutan müşterilerin herhangi bir işlem yapmasına gerek olmadığını belirtti.
+
+!takeaways
+- Coinbase, sakladığı bitcoin'lerin yüzde 100'ünün 19 Ocak 2027'ye kadar kuantum ve bilinen diğer kriptografik saldırılara dayanıklı olacağını söylüyor.
+- Hedef, platformdaki tüm varlıkların yüzde 85'ini şubat 2027 sonuna kadar, 2027 sonuna kadar da yüzde 100'e olabildiğince yakınını bu seviyeye getirmek.
+- Çözüm yeni bir kriptografi değil, yeniden kullanılabilir cüzdanlardan tek kullanımlık cüzdanlara geçiş. Müşterilerin bir şey yapmasına gerek yok.
+- Bilinen Coinbase cüzdanlarından büyük zincir üstü transferler bekleniyor; şirket bunların yükseltmenin parçası olduğunu söylüyor.
+
+!figure:fact
+
+## Coinbase neyi değiştiriyor?
+
+Birçok bitcoin adresi, kendisinden coin gönderilene kadar açık anahtarın yalnızca şifrelenmiş bir parmak izini (hash) gösterir. Bir adres coin gönderdiğinde açık anahtarı blokzincirde görünür hale gelir. Bugün var olmayan, yeterince güçlü bir kuantum bilgisayar teorik olarak görünen bir açık anahtardan özel anahtarı hesaplayabilir. Coinbase, anahtarı gizleyen bu yöntemin NSA, CISA ve Beyaz Saray'ın 2 Aralık'ta dikkat çektiği "en son yapay zekâ bulgularına" karşı da koruma sağladığını söyledi.
+
+Bu yüzden Coinbase, yeniden kullanılabilir cüzdanlardan <strong>tek kullanımlık cüzdanlara</strong> geçiyor. Her adresten yalnızca bir kez gönderim yapılıyor ve adres sonra bırakılıyor; böylece coin'ler daha önce açığa çıkmış bir açık anahtarın arkasında durmuyor. [Unchained](L2)'ın aktardığına göre güvenlik direktörü Jeff Lunglhofer, X'te çalışmanın "bitcoin soğuk cüzdanlarının tek kullanımlık anahtarlara döndürülmesiyle" başladığını yazdı. Coinbase, sakladığı bitcoin'lerin çoğunun zaten açık anahtarı hiç ifşa edilmemiş adreslerde durduğunu söyledi.
+
+Şirket sözcüklerini dikkatle seçti. Yazıya göre buradaki "dayanıklı" ifadesi, "tam kuantum sonrası kriptografi kullanmadan" alınan önlemler anlamına geliyor. Tam bir çözüm, Bitcoin gibi blokzincirlerin yeni imza şemalarına geçmesini gerektiriyor; Coinbase de ağlar geçiş yaptığında bunları desteklemek için kasalarını güncellediğini söyledi.
+
+!mid_cta
+
+## Adım adım takvim
+
+- <strong>4 Aralık:</strong> Coinbase bitcoin cüzdanlarını yükseltmeye başladı.
+- <strong>14 Aralık:</strong> Bitcoin Cash, Dash, Dogecoin, Litecoin ve Zcash için çalışma başlıyor; hedef 28 Şubat 2027'ye kadar bitirmek.
+- <strong>16 Aralık:</strong> Prime Vault kurumsal müşterilerininkiler dahil daha fazla bitcoin cüzdanı döndürülmeye başlanıyor.
+- <strong>6 Ocak:</strong> Ethereum, Base, XRP, Avalanche, Polygon ve Arbitrum üzerindeki stake edilmemiş ETH, USDC ve diğer tokenlar için çalışma başlıyor; bunların da hedefi 28 Şubat.
+- <strong>19 Ocak:</strong> Bitcoin geçişinin tamamlanmış olması bekleniyor.
+
+Stake edilen varlıklar daha sonra gelecek. Coinbase, ağların vakıflarıyla çalıştığını ve her ağ hazır olduğunda staking operasyonlarını taşıyacağını söyledi. Şirket ayrıca Solana'nın kuantum sonrası çalışma grubuna katıldı. Coinbase, yüzde 100 hedefinin protokollerin hazır olmasına ve Prime ile kurumsal müşterilerin geçişten çekilip çekilmemesine bağlı olduğunu belirtti.
+
+!figure:timeline
+
+## Neden önemli?
+
+[Cointelegraph](L3)'ın aktardığına göre Coinbase, en son çeyrek raporuna göre 30 Eylül 2026 itibarıyla müşterileri adına yaklaşık 3 milyon bitcoin saklıyordu. Bu da cüzdanlarını blokzincirde en yakından izlenenler arasına sokuyor. Coinbase, insanların "bilinen Coinbase cüzdanlarından büyük BTC ve diğer varlık hareketleri göreceği" uyarısını yaptı ve bu hareketleri "normal, güvenli ve yükseltmelerin uygulanmasının parçası" olarak nitelendirdi. Yani önümüzdeki haftalarda bir Coinbase cüzdanından çıkan büyük bir transfer, tek başına müşterilerin kaçtığı anlamına gelmiyor.
+
+Plan, CEO Brian Armstrong'un yeni kriptografik tehditler nedeniyle şirket genelinde "Kırmızı Kod" ilan etmesinden bir hafta sonra geldi. Diğer borsalar da harekete geçiyor: Cointelegraph'a göre Bybit, kuantum sonrası kriptografiye geçişini 2027'nin üçüncü çeyreği sonuna kadar tamamlamayı hedefliyor. Protokol tarafında ise dokuz Bitcoin geliştiricisi, kuantuma dayanıklı işlemler için taslak önerileri ocak sonuna kadar yayımlama sözü verdi, diye bildirdi [Decrypt](L4).
+
+## Yeni başlayanlar için ne anlama geliyor?
+
+Kriptolarınız bir Coinbase hesabında duruyorsa, şirkete göre yapmanız gereken bir şey yok. Bir "kuantum yükseltmesi" için sizinle iletişime geçip fon taşımanızı, bir bağlantıya tıklamanızı ya da kurtarma ifadenizi paylaşmanızı isteyenlere karşı dikkatli olun. Coinbase'in yazısı müşterilerin bir şey yapmasına gerek olmadığını söylüyor; bu tür mesajlar büyük olasılıkla dolandırıcılık.
+
+Bitcoin'i kendi cüzdanınızda tutuyorsanız, aynı fikri izleyen basit bir alışkanlık var: her seferinde yeni bir alım adresi kullanın ve tek bir adresi birçok ödeme için tekrar kullanmaktan kaçının. Çoğu modern cüzdan bunu sizin için yapar. Yeni başlıyorsanız, [Coinbase](REF) gibi düzenlenmiş bir borsa siz öğrenirken anahtar yönetimini üstlenir. Yalnızca kaybetmeyi göze alabileceğiniz parayı yatırın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli?
+
+- Coinbase'in bitcoin için 19 Ocak hedefini ve varlıkların yüzde 85'i için şubat sonu hedefini tutturup tutturamayacağı.
+- Bitcoin geliştiricilerinin ocak sonuna kadar yayımlamayı planladığı kuantuma dayanıklı taslak öneriler.
+- Coinbase'in planlar netleştikçe paylaşacağını söylediği stake edilen varlıklar ve sıcak cüzdanlarla ilgili güncellemeler.
+
+!soft: Arka plan: [Coinbase yeni başlayanlar için güvenli mi?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure

@@ -42,6 +42,12 @@ Al configurar una cartera de autocustodia recibes una <strong>frase de recuperac
 
 Es una cuestión distinta de la custodia. Una <strong>cartera caliente</strong> está conectada a internet, como una app de móvil o una extensión del navegador. Una <strong>cartera fría</strong> guarda las claves sin conexión. La cartera de hardware es la opción fría más común. Bitcoin.org describe las [carteras de hardware](L7) como uno de los métodos más seguros y adecuados para cantidades mayores, pero advierte de que perder el dispositivo sin una copia de seguridad adecuada puede hacer que los fondos sean irrecuperables. Las carteras móviles y de escritorio son más cómodas, pero perder el teléfono o sufrir malware puede poner los fondos en riesgo.
 
+## No reutilices la misma dirección
+
+Cada vez que envías monedas desde una dirección, su clave pública queda visible en la blockchain. Si usas una sola dirección para muchos pagos, se acumulan cada vez más firmas sobre la misma clave. Eso perjudica tu privacidad y da más material a los atacantes si algún día se descubre un fallo en un monedero. La mayoría de los monederos modernos crean una dirección de recepción nueva cada vez, así que úsala en lugar de compartir una y otra vez la misma dirección antigua.
+
+<strong>Actualización, diciembre de 2026:</strong> Dos noticias de este mes muestran por qué importa este hábito. El 11 de diciembre, Ledger pidió a los usuarios de versiones antiguas de su app Bitcoin que movieran sus fondos Taproot tras un fallo que afectaba sobre todo a direcciones muy usadas ([nuestro artículo](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). Y Coinbase está pasando el bitcoin que guarda a monederos de un solo uso, en los que cada dirección solo envía fondos una vez, para protegerse de futuros ataques cuánticos ([nuestro artículo](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Custodia vs. autocustodia de un vistazo
 
 - <strong>Quién tiene las claves:</strong> un proveedor custodio las guarda; en la autocustodia, tú.

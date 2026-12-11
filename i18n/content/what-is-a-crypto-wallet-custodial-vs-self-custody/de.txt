@@ -42,6 +42,12 @@ Beim Einrichten einer Self-Custody-Wallet erhalten Sie eine <strong>Wiederherste
 
 Das ist eine andere Frage als die der Verwahrung. Eine <strong>Hot Wallet</strong> ist mit dem Internet verbunden, etwa eine Handy-App oder eine Browser-Erweiterung. Eine <strong>Cold Wallet</strong> hält die Schlüssel offline. Die Hardware-Wallet ist die häufigste Cold-Variante. Bitcoin.org beschreibt [Hardware-Wallets](L7) als eine der sichersten Methoden, gut geeignet für größere Beträge, warnt aber, dass der Verlust des Geräts ohne ordentliche Sicherung das Guthaben unwiederbringlich machen kann. Mobile und Desktop-Wallets sind praktischer, aber ein verlorenes Handy oder Schadsoftware kann das Guthaben gefährden.
 
+## Nutzen Sie nicht immer dieselbe Adresse
+
+Jedes Mal, wenn Sie Coins von einer Adresse senden, wird ihr öffentlicher Schlüssel auf der Blockchain sichtbar. Wer eine Adresse für viele Zahlungen nutzt, häuft immer mehr Signaturen auf demselben Schlüssel an. Das schadet Ihrer Privatsphäre und gibt Angreifern mehr Material, falls in einer Wallet einmal eine Lücke gefunden wird. Die meisten modernen Wallets erzeugen für jeden Empfang eine neue Adresse. Nutzen Sie diese, statt immer wieder dieselbe alte Adresse weiterzugeben.
+
+<strong>Update, Dezember 2026:</strong> Zwei Meldungen aus diesem Monat zeigen, warum diese Gewohnheit wichtig ist. Am 11. Dezember forderte Ledger Nutzer älterer Versionen seiner Bitcoin-App auf, Taproot-Guthaben zu verschieben, nachdem eine Lücke vor allem stark genutzte Adressen betroffen hatte ([unser Bericht](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). Und Coinbase verlagert die verwahrten Bitcoin in Einweg-Wallets, bei denen jede Adresse nur einmal Geld sendet, um sich gegen künftige Quantenangriffe zu schützen ([unser Bericht](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Custodial vs. Self-Custody auf einen Blick
 
 - <strong>Wer die Schlüssel hält:</strong> Ein Custodial-Anbieter hält sie; bei Self-Custody Sie.

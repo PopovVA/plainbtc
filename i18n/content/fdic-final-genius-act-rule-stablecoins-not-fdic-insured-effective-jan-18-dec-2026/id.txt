@@ -1,0 +1,62 @@
+title: FDIC sahkan aturan final GENIUS Act: stablecoin tidak diasuransikan FDIC
+page_title: Aturan FDIC soal GENIUS Act: stablecoin tidak diasuransikan FDIC
+description: FDIC mengesahkan aturan final GENIUS Act pada 10 Desember. Stablecoin pembayaran tidak diasuransikan FDIC, cadangan bank di baliknya tidak memberi perlindungan yang diteruskan ke pemegang, dan aturan ini berlaku 18 Januari 2027.
+og_description: Simpanan bank yang ditokenisasi tetap diasuransikan seperti simpanan lain. Penerbit wajib menebus dalam dua hari kerja dan memegang cadangan setidaknya sebesar koin yang diterbitkan.
+label: Regulasi
+summary: FDIC pada Kamis mengesahkan aturan final untuk stablecoin yang diterbitkan bank di bawah GENIUS Act. Aturan itu menyatakan stablecoin pembayaran tidak diasuransikan FDIC dan simpanan bank yang mendukungnya tidak memberi perlindungan yang diteruskan ke pemegang. Aturan ini berlaku pada 18 Januari 2027.
+===
+
+Lembaga penjamin simpanan AS, Federal Deposit Insurance Corporation (FDIC), pada Kamis, 10 Desember, mengesahkan aturan final untuk stablecoin yang diterbitkan bank. Aturan ini menjalankan GENIUS Act bagi bank yang diawasi FDIC dan ingin menerbitkan stablecoin pembayaran melalui anak perusahaan. Aturan ini juga menegaskan satu hal bagi pengguna biasa: <strong>stablecoin pembayaran tidak diasuransikan oleh FDIC</strong>.
+
+Menurut [siaran pers](L1) lembaga itu, simpanan bank yang mendukung sebuah stablecoin "tidak akan diasuransikan bagi pemegang stablecoin secara pass-through". Aturan ini berlaku pada <strong>18 Januari 2027</strong>, hari yang sama dengan berlakunya GENIUS Act.
+
+!takeaways
+- Dewan FDIC mengesahkan aturan final GENIUS Act pada 10 Desember 2026. Aturan ini berlaku pada 18 Januari 2027.
+- Stablecoin pembayaran tidak diasuransikan FDIC. Simpanan bank yang mendukung stablecoin dihitung sebagai simpanan milik penerbit, bukan simpanan yang diasuransikan untuk setiap pemegang koin.
+- Simpanan tokenisasi yang memenuhi definisi hukum simpanan diasuransikan seperti simpanan lainnya.
+- Penerbit wajib menebus koin dalam dua hari kerja setelah permintaan yang sah dan memegang aset cadangan yang dapat diidentifikasi.
+
+!figure:fact
+
+## Apa isi aturannya
+
+GENIUS Act, yang disahkan menjadi undang-undang pada Juli 2025, menciptakan kerangka federal pertama untuk stablecoin pembayaran, yaitu token digital yang dirancang mempertahankan nilai stabil 1 dolar. Setiap regulator perbankan menyusun aturannya sendiri berdasarkan undang-undang itu. Office of the Comptroller of the Currency (OCC) telah mengadopsi aturan finalnya musim gugur ini, dan Ketua FDIC Travis Hill mengatakan dalam sebuah [pernyataan](L2) bahwa versi FDIC "sebagian besar konsisten" dengan aturan tersebut.
+
+Aturan FDIC berlaku bagi bank yang diawasinya dan ingin menerbitkan stablecoin melalui anak perusahaan terpisah, yang disebut penerbit stablecoin pembayaran berizin. Dalam [surat kepada bank](L3), FDIC merinci persyaratan utamanya:
+
+- Prosedur permohonan bagi bank yang ingin mendapat persetujuan menerbitkan stablecoin melalui anak perusahaan.
+- Aset cadangan yang dapat diidentifikasi, ditambah standar modal dan manajemen risiko yang disesuaikan dengan ukuran, kompleksitas, dan profil risiko penerbit.
+- Penebusan dalam dua hari kerja setelah permintaan, setelah nasabah selesai didaftarkan dan persyaratan hukum terpenuhi, kecuali FDIC memperpanjang tenggatnya.
+- Aturan bagi bank yang menyediakan layanan kustodian atau penyimpanan terkait stablecoin.
+
+!mid_cta
+
+## Soal asuransi, dalam bahasa sederhana
+
+Asuransi FDIC melindungi simpanan bank hingga 250.000 dolar per penyimpan, per bank yang diasuransikan, untuk setiap kategori kepemilikan rekening. Banyak penerbit stablecoin menyimpan sebagian cadangannya dalam bentuk uang tunai di bank. Pertanyaannya, apakah uang itu bisa dianggap diasuransikan atas nama setiap orang yang memegang koin, yang dikenal sebagai asuransi pass-through. Jawaban FDIC: tidak. Simpanan cadangan itu diperlakukan sebagai simpanan korporat milik penerbit. Jika penerbit stablecoin bangkrut, pemegang tidak bisa meminta ganti rugi kepada FDIC.
+
+Aturan ini juga menegaskan bahwa simpanan tokenisasi, yaitu simpanan bank biasa yang dicatat di blockchain, mendapat perlakuan asuransi yang sama seperti simpanan lain, selama memenuhi definisi hukum simpanan. FDIC mengatakan perlakuan asuransi simpanan "tidak bergantung pada teknologi atau cara pencatatan" yang dipakai bank. Hill menambahkan bahwa lembaganya masih menimbang apakah panduan tambahan soal simpanan tokenisasi akan membantu.
+
+!figure:compare
+
+## Detail lainnya
+
+Menurut ringkasan memorandum dewan FDIC dari [DeFi Prime](L4), penerbit wajib memiliki modal minimal 5 juta dolar selama masa awal operasi, menerbitkan laporan cadangan bulanan yang diperiksa kantor akuntan publik terdaftar, dan memiliki rencana tertulis untuk memulihkan cadangan jika jaminan turun di bawah satu banding satu. Larangan membayar bunga atau imbal hasil hanya karena memegang stablecoin pembayaran tetap berlaku. Setelah permohonan bank dinyatakan lengkap secara substansial, FDIC punya waktu 120 hari untuk memutuskan; jika tidak, permohonan dianggap disetujui.
+
+## Artinya bagi pemula
+
+Jika Anda memegang stablecoin dolar seperti USDC atau USDT, anggaplah itu sebagai klaim terhadap perusahaan swasta, bukan simpanan bank. Itu tidak membuat stablecoin otomatis tidak aman, tetapi berarti perlindungan FDIC yang sudah dikenal tidak berlaku untuk koin Anda. Waspadai aplikasi atau iklan apa pun yang menyebut saldo stablecoin sebagai "diasuransikan FDIC".
+
+Jika Anda membeli atau menyimpan stablecoin di bursa seperti [Coinbase](REF), baca ketentuan platform itu tentang cara saldo tersebut disimpan. Hanya investasikan uang yang sanggup Anda tanggung kehilangannya. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- 18 Januari 2027, saat GENIUS Act dan aturan FDIC mulai berlaku.
+- Bank mana saja yang mengajukan permohonan untuk menerbitkan stablecoin melalui anak perusahaan.
+- Panduan lanjutan dari FDIC tentang simpanan tokenisasi.
+
+!soft: Latar belakang: [OCC akan menyelidiki lepasnya patokan USD1; ketua FDIC soal kegagalan penerbit stablecoin](/articles/occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026)
+
+!end_cta
+
+!disclosure

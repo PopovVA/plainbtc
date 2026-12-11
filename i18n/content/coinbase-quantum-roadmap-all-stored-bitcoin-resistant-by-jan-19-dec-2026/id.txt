@@ -1,0 +1,65 @@
+title: Coinbase menargetkan 19 Januari agar semua bitcoin yang disimpannya tahan serangan kuantum
+page_title: Coinbase tetapkan target kuantum 19 Januari untuk bitcoin
+description: Coinbase mengatakan 100% bitcoin yang disimpan di platformnya akan tahan terhadap serangan kuantum dan serangan kriptografi lain yang diketahui pada 19 Januari 2027, dan 85% dari seluruh aset pada akhir Februari.
+og_description: Bursa ini beralih dari dompet yang dipakai ulang ke dompet sekali pakai dan memperingatkan akan ada transfer on-chain besar dari dompet-dompetnya yang dikenal. Menurut Coinbase, nasabah tidak perlu melakukan apa pun.
+label: Keamanan
+summary: Coinbase mengatakan pada Kamis bahwa semua bitcoin yang disimpannya akan tahan terhadap serangan kuantum dan serangan kriptografi lain yang diketahui pada 19 Januari 2027, dan 85% dari seluruh aset pada akhir Februari. Caranya adalah beralih ke dompet sekali pakai, dan nasabah tidak perlu bertindak.
+===
+
+Coinbase mengatakan pada Kamis, 10 Desember, bahwa semua bitcoin yang disimpan di platformnya akan tahan terhadap serangan kuantum dan serangan kriptografi lain yang diketahui pada <strong>19 Januari 2027</strong>. Dalam sebuah [unggahan blog](L1), bursa kripto asal AS ini mengatakan mereka memperkirakan 85% dari seluruh aset yang dipegangnya mencapai tingkat yang sama pada akhir Februari 2027, dan menetapkan tujuan untuk mendekati 100% aset sebisa mungkin pada akhir 2027.
+
+"Tidak ada risiko langsung, tetapi waktu untuk memperbarui adalah sekarang," tulis Coinbase. Perusahaan mengatakan nasabah yang menyimpan kripto di Coinbase tidak perlu mengambil tindakan apa pun.
+
+!takeaways
+- Coinbase mengatakan 100% bitcoin yang disimpannya akan tahan terhadap serangan kuantum dan serangan kriptografi lain yang diketahui pada 19 Januari 2027.
+- Targetnya 85% dari seluruh aset di platform pada akhir Februari 2027 dan sedekat mungkin dengan 100% pada akhir 2027.
+- Caranya adalah beralih dari dompet yang dipakai ulang ke dompet sekali pakai, bukan kriptografi baru. Nasabah tidak perlu bertindak.
+- Akan ada transfer on-chain besar dari dompet Coinbase yang dikenal; perusahaan mengatakan itu bagian dari peningkatan.
+
+!figure:fact
+
+## Apa yang diubah Coinbase
+
+Banyak alamat bitcoin hanya menampilkan sidik jari teracak (hash) dari kunci publik sampai ada koin yang dikirim dari alamat itu. Begitu sebuah alamat mengirim koin, kunci publiknya terlihat di blockchain. Komputer kuantum yang cukup besar, yang saat ini belum ada, secara teori bisa menghitung kunci privat dari kunci publik yang terlihat. Coinbase mengatakan trik menyembunyikan kunci yang sama juga melindungi dari "temuan AI terbaru" yang disorot NSA, CISA, dan Gedung Putih pada 2 Desember.
+
+Karena itu Coinbase beralih dari dompet yang dipakai ulang ke <strong>dompet sekali pakai</strong>. Setiap alamat hanya mengirim dana satu kali lalu ditinggalkan, sehingga koin tidak tersimpan di balik kunci publik yang sudah terungkap. Kepala Keamanan Jeff Lunglhofer menulis di X bahwa pekerjaan ini dimulai dengan "merotasi dompet dingin bitcoin ke kunci sekali pakai", lapor [Unchained](L2). Coinbase mengatakan sebagian besar bitcoin yang disimpannya sudah berada di alamat yang kunci publiknya tidak pernah diungkap.
+
+Perusahaan memilih kata-katanya dengan hati-hati. "Tahan" di sini berarti langkah mitigasi "tanpa menggunakan kriptografi pascakuantum penuh", kata unggahan itu. Solusi penuh membutuhkan blockchain seperti Bitcoin mengadopsi skema tanda tangan baru, dan Coinbase mengatakan brankasnya sedang ditingkatkan agar mendukung skema itu begitu jaringan beralih.
+
+!mid_cta
+
+## Jadwalnya, langkah demi langkah
+
+- <strong>4 Desember:</strong> Coinbase mulai meningkatkan dompet bitcoinnya.
+- <strong>14 Desember:</strong> Pekerjaan dimulai untuk Bitcoin Cash, Dash, Dogecoin, Litecoin, dan Zcash, dengan target selesai pada 28 Februari 2027.
+- <strong>16 Desember:</strong> Lebih banyak dompet bitcoin mulai dirotasi, termasuk milik klien institusional Prime Vault.
+- <strong>6 Januari:</strong> Pekerjaan dimulai untuk ETH yang tidak di-stake, USDC, dan token lain di Ethereum, Base, XRP, Avalanche, Polygon, dan Arbitrum, juga dengan target 28 Februari.
+- <strong>19 Januari:</strong> Migrasi bitcoin semestinya sudah selesai.
+
+Aset yang di-stake menyusul kemudian. Coinbase mengatakan sedang bekerja sama dengan yayasan setiap jaringan dan akan memindahkan operasi staking-nya ketika masing-masing jaringan siap. Perusahaan juga bergabung dengan kelompok kerja pascakuantum Solana. Coinbase mencatat bahwa target 100% bergantung pada kesiapan protokol dan pada apakah klien Prime dan institusional memilih tidak ikut.
+
+!figure:timeline
+
+## Mengapa ini penting
+
+Coinbase menyimpan sekitar 3 juta bitcoin untuk nasabah per 30 September 2026, menurut laporan kuartalan terbarunya, lapor [Cointelegraph](L3). Itu membuat dompet-dompetnya termasuk yang paling diawasi di blockchain. Coinbase memperingatkan bahwa orang "akan melihat pergerakan BTC dan aset lain yang besar secara on-chain dari dompet Coinbase yang dikenal" dan menyebut pergerakan itu "normal, aman, dan bagian dari pelaksanaan peningkatan". Dengan kata lain, transfer besar dari dompet Coinbase dalam beberapa minggu ke depan bukan, dengan sendirinya, tanda nasabah beramai-ramai menarik dana.
+
+Rencana ini muncul sepekan setelah CEO Brian Armstrong menyatakan "Kode Merah" di seluruh perusahaan karena ancaman kriptografi baru. Bursa lain juga bergerak: Bybit mengatakan menargetkan peralihan ke kriptografi pascakuantum selesai pada akhir kuartal ketiga 2027, lapor Cointelegraph. Di sisi protokol, sembilan pengembang Bitcoin berkomitmen menerbitkan draf usulan transaksi yang tahan kuantum pada akhir Januari, lapor [Decrypt](L4).
+
+## Artinya bagi pemula
+
+Jika kripto Anda ada di akun Coinbase, perusahaan mengatakan tidak ada yang perlu dilakukan. Waspadai siapa pun yang menghubungi Anda soal "peningkatan kuantum" dan meminta Anda memindahkan dana, mengeklik tautan, atau membagikan frasa pemulihan. Unggahan Coinbase menyatakan nasabah tidak perlu bertindak, jadi pesan semacam itu kemungkinan besar penipuan.
+
+Jika Anda menyimpan bitcoin di dompet sendiri, ada kebiasaan sederhana yang mengikuti gagasan yang sama: gunakan alamat penerimaan baru setiap kali dan hindari memakai satu alamat untuk banyak pembayaran. Sebagian besar dompet modern melakukannya untuk Anda. Jika Anda baru mulai, bursa teregulasi seperti [Coinbase](REF) mengurus pengelolaan kunci selagi Anda belajar. Hanya investasikan uang yang sanggup Anda tanggung kehilangannya. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah Coinbase memenuhi target 19 Januari untuk bitcoin dan target akhir Februari untuk 85% aset.
+- Draf usulan tahan kuantum yang rencananya diterbitkan pengembang Bitcoin pada akhir Januari.
+- Kabar terbaru soal aset yang di-stake dan dompet panas, yang menurut Coinbase akan dibagikan setelah rencananya dikonfirmasi.
+
+!soft: Latar belakang: [Apakah Coinbase aman untuk pemula?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,62 @@
+title: La FDIC aprueba su norma final de la Ley GENIUS: las stablecoins no están aseguradas por la FDIC
+page_title: Norma de la FDIC sobre la Ley GENIUS: las stablecoins no tienen seguro de la FDIC
+description: La FDIC aprobó el 10 de diciembre su norma final de la Ley GENIUS. Las stablecoins de pago no están aseguradas por la FDIC, las reservas bancarias que las respaldan no tienen cobertura transferida y la norma entra en vigor el 18 de enero de 2027.
+og_description: Los depósitos bancarios tokenizados siguen asegurados como cualquier otro depósito. Los emisores deben reembolsar en dos días hábiles y mantener reservas al menos iguales a las monedas emitidas.
+label: Regulación
+summary: La FDIC aprobó el jueves su norma final para las stablecoins emitidas por bancos bajo la Ley GENIUS. Dice que las stablecoins de pago no están aseguradas por la FDIC y que los depósitos bancarios que las respaldan no dan cobertura transferida a los tenedores. La norma entra en vigor el 18 de enero de 2027.
+===
+
+La Corporación Federal de Seguro de Depósitos (FDIC) de EE. UU. aprobó el jueves 10 de diciembre su norma final para las stablecoins emitidas por bancos. La norma pone en práctica la Ley GENIUS para los bancos que supervisa la FDIC y que quieran emitir stablecoins de pago a través de filiales. También deja algo claro para los usuarios comunes: <strong>las stablecoins de pago no están aseguradas por la FDIC</strong>.
+
+Según el [comunicado de prensa](L1) de la agencia, los depósitos bancarios que respaldan una stablecoin "no estarán asegurados para los tenedores de stablecoins de forma transferida". La norma entra en vigor el <strong>18 de enero de 2027</strong>, el mismo día que la propia Ley GENIUS.
+
+!takeaways
+- El consejo de la FDIC aprobó su norma final de la Ley GENIUS el 10 de diciembre de 2026. Entra en vigor el 18 de enero de 2027.
+- Las stablecoins de pago no están aseguradas por la FDIC. Los depósitos bancarios que respaldan una stablecoin cuentan como depósitos propios del emisor, no como depósitos asegurados de cada tenedor.
+- Los depósitos tokenizados que cumplen la definición legal de depósito están asegurados como cualquier otro depósito.
+- Los emisores deben reembolsar las monedas en dos días hábiles tras una solicitud válida y mantener activos de reserva identificables.
+
+!figure:fact
+
+## Qué hace la norma
+
+La Ley GENIUS, aprobada en julio de 2025, creó el primer marco federal para las stablecoins de pago, tokens digitales diseñados para mantener un valor estable de $1. Cada regulador bancario redacta sus propias normas bajo esa ley. La Oficina del Contralor de la Moneda (OCC) adoptó su norma final este otoño, y el presidente de la FDIC, Travis Hill, dijo en un [comunicado](L2) que la versión de la FDIC es "en gran medida coherente" con ella.
+
+La norma de la FDIC se aplica a los bancos que supervisa y que quieran emitir stablecoins a través de una filial separada, llamada emisor autorizado de stablecoins de pago. En su [carta a los bancos](L3), la FDIC enumeró los requisitos principales:
+
+- Procedimientos de solicitud para los bancos que quieran aprobación para emitir stablecoins mediante una filial.
+- Activos de reserva identificables, además de normas de capital y de gestión de riesgos adaptadas al tamaño, la complejidad y el riesgo del emisor.
+- Reembolso en dos días hábiles tras una solicitud, una vez que el cliente está dado de alta y se cumplen los requisitos legales, salvo que la FDIC amplíe el plazo.
+- Normas para los bancos que prestan servicios de custodia o salvaguarda relacionados con stablecoins.
+
+!mid_cta
+
+## El tema del seguro, en palabras sencillas
+
+El seguro de la FDIC protege los depósitos bancarios hasta 250.000 dólares por depositante, por banco asegurado y por cada categoría de titularidad de cuenta. Muchos emisores de stablecoins guardan parte de sus reservas como efectivo en bancos. La pregunta abierta era si ese efectivo podía contar como asegurado en nombre de cada persona que tiene la moneda, lo que se conoce como seguro transferido. La respuesta de la FDIC es no: esos depósitos de reserva se tratan como depósitos corporativos del emisor. Si un emisor de stablecoins quiebra, los tenedores no pueden recurrir a la FDIC para recuperar su dinero.
+
+La norma también confirma que un depósito tokenizado, es decir, un depósito bancario normal registrado en una blockchain, recibe el mismo trato de seguro que cualquier otro depósito, siempre que cumpla la definición legal de depósito. La FDIC dijo que el tratamiento del seguro de depósitos "no depende de la tecnología ni del sistema de registro" que use un banco. Hill añadió que la agencia sigue estudiando si serían útiles más orientaciones sobre los depósitos tokenizados.
+
+!figure:compare
+
+## Otros detalles
+
+Según un resumen del memorando del consejo de la FDIC elaborado por [DeFi Prime](L4), los emisores deben tener al menos 5 millones de dólares de capital durante su periodo inicial de operaciones, publicar informes mensuales de reservas examinados por una firma de contabilidad pública registrada y tener un plan escrito para restablecer las reservas si el respaldo cae por debajo de uno a uno. Se mantiene la prohibición de pagar intereses o rendimientos solo por tener una stablecoin de pago. Una vez que la solicitud de un banco está sustancialmente completa, la FDIC tiene 120 días para decidir; si no, la solicitud se considera aprobada.
+
+## Qué significa para los principiantes
+
+Si tienes una stablecoin en dólares como USDC o USDT, piensa en ella como un derecho frente a una empresa privada, no como un depósito bancario. Eso no hace que una stablecoin sea insegura, pero sí significa que la conocida protección de la FDIC no se aplica a tus monedas. Desconfía de cualquier app o anuncio que describa un saldo en stablecoins como "asegurado por la FDIC".
+
+Si compras o guardas stablecoins en un exchange como [Coinbase](REF), lee las condiciones de la plataforma sobre cómo se mantienen esos saldos. Invierte solo dinero que puedas permitirte perder. Esto no es asesoramiento financiero.
+
+## Qué vigilar a continuación
+
+- El 18 de enero de 2027, cuando entran en vigor la Ley GENIUS y la norma de la FDIC.
+- Qué bancos solicitan emitir stablecoins mediante filiales.
+- Cualquier nueva orientación de la FDIC sobre los depósitos tokenizados.
+
+!soft: Contexto: [La OCC investigará la pérdida de paridad de USD1; el presidente de la FDIC sobre quiebras de stablecoins](/articles/occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026)
+
+!end_cta
+
+!disclosure

@@ -6402,7 +6402,104 @@ def thumb_bith_3x_debut():
     ], "note": "Editorial diagram; leverage bars show the daily targets (1x, 2x, 3x), not returns. Trademarks belong to their owners."}
 
 
+
+def thumb_coinbase_quantum_roadmap():
+    """Coinbase-blue 'roadmap' board: official Coinbase icon (Wikimedia Commons, identification only) with the dated
+    targets from Coinbase's Dec. 10, 2026 blog post (100% of stored BTC by Jan. 19, 2027; 85% of all assets by end of
+    Feb. 2027; goal ~100% by end of 2027) and a drawn reusable vs single-use wallet diagram."""
+    cb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/5c/Coinbase_Icon.png", CACHE/"coinbase-icon.png")).convert("RGBA")
+    base = gradient_bg(top=(0, 70, 230), bottom=(4, 16, 60))
+    d = Draw(base)
+    ink, mute, pale, cyan, green, red = (255, 255, 255), (180, 200, 235), (214, 228, 255), (125, 211, 252), (74, 222, 128), (248, 113, 113)
+    d.rounded_rectangle([18, 16, 70, 68], radius=14, fill=(255, 255, 255))
+    paste_contain(base, cb, (20, 18, 48, 48), pad=3)
+    d = Draw(base)
+    d.text((84, 20), "QUANTUM ROADMAP \u00b7 THU., DEC. 10, 2026", font=font(FONT_B, 11), fill=cyan)
+    d.text((84, 38), "Coinbase sets dated targets", font=font(FONT_B, 19), fill=ink)
+    rows = [("Bitcoin stored on Coinbase", "100%", "by Jan. 19, 2027", 1.0, green),
+            ("All assets on Coinbase", "85%", "by end of Feb. 2027", 0.85, cyan),
+            ("All assets (goal)", "~100%", "by end of 2027", 1.0, (147, 197, 253))]
+    y = 88
+    for label, pct, when, frac, col in rows:
+        d.text((18, y), label, font=font(FONT_B, 12), fill=pale)
+        d.text((330, y), when, font=font(FONT_R, 11), fill=mute, anchor="ra")
+        d.rounded_rectangle([18, y + 20, 330, y + 42], radius=10, fill=(20, 40, 95))
+        d.rounded_rectangle([18, y + 20, 18 + int(312 * frac), y + 42], radius=10, fill=col)
+        d.text((26, y + 24), pct, font=font(FONT_B, 13), fill=(4, 16, 60))
+        y += 64
+    # right: reusable vs single-use diagram
+    d.rounded_rectangle([352, 84, 622, 300], radius=16, fill=(8, 28, 88), outline=(59, 91, 170), width=2)
+    d.text((366, 94), "HOW: REUSABLE \u2192 SINGLE-USE", font=font(FONT_B, 10), fill=cyan)
+    d.rounded_rectangle([366, 116, 470, 176], radius=10, fill=(30, 20, 40), outline=red, width=2)
+    d.text((418, 124), "reused", font=font(FONT_B, 12), fill=red, anchor="ma")
+    d.text((418, 142), "address", font=font(FONT_R, 11), fill=pale, anchor="ma")
+    d.text((418, 158), "key revealed", font=font(FONT_R, 10), fill=red, anchor="ma")
+    d.text((490, 136), "\u2192", font=font(FONT_B, 22), fill=ink)
+    for i in range(3):
+        bx = 524 + (i % 2) * 44
+        by = 112 + i * 22
+        d.rounded_rectangle([bx, by, bx + 40, by + 18], radius=5, fill=(16, 60, 50), outline=green, width=2)
+        d.text((bx + 20, by + 3), "1x", font=font(FONT_B, 10), fill=green, anchor="ma")
+    d.text((366, 192), "Each address is spent once,", font=font(FONT_R, 11), fill=pale)
+    d.text((366, 208), "then dropped. The public key", font=font(FONT_R, 11), fill=pale)
+    d.text((366, 224), "stays hidden behind a hash.", font=font(FONT_R, 11), fill=pale)
+    d.text((366, 250), "Customer action needed:", font=font(FONT_B, 11), fill=mute)
+    d.text((366, 268), "none, Coinbase says", font=font(FONT_B, 13), fill=green)
+    d.text((18, 330), "Source: Coinbase blog, Dec. 10, 2026. Logo: Wikimedia Commons, identification only. Diagram by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase_Icon.png", "license": "Logo (identification only)", "url": "https://commons.wikimedia.org/wiki/File:Coinbase_Icon.png", "credit": "Coinbase"},
+        {"file": "Coinbase's product readiness for post quantum and other cryptography updates, Dec. 10, 2026", "license": "Facts cited", "url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates", "credit": "Coinbase"},
+    ], "note": "Editorial diagram; bars show Coinbase's stated targets, not measured progress. Trademarks belong to their owners."}
+
+
+def thumb_fdic_genius_insurance_board():
+    """Mint 'is it insured?' board: FDIC seal (Wikimedia Commons, U.S. government work, public domain) with the two
+    deposit-insurance points from the FDIC's Dec. 10, 2026 final GENIUS Act rule (payment stablecoins not insured, no
+    pass-through on reserve deposits; tokenized deposits treated like other deposits) and its Jan. 18, 2027 effective date."""
+    fdic = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/b/bd/Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", CACHE/"fdic-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(240, 253, 244), bottom=(209, 250, 229))
+    d = Draw(base)
+    ink, mute, green, red, deep = (20, 32, 28), (71, 85, 80), (21, 128, 61), (185, 28, 28), (6, 78, 59)
+    paste_contain(base, fdic, (16, 12, 64, 64), pad=2)
+    d = Draw(base)
+    d.text((90, 20), "FDIC FINAL RULE \u00b7 GENIUS ACT \u00b7 DEC. 10, 2026", font=font(FONT_B, 11), fill=deep)
+    d.text((90, 38), "Is it FDIC insured?", font=font(FONT_B, 21), fill=ink)
+    # left tile: stablecoin
+    d.rounded_rectangle([18, 86, 314, 262], radius=16, fill=(255, 255, 255), outline=(254, 202, 202), width=2)
+    d.ellipse([40, 112, 120, 192], fill=(254, 243, 199), outline=(217, 119, 6), width=4)
+    d.text((80, 136), "$1", font=font(FONT_B, 24), fill=(146, 64, 14), anchor="ma")
+    d.text((136, 112), "Payment", font=font(FONT_B, 15), fill=ink)
+    d.text((136, 132), "stablecoin", font=font(FONT_B, 15), fill=ink)
+    d.text((136, 158), "Bank cash behind it is", font=font(FONT_R, 10), fill=mute)
+    d.text((136, 172), "the issuer's deposit,", font=font(FONT_R, 10), fill=mute)
+    d.text((136, 186), "not passed through", font=font(FONT_R, 10), fill=mute)
+    d.rounded_rectangle([40, 210, 292, 246], radius=10, fill=red)
+    d.text((166, 219), "NOT FDIC INSURED", font=font(FONT_B, 15), fill=(255, 255, 255), anchor="ma")
+    # right tile: tokenized deposit
+    d.rounded_rectangle([326, 86, 622, 262], radius=16, fill=(255, 255, 255), outline=(167, 243, 208), width=2)
+    d.polygon([(348, 136), (388, 112), (428, 136)], fill=(203, 213, 225))
+    for i in range(4):
+        d.rectangle([352 + i * 20, 140, 360 + i * 20, 180], fill=(203, 213, 225))
+    d.rectangle([346, 182, 430, 190], fill=(148, 163, 184))
+    d.text((444, 112), "Tokenized", font=font(FONT_B, 15), fill=ink)
+    d.text((444, 132), "bank deposit", font=font(FONT_B, 15), fill=ink)
+    d.text((444, 158), "A deposit on a ledger", font=font(FONT_R, 10), fill=mute)
+    d.text((444, 172), "is still a deposit if it", font=font(FONT_R, 10), fill=mute)
+    d.text((444, 186), "meets the legal definition", font=font(FONT_R, 10), fill=mute)
+    d.rounded_rectangle([348, 210, 600, 246], radius=10, fill=green)
+    d.text((474, 219), "INSURED LIKE A DEPOSIT", font=font(FONT_B, 14), fill=(255, 255, 255), anchor="ma")
+    d.rounded_rectangle([18, 274, 622, 310], radius=10, fill=deep)
+    d.text((320, 284), "Effective Jan. 18, 2027  \u00b7  Redeem within 2 business days", font=font(FONT_B, 13), fill=(236, 253, 245), anchor="ma")
+    d.text((18, 330), "Source: FDIC press release and FIL, Dec. 10, 2026. Seal: Wikimedia Commons (public domain), identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg", "credit": "FDIC"},
+        {"file": "FDIC Board Approves Final Rule Implementing the GENIUS Act, Dec. 10, 2026", "license": "Public record", "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act", "credit": "FDIC"},
+    ], "note": "Editorial diagram drawn by PlainBTC. Official seal used for identification only."}
+
+
 BUILDERS = {
+    "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026": thumb_coinbase_quantum_roadmap,
+    "fdic-final-genius-act-rule-stablecoins-not-fdic-insured-effective-jan-18-dec-2026": thumb_fdic_genius_insurance_board,
     "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026": thumb_ledger_taproot_address_board,
     "first-3x-leveraged-bitcoin-etf-bith-drops-16-percent-in-debut-dec-2026": thumb_bith_3x_debut,
     "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026": thumb_fed_hike_dec9_btc_slide,

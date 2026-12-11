@@ -42,6 +42,12 @@ Ao configurar uma carteira de autocustódia, você recebe uma <strong>frase de r
 
 Esta é uma questão separada da custódia. Uma <strong>carteira quente</strong> está conectada à internet, como um app de celular ou uma extensão de navegador. Uma <strong>carteira fria</strong> mantém as chaves offline. A carteira de hardware é a opção fria mais comum. O Bitcoin.org descreve as [carteiras de hardware](L7) como um dos métodos mais seguros e adequados para valores maiores, mas avisa que perder o dispositivo sem um backup adequado pode tornar os fundos irrecuperáveis. Carteiras de celular e de computador são mais práticas, mas um celular perdido ou um malware pode colocar os fundos em risco.
 
+## Não reutilize o mesmo endereço
+
+Sempre que você envia moedas a partir de um endereço, a chave pública dele fica visível na blockchain. Usar um único endereço para muitos pagamentos acumula cada vez mais assinaturas sobre a mesma chave. Isso prejudica a sua privacidade e dá mais material a atacantes se algum dia surgir uma falha em uma carteira. A maioria das carteiras modernas cria um endereço de recebimento novo a cada vez, então use-o em vez de compartilhar o mesmo endereço antigo de novo e de novo.
+
+<strong>Atualização, dezembro de 2026:</strong> Duas notícias deste mês mostram por que esse hábito importa. Em 11 de dezembro, a Ledger pediu a usuários de versões antigas do seu app Bitcoin que movessem fundos em Taproot após uma falha que atingia principalmente endereços muito usados ([nossa reportagem](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). E a Coinbase está transferindo o bitcoin que guarda para carteiras de uso único, em que cada endereço envia fundos apenas uma vez, para se proteger de futuros ataques quânticos ([nossa reportagem](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Custódia vs. autocustódia em resumo
 
 - <strong>Quem guarda as chaves:</strong> um provedor custodial as guarda; na autocustódia, é você.

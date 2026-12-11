@@ -1,0 +1,62 @@
+title: FDIC beschließt endgültige GENIUS-Act-Regel: Stablecoins sind nicht FDIC-versichert
+page_title: FDIC-Regel zum GENIUS Act: Stablecoins nicht FDIC-versichert
+description: Die FDIC hat am 10. Dezember ihre endgültige GENIUS-Act-Regel beschlossen. Zahlungs-Stablecoins sind nicht FDIC-versichert, die Bankreserven dahinter bringen Inhabern keinen durchgereichten Schutz, und die Regel gilt ab 18. Januar 2027.
+og_description: Tokenisierte Bankeinlagen bleiben wie jede andere Einlage versichert. Emittenten müssen binnen zwei Geschäftstagen zurücknehmen und Reserven mindestens in Höhe der ausgegebenen Coins halten.
+label: Regulierung
+summary: Die FDIC hat am Donnerstag ihre endgültige Regel für von Banken ausgegebene Stablecoins nach dem GENIUS Act beschlossen. Zahlungs-Stablecoins sind demnach nicht FDIC-versichert, und die Bankeinlagen dahinter bieten Inhabern keinen durchgereichten Schutz. Die Regel tritt am 18. Januar 2027 in Kraft.
+===
+
+Die US-Einlagensicherung Federal Deposit Insurance Corporation (FDIC) hat am Donnerstag, dem 10. Dezember, ihre endgültige Regel für von Banken ausgegebene Stablecoins beschlossen. Sie setzt den GENIUS Act für die von der FDIC beaufsichtigten Banken um, die Zahlungs-Stablecoins über Tochtergesellschaften ausgeben wollen. Und sie stellt für normale Nutzer eines klar: <strong>Zahlungs-Stablecoins sind nicht von der FDIC versichert</strong>.
+
+Laut der [Pressemitteilung](L1) der Behörde sind Bankeinlagen, die einen Stablecoin decken, „für Stablecoin-Inhaber nicht auf Durchleitungsbasis versichert“. Die Regel tritt am <strong>18. Januar 2027</strong> in Kraft, am selben Tag wie der GENIUS Act selbst.
+
+!takeaways
+- Der FDIC-Vorstand hat seine endgültige GENIUS-Act-Regel am 10. Dezember 2026 beschlossen. Sie tritt am 18. Januar 2027 in Kraft.
+- Zahlungs-Stablecoins sind nicht FDIC-versichert. Bankeinlagen, die einen Stablecoin decken, gelten als Einlagen des Emittenten, nicht als versicherte Einlagen der einzelnen Inhaber.
+- Tokenisierte Einlagen, die die gesetzliche Definition einer Einlage erfüllen, sind wie jede andere Einlage versichert.
+- Emittenten müssen Coins binnen zwei Geschäftstagen nach einem gültigen Antrag zurücknehmen und identifizierbare Reservewerte halten.
+
+!figure:fact
+
+## Was die Regel vorsieht
+
+Der im Juli 2025 erlassene GENIUS Act schuf den ersten bundesweiten Rahmen für Zahlungs-Stablecoins, also digitale Token, die einen stabilen Wert von 1 Dollar halten sollen. Jede Bankaufsicht schreibt auf dieser Grundlage eigene Regeln. Das Office of the Comptroller of the Currency (OCC) hat seine endgültige Regel in diesem Herbst beschlossen, und FDIC-Chef Travis Hill sagte in einer [Erklärung](L2), die FDIC-Fassung sei damit „weitgehend vereinbar“.
+
+Die FDIC-Regel gilt für von ihr beaufsichtigte Banken, die Stablecoins über eine eigene Tochtergesellschaft ausgeben wollen, einen sogenannten zugelassenen Emittenten von Zahlungs-Stablecoins. In ihrem [Schreiben an die Banken](L3) nannte die FDIC die wichtigsten Anforderungen:
+
+- Antragsverfahren für Banken, die Stablecoins über eine Tochter ausgeben wollen.
+- Identifizierbare Reservewerte sowie Kapital- und Risikomanagementstandards, die auf Größe, Komplexität und Risiko des Emittenten zugeschnitten sind.
+- Rücknahme binnen zwei Geschäftstagen nach einem Antrag, sobald der Kunde aufgenommen ist und die gesetzlichen Anforderungen erfüllt sind, sofern die FDIC die Frist nicht verlängert.
+- Regeln für Banken, die Verwahr- oder Aufbewahrungsdienste rund um Stablecoins anbieten.
+
+!mid_cta
+
+## Die Versicherungsfrage, einfach erklärt
+
+Die FDIC-Versicherung schützt Bankeinlagen bis 250.000 Dollar pro Einleger, pro versicherter Bank und pro Kontoeigentumskategorie. Viele Stablecoin-Emittenten halten einen Teil ihrer Reserven als Bargeld bei Banken. Offen war, ob dieses Geld im Namen jedes einzelnen Coin-Inhabers als versichert gelten kann, die sogenannte Durchleitungsversicherung. Die Antwort der FDIC lautet Nein: Diese Reserveeinlagen gelten als Unternehmenseinlagen des Emittenten. Geht ein Stablecoin-Emittent pleite, können sich Inhaber nicht an die FDIC wenden, um entschädigt zu werden.
+
+Die Regel bestätigt außerdem, dass eine tokenisierte Einlage, also eine normale Bankeinlage, die auf einer Blockchain erfasst ist, versicherungsrechtlich wie jede andere Einlage behandelt wird, sofern sie die gesetzliche Definition einer Einlage erfüllt. Die Behandlung durch die Einlagensicherung hänge „nicht von der Technologie oder der Buchführung“ einer Bank ab, so die FDIC. Hill fügte hinzu, die Behörde prüfe noch, ob weitere Leitlinien zu tokenisierten Einlagen sinnvoll wären.
+
+!figure:compare
+
+## Weitere Details
+
+Laut einer Zusammenfassung des FDIC-Vorstandsmemorandums von [DeFi Prime](L4) müssen Emittenten in der Anfangsphase mindestens 5 Millionen Dollar Kapital halten, monatliche Reserveberichte veröffentlichen, die von einer registrierten Wirtschaftsprüfungsgesellschaft geprüft werden, und einen schriftlichen Plan zur Wiederherstellung der Reserven haben, falls die Deckung unter eins zu eins fällt. Das Verbot, Zinsen oder Rendite allein für das Halten eines Zahlungs-Stablecoins zu zahlen, bleibt bestehen. Ist der Antrag einer Bank im Wesentlichen vollständig, hat die FDIC 120 Tage Zeit für eine Entscheidung, sonst gilt der Antrag als genehmigt.
+
+## Was das für Einsteiger bedeutet
+
+Wenn Sie einen Dollar-Stablecoin wie USDC oder USDT halten, betrachten Sie ihn als Forderung gegen ein Privatunternehmen, nicht als Bankeinlage. Das macht einen Stablecoin nicht unsicher, aber der bekannte FDIC-Schutz gilt für Ihre Coins nicht. Seien Sie skeptisch bei jeder App oder Werbung, die ein Stablecoin-Guthaben als „FDIC-versichert“ bezeichnet.
+
+Wenn Sie Stablecoins über eine Börse wie [Coinbase](REF) kaufen oder halten, lesen Sie die Bedingungen der Plattform dazu, wie diese Guthaben verwahrt werden. Investieren Sie nur Geld, dessen Verlust Sie verkraften können. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Den 18. Januar 2027, wenn der GENIUS Act und die FDIC-Regel in Kraft treten.
+- Welche Banken beantragen, Stablecoins über Tochtergesellschaften auszugeben.
+- Weitere Leitlinien der FDIC zu tokenisierten Einlagen.
+
+!soft: Hintergrund: [OCC prüft USD1-Entkopplung; FDIC-Chef zu Stablecoin-Pleiten](/articles/occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026)
+
+!end_cta
+
+!disclosure

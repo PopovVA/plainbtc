@@ -42,6 +42,12 @@ Kendi saklama cüzdanı kurduğunuzda bir <strong>kurtarma ifadesi</strong> alı
 
 Bu, saklama sorusundan ayrı bir konudur. <strong>Sıcak cüzdan</strong> telefon uygulaması veya tarayıcı eklentisi gibi internete bağlıdır. <strong>Soğuk cüzdan</strong> anahtarları çevrimdışı tutar. Donanım cüzdanı en yaygın soğuk seçenektir. Bitcoin.org, [donanım cüzdanlarını](L7) en güvenli yöntemlerden biri ve büyük tutarlar için uygun olarak tanımlar; ancak cihazı uygun bir yedek olmadan kaybetmenin parayı kurtarılamaz hâle getirebileceği konusunda uyarır. Mobil ve masaüstü cüzdanlar daha pratiktir, ama kaybolan bir telefon ya da kötü amaçlı yazılım parayı riske atabilir.
 
+## Aynı adresi tekrar tekrar kullanmayın
+
+Bir adresten her coin gönderdiğinizde o adresin açık anahtarı blokzincirde görünür hale gelir. Tek bir adresi birçok ödeme için kullanmak, aynı anahtar üzerinde giderek daha fazla imza birikmesine yol açar. Bu gizliliğinize zarar verir ve bir cüzdanda günün birinde açık bulunursa saldırganlara daha fazla malzeme sağlar. Çoğu modern cüzdan her seferinde sizin için yeni bir alım adresi oluşturur; aynı eski adresi tekrar tekrar paylaşmak yerine onu kullanın.
+
+<strong>Güncelleme, Aralık 2026:</strong> Bu ayki iki haber bu alışkanlığın neden önemli olduğunu gösteriyor. 11 Aralık'ta Ledger, ağırlıklı olarak yoğun kullanılan adresleri etkileyen bir açığın ardından Bitcoin uygulamasının eski sürümlerini kullananlardan Taproot fonlarını taşımalarını istedi ([haberimiz](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). Coinbase ise gelecekteki kuantum saldırılarına karşı önlem olarak sakladığı bitcoin'leri, her adresten yalnızca bir kez gönderim yapılan tek kullanımlık cüzdanlara taşıyor ([haberimiz](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Emanetçi ve kendi saklama bir bakışta
 
 - <strong>Anahtarları kim tutar:</strong> emanetçi sağlayıcı tutar; kendi saklamada siz tutarsınız.

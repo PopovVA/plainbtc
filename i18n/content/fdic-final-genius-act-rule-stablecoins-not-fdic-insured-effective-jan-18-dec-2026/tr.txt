@@ -1,0 +1,62 @@
+title: FDIC, GENIUS Yasası nihai kuralını onayladı: stablecoin'ler FDIC sigortalı değil
+page_title: FDIC'nin GENIUS Yasası kuralı: stablecoin'ler FDIC sigortalı değil
+description: FDIC, 10 Aralık'ta GENIUS Yasası nihai kuralını onayladı. Ödeme stablecoin'leri FDIC sigortalı değil, arkalarındaki banka rezervleri sahiplere aktarılan bir güvence sağlamıyor ve kural 18 Ocak 2027'de yürürlüğe giriyor.
+og_description: Tokenize banka mevduatları diğer mevduatlar gibi sigortalı olmaya devam ediyor. İhraççılar iki iş günü içinde geri ödeme yapmalı ve en az ihraç ettikleri coin kadar rezerv tutmalı.
+label: Düzenleme
+summary: FDIC perşembe günü GENIUS Yasası kapsamında bankaların ihraç ettiği stablecoin'ler için nihai kuralını onayladı. Kurala göre ödeme stablecoin'leri FDIC sigortalı değil ve onları destekleyen banka mevduatları sahiplere aktarılan bir güvence sağlamıyor. Kural 18 Ocak 2027'de yürürlüğe giriyor.
+===
+
+ABD Federal Mevduat Sigorta Kurumu (FDIC), 10 Aralık perşembe günü bankaların ihraç ettiği stablecoin'lere yönelik nihai kuralını onayladı. Kural, FDIC'nin denetlediği ve bağlı şirketler aracılığıyla ödeme stablecoin'i çıkarmak isteyen bankalar için GENIUS Yasası'nı hayata geçiriyor. Sıradan kullanıcılar için de bir noktayı netleştiriyor: <strong>ödeme stablecoin'leri FDIC tarafından sigortalanmıyor</strong>.
+
+Kurumun [basın açıklamasına](L1) göre bir stablecoin'i destekleyen banka mevduatları "stablecoin sahiplerine aktarım esasıyla sigortalı olmayacak". Kural, GENIUS Yasası'nın kendisiyle aynı gün, <strong>18 Ocak 2027</strong>'de yürürlüğe giriyor.
+
+!takeaways
+- FDIC yönetim kurulu, GENIUS Yasası nihai kuralını 10 Aralık 2026'da onayladı. Kural 18 Ocak 2027'de yürürlüğe giriyor.
+- Ödeme stablecoin'leri FDIC sigortalı değil. Bir stablecoin'i destekleyen banka mevduatları, her bir sahibin sigortalı mevduatı değil, ihraççının kendi mevduatı sayılıyor.
+- Mevduatın yasal tanımını karşılayan tokenize mevduatlar, diğer tüm mevduatlar gibi sigortalı.
+- İhraççılar geçerli bir talepten sonra iki iş günü içinde coin'leri geri ödemeli ve tanımlanabilir rezerv varlıkları tutmalı.
+
+!figure:fact
+
+## Kural ne getiriyor?
+
+Temmuz 2025'te yasalaşan GENIUS Yasası, sabit 1 dolar değerini korumak üzere tasarlanmış dijital tokenlar olan ödeme stablecoin'leri için ilk federal çerçeveyi oluşturdu. Her bankacılık düzenleyicisi bu yasa kapsamında kendi kurallarını yazıyor. Para Denetim Ofisi (OCC) nihai kuralını bu sonbaharda kabul etti; FDIC Başkanı Travis Hill de bir [açıklamada](L2) FDIC'nin versiyonunun onunla "büyük ölçüde tutarlı" olduğunu söyledi.
+
+FDIC kuralı, kurumun denetlediği ve stablecoin'leri izinli ödeme stablecoin ihraççısı denen ayrı bir bağlı şirket üzerinden çıkarmak isteyen bankaları kapsıyor. FDIC, [bankalara gönderdiği mektupta](L3) başlıca şartları şöyle sıraladı:
+
+- Bağlı şirket aracılığıyla stablecoin çıkarmak için onay isteyen bankalara yönelik başvuru prosedürleri.
+- Tanımlanabilir rezerv varlıkları ile ihraççının büyüklüğüne, karmaşıklığına ve risk profiline göre ayarlanmış sermaye ve risk yönetimi standartları.
+- Müşteri kaydı tamamlanıp yasal şartlar karşılandıktan sonra, FDIC süreyi uzatmadıkça, talebin ardından iki iş günü içinde geri ödeme.
+- Stablecoin'lerle ilgili saklama veya muhafaza hizmeti veren bankalar için kurallar.
+
+!mid_cta
+
+## Sigorta meselesi, sade bir dille
+
+FDIC sigortası, banka mevduatlarını mevduat sahibi başına, sigortalı banka başına ve her hesap sahipliği kategorisi için 250.000 dolara kadar korur. Birçok stablecoin ihraççısı rezervlerinin bir kısmını bankalarda nakit olarak tutuyor. Açık soru, bu paranın coin'i tutan her kişi adına sigortalı sayılıp sayılamayacağıydı; buna aktarımlı sigorta deniyor. FDIC'nin cevabı hayır: bu rezerv mevduatları ihraççının kurumsal mevduatı olarak kabul ediliyor. Bir stablecoin ihraççısı batarsa, sahipler zararlarını karşılatmak için FDIC'ye başvuramaz.
+
+Kural ayrıca tokenize bir mevduatın, yani blokzincire kaydedilmiş sıradan bir banka mevduatının, mevduatın yasal tanımını karşıladığı sürece diğer tüm mevduatlarla aynı sigorta muamelesini gördüğünü teyit ediyor. FDIC, mevduat sigortası muamelesinin bir bankanın kullandığı "teknolojiye veya kayıt yöntemine bağlı olmadığını" söyledi. Hill, kurumun tokenize mevduatlar konusunda ek rehberliğin faydalı olup olmayacağını hâlâ değerlendirdiğini ekledi.
+
+!figure:compare
+
+## Diğer ayrıntılar
+
+[DeFi Prime](L4)'ın FDIC yönetim kurulu memorandumuna dair özetine göre ihraççılar, ilk faaliyet döneminde en az 5 milyon dolar sermaye tutmalı, kayıtlı bir bağımsız denetim şirketinin incelediği aylık rezerv raporları yayımlamalı ve karşılık bire bir oranın altına düşerse rezervleri yeniden tamamlamak için yazılı bir plana sahip olmalı. Bir ödeme stablecoin'ini yalnızca elde tuttuğu için faiz ya da getiri ödeme yasağı sürüyor. Bir bankanın başvurusu esas itibarıyla tamamlandığında FDIC'nin karar vermek için 120 günü var; aksi halde başvuru onaylanmış sayılıyor.
+
+## Yeni başlayanlar için ne anlama geliyor?
+
+USDC ya da USDT gibi bir dolar stablecoin'i tutuyorsanız, onu bir banka mevduatı olarak değil, özel bir şirket üzerindeki bir alacak olarak düşünün. Bu, stablecoin'i güvensiz yapmaz, ama alışılmış FDIC korumasının coin'leriniz için geçerli olmadığı anlamına gelir. Bir stablecoin bakiyesini "FDIC sigortalı" diye tanıtan her uygulamaya ya da reklama şüpheyle yaklaşın.
+
+[Coinbase](REF) gibi bir borsada stablecoin alıyor ya da tutuyorsanız, platformun bu bakiyelerin nasıl tutulduğuna dair kendi şartlarını okuyun. Yalnızca kaybetmeyi göze alabileceğiniz parayı yatırın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli?
+
+- GENIUS Yasası ile FDIC kuralının yürürlüğe gireceği 18 Ocak 2027.
+- Hangi bankaların bağlı şirketler aracılığıyla stablecoin çıkarmak için başvuracağı.
+- FDIC'nin tokenize mevduatlarla ilgili olası ek rehberliği.
+
+!soft: Arka plan: [OCC, USD1'in sabitten kopmasını inceleyecek; FDIC başkanı stablecoin iflasları üzerine](/articles/occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026)
+
+!end_cta
+
+!disclosure

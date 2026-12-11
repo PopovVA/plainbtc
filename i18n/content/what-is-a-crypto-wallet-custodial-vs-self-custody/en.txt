@@ -42,6 +42,12 @@ When you set up a self-custody wallet you receive a <strong>recovery phrase</str
 
 This is a separate question from custody. A <strong>hot wallet</strong> is connected to the internet, like a phone app or browser extension. A <strong>cold wallet</strong> keeps the keys offline. A hardware wallet is the most common cold option. Bitcoin.org describes [hardware wallets](L7) as one of the most secure methods and well suited to larger amounts, but warns that losing the device without a proper backup can make funds unrecoverable. Mobile and desktop wallets are handier, but a lost phone or malware can put funds at risk.
 
+## Don't reuse the same address
+
+Every time you send coins from an address, its public key becomes visible on the blockchain. Reusing one address for many payments piles more and more signatures onto the same key. That hurts your privacy, and it gives attackers more to work with if a flaw is ever found in a wallet. Most modern wallets create a fresh receiving address for you each time, so use it instead of sharing one old address again and again.
+
+<strong>Update, December 2026:</strong> Two stories this month show why this habit matters. On Dec. 11, Ledger told users of older versions of its Bitcoin app to move Taproot funds after a flaw that mainly hit heavily used addresses ([our report](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026)). And Coinbase is moving the bitcoin it stores to single-use wallets, where each address is spent from only once, to guard against future quantum attacks ([our report](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026)).
+
 ## Custodial vs. self-custody at a glance
 
 - <strong>Who holds the keys:</strong> a custodial provider holds them; in self-custody you do.

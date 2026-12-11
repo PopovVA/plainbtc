@@ -1,0 +1,62 @@
+title: FDIC finalizes GENIUS Act stablecoin rule: stablecoins are not FDIC insured
+page_title: FDIC GENIUS Act rule: stablecoins are not FDIC insured
+description: The FDIC approved its final GENIUS Act rule on Dec. 10. Payment stablecoins are not FDIC insured, bank reserves behind them get no pass-through coverage, and the rule takes effect Jan. 18, 2027.
+og_description: Tokenized bank deposits stay insured like any other deposit. Issuers must redeem within two business days and hold reserves at least equal to the coins they issue.
+label: Regulation
+summary: The FDIC approved its final rule for bank-issued stablecoins under the GENIUS Act on Thursday. It says payment stablecoins are not FDIC insured and bank deposits backing them get no pass-through coverage for holders. The rule takes effect on Jan. 18, 2027.
+===
+
+The Federal Deposit Insurance Corporation (FDIC) approved its final rule for bank-issued stablecoins on Thursday, Dec. 10. The rule puts the GENIUS Act into practice for banks the FDIC supervises that want to issue payment stablecoins through subsidiaries. It also makes one point clear for ordinary users: <strong>payment stablecoins are not insured by the FDIC</strong>.
+
+According to the agency's [press release](L1), bank deposits that back a stablecoin "will not be insured to stablecoin holders on a pass-through basis." The rule takes effect on <strong>Jan. 18, 2027</strong>, the same day as the GENIUS Act itself.
+
+!takeaways
+- The FDIC board approved its final GENIUS Act rule on Dec. 10, 2026. It takes effect on Jan. 18, 2027.
+- Payment stablecoins are not FDIC insured. Bank deposits that back a stablecoin count as the issuer's own deposits, not as insured deposits of each coin holder.
+- Tokenized deposits that meet the legal definition of a deposit are insured like any other deposit.
+- Issuers must redeem coins within two business days of a valid request and hold identifiable reserve assets.
+
+!figure:fact
+
+## What the rule does
+
+The GENIUS Act, enacted in July 2025, created the first federal framework for payment stablecoins, digital tokens designed to hold a steady $1 value. Each banking regulator writes its own rules under the law. The Office of the Comptroller of the Currency adopted its final rule this fall, and FDIC Chairman Travis Hill said in a [statement](L2) that the FDIC's version is "largely consistent" with it.
+
+The FDIC rule covers banks it supervises that want to issue stablecoins through a separate subsidiary, called a permitted payment stablecoin issuer. In its [letter to banks](L3), the FDIC listed the main requirements:
+
+- Application procedures for banks that want approval to issue stablecoins through a subsidiary.
+- Identifiable reserve assets, plus capital and risk management standards tailored to the issuer's size, complexity and risk.
+- Redemption within two business days after a request, once the customer is onboarded and legal requirements are met, unless the FDIC extends the timeframe.
+- Rules for banks that provide custody or safekeeping services related to stablecoins.
+
+!mid_cta
+
+## The insurance point, in plain English
+
+FDIC insurance protects bank deposits up to $250,000 per depositor, per insured bank, for each account ownership category. Many stablecoin issuers keep part of their reserves as cash in banks. The open question was whether that cash could count as insured on behalf of each person who holds the coin, which is known as pass-through insurance. The FDIC's answer is no: those reserve deposits are treated as corporate deposits of the issuer. If a stablecoin issuer fails, holders cannot turn to the FDIC to be made whole.
+
+The rule also confirms that a tokenized deposit, meaning a regular bank deposit recorded on a blockchain, gets the same insurance treatment as any other deposit, as long as it meets the legal definition of a deposit. The FDIC said deposit insurance treatment "does not depend on the technology or recordkeeping" a bank uses. Hill added that the agency is still considering whether more guidance on tokenized deposits would help.
+
+!figure:compare
+
+## Other details
+
+According to a summary of the FDIC board memorandum by [DeFi Prime](L4), issuers must hold at least $5 million in capital during their initial operating period, publish monthly reserve reports examined by a registered public accounting firm, and keep a written plan for restoring reserves if backing falls below one-to-one. The ban on paying interest or yield just for holding a payment stablecoin stays in place. Once a bank's application is substantially complete, the FDIC has 120 days to decide, or the application is deemed approved.
+
+## What this means for beginners
+
+If you hold a dollar stablecoin such as USDC or USDT, think of it as a claim on a private company, not as a bank deposit. That does not make a stablecoin unsafe, but it does mean the familiar FDIC protection does not apply to your coins. Be skeptical of any app or ad that describes a stablecoin balance as "FDIC insured."
+
+If you buy or hold stablecoins on an exchange such as [Coinbase](REF), read the platform's own terms on how those balances are held. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Jan. 18, 2027, when the GENIUS Act and the FDIC rule take effect.
+- Which banks apply to issue stablecoins through subsidiaries.
+- Any further FDIC guidance on tokenized deposits.
+
+!soft: Background: [OCC to look into USD1 depeg; FDIC chair on stablecoin failures](/articles/occ-to-look-into-usd1-depeg-fdic-stablecoin-failures-deposit-insurance-dec-2026)
+
+!end_cta
+
+!disclosure

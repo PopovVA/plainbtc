@@ -1,0 +1,65 @@
+title: Coinbase sets Jan. 19 target to make all the bitcoin it stores quantum-resistant
+page_title: Coinbase sets Jan. 19 quantum target for stored bitcoin
+description: Coinbase says 100% of the bitcoin stored on its platform will be resistant to quantum and other known cryptographic attacks by Jan. 19, 2027, and 85% of all assets by end of February.
+og_description: The exchange is moving from reusable to single-use wallets and warns of large onchain transfers from its known wallets. Customers do not need to do anything, Coinbase says.
+label: Security
+summary: Coinbase said on Thursday that all the bitcoin it stores will be resistant to quantum and other known cryptographic attacks by Jan. 19, 2027, with 85% of all assets by the end of February. The fix is a move to single-use wallets, and customers need not act.
+===
+
+Coinbase said on Thursday, Dec. 10, that all the bitcoin stored on its platform will be resistant to quantum and other known cryptographic attacks by <strong>Jan. 19, 2027</strong>. In a [blog post](L1), the U.S. crypto exchange said it expects 85% of all assets it holds to reach the same level by the end of February 2027, and it set a goal of getting as close to 100% of assets as possible by the end of 2027.
+
+"There is no immediate risk, but the time to update is now," Coinbase wrote. It said customers who keep crypto on Coinbase do not need to take any action.
+
+!takeaways
+- Coinbase says 100% of the bitcoin it stores will be resistant to quantum and other known cryptographic attacks by Jan. 19, 2027.
+- It targets 85% of all assets on the platform by the end of February 2027 and as close to 100% as possible by the end of 2027.
+- The fix is a move from reusable wallets to single-use wallets, not new cryptography. Customers do not need to act.
+- Expect large onchain transfers from known Coinbase wallets; Coinbase says they are part of the upgrade.
+
+!figure:fact
+
+## What Coinbase is changing
+
+Many bitcoin addresses show only a scrambled fingerprint (a hash) of the public key until coins are spent from them. Once an address sends coins, its public key becomes visible on the blockchain. A large enough quantum computer, which does not exist today, could in theory work backward from a visible public key to the private key. Coinbase said the same hiding trick also protects keys against "the latest AI findings" that the NSA, CISA and the White House flagged on Dec. 2.
+
+So Coinbase is switching from reusable wallets to <strong>single-use wallets</strong>. Each address is spent from once and then dropped, so coins do not sit behind a public key that has already been revealed. Chief Security Officer Jeff Lunglhofer wrote on X that the work begins with "rotating Bitcoin cold wallets to single-use keys," [Unchained](L2) reported. Coinbase said most of the bitcoin it stores already sits on addresses whose public keys have never been disclosed.
+
+The company chose its words carefully. "Resistant" here means mitigations "without using full post-quantum cryptography," the blog post said. A full fix needs blockchains such as Bitcoin to adopt new signature schemes, and Coinbase said its vaults are being upgraded to support those schemes once networks switch.
+
+!mid_cta
+
+## The schedule, step by step
+
+- <strong>Dec. 4:</strong> Coinbase began upgrading its bitcoin wallets.
+- <strong>Dec. 14:</strong> Work starts on Bitcoin Cash, Dash, Dogecoin, Litecoin and Zcash, with a goal to finish by Feb. 28, 2027.
+- <strong>Dec. 16:</strong> More bitcoin wallets start rotating, including those of Prime Vault institutional clients.
+- <strong>Jan. 6:</strong> Work starts on non-staked ETH, USDC and other tokens on Ethereum, Base, XRP, Avalanche, Polygon and Arbitrum, also due by Feb. 28.
+- <strong>Jan. 19:</strong> The bitcoin migration should be complete.
+
+Staked assets come later. Coinbase said it is working with network foundations and will move its staking operations when each network is ready. It has also joined a Solana post-quantum working group. The company noted that its 100% goal depends on protocol readiness and on whether Prime and institutional clients opt out.
+
+!figure:timeline
+
+## Why it matters
+
+Coinbase held about 3 million bitcoin for customers as of Sept. 30, 2026, according to its latest quarterly filing, [Cointelegraph](L3) reported. That makes its wallets some of the most closely watched on the blockchain. Coinbase warned that people "will see large BTC and other asset movements onchain from known Coinbase wallets" and called those moves "normal, secure and part of executing upgrades." In other words, a big transfer out of a Coinbase wallet in the coming weeks is not, by itself, a sign of customers rushing for the exit.
+
+The plan comes a week after CEO Brian Armstrong declared a companywide "Code Red" over new cryptographic threats. Other exchanges are moving too: Bybit said it aims to complete its move to post-quantum cryptography by the end of the third quarter of 2027, Cointelegraph reported. On the protocol side, nine Bitcoin developers have committed to publishing draft proposals for quantum-resistant transactions by the end of January, [Decrypt](L4) reported.
+
+## What this means for beginners
+
+If your crypto sits in a Coinbase account, Coinbase says there is nothing to do. Be wary of anyone who contacts you about a "quantum upgrade" and asks you to move funds, click a link or share a recovery phrase. Coinbase's post says no customer action is needed, so messages like that are likely scams.
+
+If you hold bitcoin in your own wallet, a simple habit follows the same idea: use a fresh receiving address each time and avoid reusing one address for many payments. Most modern wallets do this for you. If you are just starting out, a regulated exchange such as [Coinbase](REF) handles key management for you while you learn. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Whether Coinbase meets the Jan. 19 bitcoin target and the end-of-February target for 85% of assets.
+- The draft quantum-resistant proposals Bitcoin developers plan to publish by the end of January.
+- Updates on staked assets and hot wallets, which Coinbase said it will share as plans are confirmed.
+
+!soft: Background: [Is Coinbase safe for beginners?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure

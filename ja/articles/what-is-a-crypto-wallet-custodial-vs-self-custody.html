@@ -321,6 +321,9 @@
 
       <h2>ホットウォレットとコールドウォレット</h2>
       <p>これは保管形態（カストディ）とは別の話です。<strong>ホットウォレット</strong>は、スマホアプリやブラウザ拡張機能のようにインターネットに接続されています。<strong>コールドウォレット</strong>は鍵をオフラインで保管します。最も一般的なコールドの選択肢はハードウェアウォレットです。Bitcoin.orgは<a href="https://bitcoin.org/en/choose-your-wallet" target="_blank" rel="noopener">ハードウェアウォレット</a>を最も安全な方法のひとつで、大きな金額に向くと説明する一方、適切なバックアップなしに端末を失うと資金が回復不能になりうると警告しています。モバイルやデスクトップのウォレットは手軽ですが、スマホの紛失やマルウェアで資金が危険にさらされることがあります。</p>
+      <h2>同じアドレスを使い回さない</h2>
+      <p>アドレスからコインを送るたびに、そのアドレスの公開鍵がブロックチェーン上で見えるようになる。1つのアドレスを多くの支払いに使い回すと、同じ鍵にどんどん署名が積み重なっていく。これはプライバシーを損ない、いつかウォレットに欠陥が見つかった場合に攻撃者へより多くの手がかりを与えることになる。最近のウォレットの多くは受け取りのたびに新しいアドレスを作ってくれるので、同じ古いアドレスを何度も共有せず、新しいアドレスを使おう。</p>
+      <p><strong>2026年12月の更新：</strong>今月の2つのニュースが、この習慣の大切さを示している。Ledgerは12月11日、主に頻繁に使われたアドレスに影響する欠陥を受けて、古いバージョンのBitcoinアプリの利用者にTaprootの資金を移すよう求めた（<a href="/ja/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026">関連記事</a>）。またCoinbaseは将来の量子攻撃に備え、保管するビットコインを、各アドレスから一度しか送金しない使い捨てウォレットへ移している（<a href="/ja/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026">関連記事</a>）。</p>
       <h2>カストディアルとセルフカストディの比較</h2>
       <ul>
         <li><strong>鍵を持つのは誰か：</strong>カストディアルでは事業者、セルフカストディではあなたです。</li>
@@ -406,6 +409,8 @@
 <aside class="related" aria-label="関連記事">
         <h2>関連記事</h2>
         <ul>
+          <li><a href="/ja/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026">Coinbase、保管する全ビットコインを1月19日までに量子攻撃に耐える状態へ</a></li>
+          <li><a href="/ja/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026">Ledger、旧版Bitcoinアプリのタップルート脆弱性を認め、該当ユーザーに資金の即日移動を呼びかけ</a></li>
           <li><a href="/ja/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026">イーサリアム財団、BN254曲線は安全でないと警告　Tornado CashのETHプールから約12,926 ETHが流出</a></li>
           <li><a href="/ja/articles/coldcard-postmortem-weak-seeds-bitcoin-thefts-nov-2026">Coldcardのメーカーが事後調査報告書を公表、弱い復元フレーズで約1,779 BTCが盗まれる、端末のハッキングはなし</a></li>
           <li><a href="/ja/articles/bitcoin-61500-abraxas-capital-1-billion-btc-off-exchanges-nov-2026">ビットコイン、6万1500ドル台に上昇　ある運用会社が取引所から10億ドル分のビットコインを引き出したとの追跡データも</a></li>

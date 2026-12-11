@@ -1,0 +1,65 @@
+title: Coinbase vise le 19 janvier pour rendre résistants aux attaques quantiques tous les bitcoins qu'elle conserve
+page_title: Coinbase fixe au 19 janvier son objectif quantique pour ses bitcoins
+description: Coinbase affirme que 100 % des bitcoins conservés sur sa plateforme résisteront aux attaques quantiques et aux autres attaques cryptographiques connues d'ici le 19 janvier 2027, et 85 % de tous les actifs d'ici fin février.
+og_description: La plateforme passe de portefeuilles réutilisables à des portefeuilles à usage unique et prévient de gros transferts on-chain depuis ses portefeuilles connus. Les clients n'ont rien à faire, selon Coinbase.
+label: Sécurité
+summary: Coinbase a indiqué jeudi que tous les bitcoins qu'elle conserve résisteront aux attaques quantiques et aux autres attaques cryptographiques connues d'ici le 19 janvier 2027, et 85 % de tous les actifs d'ici fin février. La solution consiste à passer à des portefeuilles à usage unique, et les clients n'ont rien à faire.
+===
+
+Coinbase a indiqué le jeudi 10 décembre que tous les bitcoins conservés sur sa plateforme résisteront aux attaques quantiques et aux autres attaques cryptographiques connues d'ici le <strong>19 janvier 2027</strong>. Dans un [billet de blog](L1), la plateforme américaine dit s'attendre à ce que 85 % de tous les actifs qu'elle détient atteignent le même niveau d'ici fin février 2027, et s'est fixé pour objectif de s'approcher le plus possible de 100 % des actifs d'ici fin 2027.
+
+« Il n'y a pas de risque immédiat, mais c'est maintenant qu'il faut faire la mise à jour », a écrit Coinbase. L'entreprise précise que les clients qui conservent leurs cryptos sur Coinbase n'ont rien à faire.
+
+!takeaways
+- Coinbase affirme que 100 % des bitcoins qu'elle conserve résisteront aux attaques quantiques et aux autres attaques cryptographiques connues d'ici le 19 janvier 2027.
+- Elle vise 85 % de tous les actifs de la plateforme d'ici fin février 2027 et le plus près possible de 100 % d'ici fin 2027.
+- La solution consiste à passer de portefeuilles réutilisables à des portefeuilles à usage unique, sans nouvelle cryptographie. Les clients n'ont rien à faire.
+- Attendez-vous à de gros transferts on-chain depuis des portefeuilles connus de Coinbase ; selon l'entreprise, ils font partie de la mise à niveau.
+
+!figure:fact
+
+## Ce que Coinbase change
+
+Beaucoup d'adresses bitcoin n'affichent qu'une empreinte brouillée (un hash) de la clé publique tant qu'aucune pièce n'en est partie. Dès qu'une adresse envoie des fonds, sa clé publique devient visible sur la blockchain. Un ordinateur quantique assez puissant, qui n'existe pas aujourd'hui, pourrait en théorie retrouver la clé privée à partir d'une clé publique visible. Coinbase indique que cette même technique de dissimulation protège aussi contre « les dernières découvertes liées à l'IA » signalées le 2 décembre par la NSA, la CISA et la Maison-Blanche.
+
+Coinbase passe donc de portefeuilles réutilisables à des <strong>portefeuilles à usage unique</strong>. Chaque adresse n'envoie des fonds qu'une fois, puis est abandonnée, si bien que les pièces ne restent pas derrière une clé publique déjà révélée. Le directeur de la sécurité, Jeff Lunglhofer, a écrit sur X que le travail commence par « la rotation des portefeuilles froids bitcoin vers des clés à usage unique », rapporte [Unchained](L2). Coinbase affirme que la plupart des bitcoins qu'elle conserve se trouvent déjà sur des adresses dont la clé publique n'a jamais été révélée.
+
+L'entreprise a pesé ses mots. « Résistant » désigne ici des mesures d'atténuation « sans recourir à une cryptographie post-quantique complète », précise le billet. Une vraie solution suppose que des blockchains comme Bitcoin adoptent de nouveaux schémas de signature, et Coinbase dit mettre à niveau ses coffres pour les prendre en charge dès que les réseaux basculeront.
+
+!mid_cta
+
+## Le calendrier, étape par étape
+
+- <strong>4 décembre :</strong> Coinbase a commencé à mettre à niveau ses portefeuilles bitcoin.
+- <strong>14 décembre :</strong> début des travaux pour Bitcoin Cash, Dash, Dogecoin, Litecoin et Zcash, avec un objectif de fin au 28 février 2027.
+- <strong>16 décembre :</strong> rotation d'autres portefeuilles bitcoin, dont ceux des clients institutionnels de Prime Vault.
+- <strong>6 janvier :</strong> début des travaux pour l'ETH non staké, l'USDC et d'autres jetons sur Ethereum, Base, XRP, Avalanche, Polygon et Arbitrum, également avant le 28 février.
+- <strong>19 janvier :</strong> la migration des bitcoins devrait être terminée.
+
+Les actifs stakés viendront plus tard. Coinbase dit travailler avec les fondations des réseaux et déplacera ses opérations de staking quand chaque réseau sera prêt. Elle a aussi rejoint un groupe de travail post-quantique de Solana. L'entreprise note que son objectif de 100 % dépend de l'état de préparation des protocoles et du choix éventuel des clients Prime et institutionnels de se retirer.
+
+!figure:timeline
+
+## Pourquoi c'est important
+
+Coinbase détenait environ 3 millions de bitcoins pour ses clients au 30 septembre 2026, selon son dernier rapport trimestriel, rapporte [Cointelegraph](L3). Ses portefeuilles comptent donc parmi les plus surveillés de la blockchain. Coinbase prévient que l'on « verra de gros mouvements de BTC et d'autres actifs on-chain depuis des portefeuilles connus de Coinbase » et les qualifie de « normaux, sûrs et liés à l'exécution des mises à niveau ». Autrement dit, un gros transfert depuis un portefeuille Coinbase dans les semaines à venir n'est pas, à lui seul, le signe d'une fuite des clients.
+
+Ce plan arrive une semaine après que le PDG Brian Armstrong a décrété un « Code Rouge » dans toute l'entreprise face aux nouvelles menaces cryptographiques. D'autres plateformes bougent aussi : Bybit dit vouloir achever son passage à la cryptographie post-quantique d'ici fin du troisième trimestre 2027, selon Cointelegraph. Côté protocole, neuf développeurs Bitcoin se sont engagés à publier d'ici fin janvier des propositions préliminaires de transactions résistantes au quantique, rapporte [Decrypt](L4).
+
+## Ce que cela signifie pour les débutants
+
+Si vos cryptos sont sur un compte Coinbase, l'entreprise affirme que vous n'avez rien à faire. Méfiez-vous de quiconque vous contacte au sujet d'une « mise à jour quantique » et vous demande de déplacer des fonds, de cliquer sur un lien ou de communiquer votre phrase de récupération. Le billet de Coinbase indique que les clients n'ont rien à faire, donc ce genre de message est probablement une arnaque.
+
+Si vous gardez des bitcoins dans votre propre portefeuille, une habitude simple suit la même logique : utilisez une nouvelle adresse de réception à chaque fois et évitez de réutiliser la même adresse pour de nombreux paiements. La plupart des portefeuilles modernes le font pour vous. Si vous débutez, une plateforme régulée comme [Coinbase](REF) gère les clés pour vous pendant que vous apprenez. N'investissez que de l'argent que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si Coinbase tient l'objectif du 19 janvier pour les bitcoins et celui de fin février pour 85 % des actifs.
+- Les propositions préliminaires résistantes au quantique que les développeurs Bitcoin prévoient de publier d'ici fin janvier.
+- Les nouvelles sur les actifs stakés et les portefeuilles chauds, que Coinbase dit partager une fois ses plans confirmés.
+
+!soft: Contexte : [Coinbase est-elle sûre pour les débutants ?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure

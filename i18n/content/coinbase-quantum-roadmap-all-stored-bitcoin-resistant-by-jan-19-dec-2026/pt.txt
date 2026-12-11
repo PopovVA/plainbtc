@@ -1,0 +1,65 @@
+title: Coinbase define 19 de janeiro como meta para todo o bitcoin que guarda resistir a ataques quânticos
+page_title: Coinbase define meta quântica de 19 de janeiro para o bitcoin
+description: A Coinbase diz que 100% do bitcoin guardado na plataforma vai resistir a ataques quânticos e outros ataques criptográficos conhecidos até 19 de janeiro de 2027, e 85% de todos os ativos até o fim de fevereiro.
+og_description: A exchange está trocando carteiras reutilizáveis por carteiras de uso único e avisa sobre grandes transferências on-chain a partir de suas carteiras conhecidas. Os clientes não precisam fazer nada, diz a Coinbase.
+label: Segurança
+summary: A Coinbase disse na quinta-feira que todo o bitcoin que guarda vai resistir a ataques quânticos e outros ataques criptográficos conhecidos até 19 de janeiro de 2027, e 85% de todos os ativos até o fim de fevereiro. A solução é migrar para carteiras de uso único, e os clientes não precisam agir.
+===
+
+A Coinbase disse na quinta-feira, 10 de dezembro, que todo o bitcoin guardado na plataforma vai resistir a ataques quânticos e outros ataques criptográficos conhecidos até <strong>19 de janeiro de 2027</strong>. Em um [post no blog](L1), a exchange americana disse esperar que 85% de todos os ativos sob sua custódia cheguem ao mesmo nível até o fim de fevereiro de 2027, e definiu como meta chegar o mais perto possível de 100% dos ativos até o fim de 2027.
+
+"Não há risco imediato, mas a hora de atualizar é agora", escreveu a Coinbase. A empresa disse que os clientes que guardam cripto na Coinbase não precisam tomar nenhuma providência.
+
+!takeaways
+- A Coinbase diz que 100% do bitcoin que guarda vai resistir a ataques quânticos e outros ataques criptográficos conhecidos até 19 de janeiro de 2027.
+- A meta é 85% de todos os ativos da plataforma até o fim de fevereiro de 2027 e o mais perto possível de 100% até o fim de 2027.
+- A solução é trocar carteiras reutilizáveis por carteiras de uso único, não uma criptografia nova. Os clientes não precisam agir.
+- Haverá grandes transferências on-chain a partir de carteiras conhecidas da Coinbase; a empresa diz que fazem parte da atualização.
+
+!figure:fact
+
+## O que a Coinbase está mudando
+
+Muitos endereços de bitcoin mostram apenas uma impressão digital embaralhada (um hash) da chave pública até que moedas sejam enviadas a partir deles. Quando um endereço envia moedas, a chave pública fica visível na blockchain. Um computador quântico grande o bastante, que não existe hoje, poderia em teoria descobrir a chave privada a partir de uma chave pública visível. A Coinbase disse que esse mesmo truque de esconder a chave também protege contra "as descobertas mais recentes de IA" apontadas pela NSA, pela CISA e pela Casa Branca em 2 de dezembro.
+
+Por isso a Coinbase está trocando carteiras reutilizáveis por <strong>carteiras de uso único</strong>. Cada endereço envia fundos uma só vez e depois é descartado, de modo que as moedas não ficam atrás de uma chave pública já revelada. O diretor de segurança, Jeff Lunglhofer, escreveu no X que o trabalho começa com a "rotação das carteiras frias de bitcoin para chaves de uso único", segundo o [Unchained](L2). A Coinbase disse que a maior parte do bitcoin que guarda já está em endereços cujas chaves públicas nunca foram reveladas.
+
+A empresa escolheu bem as palavras. "Resistente" aqui significa medidas de mitigação "sem usar criptografia pós-quântica completa", dizia o post. Uma solução completa exige que blockchains como a do Bitcoin adotem novos esquemas de assinatura, e a Coinbase disse que está atualizando seus cofres para suportá-los quando as redes mudarem.
+
+!mid_cta
+
+## O cronograma, passo a passo
+
+- <strong>4 de dezembro:</strong> a Coinbase começou a atualizar suas carteiras de bitcoin.
+- <strong>14 de dezembro:</strong> começa o trabalho com Bitcoin Cash, Dash, Dogecoin, Litecoin e Zcash, com meta de terminar até 28 de fevereiro de 2027.
+- <strong>16 de dezembro:</strong> mais carteiras de bitcoin começam a ser rotacionadas, incluindo as de clientes institucionais do Prime Vault.
+- <strong>6 de janeiro:</strong> começa o trabalho com ETH fora de staking, USDC e outros tokens em Ethereum, Base, XRP, Avalanche, Polygon e Arbitrum, também com prazo até 28 de fevereiro.
+- <strong>19 de janeiro:</strong> a migração do bitcoin deve estar concluída.
+
+Os ativos em staking vêm depois. A Coinbase disse que trabalha com as fundações de cada rede e vai migrar suas operações de staking quando cada rede estiver pronta. A empresa também entrou em um grupo de trabalho pós-quântico da Solana. Ela observou que a meta de 100% depende de os protocolos estarem prontos e de clientes do Prime e institucionais optarem por não participar.
+
+!figure:timeline
+
+## Por que isso importa
+
+A Coinbase guardava cerca de 3 milhões de bitcoins para clientes em 30 de setembro de 2026, segundo seu relatório trimestral mais recente, informou o [Cointelegraph](L3). Isso faz das suas carteiras algumas das mais observadas da blockchain. A Coinbase avisou que as pessoas "verão grandes movimentações de BTC e outros ativos on-chain a partir de carteiras conhecidas da Coinbase" e chamou essas movimentações de "normais, seguras e parte da execução das atualizações". Ou seja, uma grande transferência saindo de uma carteira da Coinbase nas próximas semanas não é, por si só, sinal de clientes correndo para sacar.
+
+O plano vem uma semana depois de o CEO Brian Armstrong declarar um "Código Vermelho" em toda a empresa por causa de novas ameaças criptográficas. Outras exchanges também se mexem: a Bybit disse que pretende concluir a migração para criptografia pós-quântica até o fim do terceiro trimestre de 2027, segundo o Cointelegraph. Do lado do protocolo, nove desenvolvedores do Bitcoin se comprometeram a publicar rascunhos de propostas para transações resistentes à computação quântica até o fim de janeiro, informou o [Decrypt](L4).
+
+## O que isso significa para iniciantes
+
+Se as suas criptomoedas estão em uma conta da Coinbase, a empresa diz que não há nada a fazer. Desconfie de qualquer pessoa que entre em contato sobre uma "atualização quântica" e peça para você mover fundos, clicar em um link ou compartilhar a frase de recuperação. O post da Coinbase diz que os clientes não precisam fazer nada, então mensagens assim provavelmente são golpes.
+
+Se você guarda bitcoin na sua própria carteira, um hábito simples segue a mesma ideia: use um endereço de recebimento novo a cada vez e evite reutilizar o mesmo endereço para muitos pagamentos. A maioria das carteiras modernas faz isso por você. Se você está começando, uma exchange regulada como a [Coinbase](REF) cuida da gestão das chaves enquanto você aprende. Invista apenas o dinheiro que você pode perder. Isto não é aconselhamento financeiro.
+
+## O que acompanhar
+
+- Se a Coinbase cumpre a meta de 19 de janeiro para o bitcoin e a de fim de fevereiro para 85% dos ativos.
+- Os rascunhos de propostas resistentes à computação quântica que os desenvolvedores do Bitcoin planejam publicar até o fim de janeiro.
+- Novidades sobre ativos em staking e carteiras quentes, que a Coinbase disse que vai divulgar quando os planos forem confirmados.
+
+!soft: Contexto: [A Coinbase é segura para iniciantes?](/articles/is-coinbase-safe-for-beginners)
+
+!end_cta
+
+!disclosure
