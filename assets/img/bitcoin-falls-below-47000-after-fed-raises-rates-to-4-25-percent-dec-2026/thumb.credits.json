@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Seal_of_the_United_States_Federal_Reserve_System.svg",
+      "license": "Public domain (U.S. government)",
+      "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Reserve_System.svg",
+      "credit": "Federal Reserve System"
+    },
+    {
+      "file": "Federal Reserve issues FOMC statement, Dec. 9, 2026",
+      "license": "Facts cited",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "credit": "Federal Reserve"
+    },
+    {
+      "file": "Summary of Economic Projections, Dec. 9, 2026",
+      "license": "Facts cited",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "credit": "Federal Reserve"
+    },
+    {
+      "file": "Kraken XBT/USD hourly OHLC, Dec. 9-10, 2026 (tools/data/kraken-XBTUSD-1h-dec8-dec10-2026.json)",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60",
+      "credit": "Kraken"
+    }
+  ],
+  "note": "Editorial diagram; seal shown for identification only, no endorsement implied.",
+  "slug": "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026",
+  "generated": "2026-12-11T00:07Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

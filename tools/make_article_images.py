@@ -10616,6 +10616,8 @@ def build_sec_bd_crypto_dec8():
 
 
 BUILDERS = {
+    "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026": "fedhike1210",
+    "nasdaq-latitude-ats-tokenized-stocks-q2-2027-bny-kraken-parent-payward-dec-2026": "latitude1210",
     "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026": "dol401k1208",
     "sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026": "secbd1208",
     "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026": "shrincs1208",
@@ -10787,6 +10789,134 @@ BUILDERS = {
 }
 
 
+FEDHIKE_SLUG = "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026"
+LATITUDE_SLUG = "nasdaq-latitude-ats-tokenized-stocks-q2-2027-bny-kraken-parent-payward-dec-2026"
+
+
+def build_fedhike_dec10():
+    """Kraken XBT/USD hourly candles Dec. 9 00:00 UTC to Dec. 11 00:00 UTC (frozen JSON read Dec. 11, 00:03 UTC),
+    FOMC decision marked at 19:00 UTC (2 p.m. ET), pre-decision high $51,077.80 and Thursday low $46,646.40.
+    Fact card: target range 4% to 4.25%, 12-0 vote (Federal Reserve, Dec. 9, 2026)."""
+    from datetime import datetime, timezone
+    import matplotlib.dates as mdates
+    d = OUT / FEDHIKE_SLUG
+    data = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec8-dec10-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    rows = [(int(r[0]), float(r[1]), float(r[2]), float(r[3]), float(r[4])) for r in rows]
+    t0 = datetime(2026, 12, 9, 0, 0, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in rows if r[0] >= t0]
+    xs = [datetime.fromtimestamp(r[0], timezone.utc) for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Kraken, hourly, Dec. 9 to Dec. 10, 2026 (US$, times in UTC)")
+    ax.fill_between(xs, [r[3] for r in rows], [r[2] for r in rows], color="#38bdf8", alpha=0.20, linewidth=0)
+    ax.plot(xs, [r[4] for r in rows], color="#38bdf8", linewidth=2.6)
+    fed_x = datetime(2026, 12, 9, 19, 0, tzinfo=timezone.utc)
+    ax.axvline(fed_x, color="#f59e0b", linewidth=1.6, linestyle="--")
+    ax.text(fed_x, 51650, " Fed raises rates\n 19:00 UTC (2 p.m. ET)", color="#fcd34d", fontsize=11, fontweight="bold", va="top")
+    hi_x = datetime(2026, 12, 9, 17, 30, tzinfo=timezone.utc)
+    ax.scatter([hi_x], [51077.8], color="#22c55e", s=70, zorder=5)
+    ax.annotate("High before the decision:\n$51,077.80", (hi_x, 51077.8), xytext=(xs[2], 50600),
+                color="#bbf7d0", fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#86efac"))
+    lo_x = datetime(2026, 12, 10, 23, 30, tzinfo=timezone.utc)
+    ax.scatter([lo_x], [46646.4], color="#ef4444", s=70, zorder=5)
+    ax.annotate("Thursday low:\n$46,646.40", (lo_x, 46646.4), xytext=(xs[30], 46400),
+                color="#fecaca", fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.set_ylim(45800, 52000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d %H:%M", tz=timezone.utc))
+    fig.text(0.01, 0.01, "Data: Kraken XBT/USD hourly OHLC (shaded band = hourly high to low), read Dec. 11, 2026, 00:03 UTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-kraken-hourly-dec-9-10-2026-fed-hike")
+    fact = make_fact_card(
+        d / "fact-fed-funds-rate-4-to-4-25-percent-12-0-vote",
+        "Federal Reserve \u00b7 Dec. 9, 2026",
+        "4% to 4.25%",
+        "New target range for the federal funds rate after a quarter-point hike, approved 12-0. Officials' median projection for the end of 2027: 4.6%, up from 4.1% in September",
+        footer="Source: Federal Reserve FOMC statement and projections, Dec. 9, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly price on Kraken on Dec. 9 and 10, 2026: a climb to a high of $51,077.80 before the Fed's 2 p.m. ET rate decision, then a slide to a low of $46,646.40 late on Thursday", {
+            "es": "Gráfico de líneas del precio horario de bitcoin en Kraken el 9 y 10 de diciembre de 2026: sube hasta un máximo de 51.077,80 dólares antes de la decisión de tipos de la Fed a las 14:00 ET y luego cae hasta un mínimo de 46.646,40 dólares el jueves por la tarde",
+            "pt": "Gráfico de linhas do preço horário do bitcoin na Kraken em 9 e 10 de dezembro de 2026: sobe até a máxima de US$ 51.077,80 antes da decisão de juros do Fed às 14h ET e depois recua até a mínima de US$ 46.646,40 no fim da quinta-feira",
+            "fr": "Graphique en courbe du cours horaire du bitcoin sur Kraken les 9 et 10 décembre 2026 : hausse jusqu'à un plus haut de 51 077,80 dollars avant la décision de taux de la Fed à 14 h ET, puis repli jusqu'à un plus bas de 46 646,40 dollars jeudi en fin de journée",
+            "de": "Liniendiagramm des stündlichen Bitcoin-Kurses auf Kraken am 9. und 10. Dezember 2026: Anstieg auf ein Hoch von 51.077,80 Dollar vor dem Zinsentscheid der Fed um 14 Uhr ET, danach Rückgang auf ein Tief von 46.646,40 Dollar am späten Donnerstag",
+            "ru": "Линейный график почасовой цены биткоина на Kraken 9 и 10 декабря 2026 года: рост до максимума 51 077,80 доллара перед решением ФРС по ставке в 14:00 по восточному времени, затем снижение до минимума 46 646,40 доллара вечером в четверг",
+            "tr": "Bitcoin'in 9 ve 10 Aralık 2026'da Kraken'deki saatlik fiyatını gösteren çizgi grafik: Fed'in ET saatiyle 14.00'teki faiz kararından önce 51.077,80 dolarlık zirveye çıkış, ardından perşembe akşamı 46.646,40 dolarlık dibe iniş",
+            "id": "Grafik garis harga bitcoin per jam di Kraken pada 9 dan 10 Desember 2026: naik ke titik tertinggi 51.077,80 dolar sebelum keputusan suku bunga The Fed pukul 14.00 ET, lalu turun ke titik terendah 46.646,40 dolar pada Kamis malam",
+            "ja": "2026年12月9〜10日のKrakenでのビットコイン1時間足の折れ線グラフ。米東部時間午後2時のFRBの金利決定前に5万1077.80ドルの高値をつけ、その後、木曜日の夕方に4万6646.40ドルの安値まで下落した",
+            "ko": "2026년 12월 9~10일 크라켄의 비트코인 시간별 가격 선 그래프. 미 동부시간 오후 2시 연준 금리 결정 전 5만 1,077.80달러 고점까지 오른 뒤 목요일 늦게 4만 6,646.40달러 저점까지 밀렸다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD hourly candles (Dec. 9 to Dec. 10, 2026)")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: the Federal Reserve raised its federal funds target range by a quarter point to 4% to 4.25% on Dec. 9, 2026, in a 12-0 vote; officials' median projection for the end of 2027 rose to 4.6% from 4.1% in September", {
+            "es": "Tarjeta de datos: la Reserva Federal subió el rango objetivo de los fondos federales un cuarto de punto, hasta el 4 % a 4,25 %, el 9 de diciembre de 2026, por 12 votos a 0; la proyección mediana de los funcionarios para finales de 2027 subió al 4,6 % desde el 4,1 % de septiembre",
+            "pt": "Cartão de fatos: o Federal Reserve elevou a faixa-alvo dos fed funds em um quarto de ponto, para 4% a 4,25%, em 9 de dezembro de 2026, por 12 votos a 0; a projeção mediana dos dirigentes para o fim de 2027 subiu para 4,6%, ante 4,1% em setembro",
+            "fr": "Carte de faits : la Réserve fédérale a relevé d'un quart de point la fourchette cible des fonds fédéraux, à 4 % à 4,25 %, le 9 décembre 2026, par 12 voix contre 0 ; la projection médiane des responsables pour fin 2027 passe à 4,6 %, contre 4,1 % en septembre",
+            "de": "Faktenkarte: Die Federal Reserve hob den Zielkorridor für den Leitzins am 9. Dezember 2026 einstimmig mit 12 zu 0 Stimmen um einen Viertelpunkt auf 4 % bis 4,25 % an; die mittlere Prognose der Notenbanker für Ende 2027 stieg auf 4,6 % von 4,1 % im September",
+            "ru": "Карточка с фактами: 9 декабря 2026 года ФРС повысила целевой диапазон ставки по федеральным фондам на четверть пункта, до 4-4,25 %, голосами 12 против 0; медианный прогноз руководителей ФРС на конец 2027 года вырос до 4,6 % с 4,1 % в сентябре",
+            "tr": "Bilgi kartı: Fed, 9 Aralık 2026'da federal fon hedef aralığını oy birliğiyle (12-0) çeyrek puan artırarak yüzde 4 ile 4,25 arasına çıkardı; yetkililerin 2027 sonu için medyan tahmini eylüldeki yüzde 4,1'den yüzde 4,6'ya yükseldi",
+            "id": "Kartu fakta: The Fed menaikkan kisaran target suku bunga federal funds seperempat poin menjadi 4% hingga 4,25% pada 9 Desember 2026 dengan suara 12-0; proyeksi median pejabat untuk akhir 2027 naik ke 4,6% dari 4,1% pada September",
+            "ja": "ファクトカード：FRBは2026年12月9日、12対0の全会一致でフェデラルファンド金利の誘導目標レンジを0.25ポイント引き上げ4〜4.25％とした。2027年末の金利見通しの中央値は9月の4.1％から4.6％に上昇",
+            "ko": "팩트 카드: 연준은 2026년 12월 9일 12대 0 만장일치로 연방기금금리 목표 범위를 0.25%포인트 올려 4~4.25%로 정했다. 2027년 말 금리 전망 중간값은 9월 4.1%에서 4.6%로 높아졌다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Federal Reserve, Dec. 9, 2026")},
+    ]
+
+
+def build_latitude_dec10():
+    """Fact card: 23 hours a day, 365 days a year (Nasdaq Latitude product page via CoinMarketCap, Dec. 10, 2026) +
+    timeline March 2026 NETs plan, Sept. 2026 Nasdaq Ventures/Payward $100M deal, Dec. 10 announcement, Q2 2027 target."""
+    d = OUT / LATITUDE_SLUG
+    fact = make_fact_card(
+        d / "fact-nasdaq-latitude-23-hours-365-days-same-day-settlement",
+        "Nasdaq Latitude ATS \u00b7 Dec. 10, 2026",
+        "23 hours a day",
+        "365 days a year, with same-day settlement for Nasdaq Equity Tokens through BNY and Kraken parent Payward. Planned launch: Q2 2027, subject to regulatory approval",
+        footer="Sources: Nasdaq announcement, Dec. 10, 2026; CoinMarketCap",
+    )
+    tl = make_timeline_card(
+        d / "timeline-nasdaq-tokenized-stocks-latitude-2026-2027",
+        "Nasdaq's road to tokenized stocks",
+        [("March 2026", "Nasdaq sets out its issuer-sponsored Equity Token (NETs) plan", (100, 116, 139)),
+         ("Sept. 2026", "Nasdaq's venture arm agrees to invest $100 million in Payward", (59, 130, 246)),
+         ("Dec. 10, 2026", "Latitude ATS announced; Canton test with BNY and Payward done", (234, 179, 8)),
+         ("Q2 2027", "Planned launch, subject to regulatory approval", ORANGE)],
+        footer="Sources: Nasdaq; CoinMarketCap; CoinDesk",
+        margin=150, wrap_w=220,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Nasdaq's planned Latitude ATS would trade tokenized stocks 23 hours a day, 365 days a year, with same-day settlement through BNY and Kraken parent Payward; planned launch in the second quarter of 2027, subject to regulatory approval", {
+            "es": "Tarjeta de datos: el Latitude ATS previsto por Nasdaq negociaría acciones tokenizadas 23 horas al día, 365 días al año, con liquidación el mismo día a través de BNY y Payward, matriz de Kraken; lanzamiento previsto en el segundo trimestre de 2027, sujeto a aprobación regulatoria",
+            "pt": "Cartão de fatos: o Latitude ATS planejado pela Nasdaq negociaria ações tokenizadas 23 horas por dia, 365 dias por ano, com liquidação no mesmo dia via BNY e Payward, controladora da Kraken; lançamento previsto para o segundo trimestre de 2027, sujeito a aprovação regulatória",
+            "fr": "Carte de faits : le Latitude ATS prévu par le Nasdaq négocierait des actions tokenisées 23 heures sur 24, 365 jours par an, avec un règlement le jour même via BNY et Payward, maison mère de Kraken ; lancement prévu au deuxième trimestre 2027, sous réserve d'approbation réglementaire",
+            "de": "Faktenkarte: Nasdaqs geplantes Latitude ATS soll tokenisierte Aktien 23 Stunden am Tag an 365 Tagen im Jahr handeln, mit Abwicklung am selben Tag über BNY und die Kraken-Mutter Payward; geplanter Start im zweiten Quartal 2027, vorbehaltlich der Genehmigung durch die Aufsicht",
+            "ru": "Карточка с фактами: планируемая площадка Nasdaq Latitude ATS будет торговать токенизированными акциями 23 часа в сутки 365 дней в году с расчетами в тот же день через BNY и Payward, материнскую компанию Kraken; запуск запланирован на второй квартал 2027 года при условии одобрения регулятора",
+            "tr": "Bilgi kartı: Nasdaq'ın planladığı Latitude ATS, tokenize hisseleri günde 23 saat, yılda 365 gün işleme açacak; takas BNY ve Kraken'in çatı şirketi Payward üzerinden aynı gün yapılacak. Planlanan açılış 2027'nin ikinci çeyreği, düzenleyici onayına bağlı",
+            "id": "Kartu fakta: Latitude ATS yang direncanakan Nasdaq akan memperdagangkan saham tokenisasi 23 jam sehari, 365 hari setahun, dengan penyelesaian di hari yang sama melalui BNY dan Payward, induk Kraken; peluncuran direncanakan pada kuartal kedua 2027, menunggu persetujuan regulator",
+            "ja": "ファクトカード：ナスダックが計画するLatitude ATSは、トークン化株式を1日23時間、年365日取引し、BNYとクラーケン親会社Paywardを通じて当日決済する。開始予定は2027年第2四半期で、規制当局の承認が条件",
+            "ko": "팩트 카드: 나스닥이 계획한 Latitude ATS는 토큰화 주식을 하루 23시간, 연중 365일 거래하며 BNY와 크라켄 모회사 페이워드를 통해 당일 결제한다. 출시 목표는 2027년 2분기이며 규제 당국 승인이 조건이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Nasdaq, Dec. 10, 2026; CoinMarketCap")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of Nasdaq's tokenized stock plans: the issuer-sponsored Nasdaq Equity Token plan in March 2026, a $100 million investment in Payward agreed by Nasdaq's venture arm in September 2026, the Latitude ATS announcement on Dec. 10, 2026, and a planned launch in the second quarter of 2027", {
+            "es": "Cronología de los planes de Nasdaq para acciones tokenizadas: el plan de Nasdaq Equity Tokens respaldados por emisores en marzo de 2026, una inversión de 100 millones de dólares en Payward acordada por el brazo de capital riesgo de Nasdaq en septiembre de 2026, el anuncio de Latitude ATS el 10 de diciembre de 2026 y el lanzamiento previsto en el segundo trimestre de 2027",
+            "pt": "Linha do tempo dos planos da Nasdaq para ações tokenizadas: o plano de Nasdaq Equity Tokens patrocinados pelos emissores em março de 2026, um investimento de US$ 100 milhões na Payward acertado pelo braço de venture capital da Nasdaq em setembro de 2026, o anúncio do Latitude ATS em 10 de dezembro de 2026 e o lançamento previsto para o segundo trimestre de 2027",
+            "fr": "Chronologie des projets du Nasdaq pour les actions tokenisées : le plan des Nasdaq Equity Tokens parrainés par les émetteurs en mars 2026, un investissement de 100 millions de dollars dans Payward convenu par la branche de capital-risque du Nasdaq en septembre 2026, l'annonce de Latitude ATS le 10 décembre 2026 et un lancement prévu au deuxième trimestre 2027",
+            "de": "Zeitstrahl der Nasdaq-Pläne für tokenisierte Aktien: der Plan für emittentengestützte Nasdaq Equity Tokens im März 2026, eine von Nasdaqs Wagniskapitalarm im September 2026 vereinbarte Investition von 100 Millionen Dollar in Payward, die Ankündigung von Latitude ATS am 10. Dezember 2026 und der geplante Start im zweiten Quartal 2027",
+            "ru": "Хронология планов Nasdaq по токенизированным акциям: план Nasdaq Equity Tokens от эмитентов в марте 2026 года, инвестиция 100 млн долларов в Payward, согласованная венчурным подразделением Nasdaq в сентябре 2026 года, анонс Latitude ATS 10 декабря 2026 года и запуск, запланированный на второй квартал 2027 года",
+            "tr": "Nasdaq'ın tokenize hisse planlarının zaman çizelgesi: Mart 2026'da ihraççı destekli Nasdaq Equity Token planı, Eylül 2026'da Nasdaq'ın girişim sermayesi kolunun Payward'a 100 milyon dolar yatırım anlaşması, 10 Aralık 2026'da Latitude ATS duyurusu ve 2027'nin ikinci çeyreğinde planlanan açılış",
+            "id": "Linimasa rencana saham tokenisasi Nasdaq: rencana Nasdaq Equity Token yang disponsori penerbit pada Maret 2026, investasi 100 juta dolar di Payward yang disepakati unit modal ventura Nasdaq pada September 2026, pengumuman Latitude ATS pada 10 Desember 2026, dan rencana peluncuran pada kuartal kedua 2027",
+            "ja": "ナスダックのトークン化株式計画の流れ：2026年3月の発行体主導のナスダック・エクイティ・トークン計画、2026年9月にナスダックのベンチャー部門が合意したPaywardへの1億ドル投資、2026年12月10日のLatitude ATS発表、2027年第2四半期の開始予定",
+            "ko": "나스닥 토큰화 주식 계획 타임라인: 2026년 3월 발행사 후원 나스닥 에쿼티 토큰 계획, 2026년 9월 나스닥 벤처 부문의 페이워드 1억 달러 투자 합의, 2026년 12월 10일 Latitude ATS 발표, 2027년 2분기 출시 예정",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Nasdaq; CoinMarketCap; CoinDesk, Dec. 10, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -10797,6 +10927,10 @@ def build_slug(slug: str, btc=None):
     key = BUILDERS[slug]
     if key == "dol401k1208":
         figs = build_dol_401k_dec8()
+    elif key == "fedhike1210":
+        figs = build_fedhike_dec10()
+    elif key == "latitude1210":
+        figs = build_latitude_dec10()
     elif key == "secbd1208":
         figs = build_sec_bd_crypto_dec8()
     elif key == "shrincs1208":

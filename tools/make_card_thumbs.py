@@ -6210,7 +6210,107 @@ def thumb_sec_haircut_bars():
 
 
 
+
+def thumb_fed_hike_dec9_btc_slide():
+    """Pale mint 'Fed hike vs bitcoin' card: Federal Reserve System seal (Wikimedia Commons, public domain), rate step
+    3.75%-4% -> 4%-4.25% (FOMC statement, Dec. 9, 2026, 12-0), and a mini line of Kraken XBT/USD hourly closes
+    Dec. 9-10, 2026 (frozen JSON) from the $51,077.80 pre-decision high to the $46,646.40 Thursday low."""
+    seal = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1a/Seal_of_the_United_States_Federal_Reserve_System.svg", CACHE/"fed-system-seal.svg")).convert("RGBA")
+    data = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec8-dec10-2026.json").read_text())
+    rows = next(v for k, v in data["result"].items() if k != "last")
+    t0 = datetime(2026, 12, 9, 0, 0, tzinfo=timezone.utc).timestamp()
+    rows = [(int(r[0]), float(r[4])) for r in rows if int(r[0]) >= t0]
+    base = gradient_bg(top=(236, 253, 245), bottom=(209, 237, 226))
+    d = Draw(base)
+    ink, mute, green, deep, red = (6, 32, 24), (55, 85, 72), (5, 150, 105), (6, 78, 59), (220, 38, 38)
+    paste_contain(base, seal, (18, 16, 92, 92), pad=2)
+    d = Draw(base)
+    d.text((122, 22), "THE FED \u00b7 WED., DEC. 9, 2026", font=font(FONT_B, 11), fill=deep)
+    d.text((122, 40), "Quarter-point hike", font=font(FONT_B, 21), fill=ink)
+    d.text((122, 72), "unanimous 12-0 vote", font=font(FONT_R, 13), fill=mute)
+    # rate steps
+    d.rounded_rectangle([18, 122, 150, 196], radius=12, fill=(255, 255, 255), outline=(148, 190, 170), width=2)
+    d.text((32, 130), "BEFORE", font=font(FONT_B, 10), fill=mute)
+    d.text((32, 150), "3.75%-4%", font=font(FONT_B, 19), fill=ink)
+    d.line([(156, 159), (186, 159)], fill=deep, width=4)
+    d.polygon([(186, 150), (198, 159), (186, 168)], fill=deep)
+    d.rounded_rectangle([204, 112, 352, 206], radius=12, fill=deep)
+    d.text((218, 122), "NOW", font=font(FONT_B, 10), fill=(167, 243, 208))
+    d.text((218, 142), "4%-4.25%", font=font(FONT_B, 22), fill=(255, 255, 255))
+    d.text((218, 176), "fed funds target", font=font(FONT_R, 11), fill=(209, 250, 229))
+    d.rounded_rectangle([18, 222, 352, 300], radius=12, fill=(255, 255, 255), outline=(148, 190, 170), width=2)
+    d.text((32, 232), "MEDIAN PROJECTION, END OF 2027", font=font(FONT_B, 10), fill=mute)
+    d.text((32, 252), "4.6%", font=font(FONT_B, 28), fill=ink)
+    d.text((120, 262), "up from 4.1% in September", font=font(FONT_R, 12), fill=mute)
+    # mini BTC line
+    x0, x1, y0, y1 = 378, 622, 120, 290
+    d.rounded_rectangle([366, 22, 626, 304], radius=14, fill=(255, 255, 255), outline=(148, 190, 170), width=2)
+    d.text((380, 32), "BITCOIN ON KRAKEN, HOURLY", font=font(FONT_B, 10), fill=mute)
+    d.text((380, 48), "\u22128.7%", font=font(FONT_B, 30), fill=red)
+    d.text((380, 86), "$51,078 high to $46,646 low", font=font(FONT_R, 11), fill=mute)
+    lo_v, hi_v = 46400, 51300
+    pts = []
+    for i, (_, c) in enumerate(rows):
+        x = x0 + (x1 - x0) * i / (len(rows) - 1)
+        y = y1 - (c - lo_v) / (hi_v - lo_v) * (y1 - y0)
+        pts.append((x, y))
+    fed_i = next(i for i, (t, _) in enumerate(rows) if t >= datetime(2026, 12, 9, 19, 0, tzinfo=timezone.utc).timestamp())
+    fx = pts[fed_i][0]
+    d.line([(fx, y0 - 4), (fx, y1 + 4)], fill=(234, 179, 8), width=2)
+    d.text((fx + 4, y1 - 2), "Fed", font=font(FONT_B, 10), fill=(161, 98, 7))
+    d.line(pts, fill=green, width=3)
+    d.text((18, 330), "Sources: Federal Reserve, Dec. 9, 2026; Kraken XBT/USD hourly candles, Dec. 9-10. Seal: Wikimedia Commons, public domain", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Federal_Reserve_System.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Reserve_System.svg", "credit": "Federal Reserve System"},
+        {"file": "Federal Reserve issues FOMC statement, Dec. 9, 2026", "license": "Facts cited", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "credit": "Federal Reserve"},
+        {"file": "Summary of Economic Projections, Dec. 9, 2026", "license": "Facts cited", "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm", "credit": "Federal Reserve"},
+        {"file": "Kraken XBT/USD hourly OHLC, Dec. 9-10, 2026 (tools/data/kraken-XBTUSD-1h-dec8-dec10-2026.json)", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60", "credit": "Kraken"},
+    ], "note": "Editorial diagram; seal shown for identification only, no endorsement implied."}
+
+
+def thumb_nasdaq_latitude_settlement():
+    """White/indigo card: Nasdaq, BNY (Wikimedia Commons, public domain logos) and Kraken app icon (Kraken press assets)
+    for Latitude ATS (Nasdaq, Dec. 10, 2026), with a settlement comparison: a stock trade 'still takes a day' (Payward
+    co-CEO Arjun Sethi) vs same-day settlement planned for Nasdaq Equity Tokens; Q2 2027 target."""
+    nd = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/8/87/NASDAQ_Logo.svg", CACHE/"nasdaq-logo-2019.svg")).convert("RGBA")
+    bny = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/6/6e/BNY_logo_2024.svg", CACHE/"bny-logo-2024.svg")).convert("RGBA")
+    kr = Image.open(fetch(KRAKEN_ICON, CACHE/"kraken-app-icon-purple.svg")).convert("RGBA")
+    base = gradient_bg(top=(245, 243, 255), bottom=(224, 231, 255))
+    d = Draw(base)
+    ink, mute, indigo, teal = (17, 24, 39), (71, 85, 105), (67, 56, 202), (13, 148, 136)
+    d.text((22, 18), "NASDAQ \u00b7 LATITUDE ATS \u00b7 TOKENIZED STOCKS", font=font(FONT_B, 11), fill=indigo)
+    # logo row
+    tiles = [(nd, "Venue", 22, 200), (bny, "Settlement", 234, 172), (kr, "Payward (Kraken)", 418, 200)]
+    for logo, cap, x, w_ in tiles:
+        d.rounded_rectangle([x, 42, x + w_, 132], radius=14, fill=(255, 255, 255), outline=(199, 210, 254), width=2)
+        paste_contain(base, logo, (x + 6, 46, w_ - 12, 62), pad=6)
+        d = Draw(base)
+        tw = d.textlength(cap, font=font(FONT_B, 11))
+        d.text((x + (w_ - tw) / 2, 110), cap, font=font(FONT_B, 11), fill=mute)
+    # settlement bars
+    d.text((22, 152), "How long settlement takes", font=font(FONT_B, 15), fill=ink)
+    d.text((22, 178), "Stock trade today", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([170, 176, 600, 198], radius=8, fill=(203, 213, 225))
+    d.text((180, 179), "about a day after the trade", font=font(FONT_B, 11), fill=ink)
+    d.text((22, 214), "Planned for NETs", font=font(FONT_R, 12), fill=mute)
+    d.rounded_rectangle([170, 212, 360, 234], radius=8, fill=teal)
+    d.text((180, 215), "same day", font=font(FONT_B, 11), fill=(255, 255, 255))
+    d.rounded_rectangle([22, 252, 618, 306], radius=12, fill=indigo)
+    d.text((38, 260), "Q2 2027", font=font(FONT_B, 24), fill=(255, 255, 255))
+    d.text((176, 262), "planned launch, subject to regulatory approval;", font=font(FONT_R, 12), fill=(224, 231, 255))
+    d.text((176, 280), "trading 23 hours a day, 365 days a year", font=font(FONT_R, 12), fill=(224, 231, 255))
+    d.text((22, 326), "Sources: Nasdaq, Dec. 10, 2026; CoinMarketCap. Logos: Wikimedia Commons (public domain), Kraken press assets", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "NASDAQ_Logo.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:NASDAQ_Logo.svg", "credit": "Nasdaq"},
+        {"file": "BNY_logo_2024.svg", "license": "Public domain (logo)", "url": "https://commons.wikimedia.org/wiki/File:BNY_logo_2024.svg", "credit": "BNY"},
+        {"file": "Kraken app icon", "license": "Press asset (identification)", "url": KRAKEN_ICON, "credit": "Kraken"},
+        {"file": "Nasdaq to Launch Issuer-Centric Venue for Tokenized Equities, Dec. 10, 2026", "license": "Facts cited", "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities", "credit": "Nasdaq"},
+    ], "note": "Editorial composite; trademarks belong to their owners, shown for identification only."}
+
+
 BUILDERS = {
+    "bitcoin-falls-below-47000-after-fed-raises-rates-to-4-25-percent-dec-2026": thumb_fed_hike_dec9_btc_slide,
+    "nasdaq-latitude-ats-tokenized-stocks-q2-2027-bny-kraken-parent-payward-dec-2026": thumb_nasdaq_latitude_settlement,
     "labor-department-401k-rule-safe-harbor-private-assets-crypto-funds-dec-2026": thumb_dol_401k_six_factors,
     "sec-proposes-broker-dealer-crypto-custody-rules-2-percent-stablecoin-haircut-dec-2026": thumb_sec_haircut_bars,
     "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026": thumb_shrincs_output_tree,
