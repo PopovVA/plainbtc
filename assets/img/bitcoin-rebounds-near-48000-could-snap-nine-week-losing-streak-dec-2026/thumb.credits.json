@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Kraken XBT/USD hourly OHLC, Dec. 10-12, 2026 (tools/data/kraken-XBTUSD-1h-dec10-dec12-2026.json)",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60",
+      "credit": "Kraken"
+    },
+    {
+      "file": "Kraken XBT/USD daily OHLC, Sept. 28 to Dec. 12, 2026",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+      "credit": "Kraken"
+    },
+    {
+      "file": "CoinDesk: Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "license": "Facts cited",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "credit": "CoinDesk"
+    },
+    {
+      "file": "Farside Investors: Bitcoin ETF Flow",
+      "license": "Facts cited",
+      "url": "https://farside.co.uk/btc/",
+      "credit": "Farside Investors"
+    }
+  ],
+  "note": "Editorial chart from public market data; no logos.",
+  "slug": "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026",
+  "generated": "2026-12-12T14:11Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

@@ -10616,6 +10616,8 @@ def build_sec_bd_crypto_dec8():
 
 
 BUILDERS = {
+    "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026": "btc48wk1212",
+    "td-cowen-cuts-2027-bitcoin-forecast-to-104000-quantum-selloff-dec-2026": "tdcowen1212",
     "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026": "cbwa1211",
     "baltimore-sues-bitstop-express-btm-45-percent-kiosk-cash-fraud-dec-2026": "balt1211",
     "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026": "cbq1210",
@@ -11235,6 +11237,180 @@ def build_baltimore_kiosk_dec11():
     ]
 
 
+BTC48_SLUG = "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026"
+TDC_SLUG = "td-cowen-cuts-2027-bitcoin-forecast-to-104000-quantum-selloff-dec-2026"
+
+
+def build_btc48_streak_dec12():
+    """Weekly bars: Kraken XBT/USD Monday open to Sunday close, weeks of Sept. 28 to Nov. 30, 2026, plus the week of
+    Dec. 7 so far (open $46,385.80 to $47,930.30 at the Dec. 12 daily candle read 14:06 UTC; frozen JSON
+    tools/data/kraken-XBTUSD-1d-sep28-dec12-2026.json). ETF bars: Farside US spot bitcoin ETF daily net flows,
+    Dec. 1 to Dec. 11, 2026 (US$ millions, read Dec. 12, 2026)."""
+    import datetime as _dt
+    d = OUT / BTC48_SLUG
+    rows = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1d-sep28-dec12-2026.json").read_text())["result"]["XXBTZUSD"]
+    wk = {}
+    for r in rows:
+        t = _dt.datetime.fromtimestamp(r[0], _dt.UTC)
+        wk.setdefault((t - _dt.timedelta(days=t.weekday())).date(), []).append(r)
+    weeks = [(m, (float(rs[-1][4]) / float(rs[0][1]) - 1) * 100, len(rs)) for m, rs in sorted(wk.items())]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin's weekly change on Kraken, Monday open to Sunday close (%)")
+    ax.set_axisbelow(True)
+    xi = np.arange(len(weeks))
+    cols = []
+    for m, p, n in weeks:
+        cols.append("#22c55e" if p >= 0 else "#ef4444")
+    cols[-1] = "#f7931a"
+    bars = ax.bar(xi, [p for _, p, _ in weeks], 0.7, color=cols)
+    for bar, (m, p, n) in zip(bars, weeks):
+        y = p + (0.8 if p >= 0 else -0.8)
+        ax.text(bar.get_x() + bar.get_width() / 2, y, f"{p:+.1f}%", ha="center", va="bottom" if p >= 0 else "top",
+                color="#e2e8f0", fontsize=11, fontweight="bold")
+    labels = [m.strftime("%b %d").replace(" 0", " ") for m, _, _ in weeks]
+    labels[-1] = labels[-1] + "\n(so far)"
+    ax.set_xticks(xi, labels)
+    ax.tick_params(axis="x", labelsize=10, colors="#e2e8f0")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(-26, 7)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    ax.annotate("Nine losing weeks in a row", xy=(3, -10), color="#fecaca", fontsize=13, fontweight="bold", ha="center")
+    fig.text(0.01, 0.01, "Data: Kraken XBT/USD daily OHLC (UTC weeks); current week through Dec. 12, 2026, 14:06 UTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    wchart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-weekly-change-kraken-sep-28-dec-12-2026")
+
+    days = ["Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 7", "Dec 8", "Dec 9", "Dec 10", "Dec 11"]
+    flows = [-314.4, 190.2, -715.6, -535.7, 214.0, 418.2, 177.1, -40.8, -197.2]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs, daily net flows in December 2026 (US$ millions)")
+    ax.set_axisbelow(True)
+    xi = np.arange(len(days))
+    bars = ax.bar(xi, flows, 0.65, color=["#22c55e" if v >= 0 else "#ef4444" for v in flows])
+    for bar, v in zip(bars, flows):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + (18 if v >= 0 else -18), f"{v:+,.1f}", ha="center",
+                va="bottom" if v >= 0 else "top", color="#e2e8f0", fontsize=11, fontweight="bold")
+    ax.set_xticks(xi, days)
+    ax.tick_params(axis="x", labelsize=11, colors="#e2e8f0")
+    ax.axhline(0, color="#94a3b8", linewidth=1)
+    ax.set_ylim(-850, 560)
+    ax.axvspan(3.5, 8.5, color="#38bdf8", alpha=0.07, linewidth=0)
+    ax.text(6, 500, "Week of Dec. 7: about +$571M net", color="#7dd3fc", fontsize=12, fontweight="bold", ha="center")
+    ax.text(1.5, 500, "December so far: about -$804M", color="#fca5a5", fontsize=12, fontweight="bold", ha="center")
+    fig.text(0.01, 0.01, "Data: Farside Investors, Bitcoin ETF Flow (US$m), read Dec. 12, 2026", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    echart = save_image(Image.open(buf).convert("RGB"), d / "chart-us-spot-bitcoin-etf-daily-flows-dec-1-11-2026")
+    return [
+        {"id": "weeks", "file": wchart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of bitcoin's weekly change on Kraken from the week of Sept. 28 to the week of Dec. 7, 2026: nine red weeks in a row from Oct. 5 to Nov. 30, including a 22.6% drop in the week of Nov. 30, then a gain of about 3.3% so far in the week of Dec. 7", {
+            "es": "Gráfico de barras con la variación semanal de bitcoin en Kraken desde la semana del 28 de septiembre hasta la del 7 de diciembre de 2026: nueve semanas seguidas en rojo del 5 de octubre al 30 de noviembre, con una caída del 22,6 % en la semana del 30 de noviembre, y después una subida de alrededor del 3,3 % en lo que va de la semana del 7 de diciembre",
+            "pt": "Gráfico de barras com a variação semanal do bitcoin na Kraken da semana de 28 de setembro à semana de 7 de dezembro de 2026: nove semanas seguidas no vermelho de 5 de outubro a 30 de novembro, incluindo queda de 22,6% na semana de 30 de novembro, e depois alta de cerca de 3,3% até agora na semana de 7 de dezembro",
+            "fr": "Graphique en barres de la variation hebdomadaire du bitcoin sur Kraken, de la semaine du 28 septembre à celle du 7 décembre 2026 : neuf semaines de baisse d'affilée du 5 octobre au 30 novembre, dont une chute de 22,6 % la semaine du 30 novembre, puis une hausse d'environ 3,3 % à ce stade la semaine du 7 décembre",
+            "de": "Balkendiagramm der wöchentlichen Bitcoin-Veränderung auf Kraken von der Woche ab 28. September bis zur Woche ab 7. Dezember 2026: neun Verlustwochen in Folge vom 5. Oktober bis 30. November, darunter ein Minus von 22,6 % in der Woche ab 30. November, danach bisher ein Plus von rund 3,3 % in der Woche ab 7. Dezember",
+            "ru": "Столбчатая диаграмма недельного изменения цены биткоина на Kraken с недели 28 сентября по неделю 7 декабря 2026 года: девять красных недель подряд с 5 октября по 30 ноября, включая падение на 22,6 % на неделе 30 ноября, затем рост примерно на 3,3 % пока на неделе 7 декабря",
+            "tr": "Bitcoin'in Kraken'deki haftalık değişimini 28 Eylül haftasından 7 Aralık 2026 haftasına kadar gösteren çubuk grafik: 5 Ekim'den 30 Kasım'a kadar üst üste dokuz kırmızı hafta, bunların içinde 30 Kasım haftasındaki yüzde 22,6'lık düşüş, ardından 7 Aralık haftasında şimdiye kadar yaklaşık yüzde 3,3'lük yükseliş",
+            "id": "Grafik batang perubahan mingguan bitcoin di Kraken dari pekan 28 September hingga pekan 7 Desember 2026: sembilan pekan merah berturut-turut dari 5 Oktober hingga 30 November, termasuk penurunan 22,6% pada pekan 30 November, lalu kenaikan sekitar 3,3% sejauh ini pada pekan 7 Desember",
+            "ja": "Krakenでのビットコインの週間騰落率を示す棒グラフ（2026年9月28日の週から12月7日の週まで）。10月5日の週から11月30日の週まで9週連続で下落し、11月30日の週は22.6％安。12月7日の週はこれまでに約3.3％上昇",
+            "ko": "2026년 9월 28일 주부터 12월 7일 주까지 크라켄의 비트코인 주간 등락률 막대그래프. 10월 5일 주부터 11월 30일 주까지 9주 연속 하락했고 11월 30일 주에는 22.6% 급락했으며, 12월 7일 주에는 지금까지 약 3.3% 올랐다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken XBT/USD daily candles (Sept. 28 to Dec. 12, 2026)")},
+        {"id": "etf", "file": echart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows into U.S. spot bitcoin ETFs from Dec. 1 to Dec. 11, 2026: outflows of $715.6 million on Dec. 3 and $535.7 million on Dec. 4, inflows of $214.0 million, $418.2 million and $177.1 million on Dec. 7 to 9, then outflows of $40.8 million and $197.2 million on Dec. 10 and 11", {
+            "es": "Gráfico de barras con los flujos netos diarios de los ETF de bitcoin al contado de EE. UU. del 1 al 11 de diciembre de 2026: salidas de 715,6 millones de dólares el 3 de diciembre y de 535,7 millones el 4, entradas de 214,0, 418,2 y 177,1 millones del 7 al 9 y luego salidas de 40,8 y 197,2 millones el 10 y el 11",
+            "pt": "Gráfico de barras com os fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA de 1º a 11 de dezembro de 2026: saídas de US$ 715,6 milhões em 3 de dezembro e de US$ 535,7 milhões em 4 de dezembro, entradas de US$ 214,0 milhões, US$ 418,2 milhões e US$ 177,1 milhões de 7 a 9 de dezembro e depois saídas de US$ 40,8 milhões e US$ 197,2 milhões em 10 e 11 de dezembro",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains du 1er au 11 décembre 2026 : sorties de 715,6 millions de dollars le 3 décembre et de 535,7 millions le 4, entrées de 214,0, 418,2 et 177,1 millions du 7 au 9, puis sorties de 40,8 et 197,2 millions les 10 et 11",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse in US-Spot-Bitcoin-ETFs vom 1. bis 11. Dezember 2026: Abflüsse von 715,6 Millionen Dollar am 3. und 535,7 Millionen am 4. Dezember, Zuflüsse von 214,0, 418,2 und 177,1 Millionen vom 7. bis 9. Dezember, danach Abflüsse von 40,8 und 197,2 Millionen am 10. und 11. Dezember",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков в американские спотовые биткоин-ETF с 1 по 11 декабря 2026 года: оттоки 715,6 млн долларов 3 декабря и 535,7 млн 4 декабря, притоки 214,0, 418,2 и 177,1 млн с 7 по 9 декабря, затем оттоки 40,8 и 197,2 млн 10 и 11 декабря",
+            "tr": "ABD spot bitcoin ETF'lerine 1-11 Aralık 2026 arasındaki günlük net akışları gösteren çubuk grafik: 3 Aralık'ta 715,6 milyon dolar ve 4 Aralık'ta 535,7 milyon dolar çıkış, 7-9 Aralık'ta 214,0, 418,2 ve 177,1 milyon dolar giriş, ardından 10 ve 11 Aralık'ta 40,8 ve 197,2 milyon dolar çıkış",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS dari 1 hingga 11 Desember 2026: arus keluar 715,6 juta dolar pada 3 Desember dan 535,7 juta dolar pada 4 Desember, arus masuk 214,0 juta, 418,2 juta, dan 177,1 juta dolar pada 7 sampai 9 Desember, lalu arus keluar 40,8 juta dan 197,2 juta dolar pada 10 dan 11 Desember",
+            "ja": "米国の現物ビットコインETFの日次純流出入を示す棒グラフ（2026年12月1日〜11日）。12月3日に7億1560万ドル、4日に5億3570万ドルの流出、7〜9日に2億1400万ドル、4億1820万ドル、1億7710万ドルの流入、その後10日と11日に4080万ドルと1億9720万ドルの流出",
+            "ko": "2026년 12월 1~11일 미국 현물 비트코인 ETF의 일별 순유출입 막대그래프. 12월 3일 7억 1,560만 달러, 4일 5억 3,570만 달러 순유출, 7~9일 2억 1,400만 달러, 4억 1,820만 달러, 1억 7,710만 달러 순유입, 이후 10일과 11일 4,080만 달러와 1억 9,720만 달러 순유출",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors, Bitcoin ETF Flow (Dec. 1 to Dec. 11, 2026)")},
+    ]
+
+
+def build_tdcowen_dec12():
+    """Bars: TD Cowen year-end bitcoin forecasts after the Dec. 11, 2026 note (2027 $104,038, 2028 $181,963,
+    2029 $276,233) with the previous 2027 forecast $159,159 (The Block / Bitcoin Magazine, Dec. 11, 2026).
+    Horizontal bars: 12-month price targets old vs new for MSTR, ASST, SBET, NAKA and The Smarter Web Company,
+    as % cut computed from the reported old/new targets."""
+    d = OUT / TDC_SLUG
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "TD Cowen's year-end bitcoin forecasts after its Dec. 11, 2026 note")
+    ax.set_axisbelow(True)
+    labels = ["End of 2027\n(previous)", "End of 2027\n(new)", "End of 2028\n(new)", "End of 2029\n(new)"]
+    vals = [159159, 104038, 181963, 276233]
+    cols = ["#475569", "#f7931a", "#0ea5e9", "#0ea5e9"]
+    xi = np.arange(len(vals))
+    bars = ax.bar(xi, vals, 0.6, color=cols)
+    for bar, v in zip(bars, vals):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 5000, f"${v:,.0f}", ha="center", va="bottom", color="#e2e8f0", fontsize=14, fontweight="bold")
+    ax.annotate("-34.6%", xy=(1, 104038), xytext=(0.5, 205000), color="#fca5a5", fontsize=18, fontweight="bold", ha="center")
+    ax.set_xticks(xi, labels)
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.set_ylim(0, 310000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x/1000:,.0f}K")
+    fig.text(0.01, 0.01, "Source: TD Cowen research note by Lance Vitanza, Dec. 11, 2026, as reported by The Block and Bitcoin Magazine", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    fchart = save_image(Image.open(buf).convert("RGB"), d / "chart-td-cowen-bitcoin-forecasts-2027-2029")
+
+    names = ["Strategy (MSTR)\n\\$260 to \\$180", "Strive (ASST)\n\\$56 to \\$25", "SharpLink (SBET)\n\\$13 to \\$11",
+             "Nakamoto (NAKA)\n\\$17 to \\$14", "Smarter Web Co.\n115p to 65p"]
+    olds = [260, 56, 13, 17, 115]
+    news = [180, 25, 11, 14, 65]
+    cuts = [(n / o - 1) * 100 for o, n in zip(olds, news)]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "TD Cowen's 12-month price target cuts for crypto treasury stocks (%)")
+    ax.set_axisbelow(True)
+    yi = np.arange(len(names))[::-1]
+    ax.barh(yi, cuts, 0.6, color="#ef4444")
+    for y, c in zip(yi, cuts):
+        ax.text(c - 1, y, f"{c:.1f}%", ha="right", va="center", color="#fecaca", fontsize=13, fontweight="bold")
+    ax.set_yticks(yi, names)
+    ax.tick_params(axis="y", labelsize=12, colors="#e2e8f0")
+    ax.set_xlim(-68, 0)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    fig.text(0.01, 0.01, "Source: TD Cowen note, Dec. 11, 2026, via The Block and Bitcoin Magazine; % change computed by PlainBTC. Buy ratings kept on all five", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    tchart = save_image(Image.open(buf).convert("RGB"), d / "chart-td-cowen-crypto-treasury-stock-target-cuts")
+    return [
+        {"id": "forecast", "file": fchart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of TD Cowen's year-end bitcoin forecasts after its Dec. 11, 2026 note: end of 2027 cut 34.6% to $104,038 from $159,159, end of 2028 at $181,963 and end of 2029 at $276,233", {
+            "es": "Gráfico de barras con las previsiones de TD Cowen para bitcoin a fin de año tras su nota del 11 de diciembre de 2026: la de finales de 2027 baja un 34,6 %, a 104.038 dólares desde 159.159; la de finales de 2028 queda en 181.963 dólares y la de finales de 2029 en 276.233 dólares",
+            "pt": "Gráfico de barras com as previsões de fim de ano do TD Cowen para o bitcoin após a nota de 11 de dezembro de 2026: a do fim de 2027 cai 34,6%, para US$ 104.038, ante US$ 159.159; a do fim de 2028 fica em US$ 181.963 e a do fim de 2029 em US$ 276.233",
+            "fr": "Graphique en barres des prévisions de fin d'année de TD Cowen pour le bitcoin après sa note du 11 décembre 2026 : fin 2027 abaissée de 34,6 % à 104 038 dollars contre 159 159, fin 2028 à 181 963 dollars et fin 2029 à 276 233 dollars",
+            "de": "Balkendiagramm der Bitcoin-Jahresendprognosen von TD Cowen nach der Studie vom 11. Dezember 2026: Ende 2027 um 34,6 % auf 104.038 Dollar von 159.159 Dollar gesenkt, Ende 2028 bei 181.963 Dollar und Ende 2029 bei 276.233 Dollar",
+            "ru": "Столбчатая диаграмма прогнозов TD Cowen по биткоину на конец года после записки от 11 декабря 2026 года: прогноз на конец 2027 года снижен на 34,6 %, до 104 038 долларов со 159 159, на конец 2028 года 181 963 доллара, на конец 2029 года 276 233 доллара",
+            "tr": "TD Cowen'ın 11 Aralık 2026 notundan sonraki yıl sonu bitcoin tahminlerini gösteren çubuk grafik: 2027 sonu tahmini yüzde 34,6 düşürülerek 159.159 dolardan 104.038 dolara indi, 2028 sonu 181.963 dolar, 2029 sonu 276.233 dolar",
+            "id": "Grafik batang proyeksi akhir tahun bitcoin dari TD Cowen setelah catatan 11 Desember 2026: akhir 2027 dipangkas 34,6% menjadi 104.038 dolar dari 159.159 dolar, akhir 2028 di 181.963 dolar, dan akhir 2029 di 276.233 dolar",
+            "ja": "TD Cowenが2026年12月11日のリポート後に示したビットコインの年末予想の棒グラフ。2027年末は15万9159ドルから34.6％引き下げて10万4038ドル、2028年末は18万1963ドル、2029年末は27万6233ドル",
+            "ko": "TD 코웬의 2026년 12월 11일 보고서 이후 비트코인 연말 전망 막대그래프. 2027년 말 전망은 15만 9,159달러에서 34.6% 낮춘 10만 4,038달러, 2028년 말 18만 1,963달러, 2029년 말 27만 6,233달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="TD Cowen note, Dec. 11, 2026, via The Block and Bitcoin Magazine")},
+        {"id": "targets", "file": tchart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Horizontal bar chart of TD Cowen's 12-month price target cuts on Dec. 11, 2026: Strategy $260 to $180 (down 30.8%), Strive $56 to $25 (down 55.4%), SharpLink $13 to $11 (down 15.4%), Nakamoto $17 to $14 (down 17.6%) and The Smarter Web Company 115 pence to 65 pence (down 43.5%)", {
+            "es": "Gráfico de barras horizontales con los recortes de precio objetivo a 12 meses de TD Cowen del 11 de diciembre de 2026: Strategy de 260 a 180 dólares (−30,8 %), Strive de 56 a 25 dólares (−55,4 %), SharpLink de 13 a 11 dólares (−15,4 %), Nakamoto de 17 a 14 dólares (−17,6 %) y The Smarter Web Company de 115 a 65 peniques (−43,5 %)",
+            "pt": "Gráfico de barras horizontais com os cortes de preço-alvo de 12 meses do TD Cowen em 11 de dezembro de 2026: Strategy de US$ 260 para US$ 180 (−30,8%), Strive de US$ 56 para US$ 25 (−55,4%), SharpLink de US$ 13 para US$ 11 (−15,4%), Nakamoto de US$ 17 para US$ 14 (−17,6%) e The Smarter Web Company de 115 para 65 pence (−43,5%)",
+            "fr": "Graphique en barres horizontales des baisses d'objectifs de cours à 12 mois de TD Cowen le 11 décembre 2026 : Strategy de 260 à 180 dollars (−30,8 %), Strive de 56 à 25 dollars (−55,4 %), SharpLink de 13 à 11 dollars (−15,4 %), Nakamoto de 17 à 14 dollars (−17,6 %) et The Smarter Web Company de 115 à 65 pence (−43,5 %)",
+            "de": "Horizontales Balkendiagramm der gesenkten 12-Monats-Kursziele von TD Cowen am 11. Dezember 2026: Strategy von 260 auf 180 Dollar (−30,8 %), Strive von 56 auf 25 Dollar (−55,4 %), SharpLink von 13 auf 11 Dollar (−15,4 %), Nakamoto von 17 auf 14 Dollar (−17,6 %) und The Smarter Web Company von 115 auf 65 Pence (−43,5 %)",
+            "ru": "Горизонтальная столбчатая диаграмма снижения 12-месячных целевых цен TD Cowen 11 декабря 2026 года: Strategy с 260 до 180 долларов (−30,8 %), Strive с 56 до 25 долларов (−55,4 %), SharpLink с 13 до 11 долларов (−15,4 %), Nakamoto с 17 до 14 долларов (−17,6 %) и The Smarter Web Company со 115 до 65 пенсов (−43,5 %)",
+            "tr": "TD Cowen'ın 11 Aralık 2026'da düşürdüğü 12 aylık hedef fiyatları gösteren yatay çubuk grafik: Strategy 260 dolardan 180 dolara (yüzde 30,8 düşüş), Strive 56 dolardan 25 dolara (yüzde 55,4), SharpLink 13 dolardan 11 dolara (yüzde 15,4), Nakamoto 17 dolardan 14 dolara (yüzde 17,6) ve The Smarter Web Company 115 pensten 65 pense (yüzde 43,5)",
+            "id": "Grafik batang horizontal pemangkasan target harga 12 bulan TD Cowen pada 11 Desember 2026: Strategy dari 260 menjadi 180 dolar (turun 30,8%), Strive dari 56 menjadi 25 dolar (turun 55,4%), SharpLink dari 13 menjadi 11 dolar (turun 15,4%), Nakamoto dari 17 menjadi 14 dolar (turun 17,6%), dan The Smarter Web Company dari 115 menjadi 65 pence (turun 43,5%)",
+            "ja": "TD Cowenが2026年12月11日に引き下げた12カ月目標株価の横棒グラフ。Strategyは260ドルから180ドル（30.8％減）、Striveは56ドルから25ドル（55.4％減）、SharpLinkは13ドルから11ドル（15.4％減）、Nakamotoは17ドルから14ドル（17.6％減）、The Smarter Web Companyは115ペンスから65ペンス（43.5％減）",
+            "ko": "TD 코웬이 2026년 12월 11일 낮춘 12개월 목표주가 가로 막대그래프. 스트래티지 260달러에서 180달러(30.8% 하향), 스트라이브 56달러에서 25달러(55.4%), 샤프링크 13달러에서 11달러(15.4%), 나카모토 17달러에서 14달러(17.6%), 스마터 웹 컴퍼니 115펜스에서 65펜스(43.5%)",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="TD Cowen note, Dec. 11, 2026, via The Block and Bitcoin Magazine")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11243,7 +11419,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "cbwa1211":
+    if key == "btc48wk1212":
+        figs = build_btc48_streak_dec12()
+    elif key == "tdcowen1212":
+        figs = build_tdcowen_dec12()
+    elif key == "cbwa1211":
         figs = build_coinbase_wa_staking_dec11()
     elif key == "balt1211":
         figs = build_baltimore_kiosk_dec11()

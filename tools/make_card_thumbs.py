@@ -6591,7 +6591,106 @@ def thumb_baltimore_kiosk_lawsuit():
     ], "note": "Editorial drawing by PlainBTC (generic kiosk, no brand marks). 45% is the city's allegation."}
 
 
+def thumb_btc48_streak_rebound():
+    """Deep teal 'can the streak end?' board: Kraken XBT/USD hourly closes Dec. 11 00:00 UTC to Dec. 12 14:00 UTC
+    (frozen JSON tools/data/kraken-XBTUSD-1h-dec10-dec12-2026.json) with Friday's $45,623.80 low and the week's
+    $46,385.80 open; nine red week blocks + an orange current-week block (Kraken daily candles, frozen); tile with
+    CoinDesk's $46,492 green-week line (CoinDesk, Dec. 12, 2026). No logos."""
+    rows = json.loads((ROOT / "tools" / "data" / "kraken-XBTUSD-1h-dec10-dec12-2026.json").read_text())["result"]["XXBTZUSD"]
+    t0 = datetime(2026, 12, 11, 0, 0, tzinfo=timezone.utc).timestamp()
+    rows = [(int(r[0]), float(r[2]), float(r[3]), float(r[4])) for r in rows if int(r[0]) >= t0]
+    base = gradient_bg(top=(8, 47, 56), bottom=(5, 18, 24))
+    d = Draw(base)
+    ink, mute, teal, red, orange = (236, 254, 255), (153, 199, 205), (45, 212, 191), (239, 68, 68), (247, 147, 26)
+    d.text((22, 18), "BITCOIN ON KRAKEN, HOURLY \u00b7 DEC. 11 TO 12, 2026", font=font(FONT_B, 11), fill=teal)
+    d.text((22, 36), "Back near $48,000", font=font(FONT_B, 22), fill=ink)
+    # chart panel
+    x0, x1, y0, y1 = 34, 400, 92, 292
+    d.rounded_rectangle([18, 74, 414, 306], radius=14, fill=(6, 30, 38), outline=(30, 90, 100), width=1)
+    lo_v, hi_v = 45300, 48400
+    def Y(v): return y1 - (v - lo_v) / (hi_v - lo_v) * (y1 - y0)
+    pts = [(x0 + (x1 - x0) * i / (len(rows) - 1), Y(c)) for i, (_, _, _, c) in enumerate(rows)]
+    wy = Y(46385.8)
+    for xx in range(int(x0), int(x1), 10):
+        d.line([(xx, wy), (xx + 5, wy)], fill=(148, 163, 184), width=1)
+    d.text((x1 - 148, wy + 5), "this week's open $46,386", font=font(FONT_R, 10), fill=mute)
+    d.line(pts, fill=teal, width=3)
+    li = min(range(len(rows)), key=lambda i: rows[i][2])
+    lx = pts[li][0]; ly = Y(rows[li][2])
+    d.ellipse([lx - 5, ly - 5, lx + 5, ly + 5], fill=red)
+    d.text((lx - 60, ly + 4), "Fri. low $45,624", font=font(FONT_B, 11), fill=(254, 202, 202))
+    ex, ey = pts[-1]
+    d.ellipse([ex - 5, ey - 5, ex + 5, ey + 5], fill=orange)
+    d.text((ex - 70, ey - 22), "$47,925", font=font(FONT_B, 14), fill=ink)
+    # right: week blocks
+    d.text((432, 22), "WEEKLY RESULTS", font=font(FONT_B, 11), fill=teal)
+    for i in range(10):
+        cx = 432 + (i % 5) * 38; cy = 42 + (i // 5) * 40
+        col = red if i < 9 else orange
+        d.rounded_rectangle([cx, cy, cx + 30, cy + 32], radius=6, fill=col)
+        d.text((cx + 15, cy + 16), "\u2212" if i < 9 else "+", font=font(FONT_B, 18), fill=(255, 255, 255), anchor="mm")
+    d.text((432, 128), "9 down weeks, then this one", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([428, 152, 622, 232], radius=12, fill=(255, 255, 255))
+    d.text((442, 162), "GREEN WEEK IF SUNDAY", font=font(FONT_B, 10), fill=(8, 47, 56))
+    d.text((442, 176), "CLOSE IS ABOVE", font=font(FONT_B, 10), fill=(8, 47, 56))
+    d.text((442, 194), "$46,492", font=font(FONT_B, 26), fill=(194, 65, 12))
+    d.rounded_rectangle([428, 242, 622, 306], radius=12, fill=(6, 30, 38), outline=(127, 29, 29), width=2)
+    d.text((442, 252), "SPOT ETFs, FRIDAY", font=font(FONT_B, 10), fill=(252, 165, 165))
+    d.text((442, 268), "\u2212$197.2M", font=font(FONT_B, 22), fill=ink)
+    d.text((20, 330), "Sources: Kraken XBT/USD hourly and daily candles (read Dec. 12, 2026, 14:06 UTC); CoinDesk, Dec. 12, 2026; Farside Investors", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Kraken XBT/USD hourly OHLC, Dec. 10-12, 2026 (tools/data/kraken-XBTUSD-1h-dec10-dec12-2026.json)", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60", "credit": "Kraken"},
+        {"file": "Kraken XBT/USD daily OHLC, Sept. 28 to Dec. 12, 2026", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440", "credit": "Kraken"},
+        {"file": "CoinDesk: Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide", "credit": "CoinDesk"},
+        {"file": "Farside Investors: Bitcoin ETF Flow", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+    ], "note": "Editorial chart from public market data; no logos."}
+
+
+def thumb_td_cowen_forecast_cut():
+    """Warm paper 'forecast cut' board: TD Cowen end-2027 bitcoin forecast $159,159 -> $104,038 (-34.6%), ether
+    $3,163 -> $2,579 (-18.5%), Strategy 12-month target $260 -> $180 (The Block / Bitcoin Magazine, Dec. 11, 2026).
+    No logos."""
+    base = gradient_bg(top=(253, 246, 232), bottom=(243, 230, 204))
+    d = Draw(base)
+    ink, mute, green, red, orange, grey = (28, 25, 23), (87, 83, 78), (21, 128, 61), (185, 28, 28), (247, 147, 26), (168, 162, 158)
+    d.rounded_rectangle([18, 16, 236, 46], radius=8, fill=(20, 83, 45))
+    d.text((30, 23), "BANK FORECAST \u00b7 DEC. 11", font=font(FONT_B, 12), fill=(220, 252, 231))
+    d.text((22, 58), "TD Cowen: bitcoin at the end of 2027", font=font(FONT_B, 17), fill=ink)
+    # two big bars
+    yb, sc = 300, 190 / 160000
+    d.rounded_rectangle([40, yb - 159159 * sc, 140, yb], radius=8, fill=grey)
+    d.rounded_rectangle([170, yb - 104038 * sc, 270, yb], radius=8, fill=orange)
+    d.text((90, yb - 159159 * sc - 16), "$159,159", font=font(FONT_B, 15), fill=mute, anchor="mm")
+    d.text((220, yb - 104038 * sc - 16), "$104,038", font=font(FONT_B, 17), fill=ink, anchor="mm")
+    d.text((90, yb + 14), "before", font=font(FONT_B, 12), fill=mute, anchor="mm")
+    d.text((220, yb + 14), "now", font=font(FONT_B, 12), fill=ink, anchor="mm")
+    d.rectangle([28, yb, 290, yb + 2], fill=(120, 113, 108))
+    # stamp
+    d.ellipse([272, 96, 372, 196], outline=red, width=4)
+    d.text((322, 138), "\u221234.6%", font=font(FONT_B, 19), fill=red, anchor="mm")
+    d.text((322, 162), "cut", font=font(FONT_B, 12), fill=red, anchor="mm")
+    # right tiles
+    d.rounded_rectangle([392, 70, 622, 164], radius=12, fill=(255, 255, 255), outline=(214, 200, 170), width=2)
+    d.text((406, 80), "ETHER, END OF 2027", font=font(FONT_B, 10), fill=mute)
+    d.text((406, 98), "$3,163 \u2192 $2,579", font=font(FONT_B, 19), fill=ink)
+    d.text((406, 132), "\u221218.5%", font=font(FONT_B, 16), fill=red)
+    d.rounded_rectangle([392, 176, 622, 270], radius=12, fill=(255, 255, 255), outline=(214, 200, 170), width=2)
+    d.text((406, 186), "STRATEGY (MSTR) TARGET", font=font(FONT_B, 10), fill=mute)
+    d.text((406, 204), "$260 \u2192 $180", font=font(FONT_B, 19), fill=ink)
+    d.text((406, 238), "Buy rating kept", font=font(FONT_R, 12), fill=green)
+    d.text((392, 284), "Recovery tied to quantum-safe", font=font(FONT_R, 11), fill=mute)
+    d.text((392, 300), "progress: fixes 2027, migration 2028", font=font(FONT_R, 11), fill=mute)
+    d.text((20, 330), "Source: TD Cowen research note (Lance Vitanza), Dec. 11, 2026, via The Block and Bitcoin Magazine", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "The Block: TD Cowen cuts year-end 2027 bitcoin forecast to $104,000", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733", "credit": "The Block"},
+        {"file": "Bitcoin Magazine: TD Cowen Cuts 2027 Bitcoin Target to $104,000", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target", "credit": "Bitcoin Magazine"},
+    ], "note": "Editorial graphic with figures from the cited reports; no logos."}
+
+
+
 BUILDERS = {
+    "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026": thumb_btc48_streak_rebound,
+    "td-cowen-cuts-2027-bitcoin-forecast-to-104000-quantum-selloff-dec-2026": thumb_td_cowen_forecast_cut,
     "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026": thumb_coinbase_wa_staking_ruling,
     "baltimore-sues-bitstop-express-btm-45-percent-kiosk-cash-fraud-dec-2026": thumb_baltimore_kiosk_lawsuit,
     "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026": thumb_coinbase_quantum_roadmap,
