@@ -10616,6 +10616,8 @@ def build_sec_bd_crypto_dec8():
 
 
 BUILDERS = {
+    "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026": "hylo1212",
+    "goldman-sachs-withdraws-bitcoin-premium-income-etf-after-neos-deal-dec-2026": "gsbtci1212",
     "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026": "btc48wk1212",
     "td-cowen-cuts-2027-bitcoin-forecast-to-104000-quantum-selloff-dec-2026": "tdcowen1212",
     "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026": "cbwa1211",
@@ -11411,6 +11413,127 @@ def build_tdcowen_dec12():
     ]
 
 
+HYLO_SLUG = "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026"
+GSB_SLUG = "goldman-sachs-withdraws-bitcoin-premium-income-etf-after-neos-deal-dec-2026"
+
+
+def build_hylo_dec12():
+    """Hylo exploit, Dec. 11, 2026: timeline (ET) and Hylo's preliminary loss split (attacker $5.19M, protocol
+    fees $2.68M, hyloSOL holders $1.61M, costs $0.38M), per Hylo's incident report via The Block / MaxBit."""
+    d = OUT / HYLO_SLUG
+    tl = make_timeline_card(d / "timeline-hylo-exploit-dec-11-2026", "Hylo exploit, Friday Dec. 11, 2026 (ET)", [
+        ("1:09 PM", "Attacker deploys its own Solana program", (148, 163, 184)),
+        ("5:16 PM", "11 flash loan transactions in 12 seconds", (239, 68, 68)),
+        ("5:29 PM", "Hylo pauses the protocol", (247, 147, 26)),
+        ("5:57 PM", "Wallet posts \"gg no re\" on-chain", (148, 163, 184)),
+    ], "Source: Hylo preliminary incident report, via The Block, Dec. 12, 2026", margin=180, wrap_w=230)
+    labels = ["Attacker (net)", "Hylo protocol fees", "hyloSOL holders", "Fees, costs, price impact"]
+    vals = [5.19, 2.68, 1.61, 0.38]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Where the Hylo Earn Pool loss went (US$ millions, Hylo estimate)")
+    ax.set_axisbelow(True)
+    yi = np.arange(len(labels))[::-1]
+    bars = ax.barh(yi, vals, 0.6, color=["#ef4444", "#f7931a", "#a78bfa", "#64748b"])
+    for bar, v in zip(bars, vals):
+        ax.text(v + 0.08, bar.get_y() + bar.get_height() / 2, f"${v:.2f}M", va="center", color="#e2e8f0", fontsize=14, fontweight="bold")
+    ax.set_yticks(yi, labels)
+    ax.tick_params(axis="y", labelsize=13, colors="#e2e8f0")
+    ax.set_xlim(0, 6.2)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"${x:.0f}M")
+    ax.grid(axis="y", visible=False)
+    fig.text(0.01, 0.01, "Data: Hylo preliminary incident report (Dec. 12, 2026), via The Block and MaxBit. Early estimates, not audited.", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-hylo-loss-split-dec-2026")
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of the Hylo exploit on Friday, Dec. 11, 2026, Eastern Time: 1:09 p.m. the attacker deploys its own Solana program, 5:16 p.m. 11 flash loan transactions in 12 seconds, 5:29 p.m. Hylo pauses the protocol, 5:57 p.m. the attacker's wallet posts the message gg no re on-chain", {
+            "es": "Cronología del ataque a Hylo el viernes 11 de diciembre de 2026, hora del Este de EE. UU.: 13:09 el atacante despliega su propio programa en Solana, 17:16 once transacciones con préstamos flash en 12 segundos, 17:29 Hylo pausa el protocolo, 17:57 la billetera del atacante publica en la cadena el mensaje gg no re",
+            "pt": "Linha do tempo do ataque à Hylo na sexta-feira, 11 de dezembro de 2026, horário do Leste dos EUA: 13h09 o atacante implanta seu próprio programa na Solana, 17h16 onze transações com empréstimos flash em 12 segundos, 17h29 a Hylo pausa o protocolo, 17h57 a carteira do atacante publica on-chain a mensagem gg no re",
+            "fr": "Chronologie de l'attaque contre Hylo le vendredi 11 décembre 2026, heure de l'Est américain : 13 h 09 l'attaquant déploie son propre programme sur Solana, 17 h 16 onze transactions de prêts flash en 12 secondes, 17 h 29 Hylo met le protocole en pause, 17 h 57 le portefeuille de l'attaquant publie on-chain le message gg no re",
+            "de": "Zeitleiste des Hylo-Angriffs am Freitag, 11. Dezember 2026, US-Ostküstenzeit: 13:09 Uhr der Angreifer setzt ein eigenes Solana-Programm auf, 17:16 Uhr elf Flash-Loan-Transaktionen in 12 Sekunden, 17:29 Uhr Hylo pausiert das Protokoll, 17:57 Uhr die Wallet des Angreifers veröffentlicht on-chain die Nachricht gg no re",
+            "ru": "Хронология атаки на Hylo в пятницу, 11 декабря 2026 года, по восточному времени США: 13:09 атакующий развёртывает собственную программу в Solana, 17:16 одиннадцать транзакций с флеш-кредитами за 12 секунд, 17:29 Hylo приостанавливает протокол, 17:57 кошелёк атакующего публикует в блокчейне сообщение gg no re",
+            "tr": "Hylo saldırısının 11 Aralık 2026 Cuma günü ABD Doğu saatine göre zaman çizelgesi: 13.09 saldırgan kendi Solana programını kuruyor, 17.16 12 saniyede 11 flash kredi işlemi, 17.29 Hylo protokolü durduruyor, 17.57 saldırganın cüzdanı zincir üzerinde gg no re mesajını yayımlıyor",
+            "id": "Linimasa serangan Hylo pada Jumat, 11 Desember 2026, waktu Timur AS: pukul 13.09 penyerang memasang program Solana miliknya, 17.16 sebelas transaksi flash loan dalam 12 detik, 17.29 Hylo menghentikan sementara protokol, 17.57 dompet penyerang memasang pesan gg no re di on-chain",
+            "ja": "2026年12月11日（金）米東部時間のHylo攻撃の時系列。午後1時9分 攻撃者が独自のSolanaプログラムを展開、午後5時16分 12秒間に11件のフラッシュローン取引、午後5時29分 Hyloがプロトコルを一時停止、午後5時57分 攻撃者のウォレットがオンチェーンで「gg no re」とメッセージを投稿",
+            "ko": "2026년 12월 11일(금) 미국 동부시간 기준 하일로 공격 타임라인. 오후 1시 9분 공격자가 자체 솔라나 프로그램 배포, 오후 5시 16분 12초 동안 플래시론 거래 11건, 오후 5시 29분 하일로가 프로토콜 일시 중지, 오후 5시 57분 공격자 지갑이 온체인에 gg no re 메시지 게시",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Hylo preliminary incident report, via The Block, Dec. 12, 2026")},
+        {"id": "split", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Horizontal bar chart of Hylo's preliminary estimate of where the 9.86 million hyUSD Earn Pool loss went: about $5.19 million to the attacker, $2.68 million in Hylo protocol fees, $1.61 million to hyloSOL holders and $0.38 million in fees, trading costs and price impact", {
+            "es": "Gráfico de barras horizontales con la estimación preliminar de Hylo sobre el destino de la pérdida de 9,86 millones de hyUSD del Earn Pool: unos 5,19 millones de dólares para el atacante, 2,68 millones en comisiones del protocolo Hylo, 1,61 millones para los tenedores de hyloSOL y 0,38 millones en comisiones, costes de negociación e impacto en el precio",
+            "pt": "Gráfico de barras horizontais com a estimativa preliminar da Hylo sobre o destino da perda de 9,86 milhões de hyUSD do Earn Pool: cerca de US$ 5,19 milhões para o atacante, US$ 2,68 milhões em taxas do protocolo Hylo, US$ 1,61 milhão para detentores de hyloSOL e US$ 0,38 milhão em taxas, custos de negociação e impacto no preço",
+            "fr": "Graphique en barres horizontales de l'estimation préliminaire de Hylo sur la répartition de la perte de 9,86 millions de hyUSD de l'Earn Pool : environ 5,19 millions de dollars pour l'attaquant, 2,68 millions de frais du protocole Hylo, 1,61 million pour les détenteurs de hyloSOL et 0,38 million de frais, coûts de transaction et impact sur le prix",
+            "de": "Horizontales Balkendiagramm von Hylos vorläufiger Schätzung, wohin der Verlust von 9,86 Millionen hyUSD aus dem Earn Pool floss: rund 5,19 Millionen Dollar an den Angreifer, 2,68 Millionen an Hylo-Protokollgebühren, 1,61 Millionen an hyloSOL-Inhaber und 0,38 Millionen an Gebühren, Handelskosten und Preiseffekte",
+            "ru": "Горизонтальная столбчатая диаграмма предварительной оценки Hylo о том, куда ушёл убыток Earn Pool в 9,86 млн hyUSD: около 5,19 млн долларов атакующему, 2,68 млн в виде комиссий протокола Hylo, 1,61 млн держателям hyloSOL и 0,38 млн на комиссии, торговые издержки и влияние на цену",
+            "tr": "Hylo'nun Earn Pool'daki 9,86 milyon hyUSD kaybının nereye gittiğine dair ön tahminini gösteren yatay çubuk grafik: yaklaşık 5,19 milyon dolar saldırgana, 2,68 milyon dolar Hylo protokol ücretlerine, 1,61 milyon dolar hyloSOL sahiplerine ve 0,38 milyon dolar ücretler, işlem maliyetleri ve fiyat etkisine",
+            "id": "Grafik batang horizontal perkiraan awal Hylo tentang ke mana kerugian 9,86 juta hyUSD dari Earn Pool mengalir: sekitar 5,19 juta dolar ke penyerang, 2,68 juta dolar biaya protokol Hylo, 1,61 juta dolar ke pemegang hyloSOL, dan 0,38 juta dolar untuk biaya, ongkos perdagangan, dan dampak harga",
+            "ja": "Earn Poolの986万hyUSDの損失の行き先に関するHyloの暫定推計を示す横棒グラフ。攻撃者に約519万ドル、Hyloのプロトコル手数料268万ドル、hyloSOL保有者に161万ドル、手数料・取引コスト・価格への影響38万ドル",
+            "ko": "Earn 풀의 hyUSD 986만 개 손실이 어디로 갔는지에 대한 하일로의 예비 추정 가로 막대그래프. 공격자 약 519만 달러, 하일로 프로토콜 수수료 268만 달러, hyloSOL 보유자 161만 달러, 수수료·거래 비용·가격 영향 38만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Hylo preliminary incident report, Dec. 12, 2026, via The Block and MaxBit")},
+    ]
+
+
+def build_goldman_btc_income_dec12():
+    """Goldman Sachs ETF Trust Form AW (Dec. 10, 2026) quote card; bitcoin income ETF assets: NEOS BTCI $802.7M net
+    assets (NEOS, Dec. 10, via Bitcoin Magazine), BlackRock BITA about $80M gathered since its June launch (Eric
+    Balchunas via The Block, Dec. 11, 2026)."""
+    d = OUT / GSB_SLUG
+    fc = make_fact_card(d / "fact-goldman-form-aw-no-plans-to-proceed", "Goldman Sachs ETF Trust, Form AW, Dec. 10, 2026",
+                        "\u201cNo plans to proceed\u201d",
+                        "with the Bitcoin Premium Income ETF. Filed April 14, delayed seven times, withdrawn one day before its Dec. 11 date. No shares were sold.",
+                        footer="Source: SEC Form AW, via Bitcoin Magazine, Dec. 11, 2026")
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin income ETFs: assets (US$ millions)")
+    ax.set_axisbelow(True)
+    labels = ["NEOS Bitcoin High Income\n(BTCI), now owned by Goldman", "BlackRock iShares Bitcoin\nPremium Income (BITA)", "Goldman Bitcoin Premium\nIncome ETF (withdrawn)"]
+    vals = [802.7, 80, 0]
+    xi = np.arange(3)
+    bars = ax.bar(xi, vals, 0.55, color=["#f7931a", "#38bdf8", "#475569"])
+    notes = ["$802.7M\nnet assets, Dec. 10", "about $80M\nsince June launch", "never launched,\nno shares sold"]
+    for bar, v, n in zip(bars, vals, notes):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 18, n, ha="center", va="bottom", color="#e2e8f0", fontsize=13, fontweight="bold")
+    ax.set_xticks(xi, labels)
+    ax.tick_params(axis="x", labelsize=11, colors="#e2e8f0")
+    ax.set_ylim(0, 1000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}M")
+    fig.text(0.01, 0.01, "Data: NEOS fund page via Bitcoin Magazine (BTCI, Dec. 10, 2026); Eric Balchunas via The Block (BITA, Dec. 11, 2026)", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-income-etf-assets-dec-2026")
+    return [
+        {"id": "quote", "file": fc.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card quoting Goldman Sachs ETF Trust's Form AW of Dec. 10, 2026: no plans to proceed with the Bitcoin Premium Income ETF; filed April 14, delayed seven times and withdrawn one day before its Dec. 11 date, with no shares sold", {
+            "es": "Tarjeta que cita el Formulario AW de Goldman Sachs ETF Trust del 10 de diciembre de 2026: no hay planes de seguir adelante con el Bitcoin Premium Income ETF; se registró el 14 de abril, se aplazó siete veces y se retiró un día antes de su fecha del 11 de diciembre, sin vender ninguna participación",
+            "pt": "Cartão que cita o Formulário AW do Goldman Sachs ETF Trust de 10 de dezembro de 2026: não há planos de seguir com o Bitcoin Premium Income ETF; registrado em 14 de abril, adiado sete vezes e retirado um dia antes da data de 11 de dezembro, sem nenhuma cota vendida",
+            "fr": "Fiche citant le formulaire AW de Goldman Sachs ETF Trust du 10 décembre 2026 : aucun projet de poursuivre le Bitcoin Premium Income ETF ; déposé le 14 avril, reporté sept fois et retiré la veille de sa date du 11 décembre, sans aucune part vendue",
+            "de": "Faktenkarte mit einem Zitat aus dem Formular AW des Goldman Sachs ETF Trust vom 10. Dezember 2026: keine Pläne, den Bitcoin Premium Income ETF weiterzuverfolgen; eingereicht am 14. April, siebenmal verschoben und einen Tag vor dem Termin am 11. Dezember zurückgezogen, ohne dass Anteile verkauft wurden",
+            "ru": "Карточка с цитатой из формы AW Goldman Sachs ETF Trust от 10 декабря 2026 года: планов продолжать запуск Bitcoin Premium Income ETF нет; заявка подана 14 апреля, откладывалась семь раз и отозвана за день до даты 11 декабря, ни одной акции не продано",
+            "tr": "Goldman Sachs ETF Trust'ın 10 Aralık 2026 tarihli AW Formu'ndan alıntı kartı: Bitcoin Premium Income ETF ile ilerleme planı yok; 14 Nisan'da başvurulan, yedi kez ertelenen ve 11 Aralık tarihinden bir gün önce geri çekilen fonda hiç pay satılmadı",
+            "id": "Kartu kutipan Formulir AW Goldman Sachs ETF Trust tertanggal 10 Desember 2026: tidak ada rencana melanjutkan Bitcoin Premium Income ETF; diajukan 14 April, ditunda tujuh kali, dan ditarik sehari sebelum tanggal 11 Desember, tanpa satu pun saham terjual",
+            "ja": "2026年12月10日付のゴールドマン・サックスETFトラストのフォームAWを引用したカード。ビットコイン・プレミアム・インカムETFを進める計画はない。4月14日に届け出、7回延期され、予定日の12月11日の前日に取り下げ、販売された持ち分はゼロ",
+            "ko": "2026년 12월 10일자 골드만삭스 ETF 트러스트의 양식 AW를 인용한 카드. 비트코인 프리미엄 인컴 ETF를 추진할 계획 없음. 4월 14일 신청 후 일곱 차례 연기, 예정일인 12월 11일 하루 전 철회, 판매된 지분 없음",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC Form AW, Goldman Sachs ETF Trust, Dec. 10, 2026, via Bitcoin Magazine")},
+        {"id": "aum", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of bitcoin income ETF assets: NEOS Bitcoin High Income ETF (BTCI), now owned by Goldman Sachs, $802.7 million in net assets on Dec. 10, 2026; BlackRock's iShares Bitcoin Premium Income ETF (BITA) about $80 million since its June launch; Goldman's own Bitcoin Premium Income ETF never launched", {
+            "es": "Gráfico de barras con los activos de los ETF de ingresos sobre bitcoin: NEOS Bitcoin High Income ETF (BTCI), ahora propiedad de Goldman Sachs, 802,7 millones de dólares en activos netos el 10 de diciembre de 2026; iShares Bitcoin Premium Income ETF (BITA) de BlackRock, unos 80 millones desde su lanzamiento en junio; el Bitcoin Premium Income ETF propio de Goldman nunca se lanzó",
+            "pt": "Gráfico de barras com os ativos dos ETFs de renda em bitcoin: NEOS Bitcoin High Income ETF (BTCI), agora do Goldman Sachs, US$ 802,7 milhões em ativos líquidos em 10 de dezembro de 2026; iShares Bitcoin Premium Income ETF (BITA), da BlackRock, cerca de US$ 80 milhões desde o lançamento em junho; o Bitcoin Premium Income ETF do próprio Goldman nunca foi lançado",
+            "fr": "Graphique en barres des actifs des ETF de revenu sur le bitcoin : NEOS Bitcoin High Income ETF (BTCI), désormais détenu par Goldman Sachs, 802,7 millions de dollars d'actifs nets au 10 décembre 2026 ; iShares Bitcoin Premium Income ETF (BITA) de BlackRock, environ 80 millions depuis son lancement en juin ; le Bitcoin Premium Income ETF de Goldman n'a jamais été lancé",
+            "de": "Balkendiagramm der Vermögen von Bitcoin-Income-ETFs: NEOS Bitcoin High Income ETF (BTCI), inzwischen im Besitz von Goldman Sachs, 802,7 Millionen Dollar Nettovermögen am 10. Dezember 2026; BlackRocks iShares Bitcoin Premium Income ETF (BITA) rund 80 Millionen Dollar seit dem Start im Juni; Goldmans eigener Bitcoin Premium Income ETF ist nie gestartet",
+            "ru": "Столбчатая диаграмма активов биткоин-ETF с доходом: NEOS Bitcoin High Income ETF (BTCI), теперь принадлежащий Goldman Sachs, 802,7 млн долларов чистых активов на 10 декабря 2026 года; iShares Bitcoin Premium Income ETF (BITA) от BlackRock около 80 млн долларов с запуска в июне; собственный Bitcoin Premium Income ETF Goldman так и не был запущен",
+            "tr": "Bitcoin gelir ETF'lerinin varlıklarını gösteren çubuk grafik: artık Goldman Sachs'a ait NEOS Bitcoin High Income ETF (BTCI) 10 Aralık 2026'da 802,7 milyon dolar net varlık; BlackRock'ın iShares Bitcoin Premium Income ETF'i (BITA) haziran lansmanından bu yana yaklaşık 80 milyon dolar; Goldman'ın kendi Bitcoin Premium Income ETF'i hiç piyasaya çıkmadı",
+            "id": "Grafik batang aset ETF pendapatan bitcoin: NEOS Bitcoin High Income ETF (BTCI), kini milik Goldman Sachs, 802,7 juta dolar aset bersih pada 10 Desember 2026; iShares Bitcoin Premium Income ETF (BITA) milik BlackRock sekitar 80 juta dolar sejak diluncurkan pada Juni; Bitcoin Premium Income ETF milik Goldman sendiri tidak pernah diluncurkan",
+            "ja": "ビットコイン・インカムETFの資産を示す棒グラフ。現在ゴールドマン・サックス傘下のNEOSビットコイン・ハイ・インカムETF（BTCI）は2026年12月10日時点で純資産8億270万ドル、ブラックロックのiシェアーズ・ビットコイン・プレミアム・インカムETF（BITA）は6月の上場以来約8000万ドル、ゴールドマン独自のビットコイン・プレミアム・インカムETFは上場せず",
+            "ko": "비트코인 인컴 ETF 자산 막대그래프. 현재 골드만삭스 소유인 NEOS 비트코인 하이 인컴 ETF(BTCI)는 2026년 12월 10일 순자산 8억 270만 달러, 블랙록의 아이셰어즈 비트코인 프리미엄 인컴 ETF(BITA)는 6월 출시 이후 약 8,000만 달러, 골드만의 자체 비트코인 프리미엄 인컴 ETF는 출시되지 않음",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="NEOS via Bitcoin Magazine (Dec. 10, 2026); Eric Balchunas via The Block (Dec. 11, 2026)")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11419,7 +11542,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc48wk1212":
+    if key == "hylo1212":
+        figs = build_hylo_dec12()
+    elif key == "gsbtci1212":
+        figs = build_goldman_btc_income_dec12()
+    elif key == "btc48wk1212":
         figs = build_btc48_streak_dec12()
     elif key == "tdcowen1212":
         figs = build_tdcowen_dec12()

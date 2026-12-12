@@ -6688,7 +6688,108 @@ def thumb_td_cowen_forecast_cut():
 
 
 
+def thumb_hylo_exploit_board():
+    """Dark violet 'two prices, 12 seconds' board for the Hylo exploit (Dec. 11, 2026): hyloSOL live rate pushed from
+    ~1.09 to ~1.23 SOL while the stored rate stayed (~13% gap), 11 flash loan txs in 12 s, 9.86M hyUSD burned,
+    attacker net ~$5.19M, hyUSD lowest trade ~$0.31 (Hylo report via The Block; Bitquery). Solana logomark only to
+    identify the chain (assets/img/coins/sol.png, @web3icons/core, MIT)."""
+    base = gradient_bg(top=(40, 16, 72), bottom=(10, 6, 24))
+    d = Draw(base)
+    ink, mute, violet, red, orange, green = (245, 243, 255), (196, 181, 253), (167, 139, 250), (248, 113, 113), (247, 147, 26), (52, 211, 153)
+    sol = Image.open(ROOT / "assets" / "img" / "coins" / "sol.png").convert("RGBA")
+    paste_contain(base, sol, (16, 12, 44, 44), pad=4)
+    d = Draw(base)
+    d.text((64, 18), "SOLANA DEFI EXPLOIT \u00b7 DEC. 11, 2026", font=font(FONT_B, 11), fill=violet)
+    d.text((64, 34), "Hylo drained in 12 seconds", font=font(FONT_B, 20), fill=ink)
+    # stopwatch
+    cx, cy, r = 104, 176, 64
+    d.rounded_rectangle([cx - 10, cy - r - 18, cx + 10, cy - r - 4], radius=3, fill=mute)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(24, 12, 48), outline=violet, width=4)
+    d.pieslice([cx - r + 8, cy - r + 8, cx + r - 8, cy + r - 8], start=-90, end=-90 + 72, fill=red)
+    d.ellipse([cx - 40, cy - 40, cx + 40, cy + 40], fill=(24, 12, 48))
+    d.text((cx, cy - 18), "12s", font=font(FONT_B, 28), fill=ink, anchor="ma")
+    d.text((cx, cy + 62 + 12), "11 flash loan", font=font(FONT_B, 11), fill=mute, anchor="ma")
+    d.text((cx, cy + 62 + 26), "transactions", font=font(FONT_B, 11), fill=mute, anchor="ma")
+    # two rates
+    d.text((206, 88), "hyloSOL PRICE, SOL PER TOKEN", font=font(FONT_B, 10), fill=violet)
+    yb, sc = 290, 150 / 1.3
+    for i, (lab, v, col) in enumerate([("stored rate", 1.09, (100, 116, 139)), ("live rate", 1.23, orange)]):
+        x = 214 + i * 86
+        d.rounded_rectangle([x, yb - v * sc, x + 62, yb], radius=6, fill=col)
+        d.text((x + 31, yb - v * sc - 18), f"~{v:.2f}", font=font(FONT_B, 13), fill=ink, anchor="ma")
+        d.text((x + 31, yb + 6), lab, font=font(FONT_R, 10), fill=mute, anchor="ma")
+    d.rectangle([206, yb, 378, yb + 2], fill=(120, 100, 160))
+    d.text((292, 116), "~13% gap", font=font(FONT_B, 13), fill=red, anchor="ma")
+    # tiles
+    tiles = [("BURNED FROM EARN POOL", "9.86M hyUSD", ink), ("ATTACKER KEPT (EST.)", "~$5.19M", red), ("hyUSD LOWEST TRADE", "~$0.31", orange)]
+    for i, (k, v, col) in enumerate(tiles):
+        y = 82 + i * 76
+        d.rounded_rectangle([404, y, 622, y + 64], radius=12, fill=(24, 12, 48), outline=(91, 64, 150), width=2)
+        d.text((418, y + 10), k, font=font(FONT_B, 10), fill=mute)
+        d.text((418, y + 28), v, font=font(FONT_B, 22), fill=col)
+    d.text((20, 330), "Sources: Hylo preliminary incident report via The Block, Dec. 12, 2026; Bitquery on-chain data. Solana mark: @web3icons/core (MIT)", font=font(FONT_R, 9), fill=(150, 140, 190))
+    return base, {"kind": "composite", "sources": [
+        {"file": "The Block: 'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds", "license": "Facts cited", "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033", "credit": "The Block"},
+        {"file": "Bitquery: Hylo's users lost 9.86 million hyUSD in 12 seconds", "license": "Facts cited", "url": "https://bitquery.io/investigations/hylo-exploit-solana-stablecoin", "credit": "Bitquery"},
+        {"file": "Solana logomark (assets/img/coins/sol.png)", "license": "MIT (@web3icons/core); trademark of its project, used only to identify the chain", "url": "https://github.com/0xa3k5/web3icons", "credit": "@web3icons/core"},
+    ], "note": "Editorial graphic with figures from the cited reports; Solana mark only identifies the chain."}
+
+
+def thumb_goldman_btc_income_withdrawn():
+    """Paper 'filing withdrawn' board: Goldman Sachs ETF Trust Form AW (Dec. 10, 2026) withdrawing the Bitcoin Premium
+    Income ETF; effective date pushed Jun 28 -> Jul 10 -> Jul 24 -> Aug 21 -> Sep 18 -> Oct 16 -> Nov 13 -> Dec 11;
+    no shares sold; NEOS BTCI $802.7M net assets Dec. 10 (Bitcoin Magazine, Dec. 11, 2026). No logos."""
+    base = gradient_bg(top=(236, 240, 247), bottom=(214, 222, 235))
+    d = Draw(base)
+    ink, mute, navy, red, orange = (15, 23, 42), (71, 85, 105), (30, 58, 110), (190, 18, 60), (247, 147, 26)
+    # document
+    d.rounded_rectangle([26, 22, 262, 318], radius=8, fill=(255, 255, 255), outline=(180, 190, 205), width=2)
+    d.text((44, 38), "FORM AW", font=font(FONT_B, 18), fill=navy)
+    d.text((44, 62), "Goldman Sachs ETF Trust", font=font(FONT_B, 11), fill=ink)
+    d.text((44, 78), "Dated Dec. 10, 2026", font=font(FONT_R, 10), fill=mute)
+    for i in range(8):
+        y = 104 + i * 15
+        d.rounded_rectangle([44, y, 44 + (190 if i % 3 else 150), y + 6], radius=3, fill=(226, 232, 240))
+    d.text((44, 232), "\u201cno plans to proceed", font=font(FONT_B, 12), fill=ink)
+    d.text((44, 248), "with the offering\u201d", font=font(FONT_B, 12), fill=ink)
+    d.text((44, 274), "Bitcoin Premium Income ETF", font=font(FONT_R, 10), fill=mute)
+    # stamp
+    stamp = Image.new("RGBA", sz((210, 60)), (0, 0, 0, 0))
+    sd = Draw(stamp)
+    sd.rounded_rectangle([3, 3, 207, 57], radius=8, outline=red + (230,), width=4)
+    sd.text((105, 30), "WITHDRAWN", font=font(FONT_B, 26), fill=red + (230,), anchor="mm")
+    stamp = stamp.rotate(14, expand=True, resample=Image.Resampling.BICUBIC)
+    rgba = base.convert("RGBA"); rgba.paste(stamp, sz((50, 128)), stamp); base.paste(rgba.convert("RGB"))
+    d = Draw(base)
+    # date trail
+    d.text((292, 26), "PLANNED START DATE, PUSHED 7 TIMES", font=font(FONT_B, 10), fill=navy)
+    dates = ["Jun 28", "Jul 10", "Jul 24", "Aug 21", "Sep 18", "Oct 16", "Nov 13", "Dec 11"]
+    for i, t in enumerate(dates):
+        c, r = i % 4, i // 4
+        x, y = 292 + c * 82, 46 + r * 50
+        d.rounded_rectangle([x, y, x + 72, y + 38], radius=8, fill=(255, 255, 255), outline=(180, 190, 205), width=1)
+        d.text((x + 36, y + 19), t, font=font(FONT_B, 13), fill=ink if i < 7 else red, anchor="mm")
+        d.line([(x + 8, y + 30), (x + 64, y + 8)], fill=red, width=2)
+    d.rounded_rectangle([292, 160, 452, 236], radius=12, fill=navy)
+    d.text((306, 172), "SHARES SOLD", font=font(FONT_B, 10), fill=(191, 219, 254))
+    d.text((306, 190), "0", font=font(FONT_B, 30), fill=(255, 255, 255))
+    d.rounded_rectangle([462, 160, 622, 236], radius=12, fill=(255, 255, 255), outline=orange, width=2)
+    d.text((476, 172), "NEOS BTCI, NOW", font=font(FONT_B, 10), fill=mute)
+    d.text((476, 186), "GOLDMAN'S", font=font(FONT_B, 10), fill=mute)
+    d.text((476, 202), "$802.7M", font=font(FONT_B, 22), fill=ink)
+    d.text((292, 252), "Filed April 14; withdrawn one day", font=font(FONT_R, 12), fill=mute)
+    d.text((292, 270), "before the Dec. 11 date", font=font(FONT_R, 12), fill=mute)
+    d.text((292, 296), "BTCI net assets as of Dec. 10, 2026", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 328), "Source: SEC Form AW (Dec. 10, 2026) and NEOS fund data, via Bitcoin Magazine, Dec. 11, 2026. Drawing by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bitcoin Magazine: Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin", "credit": "Bitcoin Magazine"},
+        {"file": "The Block: Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762", "credit": "The Block"},
+    ], "note": "Editorial drawing by PlainBTC (generic document, no logos)."}
+
+
 BUILDERS = {
+    "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026": thumb_hylo_exploit_board,
+    "goldman-sachs-withdraws-bitcoin-premium-income-etf-after-neos-deal-dec-2026": thumb_goldman_btc_income_withdrawn,
     "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026": thumb_btc48_streak_rebound,
     "td-cowen-cuts-2027-bitcoin-forecast-to-104000-quantum-selloff-dec-2026": thumb_td_cowen_forecast_cut,
     "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026": thumb_coinbase_wa_staking_ruling,
