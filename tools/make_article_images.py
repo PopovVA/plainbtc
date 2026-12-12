@@ -10616,6 +10616,8 @@ def build_sec_bd_crypto_dec8():
 
 
 BUILDERS = {
+    "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026": "cbwa1211",
+    "baltimore-sues-bitstop-express-btm-45-percent-kiosk-cash-fraud-dec-2026": "balt1211",
     "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026": "cbq1210",
     "fdic-final-genius-act-rule-stablecoins-not-fdic-insured-effective-jan-18-dec-2026": "fdicg1210",
     "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026": "ledgertr1211",
@@ -11129,6 +11131,110 @@ def build_fdic_genius_dec10():
     ]
 
 
+CBWA_SLUG = "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026"
+BALT_SLUG = "baltimore-sues-bitstop-express-btm-45-percent-kiosk-cash-fraud-dec-2026"
+
+
+def build_coinbase_wa_staking_dec11():
+    """Fact card: $4 million proposed fine set aside (initial order mailed Dec. 10, 2026; The Block / Unchained)
+    + timeline of the staking case from the same reports."""
+    d = OUT / CBWA_SLUG
+    fact = make_fact_card(
+        d / "fact-washington-coinbase-staking-4-million-fine-set-aside",
+        "Washington DFI vs. Coinbase \u00b7 Dec. 10, 2026",
+        "$4 million",
+        "Proposed fine set aside after a judge ruled Coinbase's staking service is not a security under state law. Initial order: 20 days to seek review",
+        footer="Source: The Block, Unchained, Dec. 11, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-coinbase-staking-case-washington-2023-2026",
+        "Coinbase staking case timeline",
+        [("Jun. 2023", "Washington and 9 other states charge Coinbase", (100, 116, 139)),
+         ("Feb. 2025", "SEC drops its own Coinbase lawsuit", (96, 165, 250)),
+         ("May 2025", "SEC staff: protocol staking not a security", (34, 211, 238)),
+         ("Mar. 2026", "SEC and CFTC formal interpretive rule", (167, 139, 250)),
+         ("Dec. 2026", "Judge rules for Coinbase, fine set aside", ORANGE)],
+        footer="Source: Unchained, The Block, Dec. 11, 2026",
+        margin=150, wrap_w=200,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: a proposed $4 million fine against Coinbase was set aside after a Washington judge ruled on Dec. 10, 2026 that its staking service is not a security under state law; the initial order can be reviewed within 20 days", {
+            "es": "Tarjeta de datos: se anuló una multa propuesta de 4 millones de dólares contra Coinbase después de que un juez de Washington dictaminara el 10 de diciembre de 2026 que su servicio de staking no es un valor según la ley estatal; la orden inicial puede revisarse en un plazo de 20 días",
+            "pt": "Cartão de fatos: uma multa proposta de US$ 4 milhões contra a Coinbase foi anulada depois que um juiz de Washington decidiu, em 10 de dezembro de 2026, que seu serviço de staking não é um valor mobiliário pela lei estadual; a ordem inicial pode ser revista em até 20 dias",
+            "fr": "Carte de faits : une amende proposée de 4 millions de dollars contre Coinbase a été annulée après qu'un juge de l'État de Washington a estimé, le 10 décembre 2026, que son service de staking n'est pas un titre financier au regard de la loi de l'État ; la décision initiale peut faire l'objet d'un réexamen sous 20 jours",
+            "de": "Faktenkarte: Eine geplante Geldstrafe von 4 Millionen Dollar gegen Coinbase wurde aufgehoben, nachdem ein Richter in Washington am 10. Dezember 2026 entschied, dass der Staking-Dienst nach Landesrecht kein Wertpapier ist; die vorläufige Entscheidung kann binnen 20 Tagen überprüft werden",
+            "ru": "Карточка с фактами: предложенный штраф Coinbase в размере 4 млн долларов отменен после того, как судья штата Вашингтон 10 декабря 2026 года постановил, что сервис стейкинга компании не является ценной бумагой по законам штата; первоначальное решение можно обжаловать в течение 20 дней",
+            "tr": "Bilgi kartı: Washington'da bir hâkimin 10 Aralık 2026'da Coinbase'in staking hizmetinin eyalet yasasına göre menkul kıymet olmadığına hükmetmesinin ardından Coinbase'e önerilen 4 milyon dolarlık para cezası kaldırıldı; ilk karar 20 gün içinde incelemeye götürülebilir",
+            "id": "Kartu fakta: usulan denda 4 juta dolar terhadap Coinbase dibatalkan setelah hakim di Washington memutuskan pada 10 Desember 2026 bahwa layanan staking-nya bukan sekuritas menurut hukum negara bagian; putusan awal dapat ditinjau dalam 20 hari",
+            "ja": "ファクトカード：ワシントン州の判事が2026年12月10日、Coinbaseのステーキングサービスは州法上の証券に当たらないと判断し、同社に提案されていた400万ドルの罰金は取り消された。この初期命令は20日以内に再審査を求めることができる",
+            "ko": "팩트 카드: 워싱턴주 판사가 2026년 12월 10일 코인베이스의 스테이킹 서비스는 주법상 증권이 아니라고 판단하면서 코인베이스에 제안됐던 400만 달러 벌금이 취소됐다. 이 초기 명령은 20일 안에 재검토를 요청할 수 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="The Block and Unchained, Dec. 11, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of the Coinbase staking case: June 2023, Washington and nine other states charge Coinbase; February 2025, the SEC drops its own lawsuit; May 2025, SEC staff say protocol staking is not a security; March 2026, the SEC and CFTC adopt a formal interpretive rule; Dec. 10, 2026, a Washington judge rules for Coinbase and sets aside the fine", {
+            "es": "Cronología del caso de staking de Coinbase: junio de 2023, Washington y otros nueve estados presentan cargos contra Coinbase; febrero de 2025, la SEC retira su propia demanda; mayo de 2025, el personal de la SEC dice que el staking de protocolo no es un valor; marzo de 2026, la SEC y la CFTC adoptan una regla interpretativa formal; 10 de diciembre de 2026, un juez de Washington falla a favor de Coinbase y anula la multa",
+            "pt": "Linha do tempo do caso de staking da Coinbase: junho de 2023, Washington e outros nove estados acusam a Coinbase; fevereiro de 2025, a SEC desiste do próprio processo; maio de 2025, a equipe da SEC diz que o staking de protocolo não é valor mobiliário; março de 2026, SEC e CFTC adotam uma regra interpretativa formal; 10 de dezembro de 2026, um juiz de Washington decide a favor da Coinbase e anula a multa",
+            "fr": "Chronologie de l'affaire du staking de Coinbase : juin 2023, Washington et neuf autres États poursuivent Coinbase ; février 2025, la SEC abandonne sa propre plainte ; mai 2025, les services de la SEC estiment que le staking de protocole n'est pas un titre financier ; mars 2026, la SEC et la CFTC adoptent une règle interprétative formelle ; 10 décembre 2026, un juge de Washington donne raison à Coinbase et annule l'amende",
+            "de": "Zeitleiste des Coinbase-Staking-Falls: Juni 2023, Washington und neun weitere Bundesstaaten erheben Vorwürfe gegen Coinbase; Februar 2025, die SEC lässt ihre eigene Klage fallen; Mai 2025, SEC-Mitarbeiter erklären Protokoll-Staking nicht zum Wertpapier; März 2026, SEC und CFTC beschließen eine formelle Auslegungsregel; 10. Dezember 2026, ein Richter in Washington entscheidet für Coinbase und hebt die Strafe auf",
+            "ru": "Хронология дела о стейкинге Coinbase: июнь 2023 года, Вашингтон и еще девять штатов выдвигают обвинения против Coinbase; февраль 2025 года, SEC отзывает собственный иск; май 2025 года, сотрудники SEC заявляют, что стейкинг на уровне протокола не является ценной бумагой; март 2026 года, SEC и CFTC принимают официальное разъяснительное правило; 10 декабря 2026 года судья штата Вашингтон выносит решение в пользу Coinbase и отменяет штраф",
+            "tr": "Coinbase staking davasının zaman çizelgesi: Haziran 2023, Washington ve dokuz eyalet daha Coinbase'i suçluyor; Şubat 2025, SEC kendi davasını düşürüyor; Mayıs 2025, SEC personeli protokol staking'in menkul kıymet olmadığını söylüyor; Mart 2026, SEC ve CFTC resmi bir yorum kuralı kabul ediyor; 10 Aralık 2026, Washington'da bir hâkim Coinbase lehine karar verip cezayı kaldırıyor",
+            "id": "Linimasa kasus staking Coinbase: Juni 2023, Washington dan sembilan negara bagian lain menjerat Coinbase; Februari 2025, SEC mencabut gugatannya sendiri; Mei 2025, staf SEC menyatakan staking protokol bukan sekuritas; Maret 2026, SEC dan CFTC mengadopsi aturan interpretasi resmi; 10 Desember 2026, hakim di Washington memenangkan Coinbase dan membatalkan denda",
+            "ja": "Coinbaseのステーキング訴訟の経緯：2023年6月、ワシントン州など10州がCoinbaseを告発。2025年2月、SECが独自の訴訟を取り下げ。2025年5月、SECスタッフがプロトコル・ステーキングは証券に当たらないと表明。2026年3月、SECとCFTCが正式な解釈規則を採択。2026年12月10日、ワシントン州の判事がCoinbaseの主張を認め、罰金を取り消し",
+            "ko": "코인베이스 스테이킹 사건 일지: 2023년 6월 워싱턴주 등 10개 주가 코인베이스를 제소, 2025년 2월 SEC가 자체 소송 취하, 2025년 5월 SEC 직원이 프로토콜 스테이킹은 증권이 아니라고 발표, 2026년 3월 SEC와 CFTC가 공식 해석 규칙 채택, 2026년 12월 10일 워싱턴주 판사가 코인베이스 손을 들어주고 벌금 취소",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Unchained and The Block, Dec. 11, 2026")},
+    ]
+
+
+def build_baltimore_kiosk_dec11():
+    """Fact card: at least 45% of cash inserted into Bitstop-branded kiosks linked to fraud (City of Baltimore press
+    release, Dec. 10, 2026) + quote card of City Solicitor Ebony M. Thompson from the same release."""
+    d = OUT / BALT_SLUG
+    fact = make_fact_card(
+        d / "fact-baltimore-45-percent-bitstop-kiosk-cash-linked-to-fraud",
+        "City of Baltimore lawsuit \u00b7 Dec. 10, 2026",
+        "At least 45%",
+        "of all cash inserted into Bitstop-branded crypto kiosks in Baltimore over two years is linked to fraud, the city's complaint alleges",
+        footer="Source: City of Baltimore press release, Dec. 10, 2026",
+    )
+    quote = make_quote_card(
+        d / "quote-baltimore-city-solicitor-ebony-thompson-kiosk-scams",
+        "Baltimore v. Bitstop and Express BTM",
+        "All a scammer had to do was keep the victim on the phone and direct them to a neighborhood kiosk.",
+        "Ebony M. Thompson\nBaltimore City Solicitor",
+        footer="Source: City of Baltimore press release, Dec. 10, 2026",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Baltimore's complaint alleges that at least 45% of all cash inserted into Bitstop-branded crypto kiosks in the city over two years is linked to fraud", {
+            "es": "Tarjeta de datos: la demanda de Baltimore sostiene que al menos el 45% de todo el efectivo introducido en los cajeros de criptomonedas de la marca Bitstop en la ciudad durante dos años está vinculado a fraudes",
+            "pt": "Cartão de fatos: a ação de Baltimore alega que pelo menos 45% de todo o dinheiro inserido nos quiosques de cripto da marca Bitstop na cidade em dois anos está ligado a fraudes",
+            "fr": "Carte de faits : selon la plainte de Baltimore, au moins 45 % de l'argent liquide inséré en deux ans dans les bornes crypto de la marque Bitstop dans la ville est lié à des fraudes",
+            "de": "Faktenkarte: Laut der Klage Baltimores stehen mindestens 45 % des Bargelds, das in zwei Jahren in Krypto-Automaten der Marke Bitstop in der Stadt eingezahlt wurde, in Verbindung mit Betrug",
+            "ru": "Карточка с фактами: в иске Балтимора утверждается, что не менее 45% всех наличных, внесенных за два года в криптоматы под брендом Bitstop в городе, связаны с мошенничеством",
+            "tr": "Bilgi kartı: Baltimore'un dava dilekçesine göre şehirdeki Bitstop markalı kripto kiosklarına iki yılda yatırılan nakdin en az yüzde 45'i dolandırıcılıkla bağlantılı",
+            "id": "Kartu fakta: gugatan Baltimore menuduh setidaknya 45% dari seluruh uang tunai yang dimasukkan ke kios kripto bermerek Bitstop di kota itu selama dua tahun terkait penipuan",
+            "ja": "ファクトカード：ボルチモア市の訴状は、市内のBitstopブランドの暗号資産キオスクに2年間で投入された現金の少なくとも45％が詐欺に関係していると主張している",
+            "ko": "팩트 카드: 볼티모어시 소장은 2년간 시내 비트스톱 브랜드 암호화폐 키오스크에 투입된 현금의 최소 45%가 사기와 연관돼 있다고 주장한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="City of Baltimore press release, Dec. 10, 2026")},
+        {"id": "quote", "file": quote.name, "w": 1200, "h": 630, "kind": "quote",
+         "alt": alts("Quote card: Baltimore City Solicitor Ebony M. Thompson says all a scammer had to do was keep the victim on the phone and direct them to a neighborhood kiosk", {
+            "es": "Tarjeta con cita: la procuradora de la ciudad de Baltimore, Ebony M. Thompson, dice que a un estafador le bastaba con mantener a la víctima al teléfono y enviarla a un cajero del barrio",
+            "pt": "Cartão de citação: a procuradora da cidade de Baltimore, Ebony M. Thompson, diz que bastava ao golpista manter a vítima ao telefone e mandá-la a um quiosque do bairro",
+            "fr": "Carte citation : selon l'avocate de la ville de Baltimore, Ebony M. Thompson, il suffisait à un escroc de garder la victime au téléphone et de l'envoyer vers une borne du quartier",
+            "de": "Zitatkarte: Baltimores Stadtjustiziarin Ebony M. Thompson sagt, ein Betrüger habe das Opfer nur am Telefon halten und zu einem Automaten in der Nachbarschaft schicken müssen",
+            "ru": "Карточка с цитатой: городской юрист Балтимора Эбони М. Томпсон говорит, что мошеннику достаточно было держать жертву на телефоне и направить ее к ближайшему киоску",
+            "tr": "Alıntı kartı: Baltimore Şehir Hukuk Müşaviri Ebony M. Thompson, bir dolandırıcının tek yapması gerekenin kurbanı telefonda tutup mahalledeki bir kioska yönlendirmek olduğunu söylüyor",
+            "id": "Kartu kutipan: Jaksa Kota Baltimore Ebony M. Thompson mengatakan penipu cukup menahan korban di telepon dan mengarahkannya ke kios terdekat",
+            "ja": "引用カード：ボルチモア市法務官のエボニー・M・トンプソン氏は、詐欺師は被害者を電話口に引き留め、近所のキオスクに向かわせるだけでよかったと述べた",
+            "ko": "인용 카드: 에보니 M. 톰슨 볼티모어시 법무관은 사기범이 피해자를 전화로 붙잡아 두고 동네 키오스크로 보내기만 하면 됐다고 말했다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="City of Baltimore press release, Dec. 10, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11137,7 +11243,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "cbq1210":
+    if key == "cbwa1211":
+        figs = build_coinbase_wa_staking_dec11()
+    elif key == "balt1211":
+        figs = build_baltimore_kiosk_dec11()
+    elif key == "cbq1210":
         figs = build_coinbase_quantum_dec10()
     elif key == "fdicg1210":
         figs = build_fdic_genius_dec10()

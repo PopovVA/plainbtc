@@ -6497,7 +6497,103 @@ def thumb_fdic_genius_insurance_board():
     ], "note": "Editorial diagram drawn by PlainBTC. Official seal used for identification only."}
 
 
+def thumb_coinbase_wa_staking_ruling():
+    """Parchment 'court ruling' board in Washington evergreen: drawn gavel, official Coinbase icon (Wikimedia Commons,
+    identification only), the $4 million fine set aside, and the Washington staking figures Coinbase gave in its
+    Sept. 25, 2026 motion (158,549 users, ~$346M staked, ~$64.7M rewards), as reported by Unchained, Dec. 11, 2026."""
+    cb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/5c/Coinbase_Icon.png", CACHE/"coinbase-icon.png")).convert("RGBA")
+    base = gradient_bg(top=(251, 247, 236), bottom=(236, 226, 200))
+    d = Draw(base)
+    ink, mute, ever, deep, red, wood = (28, 36, 30), (92, 98, 88), (21, 94, 62), (12, 60, 40), (176, 38, 38), (120, 72, 36)
+    d.rounded_rectangle([18, 16, 70, 68], radius=14, fill=(255, 255, 255), outline=(214, 204, 176), width=2)
+    paste_contain(base, cb, (20, 18, 48, 48), pad=3)
+    d = Draw(base)
+    d.text((84, 20), "WASHINGTON \u00b7 INITIAL ORDER \u00b7 DEC. 10, 2026", font=font(FONT_B, 11), fill=ever)
+    d.text((84, 38), "Staking ruled not a security", font=font(FONT_B, 19), fill=ink)
+    # gavel + sound block (drawn)
+    d.rounded_rectangle([40, 236, 210, 256], radius=6, fill=wood)
+    d.rounded_rectangle([60, 222, 190, 238], radius=5, fill=(150, 96, 52))
+    hx, hy = 70, 110
+    d.polygon([(hx + 40, hy + 52), (hx + 52, hy + 40), (hx + 150, hy + 128), (hx + 138, hy + 140)], fill=(150, 96, 52))
+    d.polygon([(hx - 6, hy + 34), (hx + 34, hy - 6), (hx + 86, hy + 46), (hx + 46, hy + 86)], fill=wood)
+    d.polygon([(hx + 4, hy + 34), (hx + 34, hy + 4), (hx + 40, hy + 10), (hx + 10, hy + 40)], fill=(170, 112, 62))
+    # stamp
+    d.rounded_rectangle([30, 276, 222, 316], radius=8, outline=ever, width=3)
+    d.text((126, 282), "$4M FINE", font=font(FONT_B, 13), fill=ever, anchor="ma")
+    d.text((126, 298), "SET ASIDE", font=font(FONT_B, 12), fill=ever, anchor="ma")
+    # right: figures from Coinbase's motion
+    d.rounded_rectangle([246, 84, 622, 262], radius=16, fill=(255, 253, 246), outline=(214, 204, 176), width=2)
+    d.text((262, 96), "COINBASE STAKING IN WASHINGTON (PER ITS FILING)", font=font(FONT_B, 9), fill=mute)
+    tiles = [("158,549", "users"), ("~$346M", "staked"), ("~$64.7M", "rewards")]
+    for i, (big, small) in enumerate(tiles):
+        x = 262 + i * 120
+        d.rounded_rectangle([x, 118, x + 108, 190], radius=12, fill=(232, 244, 236))
+        d.text((x + 54, 132), big, font=font(FONT_B, 17), fill=deep, anchor="ma")
+        d.text((x + 54, 160), small, font=font(FONT_R, 12), fill=mute, anchor="ma")
+    d.text((262, 206), "Judge: state law reads with federal rules;", font=font(FONT_R, 11), fill=ink)
+    d.text((262, 222), "SEC guidance covers protocol staking.", font=font(FONT_R, 11), fill=ink)
+    d.text((262, 240), "No user lost assets through the service.", font=font(FONT_R, 11), fill=mute)
+    d.rounded_rectangle([246, 274, 622, 312], radius=10, fill=deep)
+    d.text((434, 285), "Not final: 20 days to seek review", font=font(FONT_B, 14), fill=(236, 253, 245), anchor="ma")
+    d.text((18, 330), "Source: The Block, Unchained, Dec. 11, 2026. Logo: Wikimedia Commons, identification only. Drawing by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase_Icon.png", "license": "Logo (identification only)", "url": "https://commons.wikimedia.org/wiki/File:Coinbase_Icon.png", "credit": "Coinbase"},
+        {"file": "Federal Staking Rule Sinks Washington's $4 Million Case Against Coinbase, Dec. 11, 2026", "license": "Facts cited", "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/", "credit": "Unchained"},
+    ], "note": "Editorial drawing by PlainBTC; figures are Coinbase's own, from its Sept. 25, 2026 motion. Trademarks belong to their owners."}
+
+
+def thumb_baltimore_kiosk_lawsuit():
+    """Warning-red board: drawn crypto kiosk (no brand marks) and a ring chart of the 45% figure from the City of
+    Baltimore's Dec. 10, 2026 press release, plus the three safeguards the city says the firms could have used."""
+    base = gradient_bg(top=(64, 14, 20), bottom=(20, 8, 12))
+    d = Draw(base)
+    ink, mute, amber, red, pale = (255, 255, 255), (230, 190, 190), (251, 191, 36), (239, 68, 68), (254, 226, 226)
+    d.text((18, 20), "BALTIMORE CITY LAWSUIT \u00b7 DEC. 10, 2026", font=font(FONT_B, 11), fill=amber)
+    d.text((18, 38), "Crypto kiosk cash and fraud", font=font(FONT_B, 19), fill=ink)
+    # drawn kiosk
+    d.rounded_rectangle([34, 84, 170, 312], radius=14, fill=(55, 65, 81), outline=(148, 163, 184), width=2)
+    d.rounded_rectangle([48, 98, 156, 170], radius=8, fill=(14, 22, 38))
+    d.text((102, 116), "BTC", font=font(FONT_B, 24), fill=(247, 147, 26), anchor="ma")
+    d.text((102, 154), "SEND CRYPTO", font=font(FONT_B, 8), fill=(148, 163, 184), anchor="ma")
+    d.rounded_rectangle([60, 188, 144, 200], radius=4, fill=(17, 24, 39))
+    d.text((102, 206), "insert cash", font=font(FONT_R, 9), fill=(203, 213, 225), anchor="ma")
+    for r in range(3):
+        for c in range(3):
+            d.rounded_rectangle([66 + c * 26, 226 + r * 20, 88 + c * 26, 240 + r * 20], radius=3, fill=(100, 116, 139))
+    d.rounded_rectangle([34, 312, 170, 322], radius=3, fill=(30, 41, 59))
+    # phone with scammer call
+    d.rounded_rectangle([182, 96, 226, 170], radius=8, fill=(30, 41, 59), outline=amber, width=2)
+    d.text((204, 112), "\u260e", font=font(FONT_B, 18), fill=amber, anchor="ma")
+    d.text((204, 140), "stay on", font=font(FONT_R, 8), fill=pale, anchor="ma")
+    d.text((204, 152), "the line", font=font(FONT_R, 8), fill=pale, anchor="ma")
+    # ring chart 45%
+    cx, cy, r0 = 330, 190, 74
+    d.ellipse([cx - r0, cy - r0, cx + r0, cy + r0], fill=(90, 40, 46))
+    d.pieslice([cx - r0, cy - r0, cx + r0, cy + r0], start=-90, end=-90 + 360 * 0.45, fill=red)
+    d.ellipse([cx - 48, cy - 48, cx + 48, cy + 48], fill=(40, 10, 16))
+    d.text((cx, cy - 22), "45%", font=font(FONT_B, 28), fill=ink, anchor="ma")
+    d.text((cx, cy + 12), "at least", font=font(FONT_R, 10), fill=pale, anchor="ma")
+    d.text((cx, 276), "of cash put into Bitstop-branded", font=font(FONT_R, 10), fill=pale, anchor="ma")
+    d.text((cx, 290), "kiosks over 2 years, city alleges", font=font(FONT_R, 10), fill=pale, anchor="ma")
+    # safeguards
+    d.text((432, 92), "COULD HAVE, PER THE CITY:", font=font(FONT_B, 10), fill=amber)
+    for i, txt in enumerate(["Delay transfers", "Human check first", "Block reused wallets"]):
+        y = 116 + i * 52
+        d.rounded_rectangle([432, y, 622, y + 40], radius=10, fill=(255, 255, 255))
+        d.ellipse([444, y + 11, 462, y + 29], fill=(22, 163, 74))
+        d.text((453, y + 12), "\u2713", font=font(FONT_B, 12), fill=(255, 255, 255), anchor="ma")
+        d.text((468, y + 13), txt, font=font(FONT_B, 12), fill=(31, 41, 55))
+    d.text((432, 276), "Seeks penalties, a court", font=font(FONT_R, 10), fill=pale)
+    d.text((432, 290), "order and a jury trial", font=font(FONT_R, 10), fill=pale)
+    d.text((18, 334), "Source: City of Baltimore press release, Dec. 10, 2026. Allegations not tested in court. Drawing by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Baltimore City Sues Bitstop and Express BTM for Profiting from Cryptocurrency Kiosk Scams, Dec. 10, 2026", "license": "Public record", "url": "https://www.baltimorecity.gov/mayor/news-media/press-releases/2026-12-10-baltimore-city-sues-bitstop-and-express-btm-for-profiting-from-cryptocurrency-kiosk-scams", "credit": "City of Baltimore"},
+    ], "note": "Editorial drawing by PlainBTC (generic kiosk, no brand marks). 45% is the city's allegation."}
+
+
 BUILDERS = {
+    "coinbase-wins-washington-staking-case-4-million-fine-set-aside-dec-2026": thumb_coinbase_wa_staking_ruling,
+    "baltimore-sues-bitstop-express-btm-45-percent-kiosk-cash-fraud-dec-2026": thumb_baltimore_kiosk_lawsuit,
     "coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026": thumb_coinbase_quantum_roadmap,
     "fdic-final-genius-act-rule-stablecoins-not-fdic-insured-effective-jan-18-dec-2026": thumb_fdic_genius_insurance_board,
     "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026": thumb_ledger_taproot_address_board,
