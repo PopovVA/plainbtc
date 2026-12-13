@@ -1,0 +1,63 @@
+title: 29 Casascius physical bitcoins opened in one day, releasing 634 BTC including three 100 BTC bars
+page_title: 29 Casascius physical bitcoins opened in one day, 634 BTC moved
+description: Addresses tied to 29 Casascius physical bitcoins, made from 2011 to 2013, were spent from on Dec. 12, moving 634 BTC (about $31 million). It was the biggest day of the year by face value. Nobody knows who opened them or why.
+og_description: 29 Casascius physical bitcoins were opened on Dec. 12, releasing 634 BTC, about $31 million, the most by face value on any day this year. 26 went within two hours. 16,906 pieces holding 33,203 BTC remain sealed.
+label: Bitcoin
+summary: Addresses tied to 29 Casascius physical bitcoins, metal coins and bars sold from 2011 to 2013 with a private key under a hologram, were spent from on Dec. 12. They held 634 BTC, about $31 million, including three 100 BTC bars. Who opened them, and why, is unknown.
+===
+
+Bitcoin addresses tied to <strong>29 Casascius physical bitcoins</strong> were spent from on <strong>Dec. 12</strong>, moving <strong>634 BTC</strong>, worth roughly <strong>$31 million</strong>, [CoinDesk reported](L2). According to a count of the public Bitcoin record by [LearnBitcoin](L1), that is more bitcoin by face value than on any other day of 2026. The next largest day was Aug. 3, with 136 BTC.
+
+Twenty-six of the 29 pieces were spent from within about two hours, between 03:37 and 05:34 UTC, each in a separate transaction. They included <strong>three bars of 100 BTC</strong> and <strong>ten coins of 25 BTC</strong>. Nobody has said who opened them or why.
+
+!takeaways
+- 29 Casascius pieces holding 634 BTC (about $31 million) were spent from for the first time on Dec. 12.
+- 26 of them moved in under two hours, including three 100 BTC bars and ten 25 BTC coins.
+- 23 of those 26 had been loaded by just two payments in 2013, which hints at a common origin, but the owners are not known.
+- About 16,906 of 27,834 tracked pieces have never been spent from; together they hold about 33,203 BTC.
+
+!figure:days
+
+## What a Casascius coin is
+
+Casascius coins and bars are metal collectibles made by Utah entrepreneur Mike Caldwell between 2011 and 2013. Each one carries the private key to a Bitcoin address, hidden under a tamper-evident hologram sticker. The bitcoin itself never sits inside the metal; it stays on the blockchain at that address. Peeling the hologram reveals the key, and the owner can then spend the coins, but the collectible loses much of its value as a sealed piece.
+
+Caldwell stopped selling loaded coins in late November 2013. He wrote on the Bitcoin forum at the time that FinCEN, the U.S. Treasury's financial crimes bureau, believed he was a money transmitter, LearnBitcoin noted.
+
+## What the blockchain does and does not show
+
+The blockchain only shows that bitcoin left an address linked to a coin. It cannot show whether someone physically peeled a hologram or why the money moved, CoinDesk noted. [Crypto Briefing](L3) reported that it found no public information yet on the destination addresses or on any follow-up activity.
+
+LearnBitcoin found that 23 of the 26 pieces opened in the two-hour window had been loaded by just two payments in 2013. That suggests a shared origin, but it does not prove that a single holder opened all of them.
+
+!mid_cta
+
+## Why this is happening now
+
+The spends come during a heated debate about quantum computing and Bitcoin's older cryptography. On Dec. 3, 4 and 5, right after U.S. agencies warned about new AI-assisted discoveries affecting cryptography, 41 Casascius pieces were opened, nearly as many as in all of November (44), according to LearnBitcoin's data. Similar bursts also happened in September and October, before those warnings, so the link is not clear.
+
+Bitcoin developers are discussing changes that could one day make older types of addresses unusable. For the owner of a sealed coin, that could mean breaking the hologram to move the bitcoin to a newer address. Developer Oleksandr Kurbatov has tested a workaround that would let an owner prove they hold the key without revealing it, CoinDesk reported, but Bitcoin's rules would have to change first. Nothing has been decided.
+
+!figure:sealed
+
+## How many are still sealed
+
+LearnBitcoin followed every address in Caldwell's signed list. Of 27,834 pieces on a fan tracker's lists, 10,928 have been spent from and <strong>16,906</strong> never have, as of block 979,882 on Dec. 12. Those sealed pieces hold about <strong>33,203 BTC</strong>. Most of them are small 1 BTC coins, while only 29 of the 143 tracked 100 BTC bars remain unopened.
+
+## What this means for beginners
+
+This is a story about collectors, not about a hack. A private key works like the only password to a Bitcoin address: whoever has it can move the funds. Casascius coins put that key into a physical object, which is why opening one is final.
+
+If you hold bitcoin yourself, the same rule applies. Keep your recovery phrase offline and private, and never type it into a website. If you prefer not to manage keys at all, a regulated exchange such as [Coinbase](REF) can hold bitcoin for you, which trades some control for convenience. Start small and only with money you can afford to lose.
+
+## What to watch next
+
+- Whether the moved coins head to exchanges, which could hint at a sale.
+- Whether more large bars and coins are opened in the coming days.
+- Draft post-quantum proposals that Bitcoin developers plan to publish by the end of January 2027.
+
+!soft: Related: [Satoshi-era bitcoin moved out of exposed public keys](/articles/satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,63 @@
+title: 29 physische Casascius-Bitcoins an einem Tag geöffnet: 634 BTC bewegt, darunter drei Barren zu 100 BTC
+page_title: 29 physische Casascius-Bitcoins an einem Tag geöffnet, 634 BTC bewegt
+description: Adressen von 29 physischen Casascius-Bitcoins aus den Jahren 2011 bis 2013 wurden am 12. Dezember ausgegeben, 634 BTC (rund 31 Millionen Dollar) bewegten sich. Nach Nennwert war es der größte Tag des Jahres. Wer sie geöffnet hat und warum, ist unbekannt.
+og_description: Am 12. Dezember wurden 29 physische Casascius-Bitcoins geöffnet und 634 BTC freigesetzt, rund 31 Millionen Dollar, so viel Nennwert wie an keinem anderen Tag dieses Jahres. 26 gingen binnen zwei Stunden. 16.906 Stücke mit 33.203 BTC sind noch versiegelt.
+label: Bitcoin
+summary: Adressen von 29 physischen Casascius-Bitcoins, Metallmünzen und Barren, die von 2011 bis 2013 mit einem privaten Schlüssel unter einem Hologramm verkauft wurden, wurden am 12. Dezember ausgegeben. Sie hielten 634 BTC, rund 31 Millionen Dollar, darunter drei Barren zu 100 BTC. Wer sie geöffnet hat und warum, ist unbekannt.
+===
+
+Bitcoin-Adressen, die zu <strong>29 physischen Casascius-Bitcoins</strong> gehören, wurden am <strong>12. Dezember</strong> ausgegeben und bewegten <strong>634 BTC</strong> im Wert von rund <strong>31 Millionen Dollar</strong>, [berichtete CoinDesk](L2). Laut einer Zählung des öffentlichen Bitcoin-Registers durch [LearnBitcoin](L1) ist das nach Nennwert mehr Bitcoin als an jedem anderen Tag des Jahres 2026. Der zweitgrößte Tag war der 3. August mit 136 BTC.
+
+Sechsundzwanzig der 29 Stücke wurden innerhalb von etwa zwei Stunden ausgegeben, zwischen 03:37 und 05:34 Uhr UTC, jedes in einer eigenen Transaktion. Darunter waren <strong>drei Barren zu 100 BTC</strong> und <strong>zehn Münzen zu 25 BTC</strong>. Niemand hat gesagt, wer sie geöffnet hat oder warum.
+
+!takeaways
+- Am 12. Dezember wurden 29 Casascius-Stücke mit 634 BTC (rund 31 Millionen Dollar) zum ersten Mal ausgegeben.
+- 26 davon bewegten sich in weniger als zwei Stunden, darunter drei Barren zu 100 BTC und zehn Münzen zu 25 BTC.
+- 23 dieser 26 waren 2013 mit nur zwei Zahlungen befüllt worden, was auf eine gemeinsame Herkunft hindeutet; die Besitzer sind aber unbekannt.
+- Rund 16.906 von 27.834 erfassten Stücken wurden nie ausgegeben; zusammen halten sie etwa 33.203 BTC.
+
+!figure:days
+
+## Was eine Casascius-Münze ist
+
+Casascius-Münzen und -Barren sind Sammlerstücke aus Metall, die der Unternehmer Mike Caldwell aus Utah zwischen 2011 und 2013 herstellte. Jedes Stück trägt den privaten Schlüssel zu einer Bitcoin-Adresse, versteckt unter einem Hologramm, das jedes Öffnen sichtbar macht. Der Bitcoin steckt nie im Metall, er bleibt auf der Blockchain unter dieser Adresse. Wer das Hologramm abzieht, sieht den Schlüssel und kann die Coins ausgeben, doch das Sammlerstück verliert damit viel von seinem Wert als versiegeltes Exemplar.
+
+Caldwell stellte den Verkauf befüllter Münzen Ende November 2013 ein. Er schrieb damals im Bitcoin-Forum, dass FinCEN, die Behörde des US-Finanzministeriums gegen Finanzkriminalität, ihn als Geldübermittler einstufe, erinnert LearnBitcoin.
+
+## Was die Blockchain zeigt und was nicht
+
+Die Blockchain zeigt nur, dass Bitcoin eine mit einer Münze verbundene Adresse verlassen hat. Sie kann nicht zeigen, ob jemand tatsächlich ein Hologramm abgezogen hat oder warum das Geld bewegt wurde, merkte CoinDesk an. [Crypto Briefing](L3) fand nach eigenen Angaben bislang keine öffentlichen Informationen zu den Zieladressen oder zu weiteren Bewegungen.
+
+LearnBitcoin stellte fest, dass 23 der 26 in diesem Zwei-Stunden-Fenster geöffneten Stücke 2013 mit nur zwei Zahlungen befüllt worden waren. Das spricht für eine gemeinsame Herkunft, beweist aber nicht, dass ein einziger Besitzer alle geöffnet hat.
+
+!mid_cta
+
+## Warum gerade jetzt
+
+Die Ausgaben fallen in eine hitzige Debatte über Quantencomputer und die ältere Kryptografie von Bitcoin. Am 3., 4. und 5. Dezember, kurz nachdem US-Behörden vor neuen KI-gestützten Entdeckungen mit Folgen für die Kryptografie gewarnt hatten, wurden 41 Casascius-Stücke geöffnet, fast so viele wie im ganzen November (44), wie die Daten von LearnBitcoin zeigen. Ähnliche Wellen gab es aber auch im September und Oktober, vor diesen Warnungen, daher ist der Zusammenhang unklar.
+
+Bitcoin-Entwickler diskutieren Änderungen, die ältere Adresstypen eines Tages unbrauchbar machen könnten. Für Besitzer einer versiegelten Münze könnte das bedeuten, das Hologramm zu brechen, um den Bitcoin auf eine neuere Adresse zu verschieben. Entwickler Oleksandr Kurbatov hat laut CoinDesk eine Lösung getestet, mit der ein Besitzer beweisen könnte, dass er den Schlüssel hat, ohne ihn offenzulegen, doch dafür müssten sich zuerst die Bitcoin-Regeln ändern. Entschieden ist nichts.
+
+!figure:sealed
+
+## Wie viele noch versiegelt sind
+
+LearnBitcoin verfolgte jede Adresse aus Caldwells signierter Liste. Von 27.834 Stücken auf den Listen eines von Fans betriebenen Trackers wurden 10.928 ausgegeben und <strong>16.906</strong> nie, Stand Block 979.882 am 12. Dezember. Diese versiegelten Stücke halten rund <strong>33.203 BTC</strong>. Die meisten sind kleine 1-BTC-Münzen, und nur 29 der 143 erfassten Barren zu 100 BTC sind noch ungeöffnet.
+
+## Was das für Einsteiger bedeutet
+
+Das ist eine Geschichte über Sammler, kein Hack. Ein privater Schlüssel ist wie das einzige Passwort zu einer Bitcoin-Adresse: Wer ihn hat, kann das Guthaben bewegen. Casascius-Münzen packen diesen Schlüssel in einen physischen Gegenstand, deshalb ist das Öffnen endgültig.
+
+Wenn Sie Bitcoin selbst verwahren, gilt dieselbe Regel. Bewahren Sie Ihre Wiederherstellungsphrase offline und geheim auf und geben Sie sie nie auf einer Website ein. Wer keine Schlüssel verwalten möchte, kann Bitcoin bei einer regulierten Börse wie [Coinbase](REF) verwahren lassen und tauscht damit etwas Kontrolle gegen Bequemlichkeit. Fangen Sie klein an und investieren Sie nur Geld, dessen Verlust Sie verkraften können.
+
+## Worauf man jetzt achten sollte
+
+- Ob die bewegten Coins an Börsen gehen, was auf einen Verkauf hindeuten könnte.
+- Ob in den kommenden Tagen weitere große Barren und Münzen geöffnet werden.
+- Entwürfe für Post-Quanten-Vorschläge, die Bitcoin-Entwickler bis Ende Januar 2027 veröffentlichen wollen.
+
+!soft: Mehr dazu: [Bitcoin aus der Satoshi-Ära verlässt offengelegte öffentliche Schlüssel](/articles/satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026).
+
+!end_cta
+
+!disclosure

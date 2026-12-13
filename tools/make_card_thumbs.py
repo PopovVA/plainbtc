@@ -6991,7 +6991,101 @@ def thumb_efg_solana_tokenized():
     ], "note": "Editorial drawing by PlainBTC; Solana mark only identifies the chain."}
 
 
+def thumb_casascius_634_btc():
+    """Gold 'opened collectibles' board for 29 Casascius pieces first spent from on Dec. 12, 2026 (634 BTC face value,
+    26 within 03:37-05:34 UTC, three 100 BTC bars, ten 25 BTC coins) and the remaining sealed count (16,906 of 27,834,
+    33,203 BTC) per LearnBitcoin's count at block 979,882. Drawing only: generic coin and bar, no photos or logos."""
+    import math
+    base = gradient_bg(top=(46, 30, 10), bottom=(14, 10, 6))
+    d = Draw(base)
+    ink, mute, gold, dgold, orange = (255, 247, 230), (214, 196, 160), (236, 190, 80), (150, 110, 30), (247, 147, 26)
+    d.text((20, 16), "BITCOIN \u00b7 COLLECTIBLES \u00b7 DEC. 12, 2026", font=font(FONT_B, 11), fill=gold)
+    d.text((20, 32), "29 physical bitcoins opened", font=font(FONT_B, 22), fill=ink)
+    # coin
+    cx, cy, r = 110, 150, 62
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=gold, outline=dgold, width=4)
+    d.ellipse([cx - r + 10, cy - r + 10, cx + r - 10, cy + r - 10], outline=dgold, width=2)
+    d.text((cx, cy - 30), "25", font=font(FONT_B, 28), fill=(90, 60, 10), anchor="ma")
+    d.text((cx, cy + 4), "BITCOINS", font=font(FONT_B, 11), fill=(90, 60, 10), anchor="ma")
+    # peeled hologram (on the coin's side)
+    hx, hy = cx + 36, cy + 34
+    for i, col in enumerate([(120, 200, 255), (180, 140, 255), (120, 240, 200)]):
+        d.ellipse([hx - 14 + i * 2, hy - 14 + i * 2, hx + 14 - i * 2, hy + 14 - i * 2], outline=col, width=2)
+    d.polygon([(hx + 6, hy - 12), (hx + 26, hy - 22), (hx + 16, hy - 2)], fill=(200, 220, 255))
+    d.text((cx, cy + r + 4), "hologram seal broken", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    # bar
+    bx, by = 222, 104
+    d.polygon([(bx, by + 18), (bx + 18, by), (bx + 168, by), (bx + 150, by + 18)], fill=(250, 214, 120))
+    d.rectangle([bx, by + 18, bx + 150, by + 74], fill=gold, outline=dgold, width=3)
+    d.polygon([(bx + 150, by + 18), (bx + 168, by), (bx + 168, by + 56), (bx + 150, by + 74)], fill=dgold)
+    d.text((bx + 75, by + 30), "100 BTC", font=font(FONT_B, 20), fill=(90, 60, 10), anchor="ma")
+    d.text((bx + 84, by + 84), "x3 bars opened", font=font(FONT_B, 11), fill=ink, anchor="ma")
+    # 2-hour window clock
+    kx, ky = 470, 142
+    d.ellipse([kx - 40, ky - 40, kx + 40, ky + 40], outline=gold, width=3)
+    for h in range(12):
+        a = math.radians(h * 30)
+        d.line([(kx + 32 * math.sin(a), ky - 32 * math.cos(a)), (kx + 37 * math.sin(a), ky - 37 * math.cos(a))], fill=mute, width=2)
+    d.pieslice([kx - 30, ky - 30, kx + 30, ky + 30], start=-90 + 3.6 * 30, end=-90 + 5.6 * 30, fill=(247, 147, 26))
+    d.text((kx, ky + 48), "03:37-05:34 UTC", font=font(FONT_B, 10), fill=ink, anchor="ma")
+    d.text((kx + 58, ky - 14), "26 of 29", font=font(FONT_B, 14), fill=orange)
+    d.text((kx + 58, ky + 4), "in 2 hours", font=font(FONT_R, 10), fill=mute)
+    tiles = [("FACE VALUE", "634 BTC", orange), ("ABOUT", "$31 million", ink), ("PIECES", "29", gold), ("STILL SEALED", "16,906", ink)]
+    for i, (k, v, col) in enumerate(tiles):
+        x = 20 + i * 152
+        d.rounded_rectangle([x, 232, x + 142, 294], radius=10, fill=(40, 28, 12), outline=(110, 80, 30), width=2)
+        d.text((x + 10, 242), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 10, 262), v, font=font(FONT_B, 18 if len(v) < 10 else 15), fill=col)
+    d.text((20, 308), "Biggest day of 2026 by face value. Sealed pieces left: 16,906 of 27,834, holding 33,203 BTC.", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 334), "Sources: LearnBitcoin count at block 979,882 (Dec. 12, 2026); CoinDesk, Dec. 13. Drawing by PlainBTC", font=font(FONT_R, 9), fill=(170, 150, 110))
+    return base, {"kind": "composite", "sources": [
+        {"file": "LearnBitcoin: Casascius, a Bitcoin you can hold (data files)", "license": "CC BY-SA 4.0 (data)", "url": "https://www.learnbitcoin.com/rabbit-hole/casascius-physical-bitcoins", "credit": "LearnBitcoin"},
+        {"file": "CoinDesk: Rare bitcoin collectibles linked to $30 million in transfers", "license": "Facts cited", "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate", "credit": "CoinDesk"},
+    ], "note": "Editorial drawing by PlainBTC (generic coin and bar; no photos or logos)."}
+
+
+def thumb_babylon_staking_exit():
+    """Violet 'draining vault' board for Babylon's Bitcoin staking outflow (CoinDesk, Dec. 12, 2026): staked BTC line
+    from DefiLlama daily snapshots (tools/data/defillama-babylon-nov10-dec13-2026.json), tiles with 41,605 BTC on
+    Nov. 25, ~4,150 BTC on Dec. 13, Kraken's estimated ~33,000 BTC (Punkquidity via CoinDesk) and TVL $194M (Dec. 12)."""
+    data = json.loads((ROOT / "tools" / "data" / "defillama-babylon-nov10-dec13-2026.json").read_text())
+    rows = [r for r in data["rows"] if r["date"].endswith("T00:00Z")]
+    xs = [datetime.strptime(r["date"], "%Y-%m-%dT%H:%MZ") for r in rows]
+    ys = [r["btc"] for r in rows]
+    base = gradient_bg(top=(40, 20, 70), bottom=(12, 8, 24))
+    fig, ax = plt.subplots(figsize=(4.2, 2.1), dpi=100); fig.patch.set_facecolor("#1c1230")
+    ax.set_facecolor("#1c1230"); ax.tick_params(colors="#c4b5fd", labelsize=7)
+    for sp in ax.spines.values(): sp.set_color("#3b2a5c")
+    ax.grid(True, color="#3b2a5c", alpha=0.5, linewidth=0.6)
+    ax.plot(xs, ys, color="#f7931a", linewidth=2.2)
+    ax.fill_between(xs, ys, 0, color="#f7931a", alpha=0.18)
+    ax.set_ylim(0, 46000)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v/1000:.0f}K"))
+    ax.xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.MO))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+    chart = chart_to_image(fig)
+    paste_contain(base, chart, (14, 62, 400, 210), pad=2)
+    d = Draw(base)
+    ink, mute, violet, orange = (245, 240, 255), (196, 181, 253), (167, 139, 250), (247, 147, 26)
+    d.text((20, 16), "BITCOIN STAKING \u00b7 BABYLON \u00b7 DEC. 2026", font=font(FONT_B, 11), fill=violet)
+    d.text((20, 32), "Staked BTC drains as Kraken exits", font=font(FONT_B, 22), fill=ink)
+    tiles = [("NOV. 25", "41,605 BTC", ink), ("DEC. 13", "~4,150 BTC", orange), ("KRAKEN (EST.)", "~33,000 BTC", violet), ("TVL, DEC. 12", "$194M", ink)]
+    for i, (k, v, col) in enumerate(tiles):
+        x, y = 428, 66 + i * 58
+        d.rounded_rectangle([x, y, x + 196, y + 50], radius=10, fill=(30, 18, 52), outline=(80, 60, 130), width=2)
+        d.text((x + 10, y + 8), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 10, y + 24), v, font=font(FONT_B, 17), fill=col)
+    d.text((20, 302), "Kraken ended its Babylon-based BTC staking on Dec. 10. Co-founder proposes ending staking.", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 334), "Data: DefiLlama daily snapshots; Punkquidity via CoinDesk, Dec. 12, 2026. Chart by PlainBTC", font=font(FONT_R, 9), fill=(150, 130, 200))
+    return base, {"kind": "composite", "sources": [
+        {"file": "DefiLlama api.llama.fi/protocol/babylon-protocol", "license": "DefiLlama public API", "url": "https://defillama.com/protocol/babylon-protocol", "credit": "DefiLlama"},
+        {"file": "CoinDesk: Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits", "credit": "CoinDesk"},
+    ], "note": "Chart from DefiLlama data and editorial tiles by PlainBTC; no logos."}
+
+
 BUILDERS = {
+    "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026": thumb_casascius_634_btc,
+    "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026": thumb_babylon_staking_exit,
     "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": thumb_kdac_otc_brokerage,
     "efg-bank-first-live-tokenized-trades-solana-sbi-fireblocks-dec-2026": thumb_efg_solana_tokenized,
     "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026": thumb_ruffing_secp256k1_board,

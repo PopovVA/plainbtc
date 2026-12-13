@@ -1,0 +1,28 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "DefiLlama api.llama.fi/protocol/babylon-protocol",
+      "license": "DefiLlama public API",
+      "url": "https://defillama.com/protocol/babylon-protocol",
+      "credit": "DefiLlama"
+    },
+    {
+      "file": "CoinDesk: Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "license": "Facts cited",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "credit": "CoinDesk"
+    }
+  ],
+  "note": "Chart from DefiLlama data and editorial tiles by PlainBTC; no logos.",
+  "slug": "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026",
+  "generated": "2026-12-13T19:05Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

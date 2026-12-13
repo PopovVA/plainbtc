@@ -1,0 +1,63 @@
+title: Abren 29 bitcoins físicos Casascius en un solo día y liberan 634 BTC, incluidas tres barras de 100 BTC
+page_title: Abren 29 bitcoins físicos Casascius en un día y se mueven 634 BTC
+description: Direcciones vinculadas a 29 bitcoins físicos Casascius, fabricados entre 2011 y 2013, se gastaron el 12 de diciembre y movieron 634 BTC (unos 31 millones de dólares). Fue el mayor día del año por valor nominal. Nadie sabe quién los abrió ni por qué.
+og_description: El 12 de diciembre se abrieron 29 bitcoins físicos Casascius que liberaron 634 BTC, unos 31 millones de dólares, la mayor cifra por valor nominal en un solo día este año. 26 se movieron en dos horas. Siguen sellados 16.906 ejemplares con 33.203 BTC.
+label: Bitcoin
+summary: Direcciones vinculadas a 29 bitcoins físicos Casascius, monedas y barras de metal vendidas entre 2011 y 2013 con una clave privada bajo un holograma, se gastaron el 12 de diciembre. Guardaban 634 BTC, unos 31 millones de dólares, incluidas tres barras de 100 BTC. No se sabe quién las abrió ni por qué.
+===
+
+Direcciones de Bitcoin vinculadas a <strong>29 bitcoins físicos Casascius</strong> se gastaron el <strong>12 de diciembre</strong> y movieron <strong>634 BTC</strong>, por un valor aproximado de <strong>31 millones de dólares</strong>, [informó CoinDesk](L2). Según un recuento del registro público de Bitcoin hecho por [LearnBitcoin](L1), es más bitcoin por valor nominal que en cualquier otro día de 2026. El siguiente mayor día fue el 3 de agosto, con 136 BTC.
+
+Veintiséis de las 29 piezas se gastaron en unas dos horas, entre las 03:37 y las 05:34 UTC, cada una en una transacción distinta. Entre ellas había <strong>tres barras de 100 BTC</strong> y <strong>diez monedas de 25 BTC</strong>. Nadie ha dicho quién las abrió ni por qué.
+
+!takeaways
+- El 12 de diciembre se gastaron por primera vez 29 piezas Casascius que guardaban 634 BTC (unos 31 millones de dólares).
+- 26 de ellas se movieron en menos de dos horas, entre ellas tres barras de 100 BTC y diez monedas de 25 BTC.
+- 23 de esas 26 se habían cargado con solo dos pagos en 2013, lo que apunta a un origen común, aunque no se conoce a los dueños.
+- Unas 16.906 de las 27.834 piezas rastreadas nunca se han gastado; en conjunto guardan unos 33.203 BTC.
+
+!figure:days
+
+## Qué es una moneda Casascius
+
+Las monedas y barras Casascius son objetos de colección de metal que fabricó el empresario de Utah Mike Caldwell entre 2011 y 2013. Cada una lleva la clave privada de una dirección de Bitcoin, oculta bajo un holograma que deja marcas si se manipula. El bitcoin nunca está dentro del metal: sigue en la blockchain, en esa dirección. Al despegar el holograma aparece la clave y el dueño puede gastar las monedas, pero la pieza pierde buena parte de su valor como objeto sellado.
+
+Caldwell dejó de vender monedas cargadas a finales de noviembre de 2013. Escribió entonces en el foro de Bitcoin que FinCEN, la oficina de delitos financieros del Tesoro de EE. UU., consideraba que él era un transmisor de dinero, recordó LearnBitcoin.
+
+## Qué muestra la blockchain y qué no
+
+La blockchain solo muestra que el bitcoin salió de una dirección vinculada a una moneda. No puede mostrar si alguien despegó físicamente un holograma ni por qué se movió el dinero, señaló CoinDesk. [Crypto Briefing](L3) informó que aún no encontró información pública sobre las direcciones de destino ni sobre movimientos posteriores.
+
+LearnBitcoin descubrió que 23 de las 26 piezas abiertas en esa ventana de dos horas se habían cargado con solo dos pagos en 2013. Eso sugiere un origen compartido, pero no demuestra que un único titular las abriera todas.
+
+!mid_cta
+
+## Por qué ocurre ahora
+
+Los gastos llegan en pleno debate sobre la computación cuántica y la criptografía más antigua de Bitcoin. El 3, 4 y 5 de diciembre, justo después de que agencias de EE. UU. advirtieran sobre nuevos hallazgos asistidos por IA que afectan a la criptografía, se abrieron 41 piezas Casascius, casi tantas como en todo noviembre (44), según los datos de LearnBitcoin. También hubo repuntes parecidos en septiembre y octubre, antes de esas advertencias, así que la relación no está clara.
+
+Los desarrolladores de Bitcoin están discutiendo cambios que algún día podrían dejar inservibles los tipos de direcciones más antiguos. Para el dueño de una moneda sellada, eso podría significar romper el holograma para mover el bitcoin a una dirección más nueva. El desarrollador Oleksandr Kurbatov probó una solución que permitiría al dueño demostrar que tiene la clave sin revelarla, informó CoinDesk, pero antes habría que cambiar las reglas de Bitcoin. No se ha decidido nada.
+
+!figure:sealed
+
+## Cuántas siguen selladas
+
+LearnBitcoin siguió cada dirección de la lista firmada de Caldwell. De las 27.834 piezas que figuran en las listas de un rastreador creado por aficionados, 10.928 se han gastado y <strong>16.906</strong> nunca, según el bloque 979.882 del 12 de diciembre. Esas piezas selladas guardan unos <strong>33.203 BTC</strong>. La mayoría son pequeñas monedas de 1 BTC, y solo 29 de las 143 barras de 100 BTC rastreadas siguen sin abrir.
+
+## Qué significa para principiantes
+
+Esta es una historia de coleccionistas, no de un hackeo. Una clave privada funciona como la única contraseña de una dirección de Bitcoin: quien la tiene puede mover los fondos. Las monedas Casascius ponen esa clave en un objeto físico, por eso abrir una es definitivo.
+
+Si guardas bitcoin tú mismo, se aplica la misma regla. Mantén tu frase de recuperación fuera de línea y en privado, y nunca la escribas en un sitio web. Si prefieres no gestionar claves, un exchange regulado como [Coinbase](REF) puede custodiar el bitcoin por ti, a cambio de ceder algo de control por comodidad. Empieza con poco y solo con dinero que puedas permitirte perder.
+
+## Qué vigilar ahora
+
+- Si las monedas movidas van a exchanges, lo que podría indicar una venta.
+- Si se abren más barras y monedas grandes en los próximos días.
+- Los borradores de propuestas poscuánticas que los desarrolladores de Bitcoin planean publicar antes de finales de enero de 2027.
+
+!soft: Relacionado: [Bitcoin de la era de Satoshi sale de claves públicas expuestas](/articles/satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026).
+
+!end_cta
+
+!disclosure

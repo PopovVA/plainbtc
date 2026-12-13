@@ -10711,6 +10711,8 @@ def build_malformed_taproot_dec12():
 
 
 BUILDERS = {
+    "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026": "casc1213",
+    "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026": "baby1213",
     "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": "kdac1213",
     "efg-bank-first-live-tokenized-trades-solana-sbi-fireblocks-dec-2026": "efg1213",
     "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026": "ruff1212",
@@ -11744,6 +11746,136 @@ def build_efg_solana_dec13():
     ]
 
 
+CASC_SLUG = "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026"
+BABY_SLUG = "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026"
+
+
+def build_casascius_dec13():
+    """Casascius pieces opened Dec. 12, 2026: daily first spends by face value (BTC), Sept. 1 to Dec. 12, 2026, from
+    LearnBitcoin's day-by-day CSV (tools/data/learnbitcoin-casascius-days-2026-dec12.csv, CC-BY-SA-4.0), and a fact card
+    with LearnBitcoin's count at block 979,882 (16,906 of 27,834 never spent from, 33,203 BTC; 29 of 143 100 BTC bars)."""
+    import csv
+    from datetime import date, timedelta
+    d = OUT / CASC_SLUG
+    rows = {r["day_utc"]: float(r["face_btc"]) for r in csv.DictReader(open(ROOT / "tools" / "data" / "learnbitcoin-casascius-days-2026-dec12.csv"))}
+    day, end = date(2026, 9, 1), date(2026, 12, 12)
+    xs, ys = [], []
+    while day <= end:
+        xs.append(day); ys.append(rows.get(day.isoformat(), 0.0)); day += timedelta(days=1)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Casascius coins and bars opened per day, by face value (BTC), Sept. 1 to Dec. 12, 2026")
+    ax.set_axisbelow(True)
+    cols = ["#f7931a" if x == end else "#38bdf8" for x in xs]
+    ax.bar(xs, ys, width=0.9, color=cols)
+    ax.annotate("Dec. 12: 29 pieces, 634 BTC", xy=(end, 634), xytext=(date(2026, 10, 20), 560), color="#f7931a", fontsize=14, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#f7931a"))
+    ax.xaxis.set_major_locator(mdates.MonthLocator())
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.set_ylim(0, 700)
+    fig.text(0.01, 0.01, "Data: LearnBitcoin day-by-day file (first spends from listed Casascius addresses, read Dec. 12, 2026, block 979,882). CC BY-SA 4.0.", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-casascius-first-spends-per-day-2026")
+    fc = make_fact_card(d / "fact-casascius-still-sealed-16906-pieces", "Still sealed, Dec. 12, 2026",
+                        "16,906 pieces: 33,203 BTC",
+                        "Of 27,834 tracked Casascius coins and bars, 16,906 have never been spent from. Only 29 of 143 bars of 100 BTC remain sealed.",
+                        footer="Source: LearnBitcoin count at block 979,882")
+    return [
+        {"id": "days", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Casascius coins and bars opened per day by face value from Sept. 1 to Dec. 12, 2026: most days are near zero, with small bursts in early September, early October and Dec. 3 to 5, and a single tall bar on Dec. 12, when 29 pieces holding 634 BTC were opened", {
+            "es": "Gráfico de barras de las monedas y barras Casascius abiertas cada día según su valor nominal entre el 1 de septiembre y el 12 de diciembre de 2026: la mayoría de los días están cerca de cero, con pequeños repuntes a inicios de septiembre, a inicios de octubre y del 3 al 5 de diciembre, y una sola barra alta el 12 de diciembre, cuando se abrieron 29 piezas con 634 BTC",
+            "pt": "Gráfico de barras das moedas e barras Casascius abertas por dia, pelo valor de face, de 1º de setembro a 12 de dezembro de 2026: a maioria dos dias fica perto de zero, com pequenos picos no início de setembro, no início de outubro e de 3 a 5 de dezembro, e uma única barra alta em 12 de dezembro, quando 29 peças com 634 BTC foram abertas",
+            "fr": "Graphique en barres des pièces et lingots Casascius ouverts chaque jour, en valeur faciale, du 1er septembre au 12 décembre 2026 : la plupart des jours sont proches de zéro, avec de petites vagues début septembre, début octobre et du 3 au 5 décembre, et une seule barre haute le 12 décembre, quand 29 pièces contenant 634 BTC ont été ouvertes",
+            "de": "Balkendiagramm der pro Tag geöffneten Casascius-Münzen und -Barren nach Nennwert vom 1. September bis 12. Dezember 2026: Die meisten Tage liegen nahe null, mit kleinen Wellen Anfang September, Anfang Oktober und vom 3. bis 5. Dezember, und ein einziger hoher Balken am 12. Dezember, als 29 Stücke mit 634 BTC geöffnet wurden",
+            "ru": "Столбчатая диаграмма монет и слитков Casascius, вскрытых за день, по номиналу с 1 сентября по 12 декабря 2026 года: большинство дней около нуля, небольшие всплески в начале сентября, в начале октября и 3–5 декабря, и один высокий столбец 12 декабря, когда были вскрыты 29 предметов с 634 BTC",
+            "tr": "1 Eylül-12 Aralık 2026 arasında her gün açılan Casascius madeni para ve külçelerini nominal değere göre gösteren çubuk grafik: günlerin çoğu sıfıra yakın; eylül başında, ekim başında ve 3-5 Aralık'ta küçük artışlar var; 634 BTC içeren 29 parçanın açıldığı 12 Aralık'ta ise tek bir yüksek çubuk görülüyor",
+            "id": "Grafik batang koin dan batangan Casascius yang dibuka per hari berdasarkan nilai nominal dari 1 September hingga 12 Desember 2026: sebagian besar hari mendekati nol, dengan lonjakan kecil di awal September, awal Oktober, dan 3 sampai 5 Desember, serta satu batang tinggi pada 12 Desember, saat 29 keping berisi 634 BTC dibuka",
+            "ja": "2026年9月1日から12月12日まで、1日に開封されたCasasciusのコインとバーを額面（BTC）で示す棒グラフ。ほとんどの日はゼロ付近で、9月初め、10月初め、12月3日から5日に小さな山があり、29個・634 BTCが開封された12月12日だけが突出して高い",
+            "ko": "2026년 9월 1일부터 12월 12일까지 하루에 개봉된 카사시우스 코인과 바를 액면가(BTC)로 보여주는 막대그래프. 대부분의 날은 0에 가깝고 9월 초, 10월 초, 12월 3~5일에 작은 증가가 있으며, 29개·634 BTC가 개봉된 12월 12일에만 막대가 크게 솟아 있다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="LearnBitcoin day-by-day file, Dec. 12, 2026 (CC BY-SA 4.0)")},
+        {"id": "sealed", "file": fc.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: as of Dec. 12, 2026, 16,906 of 27,834 tracked Casascius coins and bars have never been spent from, holding 33,203 BTC; only 29 of 143 bars of 100 BTC remain sealed", {
+            "es": "Tarjeta de datos: al 12 de diciembre de 2026, 16.906 de las 27.834 monedas y barras Casascius rastreadas nunca se han gastado y guardan 33.203 BTC; solo 29 de las 143 barras de 100 BTC siguen selladas",
+            "pt": "Cartão de dados: em 12 de dezembro de 2026, 16.906 das 27.834 moedas e barras Casascius rastreadas nunca foram gastas e guardam 33.203 BTC; só 29 das 143 barras de 100 BTC continuam lacradas",
+            "fr": "Fiche chiffrée : au 12 décembre 2026, 16 906 des 27 834 pièces et lingots Casascius suivis n'ont jamais été dépensés et contiennent 33 203 BTC ; seuls 29 des 143 lingots de 100 BTC restent scellés",
+            "de": "Faktenkarte: Stand 12. Dezember 2026 wurden 16.906 von 27.834 erfassten Casascius-Münzen und -Barren nie ausgegeben, sie halten 33.203 BTC; nur 29 von 143 Barren zu 100 BTC sind noch versiegelt",
+            "ru": "Карточка с фактами: на 12 декабря 2026 года 16 906 из 27 834 отслеживаемых монет и слитков Casascius ни разу не тратились, на них 33 203 BTC; запечатанными остаются лишь 29 из 143 слитков по 100 BTC",
+            "tr": "Bilgi kartı: 12 Aralık 2026 itibarıyla takip edilen 27.834 Casascius madeni para ve külçesinden 16.906'sı hiç harcanmadı ve 33.203 BTC tutuyor; 100 BTC'lik 143 külçeden yalnızca 29'u hâlâ mühürlü",
+            "id": "Kartu fakta: per 12 Desember 2026, 16.906 dari 27.834 koin dan batangan Casascius yang dilacak belum pernah dibelanjakan dan menyimpan 33.203 BTC; hanya 29 dari 143 batangan 100 BTC yang masih tersegel",
+            "ja": "ファクトカード。2026年12月12日時点で、追跡対象のCasasciusコインとバー27,834個のうち16,906個は一度も使われておらず、計33,203 BTCを保有。100 BTCバー143本のうち未開封は29本のみ",
+            "ko": "팩트 카드. 2026년 12월 12일 기준 추적 대상 카사시우스 코인과 바 27,834개 중 16,906개는 한 번도 사용되지 않았고 33,203 BTC를 보유. 100 BTC 바 143개 중 봉인된 것은 29개뿐",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="LearnBitcoin, count at block 979,882, Dec. 12, 2026 (CC BY-SA 4.0)")},
+    ]
+
+
+def build_babylon_dec13():
+    """Babylon Bitcoin staking outflow (CoinDesk, Dec. 12, 2026): staked BTC from DefiLlama daily snapshots
+    (tools/data/defillama-babylon-nov10-dec13-2026.json; 41,604.58 BTC on Nov. 25, 5,400.78 on the Dec. 4 00:00 UTC
+    snapshot, 4,167.73 on Dec. 13) and a fact card with Punkquidity's ~33,000 BTC Kraken estimate (via CoinDesk)."""
+    from datetime import datetime as _dt
+    d = OUT / BABY_SLUG
+    data = json.loads((ROOT / "tools" / "data" / "defillama-babylon-nov10-dec13-2026.json").read_text())
+    rows = [r for r in data["rows"] if r["date"].endswith("T00:00Z")]
+    xs = [_dt.strptime(r["date"], "%Y-%m-%dT%H:%MZ") for r in rows]
+    ys = [r["btc"] for r in rows]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin staked on Babylon (BTC), daily, Nov. 10 to Dec. 13, 2026")
+    ax.set_axisbelow(True)
+    ax.plot(xs, ys, color="#f7931a", linewidth=3)
+    ax.fill_between(xs, ys, 0, color="#f7931a", alpha=0.15)
+    i25 = next(i for i, r in enumerate(rows) if r["date"].startswith("2026-11-25"))
+    ax.annotate(f"Nov. 25: {ys[i25]:,.0f} BTC", xy=(xs[i25], ys[i25]), xytext=(xs[i25 - 13], 33000), color="#e2e8f0", fontsize=14, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#e2e8f0"))
+    ax.annotate(f"Dec. 13: {ys[-1]:,.0f} BTC", xy=(xs[-1], ys[-1]), xytext=(xs[-9], 16000), color="#f7931a", fontsize=14, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#f7931a"))
+    ax.set_ylim(0, 46000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.MO))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    fig.text(0.01, 0.01, "Data: DefiLlama, Babylon Protocol staked BTC, daily snapshots at 00:00 UTC (fetched Dec. 13, 2026).", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-babylon-staked-btc-nov-dec-2026")
+    fc = make_fact_card(d / "fact-kraken-withdrew-33000-btc-from-babylon", "Kraken's exit from Babylon",
+                        "~33,000 BTC",
+                        "Estimated Kraken withdrawal, Nov. 25 to Dec. 3: over 90% of ~36,200 BTC that left. Kraken ended BTC staking Dec. 10.",
+                        footer="Source: Punkquidity via CoinDesk, Dec. 12; Kraken via crypto.ro")
+    return [
+        {"id": "staked", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin staked on Babylon from Nov. 10 to Dec. 13, 2026: flat near 41,600 BTC until Nov. 25, then falling in steps to about 5,400 BTC in early December and about 4,150 BTC on Dec. 13", {
+            "es": "Gráfico de líneas del bitcoin en staking en Babylon del 10 de noviembre al 13 de diciembre de 2026: estable cerca de 41.600 BTC hasta el 25 de noviembre y luego cae por escalones hasta unos 5.400 BTC a inicios de diciembre y unos 4.150 BTC el 13 de diciembre",
+            "pt": "Gráfico de linha do bitcoin em staking na Babylon de 10 de novembro a 13 de dezembro de 2026: estável perto de 41.600 BTC até 25 de novembro, depois cai em degraus para cerca de 5.400 BTC no início de dezembro e cerca de 4.150 BTC em 13 de dezembro",
+            "fr": "Graphique linéaire du bitcoin en staking sur Babylon du 10 novembre au 13 décembre 2026 : stable autour de 41 600 BTC jusqu'au 25 novembre, puis en baisse par paliers jusqu'à environ 5 400 BTC début décembre et environ 4 150 BTC le 13 décembre",
+            "de": "Liniendiagramm des auf Babylon gestakten Bitcoins vom 10. November bis 13. Dezember 2026: bis zum 25. November stabil bei rund 41.600 BTC, danach stufenweise Rückgang auf etwa 5.400 BTC Anfang Dezember und etwa 4.150 BTC am 13. Dezember",
+            "ru": "Линейный график биткоина в стейкинге Babylon с 10 ноября по 13 декабря 2026 года: около 41 600 BTC до 25 ноября, затем ступенчатое падение примерно до 5 400 BTC в начале декабря и около 4 150 BTC 13 декабря",
+            "tr": "10 Kasım-13 Aralık 2026 arasında Babylon'da stake edilen bitcoini gösteren çizgi grafik: 25 Kasım'a kadar yaklaşık 41.600 BTC'de sabit, ardından basamaklar halinde aralık başında yaklaşık 5.400 BTC'ye ve 13 Aralık'ta yaklaşık 4.150 BTC'ye düşüyor",
+            "id": "Grafik garis bitcoin yang di-stake di Babylon dari 10 November hingga 13 Desember 2026: datar di sekitar 41.600 BTC hingga 25 November, lalu turun bertahap menjadi sekitar 5.400 BTC pada awal Desember dan sekitar 4.150 BTC pada 13 Desember",
+            "ja": "2026年11月10日から12月13日までBabylonでステーキングされたビットコインの折れ線グラフ。11月25日まで約41,600 BTCで横ばい、その後段階的に減少し、12月初めに約5,400 BTC、12月13日には約4,150 BTC",
+            "ko": "2026년 11월 10일부터 12월 13일까지 바빌론에 스테이킹된 비트코인 꺾은선 그래프. 11월 25일까지 약 41,600 BTC로 평평하다가 단계적으로 줄어 12월 초 약 5,400 BTC, 12월 13일 약 4,150 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="DefiLlama, Babylon Protocol, daily snapshots, Dec. 13, 2026")},
+        {"id": "kraken", "file": fc.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Kraken withdrew an estimated 33,000 BTC from Babylon between Nov. 25 and Dec. 3, more than 90% of the roughly 36,200 BTC that left the protocol, and ended its Bitcoin staking on Dec. 10", {
+            "es": "Tarjeta de datos: Kraken retiró unos 33.000 BTC estimados de Babylon entre el 25 de noviembre y el 3 de diciembre, más del 90% de los aproximadamente 36.200 BTC que salieron del protocolo, y cerró su staking de bitcoin el 10 de diciembre",
+            "pt": "Cartão de dados: a Kraken retirou cerca de 33.000 BTC estimados da Babylon entre 25 de novembro e 3 de dezembro, mais de 90% dos cerca de 36.200 BTC que saíram do protocolo, e encerrou seu staking de bitcoin em 10 de dezembro",
+            "fr": "Fiche chiffrée : Kraken a retiré environ 33 000 BTC estimés de Babylon entre le 25 novembre et le 3 décembre, plus de 90 % des quelque 36 200 BTC sortis du protocole, et a mis fin à son staking de bitcoin le 10 décembre",
+            "de": "Faktenkarte: Kraken zog zwischen dem 25. November und dem 3. Dezember schätzungsweise 33.000 BTC von Babylon ab, mehr als 90 % der rund 36.200 BTC, die das Protokoll verließen, und beendete sein Bitcoin-Staking am 10. Dezember",
+            "ru": "Карточка с фактами: Kraken, по оценке, вывел из Babylon около 33 000 BTC с 25 ноября по 3 декабря, более 90% из примерно 36 200 BTC, покинувших протокол, и прекратил стейкинг биткоина 10 декабря",
+            "tr": "Bilgi kartı: Kraken 25 Kasım-3 Aralık arasında Babylon'dan tahminen 33.000 BTC çekti; bu, protokolden çıkan yaklaşık 36.200 BTC'nin yüzde 90'ından fazlası. Kraken bitcoin staking hizmetini 10 Aralık'ta sonlandırdı",
+            "id": "Kartu fakta: Kraken diperkirakan menarik sekitar 33.000 BTC dari Babylon antara 25 November dan 3 Desember, lebih dari 90% dari sekitar 36.200 BTC yang keluar dari protokol, dan menghentikan staking bitcoin pada 10 Desember",
+            "ja": "ファクトカード。Krakenは11月25日から12月3日にかけてBabylonから推定約33,000 BTCを引き出し、プロトコルから流出した約36,200 BTCの9割超を占めた。Krakenは12月10日にビットコインのステーキングを終了",
+            "ko": "팩트 카드. 크라켄은 11월 25일부터 12월 3일까지 바빌론에서 약 33,000 BTC(추정)를 인출해 프로토콜에서 빠져나간 약 36,200 BTC의 90% 이상을 차지했고, 12월 10일 비트코인 스테이킹을 종료",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Punkquidity via CoinDesk, Dec. 12, 2026; Kraken via crypto.ro, Dec. 12, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11752,7 +11884,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "ruff1212":
+    if key == "casc1213":
+        figs = build_casascius_dec13()
+    elif key == "baby1213":
+        figs = build_babylon_dec13()
+    elif key == "ruff1212":
         figs = build_ruffing_dec12()
     elif key == "kdac1213":
         figs = build_kdac_otc_dec13()

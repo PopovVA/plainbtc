@@ -1,0 +1,63 @@
+title: 29 bitcoins physiques Casascius ouverts en une seule journée, 634 BTC libérés dont trois lingots de 100 BTC
+page_title: 29 bitcoins physiques Casascius ouverts en un jour, 634 BTC déplacés
+description: Des adresses liées à 29 bitcoins physiques Casascius, fabriqués entre 2011 et 2013, ont été dépensées le 12 décembre, déplaçant 634 BTC (environ 31 millions de dollars). C'est la plus grosse journée de l'année en valeur faciale. Personne ne sait qui les a ouverts ni pourquoi.
+og_description: Le 12 décembre, 29 bitcoins physiques Casascius ont été ouverts et ont libéré 634 BTC, environ 31 millions de dollars, le record de l'année en valeur faciale sur une journée. 26 sont partis en deux heures. 16 906 pièces contenant 33 203 BTC restent scellées.
+label: Bitcoin
+summary: Des adresses liées à 29 bitcoins physiques Casascius, des pièces et lingots en métal vendus entre 2011 et 2013 avec une clé privée sous un hologramme, ont été dépensées le 12 décembre. Ils contenaient 634 BTC, environ 31 millions de dollars, dont trois lingots de 100 BTC. On ignore qui les a ouverts et pourquoi.
+===
+
+Des adresses Bitcoin liées à <strong>29 bitcoins physiques Casascius</strong> ont été dépensées le <strong>12 décembre</strong>, déplaçant <strong>634 BTC</strong>, soit environ <strong>31 millions de dollars</strong>, [a rapporté CoinDesk](L2). Selon un décompte du registre public de Bitcoin réalisé par [LearnBitcoin](L1), c'est plus de bitcoin en valeur faciale que n'importe quel autre jour de 2026. Le deuxième plus gros jour était le 3 août, avec 136 BTC.
+
+Vingt-six des 29 pièces ont été dépensées en deux heures environ, entre 03h37 et 05h34 UTC, chacune dans une transaction distincte. On y trouvait <strong>trois lingots de 100 BTC</strong> et <strong>dix pièces de 25 BTC</strong>. Personne n'a dit qui les a ouvertes ni pourquoi.
+
+!takeaways
+- Le 12 décembre, 29 pièces Casascius contenant 634 BTC (environ 31 millions de dollars) ont été dépensées pour la première fois.
+- 26 d'entre elles sont parties en moins de deux heures, dont trois lingots de 100 BTC et dix pièces de 25 BTC.
+- 23 de ces 26 avaient été chargées par seulement deux paiements en 2013, ce qui laisse penser à une origine commune, mais les propriétaires ne sont pas connus.
+- Environ 16 906 des 27 834 pièces suivies n'ont jamais été dépensées ; ensemble, elles contiennent environ 33 203 BTC.
+
+!figure:days
+
+## Qu'est-ce qu'une pièce Casascius
+
+Les pièces et lingots Casascius sont des objets de collection en métal fabriqués par l'entrepreneur de l'Utah Mike Caldwell entre 2011 et 2013. Chacun porte la clé privée d'une adresse Bitcoin, cachée sous un hologramme qui garde la trace de toute ouverture. Le bitcoin ne se trouve jamais dans le métal : il reste sur la blockchain, à cette adresse. En décollant l'hologramme, on découvre la clé et le propriétaire peut dépenser les fonds, mais l'objet perd une grande partie de sa valeur de pièce scellée.
+
+Caldwell a cessé de vendre des pièces chargées fin novembre 2013. Il écrivait alors sur le forum Bitcoin que le FinCEN, le service de lutte contre la criminalité financière du Trésor américain, le considérait comme un transmetteur de fonds, rappelle LearnBitcoin.
+
+## Ce que la blockchain montre, et ce qu'elle ne montre pas
+
+La blockchain montre seulement que du bitcoin a quitté une adresse liée à une pièce. Elle ne peut pas montrer si quelqu'un a physiquement décollé un hologramme ni pourquoi l'argent a bougé, a noté CoinDesk. [Crypto Briefing](L3) indique n'avoir trouvé pour l'instant aucune information publique sur les adresses de destination ni sur d'autres mouvements.
+
+LearnBitcoin a constaté que 23 des 26 pièces ouvertes pendant ces deux heures avaient été chargées par seulement deux paiements en 2013. Cela suggère une origine commune, sans prouver qu'un seul détenteur les a toutes ouvertes.
+
+!mid_cta
+
+## Pourquoi maintenant
+
+Ces dépenses surviennent en plein débat sur l'informatique quantique et la cryptographie la plus ancienne de Bitcoin. Les 3, 4 et 5 décembre, juste après que des agences américaines ont alerté sur de nouvelles découvertes assistées par l'IA touchant la cryptographie, 41 pièces Casascius ont été ouvertes, presque autant que sur tout le mois de novembre (44), selon les données de LearnBitcoin. Des vagues similaires ont aussi eu lieu en septembre et en octobre, avant ces alertes, donc le lien n'est pas établi.
+
+Les développeurs de Bitcoin discutent de changements qui pourraient un jour rendre inutilisables les types d'adresses les plus anciens. Pour le propriétaire d'une pièce scellée, cela pourrait obliger à briser l'hologramme pour transférer le bitcoin vers une adresse plus récente. Le développeur Oleksandr Kurbatov a testé une solution qui permettrait de prouver qu'on détient la clé sans la révéler, selon CoinDesk, mais les règles de Bitcoin devraient d'abord changer. Rien n'est décidé.
+
+!figure:sealed
+
+## Combien restent scellées
+
+LearnBitcoin a suivi chaque adresse de la liste signée de Caldwell. Sur 27 834 pièces figurant sur les listes d'un outil de suivi tenu par des passionnés, 10 928 ont été dépensées et <strong>16 906</strong> jamais, au bloc 979 882 du 12 décembre. Ces pièces scellées contiennent environ <strong>33 203 BTC</strong>. La plupart sont de petites pièces de 1 BTC, et seuls 29 des 143 lingots de 100 BTC suivis restent intacts.
+
+## Ce que cela signifie pour les débutants
+
+C'est une histoire de collectionneurs, pas un piratage. Une clé privée fonctionne comme le seul mot de passe d'une adresse Bitcoin : qui la détient peut déplacer les fonds. Les pièces Casascius placent cette clé dans un objet physique, c'est pourquoi en ouvrir une est définitif.
+
+Si vous détenez vous-même du bitcoin, la même règle s'applique. Gardez votre phrase de récupération hors ligne et secrète, et ne la saisissez jamais sur un site web. Si vous préférez ne pas gérer de clés, une plateforme régulée comme [Coinbase](REF) peut conserver le bitcoin pour vous, en échange d'un peu de contrôle contre plus de simplicité. Commencez petit et n'investissez que ce que vous pouvez vous permettre de perdre.
+
+## À surveiller
+
+- Si les bitcoins déplacés partent vers des plateformes d'échange, ce qui pourrait signaler une vente.
+- Si d'autres gros lingots et pièces sont ouverts dans les prochains jours.
+- Les projets de propositions post-quantiques que les développeurs de Bitcoin prévoient de publier d'ici fin janvier 2027.
+
+!soft: À lire aussi : [Des bitcoins de l'ère Satoshi quittent des clés publiques exposées](/articles/satoshi-era-bitcoin-2900-btc-moved-out-of-exposed-public-keys-dec-2026).
+
+!end_cta
+
+!disclosure
