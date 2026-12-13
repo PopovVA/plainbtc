@@ -1,0 +1,59 @@
+title: La banque privée suisse EFG réalise ses premières transactions tokenisées réelles sur Solana avec SBI Digital Markets et Fireblocks
+page_title: EFG Bank réalise ses premières transactions tokenisées réelles sur Solana
+description: EFG Bank, dont le groupe gère 206,1 milliards de francs suisses, a acheté un produit structuré tokenisé et un fonds monétaire tokenisé sur Solana lors d'un pilote réel. SBI Digital Markets a émis les jetons, Fireblocks a fourni le portefeuille.
+og_description: La banque privée suisse EFG a réalisé deux transactions tokenisées réelles sur Solana : un produit structuré et un fonds monétaire, émis par SBI Digital Markets et livrés dans le portefeuille Fireblocks propre à EFG. Les montants n'ont pas été dévoilés.
+label: Entreprises
+summary: La banque privée suisse EFG Bank a réalisé ses premières transactions réelles sur des produits financiers tokenisés sur Solana : un produit structuré et un fonds monétaire. SBI Digital Markets a émis les jetons et servi de contrepartie, et les jetons ont été livrés dans un portefeuille Fireblocks contrôlé par EFG. Les montants n'ont pas été dévoilés.
+===
+
+<strong>EFG Bank</strong>, banque privée suisse dont le groupe gère un record de <strong>206,1 milliards de francs suisses</strong> d'actifs de clients, a réalisé ses premières transactions réelles sur des produits financiers tokenisés sur la blockchain <strong>Solana</strong>. Le compte X de Solana a annoncé le pilote le <strong>13 décembre</strong>, [selon crypto.news](L1), après que [TokenPost](L2) a décrit les deux transactions pour la première fois le 11 décembre.
+
+La banque a acheté deux produits de placement traditionnels sous forme de jetons : un <strong>produit structuré</strong> et un <strong>fonds monétaire</strong>. SBI Digital Markets, filiale basée à Singapour du groupe japonais SBI, a créé les jetons et servi de contrepartie. Fireblocks a fourni la technologie de portefeuille.
+
+!takeaways
+- EFG Bank a réalisé deux transactions tokenisées réelles sur Solana : un produit structuré et un fonds monétaire.
+- SBI Digital Markets a émis les jetons et les a vendus à EFG ; ils ont été livrés dans un portefeuille qu'EFG contrôle via Fireblocks.
+- La valeur des transactions et les placements sous-jacents au produit structuré n'ont pas été dévoilés.
+- EFG n'a pas annoncé son intention de proposer ces jetons à ses clients de banque privée.
+
+!figure:flow
+
+## Comment les transactions ont fonctionné
+
+Il ne s'agissait pas d'une simulation. Selon crypto.news, les jetons ont été livrés dans un portefeuille contrôlé par EFG lui-même, et la banque garde la main sur tout transfert ultérieur. Fireblocks a écrit dans une publication LinkedIn, citée par crypto.news, que « les jetons se trouvent dans l'espace de travail Fireblocks propre à EFG ». EFG approuve les transferts via le moteur de règles de Fireblocks, un outil qui permet à une banque de fixer des règles internes de validation avant que le moindre jeton ne bouge.
+
+Solana a servi de registre partagé pour déplacer les jetons entre les établissements. En clair, la blockchain remplace une partie de l'infrastructure de back-office qui se trouve normalement entre le vendeur d'un produit et la banque qui l'achète.
+
+## Ce qui a été échangé
+
+Un <strong>produit structuré</strong> est un titre de créance dont le rendement dépend d'autre chose, comme un indice boursier ou un panier d'actions. Un <strong>fonds monétaire</strong> investit dans des instruments à court terme et peu risqués, comme des bons du Trésor et des équivalents de trésorerie. Ce sont deux produits courants en banque privée. Les transformer en jetons permet d'enregistrer et de transférer la propriété sur une blockchain, et pas seulement via les chaînes de conservation traditionnelles.
+
+!mid_cta
+
+## Qui est EFG
+
+EFG International, le groupe zurichois derrière EFG Bank, a indiqué le 24 novembre que ses actifs sous gestion avaient atteint un record de 206,1 milliards de francs suisses fin octobre 2026, en hausse de 12 % par rapport aux 183,7 milliards d'un an plus tôt, selon ses [résultats sur dix mois](L3). Les clients ont apporté 9,2 milliards de francs d'afflux nets au cours des dix premiers mois de 2026, et le groupe a dégagé un bénéfice net d'environ 300 millions de francs sur la période. Le rachat de Quilvest en juillet a ajouté environ 4 milliards.
+
+!figure:aum
+
+## Un mouvement plus large vers Solana
+
+De grands noms de la finance placent des fonds sur Solana depuis un moment. crypto.news rappelle que JPMorgan Asset Management a rendu deux fonds monétaires disponibles sur Solana pour des investisseurs américains qualifiés en octobre, que BlackRock a ajouté une catégorie de parts sur Solana pour son fonds BUIDL en mars 2025 et que Franklin Templeton a amené son fonds monétaire BENJI sur le réseau en février 2025. SBI Holdings, Sumitomo Mitsui Financial Group et la Solana Foundation ont aussi lancé une coentreprise, SBI Solana Global, opérationnelle depuis le 25 novembre.
+
+## Ce que cela signifie pour les débutants
+
+Rien de tout cela ne change ce que les particuliers peuvent acheter aujourd'hui. Le pilote d'EFG concernait des établissements traitant entre eux, et ce type de produit est généralement réservé aux clients professionnels ou fortunés. La tendance à suivre : les mêmes blockchains que celles des cryptomonnaies deviennent peu à peu des circuits de règlement pour les actifs traditionnels.
+
+Détenir du SOL, la cryptomonnaie native de Solana, est une décision distincte, et son cours peut fortement varier. Pour en acheter, des plateformes réglementées comme [Coinbase](REF) proposent le SOL. Commencez petit et n'investissez que ce que vous pouvez vous permettre de perdre.
+
+## À surveiller
+
+- Si EFG passe du pilote à une offre de produits tokenisés pour ses clients.
+- Si d'autres banques privées suisses suivent avec des transactions tokenisées réelles.
+- L'évolution en 2027 des projets de SBI sur Solana, dont SBI Solana Global.
+
+!soft: À lire aussi : [Le projet de DTCC d'amener des actions tokenisées sur Solana en 2027](/articles/dtcc-tokenized-stocks-solana-2027-nov-2026).
+
+!end_cta
+
+!disclosure

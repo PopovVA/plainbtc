@@ -1,0 +1,64 @@
+[
+  {
+    "id": "flow",
+    "file": "flow-efg-tokenized-trade-on-solana.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Four-step diagram: 1, SBI Digital Markets mints the tokens and sells them; 2, the tokens move on the Solana blockchain; 3, they are delivered to EFG's own Fireblocks wallet; 4, EFG's policy rules approve any later transfer",
+      "es": "Diagrama en cuatro pasos: 1, SBI Digital Markets emite los tokens y los vende; 2, los tokens se mueven en la blockchain de Solana; 3, llegan a la billetera Fireblocks propia de EFG; 4, las reglas internas de EFG aprueban cualquier transferencia posterior",
+      "pt": "Diagrama em quatro etapas: 1, a SBI Digital Markets emite os tokens e os vende; 2, os tokens circulam na blockchain Solana; 3, são entregues na carteira Fireblocks do próprio EFG; 4, as regras internas do EFG aprovam qualquer transferência posterior",
+      "fr": "Schéma en quatre étapes : 1, SBI Digital Markets émet les jetons et les vend ; 2, les jetons circulent sur la blockchain Solana ; 3, ils sont livrés dans le portefeuille Fireblocks propre à EFG ; 4, les règles internes d'EFG approuvent tout transfert ultérieur",
+      "de": "Diagramm in vier Schritten: 1, SBI Digital Markets prägt die Token und verkauft sie; 2, die Token bewegen sich auf der Solana-Blockchain; 3, sie landen in EFGs eigener Fireblocks-Wallet; 4, EFGs interne Regeln genehmigen jede spätere Übertragung",
+      "ru": "Схема из четырёх шагов: 1, SBI Digital Markets выпускает токены и продаёт их; 2, токены перемещаются в блокчейне Solana; 3, они поступают в собственный кошелёк EFG в Fireblocks; 4, внутренние правила EFG одобряют любой последующий перевод",
+      "tr": "Dört adımlı şema: 1, SBI Digital Markets tokenları basıyor ve satıyor; 2, tokenlar Solana blokzincirinde hareket ediyor; 3, EFG'nin kendi Fireblocks cüzdanına teslim ediliyor; 4, EFG'nin iç kuralları sonraki her transferi onaylıyor",
+      "id": "Diagram empat langkah: 1, SBI Digital Markets mencetak token dan menjualnya; 2, token berpindah di blockchain Solana; 3, token dikirim ke dompet Fireblocks milik EFG sendiri; 4, aturan internal EFG menyetujui setiap transfer berikutnya",
+      "ja": "4段階の図。1 SBIデジタル・マーケッツがトークンを発行して売却、2 トークンがSolanaブロックチェーン上で移動、3 EFG自身のFireblocksウォレットに届く、4 その後の移転はEFGの社内ルールで承認",
+      "ko": "4단계 도식. 1 SBI 디지털 마켓이 토큰을 발행해 매도, 2 토큰이 솔라나 블록체인에서 이동, 3 EFG 자체 파이어블록스 지갑으로 전달, 4 이후 모든 이전은 EFG 내부 정책 규칙으로 승인"
+    },
+    "caption": {
+      "en": "Source: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "es": "Fuente: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "pt": "Fonte: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "fr": "Source : Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "de": "Quelle: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "ru": "Источник: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "tr": "Kaynak: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "id": "Sumber: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "ja": "出典: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026",
+      "ko": "출처: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026"
+    }
+  },
+  {
+    "id": "aum",
+    "file": "chart-efg-international-aum-2025-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Bar chart of EFG International assets under management in Swiss francs: 183.7 billion at the end of October 2025, 185.0 billion at the end of 2025, 196.3 billion at the end of June 2026 and a record 206.1 billion at the end of October 2026",
+      "es": "Gráfico de barras de los activos bajo gestión de EFG International en francos suizos: 183.700 millones a finales de octubre de 2025, 185.000 millones a finales de 2025, 196.300 millones a finales de junio de 2026 y un récord de 206.100 millones a finales de octubre de 2026",
+      "pt": "Gráfico de barras dos ativos sob gestão do EFG International em francos suíços: 183,7 bilhões no fim de outubro de 2025, 185,0 bilhões no fim de 2025, 196,3 bilhões no fim de junho de 2026 e o recorde de 206,1 bilhões no fim de outubro de 2026",
+      "fr": "Graphique en barres des actifs sous gestion d'EFG International en francs suisses : 183,7 milliards fin octobre 2025, 185,0 milliards fin 2025, 196,3 milliards fin juin 2026 et un record de 206,1 milliards fin octobre 2026",
+      "de": "Balkendiagramm der verwalteten Vermögen von EFG International in Franken: 183,7 Milliarden Ende Oktober 2025, 185,0 Milliarden Ende 2025, 196,3 Milliarden Ende Juni 2026 und ein Rekord von 206,1 Milliarden Ende Oktober 2026",
+      "ru": "Столбчатая диаграмма активов под управлением EFG International в швейцарских франках: 183,7 млрд на конец октября 2025 года, 185,0 млрд на конец 2025 года, 196,3 млрд на конец июня 2026 года и рекордные 206,1 млрд на конец октября 2026 года",
+      "tr": "EFG International'ın yönetilen varlıklarını İsviçre frangı olarak gösteren çubuk grafik: Ekim 2025 sonunda 183,7 milyar, 2025 sonunda 185,0 milyar, Haziran 2026 sonunda 196,3 milyar ve Ekim 2026 sonunda rekor 206,1 milyar",
+      "id": "Grafik batang aset kelolaan EFG International dalam franc Swiss: 183,7 miliar pada akhir Oktober 2025, 185,0 miliar pada akhir 2025, 196,3 miliar pada akhir Juni 2026, dan rekor 206,1 miliar pada akhir Oktober 2026",
+      "ja": "EFGインターナショナルの運用資産（スイスフラン）を示す棒グラフ。2025年10月末1837億、2025年末1850億、2026年6月末1963億、2026年10月末は過去最高の2061億",
+      "ko": "EFG 인터내셔널 운용자산(스위스프랑) 막대그래프. 2025년 10월 말 1,837억, 2025년 말 1,850억, 2026년 6월 말 1,963억, 2026년 10월 말 사상 최대 2,061억"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: EFG International 10M26 release, Nov. 24, 2026",
+      "es": "Gráfico: PlainBTC, datos: EFG International 10M26 release, Nov. 24, 2026",
+      "pt": "Gráfico: PlainBTC, dados: EFG International 10M26 release, Nov. 24, 2026",
+      "fr": "Graphique : PlainBTC, données : EFG International 10M26 release, Nov. 24, 2026",
+      "de": "Chart: PlainBTC, Daten: EFG International 10M26 release, Nov. 24, 2026",
+      "ru": "График: PlainBTC, данные: EFG International 10M26 release, Nov. 24, 2026",
+      "tr": "Grafik: PlainBTC, veri: EFG International 10M26 release, Nov. 24, 2026",
+      "id": "Grafik: PlainBTC, data: EFG International 10M26 release, Nov. 24, 2026",
+      "ja": "チャート: PlainBTC、データ: EFG International 10M26 release, Nov. 24, 2026",
+      "ko": "차트: PlainBTC, 데이터: EFG International 10M26 release, Nov. 24, 2026"
+    }
+  }
+]

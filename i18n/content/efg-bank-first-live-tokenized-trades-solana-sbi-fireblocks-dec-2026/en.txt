@@ -1,0 +1,59 @@
+title: Swiss private bank EFG completes its first live tokenized trades on Solana with SBI Digital Markets and Fireblocks
+page_title: EFG Bank completes first live tokenized trades on Solana
+description: EFG Bank, whose group manages CHF 206.1 billion, bought a tokenized structured note and a tokenized money market fund on Solana in a live pilot. SBI Digital Markets minted the tokens; Fireblocks ran the wallet.
+og_description: Swiss private bank EFG completed two live tokenized trades on Solana: a structured note and a money market fund, minted by SBI Digital Markets and delivered to EFG's own Fireblocks wallet. Values were not disclosed.
+label: Business
+summary: Swiss private bank EFG Bank completed its first live trades of tokenized financial products on Solana, a structured note and a money market fund. SBI Digital Markets minted the tokens and was the counterparty, and the tokens landed in a Fireblocks wallet that EFG controls. The deal sizes were not disclosed.
+===
+
+<strong>EFG Bank</strong>, a Swiss private bank whose parent group manages a record <strong>CHF 206.1 billion</strong> in client assets, has completed its first live trades of tokenized financial products on the <strong>Solana</strong> blockchain. The Solana account on X announced the pilot on <strong>Dec. 13</strong>, [crypto.news reported](L1), after [TokenPost](L2) first described the two trades on Dec. 11.
+
+The bank bought two traditional investment products in token form: a <strong>structured note</strong> and a <strong>money market fund</strong>. SBI Digital Markets, a Singapore-based arm of Japan's SBI Group, created the tokens and acted as the counterparty. Fireblocks supplied the wallet technology.
+
+!takeaways
+- EFG Bank completed two live tokenized trades on Solana: one structured note and one money market fund.
+- SBI Digital Markets minted the tokens and sold them to EFG; the tokens were delivered to a wallet EFG controls through Fireblocks.
+- The value of the trades and the investments behind the structured note were not disclosed.
+- EFG has not announced plans to offer these tokens to its private banking clients.
+
+!figure:flow
+
+## How the trades worked
+
+This was not a simulation. According to crypto.news, the tokens were delivered into a wallet that EFG itself controls, and the bank keeps the authority over any later transfers. Fireblocks said in a LinkedIn post, quoted by crypto.news, that "the tokens sit in EFG's own Fireblocks workspace." EFG approves transfers through Fireblocks' policy engine, a tool that lets a bank set internal sign-off rules before any token can move.
+
+Solana served as the shared record that moved the tokens between the institutions. In simple terms, the blockchain replaces some of the back-office plumbing that normally sits between a seller of a product and a bank that buys it.
+
+## What was traded
+
+A <strong>structured note</strong> is a debt product whose return depends on something else, such as a stock index or a basket of shares. A <strong>money market fund</strong> invests in short-term, low-risk instruments such as government bills and cash equivalents. Both are everyday products in private banking. Turning them into tokens lets ownership be recorded and transferred on a blockchain instead of only through traditional custody chains.
+
+!mid_cta
+
+## Who is EFG
+
+EFG International, the Zurich-based group behind EFG Bank, said on Nov. 24 that its assets under management reached a record CHF 206.1 billion at the end of October 2026, up 12% from CHF 183.7 billion a year earlier, according to its [10-month results](L3). Clients added CHF 9.2 billion in net new assets in the first ten months of 2026, and the group reported a net profit of around CHF 300 million for the period. The July acquisition of Quilvest added about CHF 4 billion.
+
+!figure:aum
+
+## Part of a wider move to Solana
+
+Big finance names have been putting fund products on Solana for some time. crypto.news noted that JPMorgan Asset Management made two money market funds available on Solana to qualified U.S. investors in October, that BlackRock added a Solana share class for its BUIDL fund in March 2025, and that Franklin Templeton brought its BENJI money market fund to the network in February 2025. SBI Holdings, Sumitomo Mitsui Financial Group and the Solana Foundation also started a joint venture, SBI Solana Global, which began operating on Nov. 25.
+
+## What this means for beginners
+
+Nothing here changes what ordinary investors can buy today. The EFG pilot involved institutions trading with each other, and products like these are usually limited to professional or wealthy clients. The trend to watch is that the same blockchains used for crypto are slowly being used as settlement rails for traditional assets.
+
+Owning SOL, Solana's native coin, is a separate decision from any of this, and its price can swing sharply. If you want to buy it, regulated U.S. exchanges such as [Coinbase](REF) list SOL. Start small and only with money you can afford to lose.
+
+## What to watch next
+
+- Whether EFG moves from a pilot to offering tokenized products to its clients.
+- Whether other Swiss private banks follow with live tokenized trades.
+- How SBI's Solana projects, including SBI Solana Global, develop in 2027.
+
+!soft: Related: [DTCC's plan to bring tokenized stocks to Solana in 2027](/articles/dtcc-tokenized-stocks-solana-2027-nov-2026).
+
+!end_cta
+
+!disclosure

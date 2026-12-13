@@ -10711,6 +10711,8 @@ def build_malformed_taproot_dec12():
 
 
 BUILDERS = {
+    "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": "kdac1213",
+    "efg-bank-first-live-tokenized-trades-solana-sbi-fireblocks-dec-2026": "efg1213",
     "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026": "ruff1212",
     "bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026": "malf1212",
     "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026": "hylo1212",
@@ -11631,6 +11633,117 @@ def build_goldman_btc_income_dec12():
     ]
 
 
+KDAC_SLUG = "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026"
+EFG_SLUG = "efg-bank-first-live-tokenized-trades-solana-sbi-fireblocks-dec-2026"
+
+
+def build_kdac_otc_dec13():
+    """KDAC OTC brokerage acceptance by Korea's FIU (Dec. 13, 2026): timeline (Dec. 2021 custody registration; July 15
+    filing; Dec. 8 review committee; Dec. 13 FIU acceptance) per ChosunBiz, Financial News, Crypto Briefing; and a
+    comparison of an exchange vs. KDAC's brokerage limits (Financial News)."""
+    d = OUT / KDAC_SLUG
+    tl = make_timeline_card(d / "timeline-kdac-custody-to-otc-brokerage", "From custodian to OTC broker: KDAC", [
+        ("Dec. 2021", "KDAC registered as a crypto custodian", (148, 163, 184)),
+        ("July 15", "KDAC files to add brokerage", (96, 165, 250)),
+        ("Dec. 8", "FIU review committee meets", (148, 163, 184)),
+        ("Dec. 13", "FIU accepts: first crypto OTC brokerage", (247, 147, 26)),
+    ], "Source: ChosunBiz; Financial News; Crypto Briefing, Dec. 13, 2026", margin=170, wrap_w=230)
+    cmp_ = make_compare_card(d / "compare-exchange-vs-kdac-otc-brokerage", "Crypto exchange vs. KDAC's new brokerage",
+                             "Exchange", "KDAC brokerage", [
+        ("Who trades", "Any verified user", "Only KDAC custody clients"),
+        ("How deals form", "System matches many orders", "Desk or board; two sides negotiate"),
+        ("Firm's role", "Runs the order book", "Never a party; no order sharing"),
+    ], footer="Source: FIU via Financial News and ChosunBiz, Dec. 13, 2026")
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: in December 2021 KDAC is registered as a crypto custodian; on July 15, 2026 it files to add brokerage; on Dec. 8 the FIU review committee meets; on Dec. 13 the FIU accepts the filing, making KDAC South Korea's first crypto OTC brokerage", {
+            "es": "Cronología: en diciembre de 2021 KDAC se registra como custodio de criptoactivos; el 15 de julio de 2026 solicita añadir la intermediación; el 8 de diciembre se reúne el comité de revisión de la FIU; el 13 de diciembre la FIU acepta la solicitud y KDAC se convierte en el primer intermediario OTC de criptoactivos de Corea del Sur",
+            "pt": "Linha do tempo: em dezembro de 2021 a KDAC é registrada como custodiante de criptoativos; em 15 de julho de 2026 pede para incluir corretagem; em 8 de dezembro o comitê de revisão da FIU se reúne; em 13 de dezembro a FIU aceita o pedido e a KDAC se torna a primeira corretora OTC de cripto da Coreia do Sul",
+            "fr": "Chronologie : en décembre 2021, KDAC est enregistré comme dépositaire de cryptoactifs ; le 15 juillet 2026, il demande à ajouter le courtage ; le 8 décembre, le comité d'examen de la FIU se réunit ; le 13 décembre, la FIU accepte la demande et KDAC devient le premier courtier crypto de gré à gré de Corée du Sud",
+            "de": "Zeitleiste: Im Dezember 2021 wird KDAC als Krypto-Verwahrer registriert; am 15. Juli 2026 beantragt KDAC die Erweiterung um Vermittlung; am 8. Dezember tagt der Prüfungsausschuss der FIU; am 13. Dezember nimmt die FIU den Antrag an, KDAC wird Südkoreas erster OTC-Kryptomakler",
+            "ru": "Хронология: в декабре 2021 года KDAC зарегистрирован как криптокастодиан; 15 июля 2026 года подаёт заявку на добавление брокерских услуг; 8 декабря собирается комитет FIU по проверке; 13 декабря FIU принимает заявку, и KDAC становится первым внебиржевым криптоброкером Южной Кореи",
+            "tr": "Zaman çizelgesi: Aralık 2021'de KDAC kripto saklama kuruluşu olarak kaydediliyor; 15 Temmuz 2026'da aracılık hizmeti eklemek için başvuruyor; 8 Aralık'ta FIU inceleme komitesi toplanıyor; 13 Aralık'ta FIU başvuruyu kabul ediyor ve KDAC Güney Kore'nin ilk tezgâh üstü kripto aracısı oluyor",
+            "id": "Linimasa: pada Desember 2021 KDAC terdaftar sebagai kustodian kripto; pada 15 Juli 2026 KDAC mengajukan penambahan layanan perantara; pada 8 Desember komite peninjau FIU bersidang; pada 13 Desember FIU menerima pengajuan itu sehingga KDAC menjadi perantara OTC kripto pertama di Korea Selatan",
+            "ja": "時系列。2021年12月 KDACが暗号資産カストディアンとして登録、2026年7月15日 仲介業務の追加を届け出、12月8日 FIUの審査委員会が開催、12月13日 FIUが届け出を受理し、KDACが韓国初の暗号資産OTC仲介業者に",
+            "ko": "타임라인. 2021년 12월 KDAC가 가상자산 수탁업자로 신고 수리, 2026년 7월 15일 중개업 추가 변경신고, 12월 8일 FIU 신고심사위원회 개최, 12월 13일 FIU가 변경신고를 수리해 KDAC가 한국 첫 가상자산 장외 중개업자가 됨",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="ChosunBiz; Financial News; Crypto Briefing, Dec. 13, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: on a crypto exchange any verified user can trade, a system matches many orders and the firm runs the order book; under KDAC's new brokerage only KDAC custody clients can trade, deals form on an OTC desk or bulletin board where two sides negotiate, and KDAC is never a party to the trade and may not share order information", {
+            "es": "Tarjeta comparativa: en un exchange cualquier usuario verificado puede operar, un sistema empareja muchas órdenes y la empresa gestiona el libro de órdenes; con la nueva intermediación de KDAC solo operan sus clientes de custodia, los acuerdos se cierran en una mesa OTC o un tablón donde las dos partes negocian, y KDAC nunca es parte de la operación ni puede compartir información de órdenes",
+            "pt": "Cartão comparativo: em uma exchange qualquer usuário verificado pode negociar, um sistema casa muitas ordens e a empresa opera o livro de ofertas; na nova corretagem da KDAC só negociam clientes de custódia da KDAC, os negócios se formam em uma mesa OTC ou em um mural onde as duas partes negociam, e a KDAC nunca é parte da operação nem pode compartilhar informações de ordens",
+            "fr": "Fiche comparative : sur une plateforme d'échange, tout utilisateur vérifié peut négocier, un système apparie de nombreux ordres et l'entreprise gère le carnet d'ordres ; avec le nouveau courtage de KDAC, seuls ses clients en conservation négocient, les accords se nouent sur un desk OTC ou un tableau d'annonces où les deux parties négocient, et KDAC n'est jamais partie à la transaction ni autorisé à partager les informations d'ordres",
+            "de": "Vergleichskarte: An einer Kryptobörse kann jeder verifizierte Nutzer handeln, ein System gleicht viele Orders ab und die Firma betreibt das Orderbuch; bei KDACs neuer Vermittlung handeln nur KDAC-Verwahrkunden, Geschäfte entstehen an einem OTC-Desk oder Schwarzen Brett, wo zwei Seiten verhandeln, und KDAC ist nie selbst Partei und darf keine Orderdaten weitergeben",
+            "ru": "Сравнительная карточка: на криптобирже торговать может любой верифицированный пользователь, система сводит множество заявок, а компания ведёт книгу заявок; в новом брокерском сервисе KDAC торгуют только клиенты её кастодиального сервиса, сделки заключаются через OTC-деск или доску объявлений, где две стороны договариваются сами, а KDAC никогда не участвует в сделке и не может передавать информацию о заявках",
+            "tr": "Karşılaştırma kartı: bir kripto borsasında doğrulanmış her kullanıcı işlem yapabiliyor, bir sistem çok sayıda emri eşleştiriyor ve şirket emir defterini yönetiyor; KDAC'ın yeni aracılık hizmetinde yalnızca KDAC saklama müşterileri işlem yapıyor, anlaşmalar iki tarafın pazarlık ettiği bir OTC masasında veya ilan panosunda oluşuyor ve KDAC hiçbir zaman işlemin tarafı olmuyor, emir bilgisi de paylaşamıyor",
+            "id": "Kartu perbandingan: di bursa kripto setiap pengguna terverifikasi bisa bertransaksi, sistem mencocokkan banyak order dan perusahaan menjalankan buku order; dalam layanan perantara baru KDAC hanya klien kustodi KDAC yang bisa bertransaksi, kesepakatan terbentuk di meja OTC atau papan buletin tempat dua pihak bernegosiasi, dan KDAC tidak pernah menjadi pihak dalam transaksi serta tidak boleh membagikan informasi order",
+            "ja": "比較カード：暗号資産取引所では本人確認済みの誰もが取引でき、システムが多数の注文を照合し、取引所が板を運営する。KDACの新しい仲介ではKDACのカストディ顧客だけが取引でき、OTCデスクや掲示板で双方が条件を交渉して成立し、KDACは取引の当事者にならず注文情報も共有できない",
+            "ko": "비교 카드: 가상자산 거래소에서는 인증된 누구나 거래하고 시스템이 다수의 주문을 매칭하며 거래소가 호가창을 운영한다. KDAC의 새 중개 서비스에서는 KDAC 수탁 고객만 거래하고, 장외 데스크나 게시판에서 양측이 조건을 협상해 거래가 성사되며, KDAC는 거래 당사자가 될 수 없고 주문 정보도 공유할 수 없다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FIU via Financial News and ChosunBiz, Dec. 13, 2026")},
+    ]
+
+
+def build_efg_solana_dec13():
+    """EFG Bank's first live tokenized trades on Solana (announced Dec. 13, 2026): flow card per crypto.news (SBI Digital
+    Markets mints and is counterparty; tokens move on Solana; delivered to EFG's own Fireblocks workspace; EFG's policy
+    rules approve transfers) and a bar chart of EFG International AuM from its Nov. 24, 2026 release (end-Oct 2025
+    183.7, end-2025 185.0, end-June 2026 196.3, end-Oct 2026 206.1, CHF billions)."""
+    d = OUT / EFG_SLUG
+    fl = make_timeline_card(d / "flow-efg-tokenized-trade-on-solana", "How EFG's tokenized trades worked", [
+        ("1", "SBI Digital Markets mints the tokens and sells them", (96, 165, 250)),
+        ("2", "Tokens move on the Solana blockchain", (153, 69, 255)),
+        ("3", "Delivered to EFG's own Fireblocks wallet", (247, 147, 26)),
+        ("4", "EFG's policy rules approve any later transfer", (74, 222, 128)),
+    ], "Source: Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026", margin=170, wrap_w=240)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "EFG International assets under management (CHF billions)")
+    ax.set_axisbelow(True)
+    labels = ["End-Oct. 2025", "End-2025", "End-June 2026", "End-Oct. 2026"]
+    vals = [183.7, 185.0, 196.3, 206.1]
+    xi = np.arange(4)
+    bars = ax.bar(xi, vals, 0.55, color=["#475569", "#475569", "#38bdf8", "#f7931a"])
+    for bar, v in zip(bars, vals):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 0.6, f"CHF {v:.1f}B", ha="center", va="bottom", color="#e2e8f0", fontsize=14, fontweight="bold")
+    ax.set_xticks(xi, labels)
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.set_ylim(170, 212)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    fig.text(0.01, 0.01, "Data: EFG International 10M26 release, Nov. 24, 2026 (record AuM, +12% year on year). Axis starts at 170.", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-efg-international-aum-2025-2026")
+    return [
+        {"id": "flow", "file": fl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Four-step diagram: 1, SBI Digital Markets mints the tokens and sells them; 2, the tokens move on the Solana blockchain; 3, they are delivered to EFG's own Fireblocks wallet; 4, EFG's policy rules approve any later transfer", {
+            "es": "Diagrama en cuatro pasos: 1, SBI Digital Markets emite los tokens y los vende; 2, los tokens se mueven en la blockchain de Solana; 3, llegan a la billetera Fireblocks propia de EFG; 4, las reglas internas de EFG aprueban cualquier transferencia posterior",
+            "pt": "Diagrama em quatro etapas: 1, a SBI Digital Markets emite os tokens e os vende; 2, os tokens circulam na blockchain Solana; 3, são entregues na carteira Fireblocks do próprio EFG; 4, as regras internas do EFG aprovam qualquer transferência posterior",
+            "fr": "Schéma en quatre étapes : 1, SBI Digital Markets émet les jetons et les vend ; 2, les jetons circulent sur la blockchain Solana ; 3, ils sont livrés dans le portefeuille Fireblocks propre à EFG ; 4, les règles internes d'EFG approuvent tout transfert ultérieur",
+            "de": "Diagramm in vier Schritten: 1, SBI Digital Markets prägt die Token und verkauft sie; 2, die Token bewegen sich auf der Solana-Blockchain; 3, sie landen in EFGs eigener Fireblocks-Wallet; 4, EFGs interne Regeln genehmigen jede spätere Übertragung",
+            "ru": "Схема из четырёх шагов: 1, SBI Digital Markets выпускает токены и продаёт их; 2, токены перемещаются в блокчейне Solana; 3, они поступают в собственный кошелёк EFG в Fireblocks; 4, внутренние правила EFG одобряют любой последующий перевод",
+            "tr": "Dört adımlı şema: 1, SBI Digital Markets tokenları basıyor ve satıyor; 2, tokenlar Solana blokzincirinde hareket ediyor; 3, EFG'nin kendi Fireblocks cüzdanına teslim ediliyor; 4, EFG'nin iç kuralları sonraki her transferi onaylıyor",
+            "id": "Diagram empat langkah: 1, SBI Digital Markets mencetak token dan menjualnya; 2, token berpindah di blockchain Solana; 3, token dikirim ke dompet Fireblocks milik EFG sendiri; 4, aturan internal EFG menyetujui setiap transfer berikutnya",
+            "ja": "4段階の図。1 SBIデジタル・マーケッツがトークンを発行して売却、2 トークンがSolanaブロックチェーン上で移動、3 EFG自身のFireblocksウォレットに届く、4 その後の移転はEFGの社内ルールで承認",
+            "ko": "4단계 도식. 1 SBI 디지털 마켓이 토큰을 발행해 매도, 2 토큰이 솔라나 블록체인에서 이동, 3 EFG 자체 파이어블록스 지갑으로 전달, 4 이후 모든 이전은 EFG 내부 정책 규칙으로 승인",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Solana on X and Fireblocks, via crypto.news, Dec. 13, 2026")},
+        {"id": "aum", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of EFG International assets under management in Swiss francs: 183.7 billion at the end of October 2025, 185.0 billion at the end of 2025, 196.3 billion at the end of June 2026 and a record 206.1 billion at the end of October 2026", {
+            "es": "Gráfico de barras de los activos bajo gestión de EFG International en francos suizos: 183.700 millones a finales de octubre de 2025, 185.000 millones a finales de 2025, 196.300 millones a finales de junio de 2026 y un récord de 206.100 millones a finales de octubre de 2026",
+            "pt": "Gráfico de barras dos ativos sob gestão do EFG International em francos suíços: 183,7 bilhões no fim de outubro de 2025, 185,0 bilhões no fim de 2025, 196,3 bilhões no fim de junho de 2026 e o recorde de 206,1 bilhões no fim de outubro de 2026",
+            "fr": "Graphique en barres des actifs sous gestion d'EFG International en francs suisses : 183,7 milliards fin octobre 2025, 185,0 milliards fin 2025, 196,3 milliards fin juin 2026 et un record de 206,1 milliards fin octobre 2026",
+            "de": "Balkendiagramm der verwalteten Vermögen von EFG International in Franken: 183,7 Milliarden Ende Oktober 2025, 185,0 Milliarden Ende 2025, 196,3 Milliarden Ende Juni 2026 und ein Rekord von 206,1 Milliarden Ende Oktober 2026",
+            "ru": "Столбчатая диаграмма активов под управлением EFG International в швейцарских франках: 183,7 млрд на конец октября 2025 года, 185,0 млрд на конец 2025 года, 196,3 млрд на конец июня 2026 года и рекордные 206,1 млрд на конец октября 2026 года",
+            "tr": "EFG International'ın yönetilen varlıklarını İsviçre frangı olarak gösteren çubuk grafik: Ekim 2025 sonunda 183,7 milyar, 2025 sonunda 185,0 milyar, Haziran 2026 sonunda 196,3 milyar ve Ekim 2026 sonunda rekor 206,1 milyar",
+            "id": "Grafik batang aset kelolaan EFG International dalam franc Swiss: 183,7 miliar pada akhir Oktober 2025, 185,0 miliar pada akhir 2025, 196,3 miliar pada akhir Juni 2026, dan rekor 206,1 miliar pada akhir Oktober 2026",
+            "ja": "EFGインターナショナルの運用資産（スイスフラン）を示す棒グラフ。2025年10月末1837億、2025年末1850億、2026年6月末1963億、2026年10月末は過去最高の2061億",
+            "ko": "EFG 인터내셔널 운용자산(스위스프랑) 막대그래프. 2025년 10월 말 1,837억, 2025년 말 1,850억, 2026년 6월 말 1,963억, 2026년 10월 말 사상 최대 2,061억",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="EFG International 10M26 release, Nov. 24, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11641,6 +11754,10 @@ def build_slug(slug: str, btc=None):
     key = BUILDERS[slug]
     if key == "ruff1212":
         figs = build_ruffing_dec12()
+    elif key == "kdac1213":
+        figs = build_kdac_otc_dec13()
+    elif key == "efg1213":
+        figs = build_efg_solana_dec13()
     elif key == "malf1212":
         figs = build_malformed_taproot_dec12()
     elif key == "hylo1212":

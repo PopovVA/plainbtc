@@ -6889,7 +6889,111 @@ def thumb_malformed_taproot_23btc():
     ], "note": "Editorial graphic with on-chain figures; bitcoin mark only identifies the coin."}
 
 
+def thumb_kdac_otc_brokerage():
+    """Deep green 'two vaults, one desk' board for South Korea's FIU accepting KDAC's OTC brokerage filing (Dec. 13,
+    2026): two custody-client vaults linked through a KDAC desk/bulletin board that never takes a side; an exchange-style
+    order book crossed out; facts from ChosunBiz and Financial News (filed July 15; accepted Dec. 13; up to 5 years or
+    50 million won for unregistered brokerage). Drawing only, no logos."""
+    base = gradient_bg(top=(6, 52, 40), bottom=(3, 16, 14))
+    d = Draw(base)
+    ink, mute, mint, orange, red = (236, 253, 245), (167, 216, 196), (52, 211, 153), (247, 147, 26), (248, 113, 113)
+    d.text((20, 16), "SOUTH KOREA \u00b7 FIU \u00b7 DEC. 13, 2026", font=font(FONT_B, 11), fill=mint)
+    d.text((20, 32), "First crypto OTC brokerage", font=font(FONT_B, 22), fill=ink)
+    # vaults
+    def vault(x, y, label):
+        d.rounded_rectangle([x, y, x + 96, y + 92], radius=10, fill=(10, 40, 34), outline=mint, width=2)
+        d.ellipse([x + 30, y + 18, x + 66, y + 54], outline=ink, width=3)
+        for a in range(4):
+            import math
+            ang = math.radians(a * 90 + 45)
+            d.line([(x + 48, y + 36), (x + 48 + 14 * math.cos(ang), y + 36 + 14 * math.sin(ang))], fill=ink, width=2)
+        d.text((x + 48, y + 64), label, font=font(FONT_B, 10), fill=mute, anchor="ma")
+    vault(20, 86, "CLIENT A")
+    vault(250, 86, "CLIENT B")
+    # desk in the middle
+    d.rounded_rectangle([134, 104, 230, 160], radius=8, fill=(20, 70, 56), outline=orange, width=2)
+    d.text((182, 112), "KDAC", font=font(FONT_B, 16), fill=orange, anchor="ma")
+    d.text((182, 134), "desk + board", font=font(FONT_R, 10), fill=ink, anchor="ma")
+    d.line([(118, 132), (134, 132)], fill=mint, width=3)
+    d.line([(230, 132), (250, 132)], fill=mint, width=3)
+    d.text((182, 168), "connects, never trades", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    # crossed-out order book
+    ox, oy = 372, 84
+    d.rounded_rectangle([ox, oy, ox + 104, oy + 96], radius=8, fill=(12, 28, 26), outline=(60, 90, 84), width=1)
+    d.text((ox + 52, oy - 14), "EXCHANGE ORDER BOOK", font=font(FONT_B, 9), fill=mute, anchor="ma")
+    for i in range(4):
+        d.rectangle([ox + 10, oy + 24 + i * 16, ox + 10 + 30 + i * 9, oy + 34 + i * 16], fill=(34, 120, 90))
+        d.rectangle([ox + 94 - (30 + (3 - i) * 9), oy + 24 + i * 16, ox + 94, oy + 34 + i * 16], fill=(150, 60, 60))
+    d.line([(ox + 4, oy + 4), (ox + 100, oy + 92)], fill=red, width=4)
+    d.line([(ox + 100, oy + 4), (ox + 4, oy + 92)], fill=red, width=4)
+    d.text((ox + 52, oy + 102), "no exchange-style matching", font=font(FONT_R, 9), fill=mute, anchor="ma")
+    # tiles
+    tiles = [("FILED", "July 15", ink), ("ACCEPTED", "Dec. 13", orange), ("CLIENTS", "Custody only", mint), ("UNREGISTERED", "Up to 5 yrs", red)]
+    for i, (k, v, col) in enumerate(tiles):
+        x = 20 + i * 152
+        d.rounded_rectangle([x, 222, x + 142, 286], radius=10, fill=(8, 34, 28), outline=(30, 90, 74), width=2)
+        d.text((x + 10, 232), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 10, 252), v, font=font(FONT_B, 17 if len(v) < 10 else 14), fill=col)
+    d.text((20, 300), "KDAC: registered custodian since Dec. 2021. Fines up to 50 million won for unregistered brokerage.", font=font(FONT_R, 10), fill=mute)
+    d.text((20, 334), "Sources: ChosunBiz; Financial News; Crypto Briefing, Dec. 13, 2026. Drawing by PlainBTC", font=font(FONT_R, 9), fill=(120, 170, 150))
+    return base, {"kind": "composite", "sources": [
+        {"file": "ChosunBiz: KDAC to broker over-the-counter digital asset trades", "license": "Facts cited", "url": "https://biz.chosun.com/en/en-finance/2026/12/13/QX7C36EJWNAKHJ5LSRGLISIF5Y/", "credit": "ChosunBiz"},
+        {"file": "Financial News: FIU clears KDAC to broker over-the-counter crypto trades", "license": "Facts cited", "url": "https://en.fnnews.com/news/202612111700368412", "credit": "Financial News"},
+    ], "note": "Editorial drawing by PlainBTC (generic vaults and order book; no logos)."}
+
+
+def thumb_efg_solana_tokenized():
+    """Light 'settlement rail' board for EFG Bank's first live tokenized trades on Solana (announced Dec. 13, 2026):
+    SBI Digital Markets box -> two token chips (structured note, money market fund) on a Solana rail -> EFG's own
+    Fireblocks wallet; EFG International AuM CHF 206.1B (Nov. 24, 2026 release). Solana mark assets/img/coins/sol.png
+    (@web3icons/core, MIT) identifies the chain only."""
+    base = gradient_bg(top=(250, 246, 238), bottom=(232, 226, 214))
+    sol = Image.open(ROOT / "assets" / "img" / "coins" / "sol.png").convert("RGBA")
+    d = Draw(base)
+    ink, mute, purple, green, orange = (24, 24, 40), (90, 90, 110), (120, 60, 230), (16, 150, 110), (210, 110, 10)
+    d.text((20, 16), "TOKENIZATION \u00b7 SWITZERLAND \u00b7 DEC. 13, 2026", font=font(FONT_B, 11), fill=purple)
+    d.text((20, 32), "A private bank settles on Solana", font=font(FONT_B, 22), fill=ink)
+    # boxes
+    d.rounded_rectangle([20, 96, 160, 176], radius=12, fill=(255, 255, 255), outline=(180, 170, 200), width=2)
+    d.text((90, 112), "SBI Digital", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    d.text((90, 130), "Markets", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    d.text((90, 152), "mints + sells", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    d.rounded_rectangle([480, 96, 620, 176], radius=12, fill=(255, 255, 255), outline=green, width=2)
+    d.text((550, 112), "EFG Bank", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    d.text((550, 130), "own wallet", font=font(FONT_B, 13), fill=ink, anchor="ma")
+    d.text((550, 152), "via Fireblocks", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    # rail
+    d.rounded_rectangle([170, 160, 470, 172], radius=6, fill=(225, 210, 250))
+    d.polygon([(462, 152), (478, 166), (462, 180)], fill=purple)
+    paste_contain(base, sol, (304, 178, 32, 32), pad=1)
+    d = Draw(base)
+    d.text((320, 214), "Solana", font=font(FONT_B, 10), fill=purple, anchor="ma")
+    # token chips
+    for i, (t1, t2, col) in enumerate([("Structured", "note", orange), ("Money market", "fund", green)]):
+        x = 196 + i * 140
+        d.ellipse([x, 92, x + 26, 118], fill=col)
+        d.text((x + 13, 98), "T", font=font(FONT_B, 13), fill=(255, 255, 255), anchor="ma")
+        d.text((x + 32, 94), t1, font=font(FONT_B, 11), fill=ink)
+        d.text((x + 32, 108), t2, font=font(FONT_R, 11), fill=mute)
+        d.line([(x + 13, 120), (x + 13, 158)], fill=(200, 190, 220), width=2)
+    # tiles
+    tiles = [("GROUP AUM (OCT.)", "CHF 206.1B", ink), ("LIVE TRADES", "2", purple), ("TRADE VALUE", "Not disclosed", mute)]
+    for i, (k, v, col) in enumerate(tiles):
+        x = 20 + i * 204
+        d.rounded_rectangle([x, 240, x + 192, 300], radius=10, fill=(255, 255, 255), outline=(210, 200, 185), width=2)
+        d.text((x + 10, 250), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 10, 268), v, font=font(FONT_B, 18 if len(v) < 11 else 15), fill=col)
+    d.text((20, 334), "Sources: Solana and Fireblocks via crypto.news, Dec. 13; EFG International, Nov. 24, 2026. SOL mark: @web3icons (MIT)", font=font(FONT_R, 9), fill=(110, 105, 120))
+    return base, {"kind": "composite", "sources": [
+        {"file": "crypto.news: Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks", "license": "Facts cited", "url": "https://crypto.news/efg-bank-first-tokenized-trades-solana-sbi-fireblocks/", "credit": "crypto.news"},
+        {"file": "EFG International 10M26 release", "license": "Facts cited", "url": "https://www.efginternational.com/ch/media/2026/efg-international-10M26-net-profit-around-CHF-300-million-and-CHF-9.2-billion-nna.html", "credit": "EFG International"},
+        {"file": "Solana logomark (assets/img/coins/sol.png)", "license": "MIT (@web3icons/core); trademark of its project, used only to identify the chain", "url": "https://github.com/0xa3k5/web3icons", "credit": "@web3icons/core"},
+    ], "note": "Editorial drawing by PlainBTC; Solana mark only identifies the chain."}
+
+
 BUILDERS = {
+    "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": thumb_kdac_otc_brokerage,
+    "efg-bank-first-live-tokenized-trades-solana-sbi-fireblocks-dec-2026": thumb_efg_solana_tokenized,
     "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026": thumb_ruffing_secp256k1_board,
     "bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026": thumb_malformed_taproot_23btc,
     "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026": thumb_hylo_exploit_board,
