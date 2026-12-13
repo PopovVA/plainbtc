@@ -1,0 +1,61 @@
+title: Bitcoin kriptografı Tim Ruffing: secp256k1'den ayrılmak "Bitcoin'in en önemli önceliği olmalı"
+page_title: Tim Ruffing: secp256k1'den ayrılmak Bitcoin'in en önemli önceliği
+description: Bitcoin'in imza kütüphanesinin bakımcılarından Tim Ruffing, yapay zekânın bulduğu eliptik eğri zayıflığının sanılandan çok daha kötü olabileceğini ve secp256k1'in değiştirilmesinin önce gelmesi gerektiğini söylüyor. Bitcoin sahipleri için ne anlama geliyor?
+og_description: Bitcoin kriptografı Tim Ruffing, 12 Aralık tarihli yazısında yapay zekâ laboratuvarlarının bulduğu saldırının bir kez çok, sonra anahtar başına az maliyetli olabileceği uyarısında bulunuyor ve secp256k1'den ayrılmayı en önemli öncelik olarak görüyor.
+label: Güvenlik
+summary: Schnorr imzalarının Bitcoin'e gelmesine katkı veren Tim Ruffing, iki yapay zekâ laboratuvarının bildirdiği eliptik eğri zayıflığının yaygın tahminlerden çok daha kötü olabileceğini ve Bitcoin'in eğrisi secp256k1'den ayrılmanın önce gelmesi gerektiğini söylüyor. Bitcoin sahipleri için bugün hiçbir şey değişmiyor.
+===
+
+Bitcoin'in en tanınmış kriptograflarından biri, ağın mevcut imza matematiğinden ayrılmayı en acil işi olarak görmesi gerektiğini söylüyor. <strong>Tim Ruffing</strong>, 12 Aralık Cumartesi günü geliştirici forumu [Delving Bitcoin](L1)'de yayımladığı uzun yazıda "secp256k1'den hızla ayrılmak Bitcoin'in en önemli önceliği olmalı" diye yazdı. [The Block](L2)'un aktardığına göre Ruffing, Bitcoin imzalarını oluşturan ve doğrulayan kod kütüphanesinin bakımcılarından biri ve Schnorr imzalarını Bitcoin'e getiren önerinin ortak yazarı.
+
+secp256k1, Bitcoin'deki iki imza türünün, eski ECDSA ile daha yeni Schnorr'un dayandığı eliptik eğri. Özel anahtarınızı açığa çıkarmadan coinlerin size ait olduğunu kanıtlamanızı sağlayan şey bu. Kırılabildiğini kamuoyu önünde gösteren olmadı. Bitcoin cumartesi akşamı 47.600 dolar civarında işlem görüyordu.
+
+!takeaways
+- Ruffing'e göre eliptik eğrilere yönelik yeni bildirilen saldırının çok kötü bir sürümü akla yatkın; hafif bir sürüme göre plan yapmak felaket bir sonucu göz ardı ediyor.
+- Ana fikri: saldırı tek seferlik dev bir ön hesaplama gerektirebilir, sonrasında her anahtarı kırmak ucuz olur. Bu durumda küçük cüzdanlar otomatik olarak güvende değil.
+- Ona göre bildirilen saldırı kuantum değil sıradan bilgisayarlarda çalışıyor, bu da onu kısa vadeli bir endişe yapıyor.
+- Bu bir forum yazısı, Bitcoin'de bir değişiklik değil. Her yükseltme hâlâ tartışma, kod, geniş uzlaşı ve aktivasyon gerektiriyor.
+
+!figure:timeline
+
+## Endişeyi ne başlattı?
+
+Ruffing'in yazısı olayların sırasını veriyor. Ekimde Anthropic'in henüz yayımlanmamış bir yapay zekâ modeli eliptik eğri kriptografisine saldırmanın bir yolunu buldu, kısa süre sonra OpenAI benzer sonuçlara ulaştı. 2 Aralık'ta NSA, ABD ulusal güvenlik sistemlerinin operatörlerinden kuantum sonrası kriptografiye geçişi "derhal hızlandırmalarını" istedi. 5 Aralık'ta iki laboratuvar da interneti koruyan kriptografinin bir kısmında zayıflık bulduklarını kamuoyu önünde doğruladı. Hiçbiri Bitcoin'in eğrisinin etkilenip etkilenmediğini söylemedi.
+
+New York Times daha sonra zayıflığın eliptik eğrilerle ilgili olduğunu ve laboratuvarların bir saldırının "yüz milyonlarca ile milyarlarca dolar" tutacağını tahmin ettiğini yazdı. Ruffing, haberin bunun anahtar başına mı yoksa tek seferlik bir maliyet mi olduğunu söylemediğine dikkat çekiyor.
+
+## "Bir makine, çok sayıda kilit" sorunu
+
+Pek çok kişi her anahtarın ayrı ayrı saldırıya uğraması gerektiğini, bu yüzden yalnızca çok para tutan adreslerin hedef olmaya değeceğini varsayıyordu. Ruffing, kamuya açık hiçbir bilginin bunu desteklemediğini söylüyor. Benzer matematiğe yönelik bilinen bazı saldırılar önce büyük bir ön hesaplama yapıyor, ardından her anahtarı ucuza kırıyor.
+
+"Bu, bir tür kilidi açan bir makine yapmaya benziyor: makineyi yapmak pahalı, ama o türdeki her kilidi açmak ucuz. Bitcoin'de tüm anahtarlar aynı türden kilitler, çünkü hepsi aynı eğriyi kullanıyor" diye yazdı. Yeni saldırı böyle çalışıyorsa, sorunun tek bir adresin 10 milyon dolar edip etmemesi değil, açık genel anahtarlı tüm coinlerin toplamının bu tek seferlik maliyete değip değmemesi olduğunu savundu. "Yüz milyonlarca ile milyarlarca dolarlık bir maliyette, değer."
+
+!figure:quote
+
+!mid_cta
+
+## Neden kanıt beklenmiyor?
+
+Laboratuvarlar bir gösterim yayımlamadı. Ruffing, Bitcoin'in onları buna zorlayamayacağını ve beklemenin de bir riski olduğunu söylüyor: "Bir kanıt beklersek, Bitcoin'in ne zaman geçiş yapacağına biz değil onlar karar verir." Bitcoin'de yükseltmeler yavaştır. Bir soft fork önerisi tartışılmalı, yazılmalı, üzerinde uzlaşılmalı ve etkinleştirilmeli; ardından cüzdanlar bunu desteklemeli, kullanıcılar da coinlerini taşımalı. Ruffing'e göre saldırı gerçek hâle geldiğinde bu adımların çoğu kısaltılamaz.
+
+## Geliştiriciler çözüm konusunda ayrışıyor
+
+Forumdaki yanıtlar risk konusunda geniş bir mutabakat olduğunu, ancak tepki konusunda olmadığını gösteriyor. Geliştirici James O'Beirne, ağın secp256k1'e yönelik varoluşsal bir tehdidi dışlayamayacağını, bu yüzden ona bağımlılığı bitirmenin önce gelmesi gerektiğini yazdı. Bitcoin Core katkıcısı Sjors Provoost, düşüncesinin "on yıl içinde kuantum"dan olası bir "aylar içinde ölümcül eliptik eğri kırılması"na kaydığını söyledi. Geliştirici Shinobi en kötü senaryonun varoluşsal olabileceğini kabul etti, ancak neredeyse hiç veri yokken uzlaşı katmanında ikili bir seçimi dayatmanın tartışma yaratacağı uyarısında bulundu.
+
+Ruffing, hash tabanlı SHRINCS imzaları ve daha büyük P-521 eğrisi üzerine kurulu yeni bir çıktı türü için 7 Aralık tarihli tasarımın ortak yazarı; bu tasarımı [burada anlatmıştık](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026). [Crypto Briefing](L3)'in aktardığına göre geliştiriciler 2027'de Bitcoin İyileştirme Önerisi (BIP) taslakları hedefliyor, aktivasyon en erken 2028'de mümkün. Herkes bu alarmı paylaşmıyor: The Block'a göre Strategy'nin icra kurulu başkanı Michael Saylor cumartesi günü X'te Bitcoin'in eliptik eğri kriptografisinin "güvenli" olduğunu yazdı.
+
+## Yeni başlayanlar için anlamı
+
+Bugün bitcoinleriniz için hiçbir şey değişmiyor ve hazır bir yükseltme yok. Kendi aramadığınız bir bağlantı ya da uygulama üzerinden coinlerinizi "taşımanızı" veya "kuantuma karşı korumanızı" isteyen herkese karşı dikkatli olun; dolandırıcılar bu tür korkutucu manşetleri kullanır. Coinlerinizi [Coinbase](REF) gibi büyük bir borsada tutuyorsanız borsanın kendi resmi duyurularını takip edin. Kendiniz saklıyorsanız cüzdan yazılımınızı güncel tutun ve adresleri yeniden kullanmayın, çünkü daha önce coin göndermiş bir adresin genel anahtarı blokzincirde açıkta durur.
+
+## Bundan sonra izlenecekler
+
+- Anthropic veya OpenAI'ın hangi eğrilerin etkilendiğine dair daha fazla ayrıntı verip vermeyeceği.
+- SHRINCS ve P-521 tasarımının kodla birlikte resmi BIP taslaklarına dönüşüp dönüşmeyeceği.
+- Cüzdanların ve borsaların gelecekte yeni adres türlerine olası bir geçişe nasıl hazırlandığı.
+
+!soft: İlgili: [Anthropic ve OpenAI'ın 5 Aralık'ta şifreleme zayıflıkları hakkında söyledikleri](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

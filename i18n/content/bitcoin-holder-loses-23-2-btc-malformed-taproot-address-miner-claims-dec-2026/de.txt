@@ -1,0 +1,60 @@
+title: Bitcoin-Halter verliert 23,2 BTC an eine fehlerhafte Taproot-Adresse, ein Miner holt sich die Coins 45 Stunden später
+page_title: 23,2 BTC an fehlerhafte Adresse verloren, von Miner eingesammelt
+description: Eine Wallet aus dem Jahr 2015 schickte 23,2 BTC, rund 1,1 Millionen Dollar, an fünf Outputs mit kaputtem Adressformat, die jeder ausgeben konnte. Ein Miner nahm 45 Stunden später alles.
+og_description: Am 10. Dezember schickte eine Bitcoin-Wallet aus der Zeit um 2015 23,2 BTC an fünf fehlerhafte „bc1p“-Outputs mit 20-Byte- statt 32-Byte-Programmen. Am 12. Dezember nahm ein Miner alles in einem sonst leeren Block.
+label: Sicherheit
+summary: Ein Bitcoin-Halter, dessen Adresse aus dem Jahr 2015 stammt, schickte 23,2 BTC im Wert von rund 1,1 Millionen Dollar an fünf Outputs in einem kaputten Adressformat, die gar kein Schloss hatten. Ein unbekannter Miner holte sich alle Coins etwa 45 Stunden später in einem Block ohne weitere Nutzertransaktionen.
+===
+
+Ein Bitcoin-Halter hat <strong>23,2 BTC</strong> im Wert von rund <strong>1,1 Millionen Dollar</strong> verloren, nachdem eine Wallet die Coins an fünf Outputs in einem kaputten Adressformat geschickt hatte, die jeder ausgeben konnte. Etwa <strong>45 Stunden</strong> später holte ein unbekannter Miner alle Coins in seinen eigenen Block. Crypto Briefing berichtete am Samstag über den Fall, nachdem Alex Thorn, Forschungschef bei Galaxy Digital, darauf hingewiesen hatte; die öffentlichen Blockchain-Daten auf mempool.space bestätigen die Details.
+
+Hier hat kein Hacker einen Schlüssel gestohlen, und Bitcoins Regeln haben genau wie vorgesehen funktioniert. Das Geld ging verloren, weil die Outputs, an die es geschickt wurde, keine Ausgabebedingungen hatten.
+
+!takeaways
+- Am 10. Dezember um 12:52 Uhr UTC schickte eine Adresse, die im Februar 2015 erstmals Coins erhielt, 23,21721198 BTC in Block 979.548 an fünf Outputs.
+- Jeder Output sah wie eine Taproot-Adresse aus (Beginn mit „bc1p“), enthielt aber ein 20-Byte-Programm statt der 32 Bytes, die Taproot verlangt.
+- Nach Bitcoins Regeln hat ein solcher Output kein Schloss, also kann ihn jeder nehmen. Ein Miner tat das am 12. Dezember um 10:02 Uhr UTC in Block 979.794, ohne Gebühr.
+- Bitcoin-Transaktionen sind endgültig. Kein Unternehmen und kein Kundendienst kann das rückgängig machen.
+
+!figure:timeline
+
+## Was auf der Blockchain passierte
+
+Die [Sendetransaktion](L1) gab 10 Inputs einer einzigen alten Adresse aus (Typ mit „1“ am Anfang), die am 15. Februar 2015 erstmals Coins erhalten hatte. Sie erzeugte fünf Outputs über 2,2, 3, 9, 9 und rund 0,0172 BTC, zusammen 23,21721198 BTC, und zahlte 3.930 Satoshi Gebühr. Bei einem Bitcoin-Preis von damals rund 48.200 Dollar waren die Coins etwa 1,1 Millionen Dollar wert.
+
+Die [Einsammel-Transaktion](L2) gab alle fünf Outputs auf einmal aus und schickte die vollen 23,21721198 BTC an dieselbe Adresse, die auch die Blockbelohnung von 3,125 BTC kassierte. Sie enthielt keine Signaturen und zahlte keine Gebühr. Der Block enthielt nur zwei Transaktionen: die Belohnung des Miners und die Einsammlung. Der dahinterstehende Mining-Pool ist nicht bekannt.
+
+## Warum die Coins kein Schloss hatten
+
+Bitcoin-Adressen gibt es in Versionen. Taproot-Adressen, die mit „bc1p“ beginnen, sind Version 1, und die [Taproot-Regeln](L4) legen nur fest, wie ein Version-1-Output mit einem Programm von genau 32 Bytes ausgegeben wird. Jede andere Länge bleibt für künftige Upgrades offen, was praktisch heißt: Der Output hat keine Ausgabebedingungen, und jeder kann ihn beanspruchen.
+
+Diese fünf Outputs hatten 20-Byte-Programme. Ihre Adressen waren 42 Zeichen lang, eine echte Taproot-Adresse hat 62. Normale Nodes leiten Transaktionen, die solche Outputs ausgeben, nicht weiter, daher blieben die Coins liegen, bis ein Miner seine eigene Einsammlung ohne Konkurrenz direkt in einen von ihm geschürften Block setzte.
+
+!figure:compare
+
+!mid_cta
+
+Welche Wallet-Software die Transaktion erstellt hat und warum sie die falsche Länge erzeugte, ist unbekannt; der Eigentümer hat sich öffentlich nicht geäußert. [Crypto Briefing](L3) sprach von einem Wallet-Fehler. Der Fall fällt in dieselbe Woche, in der Ledger einige Nutzer älterer Versionen seiner Bitcoin-App aufforderte, Guthaben von Taproot-Adressen umzuziehen, ein anderer Fehler beim Umgang mit Schlüsseln.
+
+## Was das für Einsteiger bedeutet
+
+Selbstverwahrung bringt volle Kontrolle und volle Verantwortung. Ein Fehler bei einer Adresse oder in der Wallet-Software lässt sich nicht rückgängig machen, selbst für jemanden mit zehn Jahren Erfahrung. Ein paar Gewohnheiten senken das Risiko:
+
+- Nutzen Sie bekannte, aktuelle Wallet-Software und prüfen Sie die Adresse auf dem Display Ihres Geräts, bevor Sie eine Überweisung bestätigen.
+- Senden Sie beim Wechsel zu einer neuen Wallet oder einem neuen Adresstyp zuerst einen kleinen Testbetrag und prüfen Sie, ob er ankommt und ausgegeben werden kann.
+- Seien Sie bei allem Ungewöhnlichen misstrauisch, etwa bei einer Adresse, die viel kürzer ist als andere desselben Typs.
+- Ignorieren Sie Fremde, die anbieten, verlorene Coins „wiederherzustellen“. Bestätigte Transaktionen sind nicht umkehrbar, und solche Angebote sind eine verbreitete Betrugsmasche.
+
+Wenn Ihnen der Umgang mit Schlüsseln und Adressen vorerst zu viel ist: Viele Einsteiger beginnen bei einer großen regulierten Börse wie [Coinbase](REF), die die Verwahrung übernimmt, auch wenn das eigene Nachteile hat.
+
+## Worauf jetzt zu achten ist
+
+- Ob der Eigentümer oder ein Wallet-Hersteller erklärt, was die fehlerhaften Outputs erzeugt hat.
+- Ob andere Wallets Prüfungen einbauen, die Sendungen an nicht standardkonforme Version-1-Adressen blockieren.
+- Ob weitere solche Outputs auf der Blockchain auftauchen.
+
+!soft: Mehr dazu: [Ledgers Taproot-Fehler und warum einige Nutzer ihr Guthaben umziehen sollen](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

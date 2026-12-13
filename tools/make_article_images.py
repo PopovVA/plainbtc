@@ -10615,7 +10615,104 @@ def build_sec_bd_crypto_dec8():
     ]
 
 
+RUFF_SLUG = "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026"
+MALF_SLUG = "bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026"
+
+
+def build_ruffing_dec12():
+    """Tim Ruffing's Delving Bitcoin post (Dec. 12, 2026): timeline of events he lists (Oct. labs find attack; Dec. 2 NSA;
+    Dec. 5 labs confirm; Dec. 7 SHRINCS/P-521 design; Dec. 12 his post) and a quote card with his own words."""
+    d = OUT / RUFF_SLUG
+    tl = make_timeline_card(d / "timeline-elliptic-curve-worry-oct-dec-2026", "How the elliptic-curve worry built up, 2026", [
+        ("October", "Anthropic, then OpenAI, find an attack on elliptic curves", (148, 163, 184)),
+        ("Dec. 2", "NSA: \"immediately accelerate\" the post-quantum move", (239, 68, 68)),
+        ("Dec. 5", "Both labs publicly confirm weaknesses", (247, 147, 26)),
+        ("Dec. 7", "Bitcoin devs post SHRINCS + P-521 design", (148, 163, 184)),
+        ("Dec. 12", "Ruffing: leaving secp256k1 is top priority", (247, 147, 26)),
+    ], "Source: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026", margin=170, wrap_w=200)
+    q = make_quote_card(d / "quote-ruffing-wait-for-proof", "Tim Ruffing · Delving Bitcoin · Dec. 12, 2026",
+                        "If we wait for a proof, then they decide when Bitcoin migrates, not us.",
+                        "Tim Ruffing, Bitcoin cryptographer,\non the AI labs that found the attack",
+                        "Source: delvingbitcoin.org, Dec. 12, 2026")
+    src = "Tim Ruffing, Delving Bitcoin, Dec. 12, 2026"
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of the elliptic-curve worry in 2026: in October Anthropic, then OpenAI, find an attack on elliptic curves; on Dec. 2 the NSA tells operators to immediately accelerate the post-quantum move; on Dec. 5 both labs publicly confirm weaknesses; on Dec. 7 Bitcoin developers post the SHRINCS and P-521 design; on Dec. 12 Tim Ruffing says leaving secp256k1 is the top priority", {
+            "es": "Cronología de la preocupación por las curvas elípticas en 2026: en octubre Anthropic, y luego OpenAI, encuentran un ataque contra curvas elípticas; el 2 de diciembre la NSA pide acelerar de inmediato el paso a la criptografía poscuántica; el 5 de diciembre ambos laboratorios confirman públicamente las debilidades; el 7 de diciembre desarrolladores de Bitcoin publican el diseño SHRINCS y P-521; el 12 de diciembre Tim Ruffing dice que abandonar secp256k1 es la máxima prioridad",
+            "pt": "Linha do tempo da preocupação com curvas elípticas em 2026: em outubro a Anthropic, e depois a OpenAI, encontram um ataque a curvas elípticas; em 2 de dezembro a NSA pede acelerar imediatamente a migração pós-quântica; em 5 de dezembro os dois laboratórios confirmam publicamente as fraquezas; em 7 de dezembro desenvolvedores do Bitcoin publicam o projeto SHRINCS e P-521; em 12 de dezembro Tim Ruffing diz que abandonar a secp256k1 é a prioridade máxima",
+            "fr": "Chronologie de l'inquiétude autour des courbes elliptiques en 2026 : en octobre, Anthropic puis OpenAI trouvent une attaque contre les courbes elliptiques ; le 2 décembre, la NSA demande d'accélérer immédiatement le passage au post-quantique ; le 5 décembre, les deux laboratoires confirment publiquement des faiblesses ; le 7 décembre, des développeurs Bitcoin publient le projet SHRINCS et P-521 ; le 12 décembre, Tim Ruffing affirme que quitter secp256k1 est la priorité absolue",
+            "de": "Zeitleiste der Sorge um elliptische Kurven 2026: Im Oktober finden Anthropic und danach OpenAI einen Angriff auf elliptische Kurven; am 2. Dezember fordert die NSA, den Umstieg auf Post-Quanten-Kryptografie sofort zu beschleunigen; am 5. Dezember bestätigen beide Labore öffentlich Schwachstellen; am 7. Dezember veröffentlichen Bitcoin-Entwickler den Entwurf mit SHRINCS und P-521; am 12. Dezember sagt Tim Ruffing, der Abschied von secp256k1 habe oberste Priorität",
+            "ru": "Хронология тревоги вокруг эллиптических кривых в 2026 году: в октябре Anthropic, а затем OpenAI находят атаку на эллиптические кривые; 2 декабря АНБ призывает немедленно ускорить переход на постквантовую криптографию; 5 декабря обе лаборатории публично подтверждают уязвимости; 7 декабря разработчики Bitcoin публикуют проект SHRINCS и P-521; 12 декабря Тим Руффинг заявляет, что отказ от secp256k1 должен стать главным приоритетом",
+            "tr": "2026'da eliptik eğri endişesinin zaman çizelgesi: ekimde Anthropic, ardından OpenAI eliptik eğrilere yönelik bir saldırı buluyor; 2 Aralık'ta NSA kuantum sonrası geçişin derhal hızlandırılmasını istiyor; 5 Aralık'ta iki laboratuvar zayıflıkları kamuoyu önünde doğruluyor; 7 Aralık'ta Bitcoin geliştiricileri SHRINCS ve P-521 tasarımını yayımlıyor; 12 Aralık'ta Tim Ruffing secp256k1'den ayrılmanın en önemli öncelik olduğunu söylüyor",
+            "id": "Linimasa kekhawatiran soal kurva eliptik pada 2026: pada Oktober Anthropic, lalu OpenAI, menemukan serangan terhadap kurva eliptik; pada 2 Desember NSA meminta peralihan ke kriptografi pascakuantum segera dipercepat; pada 5 Desember kedua lab mengonfirmasi kelemahan secara terbuka; pada 7 Desember pengembang Bitcoin merilis desain SHRINCS dan P-521; pada 12 Desember Tim Ruffing mengatakan meninggalkan secp256k1 adalah prioritas utama",
+            "ja": "2026年の楕円曲線をめぐる懸念の時系列。10月 Anthropic、続いてOpenAIが楕円曲線への攻撃を発見、12月2日 NSAがポスト量子暗号への移行を「直ちに加速」するよう要請、12月5日 両社が弱点を公に認める、12月7日 ビットコイン開発者がSHRINCSとP-521の設計を公開、12月12日 ティム・ラフィング氏がsecp256k1からの移行を最優先と主張",
+            "ko": "2026년 타원곡선 우려의 타임라인. 10월 앤트로픽에 이어 오픈AI가 타원곡선 공격을 발견, 12월 2일 NSA가 포스트 양자 암호 전환을 즉시 가속하라고 권고, 12월 5일 두 연구소가 약점을 공개 확인, 12월 7일 비트코인 개발자들이 SHRINCS와 P-521 설계 공개, 12월 12일 팀 루핑이 secp256k1에서 벗어나는 것이 최우선이라고 주장",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src=src)},
+        {"id": "quote", "file": q.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Quote card: \"If we wait for a proof, then they decide when Bitcoin migrates, not us.\" Tim Ruffing, Bitcoin cryptographer, on the AI labs that found the attack, Delving Bitcoin, Dec. 12, 2026", {
+            "es": "Tarjeta con cita: «Si esperamos una prueba, entonces son ellos quienes deciden cuándo migra Bitcoin, no nosotros». Tim Ruffing, criptógrafo de Bitcoin, sobre los laboratorios de IA que hallaron el ataque, Delving Bitcoin, 12 de diciembre de 2026",
+            "pt": "Cartão com citação: \"Se esperarmos por uma prova, são eles que decidem quando o Bitcoin migra, não nós.\" Tim Ruffing, criptógrafo do Bitcoin, sobre os laboratórios de IA que encontraram o ataque, Delving Bitcoin, 12 de dezembro de 2026",
+            "fr": "Carte citation : « Si nous attendons une preuve, ce sont eux qui décident quand Bitcoin migre, pas nous. » Tim Ruffing, cryptographe de Bitcoin, à propos des laboratoires d'IA qui ont trouvé l'attaque, Delving Bitcoin, 12 décembre 2026",
+            "de": "Zitatkarte: „Wenn wir auf einen Beweis warten, entscheiden sie, wann Bitcoin migriert, nicht wir.“ Tim Ruffing, Bitcoin-Kryptograf, über die KI-Labore, die den Angriff gefunden haben, Delving Bitcoin, 12. Dezember 2026",
+            "ru": "Карточка с цитатой: «Если мы будем ждать доказательства, то не мы, а они решат, когда Bitcoin перейдёт на новую криптографию». Тим Руффинг, криптограф Bitcoin, об ИИ-лабораториях, нашедших атаку, Delving Bitcoin, 12 декабря 2026 года",
+            "tr": "Alıntı kartı: \"Bir kanıt beklersek, Bitcoin'in ne zaman geçiş yapacağına biz değil onlar karar verir.\" Saldırıyı bulan yapay zekâ laboratuvarları hakkında Bitcoin kriptografı Tim Ruffing, Delving Bitcoin, 12 Aralık 2026",
+            "id": "Kartu kutipan: \"Jika kita menunggu bukti, maka merekalah yang memutuskan kapan Bitcoin bermigrasi, bukan kita.\" Tim Ruffing, kriptografer Bitcoin, tentang lab AI yang menemukan serangan itu, Delving Bitcoin, 12 Desember 2026",
+            "ja": "引用カード：「証明を待っていたら、ビットコインがいつ移行するかを決めるのは私たちではなく彼らになる」。攻撃を見つけたAI研究所について、ビットコインの暗号研究者ティム・ラフィング氏、Delving Bitcoin、2026年12月12日",
+            "ko": "인용 카드: \"증거를 기다린다면, 비트코인이 언제 전환할지는 우리가 아니라 그들이 정하게 된다.\" 공격을 찾아낸 AI 연구소에 대해 비트코인 암호학자 팀 루핑, Delving Bitcoin, 2026년 12월 12일",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src=src)},
+    ]
+
+
+def build_malformed_taproot_dec12():
+    """23.21721198 BTC sent Dec. 10 (block 979,548, 12:52 UTC) to five version-1 outputs with 20-byte programs (not
+    Taproot), swept by a miner Dec. 12 (block 979,794, 10:02 UTC, zero fee). All from mempool.space records."""
+    d = OUT / MALF_SLUG
+    tl = make_timeline_card(d / "timeline-23-2-btc-send-and-miner-claim", "23.2 BTC: from send to miner claim (UTC)", [
+        ("Feb. 15, 2015", "Sending address first receives coins (block 343,599)", (148, 163, 184)),
+        ("Dec. 10, 12:52", "23.21721198 BTC sent to 5 malformed outputs (block 979,548)", (239, 68, 68)),
+        ("Dec. 12, 10:02", "Miner sweeps all 5 outputs, zero fee (block 979,794)", (247, 147, 26)),
+    ], "Source: mempool.space block and transaction records", margin=230, wrap_w=230)
+    cmp_ = make_compare_card(d / "compare-real-taproot-vs-malformed-output", "Real Taproot output vs. the outputs used here",
+                             "Real Taproot", "These 5 outputs", [
+        ("Address", "Starts bc1p, 62 characters", "Starts bc1p, 42 characters"),
+        ("Program", "32 bytes, Taproot rules apply", "20 bytes, no rules defined"),
+        ("Who can spend", "Only the key holder", "Anyone; a miner took it"),
+    ], footer="Source: BIP 341; mempool.space records, Dec. 10-12, 2026")
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline in UTC: on Feb. 15, 2015 the sending address first receives coins in block 343,599; on Dec. 10, 2026 at 12:52, 23.21721198 BTC is sent to five malformed outputs in block 979,548; on Dec. 12 at 10:02 a miner sweeps all five outputs with zero fee in block 979,794", {
+            "es": "Cronología en UTC: el 15 de febrero de 2015 la dirección de envío recibe sus primeras monedas en el bloque 343.599; el 10 de diciembre de 2026 a las 12:52 se envían 23,21721198 BTC a cinco salidas mal formadas en el bloque 979.548; el 12 de diciembre a las 10:02 un minero se queda con las cinco salidas sin comisión en el bloque 979.794",
+            "pt": "Linha do tempo em UTC: em 15 de fevereiro de 2015 o endereço de envio recebe moedas pela primeira vez no bloco 343.599; em 10 de dezembro de 2026, às 12h52, 23,21721198 BTC são enviados a cinco saídas malformadas no bloco 979.548; em 12 de dezembro, às 10h02, um minerador recolhe as cinco saídas sem taxa no bloco 979.794",
+            "fr": "Chronologie en UTC : le 15 février 2015, l'adresse d'envoi reçoit ses premiers bitcoins dans le bloc 343 599 ; le 10 décembre 2026 à 12 h 52, 23,21721198 BTC sont envoyés vers cinq sorties mal formées dans le bloc 979 548 ; le 12 décembre à 10 h 02, un mineur récupère les cinq sorties sans frais dans le bloc 979 794",
+            "de": "Zeitleiste in UTC: Am 15. Februar 2015 erhält die Absenderadresse in Block 343.599 erstmals Coins; am 10. Dezember 2026 um 12:52 Uhr werden 23,21721198 BTC in Block 979.548 an fünf fehlerhafte Outputs gesendet; am 12. Dezember um 10:02 Uhr holt sich ein Miner alle fünf Outputs ohne Gebühr in Block 979.794",
+            "ru": "Хронология по UTC: 15 февраля 2015 года адрес отправителя впервые получает монеты в блоке 343 599; 10 декабря 2026 года в 12:52 23,21721198 BTC отправлены на пять некорректных выходов в блоке 979 548; 12 декабря в 10:02 майнер забирает все пять выходов без комиссии в блоке 979 794",
+            "tr": "UTC saatiyle zaman çizelgesi: 15 Şubat 2015'te gönderen adres ilk coinlerini 343.599 numaralı blokta alıyor; 10 Aralık 2026 saat 12.52'de 23,21721198 BTC 979.548 numaralı blokta hatalı biçimli beş çıktıya gönderiliyor; 12 Aralık saat 10.02'de bir madenci beş çıktının hepsini ücretsiz olarak 979.794 numaralı blokta alıyor",
+            "id": "Linimasa dalam UTC: pada 15 Februari 2015 alamat pengirim pertama kali menerima koin di blok 343.599; pada 10 Desember 2026 pukul 12.52, 23,21721198 BTC dikirim ke lima output yang salah format di blok 979.548; pada 12 Desember pukul 10.02 seorang penambang menyapu kelima output tanpa biaya di blok 979.794",
+            "ja": "UTCの時系列。2015年2月15日 送金元アドレスがブロック343,599で初めてコインを受け取る、2026年12月10日12時52分 ブロック979,548で23.21721198 BTCが形式の誤った5つの出力に送られる、12月12日10時02分 マイナーがブロック979,794で手数料ゼロで5つの出力をすべて回収",
+            "ko": "UTC 기준 타임라인. 2015년 2월 15일 송금 주소가 블록 343,599에서 처음 코인을 받음, 2026년 12월 10일 12시 52분 블록 979,548에서 23.21721198 BTC가 잘못된 형식의 출력 5개로 전송됨, 12월 12일 10시 02분 채굴자가 블록 979,794에서 수수료 없이 5개 출력을 모두 가져감",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="mempool.space block and transaction records, Dec. 10-12, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: a real Taproot output has an address starting bc1p with 62 characters and a 32-byte program, so Taproot rules apply and only the key holder can spend it; the five outputs in this case had bc1p addresses with 42 characters and 20-byte programs, so no rules were defined and anyone could spend them, and a miner took the coins", {
+            "es": "Tarjeta comparativa: una salida Taproot real tiene una dirección que empieza por bc1p con 62 caracteres y un programa de 32 bytes, así que se aplican las reglas de Taproot y solo puede gastarla quien tiene la clave; las cinco salidas de este caso tenían direcciones bc1p de 42 caracteres y programas de 20 bytes, así que no había reglas y cualquiera podía gastarlas, y un minero se quedó con las monedas",
+            "pt": "Cartão comparativo: uma saída Taproot real tem endereço que começa com bc1p, com 62 caracteres, e um programa de 32 bytes, então valem as regras do Taproot e só quem tem a chave pode gastá-la; as cinco saídas deste caso tinham endereços bc1p de 42 caracteres e programas de 20 bytes, então não havia regras e qualquer um podia gastá-las, e um minerador ficou com as moedas",
+            "fr": "Carte comparative : une vraie sortie Taproot a une adresse commençant par bc1p de 62 caractères et un programme de 32 octets, donc les règles Taproot s'appliquent et seul le détenteur de la clé peut la dépenser ; les cinq sorties de cette affaire avaient des adresses bc1p de 42 caractères et des programmes de 20 octets, donc aucune règle n'était définie et n'importe qui pouvait les dépenser, et un mineur a pris les bitcoins",
+            "de": "Vergleichskarte: Ein echter Taproot-Output hat eine Adresse, die mit bc1p beginnt und 62 Zeichen lang ist, sowie ein 32-Byte-Programm, daher gelten die Taproot-Regeln und nur der Schlüsselinhaber kann ihn ausgeben; die fünf Outputs in diesem Fall hatten bc1p-Adressen mit 42 Zeichen und 20-Byte-Programme, daher waren keine Regeln definiert und jeder konnte sie ausgeben, und ein Miner nahm die Coins",
+            "ru": "Карточка сравнения: у настоящего выхода Taproot адрес начинается с bc1p и состоит из 62 символов, а программа занимает 32 байта, поэтому действуют правила Taproot и потратить его может только владелец ключа; у пяти выходов в этом случае адреса bc1p были длиной 42 символа, а программы 20 байт, поэтому правила не были определены и потратить их мог кто угодно, и монеты забрал майнер",
+            "tr": "Karşılaştırma kartı: gerçek bir Taproot çıktısının adresi bc1p ile başlar ve 62 karakterdir, programı 32 bayttır; bu yüzden Taproot kuralları geçerlidir ve yalnızca anahtar sahibi harcayabilir; bu olaydaki beş çıktının bc1p adresleri 42 karakter, programları 20 bayttı; bu yüzden hiçbir kural tanımlı değildi ve herkes harcayabilirdi, coinleri bir madenci aldı",
+            "id": "Kartu perbandingan: output Taproot asli memiliki alamat berawalan bc1p sepanjang 62 karakter dan program 32 byte, sehingga aturan Taproot berlaku dan hanya pemegang kunci yang bisa membelanjakannya; lima output dalam kasus ini memiliki alamat bc1p sepanjang 42 karakter dan program 20 byte, sehingga tidak ada aturan yang berlaku dan siapa pun bisa membelanjakannya, dan seorang penambang mengambil koinnya",
+            "ja": "比較カード：本物のTaproot出力はbc1pで始まる62文字のアドレスと32バイトのプログラムを持ち、Taprootのルールが適用されて鍵の持ち主だけが使える。今回の5つの出力はbc1pで始まる42文字のアドレスと20バイトのプログラムで、ルールが定義されておらず誰でも使えたため、マイナーがコインを手にした",
+            "ko": "비교 카드: 진짜 탭루트 출력은 bc1p로 시작하는 62자 주소와 32바이트 프로그램을 가져 탭루트 규칙이 적용되고 키 보유자만 쓸 수 있다. 이번 사례의 출력 5개는 bc1p로 시작하는 42자 주소와 20바이트 프로그램이어서 규칙이 정의되지 않아 누구나 쓸 수 있었고, 채굴자가 코인을 가져갔다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="BIP 341; mempool.space records, Dec. 10-12, 2026")},
+    ]
+
+
 BUILDERS = {
+    "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026": "ruff1212",
+    "bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026": "malf1212",
     "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026": "hylo1212",
     "goldman-sachs-withdraws-bitcoin-premium-income-etf-after-neos-deal-dec-2026": "gsbtci1212",
     "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026": "btc48wk1212",
@@ -11542,7 +11639,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "hylo1212":
+    if key == "ruff1212":
+        figs = build_ruffing_dec12()
+    elif key == "malf1212":
+        figs = build_malformed_taproot_dec12()
+    elif key == "hylo1212":
         figs = build_hylo_dec12()
     elif key == "gsbtci1212":
         figs = build_goldman_btc_income_dec12()

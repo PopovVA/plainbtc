@@ -1,0 +1,60 @@
+title: Bitcoin holder loses 23.2 BTC to a malformed Taproot address, and a miner claims the coins 45 hours later
+page_title: 23.2 BTC lost to a malformed address, claimed by a miner
+description: A wallet dating back to 2015 sent 23.2 BTC, about $1.1 million, to five outputs with a broken address format that anyone could spend. A miner swept all of it 45 hours later.
+og_description: On Dec. 10 a 2015-era bitcoin wallet sent 23.2 BTC to five malformed "bc1p" outputs with 20-byte programs instead of 32. On Dec. 12 a miner took all of it in an otherwise empty block.
+label: Security
+summary: A bitcoin holder whose address dates back to 2015 sent 23.2 BTC, worth about $1.1 million, to five outputs built in a broken address format that had no lock at all. An unknown miner claimed every coin about 45 hours later, in a block with no other user transactions.
+===
+
+A bitcoin holder lost <strong>23.2 BTC</strong>, worth about <strong>$1.1 million</strong>, after a wallet sent the coins to five outputs in a broken address format that anyone could spend. About <strong>45 hours</strong> later, an unknown miner swept every coin into its own block. Crypto Briefing reported the case on Saturday after Galaxy Digital's head of research Alex Thorn flagged it, and the public blockchain record on mempool.space confirms the details.
+
+No hacker stole a key here, and Bitcoin's rules worked as written. The money was lost because the outputs it was sent to had no spending conditions.
+
+!takeaways
+- On Dec. 10 at 12:52 UTC, an address first funded in February 2015 sent 23.21721198 BTC to five outputs in block 979,548.
+- Each output looked like a Taproot address (starting with "bc1p") but carried a 20-byte program instead of the 32 bytes Taproot requires.
+- Under Bitcoin's rules, such an output has no lock, so anyone can take it. A miner did so on Dec. 12 at 10:02 UTC in block 979,794, paying no fee.
+- Bitcoin transactions are final. There is no company or support desk that can reverse this.
+
+!figure:timeline
+
+## What happened on the blockchain
+
+The [sending transaction](L1) spent 10 inputs from a single legacy address (one starting with "1") that first received coins on Feb. 15, 2015. It created five outputs of 2.2, 3, 9, 9 and about 0.0172 BTC, a total of 23.21721198 BTC, and paid a fee of 3,930 satoshis. At bitcoin's price of about $48,200 at the time, the coins were worth roughly $1.1 million.
+
+The [claim transaction](L2) spent all five outputs at once and sent the full 23.21721198 BTC to the same address that collected the block reward of 3.125 BTC. It had no signatures and paid no fee. The block held only two transactions: the miner's reward and the claim. The mining pool behind it has not been identified.
+
+## Why the coins had no lock
+
+Bitcoin addresses come in versions. Taproot addresses, which start with "bc1p", are version 1, and the [Taproot rules](L4) only define how to spend a version 1 output whose program is exactly 32 bytes long. Any other length is left open for future upgrades, which in practice means the output has no spending conditions and anyone can claim it.
+
+These five outputs had 20-byte programs. Their addresses were 42 characters long, while a real Taproot address is 62 characters. Ordinary nodes do not relay transactions that spend such outputs, so the coins sat untouched until a miner put its own claim straight into a block it mined, with no competition.
+
+!figure:compare
+
+!mid_cta
+
+It is not known which wallet software built the transaction or why it produced the wrong length, and the owner has not commented publicly. [Crypto Briefing](L3) described it as a wallet bug. The case comes in the same week that Ledger told some users of older versions of its Bitcoin app to move funds from Taproot addresses, a separate flaw in how keys are handled.
+
+## What this means for beginners
+
+Self-custody gives you full control, and full responsibility. A mistake in an address or in wallet software cannot be undone, even for a holder with a decade of experience. A few habits lower the risk:
+
+- Use well-known, up-to-date wallet software and check the address on your device screen before you approve a send.
+- Send a small test amount first when you move to a new wallet or a new address type, and confirm it arrives and can be spent.
+- Be suspicious of anything that looks unusual, such as an address that is much shorter than others of the same type.
+- Ignore strangers who offer to "recover" lost coins. Confirmed transactions cannot be reversed, and such offers are a common scam.
+
+If managing keys and addresses feels like too much for now, many beginners start with a large regulated exchange such as [Coinbase](REF), which handles custody for you, though that brings its own trade-offs.
+
+## What to watch next
+
+- Whether the owner or a wallet maker explains what built the malformed outputs.
+- Whether other wallets add checks that block sends to non-standard version 1 addresses.
+- Whether more outputs like these appear on the blockchain.
+
+!soft: Related: [Ledger's Taproot flaw and why it told some users to move funds](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

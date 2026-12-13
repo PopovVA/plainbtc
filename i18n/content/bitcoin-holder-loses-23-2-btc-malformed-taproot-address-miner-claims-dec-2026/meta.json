@@ -1,0 +1,19 @@
+{
+ "slug": "bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026",
+ "date": "2026-12-12",
+ "readtime": 5,
+ "primary_partner": "coinbase",
+ "related": [
+  "ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026",
+  "what-is-a-crypto-wallet-custodial-vs-self-custody",
+  "is-coinbase-safe-for-beginners",
+  "how-to-buy-first-bitcoin-coinbase"
+ ],
+ "sources": [
+  {"url": "https://mempool.space/tx/1d5a541c870218acf841b8d396036005d8822ae969786a82719f4197e94aa55e", "title": "mempool.space: sending transaction 1d5a541c... (block 979,548)", "date": "Dec 10, 2026"},
+  {"url": "https://mempool.space/tx/2a4e094a33d22b053dfa26478923b8afe75ddb856fa0a187f8f093b77a6a24c2", "title": "mempool.space: claim transaction 2a4e094a... (block 979,794)", "date": "Dec 12, 2026"},
+  {"url": "https://cryptobriefing.com/bitcoin-holder-loses-23-btc-wallet-bug/", "title": "Crypto Briefing: Long-time Bitcoin holder loses 23.2 BTC to wallet address bug", "date": "Dec 12, 2026"},
+  {"url": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki", "title": "BIP 341: Taproot (SegWit version 1 spending rules)", "date": "Dec 12, 2026"}
+ ],
+ "disclosure_variant": "std"
+}

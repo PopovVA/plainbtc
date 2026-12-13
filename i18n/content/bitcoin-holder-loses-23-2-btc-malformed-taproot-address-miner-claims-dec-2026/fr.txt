@@ -1,0 +1,60 @@
+title: Un détenteur de bitcoin perd 23,2 BTC à cause d'une adresse Taproot mal formée, et un mineur récupère les fonds 45 heures plus tard
+page_title: 23,2 BTC perdus sur une adresse mal formée, récupérés par un mineur
+description: Un portefeuille datant de 2015 a envoyé 23,2 BTC, environ 1,1 million de dollars, vers cinq sorties au format d'adresse défectueux que n'importe qui pouvait dépenser. Un mineur a tout pris 45 heures plus tard.
+og_description: Le 10 décembre, un portefeuille bitcoin de 2015 a envoyé 23,2 BTC vers cinq sorties « bc1p » mal formées, avec des programmes de 20 octets au lieu de 32. Le 12 décembre, un mineur a tout récupéré dans un bloc par ailleurs vide.
+label: Sécurité
+summary: Un détenteur de bitcoin dont l'adresse remonte à 2015 a envoyé 23,2 BTC, d'une valeur d'environ 1,1 million de dollars, vers cinq sorties créées dans un format d'adresse défectueux, sans aucun verrou. Un mineur inconnu a récupéré tous les bitcoins environ 45 heures plus tard, dans un bloc sans autre transaction d'utilisateur.
+===
+
+Un détenteur de bitcoin a perdu <strong>23,2 BTC</strong>, soit environ <strong>1,1 million de dollars</strong>, après qu'un portefeuille a envoyé les fonds vers cinq sorties dans un format d'adresse défectueux que n'importe qui pouvait dépenser. Environ <strong>45 heures</strong> plus tard, un mineur inconnu a balayé tous les bitcoins dans son propre bloc. Crypto Briefing a rapporté l'affaire samedi après qu'Alex Thorn, responsable de la recherche chez Galaxy Digital, l'a signalée, et le registre public de la blockchain sur mempool.space en confirme les détails.
+
+Aucun pirate n'a volé de clé ici, et les règles de Bitcoin ont fonctionné comme prévu. L'argent a été perdu parce que les sorties vers lesquelles il a été envoyé n'avaient aucune condition de dépense.
+
+!takeaways
+- Le 10 décembre à 12 h 52 UTC, une adresse alimentée pour la première fois en février 2015 a envoyé 23,21721198 BTC vers cinq sorties dans le bloc 979 548.
+- Chaque sortie ressemblait à une adresse Taproot (commençant par « bc1p ») mais contenait un programme de 20 octets au lieu des 32 octets exigés par Taproot.
+- Selon les règles de Bitcoin, une telle sortie n'a pas de verrou, donc n'importe qui peut la prendre. Un mineur l'a fait le 12 décembre à 10 h 02 UTC dans le bloc 979 794, sans payer de frais.
+- Les transactions bitcoin sont définitives. Aucune entreprise ni aucun service client ne peut annuler cela.
+
+!figure:timeline
+
+## Ce qui s'est passé sur la blockchain
+
+La [transaction d'envoi](L1) a dépensé 10 entrées provenant d'une seule ancienne adresse (du type commençant par « 1 ») qui avait reçu des bitcoins pour la première fois le 15 février 2015. Elle a créé cinq sorties de 2,2, 3, 9, 9 et environ 0,0172 BTC, soit 23,21721198 BTC au total, et payé 3 930 satoshis de frais. Avec un bitcoin à environ 48 200 dollars à ce moment-là, les fonds valaient à peu près 1,1 million de dollars.
+
+La [transaction de récupération](L2) a dépensé les cinq sorties d'un coup et envoyé l'intégralité des 23,21721198 BTC à la même adresse que celle qui a encaissé la récompense de bloc de 3,125 BTC. Elle ne contenait aucune signature et n'a payé aucun frais. Le bloc ne contenait que deux transactions : la récompense du mineur et la récupération. Le pool de minage à l'origine du bloc n'a pas été identifié.
+
+## Pourquoi les fonds n'avaient pas de verrou
+
+Les adresses bitcoin existent en plusieurs versions. Les adresses Taproot, qui commencent par « bc1p », sont de version 1, et les [règles de Taproot](L4) ne définissent la dépense que pour une sortie de version 1 dont le programme fait exactement 32 octets. Toute autre longueur est laissée ouverte pour de futures mises à niveau, ce qui signifie en pratique que la sortie n'a aucune condition de dépense et que n'importe qui peut la réclamer.
+
+Ces cinq sorties avaient des programmes de 20 octets. Leurs adresses comptaient 42 caractères, alors qu'une vraie adresse Taproot en compte 62. Les nœuds ordinaires ne relaient pas les transactions qui dépensent de telles sorties, si bien que les fonds sont restés intacts jusqu'à ce qu'un mineur place sa propre récupération directement dans un bloc qu'il a miné, sans concurrence.
+
+!figure:compare
+
+!mid_cta
+
+On ignore quel logiciel de portefeuille a construit la transaction et pourquoi il a produit la mauvaise longueur, et le propriétaire ne s'est pas exprimé publiquement. [Crypto Briefing](L3) parle d'un bug de portefeuille. L'affaire survient la même semaine où Ledger a demandé à certains utilisateurs d'anciennes versions de son application Bitcoin de déplacer leurs fonds depuis des adresses Taproot, une faille différente dans la gestion des clés.
+
+## Ce que cela signifie pour les débutants
+
+L'auto-conservation donne le contrôle total, et toute la responsabilité. Une erreur d'adresse ou de logiciel de portefeuille ne peut pas être annulée, même pour un détenteur ayant dix ans d'expérience. Quelques habitudes réduisent le risque :
+
+- Utilisez un logiciel de portefeuille connu et à jour, et vérifiez l'adresse sur l'écran de votre appareil avant d'approuver un envoi.
+- Envoyez d'abord un petit montant de test lorsque vous passez à un nouveau portefeuille ou à un nouveau type d'adresse, et vérifiez qu'il arrive et qu'il peut être dépensé.
+- Méfiez-vous de tout ce qui semble inhabituel, comme une adresse beaucoup plus courte que les autres du même type.
+- Ignorez les inconnus qui proposent de « récupérer » des fonds perdus. Les transactions confirmées sont irréversibles, et ces offres sont une arnaque courante.
+
+Si gérer des clés et des adresses vous paraît trop compliqué pour l'instant, beaucoup de débutants commencent par une grande plateforme régulée comme [Coinbase](REF), qui s'occupe de la conservation pour vous, même si cela comporte ses propres compromis.
+
+## À surveiller
+
+- Si le propriétaire ou un éditeur de portefeuille explique ce qui a créé les sorties mal formées.
+- Si d'autres portefeuilles ajoutent des contrôles bloquant les envois vers des adresses de version 1 non standard.
+- Si d'autres sorties de ce type apparaissent sur la blockchain.
+
+!soft: À lire aussi : [la faille Taproot de Ledger et pourquoi elle a demandé à certains utilisateurs de déplacer leurs fonds](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "timeline",
+    "file": "timeline-elliptic-curve-worry-oct-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Timeline of the elliptic-curve worry in 2026: in October Anthropic, then OpenAI, find an attack on elliptic curves; on Dec. 2 the NSA tells operators to immediately accelerate the post-quantum move; on Dec. 5 both labs publicly confirm weaknesses; on Dec. 7 Bitcoin developers post the SHRINCS and P-521 design; on Dec. 12 Tim Ruffing says leaving secp256k1 is the top priority",
+      "es": "Cronología de la preocupación por las curvas elípticas en 2026: en octubre Anthropic, y luego OpenAI, encuentran un ataque contra curvas elípticas; el 2 de diciembre la NSA pide acelerar de inmediato el paso a la criptografía poscuántica; el 5 de diciembre ambos laboratorios confirman públicamente las debilidades; el 7 de diciembre desarrolladores de Bitcoin publican el diseño SHRINCS y P-521; el 12 de diciembre Tim Ruffing dice que abandonar secp256k1 es la máxima prioridad",
+      "pt": "Linha do tempo da preocupação com curvas elípticas em 2026: em outubro a Anthropic, e depois a OpenAI, encontram um ataque a curvas elípticas; em 2 de dezembro a NSA pede acelerar imediatamente a migração pós-quântica; em 5 de dezembro os dois laboratórios confirmam publicamente as fraquezas; em 7 de dezembro desenvolvedores do Bitcoin publicam o projeto SHRINCS e P-521; em 12 de dezembro Tim Ruffing diz que abandonar a secp256k1 é a prioridade máxima",
+      "fr": "Chronologie de l'inquiétude autour des courbes elliptiques en 2026 : en octobre, Anthropic puis OpenAI trouvent une attaque contre les courbes elliptiques ; le 2 décembre, la NSA demande d'accélérer immédiatement le passage au post-quantique ; le 5 décembre, les deux laboratoires confirment publiquement des faiblesses ; le 7 décembre, des développeurs Bitcoin publient le projet SHRINCS et P-521 ; le 12 décembre, Tim Ruffing affirme que quitter secp256k1 est la priorité absolue",
+      "de": "Zeitleiste der Sorge um elliptische Kurven 2026: Im Oktober finden Anthropic und danach OpenAI einen Angriff auf elliptische Kurven; am 2. Dezember fordert die NSA, den Umstieg auf Post-Quanten-Kryptografie sofort zu beschleunigen; am 5. Dezember bestätigen beide Labore öffentlich Schwachstellen; am 7. Dezember veröffentlichen Bitcoin-Entwickler den Entwurf mit SHRINCS und P-521; am 12. Dezember sagt Tim Ruffing, der Abschied von secp256k1 habe oberste Priorität",
+      "ru": "Хронология тревоги вокруг эллиптических кривых в 2026 году: в октябре Anthropic, а затем OpenAI находят атаку на эллиптические кривые; 2 декабря АНБ призывает немедленно ускорить переход на постквантовую криптографию; 5 декабря обе лаборатории публично подтверждают уязвимости; 7 декабря разработчики Bitcoin публикуют проект SHRINCS и P-521; 12 декабря Тим Руффинг заявляет, что отказ от secp256k1 должен стать главным приоритетом",
+      "tr": "2026'da eliptik eğri endişesinin zaman çizelgesi: ekimde Anthropic, ardından OpenAI eliptik eğrilere yönelik bir saldırı buluyor; 2 Aralık'ta NSA kuantum sonrası geçişin derhal hızlandırılmasını istiyor; 5 Aralık'ta iki laboratuvar zayıflıkları kamuoyu önünde doğruluyor; 7 Aralık'ta Bitcoin geliştiricileri SHRINCS ve P-521 tasarımını yayımlıyor; 12 Aralık'ta Tim Ruffing secp256k1'den ayrılmanın en önemli öncelik olduğunu söylüyor",
+      "id": "Linimasa kekhawatiran soal kurva eliptik pada 2026: pada Oktober Anthropic, lalu OpenAI, menemukan serangan terhadap kurva eliptik; pada 2 Desember NSA meminta peralihan ke kriptografi pascakuantum segera dipercepat; pada 5 Desember kedua lab mengonfirmasi kelemahan secara terbuka; pada 7 Desember pengembang Bitcoin merilis desain SHRINCS dan P-521; pada 12 Desember Tim Ruffing mengatakan meninggalkan secp256k1 adalah prioritas utama",
+      "ja": "2026年の楕円曲線をめぐる懸念の時系列。10月 Anthropic、続いてOpenAIが楕円曲線への攻撃を発見、12月2日 NSAがポスト量子暗号への移行を「直ちに加速」するよう要請、12月5日 両社が弱点を公に認める、12月7日 ビットコイン開発者がSHRINCSとP-521の設計を公開、12月12日 ティム・ラフィング氏がsecp256k1からの移行を最優先と主張",
+      "ko": "2026년 타원곡선 우려의 타임라인. 10월 앤트로픽에 이어 오픈AI가 타원곡선 공격을 발견, 12월 2일 NSA가 포스트 양자 암호 전환을 즉시 가속하라고 권고, 12월 5일 두 연구소가 약점을 공개 확인, 12월 7일 비트코인 개발자들이 SHRINCS와 P-521 설계 공개, 12월 12일 팀 루핑이 secp256k1에서 벗어나는 것이 최우선이라고 주장"
+    },
+    "caption": {
+      "en": "Source: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "es": "Fuente: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "pt": "Fonte: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "fr": "Source : Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "de": "Quelle: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "ru": "Источник: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "tr": "Kaynak: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "id": "Sumber: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "ja": "出典: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "ko": "출처: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026"
+    }
+  },
+  {
+    "id": "quote",
+    "file": "quote-ruffing-wait-for-proof.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Quote card: \"If we wait for a proof, then they decide when Bitcoin migrates, not us.\" Tim Ruffing, Bitcoin cryptographer, on the AI labs that found the attack, Delving Bitcoin, Dec. 12, 2026",
+      "es": "Tarjeta con cita: «Si esperamos una prueba, entonces son ellos quienes deciden cuándo migra Bitcoin, no nosotros». Tim Ruffing, criptógrafo de Bitcoin, sobre los laboratorios de IA que hallaron el ataque, Delving Bitcoin, 12 de diciembre de 2026",
+      "pt": "Cartão com citação: \"Se esperarmos por uma prova, são eles que decidem quando o Bitcoin migra, não nós.\" Tim Ruffing, criptógrafo do Bitcoin, sobre os laboratórios de IA que encontraram o ataque, Delving Bitcoin, 12 de dezembro de 2026",
+      "fr": "Carte citation : « Si nous attendons une preuve, ce sont eux qui décident quand Bitcoin migre, pas nous. » Tim Ruffing, cryptographe de Bitcoin, à propos des laboratoires d'IA qui ont trouvé l'attaque, Delving Bitcoin, 12 décembre 2026",
+      "de": "Zitatkarte: „Wenn wir auf einen Beweis warten, entscheiden sie, wann Bitcoin migriert, nicht wir.“ Tim Ruffing, Bitcoin-Kryptograf, über die KI-Labore, die den Angriff gefunden haben, Delving Bitcoin, 12. Dezember 2026",
+      "ru": "Карточка с цитатой: «Если мы будем ждать доказательства, то не мы, а они решат, когда Bitcoin перейдёт на новую криптографию». Тим Руффинг, криптограф Bitcoin, об ИИ-лабораториях, нашедших атаку, Delving Bitcoin, 12 декабря 2026 года",
+      "tr": "Alıntı kartı: \"Bir kanıt beklersek, Bitcoin'in ne zaman geçiş yapacağına biz değil onlar karar verir.\" Saldırıyı bulan yapay zekâ laboratuvarları hakkında Bitcoin kriptografı Tim Ruffing, Delving Bitcoin, 12 Aralık 2026",
+      "id": "Kartu kutipan: \"Jika kita menunggu bukti, maka merekalah yang memutuskan kapan Bitcoin bermigrasi, bukan kita.\" Tim Ruffing, kriptografer Bitcoin, tentang lab AI yang menemukan serangan itu, Delving Bitcoin, 12 Desember 2026",
+      "ja": "引用カード：「証明を待っていたら、ビットコインがいつ移行するかを決めるのは私たちではなく彼らになる」。攻撃を見つけたAI研究所について、ビットコインの暗号研究者ティム・ラフィング氏、Delving Bitcoin、2026年12月12日",
+      "ko": "인용 카드: \"증거를 기다린다면, 비트코인이 언제 전환할지는 우리가 아니라 그들이 정하게 된다.\" 공격을 찾아낸 AI 연구소에 대해 비트코인 암호학자 팀 루핑, Delving Bitcoin, 2026년 12월 12일"
+    },
+    "caption": {
+      "en": "Source: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "es": "Fuente: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "pt": "Fonte: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "fr": "Source : Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "de": "Quelle: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "ru": "Источник: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "tr": "Kaynak: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "id": "Sumber: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "ja": "出典: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026",
+      "ko": "출처: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026"
+    }
+  }
+]

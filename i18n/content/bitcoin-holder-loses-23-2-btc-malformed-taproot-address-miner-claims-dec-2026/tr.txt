@@ -1,0 +1,60 @@
+title: Bir bitcoin sahibi hatalı biçimli Taproot adresi yüzünden 23,2 BTC kaybetti, bir madenci coinleri 45 saat sonra aldı
+page_title: Hatalı adres yüzünden 23,2 BTC kayboldu, madenci aldı
+description: 2015'ten kalma bir cüzdan, yaklaşık 1,1 milyon dolar değerindeki 23,2 BTC'yi herkesin harcayabileceği bozuk adres biçimli beş çıktıya gönderdi. Bir madenci 45 saat sonra hepsini aldı.
+og_description: 10 Aralık'ta 2015 döneminden bir bitcoin cüzdanı, 23,2 BTC'yi 32 yerine 20 baytlık programa sahip beş hatalı "bc1p" çıktısına gönderdi. 12 Aralık'ta bir madenci hepsini başka işlem içermeyen bir blokta aldı.
+label: Güvenlik
+summary: Adresi 2015'e uzanan bir bitcoin sahibi, yaklaşık 1,1 milyon dolar değerindeki 23,2 BTC'yi hiçbir kilidi olmayan bozuk bir adres biçimiyle oluşturulmuş beş çıktıya gönderdi. Kimliği bilinmeyen bir madenci tüm coinleri yaklaşık 45 saat sonra, başka kullanıcı işlemi olmayan bir blokta aldı.
+===
+
+Bir bitcoin sahibi, bir cüzdan coinleri herkesin harcayabileceği bozuk adres biçimli beş çıktıya gönderdikten sonra yaklaşık <strong>1,1 milyon dolar</strong> değerinde <strong>23,2 BTC</strong> kaybetti. Yaklaşık <strong>45 saat</strong> sonra kimliği bilinmeyen bir madenci tüm coinleri kendi bloğuna aldı. Crypto Briefing olayı, Galaxy Digital araştırma başkanı Alex Thorn dikkat çektikten sonra cumartesi günü haberleştirdi; mempool.space'teki kamuya açık blokzincir kaydı ayrıntıları doğruluyor.
+
+Burada hiçbir hacker anahtar çalmadı ve Bitcoin'in kuralları tam yazıldığı gibi işledi. Para, gönderildiği çıktıların hiçbir harcama koşulu olmadığı için kayboldu.
+
+!takeaways
+- 10 Aralık'ta saat 12.52 UTC'de, ilk kez Şubat 2015'te fon alan bir adres 979.548 numaralı blokta beş çıktıya 23,21721198 BTC gönderdi.
+- Her çıktı bir Taproot adresine benziyordu ("bc1p" ile başlıyordu), ancak Taproot'un gerektirdiği 32 bayt yerine 20 baytlık bir program taşıyordu.
+- Bitcoin kurallarına göre böyle bir çıktının kilidi yoktur, yani herkes alabilir. Bir madenci bunu 12 Aralık saat 10.02 UTC'de 979.794 numaralı blokta, ücret ödemeden yaptı.
+- Bitcoin işlemleri kesindir. Bunu geri alabilecek bir şirket ya da destek masası yoktur.
+
+!figure:timeline
+
+## Blokzincirde ne oldu?
+
+[Gönderim işlemi](L1), ilk kez 15 Şubat 2015'te coin alan tek bir eski adresin ("1" ile başlayan türden) 10 girdisini harcadı. 2,2, 3, 9, 9 ve yaklaşık 0,0172 BTC'lik beş çıktı, toplam 23,21721198 BTC oluşturdu ve 3.930 satoshi ücret ödedi. O sırada bitcoin yaklaşık 48.200 dolar olduğundan coinlerin değeri kabaca 1,1 milyon dolardı.
+
+[Alma işlemi](L2), beş çıktının hepsini bir kerede harcadı ve 23,21721198 BTC'nin tamamını 3,125 BTC'lik blok ödülünü alan adresle aynı adrese gönderdi. İşlemde imza yoktu ve ücret ödenmedi. Blokta yalnızca iki işlem vardı: madencinin ödülü ve alma işlemi. Bloğu çıkaran madencilik havuzu belirlenemedi.
+
+## Coinlerin neden kilidi yoktu?
+
+Bitcoin adreslerinin sürümleri vardır. "bc1p" ile başlayan Taproot adresleri sürüm 1'dir ve [Taproot kuralları](L4) yalnızca programı tam 32 bayt olan bir sürüm 1 çıktısının nasıl harcanacağını tanımlar. Diğer tüm uzunluklar gelecekteki yükseltmeler için açık bırakılır; bu da pratikte çıktının hiçbir harcama koşulu olmadığı ve herkesin onu alabileceği anlamına gelir.
+
+Bu beş çıktının programları 20 bayttı. Adresleri 42 karakter uzunluğundaydı, gerçek bir Taproot adresi ise 62 karakterdir. Sıradan düğümler bu tür çıktıları harcayan işlemleri iletmez; bu yüzden coinler, bir madenci rekabet olmadan kendi alma işlemini doğrudan çıkardığı bir bloğa koyana kadar yerinde kaldı.
+
+!figure:compare
+
+!mid_cta
+
+İşlemi hangi cüzdan yazılımının oluşturduğu ve neden yanlış uzunluk ürettiği bilinmiyor; sahibi de kamuoyuna bir açıklama yapmadı. [Crypto Briefing](L3) olayı bir cüzdan hatası olarak tanımladı. Olay, Ledger'ın Bitcoin uygulamasının eski sürümlerini kullanan bazı kişilere Taproot adreslerindeki fonlarını taşımalarını söylediği haftaya denk geldi; bu, anahtarların işlenmesiyle ilgili ayrı bir açık.
+
+## Yeni başlayanlar için anlamı
+
+Kendi kendine saklama size tam kontrol ve tam sorumluluk verir. Bir adreste ya da cüzdan yazılımındaki hata, on yıllık deneyime sahip biri için bile geri alınamaz. Birkaç alışkanlık riski azaltır:
+
+- Bilinen ve güncel cüzdan yazılımı kullanın, bir gönderimi onaylamadan önce adresi cihazınızın ekranında kontrol edin.
+- Yeni bir cüzdana ya da yeni bir adres türüne geçerken önce küçük bir test tutarı gönderin, ulaştığını ve harcanabildiğini doğrulayın.
+- Olağandışı görünen her şeye şüpheyle yaklaşın; örneğin aynı türdeki diğer adreslerden çok daha kısa bir adres.
+- Kaybolan coinleri "kurtarmayı" teklif eden yabancıları dikkate almayın. Onaylanmış işlemler geri alınamaz ve bu tür teklifler yaygın bir dolandırıcılık yöntemidir.
+
+Anahtar ve adres yönetimi şimdilik size fazla geliyorsa, birçok yeni başlayan saklamayı sizin yerinize üstlenen [Coinbase](REF) gibi büyük ve düzenlemeye tabi bir borsayla başlar; ancak bunun da kendi ödünleri vardır.
+
+## Bundan sonra izlenecekler
+
+- Sahibinin ya da bir cüzdan üreticisinin hatalı çıktıları neyin oluşturduğunu açıklayıp açıklamayacağı.
+- Diğer cüzdanların standart dışı sürüm 1 adreslerine gönderimi engelleyen kontroller ekleyip eklemeyeceği.
+- Blokzincirde bunlara benzer başka çıktıların ortaya çıkıp çıkmayacağı.
+
+!soft: İlgili: [Ledger'ın Taproot açığı ve bazı kullanıcılara neden fonlarını taşımalarını söylediği](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

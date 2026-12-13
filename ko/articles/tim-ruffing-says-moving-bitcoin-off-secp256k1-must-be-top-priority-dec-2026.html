@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.ad75349a4e.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (한국어)" href="/ko/feed.xml">
+  <title>팀 루핑: secp256k1에서 벗어나는 것이 비트코인의 최우선 과제 | PlainBTC</title>
+  <meta name="description" content="비트코인 서명 라이브러리 메인테이너 중 한 명인 팀 루핑은 AI가 찾아낸 타원곡선 약점이 예상보다 훨씬 심각할 수 있으며 secp256k1 교체가 먼저라고 말했다. 보유자에게 어떤 의미인지 정리했다.">
+  <link rel="canonical" href="https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="비트코인 암호학자 팀 루핑 &quot;secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다&quot;">
+  <meta property="og:description" content="비트코인 암호학자 팀 루핑은 12월 12일 글에서 AI 연구소들이 찾은 공격이 처음 한 번은 비싸도 이후에는 키당 비용이 적을 수 있다고 경고하며 secp256k1에서 벗어나는 것을 최우선 과제로 꼽았다.">
+  <meta property="og:url" content="https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-12">
+  <meta property="article:modified_time" content="2026-12-12">
+  <meta property="article:section" content="보안">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="비트코인 암호학자 팀 루핑 &quot;secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다&quot;">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PlainBTCnews">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026-v2.jpg">
+  <meta name="twitter:title" content="비트코인 암호학자 팀 루핑 &quot;secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다&quot;">
+  <meta name="twitter:description" content="비트코인 암호학자 팀 루핑은 12월 12일 글에서 AI 연구소들이 찾은 공격이 처음 한 번은 비싸도 이후에는 키당 비용이 적을 수 있다고 경고하며 secp256k1에서 벗어나는 것을 최우선 과제로 꼽았다.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "비트코인 암호학자 팀 루핑 \"secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다\"",
+    "name": "팀 루핑: secp256k1에서 벗어나는 것이 비트코인의 최우선 과제 | PlainBTC",
+    "description": "비트코인 서명 라이브러리 메인테이너 중 한 명인 팀 루핑은 AI가 찾아낸 타원곡선 약점이 예상보다 훨씬 심각할 수 있으며 secp256k1 교체가 먼저라고 말했다. 보유자에게 어떤 의미인지 정리했다.",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/PlainBTCnews"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026"
+    },
+    "url": "https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "보안",
+    "isAccessibleForFree": true,
+    "inLanguage": "ko"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://plainbtc.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "비트코인 암호학자 팀 루핑 \"secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다\"",
+        "item": "https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="메뉴">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ko/#articles">기사</a>
+        <a href="/ko/#guides">가이드</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="이 페이지에서" data-nl="새 글을 이메일로 받아보세요" data-nl-cta="구독하기" data-close="닫기">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ko/#articles">기사</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">보안</div>
+        <h1>비트코인 암호학자 팀 루핑 "secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다"</h1>
+        <div class="meta">게시일 <time datetime="2026-12-12">2026년 12월 12일</time> · PlainBTC · 미국<span class="meta-read"> · 약 5분 소요</span></div>
+        <nav class="coin-chips" aria-label="시세"><a class="coin-chip" href="/ko/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">오늘의 비트코인 시세</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="공유">
+          <span class="share-label">공유</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Ftim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EC%95%94%ED%98%B8%ED%95%99%EC%9E%90%20%ED%8C%80%20%EB%A3%A8%ED%95%91%20%22secp256k1%EC%97%90%EC%84%9C%20%EB%B2%97%EC%96%B4%EB%82%98%EB%8A%94%20%EA%B2%83%EC%9D%B4%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%9D%98%20%EC%B5%9C%EC%9A%B0%EC%84%A0%20%EA%B3%BC%EC%A0%9C%EC%97%AC%EC%95%BC%20%ED%95%9C%EB%8B%A4%22" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Ftim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" data-copied="링크를 복사했습니다" aria-label="링크 복사" title="링크 복사" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026-v2.jpg" width="1200" height="630" alt="비트코인 암호학자 팀 루핑 &quot;secp256k1에서 벗어나는 것이 비트코인의 최우선 과제여야 한다&quot;" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>비트코인에서 가장 잘 알려진 암호학자 중 한 명이 현재의 서명 수학에서 벗어나는 일을 네트워크의 가장 시급한 과제로 다뤄야 한다고 주장했다. <strong>팀 루핑</strong>은 12월 12일(토) 개발자 포럼 <a href="https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588" target="_blank" rel="noopener">Delving Bitcoin</a>에 올린 긴 글에서 "secp256k1에서 빠르게 벗어나는 것이 지금 비트코인의 최우선 과제여야 한다"고 썼다. <a href="https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046" target="_blank" rel="noopener">The Block</a>에 따르면 루핑은 비트코인 서명을 생성하고 검증하는 코드 라이브러리의 메인테이너 중 한 명이며, 비트코인에 슈노르 서명을 도입한 제안의 공동 저자다.</p>
+      <p>secp256k1은 비트코인의 두 가지 서명, 예전 방식인 ECDSA와 새로운 슈노르 서명이 모두 기반으로 하는 타원곡선이다. 개인 키를 드러내지 않고도 코인 소유를 증명할 수 있게 해 주는 것이 바로 이 곡선이다. 이 곡선을 깰 수 있다고 공개적으로 보여 준 사람은 없다. 비트코인은 토요일 저녁 약 4만 7,600달러에 거래됐다.</p>
+
+      <div class="takeaways">
+        <h2>핵심 요약</h2>
+        <ul>
+          <li>루핑은 새로 보고된 타원곡선 공격의 매우 심각한 형태도 충분히 가능하며, 가벼운 경우를 전제로 계획하면 파국적인 결과를 놓친다고 말했다.</li>
+          <li>핵심: 공격에 한 번의 거대한 사전 계산이 필요하더라도, 그 뒤에는 키 하나하나를 싸게 깰 수 있을지 모른다. 그렇다면 소액 지갑도 자동으로 안전하지 않다.</li>
+          <li>그는 보고된 공격이 양자 컴퓨터가 아닌 일반 컴퓨터에서 돌아가므로 단기적인 우려라고 봤다.</li>
+          <li>포럼 글일 뿐 비트코인의 변경은 아니다. 어떤 업그레이드든 논의, 코드, 폭넓은 합의, 활성화가 필요하다.</li>
+        </ul>
+      </div>
+
+      <figure class="article-figure">
+        <img src="/assets/img/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026/timeline-elliptic-curve-worry-oct-dec-2026.webp" width="1200" height="630" alt="2026년 타원곡선 우려의 타임라인. 10월 앤트로픽에 이어 오픈AI가 타원곡선 공격을 발견, 12월 2일 NSA가 포스트 양자 암호 전환을 즉시 가속하라고 권고, 12월 5일 두 연구소가 약점을 공개 확인, 12월 7일 비트코인 개발자들이 SHRINCS와 P-521 설계 공개, 12월 12일 팀 루핑이 secp256k1에서 벗어나는 것이 최우선이라고 주장" loading="lazy" decoding="async">
+        <figcaption>출처: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026</figcaption>
+      </figure>
+
+      <h2>우려의 시작</h2>
+      <p>루핑의 글은 경과를 정리한다. 10월 앤트로픽의 미공개 AI 모델이 타원곡선 암호를 공격하는 방법을 찾았고, 곧이어 오픈AI도 비슷한 결과를 얻었다. 12월 2일 NSA는 미국 국가안보 시스템 운영자들에게 포스트 양자 암호로의 전환을 "즉시 가속"하라고 권고했다. 12월 5일 두 연구소는 인터넷을 보호하는 암호 일부에서 약점을 찾았다고 공개적으로 확인했다. 비트코인의 곡선이 영향을 받는지는 어느 쪽도 밝히지 않았다.</p>
+      <p>이후 뉴욕타임스는 약점이 타원곡선과 관련돼 있으며, 연구소들이 공격 비용을 "수억 달러에서 수십억 달러"로 추정했다고 보도했다. 루핑은 그 보도가 키당 비용인지 한 번만 드는 비용인지 밝히지 않았다고 지적한다.</p>
+      <h2>"기계 하나로 여러 자물쇠" 문제</h2>
+      <p>많은 사람은 키를 하나씩 따로 공격해야 하므로 큰돈이 든 주소만 노릴 가치가 있다고 생각했다. 루핑은 공개된 정보 중 이를 뒷받침하는 것은 없다고 말한다. 비슷한 수학에 대한 알려진 공격 가운데는 처음에 큰 계산을 한 번 한 뒤 각 키를 싸게 깨는 방식이 있다.</p>
+      <p>그는 "이는 한 종류의 자물쇠를 여는 기계를 만드는 것과 같다. 기계를 만드는 데는 큰돈이 들지만, 그 종류의 자물쇠를 하나씩 여는 것은 싸다. 비트코인에서는 모든 키가 같은 곡선을 쓰기 때문에 모두 같은 종류의 자물쇠다"라고 썼다. 새 공격이 그렇게 작동한다면, 문제는 주소 하나가 1,000만 달러의 가치가 있느냐가 아니라 공개 키가 노출된 모든 코인을 합친 가치가 그 일회성 비용만큼 되느냐라고 그는 주장했다. "수억 달러에서 수십억 달러의 비용이라면, 그만한 가치가 있다."</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026/quote-ruffing-wait-for-proof.webp" width="1200" height="630" alt="인용 카드: &quot;증거를 기다린다면, 비트코인이 언제 전환할지는 우리가 아니라 그들이 정하게 된다.&quot; 공격을 찾아낸 AI 연구소에 대해 비트코인 암호학자 팀 루핑, Delving Bitcoin, 2026년 12월 12일" loading="lazy" decoding="async">
+        <figcaption>출처: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026</figcaption>
+      </figure>
+
+      <h2>왜 증거를 기다리지 않나</h2>
+      <p>연구소들은 실증을 공개하지 않았다. 루핑은 비트코인이 그들에게 이를 강제할 수 없고, 기다리는 것에도 위험이 있다고 말한다. "증거를 기다린다면, 비트코인이 언제 전환할지는 우리가 아니라 그들이 정하게 된다." 비트코인의 업그레이드는 느리다. 소프트 포크 제안은 논의되고, 작성되고, 합의되고, 활성화돼야 하며, 그다음 지갑이 이를 지원하고 사용자가 코인을 옮겨야 한다. 공격이 현실이 된 뒤에는 이 단계 대부분을 줄일 수 없다고 그는 썼다.</p>
+      <h2>해법을 두고 갈리는 개발자들</h2>
+      <p>포럼 답글들은 위험에 대해서는 폭넓게 동의하지만 대응 방식에서는 갈린다. 개발자 제임스 오버른은 네트워크가 secp256k1에 대한 존립 위협을 배제할 수 없으므로 그 의존을 끝내는 것이 먼저라고 썼다. 비트코인 코어 기여자 쇼르스 프로보스트는 자신의 생각이 "10년 뒤의 양자"에서 "몇 달 안에 타원곡선이 치명적으로 깨질" 가능성으로 바뀌었다고 말했다. 개발자 시노비는 최악의 경우 존립 문제가 될 수 있다는 데 동의하면서도, 사실이 거의 없는 상황에서 합의 계층에 양자택일을 강요하면 논란이 될 것이라고 경고했다.</p>
+      <p>루핑은 해시 기반 SHRINCS 서명과 더 큰 곡선 P-521을 쓰는 새 출력 유형에 관한 12월 7일 설계의 공동 저자이기도 하며, 이 설계는 <a href="/ko/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">여기에서 다뤘다</a>. <a href="https://cryptobriefing.com/tim-ruffing-bitcoin-secp256k1-migration-priority/" target="_blank" rel="noopener">Crypto Briefing</a>에 따르면 개발자들은 2027년 비트코인 개선 제안(BIP) 초안을 목표로 하고 있으며, 활성화는 빨라야 2028년에 가능하다. 모두가 경계심을 공유하는 것은 아니다. The Block에 따르면 스트래티지의 마이클 세일러 회장은 토요일 X에 비트코인의 타원곡선 암호가 "안전하다"고 올렸다.</p>
+      <h2>초보자에게 주는 의미</h2>
+      <p>오늘 당신의 비트코인에 달라지는 것은 없고, 준비된 업그레이드도 없다. 직접 찾지 않은 링크나 앱을 통해 코인을 "이전"하거나 "양자 대비"하라고 권하는 사람은 경계해야 한다. 사기꾼들은 이런 불안한 헤드라인을 이용한다. Coinbase 같은 대형 거래소에 코인을 두고 있다면 거래소의 공식 공지를 따르자. 직접 보관한다면 지갑 소프트웨어를 최신으로 유지하고 주소를 재사용하지 말자. 한 번 코인을 보낸 주소는 공개 키가 블록체인에 드러나기 때문이다.</p>
+      <h2>앞으로 지켜볼 점</h2>
+      <ul>
+        <li>앤트로픽이나 오픈AI가 어떤 곡선이 영향을 받는지 더 자세히 밝힐지.</li>
+        <li>SHRINCS와 P-521 설계가 코드를 갖춘 정식 BIP 초안으로 이어질지.</li>
+        <li>지갑과 거래소가 향후 새로운 주소 유형으로의 전환 가능성에 어떻게 대비할지.</li>
+      </ul>
+
+      <p class="soft-guide">관련 기사: <a href="/ko/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026">12월 5일 앤트로픽과 오픈AI가 암호화 약점에 대해 밝힌 내용</a>.</p>
+
+      <div class="cta">
+        <h2>초보자를 위한 가이드를 더 보시겠어요?</h2>
+        <p>이 페이지에서 뉴스레터를 구독하거나 아래 PlainBTC 커뮤니티에 참여해 보세요. 관련 기사는 그 아래에 있습니다.</p>
+      </div>
+
+      <div class="disclosure">
+        <strong>투자 조언이 아닙니다.</strong> 이 기사는 정보 제공과 교육만을 목적으로 합니다. 투자, 거래, 법률 또는 세무 조언이 아닙니다. 암호화폐는 변동성이 크며 원금을 잃을 수 있습니다. 직접 조사하시고, 금융 결정을 내리기 전에 필요하면 자격을 갖춘 전문가와 상담하세요.
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="PlainBTC 후원">
+        <p>도움이 되셨나요? PlainBTC는 유료 장벽과 과장 없이 운영되는 무료 독립 미디어입니다. 응원하고 싶으시다면 커피 한 잔을 사 주세요.</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ 커피 사 주기</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="커뮤니티 링크">
+        <h2>커뮤니티에 참여하세요</h2>
+        <p>뉴스, 초보 질문, 설문: Discord·Facebook·X에서 PlainBTC를 팔로우하세요.</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">새 글을 이메일로 받아보세요</h2>
+        <p>초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스를 글이 올라올 때마다 이메일로 보내드립니다. 스팸 없이, 언제든 구독 해지할 수 있습니다.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="거의 끝났습니다. 받은편지함에서 확인 링크를 눌러 주세요." data-invalid="올바른 이메일 주소를 입력해 주세요." data-rate="시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요." data-error="문제가 발생했습니다. 다시 시도해 주세요." data-sending="전송 중…">
+          <input type="hidden" name="lang" value="ko">
+          <input type="hidden" name="source" value="/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">이메일 주소</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">구독하기</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">이메일 주소는 PlainBTC 새 글 알림 발송에만 사용합니다. 확인 절차가 필요합니다. <a href="/ko/disclosure">개인정보 안내</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="관련 기사">
+        <h2>관련 기사</h2>
+        <ul>
+          <li><a href="/ko/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">비트코인 개발자들, 암호 업그레이드 설계안 공개: SHRINCS 서명, P-521 곡선, 그리고 '트립와이어'</a></li>
+          <li><a href="/ko/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026">OpenAI·Anthropic "AI가 찾은 암호 약점, 당장의 위협 아니다"…비트코인 4만5000달러 근처로 반등</a></li>
+          <li><a href="/ko/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026">코인베이스, 보관 중인 비트코인 전체를 1월 19일까지 양자 공격에 강하게 만든다</a></li>
+          <li><a href="/ko/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">암호화폐 지갑이란? 수탁형과 자기 수탁형, 초보자를 위한 설명</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="출처">
+        <h2>출처</h2>
+        <ol>
+          <li><a href="https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588" target="_blank" rel="noopener">Delving Bitcoin: Why Bitcoin needs to move off secp256k1 quickly (Tim Ruffing) and replies</a> (2026년 12월 12일)</li>
+          <li><a href="https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046" target="_blank" rel="noopener">The Block: Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'</a> (2026년 12월 12일)</li>
+          <li><a href="https://cryptobriefing.com/tim-ruffing-bitcoin-secp256k1-migration-priority/" target="_blank" rel="noopener">Crypto Briefing: Bitcoin developer Tim Ruffing says moving off secp256k1 should be a priority</a> (2026년 12월 12일)</li>
+        </ol>
+        <p class="sources-note">출처 제목은 원문 언어로 표시됩니다.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ko/">홈</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+        <a href="/ko/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="커뮤니티 링크"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

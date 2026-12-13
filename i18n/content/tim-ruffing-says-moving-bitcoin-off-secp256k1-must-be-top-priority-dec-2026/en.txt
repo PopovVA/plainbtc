@@ -1,0 +1,61 @@
+title: Bitcoin cryptographer Tim Ruffing says moving off secp256k1 "has to be Bitcoin's top priority"
+page_title: Tim Ruffing: moving Bitcoin off secp256k1 is the top priority
+description: Tim Ruffing, a maintainer of Bitcoin's signature library, says the AI-found weakness in elliptic curves could be far worse than assumed and that replacing secp256k1 must come first. What it means for holders.
+og_description: In a Dec. 12 post, Bitcoin cryptographer Tim Ruffing warns the attack found by AI labs may cost a lot once and then little per key, and says leaving secp256k1 must be Bitcoin's top priority.
+label: Security
+summary: Tim Ruffing, who helped bring Schnorr signatures to Bitcoin, says the elliptic-curve weakness reported by two AI labs could be much worse than popular estimates and that moving off Bitcoin's curve, secp256k1, has to come first. Nothing changes for holders today.
+===
+
+One of Bitcoin's best-known cryptographers says the network should treat leaving its current signature math as its most urgent job. In a long post on the developer forum [Delving Bitcoin](L1) on Saturday, Dec. 12, <strong>Tim Ruffing</strong> wrote that "moving off secp256k1 quickly has to be Bitcoin's top priority." Ruffing is a maintainer of the code library that creates and checks Bitcoin signatures and co-wrote the proposal that brought Schnorr signatures to Bitcoin, [The Block](L2) reported.
+
+secp256k1 is the elliptic curve behind both kinds of Bitcoin signatures, the older ECDSA and the newer Schnorr. It is what lets you prove you own your coins without revealing your private key. Nobody has publicly shown that it can be broken. Bitcoin traded near $47,600 on Saturday evening.
+
+!takeaways
+- Ruffing says a very bad version of the newly reported attack on elliptic curves is plausible, and that planning for a mild one ignores a catastrophic outcome.
+- His key point: the attack may need one huge up-front computation, after which each key is cheap to break. Then small wallets are not automatically safe.
+- He says the reported attack runs on ordinary computers, not quantum ones, which makes it a short-term concern.
+- It is a forum post, not a change to Bitcoin. Any upgrade still needs debate, code, broad agreement and activation.
+
+!figure:timeline
+
+## What started the worry
+
+Ruffing's post lays out the timeline. In October, an unreleased Anthropic AI model found a way to attack elliptic-curve cryptography, and OpenAI found similar results soon after. On Dec. 2, the NSA told operators of U.S. national security systems to "immediately accelerate" their move to post-quantum cryptography. On Dec. 5, both labs publicly confirmed they had found weaknesses in some of the cryptography that protects the internet. Neither lab has said whether Bitcoin's curve is affected.
+
+The New York Times later reported that the weakness involves elliptic curves and that the labs estimated an attack would cost "hundreds of millions to billions of dollars." Ruffing notes the report does not say whether that is the cost per key or a one-time cost.
+
+## The "one lock, many doors" problem
+
+Many people assumed that each key must be attacked separately, so only addresses holding a lot of money would be worth targeting. Ruffing says nothing public supports that. Some known attacks on similar math work by doing one big computation up front and then cracking each key cheaply.
+
+"This is like building a machine that opens one type of lock: building the machine is expensive, but opening each lock of that type is cheap. In Bitcoin, all keys are locks of the same type, because they all use the same curve," he wrote. If the new attack works that way, he argued, the question is not whether one address is worth $10 million but whether all coins with exposed public keys together are worth the one-time cost. "At a cost of hundreds of millions to billions of dollars, they are."
+
+!figure:quote
+
+!mid_cta
+
+## Why not wait for proof?
+
+The labs have not published a demonstration. Ruffing says Bitcoin cannot force them to, and that waiting has its own risk: "If we wait for a proof, then they decide when Bitcoin migrates, not us." Upgrades in Bitcoin are slow. A soft fork proposal has to be debated, written, agreed on and activated, and then wallets must support it and users must move their coins. Most of those steps cannot be rushed once an attack is real, he wrote.
+
+## Developers do not all agree on the fix
+
+Replies on the forum show broad agreement on the risk but not on the response. Developer James O'Beirne wrote that the network cannot rule out an existential threat to secp256k1, so ending reliance on it must come first. Bitcoin Core contributor Sjors Provoost said his thinking had shifted from "quantum in a decade" to a possible "fatal EC-break in months." Developer Shinobi agreed the worst case could be existential but warned that forcing a binary choice at the consensus level, with almost no facts, is contentious.
+
+Ruffing co-wrote a Dec. 7 design for a new output type built on hash-based SHRINCS signatures and the larger P-521 curve, which [we covered here](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026). Developers are aiming for draft Bitcoin Improvement Proposals in 2027, with activation possible as soon as 2028, [Crypto Briefing](L3) reported. Not everyone shares the alarm: Strategy executive chairman Michael Saylor posted on X on Saturday that Bitcoin's elliptic-curve cryptography "is secure," according to The Block.
+
+## What this means for beginners
+
+Nothing changes for your bitcoin today, and no upgrade is ready. Be wary of anyone who tells you to "migrate" or "quantum-proof" your coins through a link or an app you did not seek out; scammers use scary headlines like this one. If you hold coins on a large exchange such as [Coinbase](REF), follow the exchange's own announcements. If you self-custody, keep your wallet software updated and avoid reusing addresses, since an address that has already sent coins has its public key exposed on the blockchain.
+
+## What to watch next
+
+- Whether Anthropic or OpenAI share more detail on which curves are affected.
+- Whether the SHRINCS and P-521 design turns into formal BIP drafts with code.
+- How wallets and exchanges plan for a possible future move to new address types.
+
+!soft: Related: [what Anthropic and OpenAI said about the encryption weaknesses on Dec. 5](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

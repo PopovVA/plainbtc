@@ -1,0 +1,60 @@
+title: Detentor de bitcoin perde 23,2 BTC por um endereço Taproot malformado, e um minerador fica com as moedas 45 horas depois
+page_title: 23,2 BTC perdidos por endereço malformado e tomados por minerador
+description: Uma carteira de 2015 enviou 23,2 BTC, cerca de US$ 1,1 milhão, para cinco saídas com um formato de endereço quebrado que qualquer pessoa podia gastar. Um minerador levou tudo 45 horas depois.
+og_description: Em 10 de dezembro, uma carteira de bitcoin de 2015 enviou 23,2 BTC para cinco saídas "bc1p" malformadas, com programas de 20 bytes em vez de 32. Em 12 de dezembro, um minerador levou tudo em um bloco de resto vazio.
+label: Segurança
+summary: Um detentor de bitcoin cujo endereço é de 2015 enviou 23,2 BTC, cerca de US$ 1,1 milhão, para cinco saídas criadas em um formato de endereço quebrado, sem nenhuma tranca. Um minerador desconhecido ficou com todas as moedas cerca de 45 horas depois, em um bloco sem outras transações de usuários.
+===
+
+Um detentor de bitcoin perdeu <strong>23,2 BTC</strong>, cerca de <strong>US$ 1,1 milhão</strong>, depois que uma carteira enviou as moedas para cinco saídas em um formato de endereço quebrado que qualquer pessoa podia gastar. Cerca de <strong>45 horas</strong> depois, um minerador desconhecido levou todas as moedas para o próprio bloco. O Crypto Briefing noticiou o caso no sábado depois que Alex Thorn, chefe de pesquisa da Galaxy Digital, chamou a atenção para ele, e o registro público da blockchain no mempool.space confirma os detalhes.
+
+Nenhum hacker roubou uma chave aqui, e as regras do Bitcoin funcionaram como estão escritas. O dinheiro se perdeu porque as saídas para as quais foi enviado não tinham condições de gasto.
+
+!takeaways
+- Em 10 de dezembro, às 12h52 UTC, um endereço que recebeu fundos pela primeira vez em fevereiro de 2015 enviou 23,21721198 BTC para cinco saídas no bloco 979.548.
+- Cada saída parecia um endereço Taproot (começando com "bc1p"), mas tinha um programa de 20 bytes em vez dos 32 bytes que o Taproot exige.
+- Pelas regras do Bitcoin, uma saída assim não tem tranca, então qualquer um pode pegá-la. Um minerador fez isso em 12 de dezembro, às 10h02 UTC, no bloco 979.794, sem pagar taxa.
+- Transações de bitcoin são definitivas. Não há empresa nem suporte que possa reverter isso.
+
+!figure:timeline
+
+## O que aconteceu na blockchain
+
+A [transação de envio](L1) gastou 10 entradas de um único endereço antigo (do tipo que começa com "1") que recebeu moedas pela primeira vez em 15 de fevereiro de 2015. Ela criou cinco saídas de 2,2, 3, 9, 9 e cerca de 0,0172 BTC, num total de 23,21721198 BTC, e pagou uma taxa de 3.930 satoshis. Com o bitcoin a cerca de US$ 48.200 na época, as moedas valiam aproximadamente US$ 1,1 milhão.
+
+A [transação de resgate](L2) gastou as cinco saídas de uma vez e enviou os 23,21721198 BTC inteiros para o mesmo endereço que recebeu a recompensa do bloco, de 3,125 BTC. Ela não tinha assinaturas e não pagou taxa. O bloco continha só duas transações: a recompensa do minerador e o resgate. O pool de mineração responsável não foi identificado.
+
+## Por que as moedas não tinham tranca
+
+Endereços de bitcoin têm versões. Endereços Taproot, que começam com "bc1p", são da versão 1, e as [regras do Taproot](L4) só definem como gastar uma saída de versão 1 cujo programa tenha exatamente 32 bytes. Qualquer outro tamanho fica reservado para futuras atualizações, o que na prática significa que a saída não tem condições de gasto e qualquer um pode resgatá-la.
+
+Essas cinco saídas tinham programas de 20 bytes. Seus endereços tinham 42 caracteres, enquanto um endereço Taproot de verdade tem 62. Nós comuns não retransmitem transações que gastam saídas assim, então as moedas ficaram paradas até que um minerador colocou o próprio resgate diretamente em um bloco que minerou, sem concorrência.
+
+!figure:compare
+
+!mid_cta
+
+Não se sabe qual software de carteira montou a transação nem por que gerou o tamanho errado, e o dono não se manifestou publicamente. O [Crypto Briefing](L3) descreveu o caso como um bug de carteira. O episódio ocorre na mesma semana em que a Ledger pediu a alguns usuários de versões antigas de seu app de Bitcoin que movessem fundos de endereços Taproot, uma falha diferente no tratamento das chaves.
+
+## O que isso significa para iniciantes
+
+A autocustódia dá controle total, e também responsabilidade total. Um erro em um endereço ou no software da carteira não pode ser desfeito, nem mesmo para quem tem uma década de experiência. Alguns hábitos reduzem o risco:
+
+- Use um software de carteira conhecido e atualizado e confira o endereço na tela do seu dispositivo antes de aprovar um envio.
+- Envie primeiro um pequeno valor de teste ao migrar para uma carteira nova ou um tipo de endereço novo, e confirme que ele chega e pode ser gasto.
+- Desconfie de qualquer coisa fora do comum, como um endereço muito mais curto do que outros do mesmo tipo.
+- Ignore estranhos que ofereçam "recuperar" moedas perdidas. Transações confirmadas não podem ser revertidas, e essas ofertas são um golpe comum.
+
+Se cuidar de chaves e endereços parece demais por enquanto, muitos iniciantes começam por uma grande corretora regulada como a [Coinbase](REF), que cuida da custódia para você, embora isso tenha suas próprias desvantagens.
+
+## O que acompanhar
+
+- Se o dono ou algum fabricante de carteira explicará o que gerou as saídas malformadas.
+- Se outras carteiras vão adicionar verificações que bloqueiem envios para endereços de versão 1 fora do padrão.
+- Se mais saídas como essas vão aparecer na blockchain.
+
+!soft: Relacionado: [a falha de Taproot da Ledger e por que ela pediu a alguns usuários que movessem fundos](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

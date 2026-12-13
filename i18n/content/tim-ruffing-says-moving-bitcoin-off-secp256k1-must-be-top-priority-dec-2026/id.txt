@@ -1,0 +1,61 @@
+title: Kriptografer Bitcoin Tim Ruffing: meninggalkan secp256k1 "harus menjadi prioritas utama Bitcoin"
+page_title: Tim Ruffing: meninggalkan secp256k1 adalah prioritas utama Bitcoin
+description: Tim Ruffing, salah satu pengelola pustaka tanda tangan Bitcoin, mengatakan kelemahan kurva eliptik yang ditemukan AI bisa jauh lebih buruk dari dugaan dan mengganti secp256k1 harus didahulukan. Apa artinya bagi pemilik bitcoin.
+og_description: Dalam tulisan 12 Desember, kriptografer Bitcoin Tim Ruffing memperingatkan bahwa serangan yang ditemukan lab AI bisa mahal sekali di awal lalu murah per kunci, dan menyebut meninggalkan secp256k1 sebagai prioritas utama.
+label: Keamanan
+summary: Tim Ruffing, yang ikut membawa tanda tangan Schnorr ke Bitcoin, mengatakan kelemahan kurva eliptik yang dilaporkan dua lab AI bisa jauh lebih buruk daripada perkiraan populer dan meninggalkan kurva Bitcoin, secp256k1, harus didahulukan. Tidak ada yang berubah bagi pemilik bitcoin hari ini.
+===
+
+Salah satu kriptografer paling dikenal di dunia Bitcoin mengatakan jaringan harus menjadikan peralihan dari matematika tanda tangan saat ini sebagai tugas paling mendesak. Dalam tulisan panjang di forum pengembang [Delving Bitcoin](L1) pada Sabtu, 12 Desember, <strong>Tim Ruffing</strong> menulis bahwa "meninggalkan secp256k1 dengan cepat harus menjadi prioritas utama Bitcoin". Ruffing adalah salah satu pengelola pustaka kode yang membuat dan memeriksa tanda tangan Bitcoin dan ikut menulis proposal yang membawa tanda tangan Schnorr ke Bitcoin, menurut [The Block](L2).
+
+secp256k1 adalah kurva eliptik di balik kedua jenis tanda tangan Bitcoin, ECDSA yang lebih lama dan Schnorr yang lebih baru. Kurva inilah yang memungkinkan Anda membuktikan kepemilikan koin tanpa membuka kunci privat. Belum ada yang menunjukkan secara publik bahwa kurva ini bisa dibobol. Bitcoin diperdagangkan di sekitar 47.600 dolar pada Sabtu malam.
+
+!takeaways
+- Ruffing mengatakan versi yang sangat buruk dari serangan baru terhadap kurva eliptik itu masuk akal, dan merencanakan dengan asumsi versi ringan mengabaikan hasil yang katastrofik.
+- Poin utamanya: serangan itu mungkin butuh satu komputasi awal yang sangat besar, setelah itu membobol tiap kunci jadi murah. Dalam kasus itu, dompet kecil tidak otomatis aman.
+- Menurutnya, serangan yang dilaporkan berjalan di komputer biasa, bukan komputer kuantum, sehingga menjadi kekhawatiran jangka pendek.
+- Ini tulisan di forum, bukan perubahan pada Bitcoin. Setiap peningkatan tetap butuh diskusi, kode, konsensus luas, dan aktivasi.
+
+!figure:timeline
+
+## Apa yang memicu kekhawatiran
+
+Tulisan Ruffing merangkum urutan kejadiannya. Pada Oktober, model AI Anthropic yang belum dirilis menemukan cara menyerang kriptografi kurva eliptik, dan OpenAI menemukan hasil serupa tak lama kemudian. Pada 2 Desember, NSA meminta operator sistem keamanan nasional AS untuk "segera mempercepat" peralihan ke kriptografi pascakuantum. Pada 5 Desember, kedua lab mengonfirmasi secara terbuka bahwa mereka menemukan kelemahan pada sebagian kriptografi yang melindungi internet. Tidak ada yang menyebut apakah kurva Bitcoin terdampak.
+
+The New York Times kemudian melaporkan bahwa kelemahan itu menyangkut kurva eliptik dan lab memperkirakan serangan akan menelan biaya "ratusan juta hingga miliaran dolar". Ruffing mencatat laporan itu tidak menyebut apakah itu biaya per kunci atau biaya sekali saja.
+
+## Masalah "satu mesin, banyak gembok"
+
+Banyak orang mengira setiap kunci harus diserang terpisah, sehingga hanya alamat berisi banyak uang yang layak dibidik. Ruffing mengatakan tidak ada informasi publik yang mendukung anggapan itu. Beberapa serangan yang dikenal terhadap matematika serupa melakukan satu komputasi besar di awal, lalu membobol tiap kunci dengan murah.
+
+"Ini seperti membuat mesin yang membuka satu jenis gembok: membuat mesinnya mahal, tetapi membuka setiap gembok jenis itu murah. Di Bitcoin, semua kunci adalah gembok dari jenis yang sama, karena semuanya memakai kurva yang sama," tulisnya. Jika serangan baru bekerja seperti itu, menurutnya pertanyaannya bukan apakah satu alamat bernilai 10 juta dolar, melainkan apakah semua koin dengan kunci publik yang terbuka, jika digabung, sepadan dengan biaya sekali itu. "Dengan biaya ratusan juta hingga miliaran dolar, sepadan."
+
+!figure:quote
+
+!mid_cta
+
+## Mengapa tidak menunggu bukti?
+
+Lab-lab itu belum memublikasikan demonstrasi apa pun. Ruffing mengatakan Bitcoin tidak bisa memaksa mereka, dan menunggu juga punya risiko: "Jika kita menunggu bukti, maka merekalah yang memutuskan kapan Bitcoin bermigrasi, bukan kita." Peningkatan di Bitcoin berjalan lambat. Proposal soft fork harus didiskusikan, ditulis, disepakati, dan diaktifkan, lalu dompet harus mendukungnya dan pengguna harus memindahkan koin mereka. Sebagian besar langkah itu tidak bisa dipercepat begitu serangan sudah nyata, tulisnya.
+
+## Pengembang belum sepakat soal solusinya
+
+Balasan di forum menunjukkan kesepakatan luas soal risikonya, tetapi tidak soal responsnya. Pengembang James O'Beirne menulis bahwa jaringan tidak bisa mengesampingkan ancaman eksistensial bagi secp256k1, jadi mengakhiri ketergantungan padanya harus didahulukan. Kontributor Bitcoin Core Sjors Provoost mengatakan pandangannya bergeser dari "kuantum dalam satu dekade" menjadi kemungkinan "pembobolan fatal kurva eliptik dalam hitungan bulan". Pengembang Shinobi sepakat skenario terburuk bisa bersifat eksistensial, tetapi memperingatkan bahwa memaksakan pilihan biner di tingkat konsensus, nyaris tanpa fakta, akan memicu perdebatan.
+
+Ruffing ikut menulis desain 7 Desember untuk jenis output baru yang dibangun di atas tanda tangan berbasis hash SHRINCS dan kurva P-521 yang lebih besar, yang [kami bahas di sini](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026). Para pengembang menargetkan draf Bitcoin Improvement Proposal (BIP) pada 2027, dengan aktivasi paling cepat pada 2028, menurut [Crypto Briefing](L3). Tidak semua orang ikut cemas: ketua eksekutif Strategy Michael Saylor menulis di X pada Sabtu bahwa kriptografi kurva eliptik Bitcoin "aman", menurut The Block.
+
+## Artinya bagi pemula
+
+Tidak ada yang berubah untuk bitcoin Anda hari ini, dan belum ada peningkatan yang siap. Waspadai siapa pun yang meminta Anda "memigrasikan" atau "melindungi dari kuantum" koin Anda melalui tautan atau aplikasi yang tidak Anda cari sendiri; penipu memanfaatkan judul berita menakutkan seperti ini. Jika Anda menyimpan koin di exchange besar seperti [Coinbase](REF), ikuti pengumuman resmi dari exchange itu sendiri. Jika Anda menyimpan sendiri, perbarui perangkat lunak dompet dan hindari memakai ulang alamat, karena alamat yang pernah mengirim koin memiliki kunci publik yang terlihat di blockchain.
+
+## Yang perlu dipantau
+
+- Apakah Anthropic atau OpenAI membagikan detail lebih lanjut tentang kurva mana yang terdampak.
+- Apakah desain SHRINCS dan P-521 menjadi draf BIP resmi lengkap dengan kode.
+- Bagaimana dompet dan exchange bersiap untuk kemungkinan peralihan ke jenis alamat baru di masa depan.
+
+!soft: Terkait: [apa kata Anthropic dan OpenAI soal kelemahan enkripsi pada 5 Desember](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -6787,7 +6787,111 @@ def thumb_goldman_btc_income_withdrawn():
     ], "note": "Editorial drawing by PlainBTC (generic document, no logos)."}
 
 
+def thumb_ruffing_secp256k1_board():
+    """Deep teal 'one machine, many locks' board for Tim Ruffing's Delving Bitcoin post (Dec. 12, 2026): a plot of
+    secp256k1's equation y^2 = x^3 + 7 (drawn over the real numbers for illustration), one key-machine and a row of
+    identical padlocks (his lock analogy), and the facts: Ruffing says leaving secp256k1 must be top priority; the
+    Dec. 7 SHRINCS + P-521 design; BIP drafts targeted for 2027, activation 2028 at the earliest (Crypto Briefing)."""
+    base = gradient_bg(top=(6, 48, 56), bottom=(4, 14, 22))
+    d = Draw(base)
+    ink, mute, teal, orange, red = (236, 254, 255), (153, 210, 220), (45, 212, 191), (247, 147, 26), (248, 113, 113)
+    d.text((20, 16), "BITCOIN SECURITY \u00b7 DELVING BITCOIN \u00b7 DEC. 12, 2026", font=font(FONT_B, 11), fill=teal)
+    d.text((20, 32), "\u201cMove off secp256k1 quickly\u201d", font=font(FONT_B, 22), fill=ink)
+    # curve panel
+    x0, y0, pw, ph = 20, 76, 250, 226
+    d.rounded_rectangle([x0, y0, x0 + pw, y0 + ph], radius=12, fill=(3, 24, 32), outline=(20, 90, 100), width=2)
+    cx, cy = x0 + 92, y0 + ph / 2
+    d.line([(x0 + 10, cy), (x0 + pw - 10, cy)], fill=(40, 90, 100), width=1)
+    d.line([(cx, y0 + 26), (cx, y0 + ph - 10)], fill=(40, 90, 100), width=1)
+    sx, sy = 30, 15
+    xr = -(7 ** (1 / 3))
+    xs = list(np.linspace(xr, 4.4, 220))
+    up = [(cx + x * sx, cy - (max(x ** 3 + 7, 0) ** 0.5) * sy) for x in xs]
+    lo = [(cx + x * sx, cy + (max(x ** 3 + 7, 0) ** 0.5) * sy) for x in xs]
+    pts = [(a, b) for a, b in list(reversed(up)) + lo if y0 + 24 <= b <= y0 + ph - 6]
+    d.line(pts, fill=orange, width=3)
+    d.text((x0 + 12, y0 + 8), "secp256k1:  y\u00b2 = x\u00b3 + 7", font=font(FONT_B, 13), fill=ink)
+    d.text((x0 + 12, y0 + ph - 20), "Bitcoin's curve (ECDSA + Schnorr)", font=font(FONT_R, 10), fill=mute)
+    # one machine, many locks
+    mx, my = 290, 82
+    d.text((mx, my), "ONE COSTLY MACHINE, MANY SAME LOCKS", font=font(FONT_B, 10), fill=teal)
+    d.rounded_rectangle([mx, my + 20, mx + 78, my + 82], radius=8, fill=(20, 70, 80), outline=teal, width=2)
+    for i in range(3):
+        d.ellipse([mx + 10 + i * 22, my + 32, mx + 26 + i * 22, my + 48], outline=ink, width=2)
+    d.text((mx + 39, my + 58), "$$$ once", font=font(FONT_B, 11), fill=orange, anchor="ma")
+    d.line([(mx + 84, my + 51), (mx + 112, my + 51)], fill=mute, width=3)
+    d.polygon([(mx + 112, my + 45), (mx + 122, my + 51), (mx + 112, my + 57)], fill=mute)
+    for i in range(6):
+        lx = mx + 132 + i * 34
+        d.arc([lx + 4, my + 26, lx + 22, my + 50], start=180, end=360, fill=ink if i else red, width=3)
+        d.rounded_rectangle([lx, my + 38, lx + 26, my + 66], radius=4, fill=(236, 254, 255) if i else red)
+        d.ellipse([lx + 10, my + 47, lx + 16, my + 53], fill=(4, 14, 22))
+    d.text((mx + 132, my + 72), "each key cheap after that (worst case)", font=font(FONT_R, 10), fill=mute)
+    # tiles
+    tiles = [("USED TODAY", "secp256k1", ink), ("DEC. 7 DESIGN", "SHRINCS+P-521", teal), ("BIP DRAFTS", "2027", orange)]
+    for i, (k, v, col) in enumerate(tiles):
+        x = 290 + i * 114
+        d.rounded_rectangle([x, 196, x + 106, 262], radius=10, fill=(3, 24, 32), outline=(20, 90, 100), width=2)
+        d.text((x + 8, 206), k, font=font(FONT_B, 8), fill=mute)
+        d.text((x + 8, 226), v, font=font(FONT_B, 13 if len(v) < 12 else 10), fill=col)
+    d.text((290, 276), "No public break of secp256k1 has been shown.", font=font(FONT_R, 11), fill=mute)
+    d.text((290, 292), "Nothing changes for holders today.", font=font(FONT_R, 11), fill=mute)
+    d.text((20, 334), "Sources: Tim Ruffing, Delving Bitcoin, Dec. 12, 2026; The Block; Crypto Briefing. Curve drawn for illustration", font=font(FONT_R, 9), fill=(120, 170, 180))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Delving Bitcoin: Why Bitcoin needs to move off secp256k1 quickly", "license": "Facts and quote cited", "url": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588", "credit": "Tim Ruffing / Delving Bitcoin"},
+        {"file": "Crypto Briefing: Bitcoin developer Tim Ruffing says moving off secp256k1 should be a priority", "license": "Facts cited", "url": "https://cryptobriefing.com/tim-ruffing-bitcoin-secp256k1-migration-priority/", "credit": "Crypto Briefing"},
+    ], "note": "Editorial drawing by PlainBTC (curve plot of the public secp256k1 equation, generic locks; no logos)."}
+
+
+def thumb_malformed_taproot_23btc():
+    """Dark slate 'open lock' board for the 23.21721198 BTC lost to five version-1 outputs with 20-byte programs
+    (sent Dec. 10, block 979,548; swept by a miner Dec. 12, block 979,794, zero fee), all from mempool.space.
+    Real malformed address shown (public on-chain data); bitcoin mark assets/img/coins/btc.png identifies the coin."""
+    base = gradient_bg(top=(30, 30, 46), bottom=(10, 10, 16))
+    d = Draw(base)
+    ink, mute, orange, red, green = (241, 245, 249), (161, 161, 190), (247, 147, 26), (248, 113, 113), (74, 222, 128)
+    btc = Image.open(ROOT / "assets" / "img" / "coins" / "btc.png").convert("RGBA")
+    paste_contain(base, btc, (16, 12, 44, 44), pad=4)
+    d = Draw(base)
+    d.text((64, 16), "ON-CHAIN \u00b7 DEC. 10-12, 2026", font=font(FONT_B, 11), fill=orange)
+    d.text((64, 32), "A 20-byte mistake", font=font(FONT_B, 20), fill=ink)
+    # open padlock
+    lx, ly = 40, 120
+    d.arc([lx + 18, ly - 46, lx + 82, ly + 18], start=180, end=320, fill=mute, width=9)
+    d.rounded_rectangle([lx, ly, lx + 100, ly + 84], radius=10, fill=red)
+    d.ellipse([lx + 42, ly + 28, lx + 58, ly + 44], fill=(30, 30, 46))
+    d.rectangle([lx + 47, ly + 40, lx + 53, ly + 60], fill=(30, 30, 46))
+    d.text((lx + 50, ly + 98), "NO LOCK", font=font(FONT_B, 14), fill=red, anchor="ma")
+    d.text((lx + 50, ly + 118), "anyone could spend", font=font(FONT_R, 10), fill=mute, anchor="ma")
+    # address bars
+    ax = 170
+    d.text((ax, 80), "REAL TAPROOT ADDRESS: 62 CHARACTERS, 32-BYTE PROGRAM", font=font(FONT_B, 9), fill=green)
+    d.rounded_rectangle([ax, 94, ax + 450, 112], radius=5, fill=(22, 60, 40), outline=green, width=1)
+    d.text((ax + 8, 97), "bc1p" + "\u00b7" * 58, font=font(FONT_R, 10), fill=(180, 240, 200))
+    d.text((ax, 124), "USED HERE: 42 CHARACTERS, 20-BYTE PROGRAM", font=font(FONT_B, 9), fill=red)
+    d.rounded_rectangle([ax, 138, ax + 305, 156], radius=5, fill=(70, 24, 30), outline=red, width=1)
+    d.text((ax + 8, 141), "bc1prhrpyykhxswnn6dc3rjg7mk0t0gms0e7fknprp", font=font(FONT_R, 10), fill=(254, 202, 202))
+    d.text((ax + 312, 141), "\u2190 1 of 5", font=font(FONT_B, 10), fill=mute)
+    # tiles
+    tiles = [("SENT DEC. 10", "23.2 BTC", ink), ("VALUE THEN", "~$1.1M", orange), ("MINER CLAIM", "+45 hours", red), ("CLAIM FEE", "0", green)]
+    for i, (k, v, col) in enumerate(tiles):
+        x = 170 + i * 114
+        d.rounded_rectangle([x, 186, x + 106, 252], radius=10, fill=(20, 20, 32), outline=(70, 70, 100), width=2)
+        d.text((x + 8, 196), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 8, 216), v, font=font(FONT_B, 18 if len(v) < 9 else 15), fill=col)
+    d.text((170, 268), "Block 979,548 (send) \u2192 block 979,794 (claim, otherwise empty)", font=font(FONT_R, 11), fill=mute)
+    d.text((170, 286), "Wallet software unknown; transactions are final", font=font(FONT_R, 11), fill=mute)
+    d.text((20, 334), "Source: mempool.space records; BIP 341. Value at ~$48,200/BTC (Kraken). BTC mark: Wikimedia Commons", font=font(FONT_R, 9), fill=(130, 130, 160))
+    return base, {"kind": "composite", "sources": [
+        {"file": "mempool.space transaction 1d5a541c870218acf841b8d396036005d8822ae969786a82719f4197e94aa55e", "license": "Public blockchain data", "url": "https://mempool.space/tx/1d5a541c870218acf841b8d396036005d8822ae969786a82719f4197e94aa55e", "credit": "mempool.space"},
+        {"file": "mempool.space transaction 2a4e094a33d22b053dfa26478923b8afe75ddb856fa0a187f8f093b77a6a24c2", "license": "Public blockchain data", "url": "https://mempool.space/tx/2a4e094a33d22b053dfa26478923b8afe75ddb856fa0a187f8f093b77a6a24c2", "credit": "mempool.space"},
+        {"file": "Bitcoin.svg (assets/img/coins/btc.png)", "license": "Public domain / CC0; trademark of its project, used only to identify the coin", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Wikimedia Commons"},
+    ], "note": "Editorial graphic with on-chain figures; bitcoin mark only identifies the coin."}
+
+
 BUILDERS = {
+    "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026": thumb_ruffing_secp256k1_board,
+    "bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026": thumb_malformed_taproot_23btc,
     "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026": thumb_hylo_exploit_board,
     "goldman-sachs-withdraws-bitcoin-premium-income-etf-after-neos-deal-dec-2026": thumb_goldman_btc_income_withdrawn,
     "bitcoin-rebounds-near-48000-could-snap-nine-week-losing-streak-dec-2026": thumb_btc48_streak_rebound,

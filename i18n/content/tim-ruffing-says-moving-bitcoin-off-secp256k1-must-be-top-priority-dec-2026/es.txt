@@ -1,0 +1,61 @@
+title: El criptógrafo de Bitcoin Tim Ruffing dice que abandonar secp256k1 "tiene que ser la máxima prioridad de Bitcoin"
+page_title: Tim Ruffing: abandonar secp256k1 es la máxima prioridad de Bitcoin
+description: Tim Ruffing, uno de los responsables de la biblioteca de firmas de Bitcoin, dice que la debilidad en curvas elípticas hallada por IA podría ser mucho peor de lo que se cree y que reemplazar secp256k1 debe ir primero. Qué significa para los usuarios.
+og_description: En un texto del 12 de diciembre, el criptógrafo de Bitcoin Tim Ruffing advierte que el ataque hallado por laboratorios de IA podría costar mucho una sola vez y luego poco por cada clave, y pide abandonar secp256k1 como máxima prioridad.
+label: Seguridad
+summary: Tim Ruffing, que ayudó a llevar las firmas Schnorr a Bitcoin, dice que la debilidad en curvas elípticas comunicada por dos laboratorios de IA podría ser mucho peor que las estimaciones populares y que dejar la curva de Bitcoin, secp256k1, debe ir primero. Hoy no cambia nada para quienes tienen bitcoin.
+===
+
+Uno de los criptógrafos más conocidos de Bitcoin dice que la red debería tratar el abandono de sus matemáticas de firma actuales como su tarea más urgente. En un largo texto publicado el sábado 12 de diciembre en el foro de desarrolladores [Delving Bitcoin](L1), <strong>Tim Ruffing</strong> escribió que "abandonar secp256k1 rápidamente tiene que ser la máxima prioridad de Bitcoin". Ruffing es uno de los responsables de la biblioteca de código que crea y verifica las firmas de Bitcoin y coescribió la propuesta que llevó las firmas Schnorr a Bitcoin, según [The Block](L2).
+
+secp256k1 es la curva elíptica detrás de los dos tipos de firma de Bitcoin, la antigua ECDSA y la más reciente Schnorr. Es lo que permite demostrar que eres dueño de tus monedas sin revelar tu clave privada. Nadie ha demostrado públicamente que pueda romperse. Bitcoin cotizaba cerca de 47.600 dólares el sábado por la tarde.
+
+!takeaways
+- Ruffing dice que una versión muy grave del nuevo ataque contra curvas elípticas es plausible, y que planificar pensando en una leve ignora un resultado catastrófico.
+- Su idea clave: el ataque podría requerir un enorme cálculo inicial, tras el cual romper cada clave sería barato. En ese caso, las billeteras pequeñas no están automáticamente a salvo.
+- Según él, el ataque comunicado funciona en ordenadores normales, no cuánticos, lo que lo convierte en una preocupación a corto plazo.
+- Es un texto en un foro, no un cambio en Bitcoin. Cualquier mejora aún necesita debate, código, un amplio consenso y activación.
+
+!figure:timeline
+
+## Qué desató la preocupación
+
+El texto de Ruffing repasa la cronología. En octubre, un modelo de IA de Anthropic aún no publicado encontró una forma de atacar la criptografía de curva elíptica, y OpenAI halló resultados similares poco después. El 2 de diciembre, la NSA pidió a los operadores de sistemas de seguridad nacional de EE. UU. "acelerar de inmediato" su paso a la criptografía poscuántica. El 5 de diciembre, ambos laboratorios confirmaron públicamente que habían encontrado debilidades en parte de la criptografía que protege internet. Ninguno ha dicho si la curva de Bitcoin está afectada.
+
+The New York Times informó después de que la debilidad afecta a las curvas elípticas y de que los laboratorios estimaron que un ataque costaría "de cientos de millones a miles de millones de dólares". Ruffing señala que el reportaje no aclara si ese es el coste por clave o un coste único.
+
+## El problema de "una máquina para muchas cerraduras"
+
+Muchos suponían que cada clave debe atacarse por separado, de modo que solo valdría la pena atacar direcciones con mucho dinero. Ruffing dice que nada público lo respalda. Algunos ataques conocidos contra matemáticas parecidas funcionan con un gran cálculo inicial y después rompen cada clave de forma barata.
+
+"Es como construir una máquina que abre un tipo de cerradura: construir la máquina es caro, pero abrir cada cerradura de ese tipo es barato. En Bitcoin, todas las claves son cerraduras del mismo tipo, porque todas usan la misma curva", escribió. Si el nuevo ataque funciona así, argumentó, la pregunta no es si una dirección vale 10 millones de dólares, sino si todas las monedas con claves públicas expuestas valen juntas el coste único. "Con un coste de cientos de millones a miles de millones de dólares, lo valen".
+
+!figure:quote
+
+!mid_cta
+
+## ¿Por qué no esperar una prueba?
+
+Los laboratorios no han publicado ninguna demostración. Ruffing dice que Bitcoin no puede obligarlos y que esperar también tiene su riesgo: "Si esperamos una prueba, entonces son ellos quienes deciden cuándo migra Bitcoin, no nosotros". Las mejoras en Bitcoin son lentas. Una propuesta de soft fork debe debatirse, redactarse, acordarse y activarse, y luego las billeteras deben adoptarla y los usuarios deben mover sus monedas. La mayoría de esos pasos no se pueden acelerar una vez que el ataque es real, escribió.
+
+## Los desarrolladores no coinciden en la solución
+
+Las respuestas en el foro muestran un amplio acuerdo sobre el riesgo, pero no sobre la respuesta. El desarrollador James O'Beirne escribió que la red no puede descartar una amenaza existencial para secp256k1, así que dejar de depender de ella debe ir primero. Sjors Provoost, colaborador de Bitcoin Core, dijo que su forma de verlo pasó de "lo cuántico en una década" a una posible "ruptura fatal de las curvas elípticas en meses". El desarrollador Shinobi coincidió en que el peor escenario podría ser existencial, pero advirtió que forzar una elección binaria a nivel de consenso, casi sin datos, genera polémica.
+
+Ruffing coescribió un diseño del 7 de diciembre para un nuevo tipo de salida basado en firmas SHRINCS, basadas en hash, y en la curva más grande P-521, que [explicamos aquí](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026). Los desarrolladores apuntan a borradores de propuestas de mejora de Bitcoin (BIP) en 2027, con una activación posible como pronto en 2028, según [Crypto Briefing](L3). No todos comparten la alarma: Michael Saylor, presidente ejecutivo de Strategy, publicó el sábado en X que la criptografía de curva elíptica de Bitcoin "es segura", según The Block.
+
+## Qué significa para principiantes
+
+Hoy no cambia nada para tus bitcoins y no hay ninguna mejora lista. Desconfía de cualquiera que te pida "migrar" o "proteger contra la computación cuántica" tus monedas mediante un enlace o una app que no buscaste tú; los estafadores aprovechan titulares alarmantes como este. Si guardas monedas en un exchange grande como [Coinbase](REF), sigue los anuncios oficiales del propio exchange. Si las custodias tú mismo, mantén actualizado el software de tu billetera y evita reutilizar direcciones, porque una dirección que ya envió monedas tiene su clave pública expuesta en la blockchain.
+
+## Qué vigilar ahora
+
+- Si Anthropic u OpenAI dan más detalles sobre qué curvas están afectadas.
+- Si el diseño con SHRINCS y P-521 se convierte en borradores formales de BIP con código.
+- Cómo se preparan billeteras y exchanges para un posible paso futuro a nuevos tipos de dirección.
+
+!soft: Relacionado: [lo que dijeron Anthropic y OpenAI sobre las debilidades de cifrado el 5 de diciembre](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

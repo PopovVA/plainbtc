@@ -1,0 +1,61 @@
+title: Bitcoin-Kryptograf Tim Ruffing: Der Abschied von secp256k1 „muss Bitcoins oberste Priorität sein“
+page_title: Tim Ruffing: Abschied von secp256k1 hat für Bitcoin oberste Priorität
+description: Tim Ruffing, einer der Maintainer von Bitcoins Signaturbibliothek, sagt, die von KI gefundene Schwäche elliptischer Kurven könnte weit schlimmer sein als angenommen, und der Ersatz von secp256k1 müsse zuerst kommen. Was das für Anleger bedeutet.
+og_description: In einem Beitrag vom 12. Dezember warnt Bitcoin-Kryptograf Tim Ruffing, der von KI-Laboren gefundene Angriff könne einmalig viel und danach pro Schlüssel wenig kosten. Der Abschied von secp256k1 müsse oberste Priorität haben.
+label: Sicherheit
+summary: Tim Ruffing, der Schnorr-Signaturen mit zu Bitcoin brachte, sagt, die von zwei KI-Laboren gemeldete Schwäche elliptischer Kurven könne weit schlimmer sein als gängige Schätzungen und der Abschied von Bitcoins Kurve secp256k1 müsse zuerst kommen. Für Anleger ändert sich heute nichts.
+===
+
+Einer der bekanntesten Kryptografen der Bitcoin-Welt sagt, das Netzwerk sollte den Abschied von seiner heutigen Signatur-Mathematik als dringendste Aufgabe behandeln. In einem langen Beitrag im Entwicklerforum [Delving Bitcoin](L1) schrieb <strong>Tim Ruffing</strong> am Samstag, 12. Dezember, „secp256k1 schnell hinter sich zu lassen, muss jetzt Bitcoins oberste Priorität sein“. Ruffing ist einer der Maintainer der Codebibliothek, die Bitcoin-Signaturen erstellt und prüft, und schrieb an dem Vorschlag mit, der Schnorr-Signaturen zu Bitcoin brachte, berichtete [The Block](L2).
+
+secp256k1 ist die elliptische Kurve hinter beiden Arten von Bitcoin-Signaturen, dem älteren ECDSA und dem neueren Schnorr. Mit ihr beweist man, dass einem die Coins gehören, ohne den privaten Schlüssel preiszugeben. Niemand hat öffentlich gezeigt, dass sie sich brechen lässt. Bitcoin notierte am Samstagabend bei rund 47.600 Dollar.
+
+!takeaways
+- Ruffing hält eine sehr schwere Variante des neu gemeldeten Angriffs auf elliptische Kurven für plausibel; wer mit einer milden plant, blende ein katastrophales Ergebnis aus.
+- Sein Kernpunkt: Der Angriff könnte eine riesige Vorab-Berechnung brauchen, danach wäre jeder einzelne Schlüssel billig zu knacken. Dann sind kleine Wallets nicht automatisch sicher.
+- Der gemeldete Angriff laufe laut ihm auf gewöhnlichen Computern, nicht auf Quantencomputern, und sei daher ein kurzfristiges Problem.
+- Es ist ein Forumsbeitrag, keine Änderung an Bitcoin. Jedes Upgrade braucht weiterhin Debatte, Code, breiten Konsens und Aktivierung.
+
+!figure:timeline
+
+## Was die Sorge auslöste
+
+Ruffings Beitrag zeichnet den Ablauf nach. Im Oktober fand ein unveröffentlichtes KI-Modell von Anthropic einen Weg, Kryptografie mit elliptischen Kurven anzugreifen, kurz darauf kam OpenAI zu ähnlichen Ergebnissen. Am 2. Dezember forderte die NSA die Betreiber nationaler Sicherheitssysteme der USA auf, den Umstieg auf Post-Quanten-Kryptografie „sofort zu beschleunigen“. Am 5. Dezember bestätigten beide Labore öffentlich, Schwächen in Teilen der Kryptografie gefunden zu haben, die das Internet schützt. Keines hat gesagt, ob Bitcoins Kurve betroffen ist.
+
+Die New York Times berichtete später, die Schwäche betreffe elliptische Kurven und die Labore schätzten die Kosten eines Angriffs auf „Hunderte Millionen bis Milliarden Dollar“. Ruffing merkt an, dass der Bericht offenlässt, ob das die Kosten pro Schlüssel oder einmalige Kosten sind.
+
+## Das Problem „eine Maschine, viele Schlösser“
+
+Viele gingen davon aus, dass jeder Schlüssel einzeln angegriffen werden muss, sodass sich nur Adressen mit viel Geld lohnen würden. Laut Ruffing stützt nichts Öffentliches diese Annahme. Manche bekannte Angriffe auf ähnliche Mathematik arbeiten mit einer großen Vorab-Berechnung und knacken danach jeden Schlüssel günstig.
+
+„Das ist, als baue man eine Maschine, die eine Art von Schloss öffnet: Die Maschine zu bauen ist teuer, aber jedes Schloss dieser Art zu öffnen ist billig. In Bitcoin sind alle Schlüssel Schlösser derselben Art, weil sie alle dieselbe Kurve nutzen“, schrieb er. Funktioniere der neue Angriff so, gehe es nicht darum, ob eine Adresse 10 Millionen Dollar wert ist, sondern ob alle Coins mit offengelegten öffentlichen Schlüsseln zusammen die einmaligen Kosten wert sind. „Bei Kosten von Hunderten Millionen bis Milliarden Dollar sind sie es.“
+
+!figure:quote
+
+!mid_cta
+
+## Warum nicht auf einen Beweis warten?
+
+Die Labore haben keine Demonstration veröffentlicht. Bitcoin könne sie nicht dazu zwingen, sagt Ruffing, und Warten habe ein eigenes Risiko: „Wenn wir auf einen Beweis warten, entscheiden sie, wann Bitcoin migriert, nicht wir.“ Upgrades bei Bitcoin dauern lange. Ein Soft-Fork-Vorschlag muss diskutiert, geschrieben, vereinbart und aktiviert werden, danach müssen Wallets ihn unterstützen und Nutzer ihre Coins umziehen. Die meisten dieser Schritte ließen sich nicht abkürzen, sobald ein Angriff real ist, schrieb er.
+
+## Entwickler uneins über die Lösung
+
+Die Antworten im Forum zeigen breite Einigkeit über das Risiko, nicht aber über die Reaktion. Entwickler James O'Beirne schrieb, das Netzwerk könne eine existenzielle Bedrohung für secp256k1 nicht ausschließen, daher müsse die Abhängigkeit davon zuerst enden. Bitcoin-Core-Mitwirkender Sjors Provoost sagte, seine Sicht habe sich von „Quanten in einem Jahrzehnt“ zu einem möglichen „fatalen Bruch elliptischer Kurven in Monaten“ verschoben. Entwickler Shinobi stimmte zu, dass der schlimmste Fall existenziell sein könnte, warnte aber, eine Entweder-oder-Entscheidung auf Konsensebene fast ohne Fakten zu erzwingen, sei umstritten.
+
+Ruffing schrieb an einem Entwurf vom 7. Dezember für einen neuen Output-Typ mit hashbasierten SHRINCS-Signaturen und der größeren Kurve P-521 mit, den [wir hier erklärt haben](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026). Die Entwickler peilen Entwürfe von Bitcoin Improvement Proposals (BIP) für 2027 an, eine Aktivierung wäre frühestens 2028 möglich, berichtete [Crypto Briefing](L3). Nicht alle teilen den Alarm: Strategy-Verwaltungsratschef Michael Saylor schrieb am Samstag auf X, Bitcoins Kryptografie mit elliptischen Kurven „ist sicher“, so The Block.
+
+## Was das für Einsteiger bedeutet
+
+Für Ihre Bitcoin ändert sich heute nichts, und kein Upgrade ist fertig. Misstrauen Sie allen, die Ihnen raten, Ihre Coins über einen Link oder eine App, die Sie nicht selbst gesucht haben, zu „migrieren“ oder „quantensicher“ zu machen; Betrüger nutzen solche Schlagzeilen. Wer Coins bei einer großen Börse wie [Coinbase](REF) hält, sollte den offiziellen Mitteilungen der Börse folgen. Wer selbst verwahrt, sollte seine Wallet-Software aktuell halten und Adressen nicht wiederverwenden, denn bei einer Adresse, von der schon Coins gesendet wurden, liegt der öffentliche Schlüssel offen auf der Blockchain.
+
+## Worauf jetzt zu achten ist
+
+- Ob Anthropic oder OpenAI mehr dazu sagen, welche Kurven betroffen sind.
+- Ob aus dem Entwurf mit SHRINCS und P-521 formelle BIP-Entwürfe mit Code werden.
+- Wie sich Wallets und Börsen auf einen möglichen späteren Wechsel zu neuen Adresstypen vorbereiten.
+
+!soft: Mehr dazu: [was Anthropic und OpenAI am 5. Dezember über die Verschlüsselungsschwächen sagten](/articles/openai-anthropic-ai-found-encryption-weaknesses-bitcoin-rebounds-near-45000-dec-2026).
+
+!end_cta
+
+!disclosure

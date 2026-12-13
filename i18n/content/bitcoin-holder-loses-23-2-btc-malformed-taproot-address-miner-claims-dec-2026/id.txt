@@ -1,0 +1,60 @@
+title: Pemilik bitcoin kehilangan 23,2 BTC karena alamat Taproot yang salah format, dan penambang mengambil koinnya 45 jam kemudian
+page_title: 23,2 BTC hilang karena alamat salah format, diambil penambang
+description: Dompet dari tahun 2015 mengirim 23,2 BTC, sekitar 1,1 juta dolar, ke lima output dengan format alamat rusak yang bisa dibelanjakan siapa saja. Seorang penambang mengambil semuanya 45 jam kemudian.
+og_description: Pada 10 Desember, dompet bitcoin era 2015 mengirim 23,2 BTC ke lima output "bc1p" yang salah format dengan program 20 byte, bukan 32. Pada 12 Desember, seorang penambang mengambil semuanya di blok yang selebihnya kosong.
+label: Keamanan
+summary: Seorang pemilik bitcoin yang alamatnya sudah ada sejak 2015 mengirim 23,2 BTC, senilai sekitar 1,1 juta dolar, ke lima output yang dibuat dengan format alamat rusak tanpa kunci sama sekali. Penambang tak dikenal mengambil semua koin itu sekitar 45 jam kemudian, di blok tanpa transaksi pengguna lain.
+===
+
+Seorang pemilik bitcoin kehilangan <strong>23,2 BTC</strong>, senilai sekitar <strong>1,1 juta dolar</strong>, setelah sebuah dompet mengirim koin itu ke lima output dengan format alamat rusak yang bisa dibelanjakan siapa saja. Sekitar <strong>45 jam</strong> kemudian, penambang tak dikenal menyapu semua koin ke bloknya sendiri. Crypto Briefing memberitakan kasus ini pada Sabtu setelah kepala riset Galaxy Digital Alex Thorn menyorotinya, dan catatan publik blockchain di mempool.space mengonfirmasi detailnya.
+
+Tidak ada peretas yang mencuri kunci di sini, dan aturan Bitcoin berjalan persis seperti yang tertulis. Uang itu hilang karena output tujuannya tidak memiliki syarat pembelanjaan.
+
+!takeaways
+- Pada 10 Desember pukul 12.52 UTC, alamat yang pertama kali menerima dana pada Februari 2015 mengirim 23,21721198 BTC ke lima output di blok 979.548.
+- Setiap output tampak seperti alamat Taproot (berawalan "bc1p"), tetapi berisi program 20 byte, bukan 32 byte seperti yang disyaratkan Taproot.
+- Menurut aturan Bitcoin, output seperti itu tidak punya kunci, sehingga siapa pun bisa mengambilnya. Seorang penambang melakukannya pada 12 Desember pukul 10.02 UTC di blok 979.794, tanpa membayar biaya.
+- Transaksi bitcoin bersifat final. Tidak ada perusahaan atau layanan pelanggan yang bisa membatalkannya.
+
+!figure:timeline
+
+## Apa yang terjadi di blockchain
+
+[Transaksi pengiriman](L1) membelanjakan 10 input dari satu alamat lama (jenis yang berawalan "1") yang pertama kali menerima koin pada 15 Februari 2015. Transaksi itu membuat lima output sebesar 2,2, 3, 9, 9, dan sekitar 0,0172 BTC, total 23,21721198 BTC, dan membayar biaya 3.930 satoshi. Dengan harga bitcoin sekitar 48.200 dolar saat itu, koin tersebut bernilai kira-kira 1,1 juta dolar.
+
+[Transaksi pengambilan](L2) membelanjakan kelima output sekaligus dan mengirim seluruh 23,21721198 BTC ke alamat yang sama dengan penerima imbalan blok sebesar 3,125 BTC. Transaksi itu tidak memiliki tanda tangan dan tidak membayar biaya. Blok tersebut hanya berisi dua transaksi: imbalan penambang dan pengambilan itu. Pool penambangan di baliknya belum teridentifikasi.
+
+## Mengapa koin itu tidak punya kunci
+
+Alamat bitcoin memiliki beberapa versi. Alamat Taproot, yang berawalan "bc1p", adalah versi 1, dan [aturan Taproot](L4) hanya menetapkan cara membelanjakan output versi 1 yang programnya tepat 32 byte. Panjang lain dibiarkan terbuka untuk peningkatan di masa depan, yang dalam praktiknya berarti output tersebut tidak memiliki syarat pembelanjaan dan siapa pun bisa mengklaimnya.
+
+Kelima output ini memiliki program 20 byte. Alamatnya sepanjang 42 karakter, sedangkan alamat Taproot asli sepanjang 62 karakter. Node biasa tidak meneruskan transaksi yang membelanjakan output seperti itu, sehingga koin tersebut tidak tersentuh sampai seorang penambang memasukkan klaimnya sendiri langsung ke blok yang ia tambang, tanpa persaingan.
+
+!figure:compare
+
+!mid_cta
+
+Belum diketahui perangkat lunak dompet mana yang membuat transaksi itu atau mengapa menghasilkan panjang yang salah, dan pemiliknya belum berkomentar secara publik. [Crypto Briefing](L3) menyebutnya sebagai bug dompet. Kasus ini terjadi di minggu yang sama ketika Ledger meminta sebagian pengguna versi lama aplikasi Bitcoin-nya memindahkan dana dari alamat Taproot, sebuah celah berbeda dalam penanganan kunci.
+
+## Artinya bagi pemula
+
+Menyimpan sendiri memberi kendali penuh, sekaligus tanggung jawab penuh. Kesalahan pada alamat atau perangkat lunak dompet tidak bisa dibatalkan, bahkan bagi pemilik dengan pengalaman satu dekade. Beberapa kebiasaan bisa menurunkan risiko:
+
+- Gunakan perangkat lunak dompet yang dikenal dan selalu diperbarui, dan periksa alamat di layar perangkat Anda sebelum menyetujui pengiriman.
+- Kirim jumlah uji kecil terlebih dahulu saat pindah ke dompet baru atau jenis alamat baru, dan pastikan dana itu tiba dan bisa dibelanjakan.
+- Waspadai apa pun yang terlihat tidak biasa, misalnya alamat yang jauh lebih pendek daripada alamat lain dengan jenis yang sama.
+- Abaikan orang asing yang menawarkan untuk "memulihkan" koin yang hilang. Transaksi yang sudah dikonfirmasi tidak bisa dibatalkan, dan tawaran seperti itu adalah penipuan yang umum.
+
+Jika mengelola kunci dan alamat terasa terlalu rumit untuk saat ini, banyak pemula memulai dengan exchange besar yang teregulasi seperti [Coinbase](REF), yang menangani penyimpanan untuk Anda, meski ada kompromi tersendiri.
+
+## Yang perlu dipantau
+
+- Apakah pemiliknya atau pembuat dompet menjelaskan apa yang membuat output salah format itu.
+- Apakah dompet lain menambahkan pemeriksaan yang memblokir pengiriman ke alamat versi 1 yang tidak standar.
+- Apakah output serupa muncul lagi di blockchain.
+
+!soft: Terkait: [celah Taproot di Ledger dan alasan Ledger meminta sebagian pengguna memindahkan dana](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

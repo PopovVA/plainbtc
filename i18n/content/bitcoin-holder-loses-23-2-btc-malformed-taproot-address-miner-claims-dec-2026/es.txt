@@ -1,0 +1,60 @@
+title: Un tenedor de bitcoin pierde 23,2 BTC por una dirección Taproot mal formada y un minero se queda con las monedas 45 horas después
+page_title: 23,2 BTC perdidos por una dirección mal formada y tomados por un minero
+description: Una billetera de 2015 envió 23,2 BTC, unos 1,1 millones de dólares, a cinco salidas con un formato de dirección roto que cualquiera podía gastar. Un minero se lo llevó todo 45 horas después.
+og_description: El 10 de diciembre, una billetera de bitcoin de 2015 envió 23,2 BTC a cinco salidas "bc1p" mal formadas, con programas de 20 bytes en lugar de 32. El 12 de diciembre, un minero se quedó con todo en un bloque por lo demás vacío.
+label: Seguridad
+summary: Un tenedor de bitcoin cuya dirección data de 2015 envió 23,2 BTC, por valor de unos 1,1 millones de dólares, a cinco salidas creadas con un formato de dirección roto que no tenía ninguna cerradura. Un minero desconocido se quedó con todas las monedas unas 45 horas después, en un bloque sin otras transacciones de usuarios.
+===
+
+Un tenedor de bitcoin perdió <strong>23,2 BTC</strong>, por valor de unos <strong>1,1 millones de dólares</strong>, después de que una billetera enviara las monedas a cinco salidas con un formato de dirección roto que cualquiera podía gastar. Unas <strong>45 horas</strong> después, un minero desconocido se llevó todas las monedas a su propio bloque. Crypto Briefing informó del caso el sábado después de que Alex Thorn, jefe de investigación de Galaxy Digital, lo señalara, y el registro público de la blockchain en mempool.space confirma los detalles.
+
+Aquí ningún hacker robó una clave, y las reglas de Bitcoin funcionaron tal como están escritas. El dinero se perdió porque las salidas a las que se envió no tenían condiciones de gasto.
+
+!takeaways
+- El 10 de diciembre a las 12:52 UTC, una dirección que recibió fondos por primera vez en febrero de 2015 envió 23,21721198 BTC a cinco salidas en el bloque 979.548.
+- Cada salida parecía una dirección Taproot (empezaba por "bc1p"), pero llevaba un programa de 20 bytes en lugar de los 32 bytes que exige Taproot.
+- Según las reglas de Bitcoin, una salida así no tiene cerradura, de modo que cualquiera puede tomarla. Un minero lo hizo el 12 de diciembre a las 10:02 UTC en el bloque 979.794, sin pagar comisión.
+- Las transacciones de bitcoin son definitivas. No hay ninguna empresa ni servicio de atención que pueda revertir esto.
+
+!figure:timeline
+
+## Qué pasó en la blockchain
+
+La [transacción de envío](L1) gastó 10 entradas de una única dirección antigua (de las que empiezan por "1") que recibió monedas por primera vez el 15 de febrero de 2015. Creó cinco salidas de 2,2, 3, 9, 9 y unos 0,0172 BTC, en total 23,21721198 BTC, y pagó una comisión de 3.930 satoshis. Con bitcoin a unos 48.200 dólares en ese momento, las monedas valían aproximadamente 1,1 millones de dólares.
+
+La [transacción de reclamo](L2) gastó las cinco salidas a la vez y envió los 23,21721198 BTC completos a la misma dirección que cobró la recompensa del bloque de 3,125 BTC. No tenía firmas ni pagó comisión. El bloque solo contenía dos transacciones: la recompensa del minero y el reclamo. No se ha identificado el pool de minería que lo produjo.
+
+## Por qué las monedas no tenían cerradura
+
+Las direcciones de bitcoin tienen versiones. Las direcciones Taproot, que empiezan por "bc1p", son de la versión 1, y las [reglas de Taproot](L4) solo definen cómo gastar una salida de versión 1 cuyo programa mide exactamente 32 bytes. Cualquier otra longitud se deja abierta para futuras mejoras, lo que en la práctica significa que la salida no tiene condiciones de gasto y cualquiera puede reclamarla.
+
+Estas cinco salidas tenían programas de 20 bytes. Sus direcciones tenían 42 caracteres, mientras que una dirección Taproot real tiene 62. Los nodos normales no retransmiten transacciones que gastan salidas así, por lo que las monedas quedaron intactas hasta que un minero incluyó su propio reclamo directamente en un bloque que minó, sin competencia.
+
+!figure:compare
+
+!mid_cta
+
+No se sabe qué software de billetera creó la transacción ni por qué produjo una longitud incorrecta, y el propietario no ha hecho comentarios públicos. [Crypto Briefing](L3) lo describió como un fallo de billetera. El caso llega la misma semana en que Ledger pidió a algunos usuarios de versiones antiguas de su app de Bitcoin que movieran fondos de direcciones Taproot, un fallo distinto en el manejo de las claves.
+
+## Qué significa para principiantes
+
+La autocustodia te da el control total, y también toda la responsabilidad. Un error en una dirección o en el software de la billetera no se puede deshacer, ni siquiera para alguien con una década de experiencia. Algunos hábitos reducen el riesgo:
+
+- Usa software de billetera conocido y actualizado y revisa la dirección en la pantalla de tu dispositivo antes de aprobar un envío.
+- Envía primero una cantidad pequeña de prueba cuando pases a una billetera nueva o a un tipo de dirección nuevo, y confirma que llega y que se puede gastar.
+- Desconfía de cualquier cosa que parezca inusual, como una dirección mucho más corta que otras del mismo tipo.
+- Ignora a desconocidos que ofrezcan "recuperar" monedas perdidas. Las transacciones confirmadas no se pueden revertir y esas ofertas son una estafa habitual.
+
+Si gestionar claves y direcciones te parece demasiado por ahora, muchos principiantes empiezan con un exchange grande y regulado como [Coinbase](REF), que se encarga de la custodia por ti, aunque eso tiene sus propias desventajas.
+
+## Qué vigilar ahora
+
+- Si el propietario o algún fabricante de billeteras explica qué creó las salidas mal formadas.
+- Si otras billeteras añaden controles que bloqueen envíos a direcciones de versión 1 no estándar.
+- Si aparecen más salidas como estas en la blockchain.
+
+!soft: Relacionado: [el fallo de Taproot de Ledger y por qué pidió a algunos usuarios mover sus fondos](/articles/ledger-taproot-flaw-older-bitcoin-app-move-funds-1211-btc-dec-2026).
+
+!end_cta
+
+!disclosure

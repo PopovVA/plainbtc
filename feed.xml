@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Bitcoin cryptographer Tim Ruffing says moving off secp256k1 "has to be Bitcoin's top priority"</title>
+      <link>https://plainbtc.com/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Tim Ruffing, who helped bring Schnorr signatures to Bitcoin, says the elliptic-curve weakness reported by two AI labs could be much worse than popular estimates and that moving off Bitcoin's curve, secp256k1, has to come first. Nothing changes for holders today.</description>
+    </item>
+    <item>
+      <title>Bitcoin holder loses 23.2 BTC to a malformed Taproot address, and a miner claims the coins 45 hours later</title>
+      <link>https://plainbtc.com/articles/bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>A bitcoin holder whose address dates back to 2015 sent 23.2 BTC, worth about $1.1 million, to five outputs built in a broken address format that had no lock at all. An unknown miner claimed every coin about 45 hours later, in a block with no other user transactions.</description>
+    </item>
+    <item>
       <title>Hacker nets $5.19 million from Solana protocol Hylo in 12 seconds as its hyUSD stablecoin loses its peg</title>
       <link>https://plainbtc.com/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026</guid>

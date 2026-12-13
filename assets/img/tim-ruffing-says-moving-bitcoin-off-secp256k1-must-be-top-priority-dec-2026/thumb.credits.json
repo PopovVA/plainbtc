@@ -1,0 +1,28 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Delving Bitcoin: Why Bitcoin needs to move off secp256k1 quickly",
+      "license": "Facts and quote cited",
+      "url": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588",
+      "credit": "Tim Ruffing / Delving Bitcoin"
+    },
+    {
+      "file": "Crypto Briefing: Bitcoin developer Tim Ruffing says moving off secp256k1 should be a priority",
+      "license": "Facts cited",
+      "url": "https://cryptobriefing.com/tim-ruffing-bitcoin-secp256k1-migration-priority/",
+      "credit": "Crypto Briefing"
+    }
+  ],
+  "note": "Editorial drawing by PlainBTC (curve plot of the public secp256k1 equation, generic locks; no logos).",
+  "slug": "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026",
+  "generated": "2026-12-13T00:06Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

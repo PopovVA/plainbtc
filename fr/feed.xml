@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Le cryptographe de Bitcoin Tim Ruffing estime que quitter secp256k1 « doit être la priorité absolue de Bitcoin »</title>
+      <link>https://plainbtc.com/fr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/fr/articles/tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sécurité</category>
+      <description>Tim Ruffing, qui a contribué à introduire les signatures Schnorr dans Bitcoin, estime que la faiblesse des courbes elliptiques signalée par deux laboratoires d'IA pourrait être bien pire que les estimations courantes et que quitter la courbe de Bitcoin, secp256k1, doit passer en premier. Rien ne change aujourd'hui pour les détenteurs.</description>
+    </item>
+    <item>
+      <title>Un détenteur de bitcoin perd 23,2 BTC à cause d'une adresse Taproot mal formée, et un mineur récupère les fonds 45 heures plus tard</title>
+      <link>https://plainbtc.com/fr/articles/bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/fr/articles/bitcoin-holder-loses-23-2-btc-malformed-taproot-address-miner-claims-dec-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sécurité</category>
+      <description>Un détenteur de bitcoin dont l'adresse remonte à 2015 a envoyé 23,2 BTC, d'une valeur d'environ 1,1 million de dollars, vers cinq sorties créées dans un format d'adresse défectueux, sans aucun verrou. Un mineur inconnu a récupéré tous les bitcoins environ 45 heures plus tard, dans un bloc sans autre transaction d'utilisateur.</description>
+    </item>
+    <item>
       <title>Un pirate empoche 5,19 millions de dollars sur le protocole Hylo de Solana en 12 secondes, et le stablecoin hyUSD perd sa parité</title>
       <link>https://plainbtc.com/fr/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/fr/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026</guid>
