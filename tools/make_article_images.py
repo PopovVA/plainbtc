@@ -10713,6 +10713,8 @@ def build_malformed_taproot_dec12():
 BUILDERS = {
     "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": "btcwk1214",
     "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026": "cfx1214",
+    "strategy-buys-500-bitcoin-47590-raises-preferred-buyback-limit-to-5-billion-dec-2026": "mstr1214",
+    "bitcoin-slips-below-47000-worst-december-since-2013-ecb-boe-boj-rate-hikes-dec-2026": "btcdec1214",
     "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026": "casc1213",
     "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026": "baby1213",
     "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": "kdac1213",
@@ -12030,6 +12032,144 @@ def build_conflux_halt_dec14():
 
 
 
+
+MSTR1214_SLUG = "strategy-buys-500-bitcoin-47590-raises-preferred-buyback-limit-to-5-billion-dec-2026"
+BTCDEC14_SLUG = "bitcoin-slips-below-47000-worst-december-since-2013-ecb-boe-boj-rate-hikes-dec-2026"
+
+
+def build_mstr_500_dec14():
+    """Weekly bitcoin purchases from Strategy's Form 8-K filings (Oct. 12 to Dec. 13, 2026; the first eight weeks as in
+    the Dec. 7 chart, plus 500 BTC at $47,590 from the Dec. 14 8-K) + fact card from the Dec. 14 8-K."""
+    d = OUT / MSTR1214_SLUG
+    weeks = ["Oct 12-18", "Oct 19-25", "Oct 26-\nNov 1", "Nov 2-8", "Nov 9-15", "Nov 16-22", "Nov 23-29", "Nov 30-\nDec 6", "Dec 7-13"]
+    btc = [267, 0, 811, 1036, 485, 457, 1195, 500, 500]
+    avg = [82900, None, 80846, 79012, 68887, 64898, 59842, 48270, 47590]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Strategy's weekly bitcoin purchases and average price paid (Form 8-K filings)")
+    ax.set_axisbelow(True)
+    cols = ["#64748b"] * 8 + ["#f7931a"]
+    bars = ax.bar(weeks, btc, color=cols, width=0.58, edgecolor="#0b1630")
+    for b_, v, a in zip(bars, btc, avg):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + 25, f"{v:,} BTC" if v else "none", ha="center", va="bottom", color="#e2e8f0", fontsize=11.5, fontweight="bold")
+        if a:
+            ax.text(x, max(v, 0) + 105, f"avg ${a:,}", ha="center", va="bottom", color="#94a3b8", fontsize=9.5)
+    ax.set_ylim(0, 1450)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_ylabel("BTC bought per week", color="#94a3b8")
+    ax.tick_params(axis="x", labelsize=9.5, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-strategy-weekly-btc-buys-oct-12-dec-13-2026")
+    fact = make_fact_card(
+        d / "fact-strategy-307-million-strc-vs-23-8-million-btc",
+        "Strategy Form 8-K · Dec. 14, 2026",
+        "$307.2M vs $23.8M",
+        "Spent on STRC preferred buybacks vs on 500 BTC last week. Preferred buyback limit raised from $4.0B to $5.0B; holdings 853,500 BTC",
+        footer="Source: Strategy Inc, Form 8-K filed with the SEC, Dec. 14, 2026",
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of Strategy's weekly bitcoin purchases from its SEC filings: 267 BTC at an average of $82,900 in Oct. 12-18, none in Oct. 19-25, 811 BTC at $80,846, 1,036 BTC at $79,012, 485 BTC at $68,887, 457 BTC at $64,898, 1,195 BTC at $59,842, 500 BTC at $48,270 in Nov. 30 to Dec. 6, and 500 BTC at $47,590 in Dec. 7-13", {
+            "es": "Gráfico de barras de las compras semanales de bitcoin de Strategy según sus informes a la SEC: 267 BTC a un promedio de 82.900 dólares del 12 al 18 de octubre, ninguna del 19 al 25 de octubre, 811 BTC a 80.846, 1.036 BTC a 79.012, 485 BTC a 68.887, 457 BTC a 64.898, 1.195 BTC a 59.842, 500 BTC a 48.270 del 30 de noviembre al 6 de diciembre y 500 BTC a 47.590 dólares del 7 al 13 de diciembre",
+            "pt": "Gráfico de barras das compras semanais de bitcoin da Strategy segundo seus registros na SEC: 267 BTC a uma média de US$ 82.900 de 12 a 18 de outubro, nenhuma de 19 a 25 de outubro, 811 BTC a 80.846, 1.036 BTC a 79.012, 485 BTC a 68.887, 457 BTC a 64.898, 1.195 BTC a 59.842, 500 BTC a 48.270 de 30 de novembro a 6 de dezembro e 500 BTC a US$ 47.590 de 7 a 13 de dezembro",
+            "fr": "Graphique en barres des achats hebdomadaires de bitcoins de Strategy selon ses déclarations à la SEC : 267 BTC à 82 900 dollars en moyenne du 12 au 18 octobre, aucun du 19 au 25 octobre, 811 BTC à 80 846, 1 036 BTC à 79 012, 485 BTC à 68 887, 457 BTC à 64 898, 1 195 BTC à 59 842, 500 BTC à 48 270 du 30 novembre au 6 décembre et 500 BTC à 47 590 dollars du 7 au 13 décembre",
+            "de": "Balkendiagramm der wöchentlichen Bitcoin-Käufe von Strategy laut SEC-Meldungen: 267 BTC zu durchschnittlich 82.900 Dollar vom 12. bis 18. Oktober, keine vom 19. bis 25. Oktober, 811 BTC zu 80.846, 1.036 BTC zu 79.012, 485 BTC zu 68.887, 457 BTC zu 64.898, 1.195 BTC zu 59.842, 500 BTC zu 48.270 vom 30. November bis 6. Dezember und 500 BTC zu 47.590 Dollar vom 7. bis 13. Dezember",
+            "ru": "Столбчатая диаграмма еженедельных покупок биткоина компанией Strategy по отчётам в SEC: 267 BTC по средней цене $82 900 с 12 по 18 октября, ни одной с 19 по 25 октября, 811 BTC по $80 846, 1036 BTC по $79 012, 485 BTC по $68 887, 457 BTC по $64 898, 1195 BTC по $59 842, 500 BTC по $48 270 с 30 ноября по 6 декабря и 500 BTC по $47 590 с 7 по 13 декабря",
+            "tr": "Strategy'nin SEC bildirimlerine göre haftalık bitcoin alımlarını gösteren çubuk grafik: 12-18 Ekim'de ortalama 82.900 dolardan 267 BTC, 19-25 Ekim'de alım yok, 80.846'dan 811 BTC, 79.012'den 1.036 BTC, 68.887'den 485 BTC, 64.898'den 457 BTC, 59.842'den 1.195 BTC, 30 Kasım-6 Aralık'ta 48.270'ten 500 BTC ve 7-13 Aralık'ta 47.590 dolardan 500 BTC",
+            "id": "Grafik batang pembelian bitcoin mingguan Strategy menurut laporan ke SEC: 267 BTC dengan rata-rata 82.900 dolar pada 12-18 Oktober, tidak ada pada 19-25 Oktober, 811 BTC di 80.846, 1.036 BTC di 79.012, 485 BTC di 68.887, 457 BTC di 64.898, 1.195 BTC di 59.842, 500 BTC di 48.270 pada 30 November sampai 6 Desember, dan 500 BTC di 47.590 dolar pada 7-13 Desember",
+            "ja": "SECへの届出に基づくStrategyの週ごとのビットコイン購入の棒グラフ：10月12〜18日に平均82,900ドルで267 BTC、10月19〜25日は購入なし、80,846ドルで811 BTC、79,012ドルで1,036 BTC、68,887ドルで485 BTC、64,898ドルで457 BTC、59,842ドルで1,195 BTC、11月30日〜12月6日に48,270ドルで500 BTC、12月7〜13日に47,590ドルで500 BTC",
+            "ko": "SEC 공시에 따른 스트래티지의 주간 비트코인 매입 막대그래프: 10월 12~18일 평균 82,900달러에 267 BTC, 10월 19~25일 매입 없음, 80,846달러에 811 BTC, 79,012달러에 1,036 BTC, 68,887달러에 485 BTC, 64,898달러에 457 BTC, 59,842달러에 1,195 BTC, 11월 30일~12월 6일 48,270달러에 500 BTC, 12월 7~13일 47,590달러에 500 BTC",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Strategy Inc Form 8-K filings (SEC), Oct. 19 to Dec. 14, 2026")},
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: last week Strategy spent $307.2 million on STRC preferred stock buybacks and $23.8 million on 500 BTC; its preferred buyback limit was raised from $4.0 billion to $5.0 billion and it holds 853,500 BTC", {
+            "es": "Tarjeta: la semana pasada Strategy gastó 307,2 millones de dólares en recompras de acciones preferentes STRC y 23,8 millones en 500 BTC; su límite de recompra de preferentes subió de 4.000 a 5.000 millones de dólares y tiene 853.500 BTC",
+            "pt": "Cartão: na semana passada a Strategy gastou US$ 307,2 milhões em recompras de ações preferenciais STRC e US$ 23,8 milhões em 500 BTC; seu limite de recompra de preferenciais subiu de US$ 4,0 bilhões para US$ 5,0 bilhões e ela tem 853.500 BTC",
+            "fr": "Encadré : la semaine dernière, Strategy a consacré 307,2 millions de dollars au rachat d'actions privilégiées STRC et 23,8 millions à 500 BTC ; sa limite de rachat de titres privilégiés passe de 4,0 à 5,0 milliards de dollars et elle détient 853 500 BTC",
+            "de": "Faktenkarte: Strategy gab letzte Woche 307,2 Millionen Dollar für Rückkäufe von STRC-Vorzugsaktien und 23,8 Millionen Dollar für 500 BTC aus; das Limit für Vorzugsaktien-Rückkäufe stieg von 4,0 auf 5,0 Milliarden Dollar, der Bestand liegt bei 853.500 BTC",
+            "ru": "Карточка: на прошлой неделе Strategy потратила $307,2 млн на выкуп привилегированных акций STRC и $23,8 млн на 500 BTC; лимит выкупа привилегированных акций повышен с $4,0 млрд до $5,0 млрд, у компании 853 500 BTC",
+            "tr": "Kart: Strategy geçen hafta STRC imtiyazlı hisse geri alımlarına 307,2 milyon dolar, 500 BTC'ye 23,8 milyon dolar harcadı; imtiyazlı hisse geri alım limiti 4,0 milyar dolardan 5,0 milyar dolara çıkarıldı ve şirketin 853.500 BTC'si var",
+            "id": "Kartu fakta: pekan lalu Strategy menghabiskan 307,2 juta dolar untuk membeli kembali saham preferen STRC dan 23,8 juta dolar untuk 500 BTC; batas pembelian kembali saham preferennya dinaikkan dari 4,0 miliar menjadi 5,0 miliar dolar dan perusahaan memegang 853.500 BTC",
+            "ja": "ファクトカード：Strategyは先週、STRC優先株の買い戻しに3億720万ドル、500 BTCに2,380万ドルを支出。優先株買い戻し枠は40億ドルから50億ドルに拡大、保有は853,500 BTC",
+            "ko": "팩트 카드: 스트래티지는 지난주 STRC 우선주 매입에 3억 720만 달러, 500 BTC에 2,380만 달러를 썼으며, 우선주 매입 한도를 40억 달러에서 50억 달러로 늘렸고 853,500 BTC를 보유",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Strategy Inc, Form 8-K, Dec. 14, 2026")},
+    ]
+
+
+def build_btc_december_dec14():
+    """Coinbase BTC-USD daily closes Nov. 30 to Dec. 13, 2026 (frozen JSON tools/data/coinbase-BTCUSD-1d-nov30-dec13-2026.json)
+    plus the 13:00 UTC hourly candle close on Dec. 14 (tools/data/coinbase-BTCUSD-1h-dec14-2026.json, $46,857.78) +
+    timeline card of this week's macro events (Cointelegraph, Dec. 14, 2026)."""
+    import datetime as _dt
+    d = OUT / BTCDEC14_SLUG
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1d-nov30-dec13-2026.json").read_text()))
+    hr = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec14-2026.json").read_text()))
+    xs = [_dt.datetime.fromtimestamp(r[0], _dt.UTC) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    last = hr[-1]
+    xs.append(_dt.datetime.fromtimestamp(last[0] + 3600, _dt.UTC).replace(hour=0) + _dt.timedelta(hours=14))
+    ys.append(float(last[4]))
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin in December 2026: daily closes on Coinbase (BTC-USD)")
+    ax.plot(xs[:-1], ys[:-1], color="#f7931a", lw=3, marker="o", ms=5)
+    ax.plot(xs[-2:], ys[-2:], color="#f7931a", lw=2.5, ls=":", marker="o", ms=7)
+    ax.axhline(ys[0], color="#94a3b8", lw=1.2, ls="--")
+    ax.text(xs[2], ys[0] + 500, f"Nov. 30 close ${ys[0]:,.2f}", color="#cbd5e1", fontsize=11)
+    i_lo = 5
+    ax.annotate("Dec. 5 intraday low\n$40,787.96", xy=(xs[i_lo], ys[i_lo]), xytext=(xs[i_lo], 41600), color="#fca5a5", fontsize=10.5, ha="center")
+    ax.annotate(f"Dec. 14, 14:00 UTC\n${ys[-1]:,.2f}  ({(ys[-1] / ys[0] - 1) * 100:.1f}% in December)", xy=(xs[-1], ys[-1]), xytext=(xs[-1] - _dt.timedelta(days=4.6), 53500),
+                color="#e2e8f0", fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.set_ylim(40000, 62500)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    import matplotlib.dates as mdates
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-december-2026-daily-closes-coinbase")
+    tl = make_timeline_card(
+        d / "timeline-macro-week-dec-15-18-2026",
+        "This week's big events for markets",
+        [("Tue Dec 15", "U.S. producer prices for November; forecast -0.2% month on month", (59, 130, 246)),
+         ("Thu Dec 17", "Rate decisions: European Central Bank and Bank of England, hikes expected", ORANGE),
+         ("Fri Dec 18", "Bank of Japan decision; hike widely expected, guidance in focus", (239, 68, 68))],
+        footer="Source: Cointelegraph, Dec. 14, 2026 (consensus expectations)",
+        margin=230, wrap_w=330,
+    )
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's daily closes on Coinbase in December 2026: from a Nov. 30 close of $59,539.50 it fell to $43,021.46 on Dec. 5 after an intraday low of $40,787.96, rose to $50,438.99 on Dec. 9 and stood at $46,857.78 at 14:00 UTC on Dec. 14, down 21.3% for the month", {
+            "es": "Gráfico de líneas con los cierres diarios de bitcoin en Coinbase en diciembre de 2026: desde un cierre de 59.539,50 dólares el 30 de noviembre cayó a 43.021,46 el 5 de diciembre tras un mínimo intradía de 40.787,96, subió a 50.438,99 el 9 de diciembre y estaba en 46.857,78 dólares a las 14:00 UTC del 14 de diciembre, un 21,3 % menos en el mes",
+            "pt": "Gráfico de linhas com os fechamentos diários do bitcoin na Coinbase em dezembro de 2026: de um fechamento de US$ 59.539,50 em 30 de novembro caiu para 43.021,46 em 5 de dezembro após mínima intradiária de 40.787,96, subiu para 50.438,99 em 9 de dezembro e estava em US$ 46.857,78 às 14:00 UTC de 14 de dezembro, queda de 21,3% no mês",
+            "fr": "Graphique linéaire des clôtures quotidiennes du bitcoin sur Coinbase en décembre 2026 : depuis une clôture à 59 539,50 dollars le 30 novembre, il est tombé à 43 021,46 le 5 décembre après un plus bas intrajournalier de 40 787,96, est remonté à 50 438,99 le 9 décembre et valait 46 857,78 dollars à 14 h UTC le 14 décembre, soit 21,3 % de baisse sur le mois",
+            "de": "Liniendiagramm der täglichen Bitcoin-Schlusskurse auf Coinbase im Dezember 2026: vom Schlusskurs von 59.539,50 Dollar am 30. November fiel er nach einem Tagestief von 40.787,96 auf 43.021,46 am 5. Dezember, stieg am 9. Dezember auf 50.438,99 und lag am 14. Dezember um 14:00 UTC bei 46.857,78 Dollar, 21,3 % unter dem Monatsanfang",
+            "ru": "Линейный график дневных закрытий биткоина на Coinbase в декабре 2026 года: после закрытия 30 ноября на $59 539,50 он упал до $43 021,46 5 декабря при внутридневном минимуме $40 787,96, поднялся до $50 438,99 9 декабря и стоил $46 857,78 в 14:00 UTC 14 декабря, на 21,3 % ниже начала месяца",
+            "tr": "Bitcoin'in Aralık 2026'da Coinbase'deki günlük kapanışlarını gösteren çizgi grafik: 30 Kasım'daki 59.539,50 dolarlık kapanıştan, gün içinde 40.787,96'ya indikten sonra 5 Aralık'ta 43.021,46'ya düştü, 9 Aralık'ta 50.438,99'a çıktı ve 14 Aralık'ta 14:00 UTC'de 46.857,78 dolardaydı; ayda yüzde 21,3 düşüş",
+            "id": "Grafik garis penutupan harian bitcoin di Coinbase pada Desember 2026: dari penutupan 59.539,50 dolar pada 30 November turun ke 43.021,46 pada 5 Desember setelah titik terendah harian 40.787,96, naik ke 50.438,99 pada 9 Desember dan berada di 46.857,78 dolar pada pukul 14.00 UTC 14 Desember, turun 21,3% dalam sebulan",
+            "ja": "2026年12月のCoinbaseにおけるビットコイン日次終値の折れ線グラフ：11月30日の終値59,539.50ドルから、12月5日に日中安値40,787.96ドルを付けて43,021.46ドルで引け、12月9日に50,438.99ドルまで戻し、12月14日14時（UTC）には46,857.78ドルと月初比21.3％安",
+            "ko": "2026년 12월 코인베이스 비트코인 일별 종가 선 그래프: 11월 30일 종가 59,539.50달러에서 12월 5일 장중 저점 40,787.96달러를 찍고 43,021.46달러로 마감했고, 12월 9일 50,438.99달러로 반등한 뒤 12월 14일 14시(UTC) 46,857.78달러로 월초 대비 21.3% 하락",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Coinbase Exchange BTC-USD daily candles Nov. 30 to Dec. 13 and hourly close at 14:00 UTC Dec. 14, 2026")},
+        {"id": "week", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline of this week's market events: Tuesday, Dec. 15, U.S. producer prices for November with a forecast of minus 0.2% month on month; Thursday, Dec. 17, rate decisions by the European Central Bank and the Bank of England, both expected to hike; Friday, Dec. 18, the Bank of Japan's decision, with a hike widely expected", {
+            "es": "Cronología de los eventos de mercado de esta semana: martes 15 de diciembre, precios al productor de EE. UU. de noviembre con un pronóstico de menos 0,2 % mensual; jueves 17 de diciembre, decisiones de tipos del Banco Central Europeo y del Banco de Inglaterra, de los que se esperan subidas; viernes 18 de diciembre, decisión del Banco de Japón, con una subida ampliamente esperada",
+            "pt": "Linha do tempo dos eventos de mercado desta semana: terça-feira, 15 de dezembro, preços ao produtor dos EUA de novembro com previsão de menos 0,2% no mês; quinta-feira, 17 de dezembro, decisões de juros do Banco Central Europeu e do Banco da Inglaterra, ambos com alta esperada; sexta-feira, 18 de dezembro, decisão do Banco do Japão, com alta amplamente esperada",
+            "fr": "Calendrier des événements de marché de la semaine : mardi 15 décembre, prix à la production américains de novembre, prévision de moins 0,2 % sur un mois ; jeudi 17 décembre, décisions de taux de la Banque centrale européenne et de la Banque d'Angleterre, toutes deux attendues en hausse ; vendredi 18 décembre, décision de la Banque du Japon, une hausse étant largement attendue",
+            "de": "Zeitleiste der Marktereignisse dieser Woche: Dienstag, 15. Dezember, US-Erzeugerpreise für November mit einer Prognose von minus 0,2 % zum Vormonat; Donnerstag, 17. Dezember, Zinsentscheide der Europäischen Zentralbank und der Bank of England, bei beiden wird eine Erhöhung erwartet; Freitag, 18. Dezember, Entscheidung der Bank of Japan, eine Erhöhung gilt als weitgehend erwartet",
+            "ru": "Хронология событий недели: вторник, 15 декабря, индекс цен производителей США за ноябрь с прогнозом минус 0,2 % за месяц; четверг, 17 декабря, решения по ставкам Европейского центрального банка и Банка Англии, от обоих ждут повышения; пятница, 18 декабря, решение Банка Японии, повышение широко ожидается",
+            "tr": "Bu haftanın piyasa olaylarının zaman çizelgesi: 15 Aralık Salı, ABD'nin kasım ayı üretici fiyatları, aylık yüzde eksi 0,2 beklentisi; 17 Aralık Perşembe, Avrupa Merkez Bankası ve İngiltere Merkez Bankası faiz kararları, ikisinde de artış bekleniyor; 18 Aralık Cuma, Japonya Merkez Bankası kararı, artış geniş ölçüde bekleniyor",
+            "id": "Linimasa peristiwa pasar pekan ini: Selasa, 15 Desember, harga produsen AS untuk November dengan perkiraan minus 0,2% secara bulanan; Kamis, 17 Desember, keputusan suku bunga Bank Sentral Eropa dan Bank of England, keduanya diperkirakan naik; Jumat, 18 Desember, keputusan Bank of Japan, kenaikan sudah banyak diperkirakan",
+            "ja": "今週の市場イベントのタイムライン：12月15日（火）米国11月の生産者物価（前月比マイナス0.2％予想）、12月17日（木）欧州中央銀行とイングランド銀行の金利決定（いずれも利上げ予想）、12月18日（金）日本銀行の決定（利上げが広く予想）",
+            "ko": "이번 주 시장 일정 타임라인: 12월 15일(화) 미국 11월 생산자물가(전월 대비 -0.2% 예상), 12월 17일(목) 유럽중앙은행과 영란은행 금리 결정(둘 다 인상 예상), 12월 18일(금) 일본은행 결정(인상이 널리 예상됨)",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Cointelegraph, Dec. 14, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -12038,7 +12178,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btcwk1214":
+    if key == "mstr1214":
+        figs = build_mstr_500_dec14()
+    elif key == "btcdec1214":
+        figs = build_btc_december_dec14()
+    elif key == "btcwk1214":
         figs = build_btc_weekly_close_dec14()
     elif key == "cfx1214":
         figs = build_conflux_halt_dec14()

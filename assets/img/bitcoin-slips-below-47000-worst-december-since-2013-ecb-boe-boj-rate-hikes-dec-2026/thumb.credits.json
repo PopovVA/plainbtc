@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD daily and hourly candles",
+      "license": "Public market data",
+      "url": "https://exchange.coinbase.com/trade/BTC-USD",
+      "credit": "Coinbase Exchange"
+    },
+    {
+      "file": "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week",
+      "license": "Facts cited",
+      "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week",
+      "credit": "Cointelegraph"
+    },
+    {
+      "file": "alternative.me Crypto Fear & Greed Index",
+      "license": "Public index",
+      "url": "https://alternative.me/crypto/fear-and-greed-index/",
+      "credit": "alternative.me"
+    }
+  ],
+  "note": "Area chart from Coinbase market data and editorial tiles by PlainBTC; no logos or photos.",
+  "slug": "bitcoin-slips-below-47000-worst-december-since-2013-ecb-boe-boj-rate-hikes-dec-2026",
+  "generated": "2026-12-14T14:08Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

@@ -7197,9 +7197,108 @@ def thumb_conflux_chain_stall():
 
 
 
+def thumb_mstr_cost_vs_value_dec14():
+    """Dark teal 'paid vs worth' board from Strategy's Form 8-K (Dec. 14, 2026): 853,500 BTC bought for $64.35B
+    (avg $75,392) vs about $40.0B at Coinbase's BTC-USD hourly close of $46,857.78 at 14:00 UTC Dec. 14 (frozen JSON
+    tools/data/coinbase-BTCUSD-1h-dec14-2026.json); tiles: 500 BTC at $47,590, $307.2M STRC buybacks, buyback limit
+    $4.0B to $5.0B. Strategy logo (Wikimedia Commons)."""
+    hr = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec14-2026.json").read_text()))
+    px = float(hr[-1][4])
+    worth = 853500 * px / 1e9
+    logo = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/3/3e/Strategy_logo_%282025%29.svg", CACHE/"strategy-logo-2025.svg")).convert("RGBA")
+    base = gradient_bg(top=(8, 52, 56), bottom=(4, 20, 24))
+    d = Draw(base)
+    ink, mute, teal, orange, red = (236, 254, 255), (153, 206, 210), (94, 234, 212), (247, 147, 26), (252, 129, 129)
+    d.rounded_rectangle([18, 18, 196, 62], radius=10, fill=(255, 255, 255))
+    paste_contain(base, logo, (24, 20, 166, 42), pad=3)
+    d = Draw(base)
+    d.text((212, 18), "STRATEGY \u00b7 FORM 8-K \u00b7 DEC. 14, 2026", font=font(FONT_B, 11), fill=teal)
+    d.text((212, 36), "853,500 BTC: paid vs. worth now", font=font(FONT_B, 19), fill=ink)
+    d.rounded_rectangle([18, 76, 414, 304], radius=14, fill=(6, 34, 38), outline=(30, 90, 96), width=1)
+    x0, xmax = 34, 396
+    bars = [("PAID (avg $75,392 per BTC)", 64.35, "$64.35B", (148, 163, 184)),
+            (f"WORTH at ${px:,.2f} (Coinbase)", worth, f"${worth:.1f}B", orange)]
+    for i, (lab, v, txt, col) in enumerate(bars):
+        y = 92 + i * 78
+        d.text((x0, y), lab, font=font(FONT_B, 10), fill=mute)
+        w = (xmax - x0) * v / 66
+        d.rounded_rectangle([x0, y + 16, x0 + w, y + 54], radius=8, fill=col)
+        d.text((x0 + w - 10, y + 35), txt, font=font(FONT_B, 18), fill=(10, 20, 24), anchor="rm")
+    gap = 64.35 - worth
+    d.text((x0, 252), f"About ${gap:.1f}B below cost (paper loss)", font=font(FONT_B, 14), fill=red)
+    d.text((x0, 274), "BTC price: Coinbase hourly close, 14:00 UTC Dec. 14", font=font(FONT_R, 9), fill=mute)
+    tiles = [("BOUGHT DEC. 7 TO 13", "500 BTC", "avg $47,590 each"), ("STRC BUYBACKS", "$307.2M", "3,341,810 shares"), ("BUYBACK LIMIT", "$4B \u2192 $5B", "$1.29B left")]
+    for i, (k, v, s) in enumerate(tiles):
+        y = 76 + i * 78
+        hi = i == 1
+        d.rounded_rectangle([428, y, 622, y + 70], radius=12, fill=orange if hi else (6, 34, 38), outline=None if hi else (30, 90, 96), width=1)
+        c1, c2 = ((60, 24, 0), (40, 16, 0)) if hi else (mute, ink)
+        d.text((442, y + 8), k, font=font(FONT_B, 9), fill=c1)
+        d.text((442, y + 22), v, font=font(FONT_B, 20), fill=c2)
+        d.text((442, y + 49), s, font=font(FONT_R, 10), fill=c1)
+    d.text((22, 314), "Paid for with $364.9M raised by selling 5,548,373 MSTR shares.", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 329), "Source: Strategy Inc Form 8-K (SEC), Dec. 14, 2026; Coinbase Exchange. Logo: Wikimedia Commons", font=font(FONT_R, 9), fill=(110, 160, 165))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Strategy_logo_(2025).svg", "license": "Public domain (logo, text only)", "url": "https://commons.wikimedia.org/wiki/File:Strategy_logo_(2025).svg", "credit": "Strategy logo via Wikimedia Commons"},
+        {"file": "Strategy Form 8-K, Dec. 14, 2026", "license": "U.S. SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm", "credit": "Strategy Inc"},
+        {"file": "Coinbase Exchange BTC-USD hourly candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+    ], "note": "Editorial chart from a company filing and exchange data; logo for identification only, no endorsement implied."}
+
+
+def thumb_btc_december_central_banks_dec14():
+    """Midnight-indigo board: bitcoin's December 2026 on Coinbase (daily closes Nov. 30 to Dec. 13 + 14:00 UTC Dec. 14
+    hourly close, frozen JSON in tools/data) as an area line with the -21.3% month-to-date tile, and the week's three
+    central bank decisions (ECB and BoE Thu Dec. 17, BoJ Fri Dec. 18; hikes expected per Cointelegraph). No logos."""
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1d-nov30-dec13-2026.json").read_text()))
+    hr = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec14-2026.json").read_text()))
+    ys = [float(r[4]) for r in rows] + [float(hr[-1][4])]
+    chg = (ys[-1] / ys[0] - 1) * 100
+    base = gradient_bg(top=(30, 27, 75), bottom=(10, 9, 30))
+    d = Draw(base)
+    ink, mute, amber, red, lav = (238, 242, 255), (165, 180, 252), (251, 191, 36), (248, 113, 113), (199, 210, 254)
+    d.text((22, 16), "BITCOIN \u00b7 DECEMBER 2026 \u00b7 COINBASE", font=font(FONT_B, 11), fill=amber)
+    d.text((22, 33), "Worst December since 2013, so far", font=font(FONT_B, 21), fill=ink)
+    d.rounded_rectangle([18, 72, 400, 306], radius=14, fill=(20, 18, 54), outline=(60, 56, 120), width=1)
+    x0, x1, y0, y1 = 36, 384, 96, 270
+    lo_v, hi_v = 40000, 62000
+    def Y(v): return y1 - (v - lo_v) / (hi_v - lo_v) * (y1 - y0)
+    n = len(ys)
+    pts = [(x0 + (x1 - x0) * i / (n - 1), Y(v)) for i, v in enumerate(ys)]
+    d.polygon(pts + [(x1, y1), (x0, y1)], fill=(67, 56, 202))
+    for gv in (45000, 50000, 55000, 60000):
+        d.line([(x0, Y(gv)), (x1, Y(gv))], fill=(90, 86, 170), width=1)
+        d.text((x1 - 2, Y(gv) - 12), f"${gv // 1000}K", font=font(FONT_R, 9), fill=lav, anchor="ra")
+    d.line(pts, fill=amber, width=4)
+    for i in (0, n - 1):
+        x, y = pts[i]; d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=amber)
+    d.text((pts[0][0] + 8, pts[0][1] - 19), f"Nov. 30: ${ys[0]:,.0f}", font=font(FONT_B, 11), fill=ink)
+    d.text((pts[-1][0] - 4, pts[-1][1] - 22), f"${ys[-1]:,.0f}", font=font(FONT_B, 12), fill=ink, anchor="ra")
+    d.text((x0, 278), "Daily closes; last point Dec. 14, 14:00 UTC", font=font(FONT_R, 9), fill=mute)
+    d.rounded_rectangle([414, 72, 622, 150], radius=12, fill=red)
+    d.text((428, 80), "DECEMBER SO FAR", font=font(FONT_B, 10), fill=(60, 10, 10))
+    d.text((428, 96), f"{chg:.1f}%", font=font(FONT_B, 34), fill=(255, 255, 255))
+    d.text((414, 160), "RATE DECISIONS THIS WEEK", font=font(FONT_B, 10), fill=amber)
+    banks = [("ECB", "Thu, Dec. 17"), ("Bank of England", "Thu, Dec. 17"), ("Bank of Japan", "Fri, Dec. 18")]
+    for i, (b, dt) in enumerate(banks):
+        y = 176 + i * 44
+        d.rounded_rectangle([414, y, 622, y + 38], radius=10, fill=(20, 18, 54), outline=(60, 56, 120), width=1)
+        d.text((426, y + 5), b, font=font(FONT_B, 13), fill=ink)
+        d.text((426, y + 22), dt + " \u00b7 hike expected", font=font(FONT_R, 10), fill=lav)
+    d.text((22, 314), "Sentiment: Fear & Greed Index at 6 of 100 on Dec. 14 (alternative.me).", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 329), "Data: Coinbase Exchange BTC-USD candles; CoinGlass via Cointelegraph. Chart by PlainBTC", font=font(FONT_R, 9), fill=(130, 140, 200))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD daily and hourly candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+        {"file": "Cointelegraph: Worst December in 13 years? Three things to know in Bitcoin this week", "license": "Facts cited", "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week", "credit": "Cointelegraph"},
+        {"file": "alternative.me Crypto Fear & Greed Index", "license": "Public index", "url": "https://alternative.me/crypto/fear-and-greed-index/", "credit": "alternative.me"},
+    ], "note": "Area chart from Coinbase market data and editorial tiles by PlainBTC; no logos or photos."}
+
+
+
 BUILDERS = {
     "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": thumb_btc_weekly_streak_ends,
     "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026": thumb_conflux_chain_stall,
+    "strategy-buys-500-bitcoin-47590-raises-preferred-buyback-limit-to-5-billion-dec-2026": thumb_mstr_cost_vs_value_dec14,
+    "bitcoin-slips-below-47000-worst-december-since-2013-ecb-boe-boj-rate-hikes-dec-2026": thumb_btc_december_central_banks_dec14,
     "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026": thumb_casascius_634_btc,
     "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026": thumb_babylon_staking_exit,
     "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": thumb_kdac_otc_brokerage,
