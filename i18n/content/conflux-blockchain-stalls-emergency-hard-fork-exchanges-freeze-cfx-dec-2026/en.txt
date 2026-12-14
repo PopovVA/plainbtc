@@ -1,0 +1,59 @@
+title: Conflux blockchain stalls for a day, ships emergency hard fork as exchanges freeze CFX
+page_title: Conflux stalls, ships emergency hard fork as exchanges freeze CFX
+description: The Conflux blockchain stopped producing blocks normally late on Dec. 12. Its team released a mandatory hard fork, Kraken and Korean exchanges froze CFX transfers, and CFX hit 196 won on Upbit, 5.4 times its last price before the halt.
+og_description: Conflux has been stuck since about 22:30 UTC on Dec. 12. A mandatory fix, v3.2.0, warns that recent blocks may be rewritten. Kraken, Upbit, Bithumb and Coinone paused CFX transfers, and CFX spiked to 5.4 times its pre-halt price on Upbit.
+label: Security
+summary: The Conflux network stopped producing blocks normally on Saturday night (UTC). The team says there was no attack and released an emergency hard fork, while major exchanges froze CFX deposits and withdrawals. On Upbit, where coins could not move in or out, CFX traded at up to 5.4 times its last price before the halt.
+===
+
+<strong>Conflux</strong>, a blockchain whose token is CFX, has been stuck for more than a day. The network began producing blocks abnormally at about <strong>22:30 UTC on Dec. 12</strong>, according to a notice from the Conflux team cited by [CoinNews](L3). The team said it found no abnormal creation of new CFX and no sign of a malicious attack, and promised an emergency fix.
+
+That fix arrived at 10:47 UTC on Dec. 13 as [version 3.2.0](L1) of the network software. But the chain had not recovered by late Sunday. At 22:04 UTC, the newest block served by Conflux's public RPC endpoint, a gateway apps use to read the network, was stamped <strong>24.1 hours</strong> earlier, [BlockchainReporter](L2) found.
+
+!takeaways
+- Conflux began producing blocks abnormally at about 22:30 UTC on Dec. 12; the team said there was no attack and no abnormal CFX issuance.
+- A mandatory upgrade, v3.2.0, activates a hard fork at block height 162,236,200 and warns that nodes may reorganize recent blocks.
+- Kraken, Upbit, Bithumb, Coinone and Bitget paused CFX deposits and withdrawals, while trading stayed open.
+- On Upbit, CFX hit 196 won, 5.4 times its last hourly close before the halt, while on Kraken it stayed within about 18% of its earlier price.
+
+!figure:stall
+
+## An emergency hard fork
+
+The [release notes](L1) tell all mainnet node operators and mining pools to upgrade "immediately." The new version changes one consensus rule: from block height <strong>162,236,200</strong>, a number miners use in their work, called the nonce, must fit in 64 bits. Every node has to adopt the new rule, which is what makes it a hard fork.
+
+The notes also carry a warning. The activation height "is already in the past, so nodes may reorganize recent blocks during recovery." In plain English, some recent blocks could be rewritten as the network restarts, so transactions in them might not stay final. The notes also told operators who had downloaded an early build to download it again. Conflux has not published a full explanation of what caused the stall.
+
+## Exchanges freeze transfers
+
+When a blockchain stops confirming transactions, exchanges cannot safely credit deposits or send withdrawals. South Korean exchanges Upbit and Bithumb paused CFX deposits and withdrawals within hours, and Coinone followed, [CoinNews](L3) reported. Bitget also paused CFX transfers, according to [PANews](L5).
+
+[Kraken](L4) suspended deposits and withdrawals on the Conflux network at 07:56 UTC on Dec. 13. Its notice covers CFX and the dollar stablecoin USDT0 when moved through Conflux, and says they will stay unavailable until the fix is released and Kraken's systems are updated. Other assets were not affected. The notice was still open early on Dec. 14 (UTC).
+
+!mid_cta
+
+## A price cut off from the world
+
+On all these exchanges, trading in CFX continued. That created an unusual market on Upbit. With no coins able to arrive from outside, buyers could only trade with holders already on the exchange. Upbit's public hourly price data shows CFX at <strong>36.0 won</strong> at the 22:00 UTC close on Dec. 12. In the next hours it climbed to a high of <strong>196 won</strong>, about 5.4 times that level. Upbit traded about 31.1 billion won of CFX in the 01:00 UTC hour alone. Late on Dec. 13, CFX still traded near 121 won there.
+
+On Kraken, where the order book stayed connected to global prices, CFX moved far less. It traded at $0.02643 before the halt and peaked at $0.03127, about 18% higher, before falling back near $0.0271. A gap like this can close quickly once deposits reopen and holders can move coins to Upbit to sell.
+
+!figure:price
+
+## What this means for beginners
+
+Most people never think about block production, but every crypto transfer depends on it. When a network stalls, coins on it cannot move, even if exchanges still show a price. Prices on a market cut off from deposits can be far from the real global price, and buying there can mean overpaying sharply. If you hold CFX, do not send it to an exchange until that exchange says transfers have resumed.
+
+If you are new to crypto, it is usually simpler to start with large, widely used assets such as bitcoin on a regulated exchange like [Coinbase](REF), and to learn how [custodial and self-custody wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) differ. Only invest money you can afford to lose.
+
+## What to watch next
+
+- Whether Conflux blocks pass height 162,236,200 with up-to-date timestamps.
+- Notices from Kraken, Upbit, Bithumb and Coinone about reopening CFX transfers.
+- A full explanation from the Conflux team of what caused the stall.
+
+!soft: Related: [How a flash loan drained $5.19 million from Hylo on Solana](/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "price",
+    "file": "chart-cfx-upbit-vs-kraken-indexed-dec-12-13-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Line chart of CFX hourly closing prices from Dec. 12, 18:00 UTC to Dec. 13, 23:00 UTC, indexed to 100 at 22:00 UTC on Dec. 12: on Upbit, where transfers were frozen, the price jumped to more than four times its starting level within hours, with a high of 196 won, while on Kraken it stayed within about 18% of its pre-halt price",
+      "es": "Gráfico de líneas de los precios de cierre por hora de CFX del 12 de diciembre a las 18:00 UTC al 13 de diciembre a las 23:00 UTC, con base 100 a las 22:00 UTC del 12 de diciembre: en Upbit, donde las transferencias estaban congeladas, el precio se multiplicó por más de cuatro en pocas horas, con un máximo de 196 wones, mientras que en Kraken se mantuvo a menos de un 18 % de su precio previo a la parada",
+      "pt": "Gráfico de linha dos preços de fechamento por hora do CFX de 12 de dezembro, 18h UTC, a 13 de dezembro, 23h UTC, com base 100 às 22h UTC de 12 de dezembro: na Upbit, onde as transferências estavam congeladas, o preço passou de quatro vezes o nível inicial em poucas horas, com máxima de 196 wons, enquanto na Kraken ficou a no máximo cerca de 18% do preço anterior à parada",
+      "fr": "Graphique linéaire des cours de clôture horaires du CFX du 12 décembre à 18 h UTC au 13 décembre à 23 h UTC, en base 100 à 22 h UTC le 12 décembre : sur Upbit, où les transferts étaient gelés, le prix a été multiplié par plus de quatre en quelques heures, avec un plus haut à 196 wons, tandis que sur Kraken il est resté à environ 18 % au plus de son niveau d'avant l'arrêt",
+      "de": "Liniendiagramm der stündlichen CFX-Schlusskurse vom 12. Dezember, 18:00 UTC, bis 13. Dezember, 23:00 UTC, indexiert auf 100 um 22:00 UTC am 12. Dezember: Auf Upbit, wo Transfers eingefroren waren, stieg der Kurs binnen Stunden auf mehr als das Vierfache, mit einem Hoch von 196 Won, während er auf Kraken höchstens rund 18 % vom Kurs vor dem Stillstand abwich",
+      "ru": "Линейный график часовых цен закрытия CFX с 18:00 UTC 12 декабря по 23:00 UTC 13 декабря, индекс 100 на 22:00 UTC 12 декабря: на Upbit, где переводы были заморожены, цена за несколько часов выросла более чем в четыре раза, до максимума 196 вон, а на Kraken отклонялась от уровня до остановки не более чем примерно на 18 %",
+      "tr": "12 Aralık 18:00 UTC ile 13 Aralık 23:00 UTC arasındaki saatlik CFX kapanış fiyatlarını, 12 Aralık 22:00 UTC'de 100'e endeksli gösteren çizgi grafik: transferlerin dondurulduğu Upbit'te fiyat birkaç saat içinde başlangıç seviyesinin dört katını aştı ve 196 won ile zirve yaptı; Kraken'de ise duraklama öncesi fiyatın en fazla yaklaşık yüzde 18 uzağında kaldı",
+      "id": "Grafik garis harga penutupan per jam CFX dari 12 Desember pukul 18.00 UTC hingga 13 Desember pukul 23.00 UTC, diindeks ke 100 pada 22.00 UTC 12 Desember: di Upbit, tempat transfer dibekukan, harga melonjak lebih dari empat kali lipat dalam beberapa jam dengan puncak 196 won, sementara di Kraken harga tetap dalam kisaran sekitar 18% dari harga sebelum jaringan berhenti",
+      "ja": "CFXの1時間足終値の折れ線グラフ（12月12日18時から13日23時、UTC。12日22時の終値を100として指数化）。送金が凍結されたアップビットでは数時間で4倍超に跳ね上がり高値は196ウォン、クラーケンでは停止前の価格から最大でも約18％の範囲にとどまった",
+      "ko": "12월 12일 18시부터 13일 23시(UTC)까지 CFX 1시간봉 종가 꺾은선 그래프(12일 22시 종가=100). 입출금이 동결된 업비트에서는 몇 시간 만에 4배 넘게 뛰어 고가 196원을 기록했고, 크라켄에서는 중단 전 가격에서 최대 약 18% 범위에 머물렀다"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "es": "Gráfico: PlainBTC, datos: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "pt": "Gráfico: PlainBTC, dados: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "fr": "Graphique : PlainBTC, données : Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "de": "Chart: PlainBTC, Daten: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "ru": "График: PlainBTC, данные: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "tr": "Grafik: PlainBTC, veri: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "id": "Grafik: PlainBTC, data: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "ja": "チャート: PlainBTC、データ: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)",
+      "ko": "차트: PlainBTC, 데이터: Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)"
+    }
+  },
+  {
+    "id": "stall",
+    "file": "fact-conflux-newest-block-24-hours-old.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: at 22:04 UTC on Dec. 13, 2026, the newest block on Conflux's public RPC was 24.1 hours old; the emergency fix, version 3.2.0, was released at 10:47 UTC that day",
+      "es": "Tarjeta de datos: a las 22:04 UTC del 13 de diciembre de 2026, el bloque más reciente en el RPC público de Conflux tenía 24,1 horas de antigüedad; la corrección de emergencia, la versión 3.2.0, se publicó ese día a las 10:47 UTC",
+      "pt": "Cartão de dados: às 22h04 UTC de 13 de dezembro de 2026, o bloco mais recente no RPC público da Conflux tinha 24,1 horas; a correção de emergência, versão 3.2.0, foi lançada às 10h47 UTC daquele dia",
+      "fr": "Fiche chiffrée : à 22 h 04 UTC le 13 décembre 2026, le bloc le plus récent sur le RPC public de Conflux datait de 24,1 heures ; le correctif d'urgence, la version 3.2.0, avait été publié à 10 h 47 UTC ce jour-là",
+      "de": "Faktenkarte: Um 22:04 UTC am 13. Dezember 2026 war der neueste Block auf dem öffentlichen RPC von Conflux 24,1 Stunden alt; der Notfall-Fix, Version 3.2.0, erschien an diesem Tag um 10:47 UTC",
+      "ru": "Карточка с фактами: в 22:04 UTC 13 декабря 2026 года самому новому блоку на публичном RPC Conflux было 24,1 часа; экстренное исправление, версия 3.2.0, вышло в тот же день в 10:47 UTC",
+      "tr": "Bilgi kartı: 13 Aralık 2026 saat 22:04 UTC'de Conflux'un herkese açık RPC'sindeki en yeni blok 24,1 saatlikti; acil düzeltme olan 3.2.0 sürümü aynı gün 10:47 UTC'de yayımlanmıştı",
+      "id": "Kartu fakta: pada 13 Desember 2026 pukul 22.04 UTC, blok terbaru di RPC publik Conflux sudah berumur 24,1 jam; perbaikan darurat versi 3.2.0 dirilis pukul 10.47 UTC hari itu",
+      "ja": "ファクトカード。2026年12月13日22時04分（UTC）時点で、Confluxの公開RPC上の最新ブロックは24.1時間前のものだった。緊急修正版v3.2.0は同日10時47分（UTC）に公開",
+      "ko": "팩트 카드. 2026년 12월 13일 22시 4분(UTC) 기준 콘플럭스 공개 RPC의 최신 블록은 24.1시간 전 것이었다. 긴급 수정판 v3.2.0은 같은 날 10시 47분(UTC)에 공개"
+    },
+    "caption": {
+      "en": "Source: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "es": "Fuente: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "pt": "Fonte: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "fr": "Source : BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "de": "Quelle: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "ru": "Источник: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "tr": "Kaynak: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "id": "Sumber: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "ja": "出典: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub",
+      "ko": "출처: BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub"
+    }
+  }
+]

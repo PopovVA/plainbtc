@@ -1,0 +1,59 @@
+title: Conflux blokzinciri bir gün durdu, acil hard fork yayımladı; borsalar CFX'i dondurdu
+page_title: Conflux durdu, acil hard fork yayımladı; borsalar CFX'i dondurdu
+description: Conflux blokzinciri 12 Aralık'ın geç saatlerinde normal blok üretimini durdurdu. Ekip zorunlu bir hard fork yayımladı, Kraken ve Koreli borsalar CFX transferlerini dondurdu; token Upbit'te 196 wona, duraklama öncesi son fiyatının 5,4 katına çıktı.
+og_description: Conflux, 12 Aralık saat 22:30 UTC civarından beri takılı. Zorunlu düzeltme v3.2.0, son blokların yeniden yazılabileceği uyarısını yapıyor. Kraken, Upbit, Bithumb ve Coinone CFX transferlerini durdurdu; CFX Upbit'te duraklama öncesi fiyatının 5,4 katına fırladı.
+label: Güvenlik
+summary: Conflux ağı cumartesi gecesi (UTC) normal blok üretimini durdurdu. Ekip saldırı olmadığını söyleyerek acil bir hard fork yayımladı, büyük borsalar ise CFX yatırma ve çekme işlemlerini dondurdu. Coinlerin giriş çıkış yapamadığı Upbit'te CFX, duraklama öncesi son fiyatının 5,4 katına kadar işlem gördü.
+===
+
+Tokeni CFX olan bir blokzincir olan <strong>Conflux</strong>, bir günden uzun süredir takılı. [CoinNews](L3)'in aktardığı Conflux ekibi duyurusuna göre ağ, <strong>12 Aralık'ta 22:30 UTC</strong> civarında anormal şekilde blok üretmeye başladı. Ekip, yeni CFX'lerin anormal biçimde oluşturulduğuna ya da kötü niyetli bir saldırıya dair bir iz bulmadığını söyledi ve acil bir düzeltme sözü verdi.
+
+Bu düzeltme, 13 Aralık 10:47 UTC'de ağ yazılımının [3.2.0 sürümü](L1) olarak geldi. Ancak zincir pazar gecesine kadar toparlanmadı. [BlockchainReporter](L2)'ın tespitine göre saat 22:04 UTC'de Conflux'un herkese açık RPC uç noktasının (uygulamaların ağı okumak için kullandığı bir geçit) sunduğu en yeni blokun zaman damgası <strong>24,1 saat</strong> önceydi.
+
+!takeaways
+- Conflux, 12 Aralık'ta 22:30 UTC civarında anormal blok üretmeye başladı; ekip saldırı ya da anormal CFX ihracı olmadığını söyledi.
+- Zorunlu güncelleme v3.2.0, 162.236.200 blok yüksekliğinde bir hard fork'u etkinleştiriyor ve düğümlerin son blokları yeniden düzenleyebileceği uyarısını yapıyor.
+- Kraken, Upbit, Bithumb, Coinone ve Bitget CFX yatırma ve çekme işlemlerini durdurdu; alım satım ise açık kaldı.
+- Upbit'te CFX, duraklama öncesindeki son saatlik kapanışın 5,4 katı olan 196 wona çıktı; Kraken'de ise önceki fiyatının en fazla yaklaşık yüzde 18 uzağında kaldı.
+
+!figure:stall
+
+## Acil bir hard fork
+
+[Sürüm notları](L1), tüm ana ağ düğüm operatörlerinden ve madencilik havuzlarından "hemen" güncelleme yapmalarını istiyor. Yeni sürüm bir mutabakat kuralını değiştiriyor: <strong>162.236.200</strong> blok yüksekliğinden itibaren, madencilerin çalışırken kullandığı ve nonce denen sayının 64 bite sığması gerekiyor. Her düğümün yeni kuralı benimsemesi gerekiyor; onu bir hard fork yapan da bu.
+
+Notlarda bir uyarı da var. Etkinleşme yüksekliği "zaten geçmişte kaldı, bu yüzden düğümler kurtarma sırasında son blokları yeniden düzenleyebilir." Basitçe söylemek gerekirse, ağ yeniden başlarken bazı son bloklar yeniden yazılabilir ve içlerindeki işlemler kesinleşmiş kalmayabilir. Notlar ayrıca ilk derlemeyi indiren operatörlerden onu yeniden indirmelerini istedi. Conflux, durmanın nedenine dair tam bir açıklama yayımlamadı.
+
+## Borsalar transferleri donduruyor
+
+Bir blokzincir işlemleri onaylamayı bıraktığında borsalar yatırmaları güvenle hesaba geçiremez ve çekimleri gönderemez. [CoinNews](L3)'in bildirdiğine göre Güney Koreli borsalar Upbit ve Bithumb birkaç saat içinde CFX yatırma ve çekme işlemlerini durdurdu, ardından Coinone da aynısını yaptı. [PANews](L5)'e göre Bitget de CFX transferlerini durdurdu.
+
+[Kraken](L4), 13 Aralık 07:56 UTC'de Conflux ağındaki yatırma ve çekme işlemlerini askıya aldı. Duyuru, Conflux üzerinden taşınan CFX ve dolar stablecoini USDT0'ı kapsıyor ve düzeltme yayımlanıp Kraken'in sistemleri güncellenene kadar bunların kullanılamayacağını söylüyor. Diğer varlıklar etkilenmedi. Duyuru 14 Aralık'ın ilk saatlerinde (UTC) hâlâ açıktı.
+
+!mid_cta
+
+## Dünyadan kopan bir fiyat
+
+Bu borsaların hepsinde CFX alım satımı devam etti. Bu da Upbit'te alışılmadık bir piyasa yarattı. Dışarıdan coin gelemediği için alıcılar yalnızca borsada zaten CFX'i olanlarla işlem yapabiliyordu. Upbit'in herkese açık saatlik fiyat verileri, 12 Aralık 22:00 UTC kapanışında CFX'i <strong>36,0 won</strong> olarak gösteriyor. Sonraki saatlerde fiyat <strong>196 won</strong> zirvesine, yani bu seviyenin yaklaşık 5,4 katına çıktı. Upbit'te yalnızca 01:00 UTC saatinde yaklaşık 31,1 milyar wonluk CFX işlem gördü. 13 Aralık'ın geç saatlerinde CFX orada hâlâ 121 won civarında işlem görüyordu.
+
+Emir defterinin küresel fiyatlara bağlı kaldığı Kraken'de CFX çok daha az hareket etti. Duraklamadan önce 0,02643 dolardan işlem görüyordu, yaklaşık yüzde 18 yukarıda 0,03127 dolarla zirve yaptı ve ardından 0,0271 dolar civarına geriledi. Yatırmalar yeniden açılıp sahipler coinlerini satmak için Upbit'e taşıyabildiğinde böyle bir fark hızla kapanabilir.
+
+!figure:price
+
+## Yeni başlayanlar için ne anlama geliyor
+
+Çoğu insan blok üretimini hiç düşünmez, ama her kripto transferi buna bağlıdır. Bir ağ durduğunda, borsalar fiyat göstermeye devam etse bile o ağdaki coinler hareket edemez. Yatırmalardan kopmuş bir piyasadaki fiyatlar gerçek küresel fiyattan çok uzaklaşabilir ve oradan almak çok fazla ödemek anlamına gelebilir. CFX'iniz varsa, borsa transferlerin yeniden başladığını duyurana kadar onu borsaya göndermeyin.
+
+Kriptoya yeniyseniz, bitcoin gibi büyük ve yaygın kullanılan varlıklarla [Coinbase](REF) gibi düzenlemeye tabi bir borsada başlamak ve [saklamalı ve kendi kendine saklama cüzdanlarının](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) farkını öğrenmek genellikle daha kolaydır. Yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın.
+
+## Bundan sonra neye bakmalı
+
+- Conflux bloklarının güncel zaman damgalarıyla 162.236.200 yüksekliğini geçip geçmeyeceği.
+- Kraken, Upbit, Bithumb ve Coinone'un CFX transferlerinin yeniden açılmasına dair duyuruları.
+- Conflux ekibinden durmanın nedenine dair tam bir açıklama.
+
+!soft: İlgili: [Bir flash loan, Solana'daki Hylo'dan 5,19 milyon doları nasıl çekti](/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026).
+
+!end_cta
+
+!disclosure

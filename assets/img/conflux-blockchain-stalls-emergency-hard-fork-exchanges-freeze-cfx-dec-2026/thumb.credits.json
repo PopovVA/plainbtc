@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Upbit KRW-CFX 60-minute candles (api.upbit.com)",
+      "license": "Public market data",
+      "url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-CFX",
+      "credit": "Upbit"
+    },
+    {
+      "file": "Kraken CFX/USD 60-minute OHLC (api.kraken.com)",
+      "license": "Public market data",
+      "url": "https://www.kraken.com/prices/conflux",
+      "credit": "Kraken"
+    },
+    {
+      "file": "Conflux-Chain/conflux-rust v3.2.0 release notes",
+      "license": "Facts cited",
+      "url": "https://github.com/Conflux-Chain/conflux-rust/releases/tag/v3.2.0",
+      "credit": "Conflux"
+    },
+    {
+      "file": "BlockchainReporter: Conflux's Emergency Fork Turns on a 64-Bit Nonce Rule and Warns of Reorgs",
+      "license": "Facts cited",
+      "url": "https://blockchainreporter.net/conflux-emergency-hard-fork-64-bit-nonce/",
+      "credit": "BlockchainReporter"
+    }
+  ],
+  "note": "Editorial diagram and bars by PlainBTC from exchange data; no logos or photos.",
+  "slug": "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026",
+  "generated": "2026-12-14T00:06Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

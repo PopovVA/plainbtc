@@ -1,0 +1,28 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD daily candles",
+      "license": "Public market data",
+      "url": "https://exchange.coinbase.com/trade/BTC-USD",
+      "credit": "Coinbase Exchange"
+    },
+    {
+      "file": "alternative.me Crypto Fear & Greed Index",
+      "license": "Public index",
+      "url": "https://alternative.me/crypto/fear-and-greed-index/",
+      "credit": "alternative.me"
+    }
+  ],
+  "note": "Step chart from Coinbase market data and editorial tiles by PlainBTC; no logos.",
+  "slug": "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026",
+  "generated": "2026-12-14T00:06Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

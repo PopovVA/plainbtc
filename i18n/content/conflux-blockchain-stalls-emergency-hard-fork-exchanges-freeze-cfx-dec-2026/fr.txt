@@ -1,0 +1,59 @@
+title: La blockchain Conflux bloquée pendant un jour publie un hard fork d'urgence, les plateformes gèlent le CFX
+page_title: Conflux bloquée publie un hard fork d'urgence, les plateformes gèlent le CFX
+description: La blockchain Conflux a cessé de produire des blocs normalement tard le 12 décembre. Son équipe a publié un hard fork obligatoire, Kraken et des plateformes coréennes ont gelé les transferts de CFX, et le jeton a atteint 196 wons sur Upbit, 5,4 fois son dernier prix avant l'arrêt.
+og_description: Conflux est bloquée depuis environ 22 h 30 UTC le 12 décembre. Un correctif obligatoire, la v3.2.0, prévient que des blocs récents pourraient être réécrits. Kraken, Upbit, Bithumb et Coinone ont suspendu les transferts de CFX, qui a bondi à 5,4 fois son prix d'avant l'arrêt sur Upbit.
+label: Sécurité
+summary: Le réseau Conflux a cessé de produire des blocs normalement samedi soir (UTC). L'équipe affirme qu'il n'y a pas eu d'attaque et a publié un hard fork d'urgence, tandis que les grandes plateformes gelaient les dépôts et retraits de CFX. Sur Upbit, où les jetons ne pouvaient ni entrer ni sortir, le CFX s'est échangé jusqu'à 5,4 fois son dernier prix avant l'arrêt.
+===
+
+<strong>Conflux</strong>, une blockchain dont le jeton est le CFX, est bloquée depuis plus d'une journée. Le réseau a commencé à produire des blocs de façon anormale vers <strong>22 h 30 UTC le 12 décembre</strong>, selon un avis de l'équipe de Conflux cité par [CoinNews](L3). L'équipe a indiqué n'avoir constaté ni création anormale de nouveaux CFX ni signe d'attaque malveillante, et a promis un correctif d'urgence.
+
+Ce correctif est arrivé à 10 h 47 UTC le 13 décembre sous la forme de la [version 3.2.0](L1) du logiciel du réseau. Mais la chaîne ne s'était toujours pas rétablie dimanche soir. À 22 h 04 UTC, le bloc le plus récent servi par le point d'accès RPC public de Conflux, une passerelle que les applications utilisent pour lire le réseau, était horodaté <strong>24,1 heures</strong> plus tôt, a constaté [BlockchainReporter](L2).
+
+!takeaways
+- Conflux a commencé à produire des blocs de façon anormale vers 22 h 30 UTC le 12 décembre ; l'équipe affirme qu'il n'y a eu ni attaque ni émission anormale de CFX.
+- Une mise à jour obligatoire, la v3.2.0, active un hard fork à la hauteur de bloc 162 236 200 et prévient que les nœuds peuvent réorganiser des blocs récents.
+- Kraken, Upbit, Bithumb, Coinone et Bitget ont suspendu les dépôts et retraits de CFX, tandis que les échanges restaient ouverts.
+- Sur Upbit, le CFX a atteint 196 wons, 5,4 fois sa dernière clôture horaire avant l'arrêt, alors que sur Kraken il est resté à environ 18 % au plus de son prix antérieur.
+
+!figure:stall
+
+## Un hard fork d'urgence
+
+Les [notes de version](L1) demandent à tous les opérateurs de nœuds du réseau principal et aux pools de minage de mettre à jour « immédiatement ». La nouvelle version modifie une règle de consensus : à partir de la hauteur de bloc <strong>162 236 200</strong>, un nombre que les mineurs utilisent dans leur travail, appelé nonce, doit tenir sur 64 bits. Tous les nœuds doivent adopter la nouvelle règle, et c'est ce qui en fait un hard fork.
+
+Les notes contiennent aussi un avertissement. La hauteur d'activation « est déjà dans le passé, donc les nœuds peuvent réorganiser des blocs récents pendant la reprise ». Autrement dit, certains blocs récents pourraient être réécrits au redémarrage du réseau, et les transactions qu'ils contiennent pourraient ne pas rester définitives. Les notes demandaient aussi aux opérateurs ayant téléchargé une première version de la télécharger à nouveau. Conflux n'a pas publié d'explication complète sur la cause du blocage.
+
+## Les plateformes gèlent les transferts
+
+Quand une blockchain cesse de confirmer les transactions, les plateformes ne peuvent plus créditer les dépôts ni envoyer les retraits en toute sécurité. Les plateformes sud-coréennes Upbit et Bithumb ont suspendu les dépôts et retraits de CFX en quelques heures, suivies par Coinone, a rapporté [CoinNews](L3). Bitget a aussi suspendu les transferts de CFX, selon [PANews](L5).
+
+[Kraken](L4) a suspendu les dépôts et retraits sur le réseau Conflux à 07 h 56 UTC le 13 décembre. Son avis concerne le CFX et le stablecoin en dollars USDT0 lorsqu'ils transitent par Conflux, et indique qu'ils resteront indisponibles jusqu'à la publication du correctif et la mise à jour des systèmes de Kraken. Les autres actifs n'étaient pas concernés. L'avis était toujours ouvert tôt le 14 décembre (UTC).
+
+!mid_cta
+
+## Un prix coupé du reste du monde
+
+Sur toutes ces plateformes, les échanges de CFX ont continué. Cela a créé un marché inhabituel sur Upbit. Aucun jeton ne pouvant arriver de l'extérieur, les acheteurs ne pouvaient traiter qu'avec les détenteurs déjà présents sur la plateforme. Les données publiques de prix horaires d'Upbit montrent le CFX à <strong>36,0 wons</strong> à la clôture de 22 h UTC le 12 décembre. Dans les heures suivantes, il est monté jusqu'à <strong>196 wons</strong>, environ 5,4 fois ce niveau. Upbit a échangé environ 31,1 milliards de wons de CFX rien que dans l'heure de 01 h UTC. Tard le 13 décembre, le CFX s'y échangeait encore près de 121 wons.
+
+Sur Kraken, où le carnet d'ordres restait relié aux prix mondiaux, le CFX a beaucoup moins bougé. Il valait 0,02643 dollar avant l'arrêt et a culminé à 0,03127 dollar, soit environ 18 % de plus, avant de revenir vers 0,0271 dollar. Un tel écart peut se refermer vite dès que les dépôts rouvriront et que les détenteurs pourront transférer leurs jetons sur Upbit pour les vendre.
+
+!figure:price
+
+## Ce que cela signifie pour les débutants
+
+La plupart des gens ne pensent jamais à la production de blocs, mais chaque transfert de cryptomonnaie en dépend. Quand un réseau se bloque, les jetons qui s'y trouvent ne peuvent plus bouger, même si les plateformes affichent toujours un prix. Sur un marché coupé des dépôts, les prix peuvent s'écarter fortement du vrai prix mondial, et y acheter peut revenir à payer beaucoup trop cher. Si vous détenez du CFX, ne l'envoyez pas sur une plateforme avant qu'elle annonce la reprise des transferts.
+
+Si vous débutez dans la crypto, il est généralement plus simple de commencer avec de grands actifs très utilisés comme le bitcoin, sur une plateforme régulée comme [Coinbase](REF), et d'apprendre la différence entre [portefeuilles dépositaires et auto-conservés](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody). N'investissez que l'argent que vous pouvez vous permettre de perdre.
+
+## À surveiller
+
+- Si les blocs de Conflux dépassent la hauteur 162 236 200 avec des horodatages à jour.
+- Les avis de Kraken, Upbit, Bithumb et Coinone sur la réouverture des transferts de CFX.
+- Une explication complète de l'équipe de Conflux sur la cause du blocage.
+
+!soft: À lire aussi : [Comment un flash loan a siphonné 5,19 millions de dollars de Hylo sur Solana](/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026).
+
+!end_cta
+
+!disclosure

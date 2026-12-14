@@ -7083,7 +7083,123 @@ def thumb_babylon_staking_exit():
     ], "note": "Chart from DefiLlama data and editorial tiles by PlainBTC; no logos."}
 
 
+def thumb_btc_weekly_streak_ends():
+    """Cream 'paper' board for the end of bitcoin's nine-week losing streak: weekly closes on Coinbase (BTC-USD daily
+    candles grouped into UTC weeks, Sept. 28 to Dec. 13, 2026; frozen JSON tools/data/coinbase-BTCUSD-1d-sep28-dec13-2026.json)
+    as a falling step line with the green last step; tiles with the week's +2.65%, open $46,390.51, close $47,618.59 and
+    the Fear & Greed reading of 6 on Dec. 14 (alternative.me). No logos."""
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1d-sep28-dec13-2026.json").read_text()))
+    rows = [r for r in rows if r[0] < 1797206400]
+    wk = {}
+    for r in rows:
+        t = datetime.fromtimestamp(r[0], timezone.utc)
+        from datetime import timedelta
+        wk.setdefault((t - timedelta(days=t.weekday())).date(), []).append(r)
+    weeks = [(m, rs[0][3], rs[-1][4]) for m, rs in sorted(wk.items())]
+    base = gradient_bg(top=(251, 247, 238), bottom=(238, 229, 210))
+    d = Draw(base)
+    ink, mute, red, green, orange = (28, 25, 23), (120, 105, 85), (200, 45, 45), (22, 140, 70), (230, 120, 10)
+    d.text((22, 16), "BITCOIN \u00b7 WEEKLY CLOSES ON COINBASE \u00b7 UTC", font=font(FONT_B, 11), fill=orange)
+    d.text((22, 33), "First green week since September", font=font(FONT_B, 22), fill=ink)
+    x0, x1, y0, y1 = 40, 396, 90, 282
+    d.rounded_rectangle([18, 74, 414, 306], radius=14, fill=(255, 253, 248), outline=(220, 205, 180), width=1)
+    lo_v, hi_v = 42000, 90000
+    def Y(v): return y1 - (v - lo_v) / (hi_v - lo_v) * (y1 - y0)
+    for gv in (50000, 60000, 70000, 80000):
+        d.line([(x0, Y(gv)), (x1, Y(gv))], fill=(235, 225, 205), width=1)
+        d.text((x0 + 2, Y(gv) - 13), f"${gv // 1000}K", font=font(FONT_R, 9), fill=mute)
+    n = len(weeks)
+    pts = [(x0 + (x1 - x0) * i / (n - 1), Y(c)) for i, (_, _, c) in enumerate(weeks)]
+    for i in range(1, n):
+        col = green if weeks[i][2] >= weeks[i][1] else red
+        (xa, ya), (xb, yb) = pts[i - 1], pts[i]
+        d.line([(xa, ya), (xb, ya), (xb, yb)], fill=col, width=4)
+    for i, (x, y) in enumerate(pts):
+        col = green if weeks[i][2] >= weeks[i][1] else red
+        r = 6 if i == n - 1 else 4
+        d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+    d.text((pts[-1][0] - 64, pts[-1][1] - 30), "$47,619", font=font(FONT_B, 15), fill=green)
+    d.text((x0 + 6, Y(57000)), "9 red weeks in a row", font=font(FONT_B, 13), fill=red)
+    d.text((x0, 288), "Sept. 28", font=font(FONT_R, 9), fill=mute)
+    d.text((x1 - 34, 288), "Dec. 7", font=font(FONT_R, 9), fill=mute)
+    # tiles
+    d.rounded_rectangle([428, 74, 622, 160], radius=12, fill=(22, 140, 70))
+    d.text((442, 84), "WEEK OF DEC. 7", font=font(FONT_B, 10), fill=(220, 252, 231))
+    d.text((442, 102), "+2.65%", font=font(FONT_B, 36), fill=(255, 255, 255))
+    tiles = [("MONDAY OPEN", "$46,390.51", ink), ("SUNDAY CLOSE", "$47,618.59", green), ("FEAR & GREED, DEC. 14", "6 of 100", red)]
+    for i, (k, v, col) in enumerate(tiles):
+        y = 168 + i * 46
+        d.rounded_rectangle([428, y, 622, y + 42], radius=10, fill=(255, 253, 248), outline=(220, 205, 180), width=1)
+        d.text((440, y + 6), k, font=font(FONT_B, 9), fill=mute)
+        d.text((440, y + 19), v, font=font(FONT_B, 16), fill=col)
+    d.text((22, 313), "Streak of nine weekly losses ends; a tenth would have set a record (CoinDesk).", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 328), "Data: Coinbase Exchange BTC-USD daily candles (UTC weeks); alternative.me. Chart by PlainBTC", font=font(FONT_R, 9), fill=(150, 135, 110))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD daily candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+        {"file": "alternative.me Crypto Fear & Greed Index", "license": "Public index", "url": "https://alternative.me/crypto/fear-and-greed-index/", "credit": "alternative.me"},
+    ], "note": "Step chart from Coinbase market data and editorial tiles by PlainBTC; no logos."}
+
+
+def thumb_conflux_chain_stall():
+    """Ice-blue 'stalled chain' board for the Conflux halt (Dec. 12 to 13, 2026): block diagram with a gap after the
+    last block, bars comparing CFX on Upbit (high 196 won vs 36.0 won close before the halt, Upbit hourly candles) and
+    on Kraken (max ~18% above $0.02643, Kraken hourly candles), tiles with the v3.2.0 fork height 162,236,200
+    (GitHub release notes) and exchanges that paused transfers (Kraken status page; CoinNews). No logos."""
+    base = gradient_bg(top=(10, 34, 56), bottom=(4, 12, 22))
+    d = Draw(base)
+    ink, mute, ice, red, orange = (235, 248, 255), (148, 190, 214), (125, 211, 252), (248, 113, 113), (251, 146, 60)
+    d.text((22, 16), "CONFLUX (CFX) \u00b7 NETWORK STALL \u00b7 DEC. 12 TO 13, 2026", font=font(FONT_B, 11), fill=ice)
+    d.text((22, 33), "A blockchain stops, a price breaks", font=font(FONT_B, 22), fill=ink)
+    d.rounded_rectangle([18, 74, 414, 306], radius=14, fill=(6, 22, 38), outline=(30, 70, 100), width=1)
+    # block chain
+    for i in range(4):
+        bx = 34 + i * 72
+        d.rounded_rectangle([bx, 92, bx + 52, 140], radius=8, fill=(14, 60, 92), outline=ice, width=2)
+        d.text((bx + 26, 116), "\u25a0", font=font(FONT_B, 14), fill=ice, anchor="mm")
+        d.line([(bx + 52, 116), (bx + 72, 116)], fill=ice, width=3)
+    gx = 34 + 4 * 72
+    for k in range(0, 52, 8):
+        d.line([(gx + k, 92), (gx + k + 4, 92)], fill=red, width=2); d.line([(gx + k, 140), (gx + k + 4, 140)], fill=red, width=2)
+    for k in range(0, 48, 8):
+        d.line([(gx, 92 + k), (gx, 92 + k + 4)], fill=red, width=2); d.line([(gx + 52, 92 + k), (gx + 52, 92 + k + 4)], fill=red, width=2)
+    d.text((gx + 26, 116), "?", font=font(FONT_B, 22), fill=red, anchor="mm")
+    d.text((34, 148), "Newest block 24.1 hours old at 22:04 UTC, Dec. 13", font=font(FONT_B, 11), fill=(254, 202, 202))
+    # price bars (index, pre-halt close = 1x)
+    d.text((34, 182), "CFX PRICE VS. LAST CLOSE BEFORE THE HALT", font=font(FONT_B, 10), fill=mute)
+    bars = [("Upbit high", 196 / 36.0, "5.4x (196 won)", orange), ("Kraken high", 0.03127 / 0.02643, "1.18x", ice)]
+    for i, (lab, v, txt, col) in enumerate(bars):
+        y = 202 + i * 48
+        d.text((34, y + 10), lab, font=font(FONT_B, 11), fill=ink)
+        w = 230 * v / 5.6
+        d.rounded_rectangle([118, y, 118 + w, y + 34], radius=6, fill=col)
+        d.text((118 + w + 6 if w < 150 else 118 + w - 8, y + 17), txt, font=font(FONT_B, 13),
+               fill=ink if w < 150 else (40, 20, 5), anchor="lm" if w < 150 else "rm")
+    # tiles
+    d.rounded_rectangle([428, 74, 622, 150], radius=12, fill=(235, 248, 255))
+    d.text((442, 84), "EMERGENCY HARD FORK", font=font(FONT_B, 10), fill=(10, 34, 56))
+    d.text((442, 100), "v3.2.0", font=font(FONT_B, 26), fill=(3, 105, 161))
+    d.text((442, 132), "10:47 UTC, Dec. 13", font=font(FONT_R, 10), fill=(10, 34, 56))
+    d.rounded_rectangle([428, 160, 622, 216], radius=12, fill=(6, 22, 38), outline=(30, 70, 100), width=2)
+    d.text((442, 168), "FORK HEIGHT", font=font(FONT_B, 10), fill=mute)
+    d.text((442, 184), "162,236,200", font=font(FONT_B, 18), fill=ink)
+    d.rounded_rectangle([428, 222, 622, 306], radius=12, fill=(6, 22, 38), outline=(127, 29, 29), width=2)
+    d.text((442, 230), "TRANSFERS PAUSED", font=font(FONT_B, 10), fill=(252, 165, 165))
+    for i, ex in enumerate(["Upbit \u00b7 Bithumb", "Coinone \u00b7 Bitget", "Kraken (CFX, USDT0)"]):
+        d.text((442, 247 + i * 18), ex, font=font(FONT_B, 12), fill=ink)
+    d.text((22, 313), "No sign of an attack or abnormal CFX issuance, the Conflux team said.", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 328), "Data: Upbit and Kraken hourly candles; Conflux v3.2.0 notes; BlockchainReporter. Drawing by PlainBTC", font=font(FONT_R, 9), fill=(110, 150, 175))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Upbit KRW-CFX 60-minute candles (api.upbit.com)", "license": "Public market data", "url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-CFX", "credit": "Upbit"},
+        {"file": "Kraken CFX/USD 60-minute OHLC (api.kraken.com)", "license": "Public market data", "url": "https://www.kraken.com/prices/conflux", "credit": "Kraken"},
+        {"file": "Conflux-Chain/conflux-rust v3.2.0 release notes", "license": "Facts cited", "url": "https://github.com/Conflux-Chain/conflux-rust/releases/tag/v3.2.0", "credit": "Conflux"},
+        {"file": "BlockchainReporter: Conflux's Emergency Fork Turns on a 64-Bit Nonce Rule and Warns of Reorgs", "license": "Facts cited", "url": "https://blockchainreporter.net/conflux-emergency-hard-fork-64-bit-nonce/", "credit": "BlockchainReporter"},
+    ], "note": "Editorial diagram and bars by PlainBTC from exchange data; no logos or photos."}
+
+
+
 BUILDERS = {
+    "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": thumb_btc_weekly_streak_ends,
+    "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026": thumb_conflux_chain_stall,
     "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026": thumb_casascius_634_btc,
     "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026": thumb_babylon_staking_exit,
     "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": thumb_kdac_otc_brokerage,

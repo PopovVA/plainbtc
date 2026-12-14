@@ -1,0 +1,59 @@
+title: Blockchain Conflux macet sehari, rilis hard fork darurat saat bursa membekukan CFX
+page_title: Conflux macet, rilis hard fork darurat; bursa bekukan CFX
+description: Blockchain Conflux berhenti memproduksi blok secara normal pada larut 12 Desember. Timnya merilis hard fork wajib, Kraken dan bursa Korea membekukan transfer CFX, dan token itu mencapai 196 won di Upbit, 5,4 kali harga terakhirnya sebelum jaringan berhenti.
+og_description: Conflux macet sejak sekitar pukul 22.30 UTC pada 12 Desember. Perbaikan wajib v3.2.0 memperingatkan bahwa blok terbaru bisa ditulis ulang. Kraken, Upbit, Bithumb, dan Coinone menghentikan transfer CFX, dan CFX melonjak ke 5,4 kali harga sebelum macet di Upbit.
+label: Keamanan
+summary: Jaringan Conflux berhenti memproduksi blok secara normal pada Sabtu malam (UTC). Tim mengatakan tidak ada serangan dan merilis hard fork darurat, sementara bursa besar membekukan deposit dan penarikan CFX. Di Upbit, tempat koin tidak bisa masuk atau keluar, CFX sempat diperdagangkan hingga 5,4 kali harga terakhirnya sebelum macet.
+===
+
+<strong>Conflux</strong>, blockchain dengan token CFX, sudah macet lebih dari sehari. Jaringan mulai memproduksi blok secara tidak normal sekitar pukul <strong>22.30 UTC pada 12 Desember</strong>, menurut pemberitahuan tim Conflux yang dikutip [CoinNews](L3). Tim mengatakan tidak menemukan penciptaan CFX baru yang tidak normal maupun tanda serangan berbahaya, dan menjanjikan perbaikan darurat.
+
+Perbaikan itu tiba pukul 10.47 UTC pada 13 Desember sebagai [versi 3.2.0](L1) perangkat lunak jaringan. Namun rantai belum pulih hingga Minggu malam. Pada pukul 22.04 UTC, blok terbaru yang disajikan endpoint RPC publik Conflux, gerbang yang dipakai aplikasi untuk membaca jaringan, berstempel waktu <strong>24,1 jam</strong> sebelumnya, temuan [BlockchainReporter](L2).
+
+!takeaways
+- Conflux mulai memproduksi blok secara tidak normal sekitar pukul 22.30 UTC pada 12 Desember; tim mengatakan tidak ada serangan dan tidak ada penerbitan CFX yang tidak normal.
+- Pembaruan wajib v3.2.0 mengaktifkan hard fork pada ketinggian blok 162.236.200 dan memperingatkan bahwa node dapat mereorganisasi blok terbaru.
+- Kraken, Upbit, Bithumb, Coinone, dan Bitget menghentikan deposit dan penarikan CFX, sementara perdagangan tetap dibuka.
+- Di Upbit, CFX mencapai 196 won, 5,4 kali penutupan per jam terakhir sebelum macet, sementara di Kraken harganya tetap dalam kisaran sekitar 18% dari harga sebelumnya.
+
+!figure:stall
+
+## Hard fork darurat
+
+[Catatan rilis](L1) meminta semua operator node jaringan utama dan pool penambangan memperbarui "segera". Versi baru mengubah satu aturan konsensus: mulai ketinggian blok <strong>162.236.200</strong>, angka yang dipakai penambang dalam pekerjaannya, yang disebut nonce, harus muat dalam 64 bit. Setiap node harus mengadopsi aturan baru itu, dan itulah yang membuatnya menjadi hard fork.
+
+Catatan itu juga memuat peringatan. Ketinggian aktivasi "sudah terlewati, jadi node dapat mereorganisasi blok terbaru selama pemulihan". Sederhananya, sebagian blok terbaru bisa ditulis ulang saat jaringan dimulai kembali, sehingga transaksi di dalamnya mungkin tidak tetap final. Catatan itu juga meminta operator yang sudah mengunduh build awal untuk mengunduhnya lagi. Conflux belum menerbitkan penjelasan lengkap tentang penyebab macetnya jaringan.
+
+## Bursa membekukan transfer
+
+Saat blockchain berhenti mengonfirmasi transaksi, bursa tidak bisa mengkreditkan deposit atau mengirim penarikan dengan aman. Bursa Korea Selatan Upbit dan Bithumb menghentikan deposit dan penarikan CFX dalam hitungan jam, lalu Coinone menyusul, lapor [CoinNews](L3). Bitget juga menghentikan transfer CFX, menurut [PANews](L5).
+
+[Kraken](L4) menangguhkan deposit dan penarikan di jaringan Conflux pukul 07.56 UTC pada 13 Desember. Pemberitahuannya mencakup CFX dan stablecoin dolar USDT0 jika dipindahkan melalui Conflux, dan menyebut keduanya tetap tidak tersedia sampai perbaikan dirilis dan sistem Kraken diperbarui. Aset lain tidak terdampak. Pemberitahuan itu masih terbuka pada awal 14 Desember (UTC).
+
+!mid_cta
+
+## Harga yang terputus dari dunia
+
+Di semua bursa ini, perdagangan CFX terus berjalan. Hal itu menciptakan pasar yang tidak biasa di Upbit. Karena tidak ada koin yang bisa masuk dari luar, pembeli hanya bisa bertransaksi dengan pemegang yang sudah ada di bursa. Data harga per jam publik Upbit menunjukkan CFX di <strong>36,0 won</strong> pada penutupan pukul 22.00 UTC tanggal 12 Desember. Dalam beberapa jam berikutnya, harga naik ke puncak <strong>196 won</strong>, sekitar 5,4 kali level itu. Upbit memperdagangkan sekitar 31,1 miliar won CFX hanya dalam jam 01.00 UTC. Pada larut 13 Desember, CFX masih diperdagangkan di dekat 121 won di sana.
+
+Di Kraken, tempat buku order tetap terhubung dengan harga global, CFX bergerak jauh lebih sedikit. Harganya 0,02643 dolar sebelum macet dan memuncak di 0,03127 dolar, sekitar 18% lebih tinggi, sebelum turun kembali ke dekat 0,0271 dolar. Selisih seperti ini bisa cepat menutup begitu deposit dibuka kembali dan pemegang bisa memindahkan koin ke Upbit untuk dijual.
+
+!figure:price
+
+## Apa artinya bagi pemula
+
+Kebanyakan orang tidak pernah memikirkan produksi blok, padahal setiap transfer kripto bergantung padanya. Saat sebuah jaringan macet, koin di dalamnya tidak bisa dipindahkan, meski bursa masih menampilkan harga. Harga di pasar yang terputus dari deposit bisa jauh dari harga global sebenarnya, dan membeli di sana bisa berarti membayar terlalu mahal. Jika Anda memegang CFX, jangan kirim ke bursa sampai bursa itu mengumumkan transfer sudah dibuka kembali.
+
+Jika Anda baru di dunia kripto, biasanya lebih sederhana memulai dengan aset besar yang banyak digunakan seperti bitcoin di bursa teregulasi seperti [Coinbase](REF), dan mempelajari perbedaan [dompet kustodian dan swakelola](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody). Investasikan hanya uang yang siap Anda tanggung kehilangannya.
+
+## Yang perlu dipantau
+
+- Apakah blok Conflux melewati ketinggian 162.236.200 dengan stempel waktu terkini.
+- Pengumuman Kraken, Upbit, Bithumb, dan Coinone tentang pembukaan kembali transfer CFX.
+- Penjelasan lengkap dari tim Conflux tentang penyebab macetnya jaringan.
+
+!soft: Terkait: [Bagaimana flash loan menguras 5,19 juta dolar dari Hylo di Solana](/articles/hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026).
+
+!end_cta
+
+!disclosure

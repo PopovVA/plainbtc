@@ -1,0 +1,20 @@
+{
+ "slug": "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026",
+ "date": "2026-12-14",
+ "readtime": 5,
+ "primary_partner": "coinbase",
+ "related": [
+  "what-is-a-crypto-wallet-custodial-vs-self-custody",
+  "hylo-flash-loan-exploit-solana-attacker-nets-5-19-million-hyusd-depegs-dec-2026",
+  "is-coinbase-safe-for-beginners",
+  "how-to-buy-first-bitcoin-coinbase"
+ ],
+ "sources": [
+  {"url": "https://github.com/Conflux-Chain/conflux-rust/releases/tag/v3.2.0", "title": "Conflux (GitHub): conflux-rust v3.2.0 release notes, mandatory mainnet upgrade", "date": "Dec 13, 2026"},
+  {"url": "https://blockchainreporter.net/conflux-emergency-hard-fork-64-bit-nonce/", "title": "BlockchainReporter: Conflux's emergency fork turns on a 64-bit nonce rule and warns of reorgs", "date": "Dec 13, 2026"},
+  {"url": "https://coinnews.com/news/conflux-emergency-hard-fork-cfx-transfers-frozen/", "title": "CoinNews: Conflux plans emergency hard fork as CFX transfers stay frozen on Korean exchanges", "date": "Dec 13, 2026"},
+  {"url": "https://status.kraken.com/incidents/46ywnp4164hk", "title": "Kraken Status: Conflux network deposits and withdrawals temporarily suspended", "date": "Dec 13, 2026"},
+  {"url": "https://www.panews.io/articles/01a26e96-7bce-7486-a84e-cccd2c3cad19", "title": "PANews: Kraken suspends CFX and USDT0 deposits and withdrawals on Conflux network", "date": "Dec 13, 2026"}
+ ],
+ "disclosure_variant": "std"
+}

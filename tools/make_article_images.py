@@ -10711,6 +10711,8 @@ def build_malformed_taproot_dec12():
 
 
 BUILDERS = {
+    "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": "btcwk1214",
+    "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026": "cfx1214",
     "casascius-physical-bitcoins-634-btc-opened-in-one-day-three-100-btc-bars-dec-2026": "casc1213",
     "babylon-bitcoin-staking-deposits-plunge-92-percent-as-kraken-exits-dec-2026": "baby1213",
     "south-korea-approves-kdac-first-crypto-otc-brokerage-custody-clients-dec-2026": "kdac1213",
@@ -11876,6 +11878,158 @@ def build_babylon_dec13():
     ]
 
 
+BTCWK_SLUG = "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026"
+CFX_SLUG = "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026"
+
+
+def build_btc_weekly_close_dec14():
+    """Weekly candles: Coinbase Exchange BTC-USD daily candles grouped into UTC weeks (Monday open to Sunday close),
+    weeks of Sept. 28 to Dec. 7, 2026 (frozen JSON tools/data/coinbase-BTCUSD-1d-sep28-dec13-2026.json, read
+    Dec. 14, 2026 00:03 UTC). Fact card: week of Dec. 7 open $46,390.51, close $47,618.59 (+2.65%)."""
+    import datetime as _dt
+    d = OUT / BTCWK_SLUG
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1d-sep28-dec13-2026.json").read_text()))
+    rows = [r for r in rows if r[0] < 1797206400]   # through Dec. 13, 2026
+    wk = {}
+    for r in rows:
+        t = _dt.datetime.fromtimestamp(r[0], _dt.UTC)
+        wk.setdefault((t - _dt.timedelta(days=t.weekday())).date(), []).append(r)
+    weeks = []
+    for m, rs in sorted(wk.items()):
+        weeks.append((m, rs[0][3], max(x[2] for x in rs), min(x[1] for x in rs), rs[-1][4]))
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin weekly candles on Coinbase, Monday open to Sunday close (UTC)")
+    ax.set_axisbelow(True)
+    for i, (m, o, h, l, c) in enumerate(weeks):
+        col = "#22c55e" if c >= o else "#ef4444"
+        ax.vlines(i, l, h, color=col, linewidth=1.6)
+        ax.add_patch(plt.Rectangle((i - 0.3, min(o, c)), 0.6, max(abs(c - o), 150), color=col))
+        pct = (c / o - 1) * 100
+        if i == len(weeks) - 1:
+            continue
+        ax.text(i, h + 1200, f"{pct:+.1f}%", ha="center", va="bottom", color="#e2e8f0", fontsize=10, fontweight="bold")
+    ax.set_xticks(range(len(weeks)), [m.strftime("%b %d").replace(" 0", " ") for m, *_ in weeks])
+    ax.tick_params(axis="x", labelsize=10, colors="#e2e8f0")
+    ax.set_xlim(-0.7, len(weeks) - 0.3)
+    ax.set_ylim(38000, 94000)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x/1000:.0f}K")
+    ax.annotate("Nine red weeks, Oct. 5 to Nov. 30", xy=(5, 90500), color="#fecaca", fontsize=13, fontweight="bold", ha="center")
+    ax.annotate("Week of Dec. 7:\n+2.65%, close $47,618.59", xy=(10, 52300), xytext=(10.6, 74000), color="#86efac", ha="right",
+                fontsize=12, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#86efac"))
+    fig.text(0.01, 0.01, "Data: Coinbase Exchange BTC-USD daily candles grouped into UTC weeks, read Dec. 14, 2026", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-weekly-candles-coinbase-sep-28-dec-13-2026")
+    fc = make_fact_card(d / "fact-bitcoin-week-of-dec-7-up-2-65-percent", "Bitcoin, week of Dec. 7 (Coinbase)",
+                        "+2.65%",
+                        "Opened at $46,390.51 on Monday, closed at $47,618.59 on Sunday: the first weekly gain since the week of Sept. 28.",
+                        footer="Source: Coinbase Exchange BTC-USD daily candles (UTC), Dec. 7 to 13, 2026")
+    return [
+        {"id": "weeks", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Candlestick chart of bitcoin's weekly moves on Coinbase from the week of Sept. 28 to the week of Dec. 7, 2026: nine red weeks in a row from Oct. 5 to Nov. 30, including a 22.6% drop in the week of Nov. 30, then a green week of Dec. 7 that gained 2.65% to close at $47,618.59", {
+            "es": "Gráfico de velas con la variación semanal de bitcoin en Coinbase desde la semana del 28 de septiembre hasta la del 7 de diciembre de 2026: nueve semanas seguidas en rojo del 5 de octubre al 30 de noviembre, con una caída del 22,6 % en la semana del 30 de noviembre, y luego una semana verde del 7 de diciembre que subió un 2,65 % y cerró en 47.618,59 dólares",
+            "pt": "Gráfico de velas com a variação semanal do bitcoin na Coinbase da semana de 28 de setembro à semana de 7 de dezembro de 2026: nove semanas seguidas no vermelho de 5 de outubro a 30 de novembro, incluindo queda de 22,6% na semana de 30 de novembro, e depois uma semana verde de 7 de dezembro com alta de 2,65% e fechamento em US$ 47.618,59",
+            "fr": "Graphique en chandeliers des variations hebdomadaires du bitcoin sur Coinbase, de la semaine du 28 septembre à celle du 7 décembre 2026 : neuf semaines rouges d'affilée du 5 octobre au 30 novembre, dont une chute de 22,6 % la semaine du 30 novembre, puis une semaine verte du 7 décembre en hausse de 2,65 %, clôturée à 47 618,59 dollars",
+            "de": "Kerzendiagramm der wöchentlichen Bitcoin-Bewegungen auf Coinbase von der Woche ab 28. September bis zur Woche ab 7. Dezember 2026: neun rote Wochen in Folge vom 5. Oktober bis 30. November, darunter ein Minus von 22,6 % in der Woche ab 30. November, danach eine grüne Woche ab 7. Dezember mit einem Plus von 2,65 % und einem Schlusskurs von 47.618,59 Dollar",
+            "ru": "Свечной график недельных движений биткоина на Coinbase с недели 28 сентября по неделю 7 декабря 2026 года: девять красных недель подряд с 5 октября по 30 ноября, включая падение на 22,6 % на неделе 30 ноября, затем зелёная неделя 7 декабря с ростом на 2,65 % и закрытием на уровне 47 618,59 доллара",
+            "tr": "Bitcoin'in Coinbase'deki haftalık hareketlerini 28 Eylül haftasından 7 Aralık 2026 haftasına kadar gösteren mum grafik: 5 Ekim'den 30 Kasım'a kadar üst üste dokuz kırmızı hafta, bunların içinde 30 Kasım haftasındaki yüzde 22,6'lık düşüş, ardından yüzde 2,65 yükselip 47.618,59 dolardan kapanan yeşil 7 Aralık haftası",
+            "id": "Grafik candlestick pergerakan mingguan bitcoin di Coinbase dari pekan 28 September hingga pekan 7 Desember 2026: sembilan pekan merah berturut-turut dari 5 Oktober hingga 30 November, termasuk penurunan 22,6% pada pekan 30 November, lalu pekan hijau 7 Desember yang naik 2,65% dan ditutup di 47.618,59 dolar",
+            "ja": "Coinbaseでのビットコインの週足ローソク足チャート（2026年9月28日の週から12月7日の週まで）。10月5日の週から11月30日の週まで9週連続の陰線で、11月30日の週は22.6％安。12月7日の週は2.65％高の47,618.59ドルで引ける陽線",
+            "ko": "2026년 9월 28일 주부터 12월 7일 주까지 코인베이스의 비트코인 주봉 캔들 차트. 10월 5일 주부터 11월 30일 주까지 9주 연속 음봉이었고 11월 30일 주에는 22.6% 급락했으며, 12월 7일 주는 2.65% 올라 47,618.59달러에 마감한 양봉",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Coinbase Exchange BTC-USD daily candles (Sept. 28 to Dec. 13, 2026)")},
+        {"id": "week", "file": fc.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: in the week of Dec. 7, 2026, bitcoin rose 2.65% on Coinbase, from a Monday open of $46,390.51 to a Sunday close of $47,618.59, its first weekly gain since the week of Sept. 28", {
+            "es": "Tarjeta de datos: en la semana del 7 de diciembre de 2026, bitcoin subió un 2,65 % en Coinbase, de una apertura de 46.390,51 dólares el lunes a un cierre de 47.618,59 dólares el domingo, su primera ganancia semanal desde la semana del 28 de septiembre",
+            "pt": "Cartão de dados: na semana de 7 de dezembro de 2026, o bitcoin subiu 2,65% na Coinbase, de uma abertura de US$ 46.390,51 na segunda-feira para um fechamento de US$ 47.618,59 no domingo, seu primeiro ganho semanal desde a semana de 28 de setembro",
+            "fr": "Fiche chiffrée : la semaine du 7 décembre 2026, le bitcoin a gagné 2,65 % sur Coinbase, d'une ouverture à 46 390,51 dollars lundi à une clôture à 47 618,59 dollars dimanche, sa première hausse hebdomadaire depuis la semaine du 28 septembre",
+            "de": "Faktenkarte: In der Woche ab 7. Dezember 2026 stieg Bitcoin auf Coinbase um 2,65 %, von 46.390,51 Dollar zum Montagsbeginn auf 47.618,59 Dollar zum Sonntagsschluss, der erste Wochengewinn seit der Woche ab 28. September",
+            "ru": "Карточка с фактами: на неделе 7 декабря 2026 года биткоин на Coinbase вырос на 2,65 %, с 46 390,51 доллара на открытии в понедельник до 47 618,59 доллара на закрытии в воскресенье; это первый недельный рост с недели 28 сентября",
+            "tr": "Bilgi kartı: 7 Aralık 2026 haftasında bitcoin Coinbase'de pazartesi 46.390,51 dolarlık açılıştan pazar 47.618,59 dolarlık kapanışa yüzde 2,65 yükseldi; bu, 28 Eylül haftasından bu yana ilk haftalık kazanç",
+            "id": "Kartu fakta: pada pekan 7 Desember 2026, bitcoin naik 2,65% di Coinbase, dari pembukaan Senin 46.390,51 dolar ke penutupan Minggu 47.618,59 dolar, kenaikan mingguan pertama sejak pekan 28 September",
+            "ja": "ファクトカード。2026年12月7日の週、Coinbaseのビットコインは月曜の始値46,390.51ドルから日曜の終値47,618.59ドルへ2.65％上昇し、9月28日の週以来初の週間上昇となった",
+            "ko": "팩트 카드. 2026년 12월 7일 주에 코인베이스의 비트코인은 월요일 시가 46,390.51달러에서 일요일 종가 47,618.59달러로 2.65% 올라 9월 28일 주 이후 첫 주간 상승을 기록",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase Exchange BTC-USD daily candles, Dec. 7 to 13, 2026")},
+    ]
+
+
+def build_conflux_halt_dec14():
+    """Indexed hourly closes, Dec. 12 18:00 UTC to Dec. 13 23:00 UTC: Upbit KRW-CFX (api.upbit.com 60-minute candles,
+    frozen JSON tools/data/upbit-KRW-CFX-1h-dec12-14-2026.json) vs Kraken CFX/USD (frozen JSON
+    tools/data/kraken-CFXUSD-1h-dec12-14-2026.json), both = 100 at the Dec. 12 22:00 UTC hourly close (Upbit 36.0 won,
+    Kraken $0.02643). Fact card: newest block 24.1 hours old at 22:04 UTC Dec. 13 (BlockchainReporter, public RPC)."""
+    import datetime as _dt
+    d = OUT / CFX_SLUG
+    up = json.loads((ROOT / "tools" / "data" / "upbit-KRW-CFX-1h-dec12-14-2026.json").read_text())
+    kr = json.loads((ROOT / "tools" / "data" / "kraken-CFXUSD-1h-dec12-14-2026.json").read_text())["result"]["CFXUSD"]
+    t0 = _dt.datetime(2026, 12, 12, 18, tzinfo=_dt.UTC); t1 = _dt.datetime(2026, 12, 13, 23, tzinfo=_dt.UTC)
+    base_t = _dt.datetime(2026, 12, 12, 22, tzinfo=_dt.UTC)
+    upd = {_dt.datetime.strptime(r["candle_date_time_utc"], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=_dt.UTC): float(r["trade_price"]) for r in up}
+    krd = {_dt.datetime.fromtimestamp(int(r[0]), _dt.UTC): float(r[4]) for r in kr}
+    xs, uy, ky = [], [], []
+    t = t0; lu = upd.get(t0, 35.6); lk = krd.get(t0)
+    while t <= t1:
+        lu = upd.get(t, lu); lk = krd.get(t, lk)
+        xs.append(t); uy.append(lu / upd[base_t] * 100); ky.append(lk / krd[base_t] * 100)
+        t += _dt.timedelta(hours=1)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "CFX hourly closes, indexed to 100 at Dec. 12, 22:00 UTC")
+    ax.set_axisbelow(True)
+    ax.plot(xs, uy, color="#f7931a", linewidth=2.6, label="Upbit (KRW), transfers frozen")
+    ax.plot(xs, ky, color="#38bdf8", linewidth=2.6, label="Kraken (USD)")
+    ax.axvline(_dt.datetime(2026, 12, 12, 22, 30, tzinfo=_dt.UTC), color="#94a3b8", linestyle="--", linewidth=1)
+    ax.text(_dt.datetime(2026, 12, 12, 22, 45, tzinfo=_dt.UTC), 520, "Block problems start\n~22:30 UTC", color="#cbd5e1", fontsize=10)
+    ax.annotate("Upbit high 196 won\n(5.4x the 36.0 won close)", xy=(_dt.datetime(2026, 12, 13, 2, tzinfo=_dt.UTC), 444),
+                xytext=(_dt.datetime(2026, 12, 13, 6, tzinfo=_dt.UTC), 500), color="#fdba74", fontsize=12, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#fdba74"))
+    ax.text(_dt.datetime(2026, 12, 13, 12, tzinfo=_dt.UTC), 150, "Kraken: within about 18% of its pre-halt price", color="#7dd3fc", fontsize=12, fontweight="bold")
+    ax.set_ylim(0, 580)
+    ax.xaxis.set_major_locator(mdates.HourLocator(byhour=[0, 6, 12, 18]))
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    ax.tick_params(axis="x", labelsize=10, colors="#e2e8f0")
+    leg = ax.legend(loc="upper right", facecolor="#0b1630", edgecolor="#1e293b", labelcolor="#e2e8f0", fontsize=11)
+    fig.text(0.01, 0.01, "Data: Upbit KRW-CFX and Kraken CFX/USD 60-minute candles (closes), Dec. 12 18:00 to Dec. 13 23:00 UTC", color="#64748b", ha="left", fontsize=9)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    ch = save_image(Image.open(buf).convert("RGB"), d / "chart-cfx-upbit-vs-kraken-indexed-dec-12-13-2026")
+    fc = make_fact_card(d / "fact-conflux-newest-block-24-hours-old", "Conflux network stall",
+                        "24.1 hours",
+                        "Age of the newest block on Conflux's public RPC at 22:04 UTC on Dec. 13; the fix (v3.2.0) shipped at 10:47 UTC.",
+                        footer="Source: BlockchainReporter (public RPC), Dec. 13; Conflux v3.2.0 release notes")
+    return [
+        {"id": "price", "file": ch.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of CFX hourly closing prices from Dec. 12, 18:00 UTC to Dec. 13, 23:00 UTC, indexed to 100 at 22:00 UTC on Dec. 12: on Upbit, where transfers were frozen, the price jumped to more than four times its starting level within hours, with a high of 196 won, while on Kraken it stayed within about 18% of its pre-halt price", {
+            "es": "Gráfico de líneas de los precios de cierre por hora de CFX del 12 de diciembre a las 18:00 UTC al 13 de diciembre a las 23:00 UTC, con base 100 a las 22:00 UTC del 12 de diciembre: en Upbit, donde las transferencias estaban congeladas, el precio se multiplicó por más de cuatro en pocas horas, con un máximo de 196 wones, mientras que en Kraken se mantuvo a menos de un 18 % de su precio previo a la parada",
+            "pt": "Gráfico de linha dos preços de fechamento por hora do CFX de 12 de dezembro, 18h UTC, a 13 de dezembro, 23h UTC, com base 100 às 22h UTC de 12 de dezembro: na Upbit, onde as transferências estavam congeladas, o preço passou de quatro vezes o nível inicial em poucas horas, com máxima de 196 wons, enquanto na Kraken ficou a no máximo cerca de 18% do preço anterior à parada",
+            "fr": "Graphique linéaire des cours de clôture horaires du CFX du 12 décembre à 18 h UTC au 13 décembre à 23 h UTC, en base 100 à 22 h UTC le 12 décembre : sur Upbit, où les transferts étaient gelés, le prix a été multiplié par plus de quatre en quelques heures, avec un plus haut à 196 wons, tandis que sur Kraken il est resté à environ 18 % au plus de son niveau d'avant l'arrêt",
+            "de": "Liniendiagramm der stündlichen CFX-Schlusskurse vom 12. Dezember, 18:00 UTC, bis 13. Dezember, 23:00 UTC, indexiert auf 100 um 22:00 UTC am 12. Dezember: Auf Upbit, wo Transfers eingefroren waren, stieg der Kurs binnen Stunden auf mehr als das Vierfache, mit einem Hoch von 196 Won, während er auf Kraken höchstens rund 18 % vom Kurs vor dem Stillstand abwich",
+            "ru": "Линейный график часовых цен закрытия CFX с 18:00 UTC 12 декабря по 23:00 UTC 13 декабря, индекс 100 на 22:00 UTC 12 декабря: на Upbit, где переводы были заморожены, цена за несколько часов выросла более чем в четыре раза, до максимума 196 вон, а на Kraken отклонялась от уровня до остановки не более чем примерно на 18 %",
+            "tr": "12 Aralık 18:00 UTC ile 13 Aralık 23:00 UTC arasındaki saatlik CFX kapanış fiyatlarını, 12 Aralık 22:00 UTC'de 100'e endeksli gösteren çizgi grafik: transferlerin dondurulduğu Upbit'te fiyat birkaç saat içinde başlangıç seviyesinin dört katını aştı ve 196 won ile zirve yaptı; Kraken'de ise duraklama öncesi fiyatın en fazla yaklaşık yüzde 18 uzağında kaldı",
+            "id": "Grafik garis harga penutupan per jam CFX dari 12 Desember pukul 18.00 UTC hingga 13 Desember pukul 23.00 UTC, diindeks ke 100 pada 22.00 UTC 12 Desember: di Upbit, tempat transfer dibekukan, harga melonjak lebih dari empat kali lipat dalam beberapa jam dengan puncak 196 won, sementara di Kraken harga tetap dalam kisaran sekitar 18% dari harga sebelum jaringan berhenti",
+            "ja": "CFXの1時間足終値の折れ線グラフ（12月12日18時から13日23時、UTC。12日22時の終値を100として指数化）。送金が凍結されたアップビットでは数時間で4倍超に跳ね上がり高値は196ウォン、クラーケンでは停止前の価格から最大でも約18％の範囲にとどまった",
+            "ko": "12월 12일 18시부터 13일 23시(UTC)까지 CFX 1시간봉 종가 꺾은선 그래프(12일 22시 종가=100). 입출금이 동결된 업비트에서는 몇 시간 만에 4배 넘게 뛰어 고가 196원을 기록했고, 크라켄에서는 중단 전 가격에서 최대 약 18% 범위에 머물렀다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Upbit KRW-CFX and Kraken CFX/USD hourly candles (Dec. 12 to 13, 2026)")},
+        {"id": "stall", "file": fc.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: at 22:04 UTC on Dec. 13, 2026, the newest block on Conflux's public RPC was 24.1 hours old; the emergency fix, version 3.2.0, was released at 10:47 UTC that day", {
+            "es": "Tarjeta de datos: a las 22:04 UTC del 13 de diciembre de 2026, el bloque más reciente en el RPC público de Conflux tenía 24,1 horas de antigüedad; la corrección de emergencia, la versión 3.2.0, se publicó ese día a las 10:47 UTC",
+            "pt": "Cartão de dados: às 22h04 UTC de 13 de dezembro de 2026, o bloco mais recente no RPC público da Conflux tinha 24,1 horas; a correção de emergência, versão 3.2.0, foi lançada às 10h47 UTC daquele dia",
+            "fr": "Fiche chiffrée : à 22 h 04 UTC le 13 décembre 2026, le bloc le plus récent sur le RPC public de Conflux datait de 24,1 heures ; le correctif d'urgence, la version 3.2.0, avait été publié à 10 h 47 UTC ce jour-là",
+            "de": "Faktenkarte: Um 22:04 UTC am 13. Dezember 2026 war der neueste Block auf dem öffentlichen RPC von Conflux 24,1 Stunden alt; der Notfall-Fix, Version 3.2.0, erschien an diesem Tag um 10:47 UTC",
+            "ru": "Карточка с фактами: в 22:04 UTC 13 декабря 2026 года самому новому блоку на публичном RPC Conflux было 24,1 часа; экстренное исправление, версия 3.2.0, вышло в тот же день в 10:47 UTC",
+            "tr": "Bilgi kartı: 13 Aralık 2026 saat 22:04 UTC'de Conflux'un herkese açık RPC'sindeki en yeni blok 24,1 saatlikti; acil düzeltme olan 3.2.0 sürümü aynı gün 10:47 UTC'de yayımlanmıştı",
+            "id": "Kartu fakta: pada 13 Desember 2026 pukul 22.04 UTC, blok terbaru di RPC publik Conflux sudah berumur 24,1 jam; perbaikan darurat versi 3.2.0 dirilis pukul 10.47 UTC hari itu",
+            "ja": "ファクトカード。2026年12月13日22時04分（UTC）時点で、Confluxの公開RPC上の最新ブロックは24.1時間前のものだった。緊急修正版v3.2.0は同日10時47分（UTC）に公開",
+            "ko": "팩트 카드. 2026년 12월 13일 22시 4분(UTC) 기준 콘플럭스 공개 RPC의 최신 블록은 24.1시간 전 것이었다. 긴급 수정판 v3.2.0은 같은 날 10시 47분(UTC)에 공개",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="BlockchainReporter, Dec. 13, 2026; Conflux v3.2.0 release notes, GitHub")},
+    ]
+
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -11884,7 +12038,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "casc1213":
+    if key == "btcwk1214":
+        figs = build_btc_weekly_close_dec14()
+    elif key == "cfx1214":
+        figs = build_conflux_halt_dec14()
+    elif key == "casc1213":
         figs = build_casascius_dec13()
     elif key == "baby1213":
         figs = build_babylon_dec13()
