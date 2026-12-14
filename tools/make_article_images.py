@@ -10711,6 +10711,8 @@ def build_malformed_taproot_dec12():
 
 
 BUILDERS = {
+    "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026": "bamboo1214",
+    "kraken-launches-onchain-borrow-usdc-loans-against-bitcoin-6-5-percent-dec-2026": "krborrow1214",
     "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": "btcwk1214",
     "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026": "cfx1214",
     "strategy-buys-500-bitcoin-47590-raises-preferred-buyback-limit-to-5-billion-dec-2026": "mstr1214",
@@ -12170,6 +12172,128 @@ def build_btc_december_dec14():
     ]
 
 
+
+BAMBOO1214_SLUG = "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026"
+KRAKENBORROW1214_SLUG = "kraken-launches-onchain-borrow-usdc-loans-against-bitcoin-6-5-percent-dec-2026"
+
+
+def build_bamboo_dec14():
+    """Bamboo 61 Pty Ltd voluntary administration (FTI Consulting media release, Dec. 11, 2026): fact card with
+    10,579 active customers x average A$2,677 (about A$28.3M, PlainBTC arithmetic) + comparison card of coins held
+    by an app vs. coins in your own wallet (release wording: Bamboo holds all investments directly; customers are
+    unsecured creditors)."""
+    d = OUT / BAMBOO1214_SLUG
+    fact = make_fact_card(
+        d / "fact-bamboo-10579-customers-average-a-2677",
+        "Bamboo 61 administrators · Dec. 11, 2026",
+        "10,579 customers",
+        "Average investment about A$2,677, roughly A$28.3M in total (10,579 x A$2,677). Withdrawals and trading paused; customers are now unsecured creditors",
+        footer="Source: FTI Consulting media release, Dec. 11, 2026",
+    )
+    cmp_ = make_compare_card(d / "compare-app-held-coins-vs-own-wallet", "Coins held by an app vs. your own wallet",
+                             "App like Bamboo", "Your own wallet", [
+        ("Who holds it", "The company holds all investments directly", "You do, with your own keys"),
+        ("If firm fails", "Customers become unsecured creditors", "Coins stay in your wallet"),
+        ("Main risk", "Company failure, frozen withdrawals", "Losing your keys or recovery phrase"),
+    ], footer="Source: FTI Consulting media release, Dec. 11, 2026; PlainBTC")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Bamboo has about 10,579 active customers with an average investment of about A$2,677, roughly A$28.3 million in total; withdrawals and trading are paused and customers are now unsecured creditors", {
+            "es": "Tarjeta de datos: Bamboo tiene unos 10.579 clientes activos con una inversión media de unos 2.677 dólares australianos, unos 28,3 millones de dólares australianos en total; los retiros y las operaciones están pausados y los clientes son ahora acreedores no garantizados",
+            "pt": "Cartão de dados: a Bamboo tem cerca de 10.579 clientes ativos com investimento médio de cerca de 2.677 dólares australianos, cerca de 28,3 milhões de dólares australianos no total; saques e negociações estão suspensos e os clientes agora são credores quirografários",
+            "fr": "Fiche chiffrée : Bamboo compte environ 10 579 clients actifs avec un investissement moyen d'environ 2 677 dollars australiens, soit environ 28,3 millions de dollars australiens au total ; retraits et transactions sont suspendus et les clients sont désormais des créanciers chirographaires",
+            "de": "Faktenkarte: Bamboo hat rund 10.579 aktive Kunden mit einer durchschnittlichen Anlage von etwa 2.677 australischen Dollar, insgesamt rund 28,3 Millionen australische Dollar; Auszahlungen und Handel sind ausgesetzt, die Kunden sind jetzt ungesicherte Gläubiger",
+            "ru": "Карточка с фактами: у Bamboo около 10 579 активных клиентов со средним вложением около 2677 австралийских долларов, всего примерно 28,3 млн австралийских долларов; вывод средств и торговля приостановлены, клиенты теперь необеспеченные кредиторы",
+            "tr": "Bilgi kartı: Bamboo'nun ortalama yatırımı yaklaşık 2.677 Avustralya doları olan yaklaşık 10.579 aktif müşterisi var, toplamda yaklaşık 28,3 milyon Avustralya doları; para çekme ve alım satım durduruldu, müşteriler artık teminatsız alacaklı",
+            "id": "Kartu fakta: Bamboo memiliki sekitar 10.579 pelanggan aktif dengan rata-rata investasi sekitar 2.677 dolar Australia, total sekitar 28,3 juta dolar Australia; penarikan dan perdagangan dihentikan sementara dan pelanggan kini menjadi kreditur tanpa jaminan",
+            "ja": "ファクトカード：Bambooのアクティブ顧客は約10,579人、平均投資額は約2,677豪ドルで合計約2,830万豪ドル。出金と売買は停止され、顧客は現在、無担保債権者となっている",
+            "ko": "팩트 카드: 뱀부의 활성 고객은 약 10,579명, 평균 투자액은 약 2,677호주달러로 합계 약 2,830만 호주달러다. 출금과 매매가 중단됐고 고객은 이제 무담보 채권자다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FTI Consulting media release, Dec. 11, 2026 (total: PlainBTC calculation)")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card: with an app like Bamboo the company holds all investments directly, customers become unsecured creditors if the firm fails, and the main risk is company failure and frozen withdrawals; with your own wallet you hold the coins with your own keys, the coins stay in your wallet if a firm fails, and the main risk is losing your keys or recovery phrase", {
+            "es": "Tarjeta comparativa: con una app como Bamboo la empresa tiene directamente todas las inversiones, si quiebra los clientes pasan a ser acreedores no garantizados y el mayor riesgo es la quiebra de la empresa y el bloqueo de retiros; con tu propia billetera tú tienes las monedas con tus propias claves, si una empresa quiebra las monedas siguen en tu billetera y el mayor riesgo es perder tus claves o tu frase de recuperación",
+            "pt": "Cartão comparativo: em um app como a Bamboo a empresa detém diretamente todos os investimentos, se ela quebrar os clientes viram credores quirografários e o maior risco é a falência da empresa e o bloqueio de saques; na sua própria carteira você guarda as moedas com suas próprias chaves, se uma empresa quebrar as moedas continuam na sua carteira e o maior risco é perder suas chaves ou sua frase de recuperação",
+            "fr": "Fiche comparative : avec une appli comme Bamboo, l'entreprise détient directement tous les placements, les clients deviennent des créanciers chirographaires si elle fait faillite, et le principal risque est la défaillance de l'entreprise et le gel des retraits ; avec votre propre portefeuille, vous détenez les cryptos avec vos propres clés, elles restent dans votre portefeuille si une entreprise fait faillite, et le principal risque est de perdre vos clés ou votre phrase de récupération",
+            "de": "Vergleichskarte: Bei einer App wie Bamboo hält das Unternehmen alle Anlagen direkt, bei einer Pleite werden Kunden zu ungesicherten Gläubigern, das Hauptrisiko sind Firmenpleite und gesperrte Auszahlungen; mit der eigenen Wallet hältst du die Coins mit eigenen Schlüsseln, bei einer Firmenpleite bleiben sie in deiner Wallet, das Hauptrisiko ist der Verlust deiner Schlüssel oder Wiederherstellungsphrase",
+            "ru": "Сравнительная карточка: в приложении вроде Bamboo все вложения напрямую держит компания, при её банкротстве клиенты становятся необеспеченными кредиторами, а главный риск: крах компании и заморозка вывода; в собственном кошельке монеты хранятся у вас под вашими ключами, при крахе компании они остаются в кошельке, а главный риск: потерять ключи или фразу восстановления",
+            "tr": "Karşılaştırma kartı: Bamboo gibi bir uygulamada tüm yatırımları doğrudan şirket tutar, şirket batarsa müşteriler teminatsız alacaklı olur ve ana risk şirketin batması ile para çekmenin dondurulmasıdır; kendi cüzdanınızda coinleri kendi anahtarlarınızla siz tutarsınız, bir şirket batsa da coinler cüzdanınızda kalır ve ana risk anahtarlarınızı ya da kurtarma ifadenizi kaybetmektir",
+            "id": "Kartu perbandingan: di aplikasi seperti Bamboo perusahaan memegang langsung semua investasi, jika perusahaan bangkrut pelanggan menjadi kreditur tanpa jaminan, dan risiko utamanya adalah kegagalan perusahaan serta penarikan yang dibekukan; di dompet sendiri Anda memegang koin dengan kunci sendiri, koin tetap di dompet Anda jika sebuah perusahaan bangkrut, dan risiko utamanya adalah kehilangan kunci atau frasa pemulihan",
+            "ja": "比較カード：Bambooのようなアプリでは会社がすべての投資資産を直接保有し、会社が破綻すると顧客は無担保債権者になり、主なリスクは会社の破綻と出金停止。自分のウォレットでは自分の鍵でコインを保有し、会社が破綻してもコインはウォレットに残り、主なリスクは鍵やリカバリーフレーズの紛失",
+            "ko": "비교 카드: 뱀부 같은 앱에서는 회사가 모든 투자 자산을 직접 보유하고, 회사가 파산하면 고객은 무담보 채권자가 되며, 주된 위험은 회사 파산과 출금 동결이다. 내 지갑에서는 내 키로 코인을 직접 보유하고, 회사가 파산해도 코인은 지갑에 남으며, 주된 위험은 키나 복구 문구를 잃어버리는 것이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="FTI Consulting media release, Dec. 11, 2026; PlainBTC")},
+    ]
+
+
+def build_kraken_borrow_dec14():
+    """Kraken Onchain Borrow launch (Kraken blog and support page, Dec. 14, 2026): chart of LTV vs. bitcoin price
+    drop using Kraken's own hypothetical example (BTC worth $100,000, 25,000 USDC borrowed: 25% LTV, 31.25% after a
+    20% fall) plus a second hypothetical 50,000 USDC line (pure arithmetic, no market data) + fact card (6.5% current
+    rate incl. Kraken fee; up to 84% of BTC value; no origination or closing fee)."""
+    d = OUT / KRAKENBORROW1214_SLUG
+    drops = np.linspace(0, 45, 91)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Kraken's example: how loan-to-value (LTV) rises as bitcoin falls")
+    for loan, col, lab in ((25000, "#f7931a", "Borrow 25,000 USDC on $100,000 of BTC (Kraken's example)"),
+                           (50000, "#a78bfa", "Borrow 50,000 USDC on $100,000 of BTC (hypothetical)")):
+        ltv = loan / (100000 * (1 - drops / 100)) * 100
+        ax.plot(drops, ltv, color=col, lw=3, label=lab)
+    pts = [(0, 25.0, "25%"), (20, 31.25, "31.25%"), (0, 50.0, "50%"), (20, 62.5, "62.5%")]
+    for x, y, t in pts:
+        ax.plot([x], [y], "o", color="#e2e8f0", ms=7)
+        ax.text(x + 1.0, y + 2.0, t, color="#e2e8f0", fontsize=12, fontweight="bold")
+    ax.axvline(20, color="#94a3b8", lw=1.2, ls="--")
+    ax.text(20.6, 93, "bitcoin falls 20%", color="#cbd5e1", fontsize=11)
+    ax.set_xlim(0, 45); ax.set_ylim(0, 100)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"-{x:.0f}%" if x else "0%")
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    ax.set_xlabel("Fall in bitcoin's price after the loan is opened (before interest)")
+    ax.set_ylabel("Loan-to-value (LTV)")
+    leg = ax.legend(loc="lower right", fontsize=11, facecolor="#0b1630", edgecolor="#1e293b")
+    for t in leg.get_texts(): t.set_color("#e2e8f0")
+    fig.text(0.01, 0.01, "LTV rises further as interest is added. Kraken shows each loan's estimated liquidation price before you confirm.", color="#94a3b8", fontsize=9.5)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.03, 1, 1))
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-kraken-onchain-borrow-ltv-example")
+    fact = make_fact_card(
+        d / "fact-kraken-onchain-borrow-6-5-percent-84-percent",
+        "Kraken Onchain Borrow · Dec. 14, 2026",
+        "6.5% rate",
+        "Current rate incl. Kraken's fee. Borrow up to 84% of your BTC value in USDC; no origination or closing fee. Collateral can be liquidated",
+        footer="Source: Kraken blog and support page, Dec. 14, 2026",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Kraken's Onchain Borrow has a current rate of 6.5% including Kraken's fee; users can borrow up to 84% of their bitcoin's value in USDC with no origination or closing fee, and the collateral can be liquidated", {
+            "es": "Tarjeta de datos: Onchain Borrow de Kraken tiene una tasa actual del 6,5 % que incluye la comisión de Kraken; se puede pedir prestado hasta el 84 % del valor del bitcoin en USDC sin comisión de apertura ni de cierre, y la garantía puede liquidarse",
+            "pt": "Cartão de dados: o Onchain Borrow da Kraken tem taxa atual de 6,5%, incluindo a tarifa da Kraken; é possível tomar emprestado até 84% do valor do bitcoin em USDC sem tarifa de abertura nem de encerramento, e a garantia pode ser liquidada",
+            "fr": "Fiche chiffrée : Onchain Borrow de Kraken affiche un taux actuel de 6,5 %, frais de Kraken compris ; on peut emprunter jusqu'à 84 % de la valeur de ses bitcoins en USDC sans frais d'ouverture ni de clôture, et la garantie peut être liquidée",
+            "de": "Faktenkarte: Krakens Onchain Borrow hat einen aktuellen Zins von 6,5 % inklusive Kraken-Gebühr; Nutzer können bis zu 84 % des Werts ihrer Bitcoin in USDC leihen, ohne Abschluss- oder Schließungsgebühr, und die Sicherheit kann liquidiert werden",
+            "ru": "Карточка с фактами: текущая ставка Onchain Borrow от Kraken 6,5 % с учётом комиссии Kraken; можно занять в USDC до 84 % стоимости своего биткоина без комиссии за открытие и закрытие, а залог может быть ликвидирован",
+            "tr": "Bilgi kartı: Kraken'ın Onchain Borrow ürününde Kraken ücreti dahil güncel oran yüzde 6,5; kullanıcılar bitcoin değerinin yüzde 84'üne kadar USDC borç alabiliyor, açılış ya da kapanış ücreti yok ve teminat tasfiye edilebilir",
+            "id": "Kartu fakta: Onchain Borrow dari Kraken memiliki suku bunga saat ini 6,5% termasuk biaya Kraken; pengguna dapat meminjam hingga 84% nilai bitcoin mereka dalam USDC tanpa biaya pembukaan atau penutupan, dan jaminannya bisa dilikuidasi",
+            "ja": "ファクトカード：KrakenのOnchain Borrowの現在の金利はKrakenの手数料込みで6.5％。ビットコインの価値の最大84％までUSDCを借りられ、組成手数料も返済手数料もない。担保は清算される可能性がある",
+            "ko": "팩트 카드: 크라켄 온체인 바로우의 현재 금리는 크라켄 수수료를 포함해 6.5%다. 비트코인 가치의 최대 84%까지 USDC를 빌릴 수 있고 개설·상환 수수료는 없으며, 담보는 청산될 수 있다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Kraken blog and Kraken Support, Dec. 14, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart based on Kraken's example: borrowing 25,000 USDC against bitcoin worth $100,000 starts at 25% loan-to-value and rises to 31.25% if bitcoin falls 20%; a hypothetical 50,000 USDC loan starts at 50% and rises to 62.5% after the same fall, and both keep climbing as the price drops further", {
+            "es": "Gráfico de líneas basado en el ejemplo de Kraken: pedir 25.000 USDC con bitcoin por valor de 100.000 dólares empieza con una relación préstamo-valor del 25 % y sube al 31,25 % si el bitcoin cae un 20 %; un préstamo hipotético de 50.000 USDC empieza en el 50 % y sube al 62,5 % con la misma caída, y ambos siguen subiendo si el precio baja más",
+            "pt": "Gráfico de linhas baseado no exemplo da Kraken: tomar 25.000 USDC com bitcoin no valor de US$ 100.000 começa com relação empréstimo-valor de 25% e sobe para 31,25% se o bitcoin cair 20%; um empréstimo hipotético de 50.000 USDC começa em 50% e sobe para 62,5% com a mesma queda, e os dois continuam subindo se o preço cair mais",
+            "fr": "Graphique linéaire fondé sur l'exemple de Kraken : emprunter 25 000 USDC contre des bitcoins valant 100 000 dollars commence à un ratio prêt-valeur de 25 % et monte à 31,25 % si le bitcoin baisse de 20 % ; un prêt hypothétique de 50 000 USDC commence à 50 % et monte à 62,5 % après la même baisse, et les deux continuent de grimper si le prix recule davantage",
+            "de": "Liniendiagramm nach Krakens Beispiel: Wer 25.000 USDC gegen Bitcoin im Wert von 100.000 Dollar leiht, startet mit 25 % Beleihungsquote, die bei einem Bitcoin-Rückgang von 20 % auf 31,25 % steigt; ein hypothetischer Kredit über 50.000 USDC startet bei 50 % und steigt beim selben Rückgang auf 62,5 %, und beide steigen weiter, wenn der Kurs noch tiefer fällt",
+            "ru": "Линейный график по примеру Kraken: заём 25 000 USDC под биткоин стоимостью $100 000 начинается с соотношения долга к залогу 25 % и растёт до 31,25 %, если биткоин падает на 20 %; гипотетический заём 50 000 USDC начинается с 50 % и растёт до 62,5 % при том же падении, и оба продолжают расти при дальнейшем снижении цены",
+            "tr": "Kraken'ın örneğine dayanan çizgi grafik: 100.000 dolarlık bitcoin karşılığında 25.000 USDC borç almak yüzde 25 kredi-değer oranıyla başlıyor ve bitcoin yüzde 20 düşerse yüzde 31,25'e çıkıyor; varsayımsal 50.000 USDC'lik bir kredi yüzde 50'den başlıyor ve aynı düşüşte yüzde 62,5'e çıkıyor, fiyat daha da düşerse ikisi de yükselmeye devam ediyor",
+            "id": "Grafik garis berdasarkan contoh Kraken: meminjam 25.000 USDC dengan jaminan bitcoin senilai 100.000 dolar dimulai dengan rasio pinjaman terhadap nilai 25% dan naik menjadi 31,25% jika bitcoin turun 20%; pinjaman hipotetis 50.000 USDC dimulai dari 50% dan naik menjadi 62,5% setelah penurunan yang sama, dan keduanya terus naik jika harga turun lebih jauh",
+            "ja": "Krakenの例に基づく折れ線グラフ：10万ドル相当のビットコインを担保に25,000 USDCを借りるとLTVは25％から始まり、ビットコインが20％下がると31.25％に上昇。仮に50,000 USDCを借りた場合は50％から始まり同じ下落で62.5％に上昇し、価格がさらに下がるとどちらも上がり続ける",
+            "ko": "크라켄의 예시를 바탕으로 한 선 그래프: 10만 달러어치 비트코인을 담보로 25,000 USDC를 빌리면 LTV는 25%에서 시작해 비트코인이 20% 하락하면 31.25%로 오른다. 가정으로 50,000 USDC를 빌리면 50%에서 시작해 같은 하락에 62.5%로 오르며, 가격이 더 떨어지면 둘 다 계속 오른다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -12178,7 +12302,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "mstr1214":
+    if key == "bamboo1214":
+        figs = build_bamboo_dec14()
+    elif key == "krborrow1214":
+        figs = build_kraken_borrow_dec14()
+    elif key == "mstr1214":
         figs = build_mstr_500_dec14()
     elif key == "btcdec1214":
         figs = build_btc_december_dec14()

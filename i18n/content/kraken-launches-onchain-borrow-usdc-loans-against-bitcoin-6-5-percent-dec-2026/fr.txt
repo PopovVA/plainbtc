@@ -1,0 +1,63 @@
+title: Kraken lance Onchain Borrow : des prêts en USDC garantis par vos bitcoins à un taux de 6,5 %
+page_title: Onchain Borrow de Kraken : prêts en USDC garantis par du bitcoin à 6,5 %
+description: Kraken a lancé Onchain Borrow le 14 décembre : les utilisateurs éligibles de Kraken Pro peuvent emprunter des USDC contre leurs bitcoins via le protocole de prêt Tydro, à un taux actuel de 6,5 %, sans frais d'ouverture ni de clôture.
+og_description: Les utilisateurs éligibles de Kraken Pro peuvent désormais bloquer des bitcoins et emprunter jusqu'à 84 % de leur valeur en USDC. Les prêts viennent de Tydro, un marché basé sur Aave v3 sur le réseau Ink de Kraken, et non de Kraken lui-même. Si le bitcoin baisse assez, la garantie peut être liquidée.
+label: Entreprises
+summary: Kraken a lancé Onchain Borrow, qui permet aux utilisateurs éligibles de Kraken Pro d'emprunter le stablecoin USDC contre leurs bitcoins sans les vendre. Le taux actuel est de 6,5 % frais de Kraken compris, il n'y a pas d'échéancier de remboursement et la garantie peut être liquidée si le bitcoin baisse suffisamment.
+===
+
+La plateforme d'échange de cryptos Kraken a lancé <strong>Onchain Borrow</strong>, un produit qui permet aux utilisateurs éligibles de Kraken Pro d'emprunter le stablecoin USDC en mettant leurs bitcoins en garantie au lieu de les vendre, a annoncé l'entreprise dans un [billet de blog](L1) le lundi 14 décembre. Le taux actuel est de <strong>6,5 %</strong>, frais de service de Kraken déjà inclus.
+
+Les prêts ne proviennent pas du bilan de Kraken. Ils sont émis par <strong>Tydro</strong>, un marché de prêt construit sur le logiciel Aave v3 et fonctionnant sur Ink, un réseau de couche 2 d'Ethereum incubé par Kraken, selon [The Block](L3).
+
+!takeaways
+- Les utilisateurs éligibles de Kraken Pro peuvent bloquer des bitcoins en garantie et emprunter des USDC jusqu'à 84 % de la valeur de leurs bitcoins, selon la [page d'assistance](L2) de Kraken.
+- Le taux actuel est de 6,5 % frais de Kraken compris ; il n'y a ni frais d'ouverture, ni frais de clôture, ni échéancier de paiement.
+- Les intérêts s'ajoutent au solde du prêt, et Kraken indique que ses frais peuvent changer, y compris sur les prêts déjà ouverts.
+- Si le prix du bitcoin baisse suffisamment, tout ou partie de la garantie peut être liquidé.
+
+!figure:fact
+
+## Comment ça marche
+
+À l'ouverture d'un prêt, Kraken convertit vos bitcoins en <strong>kBTC</strong>, un jeton du réseau Ink adossé 1:1 au bitcoin, indique la page d'assistance. Les kBTC passent par un « portefeuille intégré » en autoconservation lié à votre compte Kraken, puis vont dans Tydro comme garantie. Tydro prête alors les USDC, qui arrivent sur votre compte Kraken. Quand la garantie est libérée, elle est reconvertie en bitcoins et vous est rendue.
+
+Le prêt n'a pas de durée fixe. Vous pouvez rembourser tout ou partie quand vous voulez, emprunter davantage sur les bitcoins déjà bloqués, ou ajouter et retirer de la garantie. Kraken dit prendre en charge les frais de réseau des transactions on-chain du prêt.
+
+Au lancement, le bitcoin est la seule garantie acceptée. Un porte-parole de Kraken a déclaré à The Block que le produit est disponible partout où Kraken opère, notamment aux États-Unis (sauf le Maine et l'État de New York), dans l'Espace économique européen, au Royaume-Uni, au Canada et en Australie. Au Canada, les USDC empruntés ne peuvent pas servir au trading, et en Australie les prêts ne peuvent pas être utilisés à des fins personnelles, domestiques ou familiales.
+
+## Le chiffre à surveiller : le ratio prêt-valeur
+
+Le chiffre le plus important est le <strong>ratio prêt-valeur (LTV)</strong> : ce que vous devez en pourcentage de la valeur de votre garantie. Kraken donne un exemple dans son billet. Bloquez des bitcoins valant 100 000 dollars et empruntez 25 000 USDC : votre LTV est de 25 %. Si le bitcoin baisse ensuite de 20 %, la garantie vaut 80 000 dollars et votre LTV monte à <strong>31,25 %</strong>, avant intérêts.
+
+Le LTV augmente aussi quand des intérêts s'ajoutent, quand vous empruntez davantage ou quand vous retirez de la garantie. Kraken affiche un prix de liquidation estimé avant la confirmation, et emprunter bien en dessous du maximum éloigne ce prix du cours actuel.
+
+!figure:chart
+
+!mid_cta
+
+## Les risques listés par Kraken
+
+La page d'assistance de Kraken est sans détour. Elle qualifie Onchain Borrow de « produit DeFi qui comporte des risques » et cite la liquidation avec pénalité, un taux qui peut monter, des bugs ou des piratages des contrats intelligents et des problèmes de flux de prix qui déclenchent les liquidations. Elle avertit aussi que Tydro « peut geler ou suspendre certains marchés, ou tout le protocole, à tout moment et sans préavis », et que Kraken ne peut pas lever une telle suspension. Pendant une suspension, vous pourriez ne pas pouvoir rembourser ni ajouter de garantie alors que les prix bougent.
+
+Le contexte rend ces avertissements bien concrets. Le bitcoin a fortement chuté ce mois-ci et s'échangeait sous 47 000 dollars lundi, selon [Cointelegraph](L4), et un prix plus bas rapproche chaque prêt garanti par du bitcoin de la liquidation.
+
+## Comment ça se compare
+
+Kraken propose déjà un autre produit de prêt, Flexline, à durée fixe et avec davantage d'actifs acceptés, géré directement par Kraken. Son concurrent Coinbase propose des prêts en USDC garantis par du bitcoin via le protocole Morpho sur son réseau Base. Coinbase a indiqué en novembre que plus de 3,4 milliards de dollars de prêts avaient été accordés via ce produit depuis janvier 2025, a rapporté The Block.
+
+## Ce que cela signifie pour les débutants
+
+Emprunter contre ses bitcoins permet d'obtenir des liquidités sans vendre, mais ajoute une nouvelle façon de perdre ses cryptos : une forte baisse peut déclencher une liquidation. Si vous débutez, il est généralement plus sage d'apprendre d'abord les bases, d'acheter de petits montants sur une plateforme réglementée comme [Coinbase](REF) et d'éviter d'emprunter en mettant en garantie un actif volatil. Notre [guide de l'investissement programmé (DCA)](/articles/how-much-bitcoin-should-a-beginner-buy-dca) explique une façon plus sereine de constituer une position. N'investissez que l'argent que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si le taux de 6,5 % tient à mesure que davantage d'utilisateurs empruntent.
+- Si Kraken accepte d'autres garanties que le bitcoin.
+- Comment ces prêts résistent si le bitcoin continue de baisser ce mois-ci.
+
+!soft: Contexte : [Les prêts garantis par du bitcoin de Coinbase sont arrivés dans les 50 États](/articles/coinbase-borrow-new-york-all-50-states-nov-2026).
+
+!end_cta
+
+!disclosure

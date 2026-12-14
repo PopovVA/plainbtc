@@ -1,0 +1,63 @@
+title: Kraken meluncurkan Onchain Borrow: pinjaman USDC dengan jaminan bitcoin pada bunga 6,5%
+page_title: Onchain Borrow Kraken: pinjaman USDC berjaminan bitcoin pada 6,5%
+description: Kraken meluncurkan Onchain Borrow pada 14 Desember: pengguna Kraken Pro yang memenuhi syarat dapat meminjam USDC dengan jaminan bitcoin melalui protokol pinjaman Tydro, dengan bunga saat ini 6,5% tanpa biaya pembukaan atau penutupan.
+og_description: Pengguna Kraken Pro yang memenuhi syarat kini bisa mengunci bitcoin dan meminjam hingga 84% nilainya dalam USDC. Pinjamannya berasal dari Tydro, pasar berbasis Aave v3 di jaringan Ink milik Kraken, bukan dari Kraken sendiri. Jika bitcoin turun cukup dalam, jaminannya bisa dilikuidasi.
+label: Bisnis
+summary: Kraken meluncurkan Onchain Borrow, yang memungkinkan pengguna Kraken Pro yang memenuhi syarat meminjam stablecoin USDC dengan jaminan bitcoin tanpa menjualnya. Bunga saat ini 6,5% termasuk biaya Kraken, tidak ada jadwal cicilan, dan jaminan bisa dilikuidasi jika bitcoin turun cukup dalam.
+===
+
+Bursa kripto Kraken meluncurkan <strong>Onchain Borrow</strong>, produk yang memungkinkan pengguna Kraken Pro yang memenuhi syarat meminjam stablecoin USDC dengan jaminan bitcoin alih-alih menjualnya, demikian pengumuman perusahaan dalam sebuah [tulisan blog](L1) pada Senin, 14 Desember. Bunga saat ini <strong>6,5%</strong>, sudah termasuk biaya layanan Kraken.
+
+Pinjaman ini tidak berasal dari neraca Kraken sendiri. Pinjaman diterbitkan oleh <strong>Tydro</strong>, pasar pinjaman yang dibangun dengan perangkat lunak Aave v3 dan berjalan di Ink, jaringan layer 2 Ethereum yang diinkubasi Kraken, menurut [The Block](L3).
+
+!takeaways
+- Pengguna Kraken Pro yang memenuhi syarat dapat mengunci bitcoin sebagai jaminan dan meminjam USDC hingga 84% dari nilai bitcoin mereka, menurut [halaman dukungan](L2) Kraken.
+- Bunga saat ini 6,5% termasuk biaya Kraken; tidak ada biaya pembukaan, biaya penutupan pinjaman, maupun jadwal pembayaran.
+- Bunga ditambahkan ke saldo pinjaman, dan Kraken mengatakan biayanya bisa berubah, termasuk untuk pinjaman yang sudah berjalan.
+- Jika harga bitcoin turun cukup dalam, sebagian atau seluruh jaminan bisa dilikuidasi.
+
+!figure:fact
+
+## Cara kerjanya
+
+Saat Anda membuka pinjaman, Kraken mengubah bitcoin Anda menjadi <strong>kBTC</strong>, token di jaringan Ink yang didukung bitcoin dengan rasio 1:1, menurut halaman dukungan. kBTC itu melewati "dompet tertanam" berkustodi mandiri yang terhubung ke akun Kraken Anda lalu masuk ke Tydro sebagai jaminan. Tydro kemudian meminjamkan USDC, yang masuk ke akun Kraken Anda. Ketika jaminan dilepas, jaminan itu diubah kembali menjadi bitcoin dan dikembalikan.
+
+Pinjaman ini tidak memiliki tenor tetap. Anda bisa melunasi sebagian atau seluruhnya kapan saja, meminjam lagi dengan bitcoin yang sudah dikunci, atau menambah dan menarik jaminan. Kraken mengatakan pihaknya menanggung biaya jaringan untuk transaksi onchain pinjaman tersebut.
+
+Saat peluncuran, bitcoin adalah satu-satunya jaminan yang diterima. Seorang juru bicara Kraken mengatakan kepada The Block bahwa produk ini tersedia di mana pun Kraken beroperasi, termasuk AS (kecuali Maine dan New York), Wilayah Ekonomi Eropa, Inggris, Kanada, dan Australia. Di Kanada, USDC hasil pinjaman tidak boleh dipakai untuk trading, dan di Australia pinjaman tidak boleh dipakai untuk keperluan pribadi, keluarga, atau rumah tangga.
+
+## Angka yang perlu diperhatikan: rasio pinjaman terhadap nilai
+
+Angka terpenting adalah <strong>rasio pinjaman terhadap nilai (LTV)</strong>: jumlah utang Anda sebagai persentase dari nilai jaminan. Kraken memberi contoh dalam tulisannya. Kunci bitcoin senilai 100.000 dolar dan pinjam 25.000 USDC, maka LTV Anda 25%. Jika bitcoin lalu turun 20%, jaminan bernilai 80.000 dolar dan LTV Anda naik menjadi <strong>31,25%</strong>, sebelum bunga.
+
+LTV juga naik ketika bunga ditambahkan, ketika Anda meminjam lagi, atau ketika Anda menarik jaminan. Kraken menampilkan perkiraan harga likuidasi sebelum Anda mengonfirmasi, dan meminjam jauh di bawah batas maksimum membuat harga itu lebih jauh dari harga saat ini.
+
+!figure:chart
+
+!mid_cta
+
+## Risiko yang disebut Kraken
+
+Halaman dukungan Kraken berterus terang. Halaman itu menyebut Onchain Borrow sebagai "produk DeFi yang mengandung risiko" dan merinci likuidasi dengan penalti, bunga yang bisa naik, bug atau eksploitasi pada kontrak pintar, serta masalah pada umpan harga yang menentukan likuidasi. Halaman itu juga memperingatkan bahwa Tydro "dapat membekukan atau menghentikan sementara pasar tertentu, atau seluruh protokol, kapan saja dan tanpa pemberitahuan sebelumnya," dan bahwa Kraken tidak dapat mencabut penghentian tersebut. Selama penghentian, Anda mungkin tidak bisa melunasi pinjaman atau menambah jaminan sementara harga bergerak.
+
+Waktunya membuat peringatan ini nyata. Bitcoin turun tajam bulan ini dan diperdagangkan di bawah 47.000 dolar pada hari Senin, menurut [Cointelegraph](L4), dan harga yang lebih rendah mendorong setiap pinjaman berjaminan bitcoin makin dekat ke likuidasi.
+
+## Perbandingannya
+
+Kraken sudah menawarkan produk pinjaman lain bernama Flexline, dengan tenor tetap dan lebih banyak aset yang didukung, yang dijalankan langsung oleh Kraken. Pesaingnya, Coinbase, menawarkan pinjaman USDC berjaminan bitcoin melalui protokol Morpho di jaringan Base miliknya. Pada November Coinbase mengatakan lebih dari 3,4 miliar dolar pinjaman telah disalurkan lewat produk itu sejak Januari 2025, lapor The Block.
+
+## Apa artinya bagi pemula
+
+Meminjam dengan jaminan bitcoin bisa menghasilkan uang tunai tanpa menjual, tetapi menambah cara baru untuk kehilangan koin: penurunan tajam bisa memicu likuidasi. Jika Anda baru mulai, biasanya lebih bijak mempelajari dasar-dasarnya dulu, membeli dalam jumlah kecil di bursa yang diatur seperti [Coinbase](REF), dan menghindari berutang dengan jaminan aset yang volatil. [Panduan pembelian rutin (DCA)](/articles/how-much-bitcoin-should-a-beginner-buy-dca) kami menjelaskan cara yang lebih tenang untuk membangun posisi. Investasikan hanya uang yang sanggup Anda relakan hilang. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah bunga 6,5% bertahan seiring makin banyak pengguna meminjam.
+- Apakah Kraken menambah jaminan lain selain bitcoin.
+- Bagaimana pinjaman ini bertahan jika bitcoin terus turun bulan ini.
+
+!soft: Latar belakang: [Pinjaman berjaminan bitcoin dari Coinbase kini tersedia di 50 negara bagian](/articles/coinbase-borrow-new-york-all-50-states-nov-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,63 @@
+title: Kraken, Onchain Borrow'u başlattı: bitcoin teminatlı USDC kredileri yüzde 6,5 oranla
+page_title: Kraken'ın Onchain Borrow'u: yüzde 6,5 oranla bitcoin teminatlı USDC kredileri
+description: Kraken 14 Aralık'ta Onchain Borrow'u başlattı: uygun Kraken Pro kullanıcıları Tydro kredi protokolü üzerinden bitcoin karşılığında USDC borç alabiliyor; güncel oran yüzde 6,5, açılış ya da kapanış ücreti yok.
+og_description: Uygun Kraken Pro kullanıcıları artık bitcoin kilitleyip değerinin yüzde 84'üne kadar USDC borç alabiliyor. Krediler Kraken'ın kendisinden değil, Kraken'ın Ink ağındaki Aave v3 tabanlı bir piyasa olan Tydro'dan geliyor. Bitcoin yeterince düşerse teminat tasfiye edilebilir.
+label: İş dünyası
+summary: Kraken, uygun Kraken Pro kullanıcılarının bitcoinlerini satmadan onları teminat göstererek USDC stablecoin borç almasını sağlayan Onchain Borrow'u başlattı. Kraken ücreti dahil güncel oran yüzde 6,5; geri ödeme takvimi yok ve bitcoin yeterince düşerse teminat tasfiye edilebilir.
+===
+
+Kripto borsası Kraken, uygun Kraken Pro kullanıcılarının bitcoinlerini satmak yerine teminat göstererek USDC stablecoin borç almasını sağlayan <strong>Onchain Borrow</strong> ürününü başlattı. Şirket bunu 14 Aralık Pazartesi günü bir [blog yazısıyla](L1) duyurdu. Güncel oran, Kraken'ın hizmet ücreti dahil <strong>yüzde 6,5</strong>.
+
+Krediler Kraken'ın kendi bilançosundan verilmiyor. [The Block'un](L3) aktardığına göre krediler, Aave v3 yazılımı üzerine kurulu ve Kraken'ın geliştirdiği Ethereum katman 2 ağı Ink üzerinde çalışan bir kredi piyasası olan <strong>Tydro</strong> tarafından veriliyor.
+
+!takeaways
+- Kraken'ın [destek sayfasına](L2) göre uygun Kraken Pro kullanıcıları bitcoini teminat olarak kilitleyip bitcoin değerinin yüzde 84'üne kadar USDC borç alabiliyor.
+- Kraken ücreti dahil güncel oran yüzde 6,5; açılış ücreti, krediyi kapatma ücreti ya da ödeme takvimi yok.
+- Faiz kredi bakiyesine ekleniyor ve Kraken, ücretinin açık kredilerde bile değişebileceğini söylüyor.
+- Bitcoin fiyatı yeterince düşerse teminatın bir kısmı ya da tamamı tasfiye edilebilir.
+
+!figure:fact
+
+## Nasıl çalışıyor
+
+Destek sayfasına göre kredi açtığınızda Kraken, bitcoininizi Ink ağında bitcoinle 1:1 desteklenen bir token olan <strong>kBTC</strong>'ye çeviriyor. kBTC, Kraken hesabınıza bağlı, kendi kendine saklamalı bir "gömülü cüzdan" üzerinden geçip teminat olarak Tydro'ya gidiyor. Ardından Tydro USDC'yi borç veriyor ve bu tutar Kraken hesabınıza geçiyor. Teminat serbest bırakıldığında yeniden bitcoine çevrilip size iade ediliyor.
+
+Kredinin vadesi yok. İstediğiniz zaman kısmen ya da tamamen geri ödeyebilir, kilitli bitcoin karşılığında daha fazla borç alabilir veya teminat ekleyip çıkarabilirsiniz. Kraken, kredinin zincir üstü işlemlerinin ağ ücretlerini kendisinin karşıladığını söylüyor.
+
+Başlangıçta kabul edilen tek teminat bitcoin. Bir Kraken sözcüsü The Block'a, ürünün Kraken'ın faaliyet gösterdiği her yerde sunulduğunu söyledi; buna ABD (Maine ve New York hariç), Avrupa Ekonomik Alanı, Birleşik Krallık, Kanada ve Avustralya da dahil. Kanada'da borç alınan USDC alım satım için kullanılamıyor, Avustralya'da ise krediler kişisel, ailevi ya da ev ihtiyaçları için kullanılamıyor.
+
+## İzlenecek rakam: kredi-değer oranı
+
+En önemli rakam <strong>kredi-değer oranı (LTV)</strong>, yani borcunuzun teminatınızın değerine oranı. Kraken yazısında bir örnek veriyor: 100.000 dolar değerinde bitcoin kilitleyip 25.000 USDC borç alırsanız LTV'niz yüzde 25 olur. Ardından bitcoin yüzde 20 düşerse teminat 80.000 dolar eder ve LTV'niz, faiz eklenmeden önce, <strong>yüzde 31,25</strong>'e çıkar.
+
+Faiz eklendiğinde, daha fazla borç aldığınızda ya da teminat çektiğinizde de LTV yükselir. Kraken onaydan önce tahmini tasfiye fiyatını gösteriyor; azami tutarın epey altında borç almak bu fiyatı bugünkü fiyattan daha uzakta tutar.
+
+!figure:chart
+
+!mid_cta
+
+## Kraken'ın sıraladığı riskler
+
+Kraken'ın destek sayfası oldukça açık. Onchain Borrow'u "risk içeren bir DeFi ürünü" olarak tanımlıyor ve cezalı tasfiyeyi, yükselebilecek oranı, akıllı sözleşmelerdeki hata ya da istismarları ve tasfiyeleri belirleyen fiyat akışlarındaki sorunları sıralıyor. Ayrıca Tydro'nun "tek tek piyasaları ya da tüm protokolü her an ve önceden haber vermeden dondurabileceği veya durdurabileceği" ve Kraken'ın böyle bir duraklatmayı kaldıramayacağı konusunda uyarıyor. Duraklatma sırasında fiyatlar hareket ederken krediyi geri ödeyemeyebilir ya da teminat ekleyemeyebilirsiniz.
+
+Zamanlama bu uyarıları somut hale getiriyor. [Cointelegraph'a](L4) göre bitcoin bu ay sert düştü ve pazartesi günü 47.000 doların altında işlem gördü; daha düşük fiyat, bitcoin teminatlı her krediyi tasfiyeye yaklaştırıyor.
+
+## Diğerleriyle karşılaştırma
+
+Kraken'ın sabit vadeli, daha fazla varlığı destekleyen ve doğrudan Kraken tarafından yürütülen Flexline adlı başka bir kredi ürünü de var. Rakip Coinbase ise kendi Base ağında Morpho protokolü üzerinden bitcoin teminatlı USDC kredileri sunuyor. The Block'un aktardığına göre Coinbase kasım ayında, bu ürünle Ocak 2025'ten bu yana 3,4 milyar dolardan fazla kredi verildiğini açıklamıştı.
+
+## Yeni başlayanlar için ne anlama geliyor
+
+Bitcoin karşılığında borç almak satış yapmadan nakit sağlayabilir, ancak coinlerinizi kaybetmenin yeni bir yolunu da ekler: sert bir düşüş tasfiyeyi tetikleyebilir. Yeniyseniz önce temelleri öğrenmek, [Coinbase](REF) gibi düzenlemeye tabi bir borsadan küçük tutarlarla almak ve oynak bir varlığı teminat göstererek borçlanmaktan kaçınmak genellikle daha akıllıcadır. [Düzenli alım (DCA) rehberimiz](/articles/how-much-bitcoin-should-a-beginner-buy-dca) pozisyon oluşturmanın daha sakin bir yolunu anlatıyor. Yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Nelere dikkat etmeli
+
+- Daha fazla kullanıcı borç aldıkça yüzde 6,5 oranın korunup korunmayacağı.
+- Kraken'ın bitcoin dışında başka teminatlar ekleyip eklemeyeceği.
+- Bitcoin bu ay düşmeye devam ederse bu kredilerin nasıl dayanacağı.
+
+!soft: Arka plan: [Coinbase'in bitcoin teminatlı kredileri 50 eyaletin tamamına ulaştı](/articles/coinbase-borrow-new-york-all-50-states-nov-2026).
+
+!end_cta
+
+!disclosure

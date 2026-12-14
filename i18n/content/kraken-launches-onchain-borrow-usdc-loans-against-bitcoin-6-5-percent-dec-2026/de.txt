@@ -1,0 +1,63 @@
+title: Kraken startet Onchain Borrow: USDC-Kredite gegen deine Bitcoin zu 6,5 % Zins
+page_title: Krakens Onchain Borrow: USDC-Kredite mit Bitcoin-Sicherheit zu 6,5 %
+description: Kraken hat am 14. Dezember Onchain Borrow gestartet: Berechtigte Kraken-Pro-Nutzer können über das Kreditprotokoll Tydro USDC gegen Bitcoin leihen, derzeit zu 6,5 %, ohne Abschluss- oder Schließungsgebühr.
+og_description: Berechtigte Kraken-Pro-Nutzer können jetzt Bitcoin sperren und bis zu 84 % des Werts in USDC leihen. Die Kredite kommen von Tydro, einem Aave-v3-Markt auf Krakens Ink-Netzwerk, nicht von Kraken selbst. Fällt der Bitcoin-Kurs stark genug, kann die Sicherheit liquidiert werden.
+label: Unternehmen
+summary: Kraken hat Onchain Borrow gestartet, mit dem berechtigte Kraken-Pro-Nutzer den Stablecoin USDC gegen ihre Bitcoin leihen können, ohne sie zu verkaufen. Der aktuelle Zins liegt inklusive Kraken-Gebühr bei 6,5 %, es gibt keinen Tilgungsplan, und die Sicherheit kann liquidiert werden, wenn Bitcoin stark genug fällt.
+===
+
+Die Kryptobörse Kraken hat <strong>Onchain Borrow</strong> gestartet, ein Produkt, mit dem berechtigte Nutzer von Kraken Pro den Stablecoin USDC gegen ihre Bitcoin leihen können, statt sie zu verkaufen. Das gab das Unternehmen am Montag, 14. Dezember, in einem [Blogbeitrag](L1) bekannt. Der aktuelle Zins liegt bei <strong>6,5 %</strong> und enthält bereits eine Servicegebühr von Kraken.
+
+Die Kredite stammen nicht aus Krakens eigener Bilanz. Sie werden von <strong>Tydro</strong> vergeben, einem Kreditmarkt auf Basis der Software Aave v3, der auf Ink läuft, einem von Kraken angestoßenen Layer-2-Netzwerk für Ethereum, berichtet [The Block](L3).
+
+!takeaways
+- Berechtigte Kraken-Pro-Nutzer können Bitcoin als Sicherheit sperren und USDC im Wert von bis zu 84 % ihrer Bitcoin leihen, laut Krakens [Supportseite](L2).
+- Der aktuelle Zins liegt inklusive Kraken-Gebühr bei 6,5 %; es gibt keine Abschlussgebühr, keine Gebühr fürs Schließen und keinen Tilgungsplan.
+- Zinsen werden dem Kreditsaldo zugeschlagen, und laut Kraken kann sich die Gebühr ändern, auch bei bereits laufenden Krediten.
+- Fällt der Bitcoin-Kurs stark genug, kann die Sicherheit teilweise oder ganz liquidiert werden.
+
+!figure:fact
+
+## So funktioniert es
+
+Beim Abschluss eines Kredits wandelt Kraken deine Bitcoin in <strong>kBTC</strong> um, einen Token im Ink-Netzwerk, der 1:1 durch Bitcoin gedeckt ist, so die Supportseite. Die kBTC laufen über eine selbstverwahrte „eingebettete Wallet“, die mit deinem Kraken-Konto verknüpft ist, und gehen als Sicherheit an Tydro. Tydro verleiht dann die USDC, die auf deinem Kraken-Konto landen. Wird die Sicherheit freigegeben, wird sie zurück in Bitcoin getauscht und dir zurückgegeben.
+
+Der Kredit hat keine feste Laufzeit. Du kannst jederzeit ganz oder teilweise zurückzahlen, gegen die bereits gesperrten Bitcoin mehr leihen oder Sicherheiten hinzufügen und entnehmen. Laut Kraken übernimmt das Unternehmen die Netzwerkgebühren für die Onchain-Transaktionen des Kredits.
+
+Zum Start ist Bitcoin die einzige akzeptierte Sicherheit. Ein Kraken-Sprecher sagte The Block, das Produkt sei überall verfügbar, wo Kraken tätig ist, darunter die USA (außer Maine und New York), der Europäische Wirtschaftsraum, Großbritannien, Kanada und Australien. In Kanada dürfen geliehene USDC nicht zum Handeln genutzt werden, in Australien dürfen die Kredite nicht für persönliche, häusliche oder private Haushaltszwecke verwendet werden.
+
+## Die wichtigste Zahl: die Beleihungsquote
+
+Die wichtigste Kennzahl ist die <strong>Beleihungsquote (LTV)</strong>: was du schuldest, gemessen am Wert deiner Sicherheit. Kraken nennt in seinem Beitrag ein Beispiel. Sperrst du Bitcoin im Wert von 100.000 Dollar und leihst 25.000 USDC, liegt deine LTV bei 25 %. Fällt Bitcoin danach um 20 %, ist die Sicherheit 80.000 Dollar wert und deine LTV steigt auf <strong>31,25 %</strong>, noch vor Zinsen.
+
+Die LTV steigt auch, wenn Zinsen hinzukommen, wenn du mehr leihst oder Sicherheiten entnimmst. Kraken zeigt vor der Bestätigung einen geschätzten Liquidationspreis an, und wer deutlich unter dem Maximum leiht, hält diesen Preis weiter vom aktuellen Kurs entfernt.
+
+!figure:chart
+
+!mid_cta
+
+## Die Risiken, die Kraken nennt
+
+Krakens Supportseite ist deutlich. Sie nennt Onchain Borrow „ein DeFi-Produkt, das mit Risiken verbunden ist“, und zählt Liquidation mit Strafgebühr, einen Zins, der steigen kann, Fehler oder Angriffe in den Smart Contracts sowie Probleme mit den Preis-Feeds auf, die über Liquidationen entscheiden. Außerdem warnt sie, dass Tydro „einzelne Märkte oder das gesamte Protokoll jederzeit und ohne Vorankündigung einfrieren oder pausieren kann“ und Kraken eine solche Pause nicht aufheben kann. Während einer Pause kannst du womöglich weder zurückzahlen noch Sicherheiten nachschießen, während sich die Kurse bewegen.
+
+Der Zeitpunkt macht diese Warnungen konkret. Bitcoin ist diesen Monat stark gefallen und notierte am Montag laut [Cointelegraph](L4) unter 47.000 Dollar, und ein niedrigerer Kurs bringt jeden Bitcoin-gedeckten Kredit näher an die Liquidation.
+
+## Der Vergleich
+
+Kraken bietet bereits ein anderes Kreditprodukt namens Flexline an, mit festen Laufzeiten und mehr unterstützten Assets, das Kraken direkt betreibt. Konkurrent Coinbase bietet Bitcoin-gedeckte USDC-Kredite über das Protokoll Morpho auf seinem Netzwerk Base an. Coinbase erklärte im November, seit Januar 2025 seien über dieses Produkt Kredite von mehr als 3,4 Milliarden Dollar vergeben worden, berichtete The Block.
+
+## Was das für Einsteiger bedeutet
+
+Wer gegen Bitcoin leiht, kann Geld beschaffen, ohne zu verkaufen, schafft aber einen neuen Weg, seine Coins zu verlieren: Ein heftiger Kursrutsch kann eine Liquidation auslösen. Als Einsteiger ist es meist klüger, zuerst die Grundlagen zu lernen, kleine Beträge an einer regulierten Börse wie [Coinbase](REF) zu kaufen und keine Kredite gegen ein schwankungsreiches Asset aufzunehmen. Unser [Ratgeber zum Durchschnittskosteneffekt (DCA)](/articles/how-much-bitcoin-should-a-beginner-buy-dca) erklärt einen ruhigeren Weg, eine Position aufzubauen. Investiere nur Geld, dessen Verlust du verkraften kannst. Dies ist keine Finanzberatung.
+
+## Worauf man achten sollte
+
+- Ob der Zins von 6,5 % hält, wenn mehr Nutzer leihen.
+- Ob Kraken neben Bitcoin weitere Sicherheiten zulässt.
+- Wie sich diese Kredite schlagen, falls Bitcoin diesen Monat weiter fällt.
+
+!soft: Hintergrund: [Coinbases Bitcoin-gedeckte Kredite gibt es jetzt in allen 50 US-Bundesstaaten](/articles/coinbase-borrow-new-york-all-50-states-nov-2026).
+
+!end_cta
+
+!disclosure

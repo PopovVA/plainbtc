@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fact",
+    "file": "fact-kraken-onchain-borrow-6-5-percent-84-percent.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: Kraken's Onchain Borrow has a current rate of 6.5% including Kraken's fee; users can borrow up to 84% of their bitcoin's value in USDC with no origination or closing fee, and the collateral can be liquidated",
+      "es": "Tarjeta de datos: Onchain Borrow de Kraken tiene una tasa actual del 6,5 % que incluye la comisión de Kraken; se puede pedir prestado hasta el 84 % del valor del bitcoin en USDC sin comisión de apertura ni de cierre, y la garantía puede liquidarse",
+      "pt": "Cartão de dados: o Onchain Borrow da Kraken tem taxa atual de 6,5%, incluindo a tarifa da Kraken; é possível tomar emprestado até 84% do valor do bitcoin em USDC sem tarifa de abertura nem de encerramento, e a garantia pode ser liquidada",
+      "fr": "Fiche chiffrée : Onchain Borrow de Kraken affiche un taux actuel de 6,5 %, frais de Kraken compris ; on peut emprunter jusqu'à 84 % de la valeur de ses bitcoins en USDC sans frais d'ouverture ni de clôture, et la garantie peut être liquidée",
+      "de": "Faktenkarte: Krakens Onchain Borrow hat einen aktuellen Zins von 6,5 % inklusive Kraken-Gebühr; Nutzer können bis zu 84 % des Werts ihrer Bitcoin in USDC leihen, ohne Abschluss- oder Schließungsgebühr, und die Sicherheit kann liquidiert werden",
+      "ru": "Карточка с фактами: текущая ставка Onchain Borrow от Kraken 6,5 % с учётом комиссии Kraken; можно занять в USDC до 84 % стоимости своего биткоина без комиссии за открытие и закрытие, а залог может быть ликвидирован",
+      "tr": "Bilgi kartı: Kraken'ın Onchain Borrow ürününde Kraken ücreti dahil güncel oran yüzde 6,5; kullanıcılar bitcoin değerinin yüzde 84'üne kadar USDC borç alabiliyor, açılış ya da kapanış ücreti yok ve teminat tasfiye edilebilir",
+      "id": "Kartu fakta: Onchain Borrow dari Kraken memiliki suku bunga saat ini 6,5% termasuk biaya Kraken; pengguna dapat meminjam hingga 84% nilai bitcoin mereka dalam USDC tanpa biaya pembukaan atau penutupan, dan jaminannya bisa dilikuidasi",
+      "ja": "ファクトカード：KrakenのOnchain Borrowの現在の金利はKrakenの手数料込みで6.5％。ビットコインの価値の最大84％までUSDCを借りられ、組成手数料も返済手数料もない。担保は清算される可能性がある",
+      "ko": "팩트 카드: 크라켄 온체인 바로우의 현재 금리는 크라켄 수수료를 포함해 6.5%다. 비트코인 가치의 최대 84%까지 USDC를 빌릴 수 있고 개설·상환 수수료는 없으며, 담보는 청산될 수 있다"
+    },
+    "caption": {
+      "en": "Source: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "es": "Fuente: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "pt": "Fonte: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "fr": "Source : Kraken blog and Kraken Support, Dec. 14, 2026",
+      "de": "Quelle: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "ru": "Источник: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "tr": "Kaynak: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "id": "Sumber: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "ja": "出典: Kraken blog and Kraken Support, Dec. 14, 2026",
+      "ko": "출처: Kraken blog and Kraken Support, Dec. 14, 2026"
+    }
+  },
+  {
+    "id": "chart",
+    "file": "chart-kraken-onchain-borrow-ltv-example.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Line chart based on Kraken's example: borrowing 25,000 USDC against bitcoin worth $100,000 starts at 25% loan-to-value and rises to 31.25% if bitcoin falls 20%; a hypothetical 50,000 USDC loan starts at 50% and rises to 62.5% after the same fall, and both keep climbing as the price drops further",
+      "es": "Gráfico de líneas basado en el ejemplo de Kraken: pedir 25.000 USDC con bitcoin por valor de 100.000 dólares empieza con una relación préstamo-valor del 25 % y sube al 31,25 % si el bitcoin cae un 20 %; un préstamo hipotético de 50.000 USDC empieza en el 50 % y sube al 62,5 % con la misma caída, y ambos siguen subiendo si el precio baja más",
+      "pt": "Gráfico de linhas baseado no exemplo da Kraken: tomar 25.000 USDC com bitcoin no valor de US$ 100.000 começa com relação empréstimo-valor de 25% e sobe para 31,25% se o bitcoin cair 20%; um empréstimo hipotético de 50.000 USDC começa em 50% e sobe para 62,5% com a mesma queda, e os dois continuam subindo se o preço cair mais",
+      "fr": "Graphique linéaire fondé sur l'exemple de Kraken : emprunter 25 000 USDC contre des bitcoins valant 100 000 dollars commence à un ratio prêt-valeur de 25 % et monte à 31,25 % si le bitcoin baisse de 20 % ; un prêt hypothétique de 50 000 USDC commence à 50 % et monte à 62,5 % après la même baisse, et les deux continuent de grimper si le prix recule davantage",
+      "de": "Liniendiagramm nach Krakens Beispiel: Wer 25.000 USDC gegen Bitcoin im Wert von 100.000 Dollar leiht, startet mit 25 % Beleihungsquote, die bei einem Bitcoin-Rückgang von 20 % auf 31,25 % steigt; ein hypothetischer Kredit über 50.000 USDC startet bei 50 % und steigt beim selben Rückgang auf 62,5 %, und beide steigen weiter, wenn der Kurs noch tiefer fällt",
+      "ru": "Линейный график по примеру Kraken: заём 25 000 USDC под биткоин стоимостью $100 000 начинается с соотношения долга к залогу 25 % и растёт до 31,25 %, если биткоин падает на 20 %; гипотетический заём 50 000 USDC начинается с 50 % и растёт до 62,5 % при том же падении, и оба продолжают расти при дальнейшем снижении цены",
+      "tr": "Kraken'ın örneğine dayanan çizgi grafik: 100.000 dolarlık bitcoin karşılığında 25.000 USDC borç almak yüzde 25 kredi-değer oranıyla başlıyor ve bitcoin yüzde 20 düşerse yüzde 31,25'e çıkıyor; varsayımsal 50.000 USDC'lik bir kredi yüzde 50'den başlıyor ve aynı düşüşte yüzde 62,5'e çıkıyor, fiyat daha da düşerse ikisi de yükselmeye devam ediyor",
+      "id": "Grafik garis berdasarkan contoh Kraken: meminjam 25.000 USDC dengan jaminan bitcoin senilai 100.000 dolar dimulai dengan rasio pinjaman terhadap nilai 25% dan naik menjadi 31,25% jika bitcoin turun 20%; pinjaman hipotetis 50.000 USDC dimulai dari 50% dan naik menjadi 62,5% setelah penurunan yang sama, dan keduanya terus naik jika harga turun lebih jauh",
+      "ja": "Krakenの例に基づく折れ線グラフ：10万ドル相当のビットコインを担保に25,000 USDCを借りるとLTVは25％から始まり、ビットコインが20％下がると31.25％に上昇。仮に50,000 USDCを借りた場合は50％から始まり同じ下落で62.5％に上昇し、価格がさらに下がるとどちらも上がり続ける",
+      "ko": "크라켄의 예시를 바탕으로 한 선 그래프: 10만 달러어치 비트코인을 담보로 25,000 USDC를 빌리면 LTV는 25%에서 시작해 비트코인이 20% 하락하면 31.25%로 오른다. 가정으로 50,000 USDC를 빌리면 50%에서 시작해 같은 하락에 62.5%로 오르며, 가격이 더 떨어지면 둘 다 계속 오른다"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "es": "Gráfico: PlainBTC, datos: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "pt": "Gráfico: PlainBTC, dados: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "fr": "Graphique : PlainBTC, données : Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "de": "Chart: PlainBTC, Daten: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "ru": "График: PlainBTC, данные: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "tr": "Grafik: PlainBTC, veri: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "id": "Grafik: PlainBTC, data: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "ja": "チャート: PlainBTC、データ: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration",
+      "ko": "차트: PlainBTC, 데이터: Kraken blog example (Dec. 14, 2026); 50,000 USDC line is a PlainBTC illustration"
+    }
+  }
+]

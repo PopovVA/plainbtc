@@ -1,0 +1,63 @@
+title: Kraken lança Onchain Borrow: empréstimos em USDC com seu bitcoin como garantia a uma taxa de 6,5%
+page_title: Onchain Borrow da Kraken: empréstimos em USDC lastreados em bitcoin a 6,5%
+description: A Kraken lançou o Onchain Borrow em 14 de dezembro: usuários elegíveis da Kraken Pro podem tomar USDC emprestado com bitcoin como garantia pelo protocolo de empréstimos Tydro, a uma taxa atual de 6,5% e sem tarifa de abertura ou de encerramento.
+og_description: Usuários elegíveis da Kraken Pro agora podem bloquear bitcoin e tomar emprestado até 84% do seu valor em USDC. Os empréstimos vêm da Tydro, um mercado baseado em Aave v3 na rede Ink da Kraken, e não da própria Kraken. Se o bitcoin cair o suficiente, a garantia pode ser liquidada.
+label: Negócios
+summary: A Kraken lançou o Onchain Borrow, que permite a usuários elegíveis da Kraken Pro tomar emprestada a stablecoin USDC usando seu bitcoin como garantia, sem vendê-lo. A taxa atual é de 6,5% já com a tarifa da Kraken, não há cronograma de pagamentos e a garantia pode ser liquidada se o bitcoin cair o suficiente.
+===
+
+A exchange de criptomoedas Kraken lançou o <strong>Onchain Borrow</strong>, produto que permite a usuários elegíveis da Kraken Pro tomar emprestada a stablecoin USDC com seu bitcoin como garantia em vez de vendê-lo, anunciou a empresa em um [post no blog](L1) na segunda-feira, 14 de dezembro. A taxa atual é de <strong>6,5%</strong> e já inclui uma tarifa de serviço da Kraken.
+
+Os empréstimos não saem do balanço da Kraken. Eles são concedidos pela <strong>Tydro</strong>, um mercado de empréstimos construído com o software Aave v3 que funciona na Ink, uma rede de camada 2 do Ethereum incubada pela Kraken, segundo o [The Block](L3).
+
+!takeaways
+- Usuários elegíveis da Kraken Pro podem bloquear bitcoin como garantia e tomar USDC emprestado até 84% do valor do seu bitcoin, segundo a [página de suporte](L2) da Kraken.
+- A taxa atual é de 6,5% já com a tarifa da Kraken; não há tarifa de abertura, tarifa para encerrar o empréstimo nem cronograma de pagamentos.
+- Os juros são somados ao saldo devedor, e a Kraken diz que sua tarifa pode mudar, inclusive em empréstimos já abertos.
+- Se o preço do bitcoin cair o suficiente, parte ou toda a garantia pode ser liquidada.
+
+!figure:fact
+
+## Como funciona
+
+Ao abrir um empréstimo, a Kraken converte seu bitcoin em <strong>kBTC</strong>, um token da rede Ink lastreado 1:1 em bitcoin, diz a página de suporte. O kBTC passa por uma "carteira embutida" de autocustódia vinculada à sua conta Kraken e entra na Tydro como garantia. A Tydro então empresta os USDC, que caem na sua conta Kraken. Quando a garantia é liberada, ela é convertida de volta em bitcoin e devolvida.
+
+O empréstimo não tem prazo fixo. Você pode pagar parte ou todo o valor quando quiser, pegar mais emprestado com o bitcoin já bloqueado ou adicionar e retirar garantia. A Kraken diz que cobre as taxas de rede das transações on-chain do empréstimo.
+
+No lançamento, o bitcoin é a única garantia aceita. Um porta-voz da Kraken disse ao The Block que o produto está disponível onde a Kraken atua, incluindo os EUA (exceto Maine e Nova York), o Espaço Econômico Europeu, o Reino Unido, o Canadá e a Austrália. No Canadá, os USDC emprestados não podem ser usados para negociar, e na Austrália os empréstimos não podem ser usados para fins pessoais, domésticos ou familiares.
+
+## O número que importa: a relação empréstimo-valor
+
+O número mais importante é a <strong>relação empréstimo-valor (LTV)</strong>: quanto você deve como porcentagem do valor da sua garantia. A Kraken dá um exemplo no post. Se você bloquear US$ 100.000 em bitcoin e tomar 25.000 USDC, seu LTV é de 25%. Se o bitcoin cair 20%, a garantia passa a valer US$ 80.000 e seu LTV sobe para <strong>31,25%</strong>, antes dos juros.
+
+O LTV também sobe quando os juros são somados, quando você pega mais emprestado ou quando retira garantia. A Kraken mostra um preço de liquidação estimado antes da confirmação, e tomar bem menos que o máximo mantém esse preço mais distante do preço atual.
+
+!figure:chart
+
+!mid_cta
+
+## Os riscos listados pela Kraken
+
+A página de suporte da Kraken é direta. Ela chama o Onchain Borrow de "um produto DeFi que envolve riscos" e lista liquidação com penalidade, uma taxa que pode subir, bugs ou ataques nos contratos inteligentes e problemas nos feeds de preço que decidem as liquidações. Também alerta que a Tydro "pode congelar ou pausar mercados específicos, ou todo o protocolo, a qualquer momento e sem aviso prévio", e que a Kraken não pode suspender essa pausa. Durante uma pausa, você pode não conseguir pagar o empréstimo ou adicionar garantia enquanto os preços se movem.
+
+O momento torna esses alertas reais. O bitcoin caiu forte neste mês e foi negociado abaixo de US$ 47.000 na segunda-feira, segundo o [Cointelegraph](L4), e um preço menor aproxima da liquidação todos os empréstimos lastreados em bitcoin.
+
+## Como se compara
+
+A Kraken já oferece outro produto de empréstimo, o Flexline, com prazos fixos e mais ativos aceitos, operado diretamente pela Kraken. A rival Coinbase oferece empréstimos em USDC lastreados em bitcoin pelo protocolo Morpho na sua rede Base. A Coinbase disse em novembro que mais de US$ 3,4 bilhões em empréstimos haviam sido concedidos por esse produto desde janeiro de 2025, informou o The Block.
+
+## O que isso significa para iniciantes
+
+Tomar empréstimo com bitcoin como garantia pode levantar dinheiro sem vender, mas cria uma nova forma de perder suas moedas: uma queda forte pode provocar a liquidação. Se você está começando, costuma ser mais sensato aprender o básico primeiro, comprar pequenas quantias em uma exchange regulada como a [Coinbase](REF) e evitar pegar empréstimos com um ativo volátil como garantia. Nosso [guia de compras periódicas (DCA)](/articles/how-much-bitcoin-should-a-beginner-buy-dca) explica um jeito mais tranquilo de montar uma posição. Invista apenas o dinheiro que você pode perder. Isto não é recomendação financeira.
+
+## O que acompanhar
+
+- Se a taxa de 6,5% se mantém à medida que mais usuários tomam empréstimos.
+- Se a Kraken passa a aceitar outras garantias além do bitcoin.
+- Como esses empréstimos se comportam se o bitcoin continuar caindo neste mês.
+
+!soft: Contexto: [Os empréstimos com garantia em bitcoin da Coinbase chegaram aos 50 estados](/articles/coinbase-borrow-new-york-all-50-states-nov-2026).
+
+!end_cta
+
+!disclosure

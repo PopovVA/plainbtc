@@ -1,0 +1,63 @@
+title: Kraken launches Onchain Borrow: USDC loans against your bitcoin at a 6.5% rate
+page_title: Kraken's Onchain Borrow: USDC loans backed by bitcoin at 6.5%
+description: Kraken launched Onchain Borrow on Dec. 14, letting eligible Kraken Pro users borrow USDC against bitcoin through the Tydro lending protocol at a current 6.5% rate, with no origination or closing fee.
+og_description: Eligible Kraken Pro users can now lock bitcoin and borrow up to 84% of its value in USDC. The loans come from Tydro, an Aave v3 market on Kraken's Ink network, not from Kraken itself. If bitcoin falls far enough, the collateral can be liquidated.
+label: Business
+summary: Kraken has launched Onchain Borrow, which lets eligible Kraken Pro users borrow the USDC stablecoin against their bitcoin without selling it. The current rate is 6.5% including Kraken's fee, there is no repayment schedule, and the collateral can be liquidated if bitcoin falls far enough.
+===
+
+Crypto exchange Kraken has launched <strong>Onchain Borrow</strong>, a product that lets eligible users of Kraken Pro borrow the USDC stablecoin against their bitcoin instead of selling it, the company announced in a [blog post](L1) on Monday, Dec. 14. The current rate is <strong>6.5%</strong>, which already includes a Kraken service fee.
+
+The loans do not come from Kraken's own balance sheet. They are issued by <strong>Tydro</strong>, a lending market built on Aave v3 software and running on Ink, an Ethereum layer 2 network incubated by Kraken, according to [The Block](L3).
+
+!takeaways
+- Eligible Kraken Pro users can lock bitcoin as collateral and borrow USDC worth up to 84% of their bitcoin's value, according to Kraken's [support page](L2).
+- The current rate is 6.5% including Kraken's fee; there is no origination fee, no fee to close the loan and no payment schedule.
+- Interest is added to the loan balance, and Kraken says its fee can change, including on loans that are already open.
+- If bitcoin's price falls far enough, part or all of the collateral can be liquidated.
+
+!figure:fact
+
+## How it works
+
+When you open a loan, Kraken converts your bitcoin into <strong>kBTC</strong>, a token on the Ink network backed 1:1 by bitcoin, the support page says. The kBTC moves through a self-custodial "embedded wallet" linked to your Kraken account and into Tydro as collateral. Tydro then lends the USDC, which lands in your Kraken account. When the collateral is released, it is converted back to bitcoin and returned.
+
+The loan is open-ended. You can repay part or all of it at any time, borrow more against the bitcoin already locked, or add and remove collateral. Kraken says it covers the network fees for the loan's onchain transactions.
+
+At launch, bitcoin is the only accepted collateral. A Kraken spokesperson told The Block that the product is available wherever Kraken operates, including the U.S. (except Maine and New York), the European Economic Area, the U.K., Canada and Australia. In Canada, borrowed USDC cannot be used for trading, and in Australia the loans cannot be used for personal, domestic or household purposes.
+
+## The number to watch: loan-to-value
+
+The most important figure is <strong>loan-to-value (LTV)</strong>: what you owe as a share of your collateral's value. Kraken gives an example in its post. Lock bitcoin worth $100,000 and borrow 25,000 USDC, and your LTV is 25%. If bitcoin then falls 20%, the collateral is worth $80,000 and your LTV rises to <strong>31.25%</strong>, before any interest.
+
+LTV also rises when interest is added, when you borrow more or when you remove collateral. Kraken shows an estimated liquidation price before you confirm, and borrowing well below the maximum keeps that price further away from today's price.
+
+!figure:chart
+
+!mid_cta
+
+## The risks Kraken lists
+
+Kraken's support page is blunt. It calls Onchain Borrow "a DeFi product which comes with risk" and lists liquidation with a penalty, a rate that can rise, bugs or exploits in the smart contracts, and problems with the price feeds that decide liquidations. It also warns that Tydro "may freeze or pause individual markets, or the entire protocol, at any time and without prior notice," and that Kraken cannot lift such a pause. During a pause you may be unable to repay or add collateral while prices move.
+
+The timing makes these warnings real. Bitcoin has fallen sharply this month and traded below $47,000 on Monday, according to [Cointelegraph](L4), and a lower price pushes every bitcoin-backed loan closer to liquidation.
+
+## How it compares
+
+Kraken already offers a different loan product called Flexline, with fixed terms and more supported assets, run directly by Kraken. Rival Coinbase offers bitcoin-backed USDC loans through the Morpho protocol on its Base network. Coinbase said in November that more than $3.4 billion in loans had been issued through that product since January 2025, The Block reported.
+
+## What this means for beginners
+
+Borrowing against bitcoin can raise cash without selling, but it adds a new way to lose your coins: a sharp drop can trigger liquidation. If you are new, it is usually wiser to learn the basics first, buy small amounts on a regulated exchange such as [Coinbase](REF), and avoid borrowing against a volatile asset. Our [dollar-cost averaging guide](/articles/how-much-bitcoin-should-a-beginner-buy-dca) explains a calmer way to build a position. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Whether the 6.5% rate holds as more users borrow.
+- Whether Kraken adds other collateral besides bitcoin.
+- How these loans hold up if bitcoin falls further this month.
+
+!soft: Background: [Coinbase's bitcoin-backed loans reached all 50 states](/articles/coinbase-borrow-new-york-all-50-states-nov-2026).
+
+!end_cta
+
+!disclosure

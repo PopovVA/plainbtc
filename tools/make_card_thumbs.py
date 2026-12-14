@@ -7294,7 +7294,98 @@ def thumb_btc_december_central_banks_dec14():
 
 
 
+
+BAMBOO_ICON = "https://www.getbamboo.io/images/new-icons/bamboo-logo.svg"
+BAMBOO_WORD = "https://www.getbamboo.io/images/new-icons/text_logo_small.svg"
+
+
+def thumb_bamboo_administration():
+    """Light 'frozen app' board for Bamboo 61 Pty Ltd's voluntary administration (FTI Consulting media release,
+    Dec. 11, 2026): official Bamboo icon and wordmark from getbamboo.io (identification only), a phone mock-up with
+    paused actions, tiles with 10,579 active customers, average A$2,677, unsecured creditors, creditors' meeting by
+    Dec. 22."""
+    icon = Image.open(fetch(BAMBOO_ICON, CACHE / "bamboo-icon.svg")).convert("RGBA")
+    word = Image.open(fetch(BAMBOO_WORD, CACHE / "bamboo-wordmark.svg")).convert("RGBA")
+    base = gradient_bg(top=(238, 243, 255), bottom=(214, 225, 250))
+    d = Draw(base)
+    blue, ink, mute, red = (0, 68, 255), (12, 22, 48), (70, 86, 120), (200, 30, 45)
+    # logo card
+    d.rounded_rectangle([18, 18, 204, 62], radius=10, fill=(255, 255, 255), outline=(190, 205, 240), width=1)
+    paste_contain(base, icon, (26, 22, 36, 36), pad=2)
+    paste_contain(base, word, (68, 29, 128, 22), pad=2)
+    d = Draw(base)
+    d.text((220, 18), "AUSTRALIA \u00b7 VOLUNTARY ADMINISTRATION", font=font(FONT_B, 11), fill=blue)
+    d.text((220, 36), "Bamboo app freezes withdrawals", font=font(FONT_B, 20), fill=ink)
+    # phone mock-up
+    d.rounded_rectangle([36, 78, 196, 330], radius=22, fill=(16, 24, 48))
+    d.rounded_rectangle([46, 92, 186, 316], radius=14, fill=(248, 250, 255))
+    d.text((116, 104), "Bamboo", font=font(FONT_B, 13), fill=blue, anchor="mt")
+    for i, lab in enumerate(["Withdraw", "Buy", "Sell", "Deposit"]):
+        y = 132 + i * 40
+        d.rounded_rectangle([58, y, 174, y + 30], radius=8, fill=(226, 232, 245))
+        d.text((66, y + 15), lab, font=font(FONT_B, 10), fill=(140, 150, 170), anchor="lm")
+        d.text((168, y + 15), "PAUSED", font=font(FONT_B, 7), fill=red, anchor="rm")
+    d.text((116, 300), "Administrators in control", font=font(FONT_R, 8), fill=mute, anchor="mm")
+    tiles = [("ACTIVE CUSTOMERS", "10,579", ink), ("AVERAGE INVESTMENT", "A$2,677", ink),
+             ("CUSTOMERS NOW", "Unsecured creditors", red), ("FIRST CREDITORS' MEETING", "By Dec. 22", blue)]
+    for i, (k, v, col) in enumerate(tiles):
+        x, y = 222 + (i % 2) * 204, 84 + (i // 2) * 104
+        d.rounded_rectangle([x, y, x + 192, y + 92], radius=12, fill=(255, 255, 255), outline=(190, 205, 240), width=1)
+        d.text((x + 12, y + 12), k, font=font(FONT_B, 9), fill=mute)
+        f = font(FONT_B, 22 if len(v) < 12 else 14)
+        d.text((x + 12, y + 40), v, font=f, fill=col)
+    d.text((222, 290), "Appointed Dec. 11: FTI Consulting (Hayden White, Antonetta Carroll)", font=font(FONT_R, 10), fill=mute)
+    d.text((222, 307), "Source: FTI Consulting media release, Dec. 11, 2026.", font=font(FONT_R, 9), fill=mute)
+    d.text((222, 321), "Logo: Bamboo (getbamboo.io), identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "bamboo-logo.svg, text_logo_small.svg", "license": "Trademark of Bamboo 61 Pty Ltd, used for identification only", "url": "https://www.getbamboo.io/", "credit": "Bamboo logo (getbamboo.io)"},
+        {"file": "APPOINTMENT OF ADMINISTRATORS: BAMBOO 61 PTY LTD (media release, Dec. 11, 2026)", "license": "Facts cited", "url": "https://www.getbamboo.io/assets/media-release-2026-12-11.pdf", "credit": "FTI Consulting"},
+    ], "note": "Editorial board by PlainBTC from the administrators' release; logo for identification only, no endorsement implied."}
+
+
+def thumb_kraken_onchain_borrow():
+    """Purple 'how the loan flows' board for Kraken's Onchain Borrow (Kraken blog and support page, Dec. 14, 2026):
+    Kraken app icon (Kraken CMS), flow BTC -> kBTC on Ink -> Tydro (Aave v3) -> USDC in Kraken Pro, tiles with the
+    current 6.5% rate (incl. Kraken fee), up to 84% of BTC value, no origination or closing fee."""
+    kr = Image.open(fetch(KRAKEN_ICON, CACHE / "kraken-app-icon-purple.svg")).convert("RGBA")
+    base = gradient_bg(top=(52, 28, 120), bottom=(16, 10, 40))
+    d = Draw(base)
+    ink, mute, lav, orange, teal = (245, 242, 255), (196, 186, 240), (167, 139, 250), (247, 147, 26), (45, 212, 191)
+    paste_contain(base, kr, (18, 14, 64, 60), pad=0)
+    d = Draw(base)
+    d.text((76, 16), "KRAKEN PRO \u00b7 ONCHAIN BORROW \u00b7 DEC. 14, 2026", font=font(FONT_B, 11), fill=lav)
+    d.text((76, 34), "Borrow USDC against your bitcoin", font=font(FONT_B, 20), fill=ink)
+    steps = [("BTC", "you lock it", orange), ("kBTC", "1:1 on Ink", lav), ("Tydro", "Aave v3 market", (129, 140, 248)), ("USDC", "to Kraken Pro", teal)]
+    for i, (t, s, col) in enumerate(steps):
+        x = 22 + i * 152
+        d.rounded_rectangle([x, 84, x + 124, 170], radius=14, fill=(34, 20, 78), outline=col, width=2)
+        d.text((x + 62, 108), t, font=font(FONT_B, 22), fill=col, anchor="mm")
+        d.text((x + 62, 146), s, font=font(FONT_R, 10), fill=mute, anchor="mm")
+        if i < 3:
+            ax = x + 128
+            d.line([(ax, 127), (ax + 18, 127)], fill=ink, width=3)
+            d.polygon([(ax + 18, 120), (ax + 26, 127), (ax + 18, 134)], fill=ink)
+    tiles = [("RATE NOW", "6.5%", "incl. Kraken's fee", orange), ("BORROW UP TO", "84%", "of your BTC value", ink),
+             ("FEES TO OPEN / CLOSE", "None", "no payment schedule", teal)]
+    for i, (k, v, s, col) in enumerate(tiles):
+        x = 22 + i * 204
+        d.rounded_rectangle([x, 188, x + 192, 276], radius=12, fill=(30, 18, 66), outline=(90, 70, 160), width=1)
+        d.text((x + 12, 198), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 12, 214), v, font=font(FONT_B, 26), fill=col)
+        d.text((x + 12, 252), s, font=font(FONT_R, 10), fill=mute)
+    d.text((22, 286), "Risk: if bitcoin falls far enough, part or all of the collateral can be liquidated.", font=font(FONT_R, 10), fill=(252, 165, 165))
+    d.text((22, 304), "Loans come from Tydro, not Kraken's balance sheet. Kraken's fee can change on open loans.", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 322), "Source: Kraken blog and Kraken Support, Dec. 14, 2026. Icon: Kraken (identification only)", font=font(FONT_R, 9), fill=(150, 135, 210))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Kraken app icon (Kraken CMS)", "license": "Trademark of Payward, Inc., used for identification only", "url": KRAKEN_ICON, "credit": "Kraken"},
+        {"file": "Introducing Onchain Borrow: borrow USDC against your BTC (Dec. 14, 2026)", "license": "Facts cited", "url": "https://blog.kraken.com/product/borrow/introducing-onchain-borrow", "credit": "Kraken blog"},
+        {"file": "Onchain Borrow on Kraken Pro (support page, Dec. 14, 2026)", "license": "Facts cited", "url": "https://support.kraken.com/articles/onchain-borrow", "credit": "Kraken Support"},
+    ], "note": "Editorial diagram by PlainBTC from Kraken's announcement; icon for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026": thumb_bamboo_administration,
+    "kraken-launches-onchain-borrow-usdc-loans-against-bitcoin-6-5-percent-dec-2026": thumb_kraken_onchain_borrow,
     "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": thumb_btc_weekly_streak_ends,
     "conflux-blockchain-stalls-emergency-hard-fork-exchanges-freeze-cfx-dec-2026": thumb_conflux_chain_stall,
     "strategy-buys-500-bitcoin-47590-raises-preferred-buyback-limit-to-5-billion-dec-2026": thumb_mstr_cost_vs_value_dec14,
