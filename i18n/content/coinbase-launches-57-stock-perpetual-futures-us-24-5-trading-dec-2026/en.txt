@@ -1,0 +1,63 @@
+title: Coinbase launches 57 stock perpetual futures for U.S. traders, including Nvidia, Tesla and the S&P 500
+page_title: Coinbase launches 57 stock perps for U.S. traders
+description: Coinbase listed 57 perpetual futures on large U.S. stocks and two ETFs on its regulated U.S. exchange on Dec. 15, 2026. They trade 24/5, never expire and use leverage, while a court fight over them continues.
+og_description: Stock perps came from crypto trading. Now Coinbase offers them in the U.S. on names like Apple, Nvidia, Tesla, SPY and QQQ, with 24/5 trading and no expiry. Here is how they work and what is still unsettled.
+label: Markets
+summary: Coinbase now offers U.S. traders perpetual futures on 55 large stocks and two ETFs, including Apple, Nvidia, Tesla, SPY and QQQ. The contracts trade 24 hours a day, five days a week, never expire and allow leverage. A lawsuit over who should regulate them is still open.
+===
+
+Coinbase has started offering perpetual futures on U.S. stocks to American traders. The company said on Tuesday, Dec. 15, that it is listing <strong>57 "stock perps"</strong> on its regulated U.S. derivatives exchange, covering some of the largest U.S.-listed stocks and exchange-traded funds, according to a [Coinbase blog post](L1).
+
+The first batch covers 55 stocks and two ETFs, [The Block](L2) reported. Names include JPMorgan Chase, Visa, Tesla, Nvidia, Apple and SpaceX, plus the SPDR S&P 500 ETF Trust (SPY) and the Invesco QQQ Trust (QQQ). [Reuters](L3) also listed Microsoft among them.
+
+!takeaways
+- Coinbase listed 57 perpetual futures on large U.S. stocks and ETFs for U.S. traders on Dec. 15, 2026.
+- They trade 24 hours a day, five days a week, never expire, settle in cash and use leverage.
+- U.S. traders reach them through futures brokers, not through a regular stock account.
+- A lawsuit backed by Cboe and Citadel Securities challenges the CFTC's approval, and the SEC has until Dec. 31 to act.
+
+!figure:fact
+
+## What a stock perp is
+
+A perpetual future, or "perp," is a bet on a price without owning the asset. A stock perp tracks the price of one company's shares. Traders can go long (profit if the price rises) or short (profit if it falls), and they never receive actual shares. Gains and losses are paid in cash.
+
+Unlike a normal futures contract, a perp has no end date. A position stays open until the trader closes it, or until the broker closes it because there is not enough margin left. To keep the contract price close to the real stock price, perps use a "funding" payment between buyers and sellers. Coinbase said funding is settled as a cash adjustment twice a day.
+
+Coinbase said each contract equals 0.01 of the stock's price. If a share trades at $225, one contract has a notional value of $2.25. Traders post margin, a fraction of the position's value, which means they can control a position larger than their cash. That is leverage, and it cuts both ways: small price moves can wipe out the margin.
+
+## When they trade and how to access them
+
+The U.S. contracts trade 24 hours a day, five days a week. Coinbase said prices come from direct equity feeds covering pre-market, regular, after-hours and overnight sessions, so traders can react to earnings or other news outside normal stock market hours.
+
+U.S. traders do not buy these on the regular Coinbase app. They reach them through futures commission merchants (FCMs), brokers that connect to Coinbase Derivatives. Coinbase lists its FCM partners on its derivatives website.
+
+Coinbase first offered stock perps outside the U.S. in March 2026. It launched perpetual-style bitcoin and ether futures in the U.S. in July 2025 and later added equity index futures. The company said it will add more stocks over the coming months, and in a Dec. 11 filing with the CFTC it self-certified another 50 stock perps, including contracts tied to BlackRock, Goldman Sachs, Morgan Stanley and Uber, The Block reported.
+
+!mid_cta
+
+## Why the launch is contested
+
+Stock perps sit between two regulators. The Commodity Futures Trading Commission oversees futures, while the Securities and Exchange Commission oversees securities. Coinbase Derivatives filed its listing rules with both agencies in September. The CFTC's review period ended on Nov. 2 without an objection, and the rules took effect the next day, according to an SEC court filing cited by The Block.
+
+Capital Markets Alliance, an industry group whose members include Cboe and Citadel Securities, sued the CFTC in November. It argues that contracts without an expiry date should count as security-based swaps under the SEC. U.S. District Judge Valerie E. Caproni denied the group's request for a temporary restraining order on Nov. 3, but found the group was likely to succeed on its claim that the CFTC had gone beyond its authority. The SEC said in its own filing that it has until Dec. 31 to set aside the rule changes and require a separate review.
+
+!figure:timeline
+
+Coinbase is not alone. Prediction market Kalshi launched single-stock perps on Nov. 5 covering more than 50 companies, The Block reported, and Reuters described the move as Coinbase pushing further into the territory of traditional exchange operators.
+
+## What this means for beginners
+
+Stock perps are leveraged trading tools, not a way to invest in a company. You do not own shares, you do not get dividends, and a fast move against you can close your position and take your margin. For most beginners, these products are best left alone. If you are starting with crypto and want to buy bitcoin itself, a regulated exchange such as [Coinbase](REF) is one option, and buying without leverage keeps your loss limited to what you put in. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Whether the SEC acts before its Dec. 31 deadline to set aside the rule changes.
+- Next steps in the Capital Markets Alliance lawsuit against the CFTC.
+- When the 50 additional stock perps filed on Dec. 11 go live.
+
+!soft: Background: [SEC backs the CFTC on stock perpetuals and clears options on more crypto ETFs](/articles/sec-backs-cftc-stock-perps-crypto-etf-options-nov-2026)
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,63 @@
+title: Coinbase lanza 57 futuros perpetuos sobre acciones para operadores de EE. UU., entre ellas Nvidia, Tesla y el S&P 500
+page_title: Coinbase lanza 57 perpetuos sobre acciones en EE. UU.
+description: Coinbase listó el 15 de diciembre de 2026 57 futuros perpetuos sobre grandes acciones de EE. UU. y dos ETF en su exchange regulado estadounidense. Cotizan 24/5, no vencen y usan apalancamiento, mientras sigue una pelea judicial.
+og_description: Los perpetuos sobre acciones nacieron en el trading cripto. Ahora Coinbase los ofrece en EE. UU. sobre Apple, Nvidia, Tesla, SPY y QQQ, con negociación 24/5 y sin vencimiento. Así funcionan y esto sigue sin resolverse.
+label: Mercados
+summary: Coinbase ya ofrece a operadores de EE. UU. futuros perpetuos sobre 55 grandes acciones y dos ETF, entre ellos Apple, Nvidia, Tesla, SPY y QQQ. Se negocian 24 horas al día, cinco días a la semana, no vencen y permiten apalancamiento. Sigue abierta una demanda sobre quién debe regularlos.
+===
+
+Coinbase empezó a ofrecer futuros perpetuos sobre acciones estadounidenses a operadores de EE. UU. La empresa dijo el martes 15 de diciembre que lista <strong>57 "perpetuos sobre acciones"</strong> en su exchange de derivados regulado en EE. UU., sobre algunas de las mayores acciones y fondos cotizados (ETF) de ese mercado, según una [entrada del blog de Coinbase](L1).
+
+El primer lote abarca 55 acciones y dos ETF, informó [The Block](L2). Entre los nombres están JPMorgan Chase, Visa, Tesla, Nvidia, Apple y SpaceX, además del SPDR S&P 500 ETF Trust (SPY) y el Invesco QQQ Trust (QQQ). [Reuters](L3) también incluyó a Microsoft.
+
+!takeaways
+- Coinbase listó el 15 de diciembre de 2026 57 futuros perpetuos sobre grandes acciones y ETF de EE. UU. para operadores estadounidenses.
+- Se negocian 24 horas al día, cinco días a la semana, no vencen, se liquidan en efectivo y usan apalancamiento.
+- En EE. UU. se accede a ellos a través de corredores de futuros, no desde una cuenta de acciones normal.
+- Una demanda respaldada por Cboe y Citadel Securities impugna la aprobación de la CFTC, y la SEC tiene hasta el 31 de diciembre para actuar.
+
+!figure:fact
+
+## Qué es un perpetuo sobre acciones
+
+Un futuro perpetuo, o "perp", es una apuesta sobre un precio sin poseer el activo. Un perpetuo sobre acciones sigue el precio de las acciones de una empresa. El operador puede ir largo (gana si el precio sube) o corto (gana si baja), y nunca recibe acciones reales. Las ganancias y pérdidas se pagan en efectivo.
+
+A diferencia de un contrato de futuros normal, un perpetuo no tiene fecha de fin. La posición sigue abierta hasta que el operador la cierra, o hasta que el corredor la cierra porque no queda margen suficiente. Para mantener el precio del contrato cerca del precio real de la acción, los perpetuos usan un pago de "financiación" entre compradores y vendedores. Coinbase dijo que la financiación se liquida en efectivo dos veces al día.
+
+Según Coinbase, cada contrato equivale a 0,01 del precio de la acción. Si una acción cotiza a 225 dólares, un contrato tiene un valor nocional de 2,25 dólares. Los operadores depositan un margen, una fracción del valor de la posición, lo que les permite controlar una posición mayor que su efectivo. Eso es apalancamiento, y funciona en ambos sentidos: movimientos pequeños del precio pueden borrar el margen.
+
+## Cuándo se negocian y cómo acceder
+
+Los contratos en EE. UU. se negocian 24 horas al día, cinco días a la semana. Coinbase dijo que los precios provienen de datos directos del mercado de acciones que cubren las sesiones previa a la apertura, regular, posterior al cierre y nocturna, para que los operadores puedan reaccionar a resultados u otras noticias fuera del horario bursátil normal.
+
+Los operadores de EE. UU. no los compran en la app normal de Coinbase. Acceden a través de futures commission merchants (FCM), corredores conectados a Coinbase Derivatives. Coinbase publica la lista de sus socios FCM en su sitio de derivados.
+
+Coinbase ofreció perpetuos sobre acciones fuera de EE. UU. por primera vez en marzo de 2026. En EE. UU. lanzó futuros de estilo perpetuo sobre bitcoin y ether en julio de 2025 y luego añadió futuros sobre índices bursátiles. La empresa dijo que sumará más acciones en los próximos meses, y en una presentación ante la CFTC del 11 de diciembre autocertificó otros 50 perpetuos sobre acciones, entre ellos contratos ligados a BlackRock, Goldman Sachs, Morgan Stanley y Uber, informó The Block.
+
+!mid_cta
+
+## Por qué el lanzamiento está en disputa
+
+Los perpetuos sobre acciones están entre dos reguladores. La Commodity Futures Trading Commission (CFTC) supervisa los futuros y la Securities and Exchange Commission (SEC), los valores. Coinbase Derivatives presentó sus normas de cotización ante ambas agencias en septiembre. El plazo de revisión de la CFTC terminó el 2 de noviembre sin objeciones y las normas entraron en vigor al día siguiente, según un escrito judicial de la SEC citado por The Block.
+
+Capital Markets Alliance, un grupo del sector entre cuyos miembros están Cboe y Citadel Securities, demandó a la CFTC en noviembre. Sostiene que los contratos sin vencimiento deberían considerarse swaps basados en valores, bajo la SEC. La jueza federal Valerie E. Caproni rechazó el 3 de noviembre la petición del grupo de una orden de restricción temporal, pero consideró probable que el grupo gane su argumento de que la CFTC se excedió en sus facultades. La SEC dijo en su propio escrito que tiene hasta el 31 de diciembre para anular los cambios de normas y exigir una revisión aparte.
+
+!figure:timeline
+
+Coinbase no está sola. El mercado de predicciones Kalshi lanzó perpetuos sobre acciones individuales el 5 de noviembre, con más de 50 empresas, informó The Block, y Reuters describió el paso como un avance de Coinbase en el terreno de los operadores de bolsas tradicionales.
+
+## Qué significa para principiantes
+
+Los perpetuos sobre acciones son herramientas de trading apalancado, no una forma de invertir en una empresa. No eres dueño de acciones, no cobras dividendos y un movimiento rápido en tu contra puede cerrar tu posición y llevarse tu margen. Para la mayoría de los principiantes, lo mejor es no tocarlos. Si estás empezando con cripto y quieres comprar bitcoin directamente, un exchange regulado como [Coinbase](REF) es una opción, y comprar sin apalancamiento limita tu pérdida a lo que pones. Invierte solo dinero que puedas permitirte perder. Esto no es asesoramiento financiero.
+
+## Qué vigilar ahora
+
+- Si la SEC actúa antes de su plazo del 31 de diciembre para anular los cambios de normas.
+- Los próximos pasos de la demanda de Capital Markets Alliance contra la CFTC.
+- Cuándo se activan los 50 perpetuos sobre acciones adicionales presentados el 11 de diciembre.
+
+!soft: Contexto: [La SEC respalda a la CFTC sobre los perpetuos de acciones y autoriza opciones sobre más ETF cripto](/articles/sec-backs-cftc-stock-perps-crypto-etf-options-nov-2026)
+
+!end_cta
+
+!disclosure

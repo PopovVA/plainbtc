@@ -10819,6 +10819,8 @@ def build_circle_pq_dec14():
 
 
 BUILDERS = {
+    "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026": "cbperps1215",
+    "sec-no-action-letter-wisdomtree-tokenized-etf-shares-500-digital-dec-2026": "wttok1215",
     "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026": "btc1215",
     "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026": "eth160",
     "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026": "occ1214",
@@ -12546,6 +12548,113 @@ def build_eth_160_bits_dec15():
     ]
 
 
+CBPERPS_SLUG = "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026"
+WTTOK_SLUG = "sec-no-action-letter-wisdomtree-tokenized-etf-shares-500-digital-dec-2026"
+
+
+def build_cb_stock_perps_dec15():
+    """Coinbase US stock perps launch (Coinbase blog, Dec. 15, 2026): fact card with the 57 listings and a timeline
+    from The Block's reporting (Sept. filing, Nov. 2/3 CFTC review end, Nov. 3 TRO denial, Dec. 11 filing, Dec. 15
+    launch, SEC's Dec. 31 deadline)."""
+    d = OUT / CBPERPS_SLUG
+    fact = make_fact_card(
+        d / "fact-coinbase-57-stock-perps-live-us",
+        "Coinbase \u00b7 Dec. 15, 2026",
+        "57 stock perps",
+        "Perpetual futures on large U.S.-listed stocks and ETFs, now live on Coinbase's regulated U.S. exchange: trading 24 hours a day, 5 days a week, with no expiration date.",
+        footer="Source: Coinbase blog, Dec. 15, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-coinbase-us-stock-perps-path",
+        "How U.S. stock perps got here",
+        [("Sept. 2026", "Coinbase Derivatives files listing rules with the CFTC and SEC", (59, 130, 246)),
+         ("Nov. 3", "Rules take effect; judge denies bid to block them for now", (167, 139, 250)),
+         ("Dec. 15", "57 stock and ETF perps go live; 50 more filed Dec. 11", ORANGE),
+         ("Dec. 31", "SEC deadline to set aside the rule changes", (248, 113, 113))],
+        footer="Sources: Coinbase blog; The Block, Dec. 15, 2026",
+        margin=150, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Coinbase lists 57 perpetual futures on large U.S.-listed stocks and ETFs on its regulated U.S. exchange, trading 24 hours a day, five days a week, with no expiration date", {
+            "es": "Tarjeta de datos: Coinbase lista 57 futuros perpetuos sobre grandes acciones y ETF cotizados en EE. UU. en su exchange regulado estadounidense, con negociación 24 horas al día, cinco días a la semana y sin fecha de vencimiento",
+            "pt": "Cartão de fatos: a Coinbase lista 57 futuros perpétuos de grandes ações e ETFs negociados nos EUA em sua bolsa regulada americana, com negociação 24 horas por dia, cinco dias por semana e sem data de vencimento",
+            "fr": "Fiche chiffrée : Coinbase liste 57 contrats à terme perpétuels sur de grandes actions et ETF cotés aux États-Unis sur sa plateforme américaine régulée, négociables 24 heures sur 24, cinq jours sur sept, sans date d'échéance",
+            "de": "Faktenkarte: Coinbase listet 57 Perpetual Futures auf große US-börsennotierte Aktien und ETFs an seiner regulierten US-Börse, handelbar rund um die Uhr an fünf Tagen pro Woche und ohne Verfallsdatum",
+            "ru": "Карточка: Coinbase запускает на своей регулируемой бирже в США 57 бессрочных фьючерсов на крупные американские акции и ETF, торговля идёт круглосуточно пять дней в неделю, без даты экспирации",
+            "tr": "Bilgi kartı: Coinbase, ABD'deki düzenlemeye tabi borsasında büyük ABD hisseleri ve ETF'lerine dayalı 57 vadesiz vadeli işlem sözleşmesini listeliyor; işlemler haftada beş gün, günde 24 saat açık ve vade tarihi yok",
+            "id": "Kartu fakta: Coinbase mencatatkan 57 kontrak berjangka perpetual atas saham dan ETF besar yang tercatat di AS di bursa AS-nya yang teregulasi, diperdagangkan 24 jam sehari, lima hari seminggu, tanpa tanggal jatuh tempo",
+            "ja": "ファクトカード：Coinbaseは米国の規制下にある取引所で、米国上場の大型株とETFを対象とする無期限先物57銘柄を上場。取引は週5日24時間で、満期日はない",
+            "ko": "팩트 카드: 코인베이스가 미국의 규제 거래소에 미국 상장 대형주와 ETF를 기초로 한 무기한 선물 57개를 상장했다. 주 5일 24시간 거래되며 만기가 없다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog, Dec. 15, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "timeline",
+         "alt": alts("Timeline: in September 2026 Coinbase Derivatives filed listing rules with the CFTC and SEC; on Nov. 3 the rules took effect and a judge denied a request to block them for now; on Dec. 15 57 stock and ETF perps went live, with 50 more filed on Dec. 11; Dec. 31 is the SEC's deadline to set aside the rule changes", {
+            "es": "Cronología: en septiembre de 2026 Coinbase Derivatives presentó sus normas de cotización ante la CFTC y la SEC; el 3 de noviembre las normas entraron en vigor y una jueza rechazó bloquearlas por ahora; el 15 de diciembre se activaron 57 perpetuos de acciones y ETF, con otros 50 presentados el 11 de diciembre; el 31 de diciembre vence el plazo de la SEC para anular los cambios",
+            "pt": "Linha do tempo: em setembro de 2026 a Coinbase Derivatives apresentou suas regras de listagem à CFTC e à SEC; em 3 de novembro as regras entraram em vigor e uma juíza negou o pedido para bloqueá-las por ora; em 15 de dezembro 57 perpétuos de ações e ETFs entraram no ar, com mais 50 registrados em 11 de dezembro; 31 de dezembro é o prazo da SEC para anular as mudanças",
+            "fr": "Chronologie : en septembre 2026, Coinbase Derivatives a déposé ses règles de cotation auprès de la CFTC et de la SEC ; le 3 novembre, les règles sont entrées en vigueur et une juge a refusé de les bloquer pour l'instant ; le 15 décembre, 57 perpétuels sur actions et ETF ont été lancés, 50 autres ayant été déposés le 11 décembre ; le 31 décembre est la date limite de la SEC pour annuler ces changements",
+            "de": "Zeitleiste: Im September 2026 reichte Coinbase Derivatives seine Listing-Regeln bei CFTC und SEC ein; am 3. November traten die Regeln in Kraft und eine Richterin lehnte es ab, sie vorerst zu stoppen; am 15. Dezember starteten 57 Perps auf Aktien und ETFs, 50 weitere wurden am 11. Dezember eingereicht; der 31. Dezember ist die Frist der SEC, die Regeländerungen aufzuheben",
+            "ru": "Хронология: в сентябре 2026 года Coinbase Derivatives подала правила листинга в CFTC и SEC; 3 ноября правила вступили в силу, а судья отказалась их пока блокировать; 15 декабря запущены 57 бессрочных фьючерсов на акции и ETF, ещё 50 поданы 11 декабря; 31 декабря истекает срок, в который SEC может отменить эти изменения",
+            "tr": "Zaman çizelgesi: Eylül 2026'da Coinbase Derivatives listeleme kurallarını CFTC ve SEC'e sundu; 3 Kasım'da kurallar yürürlüğe girdi ve bir yargıç bunları şimdilik durdurma talebini reddetti; 15 Aralık'ta 57 hisse ve ETF perp'i işleme açıldı, 50 tanesi daha 11 Aralık'ta başvuruya kondu; 31 Aralık, SEC'in kural değişikliklerini iptal etmesi için son tarih",
+            "id": "Linimasa: pada September 2026 Coinbase Derivatives mengajukan aturan pencatatan ke CFTC dan SEC; pada 3 November aturan itu berlaku dan seorang hakim menolak permintaan untuk memblokirnya untuk sementara; pada 15 Desember 57 perp saham dan ETF mulai diperdagangkan, dengan 50 lagi diajukan pada 11 Desember; 31 Desember adalah batas waktu SEC untuk membatalkan perubahan aturan itu",
+            "ja": "時系列：2026年9月、Coinbase DerivativesがCFTCとSECに上場ルールを提出。11月3日にルールが発効し、裁判官は差し止め請求を当面退けた。12月15日に株式・ETFの無期限先物57銘柄の取引が開始され、12月11日にはさらに50銘柄を届け出。12月31日はSECがルール変更を取り消せる期限",
+            "ko": "타임라인: 2026년 9월 코인베이스 디리버티브가 CFTC와 SEC에 상장 규칙을 제출했고, 11월 3일 규칙이 발효되며 판사가 일단 금지 요청을 기각했다. 12월 15일 주식·ETF 무기한 선물 57개가 거래를 시작했고 12월 11일 50개가 추가로 제출됐다. 12월 31일은 SEC가 규칙 변경을 무효로 할 수 있는 기한이다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase blog; The Block, Dec. 15, 2026")},
+    ]
+
+
+def build_wisdomtree_tokenized_etf_dec15():
+    """SEC Division of Investment Management staff no-action letter to WisdomTree (Dec. 15, 2026): fact card on the
+    one-for-one conversion and a comparison card of the two recordkeeping formats (DTCC shares vs. tokenized shares)
+    from the SEC letter and CoinDesk/The Defiant reporting."""
+    d = OUT / WTTOK_SLUG
+    fact = make_fact_card(
+        d / "fact-wisdomtree-one-etf-two-formats-1-to-1",
+        "SEC staff no-action letter \u00b7 Dec. 15, 2026",
+        "1 ETF, 2 formats",
+        "The WisdomTree 500 Digital ETF may issue regular shares and tokenized shares on a blockchain as one share class, convertible one-for-one with the same NAV and rights.",
+        footer="Sources: SEC Division of Investment Management; WisdomTree; CoinDesk",
+    )
+    cmp_ = make_compare_card(
+        d / "compare-wisdomtree-dtcc-vs-tokenized-shares",
+        "Same fund, two ways to hold it",
+        "Regular shares", "Tokenized shares",
+        [("Held in", "A brokerage account, through DTC", "A brokerage account or an approved wallet"),
+         ("Traded on", "The fund's listing exchange", "Through dealers, incl. tokenized securities venues"),
+         ("Rights", "Same NAV, votes and dividends", "Same NAV, votes and dividends")],
+        footer="Sources: SEC staff letter to WisdomTree, Dec. 15, 2026; CoinDesk; The Defiant",
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: under an SEC staff no-action letter of Dec. 15, 2026, the WisdomTree 500 Digital ETF may issue regular shares and tokenized shares on a blockchain as one share class, convertible one-for-one with the same net asset value and rights", {
+            "es": "Tarjeta de datos: según una carta de no acción del personal de la SEC del 15 de diciembre de 2026, el WisdomTree 500 Digital ETF puede emitir acciones normales y acciones tokenizadas en una blockchain como una sola clase, convertibles uno a uno, con el mismo valor liquidativo y los mismos derechos",
+            "pt": "Cartão de fatos: com uma carta de não ação da equipe da SEC de 15 de dezembro de 2026, o WisdomTree 500 Digital ETF pode emitir cotas comuns e cotas tokenizadas em uma blockchain como uma única classe, conversíveis uma por uma, com o mesmo valor patrimonial e os mesmos direitos",
+            "fr": "Fiche chiffrée : selon une lettre de non-action des services de la SEC du 15 décembre 2026, le WisdomTree 500 Digital ETF peut émettre des parts classiques et des parts tokenisées sur une blockchain au sein d'une seule catégorie, convertibles une pour une, avec la même valeur liquidative et les mêmes droits",
+            "de": "Faktenkarte: Laut einem No-Action-Letter der SEC-Mitarbeiter vom 15. Dezember 2026 darf der WisdomTree 500 Digital ETF reguläre Anteile und tokenisierte Anteile auf einer Blockchain als eine Anteilsklasse ausgeben, eins zu eins umtauschbar, mit gleichem Nettoinventarwert und gleichen Rechten",
+            "ru": "Карточка: согласно письму сотрудников SEC об отказе от принудительных мер от 15 декабря 2026 года, WisdomTree 500 Digital ETF может выпускать обычные и токенизированные паи на блокчейне как один класс, конвертируемые один к одному, с одинаковой стоимостью чистых активов и правами",
+            "tr": "Bilgi kartı: SEC personelinin 15 Aralık 2026 tarihli işlem yapmama mektubuna göre WisdomTree 500 Digital ETF, normal paylar ile blokzincir üzerindeki tokenize payları tek bir pay sınıfı olarak çıkarabilir; paylar bire bir dönüştürülebilir, net varlık değeri ve hakları aynıdır",
+            "id": "Kartu fakta: berdasarkan surat no-action staf SEC tertanggal 15 Desember 2026, WisdomTree 500 Digital ETF boleh menerbitkan saham biasa dan saham tokenisasi di blockchain sebagai satu kelas saham, dapat dikonversi satu banding satu, dengan nilai aset bersih dan hak yang sama",
+            "ja": "ファクトカード：2026年12月15日のSEC職員によるノーアクションレターにより、WisdomTree 500 Digital ETFは通常の株式とブロックチェーン上のトークン化株式を同一クラスとして発行でき、1対1で交換可能、純資産価値と権利も同じになる",
+            "ko": "팩트 카드: 2026년 12월 15일 SEC 직원의 노액션 레터에 따라 WisdomTree 500 Digital ETF는 일반 주식과 블록체인상의 토큰화 주식을 하나의 주식 클래스로 발행할 수 있으며, 1대1로 전환할 수 있고 순자산가치와 권리도 같다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC Division of Investment Management staff letter; WisdomTree; CoinDesk, Dec. 15, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "compare",
+         "alt": alts("Comparison card: regular shares are held in a brokerage account through DTC and trade on the fund's listing exchange; tokenized shares can be held in a brokerage account or an approved wallet and trade through dealers, including tokenized securities venues; both carry the same NAV, votes and dividends", {
+            "es": "Tarjeta comparativa: las acciones normales se guardan en una cuenta de corretaje a través de DTC y cotizan en la bolsa del fondo; las tokenizadas pueden guardarse en una cuenta de corretaje o en un monedero aprobado y se negocian a través de intermediarios, incluidos los centros de valores tokenizados; ambas tienen el mismo valor liquidativo, votos y dividendos",
+            "pt": "Cartão comparativo: as cotas comuns ficam em uma conta de corretora via DTC e são negociadas na bolsa do fundo; as tokenizadas podem ficar em uma conta de corretora ou em uma carteira aprovada e são negociadas por meio de dealers, inclusive em plataformas de valores tokenizados; ambas têm o mesmo valor patrimonial, votos e dividendos",
+            "fr": "Fiche comparative : les parts classiques sont détenues sur un compte-titres via la DTC et se négocient sur la Bourse de cotation du fonds ; les parts tokenisées peuvent être détenues sur un compte-titres ou un portefeuille approuvé et s'échangent via des intermédiaires, y compris des plateformes de titres tokenisés ; les deux ont la même valeur liquidative, les mêmes votes et dividendes",
+            "de": "Vergleichskarte: Reguläre Anteile liegen über die DTC in einem Depot und werden an der Heimatbörse des Fonds gehandelt; tokenisierte Anteile können in einem Depot oder einer zugelassenen Wallet liegen und werden über Händler gehandelt, auch auf Handelsplätzen für tokenisierte Wertpapiere; beide haben denselben Nettoinventarwert, dieselben Stimmrechte und Dividenden",
+            "ru": "Сравнительная карточка: обычные паи хранятся на брокерском счёте через DTC и торгуются на бирже листинга фонда; токенизированные можно держать на брокерском счёте или в одобренном кошельке, а торгуются они через дилеров, в том числе на площадках токенизированных ценных бумаг; у обоих форматов одинаковые стоимость чистых активов, голоса и дивиденды",
+            "tr": "Karşılaştırma kartı: normal paylar DTC aracılığıyla bir aracı kurum hesabında tutulur ve fonun kote olduğu borsada işlem görür; tokenize paylar bir aracı kurum hesabında ya da onaylı bir cüzdanda tutulabilir ve tokenize menkul kıymet platformları dahil aracılar üzerinden işlem görür; ikisinin de net varlık değeri, oy hakları ve temettüleri aynıdır",
+            "id": "Kartu perbandingan: saham biasa disimpan di rekening pialang melalui DTC dan diperdagangkan di bursa tempat dana tercatat; saham tokenisasi bisa disimpan di rekening pialang atau dompet yang disetujui dan diperdagangkan melalui dealer, termasuk venue sekuritas tokenisasi; keduanya punya nilai aset bersih, hak suara, dan dividen yang sama",
+            "ja": "比較カード：通常株はDTCを通じて証券口座で保有し、ファンドの上場取引所で取引される。トークン化株は証券口座または承認済みウォレットで保有でき、トークン化証券の取引の場を含むディーラー経由で取引される。どちらも純資産価値、議決権、分配金は同じ",
+            "ko": "비교 카드: 일반 주식은 DTC를 통해 증권 계좌에 보관되고 펀드 상장 거래소에서 거래된다. 토큰화 주식은 증권 계좌나 승인된 지갑에 보관할 수 있고 토큰화 증권 거래 플랫폼을 포함한 딜러를 통해 거래된다. 두 형식 모두 순자산가치, 의결권, 배당이 같다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SEC staff letter to WisdomTree, Dec. 15, 2026; CoinDesk; The Defiant")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -12554,7 +12663,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc1215":
+    if key == "cbperps1215":
+        figs = build_cb_stock_perps_dec15()
+    elif key == "wttok1215":
+        figs = build_wisdomtree_tokenized_etf_dec15()
+    elif key == "btc1215":
         figs = build_btc_43629_dec15()
     elif key == "eth160":
         figs = build_eth_160_bits_dec15()

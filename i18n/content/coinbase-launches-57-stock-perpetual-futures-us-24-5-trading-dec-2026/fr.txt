@@ -1,0 +1,63 @@
+title: Coinbase lance 57 contrats perpétuels sur actions pour les traders américains, dont Nvidia, Tesla et le S&P 500
+page_title: Coinbase lance 57 perpétuels sur actions aux États-Unis
+description: Coinbase a listé le 15 décembre 2026 57 contrats à terme perpétuels sur de grandes actions américaines et deux ETF sur sa plateforme américaine régulée. Ils se négocient 24h/24 5j/7, sans échéance et avec effet de levier, sur fond de bataille judiciaire.
+og_description: Les perpétuels sur actions viennent du trading crypto. Coinbase les propose désormais aux États-Unis sur Apple, Nvidia, Tesla, SPY et QQQ, 24h/24 5j/7 et sans échéance. Fonctionnement et points encore en suspens.
+label: Marchés
+summary: Coinbase propose désormais aux traders américains des contrats perpétuels sur 55 grandes actions et deux ETF, dont Apple, Nvidia, Tesla, SPY et QQQ. Ils se négocient 24 heures sur 24, cinq jours sur sept, n'expirent jamais et permettent l'effet de levier. Un procès sur la question de leur régulateur reste en cours.
+===
+
+Coinbase a commencé à proposer aux traders américains des contrats à terme perpétuels sur des actions américaines. L'entreprise a indiqué mardi 15 décembre qu'elle liste <strong>57 « perpétuels sur actions »</strong> sur sa plateforme de dérivés régulée aux États-Unis, sur certaines des plus grandes actions et certains des plus grands fonds indiciels cotés (ETF) du pays, selon un [article de blog de Coinbase](L1).
+
+Le premier lot couvre 55 actions et deux ETF, a rapporté [The Block](L2). On y trouve JPMorgan Chase, Visa, Tesla, Nvidia, Apple et SpaceX, ainsi que le SPDR S&P 500 ETF Trust (SPY) et l'Invesco QQQ Trust (QQQ). [Reuters](L3) cite aussi Microsoft.
+
+!takeaways
+- Coinbase a listé le 15 décembre 2026 57 contrats perpétuels sur de grandes actions et ETF américains pour les traders aux États-Unis.
+- Ils se négocient 24 heures sur 24, cinq jours sur sept, n'expirent jamais, se règlent en espèces et utilisent l'effet de levier.
+- Aux États-Unis, on y accède via des courtiers en contrats à terme, pas via un compte-titres classique.
+- Un procès soutenu par Cboe et Citadel Securities conteste l'aval de la CFTC, et la SEC a jusqu'au 31 décembre pour agir.
+
+!figure:fact
+
+## Qu'est-ce qu'un perpétuel sur actions
+
+Un contrat à terme perpétuel, ou « perp », est un pari sur un prix sans détenir l'actif. Un perpétuel sur actions suit le cours de l'action d'une entreprise. Le trader peut être acheteur (gain si le cours monte) ou vendeur (gain s'il baisse), et ne reçoit jamais de vraies actions. Gains et pertes sont réglés en espèces.
+
+Contrairement à un contrat à terme classique, un perpétuel n'a pas de date de fin. Une position reste ouverte jusqu'à ce que le trader la ferme, ou jusqu'à ce que le courtier la clôture faute de marge suffisante. Pour garder le prix du contrat proche du cours réel, les perpétuels utilisent un paiement de « financement » entre acheteurs et vendeurs. Coinbase indique que le financement est réglé en espèces deux fois par jour.
+
+Selon Coinbase, chaque contrat vaut 0,01 du cours de l'action. Si une action cote 225 dollars, un contrat a une valeur notionnelle de 2,25 dollars. Les traders déposent une marge, une fraction de la valeur de la position, ce qui leur permet de contrôler une position plus grande que leur capital. C'est l'effet de levier, et il joue dans les deux sens : de petits mouvements de prix peuvent effacer la marge.
+
+## Horaires et accès
+
+Les contrats américains se négocient 24 heures sur 24, cinq jours sur sept. Coinbase précise que les prix proviennent de flux directs du marché actions couvrant les séances de pré-ouverture, régulière, après-Bourse et de nuit, afin que les traders puissent réagir aux résultats ou à d'autres nouvelles en dehors des heures de Bourse.
+
+Les traders américains ne les achètent pas dans l'application Coinbase classique. Ils y accèdent via des futures commission merchants (FCM), des courtiers reliés à Coinbase Derivatives. Coinbase publie la liste de ses partenaires FCM sur son site dédié aux dérivés.
+
+Coinbase a d'abord proposé des perpétuels sur actions hors des États-Unis en mars 2026. Aux États-Unis, elle a lancé des contrats de type perpétuel sur le bitcoin et l'ether en juillet 2025, puis des contrats sur indices boursiers. L'entreprise dit qu'elle ajoutera d'autres actions dans les prochains mois, et dans un dépôt auprès de la CFTC du 11 décembre, elle a autocertifié 50 perpétuels sur actions supplémentaires, notamment liés à BlackRock, Goldman Sachs, Morgan Stanley et Uber, selon The Block.
+
+!mid_cta
+
+## Pourquoi ce lancement est contesté
+
+Les perpétuels sur actions se situent entre deux régulateurs. La Commodity Futures Trading Commission (CFTC) supervise les contrats à terme, la Securities and Exchange Commission (SEC) les valeurs mobilières. Coinbase Derivatives a déposé ses règles de cotation auprès des deux agences en septembre. La période d'examen de la CFTC s'est achevée le 2 novembre sans objection et les règles sont entrées en vigueur le lendemain, selon un document judiciaire de la SEC cité par The Block.
+
+Capital Markets Alliance, un groupe professionnel dont Cboe et Citadel Securities sont membres, a poursuivi la CFTC en novembre. Il estime que des contrats sans échéance devraient être traités comme des swaps sur titres relevant de la SEC. La juge fédérale Valerie E. Caproni a rejeté le 3 novembre sa demande d'ordonnance restrictive temporaire, tout en jugeant probable que le groupe l'emporte sur l'argument selon lequel la CFTC a outrepassé ses pouvoirs. La SEC a indiqué dans son propre document qu'elle a jusqu'au 31 décembre pour annuler ces changements de règles et exiger un examen séparé.
+
+!figure:timeline
+
+Coinbase n'est pas seule. Le marché de prédiction Kalshi a lancé des perpétuels sur actions individuelles le 5 novembre, couvrant plus de 50 entreprises, selon The Block, et Reuters y voit une avancée de Coinbase sur le terrain des opérateurs de Bourse traditionnels.
+
+## Ce que cela signifie pour les débutants
+
+Les perpétuels sur actions sont des outils de trading à effet de levier, pas un moyen d'investir dans une entreprise. Vous ne possédez pas d'actions, ne touchez pas de dividendes, et un mouvement rapide contre vous peut fermer votre position et emporter votre marge. Pour la plupart des débutants, mieux vaut s'en tenir à l'écart. Si vous débutez dans la crypto et voulez acheter du bitcoin lui-même, une plateforme régulée comme [Coinbase](REF) est une option, et acheter sans levier limite votre perte à votre mise. N'investissez que ce que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Si la SEC agit avant sa date limite du 31 décembre pour annuler les changements de règles.
+- Les prochaines étapes du procès de Capital Markets Alliance contre la CFTC.
+- La date de lancement des 50 perpétuels sur actions supplémentaires déposés le 11 décembre.
+
+!soft: Contexte : [La SEC soutient la CFTC sur les perpétuels sur actions et autorise des options sur davantage d'ETF crypto](/articles/sec-backs-cftc-stock-perps-crypto-etf-options-nov-2026)
+
+!end_cta
+
+!disclosure

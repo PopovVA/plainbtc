@@ -1,0 +1,63 @@
+title: Coinbase startet 57 Aktien-Perpetual-Futures für US-Trader, darunter Nvidia, Tesla und den S&P 500
+page_title: Coinbase startet 57 Aktien-Perps in den USA
+description: Coinbase hat am 15. Dezember 2026 57 Perpetual Futures auf große US-Aktien und zwei ETFs an seiner regulierten US-Börse gelistet. Sie laufen 24/5, verfallen nie und nutzen Hebel, während ein Rechtsstreit weiterläuft.
+og_description: Aktien-Perps stammen aus dem Kryptohandel. Jetzt bietet Coinbase sie in den USA auf Apple, Nvidia, Tesla, SPY und QQQ an, 24/5 und ohne Verfall. So funktionieren sie, und das ist noch offen.
+label: Märkte
+summary: Coinbase bietet US-Tradern jetzt Perpetual Futures auf 55 große Aktien und zwei ETFs an, darunter Apple, Nvidia, Tesla, SPY und QQQ. Gehandelt wird rund um die Uhr an fünf Tagen pro Woche, ohne Verfall und mit Hebel. Eine Klage darüber, wer sie beaufsichtigen soll, ist noch offen.
+===
+
+Coinbase bietet US-Tradern jetzt Perpetual Futures auf amerikanische Aktien an. Das Unternehmen teilte am Dienstag, 15. Dezember, mit, dass es <strong>57 „Aktien-Perps“</strong> an seiner regulierten US-Derivatebörse listet, auf einige der größten in den USA notierten Aktien und börsengehandelten Fonds (ETFs), wie es in einem [Blogbeitrag von Coinbase](L1) heißt.
+
+Die erste Runde umfasst 55 Aktien und zwei ETFs, berichtete [The Block](L2). Dazu gehören JPMorgan Chase, Visa, Tesla, Nvidia, Apple und SpaceX sowie der SPDR S&P 500 ETF Trust (SPY) und der Invesco QQQ Trust (QQQ). [Reuters](L3) nannte zudem Microsoft.
+
+!takeaways
+- Coinbase hat am 15. Dezember 2026 57 Perpetual Futures auf große US-Aktien und ETFs für US-Trader gelistet.
+- Sie werden rund um die Uhr an fünf Tagen pro Woche gehandelt, verfallen nie, werden bar abgerechnet und nutzen Hebel.
+- In den USA erfolgt der Zugang über Futures-Broker, nicht über ein normales Aktiendepot.
+- Eine von Cboe und Citadel Securities unterstützte Klage greift die Zulassung durch die CFTC an, und die SEC hat bis zum 31. Dezember Zeit zu handeln.
+
+!figure:fact
+
+## Was ein Aktien-Perp ist
+
+Ein Perpetual Future, kurz „Perp“, ist eine Wette auf einen Kurs, ohne den Vermögenswert zu besitzen. Ein Aktien-Perp folgt dem Kurs einer einzelnen Aktie. Trader können long gehen (Gewinn bei steigendem Kurs) oder short (Gewinn bei fallendem Kurs) und erhalten nie echte Aktien. Gewinne und Verluste werden in bar ausgeglichen.
+
+Anders als ein normaler Terminkontrakt hat ein Perp kein Enddatum. Eine Position bleibt offen, bis der Trader sie schließt oder der Broker sie schließt, weil nicht mehr genug Margin vorhanden ist. Damit der Kontraktpreis nahe am echten Aktienkurs bleibt, gibt es eine „Funding“-Zahlung zwischen Käufern und Verkäufern. Laut Coinbase wird das Funding zweimal täglich als Barausgleich abgerechnet.
+
+Laut Coinbase entspricht ein Kontrakt 0,01 des Aktienkurses. Steht eine Aktie bei 225 Dollar, hat ein Kontrakt einen Nominalwert von 2,25 Dollar. Trader hinterlegen eine Margin, also einen Bruchteil des Positionswerts, und können so eine größere Position steuern, als ihr Guthaben erlaubt. Das ist Hebel, und er wirkt in beide Richtungen: Schon kleine Kursbewegungen können die Margin aufzehren.
+
+## Handelszeiten und Zugang
+
+Die US-Kontrakte werden rund um die Uhr an fünf Tagen pro Woche gehandelt. Laut Coinbase stammen die Preise aus direkten Aktien-Datenfeeds für vorbörslichen, regulären, nachbörslichen und nächtlichen Handel, damit Trader auch außerhalb der normalen Börsenzeiten auf Quartalszahlen oder andere Nachrichten reagieren können.
+
+US-Trader kaufen diese Kontrakte nicht in der normalen Coinbase-App. Sie erreichen sie über Futures Commission Merchants (FCMs), Broker mit Anbindung an Coinbase Derivatives. Coinbase listet seine FCM-Partner auf seiner Derivate-Website.
+
+Außerhalb der USA bietet Coinbase Aktien-Perps seit März 2026 an. In den USA startete das Unternehmen im Juli 2025 Perpetual-artige Futures auf Bitcoin und Ether und ergänzte später Aktienindex-Futures. Coinbase will in den kommenden Monaten weitere Aktien hinzufügen und hat in einer Einreichung bei der CFTC vom 11. Dezember weitere 50 Aktien-Perps selbst zertifiziert, darunter Kontrakte auf BlackRock, Goldman Sachs, Morgan Stanley und Uber, berichtete The Block.
+
+!mid_cta
+
+## Warum der Start umstritten ist
+
+Aktien-Perps stehen zwischen zwei Aufsichtsbehörden. Die Commodity Futures Trading Commission (CFTC) beaufsichtigt Futures, die Securities and Exchange Commission (SEC) Wertpapiere. Coinbase Derivatives reichte seine Listing-Regeln im September bei beiden Behörden ein. Die Prüffrist der CFTC endete am 2. November ohne Einwand, und die Regeln traten am Tag darauf in Kraft, wie aus einem von The Block zitierten Gerichtsdokument der SEC hervorgeht.
+
+Capital Markets Alliance, ein Branchenverband, zu dessen Mitgliedern Cboe und Citadel Securities gehören, verklagte die CFTC im November. Der Verband argumentiert, Kontrakte ohne Verfallsdatum seien wertpapierbasierte Swaps und gehörten zur SEC. Die US-Bezirksrichterin Valerie E. Caproni lehnte am 3. November den Antrag auf eine einstweilige Verfügung ab, hielt es aber für wahrscheinlich, dass der Verband mit dem Argument durchdringt, die CFTC habe ihre Befugnisse überschritten. Die SEC erklärte in einem eigenen Schriftsatz, sie habe bis zum 31. Dezember Zeit, die Regeländerungen aufzuheben und eine gesonderte Prüfung zu verlangen.
+
+!figure:timeline
+
+Coinbase ist nicht allein. Der Prognosemarkt Kalshi startete am 5. November Perps auf einzelne Aktien von mehr als 50 Unternehmen, berichtete The Block, und Reuters beschrieb den Schritt als Vorstoß von Coinbase in das Revier traditioneller Börsenbetreiber.
+
+## Was das für Einsteiger bedeutet
+
+Aktien-Perps sind gehebelte Trading-Werkzeuge, keine Art, in ein Unternehmen zu investieren. Sie besitzen keine Aktien, erhalten keine Dividenden, und eine schnelle Bewegung gegen Sie kann Ihre Position schließen und Ihre Margin kosten. Für die meisten Einsteiger ist es besser, die Finger davon zu lassen. Wenn Sie mit Krypto anfangen und Bitcoin selbst kaufen möchten, ist eine regulierte Börse wie [Coinbase](REF) eine Möglichkeit, und ein Kauf ohne Hebel begrenzt Ihren Verlust auf Ihren Einsatz. Investieren Sie nur Geld, dessen Verlust Sie verkraften können. Dies ist keine Finanzberatung.
+
+## Worauf es jetzt ankommt
+
+- Ob die SEC vor ihrer Frist am 31. Dezember handelt und die Regeländerungen aufhebt.
+- Die nächsten Schritte in der Klage von Capital Markets Alliance gegen die CFTC.
+- Wann die 50 weiteren Aktien-Perps aus der Einreichung vom 11. Dezember starten.
+
+!soft: Hintergrund: [SEC stellt sich bei Aktien-Perps hinter die CFTC und erlaubt Optionen auf weitere Krypto-ETFs](/articles/sec-backs-cftc-stock-perps-crypto-etf-options-nov-2026)
+
+!end_cta
+
+!disclosure

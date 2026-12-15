@@ -1,0 +1,63 @@
+title: Coinbase, ABD'li yatırımcılar için Nvidia, Tesla ve S&P 500 dahil 57 vadesiz hisse vadeli işlem sözleşmesi başlattı
+page_title: Coinbase ABD'de 57 vadesiz hisse sözleşmesi başlattı
+description: Coinbase, 15 Aralık 2026'da düzenlemeye tabi ABD borsasında büyük ABD hisseleri ve iki ETF'ye dayalı 57 vadesiz vadeli işlem sözleşmesini listeledi. Sözleşmeler 24/5 işlem görüyor, vadesi dolmuyor ve kaldıraç kullanıyor; hukuki tartışma ise sürüyor.
+og_description: Vadesiz hisse sözleşmeleri kripto ticaretinden doğdu. Coinbase artık bunları ABD'de Apple, Nvidia, Tesla, SPY ve QQQ için 24/5 ve vadesiz sunuyor. Nasıl çalıştıkları ve hâlâ belirsiz olanlar.
+label: Piyasalar
+summary: Coinbase artık ABD'li yatırımcılara Apple, Nvidia, Tesla, SPY ve QQQ dahil 55 büyük hisse ve iki ETF'ye dayalı vadesiz vadeli işlem sözleşmeleri sunuyor. Sözleşmeler haftada beş gün, günde 24 saat işlem görüyor, vadesi dolmuyor ve kaldıraca izin veriyor. Bunları kimin düzenlemesi gerektiğine dair dava ise sürüyor.
+===
+
+Coinbase, ABD'li yatırımcılara ABD hisselerine dayalı vadesiz vadeli işlem sözleşmeleri sunmaya başladı. Şirket 15 Aralık Salı günü, düzenlemeye tabi ABD türev ürünler borsasında ABD'de işlem gören en büyük hisse ve borsa yatırım fonlarının (ETF) bazılarına dayalı <strong>57 "vadesiz hisse sözleşmesini"</strong> listelediğini bir [Coinbase blog yazısında](L1) duyurdu.
+
+İlk grup 55 hisse ve iki ETF'den oluşuyor, diye bildirdi [The Block](L2). Aralarında JPMorgan Chase, Visa, Tesla, Nvidia, Apple ve SpaceX ile SPDR S&P 500 ETF Trust (SPY) ve Invesco QQQ Trust (QQQ) var. [Reuters](L3) listede Microsoft'u da saydı.
+
+!takeaways
+- Coinbase, 15 Aralık 2026'da ABD'li yatırımcılar için büyük ABD hisseleri ve ETF'lerine dayalı 57 vadesiz vadeli işlem sözleşmesi listeledi.
+- Sözleşmeler haftada beş gün, günde 24 saat işlem görüyor, vadesi dolmuyor, nakit olarak kapanıyor ve kaldıraç kullanıyor.
+- ABD'de bunlara normal bir hisse hesabıyla değil, vadeli işlem aracı kurumları üzerinden erişiliyor.
+- Cboe ve Citadel Securities'in desteklediği bir dava CFTC onayına itiraz ediyor ve SEC'in harekete geçmek için 31 Aralık'a kadar süresi var.
+
+!figure:fact
+
+## Vadesiz hisse sözleşmesi nedir
+
+Vadesiz vadeli işlem sözleşmesi ya da "perp", varlığa sahip olmadan fiyat üzerine yapılan bir bahistir. Vadesiz hisse sözleşmesi tek bir şirketin hisse fiyatını takip eder. Yatırımcı uzun pozisyon (fiyat yükselirse kazanç) ya da kısa pozisyon (fiyat düşerse kazanç) açabilir ve hiçbir zaman gerçek hisse almaz. Kâr ve zararlar nakit olarak ödenir.
+
+Normal bir vadeli işlem sözleşmesinden farklı olarak perp'in bitiş tarihi yoktur. Pozisyon, yatırımcı kapatana ya da yeterli teminat kalmadığı için aracı kurum kapatana kadar açık kalır. Sözleşme fiyatını gerçek hisse fiyatına yakın tutmak için alıcılar ve satıcılar arasında "fonlama" ödemesi yapılır. Coinbase, fonlamanın günde iki kez nakit düzeltme olarak ödendiğini söyledi.
+
+Coinbase'e göre bir sözleşme, hisse fiyatının 0,01'ine eşit. Bir hisse 225 dolardan işlem görüyorsa, bir sözleşmenin nominal değeri 2,25 dolar olur. Yatırımcılar pozisyon değerinin bir kısmı kadar teminat yatırır ve böylece nakitlerinden daha büyük bir pozisyonu kontrol edebilir. Bu kaldıraçtır ve iki yönlü çalışır: küçük fiyat hareketleri bile teminatı silebilir.
+
+## Ne zaman işlem görüyor ve nasıl erişiliyor
+
+ABD sözleşmeleri haftada beş gün, günde 24 saat işlem görüyor. Coinbase, fiyatların piyasa öncesi, normal seans, piyasa sonrası ve gece seanslarını kapsayan doğrudan hisse veri akışlarından geldiğini, böylece yatırımcıların bilanço ve diğer haberlere normal borsa saatleri dışında da tepki verebileceğini söyledi.
+
+ABD'li yatırımcılar bu sözleşmeleri normal Coinbase uygulamasından almıyor. Bunlara Coinbase Derivatives'e bağlı aracı kurumlar olan futures commission merchant'lar (FCM) üzerinden erişiyorlar. Coinbase, FCM ortaklarının listesini türev ürünler sitesinde yayımlıyor.
+
+Coinbase, vadesiz hisse sözleşmelerini ABD dışında ilk kez Mart 2026'da sundu. ABD'de Temmuz 2025'te bitcoin ve ether için vadesiz tarzda vadeli işlemler başlattı, ardından hisse endeksi vadelilerini ekledi. Şirket önümüzdeki aylarda daha fazla hisse ekleyeceğini söyledi ve 11 Aralık'ta CFTC'ye yaptığı başvuruda BlackRock, Goldman Sachs, Morgan Stanley ve Uber'e bağlı sözleşmeler dahil 50 vadesiz hisse sözleşmesini daha kendisi onayladı, diye bildirdi The Block.
+
+!mid_cta
+
+## Lansmana neden itiraz ediliyor
+
+Vadesiz hisse sözleşmeleri iki düzenleyicinin arasında kalıyor. Commodity Futures Trading Commission (CFTC) vadeli işlemleri, Securities and Exchange Commission (SEC) ise menkul kıymetleri denetliyor. Coinbase Derivatives listeleme kurallarını Eylül'de iki kuruma da sundu. The Block'un aktardığı bir SEC mahkeme belgesine göre CFTC'nin inceleme süresi 2 Kasım'da itiraz olmadan sona erdi ve kurallar ertesi gün yürürlüğe girdi.
+
+Üyeleri arasında Cboe ve Citadel Securities'in bulunduğu sektör grubu Capital Markets Alliance, Kasım'da CFTC'ye dava açtı. Grup, vadesi olmayan sözleşmelerin SEC'in alanına giren menkul kıymet bazlı swap sayılması gerektiğini savunuyor. ABD Bölge Yargıcı Valerie E. Caproni, 3 Kasım'da grubun geçici tedbir talebini reddetti, ancak grubun CFTC'nin yetkisini aştığı iddiasında haklı çıkmasının muhtemel olduğuna hükmetti. SEC kendi belgesinde, kural değişikliklerini iptal edip ayrı bir inceleme istemek için 31 Aralık'a kadar süresi olduğunu belirtti.
+
+!figure:timeline
+
+Coinbase yalnız değil. Tahmin piyasası Kalshi, 5 Kasım'da 50'den fazla şirketi kapsayan tekil hisse perp'leri başlattı, diye bildirdi The Block; Reuters ise bu adımı Coinbase'in geleneksel borsa işletmecilerinin alanına daha fazla girmesi olarak tanımladı.
+
+## Yeni başlayanlar için ne anlama geliyor
+
+Vadesiz hisse sözleşmeleri kaldıraçlı alım satım araçlarıdır, bir şirkete yatırım yapmanın yolu değildir. Hisselere sahip olmazsınız, temettü almazsınız ve aleyhinize hızlı bir hareket pozisyonunuzu kapatıp teminatınızı alabilir. Yeni başlayanların çoğu için en iyisi bunlardan uzak durmaktır. Kriptoya yeni başlıyorsanız ve doğrudan bitcoin almak istiyorsanız, [Coinbase](REF) gibi düzenlemeye tabi bir borsa seçeneklerden biridir; kaldıraçsız almak da zararınızı yatırdığınız tutarla sınırlar. Yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- SEC'in kural değişikliklerini iptal etmek için 31 Aralık'taki son tarihinden önce harekete geçip geçmeyeceği.
+- Capital Markets Alliance'ın CFTC'ye karşı açtığı davada sonraki adımlar.
+- 11 Aralık'ta başvurusu yapılan 50 ek vadesiz hisse sözleşmesinin ne zaman işleme açılacağı.
+
+!soft: Arka plan: [SEC, vadesiz hisse sözleşmelerinde CFTC'nin yanında yer aldı ve daha fazla kripto ETF'ye opsiyon izni verdi](/articles/sec-backs-cftc-stock-perps-crypto-etf-options-nov-2026)
+
+!end_cta
+
+!disclosure

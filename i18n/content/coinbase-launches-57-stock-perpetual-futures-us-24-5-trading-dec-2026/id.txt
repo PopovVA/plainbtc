@@ -1,0 +1,63 @@
+title: Coinbase meluncurkan 57 kontrak berjangka perpetual saham untuk trader AS, termasuk Nvidia, Tesla, dan S&P 500
+page_title: Coinbase luncurkan 57 perp saham untuk trader AS
+description: Coinbase mencatatkan 57 kontrak berjangka perpetual atas saham besar AS dan dua ETF di bursa AS-nya yang teregulasi pada 15 Desember 2026. Kontrak ini diperdagangkan 24/5, tidak jatuh tempo, dan memakai leverage, sementara sengketa hukum masih berjalan.
+og_description: Perp saham berasal dari dunia trading kripto. Kini Coinbase menawarkannya di AS untuk Apple, Nvidia, Tesla, SPY, dan QQQ, dengan perdagangan 24/5 tanpa jatuh tempo. Begini cara kerjanya dan apa yang belum tuntas.
+label: Pasar
+summary: Coinbase kini menawarkan kontrak berjangka perpetual atas 55 saham besar dan dua ETF kepada trader AS, termasuk Apple, Nvidia, Tesla, SPY, dan QQQ. Kontrak ini diperdagangkan 24 jam sehari, lima hari seminggu, tidak pernah jatuh tempo, dan memungkinkan leverage. Gugatan soal siapa yang berhak mengaturnya masih berjalan.
+===
+
+Coinbase mulai menawarkan kontrak berjangka perpetual atas saham AS kepada trader di Amerika Serikat. Perusahaan itu mengatakan pada Selasa, 15 Desember, bahwa mereka mencatatkan <strong>57 "perp saham"</strong> di bursa derivatif AS-nya yang teregulasi, mencakup sebagian saham dan reksa dana yang diperdagangkan di bursa (ETF) terbesar di AS, menurut sebuah [unggahan blog Coinbase](L1).
+
+Gelombang pertama mencakup 55 saham dan dua ETF, lapor [The Block](L2). Di antaranya JPMorgan Chase, Visa, Tesla, Nvidia, Apple, dan SpaceX, serta SPDR S&P 500 ETF Trust (SPY) dan Invesco QQQ Trust (QQQ). [Reuters](L3) juga menyebut Microsoft dalam daftar.
+
+!takeaways
+- Coinbase mencatatkan 57 kontrak berjangka perpetual atas saham dan ETF besar AS untuk trader AS pada 15 Desember 2026.
+- Kontrak diperdagangkan 24 jam sehari, lima hari seminggu, tidak jatuh tempo, diselesaikan secara tunai, dan memakai leverage.
+- Di AS, aksesnya lewat pialang berjangka, bukan lewat rekening saham biasa.
+- Gugatan yang didukung Cboe dan Citadel Securities menentang persetujuan CFTC, dan SEC punya waktu hingga 31 Desember untuk bertindak.
+
+!figure:fact
+
+## Apa itu perp saham
+
+Kontrak berjangka perpetual, atau "perp", adalah taruhan atas harga tanpa memiliki asetnya. Perp saham mengikuti harga saham satu perusahaan. Trader bisa mengambil posisi long (untung jika harga naik) atau short (untung jika harga turun), dan tidak pernah menerima saham sungguhan. Untung dan rugi dibayar tunai.
+
+Berbeda dari kontrak berjangka biasa, perp tidak punya tanggal berakhir. Posisi tetap terbuka sampai trader menutupnya, atau sampai pialang menutupnya karena margin tidak lagi cukup. Agar harga kontrak tetap dekat dengan harga saham sebenarnya, perp memakai pembayaran "funding" antara pembeli dan penjual. Coinbase mengatakan funding diselesaikan sebagai penyesuaian tunai dua kali sehari.
+
+Menurut Coinbase, satu kontrak setara 0,01 dari harga saham. Jika satu saham bernilai 225 dolar, nilai nosional satu kontrak adalah 2,25 dolar. Trader menyetor margin, sebagian kecil dari nilai posisi, sehingga bisa mengendalikan posisi yang lebih besar dari uang tunainya. Itulah leverage, dan dampaknya dua arah: pergerakan harga kecil bisa menghabiskan margin.
+
+## Kapan diperdagangkan dan cara mengaksesnya
+
+Kontrak di AS diperdagangkan 24 jam sehari, lima hari seminggu. Coinbase mengatakan harga berasal dari umpan data saham langsung yang mencakup sesi pra-pasar, reguler, setelah jam bursa, dan malam hari, sehingga trader bisa bereaksi terhadap laporan keuangan atau berita lain di luar jam bursa normal.
+
+Trader AS tidak membelinya di aplikasi Coinbase biasa. Mereka mengaksesnya lewat futures commission merchant (FCM), pialang yang terhubung ke Coinbase Derivatives. Coinbase mencantumkan mitra FCM-nya di situs derivatifnya.
+
+Coinbase pertama kali menawarkan perp saham di luar AS pada Maret 2026. Di AS, perusahaan ini meluncurkan kontrak berjangka bergaya perpetual untuk bitcoin dan ether pada Juli 2025, lalu menambah kontrak berjangka indeks saham. Coinbase mengatakan akan menambah saham dalam beberapa bulan ke depan, dan dalam pengajuan ke CFTC pada 11 Desember mereka menyertifikasi sendiri 50 perp saham lagi, termasuk kontrak terkait BlackRock, Goldman Sachs, Morgan Stanley, dan Uber, lapor The Block.
+
+!mid_cta
+
+## Mengapa peluncuran ini dipersoalkan
+
+Perp saham berada di antara dua regulator. Commodity Futures Trading Commission (CFTC) mengawasi kontrak berjangka, sedangkan Securities and Exchange Commission (SEC) mengawasi sekuritas. Coinbase Derivatives mengajukan aturan pencatatannya ke kedua lembaga pada September. Masa tinjauan CFTC berakhir pada 2 November tanpa keberatan, dan aturan berlaku sehari kemudian, menurut dokumen pengadilan SEC yang dikutip The Block.
+
+Capital Markets Alliance, kelompok industri yang anggotanya termasuk Cboe dan Citadel Securities, menggugat CFTC pada November. Mereka berpendapat kontrak tanpa tanggal jatuh tempo seharusnya dianggap swap berbasis sekuritas di bawah SEC. Hakim Distrik AS Valerie E. Caproni menolak permintaan perintah penahanan sementara dari kelompok itu pada 3 November, tetapi menilai kelompok itu kemungkinan menang dalam klaim bahwa CFTC melampaui wewenangnya. SEC menyatakan dalam dokumennya sendiri bahwa mereka punya waktu hingga 31 Desember untuk membatalkan perubahan aturan itu dan meminta tinjauan terpisah.
+
+!figure:timeline
+
+Coinbase tidak sendirian. Pasar prediksi Kalshi meluncurkan perp saham tunggal pada 5 November untuk lebih dari 50 perusahaan, lapor The Block, dan Reuters menggambarkan langkah ini sebagai dorongan Coinbase ke wilayah operator bursa tradisional.
+
+## Artinya bagi pemula
+
+Perp saham adalah alat trading dengan leverage, bukan cara berinvestasi di sebuah perusahaan. Anda tidak memiliki saham, tidak mendapat dividen, dan pergerakan cepat yang berlawanan bisa menutup posisi Anda dan menghabiskan margin. Bagi sebagian besar pemula, lebih baik menjauhinya. Jika Anda baru mulai di kripto dan ingin membeli bitcoin itu sendiri, bursa teregulasi seperti [Coinbase](REF) adalah salah satu pilihan, dan membeli tanpa leverage membatasi kerugian Anda pada dana yang Anda setor. Investasikan hanya uang yang sanggup Anda relakan. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah SEC bertindak sebelum batas waktu 31 Desember untuk membatalkan perubahan aturan.
+- Langkah berikutnya dalam gugatan Capital Markets Alliance terhadap CFTC.
+- Kapan 50 perp saham tambahan yang diajukan pada 11 Desember mulai diperdagangkan.
+
+!soft: Latar belakang: [SEC mendukung CFTC soal perp saham dan mengizinkan opsi atas lebih banyak ETF kripto](/articles/sec-backs-cftc-stock-perps-crypto-etf-options-nov-2026)
+
+!end_cta
+
+!disclosure

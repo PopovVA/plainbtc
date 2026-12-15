@@ -7574,7 +7574,104 @@ def thumb_eth_160_bit_target_dec15():
     ], "note": "Editorial board by PlainBTC from Buterin's forum post; logo for identification only, no endorsement implied."}
 
 
+
+def thumb_coinbase_stock_perps_dec15():
+    """Coinbase-blue 'stock perps ticker board' for Coinbase's U.S. stock perps launch (Coinbase blog, Dec. 15, 2026;
+    names per The Block and Reuters): Coinbase icon (Wikimedia Commons, identification only), chips with named
+    underlyings, tiles with 57 listings, 24/5, no expiry, 0.01 contract size and 50 more filed Dec. 11."""
+    cb = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/5/5c/Coinbase_Icon.png", CACHE / "coinbase-icon.png")).convert("RGBA")
+    base = gradient_bg(top=(0, 52, 170), bottom=(2, 14, 52))
+    d = Draw(base)
+    ink, mute, sky, lime = (240, 246, 255), (170, 190, 230), (125, 211, 252), (190, 242, 100)
+    # faint up/down candles in the background (decorative, no data)
+    for i, x in enumerate(range(360, 630, 18)):
+        h = 20 + (i * 37) % 60; y = 40 + (i * 23) % 70
+        col = (40, 90, 200) if i % 3 else (30, 70, 170)
+        d.rectangle([x, y, x + 8, y + h], fill=col)
+        d.line([(x + 4, y - 8), (x + 4, y + h + 8)], fill=col, width=1)
+    tile = Image.new("RGBA", sz((92, 92)), (255, 255, 255, 255))
+    mask = Image.new("L", sz((92, 92)), 0); Draw(mask).rounded_rectangle([0, 0, 91, 91], radius=20, fill=255)
+    base.paste(tile.convert("RGB"), sz((22, 22)), mask)
+    paste_contain(base, cb, (22, 22, 92, 92), pad=12)
+    d = Draw(base)
+    d.text((130, 26), "COINBASE DERIVATIVES \u00b7 U.S. \u00b7 DEC. 15, 2026", font=font(FONT_B, 11), fill=sky)
+    d.text((130, 44), "Stock perps go live", font=font(FONT_B, 26), fill=ink)
+    d.text((130, 78), "for U.S. traders", font=font(FONT_B, 26), fill=ink)
+    names = ["Apple", "Nvidia", "Tesla", "Microsoft", "JPMorgan", "Visa", "SpaceX", "SPY", "QQQ"]
+    x, y = 22, 132
+    for n in names:
+        w = int(d.textlength(n, font=font(FONT_B, 13))) + 24
+        if x + w > 620: x, y = 22, y + 34
+        d.rounded_rectangle([x, y, x + w, y + 26], radius=13, fill=(8, 40, 120), outline=sky, width=1)
+        d.text((x + w / 2, y + 13), n, font=font(FONT_B, 13), fill=ink, anchor="mm")
+        x += w + 8
+    tiles = [("LISTED TODAY", "57 perps", lime), ("TRADING", "24 h \u00d7 5 days", ink), ("EXPIRY", "None", ink), ("FILED DEC. 11", "+50 more", sky)]
+    for i, (k, v, col) in enumerate(tiles):
+        tx = 22 + i * 152
+        d.rounded_rectangle([tx, 196, tx + 144, 266], radius=12, fill=(4, 24, 80), outline=(50, 90, 190), width=1)
+        d.text((tx + 12, 206), k, font=font(FONT_B, 9), fill=mute)
+        d.text((tx + 12, 226), v, font=font(FONT_B, 19 if len(v) < 10 else 16), fill=col)
+    d.text((22, 282), "55 stocks + 2 ETFs \u00b7 cash-settled \u00b7 leveraged \u00b7 via futures brokers (FCMs)", font=font(FONT_R, 11), fill=(200, 220, 255))
+    d.text((22, 304), "Sources: Coinbase blog; The Block; Reuters (Dec. 15, 2026). Coinbase icon: Wikimedia Commons, identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase_Icon.png", "license": "Trademark of Coinbase, used for identification only", "url": "https://commons.wikimedia.org/wiki/File:Coinbase_Icon.png", "credit": "Coinbase icon via Wikimedia Commons"},
+        {"file": "Stock Perps Are Now Live in the US (Dec. 15, 2026)", "license": "Facts cited", "url": "https://www.coinbase.com/blog/stock-perps-are-now-live-in-the-us", "credit": "Coinbase"},
+        {"file": "The Block, Dec. 15, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631", "credit": "The Block"},
+    ], "note": "Editorial board by PlainBTC; background candles are decorative, not market data; logo for identification only, no endorsement implied."}
+
+
+def thumb_wisdomtree_tokenized_etf_dec15():
+    """Dark-emerald 'one fund, two formats' board for the SEC staff no-action letter to WisdomTree (Dec. 15, 2026):
+    SEC seal (Wikimedia Commons, public domain), two share-format cards (DTC shares and tokenized shares on a
+    blockchain) joined by a 1:1 conversion arrow, and chips with same NAV, votes and dividends."""
+    sec = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/1/1c/Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", CACHE / "sec-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(6, 64, 52), bottom=(2, 22, 20))
+    d = Draw(base)
+    ink, mute, mint, gold = (236, 253, 245), (150, 200, 180), (110, 231, 183), (250, 204, 21)
+    paste_contain(base, sec, (20, 18, 96, 96), pad=0)
+    d = Draw(base)
+    d.text((130, 22), "SEC STAFF NO-ACTION LETTER \u00b7 DEC. 15, 2026", font=font(FONT_B, 11), fill=gold)
+    d.text((130, 40), "One ETF, two formats", font=font(FONT_B, 26), fill=ink)
+    d.text((130, 76), "WisdomTree 500 Digital ETF (planned)", font=font(FONT_R, 14), fill=mint)
+    # left card: regular shares
+    d.rounded_rectangle([22, 126, 262, 262], radius=16, fill=(10, 50, 42), outline=(80, 150, 125), width=2)
+    for i in range(3):
+        d.rounded_rectangle([42, 146 + i * 14, 142, 154 + i * 14], radius=3, fill=(90, 160, 135))
+    d.text((42, 196), "Regular shares", font=font(FONT_B, 18), fill=ink)
+    d.text((42, 222), "held through DTC,", font=font(FONT_R, 12), fill=mute)
+    d.text((42, 238), "traded on an exchange", font=font(FONT_R, 12), fill=mute)
+    # right card: tokenized shares (chain of blocks)
+    d.rounded_rectangle([378, 126, 618, 262], radius=16, fill=(12, 60, 48), outline=gold, width=2)
+    for i in range(4):
+        bx = 398 + i * 34
+        d.rounded_rectangle([bx, 146, bx + 24, 170], radius=4, fill=(34, 120, 90), outline=mint, width=1)
+        if i: d.line([(bx - 10, 158), (bx, 158)], fill=mint, width=2)
+    d.text((398, 196), "Tokenized shares", font=font(FONT_B, 18), fill=ink)
+    d.text((398, 222), "on a blockchain, in a", font=font(FONT_R, 12), fill=mute)
+    d.text((398, 238), "brokerage or approved wallet", font=font(FONT_R, 12), fill=mute)
+    # 1:1 arrows
+    d.line([(272, 180), (368, 180)], fill=gold, width=3)
+    d.polygon([(368, 172), (378, 180), (368, 188)], fill=gold)
+    d.polygon([(272, 172), (262, 180), (272, 188)], fill=gold)
+    d.text((320, 160), "1 : 1", font=font(FONT_B, 18), fill=gold, anchor="mm")
+    d.text((320, 204), "convert", font=font(FONT_R, 11), fill=mute, anchor="mm")
+    chips = ["Same NAV", "Same votes", "Same dividends", "One share class"]
+    x = 22
+    for c in chips:
+        w = int(d.textlength(c, font=font(FONT_B, 12))) + 24
+        d.rounded_rectangle([x, 278, x + w, 302], radius=12, fill=(8, 44, 36), outline=mint, width=1)
+        d.text((x + w / 2, 290), c, font=font(FONT_B, 12), fill=ink, anchor="mm")
+        x += w + 8
+    d.text((22, 316), "A staff position, not an SEC rule or approval. Sources: SEC staff letter; CoinDesk; The Defiant. Seal: Wikimedia Commons (public domain)", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Securities_and_Exchange_Commission.svg", "credit": "SEC seal via Wikimedia Commons"},
+        {"file": "SEC staff no-action letter to WisdomTree (Dec. 15, 2026)", "license": "Facts cited", "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526", "credit": "SEC"},
+    ], "note": "Editorial diagram by PlainBTC; seal shown for identification, no endorsement implied."}
+
+
 BUILDERS = {
+    "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026": thumb_coinbase_stock_perps_dec15,
+    "sec-no-action-letter-wisdomtree-tokenized-etf-shares-500-digital-dec-2026": thumb_wisdomtree_tokenized_etf_dec15,
     "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026": thumb_btc_overnight_low_dec15,
     "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026": thumb_eth_160_bit_target_dec15,
     "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026": thumb_occ_genius_applications_dec14,
