@@ -10819,6 +10819,8 @@ def build_circle_pq_dec14():
 
 
 BUILDERS = {
+    "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026": "btc1215",
+    "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026": "eth160",
     "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026": "occ1214",
     "circle-targets-march-31-2027-post-quantum-usdc-keys-pq-key-registry-dec-2026": "circlepq1214",
     "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026": "bamboo1214",
@@ -12404,6 +12406,146 @@ def build_kraken_borrow_dec14():
     ]
 
 
+
+BTC1215_SLUG = "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026"
+ETH160_SLUG = "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026"
+
+
+def build_btc_43629_dec15():
+    """Coinbase BTC-USD hourly candles Dec. 14 00:00 UTC to Dec. 15 14:00 UTC (frozen JSON
+    tools/data/coinbase-BTCUSD-1h-dec13-15-2026.json): hourly closes + the overnight low from candle lows;
+    and Farside daily US spot bitcoin ETF net flows Dec. 7 to Dec. 14, 2026."""
+    import datetime as _dt
+    import matplotlib.dates as mdates
+    d = OUT / BTC1215_SLUG
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec13-15-2026.json").read_text()))
+    t0 = _dt.datetime(2026, 12, 14, tzinfo=_dt.UTC).timestamp()
+    t1 = _dt.datetime(2026, 12, 15, 13, tzinfo=_dt.UTC).timestamp()
+    rows = [r for r in rows if t0 <= r[0] <= t1]
+    xs = [_dt.datetime.fromtimestamp(r[0] + 3600, _dt.UTC) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    lo = min(rows, key=lambda r: r[1])
+    lo_x = _dt.datetime.fromtimestamp(lo[0], _dt.UTC) + _dt.timedelta(minutes=54)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Coinbase, Dec. 14 to Dec. 15, 2026 (hourly closes, UTC)")
+    ax.plot(xs, ys, color="#f7931a", lw=2.8)
+    ax.fill_between(xs, ys, 43000, color="#f7931a", alpha=0.10)
+    ax.plot([lo_x], [lo[1]], marker="o", ms=9, color="#f87171")
+    ax.annotate(f"Overnight low ${lo[1]:,.2f}\n(lowest since Dec. 5)", xy=(lo_x, lo[1]), xytext=(lo_x - _dt.timedelta(hours=13), 43900),
+                color="#fca5a5", fontsize=11.5, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.annotate(f"Dec. 14, 14:00 UTC\n${ys[13]:,.2f}", xy=(xs[13], ys[13]), xytext=(xs[5], 47950), color="#e2e8f0", fontsize=11,
+                arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate(f"Dec. 15, 14:00 UTC\n${ys[-1]:,.2f}", xy=(xs[-1], ys[-1]), xytext=(xs[-1] - _dt.timedelta(hours=8), 46900), color="#e2e8f0",
+                fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.set_ylim(43000, 48200)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-hourly-dec-14-15-2026-coinbase")
+
+    days = ["Mon\nDec 7", "Tue\nDec 8", "Wed\nDec 9", "Thu\nDec 10", "Fri\nDec 11", "Mon\nDec 14"]
+    flows = [214.0, 418.2, 177.1, -40.8, -197.2, -289.0]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs: daily net flows, US$ million (Farside Investors)")
+    cols = ["#34d399" if v > 0 else "#f87171" for v in flows]
+    bars = ax.bar(days, flows, color=cols, width=0.56, edgecolor="#0b1630")
+    for b_, v in zip(bars, flows):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + (12 if v > 0 else -12), f"{'+' if v > 0 else '-'}${abs(v):,.1f}M", ha="center", va="bottom" if v > 0 else "top",
+                color="#e2e8f0", fontsize=12.5, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", lw=1.2)
+    ax.set_ylim(-380, 500)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.tick_params(axis="x", labelsize=11, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    ax.text(5, 330, "Three straight days\nof outflows:\n-$527.0M", ha="center", color="#fca5a5", fontsize=12, fontweight="bold")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    flows_img = save_image(Image.open(buf).convert("RGB"), d / "chart-spot-bitcoin-etf-flows-dec-7-14-2026-farside")
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly closes on Coinbase from Dec. 14 to Dec. 15, 2026: $46,857.78 at 14:00 UTC on Dec. 14, a slide below $45,000 late on Dec. 14, an overnight low of $43,628.88 on Dec. 15, the lowest since Dec. 5, and a rebound to $45,767.55 at 14:00 UTC on Dec. 15", {
+            "es": "Gráfico de líneas con los cierres horarios de bitcoin en Coinbase del 14 al 15 de diciembre de 2026: 46.857,78 dólares a las 14:00 UTC del 14 de diciembre, caída por debajo de 45.000 a última hora del 14, mínimo nocturno de 43.628,88 el 15 de diciembre, el más bajo desde el 5 de diciembre, y rebote a 45.767,55 dólares a las 14:00 UTC del 15 de diciembre",
+            "pt": "Gráfico de linhas com os fechamentos por hora do bitcoin na Coinbase de 14 a 15 de dezembro de 2026: US$ 46.857,78 às 14:00 UTC de 14 de dezembro, queda abaixo de 45.000 no fim do dia 14, mínima de madrugada de 43.628,88 em 15 de dezembro, a menor desde 5 de dezembro, e recuperação para US$ 45.767,55 às 14:00 UTC de 15 de dezembro",
+            "fr": "Graphique linéaire des clôtures horaires du bitcoin sur Coinbase du 14 au 15 décembre 2026 : 46 857,78 dollars à 14 h UTC le 14 décembre, passage sous 45 000 tard le 14, plus bas nocturne de 43 628,88 le 15 décembre, le plus bas depuis le 5 décembre, puis rebond à 45 767,55 dollars à 14 h UTC le 15 décembre",
+            "de": "Liniendiagramm der stündlichen Bitcoin-Schlusskurse auf Coinbase vom 14. bis 15. Dezember 2026: 46.857,78 Dollar am 14. Dezember um 14:00 UTC, Rutsch unter 45.000 am späten 14. Dezember, nächtliches Tief von 43.628,88 am 15. Dezember, der tiefste Stand seit dem 5. Dezember, und Erholung auf 45.767,55 Dollar am 15. Dezember um 14:00 UTC",
+            "ru": "Линейный график часовых закрытий биткоина на Coinbase 14 и 15 декабря 2026 года: $46 857,78 в 14:00 UTC 14 декабря, падение ниже $45 000 поздно вечером 14 декабря, ночной минимум $43 628,88 15 декабря, самый низкий уровень с 5 декабря, и отскок до $45 767,55 в 14:00 UTC 15 декабря",
+            "tr": "Bitcoin'in 14 ve 15 Aralık 2026'da Coinbase'deki saatlik kapanışlarını gösteren çizgi grafik: 14 Aralık 14:00 UTC'de 46.857,78 dolar, 14 Aralık gecesi 45.000'in altına iniş, 15 Aralık'ta 5 Aralık'tan bu yana en düşük seviye olan 43.628,88 dolarlık gece dibi ve 15 Aralık 14:00 UTC'de 45.767,55 dolara toparlanma",
+            "id": "Grafik garis harga penutupan per jam bitcoin di Coinbase pada 14 hingga 15 Desember 2026: 46.857,78 dolar pada pukul 14.00 UTC 14 Desember, turun di bawah 45.000 pada larut 14 Desember, titik terendah dini hari 43.628,88 pada 15 Desember, terendah sejak 5 Desember, lalu pulih ke 45.767,55 dolar pada pukul 14.00 UTC 15 Desember",
+            "ja": "2026年12月14日から15日のCoinbaseにおけるビットコイン1時間足終値の折れ線グラフ：12月14日14時（UTC）に46,857.78ドル、14日深夜に45,000ドルを割り込み、15日未明に12月5日以来の安値43,628.88ドルを付け、15日14時（UTC）に45,767.55ドルまで戻した",
+            "ko": "2026년 12월 14일부터 15일까지 코인베이스 비트코인 시간별 종가 선 그래프: 12월 14일 14시(UTC) 46,857.78달러, 14일 밤늦게 45,000달러 아래로 하락, 15일 새벽 12월 5일 이후 최저인 43,628.88달러, 15일 14시(UTC) 45,767.55달러로 반등",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026")},
+        {"id": "flows", "file": flows_img.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows into U.S. spot bitcoin ETFs: plus $214.0 million on Dec. 7, plus $418.2 million on Dec. 8, plus $177.1 million on Dec. 9, minus $40.8 million on Dec. 10, minus $197.2 million on Dec. 11 and minus $289.0 million on Dec. 14, three straight days of outflows totaling $527.0 million", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU.: más 214,0 millones de dólares el 7 de diciembre, más 418,2 millones el 8, más 177,1 millones el 9, menos 40,8 millones el 10, menos 197,2 millones el 11 y menos 289,0 millones el 14 de diciembre, tres días seguidos de salidas por un total de 527,0 millones",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA: mais US$ 214,0 milhões em 7 de dezembro, mais 418,2 milhões em 8, mais 177,1 milhões em 9, menos 40,8 milhões em 10, menos 197,2 milhões em 11 e menos 289,0 milhões em 14 de dezembro, três dias seguidos de saídas que somam 527,0 milhões",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains : plus 214,0 millions de dollars le 7 décembre, plus 418,2 millions le 8, plus 177,1 millions le 9, moins 40,8 millions le 10, moins 197,2 millions le 11 et moins 289,0 millions le 14 décembre, soit trois jours de sorties d'affilée pour 527,0 millions au total",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs: plus 214,0 Millionen Dollar am 7. Dezember, plus 418,2 Millionen am 8., plus 177,1 Millionen am 9., minus 40,8 Millionen am 10., minus 197,2 Millionen am 11. und minus 289,0 Millionen am 14. Dezember, drei Abflusstage in Folge mit zusammen 527,0 Millionen",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF: плюс $214,0 млн 7 декабря, плюс $418,2 млн 8 декабря, плюс $177,1 млн 9 декабря, минус $40,8 млн 10 декабря, минус $197,2 млн 11 декабря и минус $289,0 млн 14 декабря, три дня оттока подряд на $527,0 млн",
+            "tr": "ABD spot bitcoin ETF'lerinin günlük net akışlarını gösteren çubuk grafik: 7 Aralık'ta artı 214,0 milyon dolar, 8 Aralık'ta artı 418,2 milyon, 9 Aralık'ta artı 177,1 milyon, 10 Aralık'ta eksi 40,8 milyon, 11 Aralık'ta eksi 197,2 milyon ve 14 Aralık'ta eksi 289,0 milyon; toplam 527,0 milyon dolarlık üç günlük çıkış serisi",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS: plus 214,0 juta dolar pada 7 Desember, plus 418,2 juta pada 8 Desember, plus 177,1 juta pada 9 Desember, minus 40,8 juta pada 10 Desember, minus 197,2 juta pada 11 Desember dan minus 289,0 juta pada 14 Desember, tiga hari arus keluar berturut-turut dengan total 527,0 juta",
+            "ja": "米国の現物ビットコインETFの日次純流出入の棒グラフ：12月7日に2億1,400万ドルの流入、8日に4億1,820万ドルの流入、9日に1億7,710万ドルの流入、10日に4,080万ドルの流出、11日に1億9,720万ドルの流出、14日に2億8,900万ドルの流出。3日連続の流出で合計5億2,700万ドル",
+            "ko": "미국 현물 비트코인 ETF 일별 순유출입 막대그래프: 12월 7일 2억 1,400만 달러 유입, 8일 4억 1,820만 달러 유입, 9일 1억 7,710만 달러 유입, 10일 4,080만 달러 유출, 11일 1억 9,720만 달러 유출, 14일 2억 8,900만 달러 유출로 3일 연속 유출 합계 5억 2,700만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026")},
+    ]
+
+
+def build_eth_160_bits_dec15():
+    """Fact card with Buterin's X quote (via Decrypt) and a timeline card of the phased plan in his Ethereum
+    Magicians post (Dec. 14, 2026)."""
+    d = OUT / ETH160_SLUG
+    fact = make_fact_card(
+        d / "fact-buterin-128-bits-not-future-proof-160-bits",
+        "Vitalik Buterin \u00b7 Dec. 14, 2026",
+        "128 \u2192 160 bits",
+        "\u201c128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than we think.\u201d",
+        footer="Source: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-ethereum-160-bit-phased-plan",
+        "Buterin's proposed path to 160 bits",
+        [("Last week", "Signatures leanSPHINCS and leanXMSS set at 144 bits; now 160 proposed", (59, 130, 246)),
+         ("1 to 2 weeks", "leanVM moves to a 192-bit field", ORANGE),
+         ("About 6 months", "EIP-8288 with leanPCS could launch", (167, 139, 250)),
+         ("Few years", "Major parts rebuilt for 160 bits at their next upgrade", (52, 211, 153))],
+        footer="Source: Vitalik Buterin, Ethereum Magicians, Dec. 14, 2026 (proposal)",
+        margin=150, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Vitalik Buterin proposes moving Ethereum from 128 to 160 bits of security, saying 128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than expected", {
+            "es": "Tarjeta de datos: Vitalik Buterin propone pasar Ethereum de 128 a 160 bits de seguridad y dice que 128 bits no garantizan resistir el futuro, sobre todo por el riesgo de que los avances del criptoanálisis con IA lleguen más lejos de lo esperado",
+            "pt": "Cartão de fatos: Vitalik Buterin propõe levar o Ethereum de 128 para 160 bits de segurança e diz que 128 bits não têm garantia de resistir ao futuro, sobretudo pelo risco de a criptoanálise com IA avançar mais do que se espera",
+            "fr": "Fiche chiffrée : Vitalik Buterin propose de faire passer Ethereum de 128 à 160 bits de sécurité, estimant que 128 bits ne garantissent pas la sécurité à long terme, surtout si les progrès de la cryptanalyse par IA vont plus loin que prévu",
+            "de": "Faktenkarte: Vitalik Buterin schlägt vor, Ethereum von 128 auf 160 Bit Sicherheit anzuheben; 128 Bit seien nicht garantiert zukunftssicher, vor allem falls KI-gestützte Kryptoanalyse weiter kommt als gedacht",
+            "ru": "Карточка: Виталик Бутерин предлагает поднять уровень безопасности Ethereum со 128 до 160 бит и говорит, что 128 бит не гарантируют защиту в будущем, особенно если криптоанализ с помощью ИИ продвинется дальше, чем ожидается",
+            "tr": "Bilgi kartı: Vitalik Buterin, Ethereum'un güvenlik seviyesini 128'den 160 bite çıkarmayı öneriyor; 128 bitin geleceğe dayanıklı olacağının garanti olmadığını, özellikle yapay zekâ destekli kriptanalizin beklenenden fazla ilerleyebileceğini söylüyor",
+            "id": "Kartu fakta: Vitalik Buterin mengusulkan agar keamanan Ethereum dinaikkan dari 128 ke 160 bit, karena menurutnya 128 bit tidak dijamin aman untuk masa depan, terutama jika kemajuan kriptoanalisis berbasis AI melampaui perkiraan",
+            "ja": "ファクトカード：ヴィタリック・ブテリン氏はイーサリアムのセキュリティを128ビットから160ビットに引き上げることを提案。AIによる暗号解読の進歩が想定以上になるリスクを考えると、128ビットが将来も安全とは限らないと述べた",
+            "ko": "팩트 카드: 비탈릭 부테린은 이더리움 보안 수준을 128비트에서 160비트로 높이자고 제안하며, AI 기반 암호 해독이 예상보다 더 발전할 위험을 고려하면 128비트가 미래에도 안전하다는 보장은 없다고 말했다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline of Buterin's proposed path: last week, the leanSPHINCS and leanXMSS signature schemes were raised to 144 bits and new settings propose 160; in the next one to two weeks, leanVM moves to a 192-bit field; in about six months, EIP-8288 with leanPCS could launch; over the next few years, each major part of Ethereum is rebuilt with 160 bits in mind", {
+            "es": "Cronología del camino propuesto por Buterin: la semana pasada, las firmas leanSPHINCS y leanXMSS subieron a 144 bits y los nuevos parámetros proponen 160; en una o dos semanas, leanVM pasa a un campo de 192 bits; en unos seis meses podría lanzarse EIP-8288 con leanPCS; en los próximos años, cada parte importante de Ethereum se rehará pensando en 160 bits",
+            "pt": "Linha do tempo do caminho proposto por Buterin: na semana passada, as assinaturas leanSPHINCS e leanXMSS subiram para 144 bits e os novos parâmetros propõem 160; em uma ou duas semanas, o leanVM passa para um campo de 192 bits; em cerca de seis meses, o EIP-8288 com leanPCS pode ser lançado; nos próximos anos, cada parte importante do Ethereum será refeita pensando em 160 bits",
+            "fr": "Chronologie du chemin proposé par Buterin : la semaine dernière, les signatures leanSPHINCS et leanXMSS sont passées à 144 bits et les nouveaux paramètres proposent 160 ; d'ici une à deux semaines, leanVM passe à un corps de 192 bits ; dans environ six mois, EIP-8288 avec leanPCS pourrait être lancé ; au cours des prochaines années, chaque grande partie d'Ethereum serait refondue en visant 160 bits",
+            "de": "Zeitleiste von Buterins vorgeschlagenem Weg: letzte Woche wurden die Signaturverfahren leanSPHINCS und leanXMSS auf 144 Bit angehoben, neue Parameter schlagen 160 vor; in ein bis zwei Wochen wechselt leanVM auf einen 192-Bit-Körper; in etwa sechs Monaten könnte EIP-8288 mit leanPCS starten; in den nächsten Jahren wird jeder große Teil von Ethereum mit Blick auf 160 Bit erneuert",
+            "ru": "Хронология пути, предложенного Бутериным: на прошлой неделе схемы подписей leanSPHINCS и leanXMSS подняли до 144 бит, а новые параметры предлагают 160; в ближайшие одну-две недели leanVM перейдёт на 192-битное поле; примерно через шесть месяцев может заработать EIP-8288 с leanPCS; в ближайшие годы каждую крупную часть Ethereum будут перестраивать с расчётом на 160 бит",
+            "tr": "Buterin'in önerdiği yolun zaman çizelgesi: geçen hafta leanSPHINCS ve leanXMSS imza şemaları 144 bite çıkarıldı, yeni ayarlar 160 öneriyor; önümüzdeki bir iki hafta içinde leanVM 192 bitlik bir alana geçiyor; yaklaşık altı ay içinde leanPCS ile EIP-8288 devreye girebilir; önümüzdeki birkaç yılda Ethereum'un her büyük parçası 160 bit gözetilerek yenilenecek",
+            "id": "Linimasa jalur yang diusulkan Buterin: minggu lalu skema tanda tangan leanSPHINCS dan leanXMSS dinaikkan ke 144 bit dan pengaturan baru mengusulkan 160; dalam satu hingga dua minggu, leanVM beralih ke field 192 bit; dalam sekitar enam bulan, EIP-8288 dengan leanPCS bisa diluncurkan; dalam beberapa tahun ke depan, setiap bagian utama Ethereum dibangun ulang dengan target 160 bit",
+            "ja": "ブテリン氏が提案する道筋の時系列：先週、署名方式leanSPHINCSとleanXMSSを144ビットに引き上げ、新しいパラメータでは160ビットを提案。今後1〜2週間でleanVMを192ビット体に移行。約6か月後にleanPCSを含むEIP-8288を導入する可能性。今後数年で、イーサリアムの主要部分を次の大型改修時に160ビット前提で作り直す",
+            "ko": "부테린이 제안한 경로 타임라인: 지난주 leanSPHINCS와 leanXMSS 서명 방식을 144비트로 올렸고 새 매개변수는 160비트를 제안, 앞으로 1~2주 안에 leanVM이 192비트 필드로 전환, 약 6개월 뒤 leanPCS를 포함한 EIP-8288 출시 가능, 향후 몇 년간 이더리움의 주요 부분을 다음 대규모 업그레이드 때 160비트 기준으로 재구축",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -12412,7 +12554,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "occ1214":
+    if key == "btc1215":
+        figs = build_btc_43629_dec15()
+    elif key == "eth160":
+        figs = build_eth_160_bits_dec15()
+    elif key == "occ1214":
         figs = build_occ_genius_dec14()
     elif key == "circlepq1214":
         figs = build_circle_pq_dec14()

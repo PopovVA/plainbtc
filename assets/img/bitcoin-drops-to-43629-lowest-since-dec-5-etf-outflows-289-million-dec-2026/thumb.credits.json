@@ -1,0 +1,40 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD hourly candles",
+      "license": "Public market data",
+      "url": "https://exchange.coinbase.com/trade/BTC-USD",
+      "credit": "Coinbase Exchange"
+    },
+    {
+      "file": "Farside Investors: Bitcoin ETF Flow",
+      "license": "Facts cited",
+      "url": "https://farside.co.uk/btc/",
+      "credit": "Farside Investors"
+    },
+    {
+      "file": "alternative.me Crypto Fear & Greed Index",
+      "license": "Public index",
+      "url": "https://alternative.me/crypto/fear-and-greed-index/",
+      "credit": "alternative.me"
+    },
+    {
+      "file": "Bitcoin Magazine: Bitcoin price drops to $43,629 overnight",
+      "license": "Facts cited",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
+      "credit": "Bitcoin Magazine (CoinGlass data)"
+    }
+  ],
+  "note": "Line chart from Coinbase market data and editorial tiles by PlainBTC; no logos or photos.",
+  "slug": "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026",
+  "generated": "2026-12-15T14:09Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

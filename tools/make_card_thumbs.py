@@ -7468,7 +7468,115 @@ def thumb_circle_pq_target_dec14():
     ], "note": "Editorial board by PlainBTC from Circle's announcement; logo for identification only, no endorsement implied."}
 
 
+def thumb_btc_overnight_low_dec15():
+    """Charcoal/crimson 'overnight plunge' board: bitcoin hourly closes on Coinbase Dec. 14 00:00 to Dec. 15 14:00 UTC
+    (frozen JSON tools/data/coinbase-BTCUSD-1h-dec13-15-2026.json) as a red line with the $43,628.88 low marked,
+    plus Farside ETF tiles (-$289.0M on Dec. 14, three outflow days) and Fear & Greed 5 (alternative.me). No logos."""
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec13-15-2026.json").read_text()))
+    t0 = datetime(2026, 12, 14, tzinfo=timezone.utc).timestamp(); t1 = datetime(2026, 12, 15, 13, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in rows if t0 <= r[0] <= t1]
+    ys = [float(r[4]) for r in rows]
+    lo_i = min(range(len(rows)), key=lambda i: rows[i][1]); lo_v = rows[lo_i][1]
+    base = gradient_bg(top=(38, 12, 16), bottom=(12, 8, 10))
+    d = Draw(base)
+    ink, mute, red, amber, rose = (254, 242, 242), (214, 160, 160), (248, 113, 113), (251, 191, 36), (253, 164, 175)
+    d.text((22, 16), "BITCOIN \u00b7 COINBASE \u00b7 DEC. 14 TO 15, 2026", font=font(FONT_B, 11), fill=amber)
+    d.text((22, 33), "Overnight drop to a nine-day low", font=font(FONT_B, 21), fill=ink)
+    d.rounded_rectangle([18, 72, 420, 306], radius=14, fill=(26, 10, 14), outline=(90, 40, 48), width=1)
+    x0, x1, y0, y1 = 34, 404, 92, 268
+    vmin, vmax = 43000, 48200
+    def Y(v): return y1 - (v - vmin) / (vmax - vmin) * (y1 - y0)
+    n = len(ys)
+    pts = [(x0 + (x1 - x0) * i / (n - 1), Y(v)) for i, v in enumerate(ys)]
+    d.polygon(pts + [(x1, y1), (x0, y1)], fill=(70, 20, 28))
+    for gv in (44000, 45000, 46000, 47000, 48000):
+        d.line([(x0, Y(gv)), (x1, Y(gv))], fill=(70, 34, 40), width=1)
+        d.text((x0 + 2, Y(gv) - 12), f"${gv // 1000}K", font=font(FONT_R, 9), fill=mute)
+    d.line(pts, fill=red, width=4)
+    lx = x0 + (x1 - x0) * lo_i / (n - 1) + (x1 - x0) / (n - 1) * 0.9
+    d.ellipse([lx - 6, Y(lo_v) - 6, lx + 6, Y(lo_v) + 6], fill=amber)
+    d.text((lx - 10, Y(lo_v) + 4), f"low ${lo_v:,.2f}", font=font(FONT_B, 11), fill=amber, anchor="ra")
+    d.text((pts[-1][0], pts[-1][1] - 22), f"${ys[-1]:,.0f}", font=font(FONT_B, 12), fill=ink, anchor="ra")
+    d.text((x0, 278), "Hourly closes; last point Dec. 15, 14:00 UTC", font=font(FONT_R, 9), fill=mute)
+    d.rounded_rectangle([434, 72, 622, 150], radius=12, fill=(185, 28, 28))
+    d.text((448, 80), "OVERNIGHT LOW", font=font(FONT_B, 10), fill=(254, 202, 202))
+    d.text((448, 98), "$43,629", font=font(FONT_B, 30), fill=(255, 255, 255))
+    d.text((448, 134), "lowest since Dec. 5", font=font(FONT_R, 10), fill=(254, 226, 226))
+    d.rounded_rectangle([434, 160, 622, 238], radius=12, fill=(26, 10, 14), outline=(90, 40, 48), width=1)
+    d.text((448, 168), "SPOT BTC ETFs, MON DEC. 14", font=font(FONT_B, 9), fill=rose)
+    d.text((448, 186), "-$289.0M", font=font(FONT_B, 26), fill=red)
+    d.text((448, 220), "3rd outflow day in a row", font=font(FONT_R, 10), fill=mute)
+    d.rounded_rectangle([434, 248, 622, 306], radius=12, fill=(26, 10, 14), outline=(90, 40, 48), width=1)
+    d.text((448, 256), "FEAR & GREED INDEX", font=font(FONT_B, 9), fill=rose)
+    d.text((448, 272), "5 / 100", font=font(FONT_B, 20), fill=ink)
+    d.text((540, 279), "extreme fear", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 316), "Liquidations: $795M in 24 hours, mostly long bets (CoinGlass via Bitcoin Magazine).", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 331), "Data: Coinbase Exchange BTC-USD candles; Farside Investors; alternative.me. Chart by PlainBTC", font=font(FONT_R, 9), fill=(170, 120, 120))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD hourly candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+        {"file": "Farside Investors: Bitcoin ETF Flow", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "alternative.me Crypto Fear & Greed Index", "license": "Public index", "url": "https://alternative.me/crypto/fear-and-greed-index/", "credit": "alternative.me"},
+        {"file": "Bitcoin Magazine: Bitcoin price drops to $43,629 overnight", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight", "credit": "Bitcoin Magazine (CoinGlass data)"},
+    ], "note": "Line chart from Coinbase market data and editorial tiles by PlainBTC; no logos or photos."}
+
+
+def thumb_eth_160_bit_target_dec15():
+    """Violet 'security dial' board for Buterin's 160-bit proposal (Ethereum Magicians, Dec. 14, 2026): Ethereum logo
+    (Wikimedia Commons, identification only), 128 to 160 bits gauge, cost tiles (1.25x most parts, ~1.56x signatures
+    and STARKs; STARKs ~70 kB to 87-110 kB) and 'proposal, not a decision'."""
+    eth = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/0/05/Ethereum_logo_2014.svg", CACHE/"ethereum-logo-2014.svg")).convert("RGBA")
+    base = gradient_bg(top=(46, 16, 101), bottom=(10, 6, 28))
+    d = Draw(base)
+    ink, mute, vio, mint, amber = (245, 243, 255), (196, 181, 253), (167, 139, 250), (110, 231, 183), (251, 191, 36)
+    for gx in range(20, 640, 26):
+        d.text((gx, 344), "01"[(gx // 26) % 2], font=font(FONT_R, 8), fill=(60, 40, 110))
+    d.ellipse([22, 18, 74, 70], fill=(237, 233, 254))
+    base_d = base
+    paste_contain(base_d, eth, (26, 20, 44, 48), pad=2)
+    d = Draw(base)
+    d.text((88, 20), "ETHEREUM \u00b7 VITALIK BUTERIN \u00b7 DEC. 14", font=font(FONT_B, 11), fill=vio)
+    d.text((88, 38), "Long-term security target", font=font(FONT_B, 21), fill=ink)
+    # dial: bars from 128 to 160
+    d.rounded_rectangle([18, 86, 400, 206], radius=14, fill=(24, 12, 54), outline=(88, 60, 160), width=1)
+    d.text((34, 96), "BITS OF SECURITY", font=font(FONT_B, 9), fill=mute)
+    d.text((34, 114), "128", font=font(FONT_B, 40), fill=(148, 130, 200))
+    d.text((128, 124), "\u2192", font=font(FONT_B, 30), fill=amber)
+    d.text((176, 114), "160", font=font(FONT_B, 40), fill=ink)
+    for i in range(20):   # one block = 8 bits: 16 blocks for 128, 4 more for 160
+        x = 34 + i * 18
+        col = (110, 90, 170) if i < 16 else mint
+        d.rounded_rectangle([x, 172, x + 14, 192], radius=3, fill=col)
+    d.text((274, 120), "each bit doubles", font=font(FONT_R, 10), fill=mute)
+    d.text((274, 136), "an attacker's work", font=font(FONT_R, 10), fill=mute)
+    d.rounded_rectangle([414, 86, 622, 144], radius=12, fill=(24, 12, 54), outline=(88, 60, 160), width=1)
+    d.text((428, 94), "MOST PARTS", font=font(FONT_B, 9), fill=mute)
+    d.text((428, 110), "up to 1.25x", font=font(FONT_B, 20), fill=ink)
+    d.rounded_rectangle([414, 150, 622, 206], radius=12, fill=(24, 12, 54), outline=(88, 60, 160), width=1)
+    d.text((428, 158), "SIGNATURES, STARK PROOFS", font=font(FONT_B, 9), fill=mute)
+    d.text((428, 174), "about 1.56x", font=font(FONT_B, 20), fill=amber)
+    d.text((18, 222), "STARK PROOF SIZE (kB)", font=font(FONT_B, 9), fill=mute)
+    bars = [("Today", 70, 70, (148, 130, 200)), ("At 160 bits", 87, 110, mint), ("Long-planned budget", 128, 128, (90, 80, 120))]
+    for i, (lab, a, b_, col) in enumerate(bars):
+        y = 238 + i * 22
+        d.text((18, y + 2), lab, font=font(FONT_R, 10), fill=ink)
+        w1 = 150 + a * 2.2; w2 = 150 + b_ * 2.2
+        d.rounded_rectangle([150, y, w2, y + 14], radius=4, fill=(60, 44, 110))
+        d.rounded_rectangle([150, y, w1, y + 14], radius=4, fill=col)
+        d.text((w2 + 8, y + 1), f"{a}" if a == b_ else f"{a} to {b_}", font=font(FONT_B, 10), fill=ink)
+    d.rounded_rectangle([510, 236, 622, 300], radius=12, fill=(76, 29, 149))
+    d.text((566, 252), "PROPOSAL", font=font(FONT_B, 11), fill=ink, anchor="mm")
+    d.text((566, 270), "not a decision", font=font(FONT_R, 10), fill=mute, anchor="mm")
+    d.text((566, 285), "users: no action", font=font(FONT_R, 10), fill=mint, anchor="mm")
+    d.text((18, 318), "Source: Vitalik Buterin, Ethereum Magicians, Dec. 14, 2026. Logo: Ethereum via Wikimedia Commons, identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Ethereum_logo_2014.svg", "license": "CC BY 3.0 (Ethereum Foundation), used for identification", "url": "https://commons.wikimedia.org/wiki/File:Ethereum_logo_2014.svg", "credit": "Ethereum logo via Wikimedia Commons"},
+        {"file": "Why 160 bits should be Ethereum's long-term security level", "license": "Facts cited", "url": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775", "credit": "Vitalik Buterin, Ethereum Magicians"},
+    ], "note": "Editorial board by PlainBTC from Buterin's forum post; logo for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026": thumb_btc_overnight_low_dec15,
+    "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026": thumb_eth_160_bit_target_dec15,
     "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026": thumb_occ_genius_applications_dec14,
     "circle-targets-march-31-2027-post-quantum-usdc-keys-pq-key-registry-dec-2026": thumb_circle_pq_target_dec14,
     "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026": thumb_bamboo_administration,

@@ -1,0 +1,65 @@
+title: Vitalik Buterin proposes raising Ethereum's long-term security target from 128 to 160 bits
+page_title: Vitalik Buterin proposes a 160-bit security target for Ethereum
+description: Ethereum co-founder Vitalik Buterin says the network should eventually move all of its cryptography to a 160-bit security level, citing uncertainty about AI-driven code breaking. The cost: data up to 1.25x larger in most places.
+og_description: In a Dec. 14 forum post, Buterin argued that Ethereum should commit now to a 160-bit security level, phased in over years. Signatures and proofs would grow about 1.56x. It is a proposal, not a decision.
+label: Security
+summary: Vitalik Buterin wants Ethereum to settle on 160-bit security as its long-term target, up from the 128 bits most of the network uses today. He says AI may make code breaking easier than expected. Nothing changes for users now, and core developers have not adopted the plan.
+===
+
+Ethereum co-founder Vitalik Buterin has proposed that Ethereum raise its long-term security target from <strong>128 bits</strong> to <strong>160 bits</strong>. He made the case in a [post on the Ethereum Magicians forum](L1) on Monday, Dec. 14, and in a post on X.
+
+"128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than we think," Buterin wrote on X, as quoted by [Decrypt](L2). "Going above 128 bits has a cost; once we rip that bandaid off, we might as well get a lot out of it. Hence, 160 bits."
+
+!takeaways
+- Buterin proposed 160 bits as the security level all of Ethereum should eventually use, up from 128 bits today.
+- His main reason is uncertainty about how far AI could advance code breaking, especially attacks on hash functions.
+- Most parts of Ethereum would grow by up to 1.25x in size or work; signatures and STARK proofs by about 1.56x.
+- It is a proposal for discussion with a multi-year timeline. Users do not need to do anything.
+
+!figure:fact
+
+## What "bits of security" means
+
+A security level in bits describes how much work it would take to break a piece of cryptography. 128-bit security means an attacker needs roughly 2 to the power of 128 operations. Each extra bit doubles the work, so going from 128 to 160 bits makes an attack about 4.3 billion times harder in theory.
+
+Most of today's crypto security, from wallet signatures to the hashes that link blocks together, is built around 128 bits. That has long been seen as far beyond the reach of any computer.
+
+## Why Buterin wants to decide now
+
+The proposal grows out of work on new signature schemes meant to keep Ethereum safe from future quantum computers. Last week, developers agreed to raise two of them, called leanSPHINCS and leanXMSS, to 144 bits. The latest proposed settings lift them to 160 bits.
+
+Buterin argued that this choice cannot stay isolated. If signatures are harder to break than every other part of the system, Ethereum would be "needlessly" paying extra for one strong door while another stays weaker. So the network should either go back to 128 bits or commit to eventually upgrading every other part. He backed the second option and said "now is the best time to make this decision," because it lets developers plan new features around one target instead of redoing work later.
+
+He said some important uses depend on cryptography that does not change for a very long time, such as hardware wallets that check what they read from the blockchain, cross-chain bridges that rely on fixed proof formats, and devices with an Ethereum light client built into their hardware.
+
+## Why 160 and not more
+
+Buterin gave two reasons to stop at 160 bits. Past a certain point, extra security adds little. And going higher would require changing Ethereum's 20-byte address format, which developers have no good way to do "despite years of research." He also noted that Keccak, the hash function Ethereum uses, is considered very strong today: only a reduced 6-round version has been seriously weakened, while the real one has 24 rounds.
+
+!mid_cta
+
+## What it would cost
+
+Stronger security means bigger data. Buterin wrote that most parts of Ethereum would grow by 1.25x at most, and many would not grow at all. Signatures and STARK proofs, a type of compact cryptographic proof, would grow by about 1.56x. STARK proofs are now around 70 kB and would rise to roughly 87 to 110 kB, still below the 128 kB developers had long planned for. Many hashes would grow from 32 to 40 bytes, according to [The Block](L3). In his X post, Buterin called the cost "very absorbable."
+
+!figure:timeline
+
+## Not a decision yet
+
+The post is an argument put to the community, not a decision by Ethereum's core developers, [Unchained](L4) noted. Buterin laid out a gradual path: a component called leanVM would switch to larger math fields in the next week or two, a proposal known as EIP-8288 could launch in about six months, and over the next few years each major part of Ethereum would be rebuilt with 160 bits in mind as it gets its next big upgrade.
+
+## What this means for beginners
+
+Nothing changes for your wallet or your ether today, and there is nothing to update. The proposal is about how Ethereum plans for threats that may be years away. If you hold crypto, the basics still matter most: keep your recovery phrase offline and private, and be wary of anyone who says you must "upgrade" or move funds urgently because of this news. If you are just starting and want to buy ether or bitcoin, a regulated exchange such as [Coinbase](REF) is one option. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- Feedback from other Ethereum researchers and core developers on the forum thread.
+- The leanVM field change Buterin expects in the next week or two.
+- Whether the 160-bit target shows up in upgrade plans discussed on core developer calls.
+
+!soft: Background: [Ethereum Foundation says the BN254 curve is now insecure](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026)
+
+!end_cta
+
+!disclosure

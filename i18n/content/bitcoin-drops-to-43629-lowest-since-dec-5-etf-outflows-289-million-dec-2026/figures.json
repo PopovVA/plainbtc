@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart",
+    "file": "chart-bitcoin-hourly-dec-14-15-2026-coinbase.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Line chart of bitcoin's hourly closes on Coinbase from Dec. 14 to Dec. 15, 2026: $46,857.78 at 14:00 UTC on Dec. 14, a slide below $45,000 late on Dec. 14, an overnight low of $43,628.88 on Dec. 15, the lowest since Dec. 5, and a rebound to $45,767.55 at 14:00 UTC on Dec. 15",
+      "es": "Gráfico de líneas con los cierres horarios de bitcoin en Coinbase del 14 al 15 de diciembre de 2026: 46.857,78 dólares a las 14:00 UTC del 14 de diciembre, caída por debajo de 45.000 a última hora del 14, mínimo nocturno de 43.628,88 el 15 de diciembre, el más bajo desde el 5 de diciembre, y rebote a 45.767,55 dólares a las 14:00 UTC del 15 de diciembre",
+      "pt": "Gráfico de linhas com os fechamentos por hora do bitcoin na Coinbase de 14 a 15 de dezembro de 2026: US$ 46.857,78 às 14:00 UTC de 14 de dezembro, queda abaixo de 45.000 no fim do dia 14, mínima de madrugada de 43.628,88 em 15 de dezembro, a menor desde 5 de dezembro, e recuperação para US$ 45.767,55 às 14:00 UTC de 15 de dezembro",
+      "fr": "Graphique linéaire des clôtures horaires du bitcoin sur Coinbase du 14 au 15 décembre 2026 : 46 857,78 dollars à 14 h UTC le 14 décembre, passage sous 45 000 tard le 14, plus bas nocturne de 43 628,88 le 15 décembre, le plus bas depuis le 5 décembre, puis rebond à 45 767,55 dollars à 14 h UTC le 15 décembre",
+      "de": "Liniendiagramm der stündlichen Bitcoin-Schlusskurse auf Coinbase vom 14. bis 15. Dezember 2026: 46.857,78 Dollar am 14. Dezember um 14:00 UTC, Rutsch unter 45.000 am späten 14. Dezember, nächtliches Tief von 43.628,88 am 15. Dezember, der tiefste Stand seit dem 5. Dezember, und Erholung auf 45.767,55 Dollar am 15. Dezember um 14:00 UTC",
+      "ru": "Линейный график часовых закрытий биткоина на Coinbase 14 и 15 декабря 2026 года: $46 857,78 в 14:00 UTC 14 декабря, падение ниже $45 000 поздно вечером 14 декабря, ночной минимум $43 628,88 15 декабря, самый низкий уровень с 5 декабря, и отскок до $45 767,55 в 14:00 UTC 15 декабря",
+      "tr": "Bitcoin'in 14 ve 15 Aralık 2026'da Coinbase'deki saatlik kapanışlarını gösteren çizgi grafik: 14 Aralık 14:00 UTC'de 46.857,78 dolar, 14 Aralık gecesi 45.000'in altına iniş, 15 Aralık'ta 5 Aralık'tan bu yana en düşük seviye olan 43.628,88 dolarlık gece dibi ve 15 Aralık 14:00 UTC'de 45.767,55 dolara toparlanma",
+      "id": "Grafik garis harga penutupan per jam bitcoin di Coinbase pada 14 hingga 15 Desember 2026: 46.857,78 dolar pada pukul 14.00 UTC 14 Desember, turun di bawah 45.000 pada larut 14 Desember, titik terendah dini hari 43.628,88 pada 15 Desember, terendah sejak 5 Desember, lalu pulih ke 45.767,55 dolar pada pukul 14.00 UTC 15 Desember",
+      "ja": "2026年12月14日から15日のCoinbaseにおけるビットコイン1時間足終値の折れ線グラフ：12月14日14時（UTC）に46,857.78ドル、14日深夜に45,000ドルを割り込み、15日未明に12月5日以来の安値43,628.88ドルを付け、15日14時（UTC）に45,767.55ドルまで戻した",
+      "ko": "2026년 12월 14일부터 15일까지 코인베이스 비트코인 시간별 종가 선 그래프: 12월 14일 14시(UTC) 46,857.78달러, 14일 밤늦게 45,000달러 아래로 하락, 15일 새벽 12월 5일 이후 최저인 43,628.88달러, 15일 14시(UTC) 45,767.55달러로 반등"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "es": "Gráfico: PlainBTC, datos: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "pt": "Gráfico: PlainBTC, dados: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "fr": "Graphique : PlainBTC, données : Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "de": "Chart: PlainBTC, Daten: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "ru": "График: PlainBTC, данные: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "tr": "Grafik: PlainBTC, veri: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "id": "Grafik: PlainBTC, data: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "ja": "チャート: PlainBTC、データ: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026",
+      "ko": "차트: PlainBTC, 데이터: Coinbase Exchange BTC-USD hourly candles, Dec. 14 to 15, 2026"
+    }
+  },
+  {
+    "id": "flows",
+    "file": "chart-spot-bitcoin-etf-flows-dec-7-14-2026-farside.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Bar chart of daily net flows into U.S. spot bitcoin ETFs: plus $214.0 million on Dec. 7, plus $418.2 million on Dec. 8, plus $177.1 million on Dec. 9, minus $40.8 million on Dec. 10, minus $197.2 million on Dec. 11 and minus $289.0 million on Dec. 14, three straight days of outflows totaling $527.0 million",
+      "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU.: más 214,0 millones de dólares el 7 de diciembre, más 418,2 millones el 8, más 177,1 millones el 9, menos 40,8 millones el 10, menos 197,2 millones el 11 y menos 289,0 millones el 14 de diciembre, tres días seguidos de salidas por un total de 527,0 millones",
+      "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA: mais US$ 214,0 milhões em 7 de dezembro, mais 418,2 milhões em 8, mais 177,1 milhões em 9, menos 40,8 milhões em 10, menos 197,2 milhões em 11 e menos 289,0 milhões em 14 de dezembro, três dias seguidos de saídas que somam 527,0 milhões",
+      "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains : plus 214,0 millions de dollars le 7 décembre, plus 418,2 millions le 8, plus 177,1 millions le 9, moins 40,8 millions le 10, moins 197,2 millions le 11 et moins 289,0 millions le 14 décembre, soit trois jours de sorties d'affilée pour 527,0 millions au total",
+      "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs: plus 214,0 Millionen Dollar am 7. Dezember, plus 418,2 Millionen am 8., plus 177,1 Millionen am 9., minus 40,8 Millionen am 10., minus 197,2 Millionen am 11. und minus 289,0 Millionen am 14. Dezember, drei Abflusstage in Folge mit zusammen 527,0 Millionen",
+      "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF: плюс $214,0 млн 7 декабря, плюс $418,2 млн 8 декабря, плюс $177,1 млн 9 декабря, минус $40,8 млн 10 декабря, минус $197,2 млн 11 декабря и минус $289,0 млн 14 декабря, три дня оттока подряд на $527,0 млн",
+      "tr": "ABD spot bitcoin ETF'lerinin günlük net akışlarını gösteren çubuk grafik: 7 Aralık'ta artı 214,0 milyon dolar, 8 Aralık'ta artı 418,2 milyon, 9 Aralık'ta artı 177,1 milyon, 10 Aralık'ta eksi 40,8 milyon, 11 Aralık'ta eksi 197,2 milyon ve 14 Aralık'ta eksi 289,0 milyon; toplam 527,0 milyon dolarlık üç günlük çıkış serisi",
+      "id": "Grafik batang arus bersih harian ETF bitcoin spot AS: plus 214,0 juta dolar pada 7 Desember, plus 418,2 juta pada 8 Desember, plus 177,1 juta pada 9 Desember, minus 40,8 juta pada 10 Desember, minus 197,2 juta pada 11 Desember dan minus 289,0 juta pada 14 Desember, tiga hari arus keluar berturut-turut dengan total 527,0 juta",
+      "ja": "米国の現物ビットコインETFの日次純流出入の棒グラフ：12月7日に2億1,400万ドルの流入、8日に4億1,820万ドルの流入、9日に1億7,710万ドルの流入、10日に4,080万ドルの流出、11日に1億9,720万ドルの流出、14日に2億8,900万ドルの流出。3日連続の流出で合計5億2,700万ドル",
+      "ko": "미국 현물 비트코인 ETF 일별 순유출입 막대그래프: 12월 7일 2억 1,400만 달러 유입, 8일 4억 1,820만 달러 유입, 9일 1억 7,710만 달러 유입, 10일 4,080만 달러 유출, 11일 1억 9,720만 달러 유출, 14일 2억 8,900만 달러 유출로 3일 연속 유출 합계 5억 2,700만 달러"
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "es": "Gráfico: PlainBTC, datos: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "pt": "Gráfico: PlainBTC, dados: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "fr": "Graphique : PlainBTC, données : Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "de": "Chart: PlainBTC, Daten: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "ru": "График: PlainBTC, данные: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "tr": "Grafik: PlainBTC, veri: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "id": "Grafik: PlainBTC, data: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "ja": "チャート: PlainBTC、データ: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026",
+      "ko": "차트: PlainBTC, 데이터: Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 14, 2026"
+    }
+  }
+]

@@ -1,0 +1,65 @@
+title: Vitalik Buterin, Ethereum'un uzun vadeli güvenlik hedefini 128 bitten 160 bite çıkarmayı öneriyor
+page_title: Vitalik Buterin, Ethereum için 160 bitlik güvenlik hedefi öneriyor
+description: Ethereum'un kurucu ortağı Vitalik Buterin, yapay zekâyla şifre kırma konusundaki belirsizlik nedeniyle ağın zamanla tüm kriptografisini 160 bitlik güvenlik seviyesine taşıması gerektiğini söylüyor. Bedeli: çoğu yerde en fazla 1,25 kat daha büyük veri.
+og_description: Buterin, 14 Aralık'ta bir forumda yayımladığı yazıda Ethereum'un yıllara yayılacak 160 bitlik bir güvenlik seviyesine şimdiden bağlanmasını savundu. İmzalar ve kanıtlar yaklaşık 1,56 kat büyür. Bu bir öneri, karar değil.
+label: Güvenlik
+summary: Vitalik Buterin, Ethereum'un uzun vadeli hedef olarak bugün ağın büyük kısmının kullandığı 128 bit yerine 160 bit güvenliği benimsemesini istiyor. Yapay zekânın şifre kırmayı beklenenden kolay hâle getirebileceğini söylüyor. Kullanıcılar için şimdilik hiçbir şey değişmiyor ve çekirdek geliştiriciler planı kabul etmiş değil.
+===
+
+Ethereum'un kurucu ortağı Vitalik Buterin, Ethereum'un uzun vadeli güvenlik hedefini <strong>128 bitten</strong> <strong>160 bite</strong> çıkarmasını önerdi. Görüşlerini 14 Aralık pazartesi günü [Ethereum Magicians forumundaki bir yazıda](L1) ve X'teki bir paylaşımda anlattı.
+
+[Decrypt](L2)'in aktardığına göre Buterin X'te şöyle yazdı: "128 bitin geleceğe dayanıklı olacağı garanti değil, özellikle yapay zekâ destekli kriptanalizdeki ilerlemelerin düşündüğümüzden ileri gitme riski düşünüldüğünde. 128 bitin üzerine çıkmanın bir bedeli var; madem o yarabandını sökeceğiz, bundan bolca fayda sağlamalıyız. Bu yüzden 160 bit."
+
+!takeaways
+- Buterin, tüm Ethereum'un zamanla kullanması gereken güvenlik seviyesi olarak bugünkü 128 bit yerine 160 biti önerdi.
+- Ana gerekçesi, yapay zekânın şifre kırmada, özellikle hash fonksiyonlarına yönelik saldırılarda ne kadar ilerleyebileceğine dair belirsizlik.
+- Ethereum'un çoğu parçası boyut veya işlem yükü açısından en fazla 1,25 kat, imzalar ve STARK kanıtları ise yaklaşık 1,56 kat büyür.
+- Bu, birkaç yıla yayılan bir takvimle tartışmaya açılmış bir öneri. Kullanıcıların bir şey yapması gerekmiyor.
+
+!figure:fact
+
+## "Güvenlik biti" ne demek
+
+Bit cinsinden güvenlik seviyesi, bir kriptografik yapıyı kırmak için ne kadar iş gerektiğini anlatır. 128 bit güvenlik, bir saldırganın yaklaşık 2 üzeri 128 işlem yapması gerektiği anlamına gelir. Her ek bit işi iki katına çıkarır; yani 128 bitten 160 bite geçmek bir saldırıyı teoride yaklaşık 4,3 milyar kat zorlaştırır.
+
+Cüzdan imzalarından blokları birbirine bağlayan hash'lere kadar bugünkü kripto güvenliğinin büyük kısmı 128 bit üzerine kurulu. Bu seviye uzun süredir herhangi bir bilgisayarın erişiminin çok ötesinde görülüyor.
+
+## Buterin neden şimdi karar vermek istiyor
+
+Öneri, Ethereum'u gelecekteki kuantum bilgisayarlara karşı korumak için geliştirilen yeni imza şemaları üzerindeki çalışmalardan doğdu. Geçen hafta geliştiriciler, leanSPHINCS ve leanXMSS adlı iki şemayı 144 bite çıkarma konusunda anlaştı. En son önerilen ayarlar onları 160 bite taşıyor.
+
+Buterin, bu seçimin tek başına kalamayacağını savundu. İmzaları kırmak sistemin diğer tüm parçalarından daha zor olursa, Ethereum bir kapı için "gereksiz yere" fazladan bedel öderken başka bir kapı daha zayıf kalır. Bu yüzden ağ ya 128 bite geri dönmeli ya da zamanla diğer tüm parçaları yükseltmeyi taahhüt etmeli. Buterin ikinci seçeneği destekledi ve "bu kararı vermek için en iyi zaman şimdi" dedi; çünkü bu, geliştiricilerin yeni özellikleri işi sonradan yeniden yapmak yerine tek bir hedefe göre planlamasını sağlıyor.
+
+Bazı önemli kullanımların çok uzun süre değişmeyen bir kriptografiye bağlı olduğunu da hatırlattı: blokzincirden okuduklarını doğrulayan donanım cüzdanları, sabit kanıt formatlarına dayanan zincirler arası köprüler ve donanımına Ethereum hafif istemcisi gömülü cihazlar gibi.
+
+## Neden 160, daha fazlası değil
+
+Buterin 160 bitte durmak için iki neden gösterdi. Belli bir noktadan sonra ek güvenliğin katkısı azalıyor. Daha yükseğe çıkmak ise Ethereum'un 20 baytlık adres biçimini değiştirmeyi gerektirir ve geliştiricilerin "yıllarca süren araştırmalara rağmen" bunu yapmanın iyi bir yolu yok. Ayrıca Ethereum'un kullandığı hash fonksiyonu Keccak'ın bugün çok güçlü kabul edildiğini belirtti: Ciddi biçimde zayıflatılabilen yalnızca 6 turluk kısaltılmış bir sürüm; gerçek sürümde ise 24 tur var.
+
+!mid_cta
+
+## Maliyeti ne olur
+
+Daha fazla güvenlik, daha büyük veri demek. Buterin, Ethereum'un çoğu parçasının en fazla 1,25 kat büyüyeceğini, birçoğunun ise hiç büyümeyeceğini yazdı. Bir tür kompakt kriptografik kanıt olan imzalar ve STARK kanıtları yaklaşık 1,56 kat büyür. STARK kanıtları bugün yaklaşık 70 kB ve 87 ila 110 kB civarına çıkar; bu da geliştiricilerin uzun süredir hesaba kattığı 128 kB'ın altında kalır. [The Block](L3)'a göre pek çok hash 32 bayttan 40 bayta çıkar. Buterin X paylaşımında bu maliyeti "rahatlıkla karşılanabilir" diye niteledi.
+
+!figure:timeline
+
+## Henüz bir karar değil
+
+[Unchained](L4)'in belirttiği gibi yazı, Ethereum çekirdek geliştiricilerinin bir kararı değil, topluluğa sunulmuş bir görüş. Buterin kademeli bir yol çizdi: leanVM adlı bir bileşen önümüzdeki bir iki hafta içinde daha büyük matematiksel alanlara geçecek, EIP-8288 olarak bilinen bir öneri yaklaşık altı ay içinde devreye girebilecek ve önümüzdeki birkaç yılda Ethereum'un her büyük parçası bir sonraki büyük güncellemesinde 160 bit gözetilerek yeniden kurulacak.
+
+## Yeni başlayanlar için anlamı
+
+Bugün cüzdanınız ya da ether'leriniz için hiçbir şey değişmiyor ve güncellemeniz gereken bir şey yok. Öneri, Ethereum'un yıllar sonra gelebilecek tehditlere nasıl hazırlandığıyla ilgili. Kripto varlığınız varsa temel kurallar hâlâ en önemlisi: Kurtarma ifadenizi çevrimdışı ve gizli tutun, bu haber yüzünden acilen "yükseltme" yapmanız ya da fon taşımanız gerektiğini söyleyen herkese karşı dikkatli olun. Yeni başlıyorsanız ve ether ya da bitcoin almak istiyorsanız, [Coinbase](REF) gibi düzenlemeye tabi bir borsa seçeneklerden biri. Yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra izlenecekler
+
+- Diğer Ethereum araştırmacılarının ve çekirdek geliştiricilerin forum başlığındaki yorumları.
+- Buterin'in önümüzdeki bir iki hafta içinde beklediği leanVM alan değişikliği.
+- 160 bit hedefinin çekirdek geliştirici toplantılarında konuşulan güncelleme planlarına girip girmeyeceği.
+
+!soft: Arka plan: [Ethereum Foundation, BN254 eğrisinin artık güvenli olmadığını söylüyor](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026)
+
+!end_cta
+
+!disclosure

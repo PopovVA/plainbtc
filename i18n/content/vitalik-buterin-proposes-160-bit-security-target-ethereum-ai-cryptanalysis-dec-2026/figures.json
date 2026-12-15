@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fact",
+    "file": "fact-buterin-128-bits-not-future-proof-160-bits.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: Vitalik Buterin proposes moving Ethereum from 128 to 160 bits of security, saying 128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than expected",
+      "es": "Tarjeta de datos: Vitalik Buterin propone pasar Ethereum de 128 a 160 bits de seguridad y dice que 128 bits no garantizan resistir el futuro, sobre todo por el riesgo de que los avances del criptoanálisis con IA lleguen más lejos de lo esperado",
+      "pt": "Cartão de fatos: Vitalik Buterin propõe levar o Ethereum de 128 para 160 bits de segurança e diz que 128 bits não têm garantia de resistir ao futuro, sobretudo pelo risco de a criptoanálise com IA avançar mais do que se espera",
+      "fr": "Fiche chiffrée : Vitalik Buterin propose de faire passer Ethereum de 128 à 160 bits de sécurité, estimant que 128 bits ne garantissent pas la sécurité à long terme, surtout si les progrès de la cryptanalyse par IA vont plus loin que prévu",
+      "de": "Faktenkarte: Vitalik Buterin schlägt vor, Ethereum von 128 auf 160 Bit Sicherheit anzuheben; 128 Bit seien nicht garantiert zukunftssicher, vor allem falls KI-gestützte Kryptoanalyse weiter kommt als gedacht",
+      "ru": "Карточка: Виталик Бутерин предлагает поднять уровень безопасности Ethereum со 128 до 160 бит и говорит, что 128 бит не гарантируют защиту в будущем, особенно если криптоанализ с помощью ИИ продвинется дальше, чем ожидается",
+      "tr": "Bilgi kartı: Vitalik Buterin, Ethereum'un güvenlik seviyesini 128'den 160 bite çıkarmayı öneriyor; 128 bitin geleceğe dayanıklı olacağının garanti olmadığını, özellikle yapay zekâ destekli kriptanalizin beklenenden fazla ilerleyebileceğini söylüyor",
+      "id": "Kartu fakta: Vitalik Buterin mengusulkan agar keamanan Ethereum dinaikkan dari 128 ke 160 bit, karena menurutnya 128 bit tidak dijamin aman untuk masa depan, terutama jika kemajuan kriptoanalisis berbasis AI melampaui perkiraan",
+      "ja": "ファクトカード：ヴィタリック・ブテリン氏はイーサリアムのセキュリティを128ビットから160ビットに引き上げることを提案。AIによる暗号解読の進歩が想定以上になるリスクを考えると、128ビットが将来も安全とは限らないと述べた",
+      "ko": "팩트 카드: 비탈릭 부테린은 이더리움 보안 수준을 128비트에서 160비트로 높이자고 제안하며, AI 기반 암호 해독이 예상보다 더 발전할 위험을 고려하면 128비트가 미래에도 안전하다는 보장은 없다고 말했다"
+    },
+    "caption": {
+      "en": "Source: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "es": "Fuente: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "pt": "Fonte: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "fr": "Source : Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "de": "Quelle: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "ru": "Источник: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "tr": "Kaynak: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "id": "Sumber: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "ja": "出典: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026",
+      "ko": "출처: Vitalik Buterin on X and Ethereum Magicians, Dec. 14, 2026"
+    }
+  },
+  {
+    "id": "timeline",
+    "file": "timeline-ethereum-160-bit-phased-plan.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Timeline of Buterin's proposed path: last week, the leanSPHINCS and leanXMSS signature schemes were raised to 144 bits and new settings propose 160; in the next one to two weeks, leanVM moves to a 192-bit field; in about six months, EIP-8288 with leanPCS could launch; over the next few years, each major part of Ethereum is rebuilt with 160 bits in mind",
+      "es": "Cronología del camino propuesto por Buterin: la semana pasada, las firmas leanSPHINCS y leanXMSS subieron a 144 bits y los nuevos parámetros proponen 160; en una o dos semanas, leanVM pasa a un campo de 192 bits; en unos seis meses podría lanzarse EIP-8288 con leanPCS; en los próximos años, cada parte importante de Ethereum se rehará pensando en 160 bits",
+      "pt": "Linha do tempo do caminho proposto por Buterin: na semana passada, as assinaturas leanSPHINCS e leanXMSS subiram para 144 bits e os novos parâmetros propõem 160; em uma ou duas semanas, o leanVM passa para um campo de 192 bits; em cerca de seis meses, o EIP-8288 com leanPCS pode ser lançado; nos próximos anos, cada parte importante do Ethereum será refeita pensando em 160 bits",
+      "fr": "Chronologie du chemin proposé par Buterin : la semaine dernière, les signatures leanSPHINCS et leanXMSS sont passées à 144 bits et les nouveaux paramètres proposent 160 ; d'ici une à deux semaines, leanVM passe à un corps de 192 bits ; dans environ six mois, EIP-8288 avec leanPCS pourrait être lancé ; au cours des prochaines années, chaque grande partie d'Ethereum serait refondue en visant 160 bits",
+      "de": "Zeitleiste von Buterins vorgeschlagenem Weg: letzte Woche wurden die Signaturverfahren leanSPHINCS und leanXMSS auf 144 Bit angehoben, neue Parameter schlagen 160 vor; in ein bis zwei Wochen wechselt leanVM auf einen 192-Bit-Körper; in etwa sechs Monaten könnte EIP-8288 mit leanPCS starten; in den nächsten Jahren wird jeder große Teil von Ethereum mit Blick auf 160 Bit erneuert",
+      "ru": "Хронология пути, предложенного Бутериным: на прошлой неделе схемы подписей leanSPHINCS и leanXMSS подняли до 144 бит, а новые параметры предлагают 160; в ближайшие одну-две недели leanVM перейдёт на 192-битное поле; примерно через шесть месяцев может заработать EIP-8288 с leanPCS; в ближайшие годы каждую крупную часть Ethereum будут перестраивать с расчётом на 160 бит",
+      "tr": "Buterin'in önerdiği yolun zaman çizelgesi: geçen hafta leanSPHINCS ve leanXMSS imza şemaları 144 bite çıkarıldı, yeni ayarlar 160 öneriyor; önümüzdeki bir iki hafta içinde leanVM 192 bitlik bir alana geçiyor; yaklaşık altı ay içinde leanPCS ile EIP-8288 devreye girebilir; önümüzdeki birkaç yılda Ethereum'un her büyük parçası 160 bit gözetilerek yenilenecek",
+      "id": "Linimasa jalur yang diusulkan Buterin: minggu lalu skema tanda tangan leanSPHINCS dan leanXMSS dinaikkan ke 144 bit dan pengaturan baru mengusulkan 160; dalam satu hingga dua minggu, leanVM beralih ke field 192 bit; dalam sekitar enam bulan, EIP-8288 dengan leanPCS bisa diluncurkan; dalam beberapa tahun ke depan, setiap bagian utama Ethereum dibangun ulang dengan target 160 bit",
+      "ja": "ブテリン氏が提案する道筋の時系列：先週、署名方式leanSPHINCSとleanXMSSを144ビットに引き上げ、新しいパラメータでは160ビットを提案。今後1〜2週間でleanVMを192ビット体に移行。約6か月後にleanPCSを含むEIP-8288を導入する可能性。今後数年で、イーサリアムの主要部分を次の大型改修時に160ビット前提で作り直す",
+      "ko": "부테린이 제안한 경로 타임라인: 지난주 leanSPHINCS와 leanXMSS 서명 방식을 144비트로 올렸고 새 매개변수는 160비트를 제안, 앞으로 1~2주 안에 leanVM이 192비트 필드로 전환, 약 6개월 뒤 leanPCS를 포함한 EIP-8288 출시 가능, 향후 몇 년간 이더리움의 주요 부분을 다음 대규모 업그레이드 때 160비트 기준으로 재구축"
+    },
+    "caption": {
+      "en": "Source: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "es": "Fuente: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "pt": "Fonte: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "fr": "Source : Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "de": "Quelle: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "ru": "Источник: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "tr": "Kaynak: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "id": "Sumber: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "ja": "出典: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026",
+      "ko": "출처: Vitalik Buterin, Ethereum Magicians forum, Dec. 14, 2026"
+    }
+  }
+]

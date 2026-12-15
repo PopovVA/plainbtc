@@ -1,0 +1,65 @@
+title: Vitalik Buterin mengusulkan target keamanan jangka panjang Ethereum dinaikkan dari 128 ke 160 bit
+page_title: Vitalik Buterin mengusulkan target keamanan 160 bit untuk Ethereum
+description: Salah satu pendiri Ethereum, Vitalik Buterin, mengatakan jaringan ini pada akhirnya perlu memindahkan seluruh kriptografinya ke tingkat keamanan 160 bit karena ketidakpastian soal pembobolan kode dengan AI. Biayanya: data hingga 1,25 kali lebih besar di sebagian besar bagian.
+og_description: Dalam unggahan forum pada 14 Desember, Buterin berpendapat Ethereum sebaiknya berkomitmen sekarang pada tingkat keamanan 160 bit yang diterapkan bertahap selama bertahun-tahun. Tanda tangan dan bukti akan membesar sekitar 1,56 kali. Ini usulan, bukan keputusan.
+label: Keamanan
+summary: Vitalik Buterin ingin Ethereum menetapkan keamanan 160 bit sebagai target jangka panjang, naik dari 128 bit yang dipakai sebagian besar jaringan saat ini. Menurutnya, AI bisa membuat pembobolan kode lebih mudah dari perkiraan. Tidak ada yang berubah bagi pengguna saat ini, dan pengembang inti belum mengadopsi rencana tersebut.
+===
+
+Salah satu pendiri Ethereum, Vitalik Buterin, mengusulkan agar Ethereum menaikkan target keamanan jangka panjangnya dari <strong>128 bit</strong> menjadi <strong>160 bit</strong>. Ia menyampaikan argumennya dalam [unggahan di forum Ethereum Magicians](L1) pada Senin, 14 Desember, dan dalam unggahan di X.
+
+"128 bit tidak dijamin tahan untuk masa depan, terutama dengan risiko kemajuan kriptoanalisis berbasis AI melangkah lebih jauh dari yang kita kira," tulis Buterin di X, seperti dikutip [Decrypt](L2). "Melampaui 128 bit ada biayanya; kalau kita akan mencabut plester itu, sebaiknya kita dapat manfaat besar darinya. Karena itu, 160 bit."
+
+!takeaways
+- Buterin mengusulkan 160 bit sebagai tingkat keamanan yang pada akhirnya dipakai seluruh Ethereum, naik dari 128 bit saat ini.
+- Alasan utamanya adalah ketidakpastian seberapa jauh AI bisa memajukan pembobolan kode, terutama serangan terhadap fungsi hash.
+- Sebagian besar bagian Ethereum akan membesar hingga 1,25 kali dalam ukuran atau beban kerja; tanda tangan dan bukti STARK sekitar 1,56 kali.
+- Ini usulan untuk didiskusikan dengan jadwal beberapa tahun. Pengguna tidak perlu melakukan apa pun.
+
+!figure:fact
+
+## Apa arti "bit keamanan"
+
+Tingkat keamanan dalam bit menggambarkan seberapa banyak kerja yang dibutuhkan untuk membobol sebuah sistem kriptografi. Keamanan 128 bit berarti penyerang butuh sekitar 2 pangkat 128 operasi. Setiap bit tambahan menggandakan kerja itu, jadi naik dari 128 ke 160 bit secara teori membuat serangan sekitar 4,3 miliar kali lebih sulit.
+
+Sebagian besar keamanan kripto saat ini, dari tanda tangan dompet sampai hash yang menghubungkan blok, dibangun di sekitar 128 bit. Tingkat itu sudah lama dianggap jauh di luar jangkauan komputer mana pun.
+
+## Mengapa Buterin ingin memutuskannya sekarang
+
+Usulan ini lahir dari pengerjaan skema tanda tangan baru yang dirancang untuk melindungi Ethereum dari komputer kuantum di masa depan. Minggu lalu, para pengembang sepakat menaikkan dua di antaranya, bernama leanSPHINCS dan leanXMSS, ke 144 bit. Parameter terbaru yang diusulkan menaikkannya ke 160 bit.
+
+Buterin berpendapat pilihan ini tidak bisa berdiri sendiri. Jika tanda tangan lebih sulit dibobol daripada bagian lain mana pun dari sistem, Ethereum akan "tanpa perlu" membayar lebih untuk satu pintu yang sangat kokoh sementara pintu lain tetap lebih lemah. Karena itu jaringan harus kembali ke 128 bit atau berkomitmen untuk pada akhirnya meningkatkan semua bagian lainnya. Ia mendukung opsi kedua dan mengatakan "sekarang adalah waktu terbaik untuk membuat keputusan ini," karena para pengembang bisa merencanakan fitur baru di sekitar satu target alih-alih mengulang pekerjaan nanti.
+
+Ia menyebut beberapa penggunaan penting bergantung pada kriptografi yang tidak berubah untuk waktu yang sangat lama, seperti dompet perangkat keras yang memeriksa apa yang dibacanya dari blockchain, jembatan lintas rantai yang mengandalkan format bukti tetap, dan perangkat dengan klien ringan Ethereum yang tertanam di perangkat kerasnya.
+
+## Mengapa 160 dan tidak lebih
+
+Buterin memberi dua alasan untuk berhenti di 160 bit. Setelah titik tertentu, keamanan tambahan hanya memberi sedikit manfaat. Selain itu, naik lebih tinggi akan mengharuskan perubahan format alamat Ethereum yang panjangnya 20 byte, dan para pengembang belum punya cara yang baik untuk itu "meski sudah bertahun-tahun diteliti." Ia juga mencatat bahwa Keccak, fungsi hash yang dipakai Ethereum, saat ini dianggap sangat kuat: hanya versi yang dipangkas menjadi 6 putaran yang sudah dilemahkan secara serius, sedangkan versi aslinya memiliki 24 putaran.
+
+!mid_cta
+
+## Berapa biayanya
+
+Keamanan lebih tinggi berarti data lebih besar. Buterin menulis bahwa sebagian besar bagian Ethereum akan membesar paling banyak 1,25 kali, dan banyak yang tidak membesar sama sekali. Tanda tangan dan bukti STARK, sejenis bukti kriptografi yang ringkas, akan membesar sekitar 1,56 kali. Bukti STARK saat ini sekitar 70 kB dan akan naik menjadi sekitar 87 hingga 110 kB, masih di bawah 128 kB yang sudah lama direncanakan para pengembang. Banyak hash akan bertambah dari 32 menjadi 40 byte, menurut [The Block](L3). Dalam unggahannya di X, Buterin menyebut biaya itu "sangat bisa diserap."
+
+!figure:timeline
+
+## Belum menjadi keputusan
+
+Unggahan itu adalah argumen yang diajukan kepada komunitas, bukan keputusan para pengembang inti Ethereum, catat [Unchained](L4). Buterin memaparkan jalur bertahap: komponen bernama leanVM akan beralih ke field matematika yang lebih besar dalam satu atau dua minggu ke depan, usulan yang dikenal sebagai EIP-8288 bisa diluncurkan dalam sekitar enam bulan, dan dalam beberapa tahun ke depan setiap bagian utama Ethereum akan dibangun ulang dengan target 160 bit saat mendapat pembaruan besar berikutnya.
+
+## Apa artinya bagi pemula
+
+Tidak ada yang berubah hari ini untuk dompet atau ether Anda, dan tidak ada yang perlu diperbarui. Usulan ini menyangkut cara Ethereum bersiap menghadapi ancaman yang mungkin masih bertahun-tahun lagi. Jika Anda memiliki kripto, hal dasar tetap paling penting: simpan frasa pemulihan Anda secara offline dan rahasia, dan waspadai siapa pun yang mengatakan Anda harus segera "upgrade" atau memindahkan dana karena berita ini. Jika Anda baru mulai dan ingin membeli ether atau bitcoin, bursa yang teregulasi seperti [Coinbase](REF) adalah salah satu pilihan. Hanya investasikan uang yang sanggup Anda relakan hilang. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Tanggapan peneliti dan pengembang inti Ethereum lainnya di utas forum.
+- Perubahan field leanVM yang diperkirakan Buterin dalam satu atau dua minggu ke depan.
+- Apakah target 160 bit muncul dalam rencana pembaruan yang dibahas dalam rapat pengembang inti.
+
+!soft: Latar belakang: [Ethereum Foundation menyatakan kurva BN254 kini tidak aman](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026)
+
+!end_cta
+
+!disclosure

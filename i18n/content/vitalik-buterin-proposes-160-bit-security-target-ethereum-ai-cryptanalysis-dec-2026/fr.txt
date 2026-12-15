@@ -1,0 +1,65 @@
+title: Vitalik Buterin propose de relever l'objectif de sécurité à long terme d'Ethereum de 128 à 160 bits
+page_title: Vitalik Buterin propose un objectif de sécurité de 160 bits pour Ethereum
+description: Le cofondateur d'Ethereum, Vitalik Buterin, estime que le réseau devrait à terme faire passer toute sa cryptographie à un niveau de sécurité de 160 bits, en raison de l'incertitude sur le cassage de codes par l'IA. Le prix : des données jusqu'à 1,25 fois plus lourdes dans la plupart des cas.
+og_description: Dans un message publié sur un forum le 14 décembre, Buterin a plaidé pour qu'Ethereum s'engage dès maintenant sur un niveau de sécurité de 160 bits, déployé sur plusieurs années. Signatures et preuves grossiraient d'environ 1,56 fois. C'est une proposition, pas une décision.
+label: Sécurité
+summary: Vitalik Buterin veut qu'Ethereum fixe 160 bits de sécurité comme objectif à long terme, contre les 128 bits utilisés aujourd'hui par l'essentiel du réseau. Selon lui, l'IA pourrait faciliter le cassage des codes plus que prévu. Rien ne change pour les utilisateurs à ce stade, et les développeurs principaux n'ont pas adopté le plan.
+===
+
+Le cofondateur d'Ethereum, Vitalik Buterin, a proposé qu'Ethereum relève son objectif de sécurité à long terme de <strong>128 bits</strong> à <strong>160 bits</strong>. Il a exposé ses arguments dans un [message sur le forum Ethereum Magicians](L1) le lundi 14 décembre, ainsi que dans une publication sur X.
+
+« 128 bits ne garantissent pas une sécurité durable, surtout si les progrès de la cryptanalyse portée par l'IA vont plus loin que nous le pensons », a écrit Buterin sur X, cité par [Decrypt](L2). « Dépasser 128 bits a un coût ; tant qu'à arracher le pansement, autant en tirer un vrai bénéfice. D'où 160 bits. »
+
+!takeaways
+- Buterin a proposé 160 bits comme niveau de sécurité que tout Ethereum devrait utiliser à terme, contre 128 bits aujourd'hui.
+- Sa principale raison est l'incertitude sur les progrès possibles de l'IA dans le cassage de codes, en particulier les attaques contre les fonctions de hachage.
+- La plupart des composants d'Ethereum grossiraient jusqu'à 1,25 fois en taille ou en calcul ; les signatures et les preuves STARK d'environ 1,56 fois.
+- Il s'agit d'une proposition à débattre, sur un calendrier de plusieurs années. Les utilisateurs n'ont rien à faire.
+
+!figure:fact
+
+## Ce que signifient les « bits de sécurité »
+
+Un niveau de sécurité en bits décrit la quantité de travail nécessaire pour casser un élément de cryptographie. Une sécurité de 128 bits signifie qu'un attaquant a besoin d'environ 2 puissance 128 opérations. Chaque bit supplémentaire double le travail : passer de 128 à 160 bits rend donc une attaque en théorie environ 4,3 milliards de fois plus difficile.
+
+L'essentiel de la sécurité crypto actuelle, des signatures des portefeuilles aux hachages qui relient les blocs, repose sur 128 bits. Ce niveau a longtemps été jugé hors de portée de n'importe quel ordinateur.
+
+## Pourquoi Buterin veut trancher maintenant
+
+La proposition découle des travaux sur de nouveaux schémas de signature destinés à protéger Ethereum contre les futurs ordinateurs quantiques. La semaine dernière, les développeurs ont convenu de faire passer deux d'entre eux, appelés leanSPHINCS et leanXMSS, à 144 bits. Les derniers paramètres proposés les portent à 160 bits.
+
+Buterin estime que ce choix ne peut pas rester isolé. Si les signatures sont plus difficiles à casser que toutes les autres parties du système, Ethereum paierait « inutilement » le prix fort pour une porte blindée tandis qu'une autre resterait plus faible. Le réseau devrait donc soit revenir à 128 bits, soit s'engager à moderniser à terme tous les autres composants. Il a choisi la seconde option et affirmé que « c'est maintenant le meilleur moment pour prendre cette décision », car cela permet de planifier les nouvelles fonctions autour d'un objectif unique plutôt que de refaire le travail plus tard.
+
+Il a rappelé que certains usages importants reposent sur une cryptographie qui ne change pas pendant très longtemps, comme les portefeuilles matériels qui vérifient ce qu'ils lisent sur la blockchain, les ponts entre blockchains qui dépendent de formats de preuve figés, ou les appareils intégrant un client léger Ethereum dans leur matériel.
+
+## Pourquoi 160 et pas davantage
+
+Buterin avance deux raisons de s'arrêter à 160 bits. Au-delà d'un certain point, la sécurité supplémentaire apporte peu. Et aller plus haut obligerait à changer le format d'adresse de 20 octets d'Ethereum, ce que les développeurs ne savent pas bien faire « malgré des années de recherche ». Il a aussi noté que Keccak, la fonction de hachage utilisée par Ethereum, est aujourd'hui jugée très robuste : seule une version réduite à 6 tours a été sérieusement affaiblie, alors que la vraie en compte 24.
+
+!mid_cta
+
+## Ce que cela coûterait
+
+Plus de sécurité, ce sont des données plus lourdes. Buterin écrit que la plupart des composants d'Ethereum grossiraient au maximum de 1,25 fois, et beaucoup pas du tout. Les signatures et les preuves STARK, un type de preuve cryptographique compacte, grossiraient d'environ 1,56 fois. Les preuves STARK pèsent aujourd'hui environ 70 ko et passeraient à environ 87 à 110 ko, toujours sous les 128 ko prévus de longue date par les développeurs. De nombreux hachages passeraient de 32 à 40 octets, selon [The Block](L3). Dans sa publication sur X, Buterin a jugé ce coût « tout à fait absorbable ».
+
+!figure:timeline
+
+## Pas encore une décision
+
+Le message est un argument soumis à la communauté, pas une décision des développeurs principaux d'Ethereum, a souligné [Unchained](L4). Buterin a décrit un chemin progressif : un composant appelé leanVM passerait à des corps mathématiques plus grands d'ici une à deux semaines, une proposition nommée EIP-8288 pourrait être lancée dans environ six mois et, au cours des prochaines années, chaque grande partie d'Ethereum serait reconstruite en visant 160 bits lors de sa prochaine mise à niveau majeure.
+
+## Ce que cela signifie pour les débutants
+
+Rien ne change aujourd'hui pour votre portefeuille ou vos ether, et il n'y a rien à mettre à jour. La proposition porte sur la façon dont Ethereum se prépare à des menaces qui peuvent être lointaines de plusieurs années. Si vous détenez des cryptos, l'essentiel reste valable : gardez votre phrase de récupération hors ligne et secrète, et méfiez-vous de quiconque vous dit de « mettre à niveau » ou de déplacer vos fonds en urgence à cause de cette nouvelle. Si vous débutez et souhaitez acheter de l'ether ou du bitcoin, une plateforme régulée comme [Coinbase](REF) est une option. N'investissez que ce que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Les réactions d'autres chercheurs et développeurs principaux d'Ethereum dans le fil du forum.
+- Le changement de corps de leanVM que Buterin attend d'ici une à deux semaines.
+- L'éventuelle apparition de l'objectif de 160 bits dans les plans de mise à niveau discutés lors des réunions des développeurs principaux.
+
+!soft: Contexte : [l'Ethereum Foundation juge la courbe BN254 désormais insuffisamment sûre](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026)
+
+!end_cta
+
+!disclosure
