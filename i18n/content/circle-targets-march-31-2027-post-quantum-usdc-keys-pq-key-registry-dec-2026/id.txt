@@ -1,0 +1,65 @@
+title: Circle menargetkan 31 Maret 2027 untuk melindungi kunci paling sensitif USDC dari komputer kuantum
+page_title: Circle tetapkan target pascakuantum Maret 2027 untuk kunci USDC
+description: Circle ingin memindahkan kunci yang mengendalikan pencetakan, kustodi, dan administrasi bernilai tinggi USDC ke perlindungan pascakuantum paling lambat 31 Maret 2027, dan berencana meluncurkan registri kunci PQ terbuka minggu ini.
+og_description: Circle mengatakan pemegang USDC dan EURC belum perlu melakukan apa pun. Perusahaan ingin dompet, bursa, dan kustodian siap untuk tanda tangan pascakuantum pada tanggal yang sama.
+label: Keamanan
+summary: Circle, perusahaan di balik stablecoin USDC, mengatakan pada Senin bahwa mereka menargetkan 31 Maret 2027 untuk memperkuat kunci paling sensitifnya dari komputer kuantum di masa depan. Circle juga berencana meluncurkan registri terbuka minggu ini, tempat dompet mana pun bisa mencatat bukti kepemilikan pascakuantum.
+===
+
+Circle, perusahaan penerbit stablecoin USDC, mengatakan pada Senin, 14 Desember, bahwa mereka menargetkan <strong>31 Maret 2027</strong> untuk melindungi kunci kriptografi paling sensitifnya dari serangan komputer kuantum di masa depan. Dalam sebuah [tulisan blog](L1), Chief Product and Technology Officer Nikhil Chandhok mengatakan target itu mencakup kunci yang dipakai untuk "administrasi bernilai tinggi, pencetakan, dan kustodi".
+
+Circle juga mendorong pelaku industri lainnya, termasuk dompet, kustodian, bursa, dan blockchain, untuk siap menghadapi era pascakuantum pada tanggal yang sama.
+
+!takeaways
+- Circle menargetkan 31 Maret 2027 untuk memindahkan kunci paling sensitifnya (pencetakan, kustodi, dan administrasi bernilai tinggi) ke perlindungan pascakuantum.
+- Rencana ini mencakup delapan produk: USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC, dan USYC.
+- Circle berencana meluncurkan "registri kunci PQ" terbuka minggu ini agar dompet yang sudah ada bisa mencatat bukti kepemilikan pascakuantum.
+- Menurut Circle, pemegang USDC dan EURC belum perlu melakukan apa pun.
+
+!figure:fact
+
+## Mengapa komputer kuantum penting bagi kripto
+
+Blockchain dan dompet mengandalkan tanda tangan digital untuk membuktikan siapa memiliki apa. Sebagian besar memakai kriptografi kurva eliptik, yang suatu hari bisa dipecahkan oleh komputer kuantum yang cukup kuat. Mesin seperti itu belum ada saat ini, tetapi industri menghabiskan sebagian besar Desember untuk bersiap. [Coinbase](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026) dan [Binance](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026) sudah mengumumkan rencana pascakuantum masing-masing.
+
+Pada 4 Desember Circle memaparkan rencana bertahap tanpa tanggal pasti. Tulisan hari Senin adalah yang pertama dari serangkaian pembaruan dan menambahkan tenggatnya.
+
+## Apa yang diubah Circle
+
+Circle mengatakan hampir semua kontrak pintarnya, termasuk USDC, dapat ditingkatkan, sehingga Circle bisa menambahkan jenis tanda tangan baru tanpa mengganti token. Circle mengaku bekerja dengan para kriptografer dan mitra "dengan tujuan memigrasikan semua USDC ke kunci yang aman dari kuantum", tetapi, seperti dicatat [CoinMarketCap](L2), tidak memberikan tanggal tersendiri untuk tujuan yang lebih luas itu.
+
+Perusahaan menyebut tiga prinsip yang mereka ikuti dan sarankan kepada pihak lain:
+
+- <strong>Kelincahan kripto:</strong> merancang akun, kontrak, dan sistem kustodi agar skema tanda tangan baru bisa dipasang seiring matangnya standar.
+- <strong>Verifikasi hibrida:</strong> memakai pemeriksaan klasik dan pascakuantum sekaligus untuk operasi penting bernilai tinggi.
+- <strong>Kompatibilitas mundur:</strong> menjaga kontrak pintar yang sudah berjalan tetap berfungsi setelah peralihan.
+
+Di Arc, blockchain milik Circle, jaringan utama sudah memverifikasi SLH-DSA, skema tanda tangan pascakuantum yang distandarkan oleh Institut Standar dan Teknologi Nasional AS (NIST). Circle berencana menambahkan skema kedua, ML-DSA-65.
+
+!figure:timeline
+
+!mid_cta
+
+## Registri kunci PQ
+
+Bagian paling praktis bagi pengguna biasa adalah registri baru. Circle menjelaskan masalahnya begini: sampai blockchain mendukung tanda tangan pascakuantum, sebagian besar akun yang ada tidak bisa pindah ke kunci pascakuantum. Jika tanda tangan klasik suatu hari berhasil dipecahkan, "penyerang dan pemilik asli akan terlihat sama di onchain".
+
+Registri kunci PQ terbuka, yang dijadwalkan "akhir minggu ini", dimaksudkan untuk mengatasi hal itu sejak awal. Akun mana pun, dari dompet self-custody pribadi hingga bursa, cukup menandatangani satu transaksi di jaringan yang didukung untuk membuat catatan kepemilikan pascakuantum yang tahan lama. Circle mengatakan catatan itu akan berlaku untuk aset onchain apa pun dan penerbit, protokol, serta dompet lain bisa mengandalkannya. Circle belum merilis detail lengkap peluncuran maupun daftar jaringan yang didukung.
+
+## Artinya bagi pemula
+
+Jika Anda memegang USDC, tidak ada yang berubah hari ini, dan Circle mengatakan akan menyampaikan panduan apa pun lewat saluran resmi. Berhati-hatilah, karena penipu sering memakai berita keamanan sebagai umpan. Circle mengatakan "tidak akan pernah meminta kunci privat atau frasa pemulihan Anda, termasuk untuk peningkatan pascakuantum". Anggap setiap pesan yang meminta frasa pemulihan Anda sebagai penipuan.
+
+Jika Anda membeli atau menyimpan stablecoin di bursa seperti [Coinbase](REF), bursa yang mengelola kunci untuk Anda. Jika Anda memakai dompet sendiri, panduan kami [Apa itu dompet kripto?](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) menjelaskan perbedaannya. Investasikan hanya uang yang sanggup Anda tanggung kehilangannya. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Peluncuran registri kunci PQ Circle dan blockchain mana saja yang didukung.
+- Apakah dompet, bursa, dan kustodian berkomitmen pada tanggal 31 Maret 2027.
+- Pembaruan berikutnya dalam seri pascakuantum Circle.
+
+!soft: Terkait: [Pengembang Bitcoin Core menjanjikan usulan peningkatan pascakuantum paling lambat akhir Januari 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026)
+
+!end_cta
+
+!disclosure

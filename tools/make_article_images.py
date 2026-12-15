@@ -10710,7 +10710,117 @@ def build_malformed_taproot_dec12():
     ]
 
 
+OCC1214_SLUG = "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026"
+CIRCLEPQ1214_SLUG = "circle-targets-march-31-2027-post-quantum-usdc-keys-pq-key-registry-dec-2026"
+
+
+def build_occ_genius_dec14():
+    """OCC opens GENIUS Act applications and waiver window (OCC NR 2026-115, Bulletins 2026-64/65, Dec. 14, 2026):
+    fact card with the Jan. 18, 2027 compliance date and the up-to-12-month waiver + timeline of key dates
+    (law enacted July 2025; window opens Dec. 14, 2026; effective Jan. 18, 2027; longest waiver to Jan. 2028)."""
+    d = OUT / OCC1214_SLUG
+    fact = make_fact_card(
+        d / "fact-occ-genius-act-jan-18-2027-waiver-12-months",
+        "OCC · GENIUS Act · Dec. 14, 2026",
+        "Jan. 18, 2027",
+        "U.S. payment stablecoin issuers must comply from this date. The OCC now accepts applications and waiver requests; a waiver can last up to 12 months.",
+        footer="Source: OCC News Release 2026-115 and Bulletin 2026-65, Dec. 14, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-genius-act-key-dates-occ",
+        "GENIUS Act: the key dates",
+        [("Jul. 2025", "GENIUS Act enacted", (148, 163, 184)),
+         ("Dec. 14, 2026", "OCC opens applications and waiver requests", ORANGE),
+         ("Jan. 18, 2027", "Law takes effect; issuing without approval generally a crime", (239, 68, 68)),
+         ("Jan. 2028", "Latest end of a 12-month waiver", (59, 130, 246))],
+        footer="Source: OCC Bulletin 2026-65, Dec. 14, 2026",
+        margin=170, wrap_w=235,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: from Jan. 18, 2027, U.S. payment stablecoin issuers must comply with the GENIUS Act; the OCC now accepts applications and waiver requests, and a waiver can last up to 12 months", {
+            "es": "Tarjeta de datos: desde el 18 de enero de 2027 los emisores de stablecoins de pago en EE. UU. deben cumplir la Ley GENIUS; la OCC ya acepta solicitudes y pedidos de exención, y una exención puede durar hasta 12 meses",
+            "pt": "Cartão de dados: a partir de 18 de janeiro de 2027, os emissores de stablecoins de pagamento nos EUA precisam cumprir a Lei GENIUS; o OCC já aceita pedidos de licença e de dispensa, e uma dispensa pode durar até 12 meses",
+            "fr": "Fiche chiffrée : à partir du 18 janvier 2027, les émetteurs de stablecoins de paiement aux États-Unis doivent respecter la loi GENIUS ; l'OCC accepte désormais les demandes d'agrément et de dérogation, et une dérogation peut durer jusqu'à 12 mois",
+            "de": "Faktenkarte: Ab dem 18. Januar 2027 müssen Emittenten von Zahlungs-Stablecoins in den USA den GENIUS Act einhalten; die OCC nimmt jetzt Anträge und Ausnahmeanträge an, eine Ausnahme kann bis zu 12 Monate gelten",
+            "ru": "Карточка с фактами: с 18 января 2027 года эмитенты платёжных стейблкоинов в США обязаны соблюдать закон GENIUS; OCC уже принимает заявки и запросы на освобождение, которое может действовать до 12 месяцев",
+            "tr": "Bilgi kartı: 18 Ocak 2027'den itibaren ABD'deki ödeme stablecoin ihraççıları GENIUS Yasası'na uymak zorunda; OCC artık başvuruları ve muafiyet taleplerini kabul ediyor, bir muafiyet en fazla 12 ay sürebilir",
+            "id": "Kartu fakta: mulai 18 Januari 2027 penerbit stablecoin pembayaran di AS wajib mematuhi GENIUS Act; OCC kini menerima permohonan izin dan permintaan pengecualian, dan pengecualian bisa berlaku hingga 12 bulan",
+            "ja": "ファクトカード：2027年1月18日から米国の決済用ステーブルコイン発行者はGENIUS法の順守が必要。OCCは申請と適用除外の申請の受け付けを開始し、適用除外は最長12カ月",
+            "ko": "팩트 카드: 2027년 1월 18일부터 미국의 결제용 스테이블코인 발행사는 GENIUS법을 지켜야 한다. OCC는 신청과 면제 요청을 받기 시작했으며 면제는 최장 12개월까지 가능하다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="OCC News Release 2026-115 and Bulletin 2026-65, Dec. 14, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: July 2025, the GENIUS Act is enacted; Dec. 14, 2026, the OCC opens applications and waiver requests; Jan. 18, 2027, the law takes effect and issuing without approval is generally a crime; January 2028, the latest end of a 12-month waiver", {
+            "es": "Cronología: julio de 2025, se promulga la Ley GENIUS; 14 de diciembre de 2026, la OCC abre las solicitudes y los pedidos de exención; 18 de enero de 2027, entra en vigor la ley y emitir sin aprobación es en general un delito; enero de 2028, fin más tardío de una exención de 12 meses",
+            "pt": "Linha do tempo: julho de 2025, a Lei GENIUS é sancionada; 14 de dezembro de 2026, o OCC abre os pedidos de licença e de dispensa; 18 de janeiro de 2027, a lei entra em vigor e emitir sem aprovação passa a ser, em geral, crime; janeiro de 2028, prazo final mais longo de uma dispensa de 12 meses",
+            "fr": "Chronologie : juillet 2025, promulgation de la loi GENIUS ; 14 décembre 2026, l'OCC ouvre les demandes d'agrément et de dérogation ; 18 janvier 2027, entrée en vigueur de la loi, émettre sans agrément devient en général un délit ; janvier 2028, fin la plus tardive d'une dérogation de 12 mois",
+            "de": "Zeitleiste: Juli 2025, der GENIUS Act wird erlassen; 14. Dezember 2026, die OCC öffnet Anträge und Ausnahmeanträge; 18. Januar 2027, das Gesetz tritt in Kraft, Ausgabe ohne Genehmigung ist grundsätzlich strafbar; Januar 2028, spätestes Ende einer 12-monatigen Ausnahme",
+            "ru": "Хронология: июль 2025 года, принят закон GENIUS; 14 декабря 2026 года, OCC начинает принимать заявки и запросы на освобождение; 18 января 2027 года, закон вступает в силу, выпуск без одобрения, как правило, преступление; январь 2028 года, самый поздний конец 12-месячного освобождения",
+            "tr": "Zaman çizelgesi: Temmuz 2025, GENIUS Yasası yürürlüğe giriyor; 14 Aralık 2026, OCC başvuruları ve muafiyet taleplerini açıyor; 18 Ocak 2027, yasa yürürlüğe giriyor ve onaysız ihraç genel olarak suç; Ocak 2028, 12 aylık bir muafiyetin en geç bitişi",
+            "id": "Linimasa: Juli 2025, GENIUS Act disahkan; 14 Desember 2026, OCC membuka permohonan izin dan pengecualian; 18 Januari 2027, undang-undang berlaku dan menerbitkan tanpa persetujuan umumnya merupakan tindak pidana; Januari 2028, akhir paling lambat pengecualian 12 bulan",
+            "ja": "時系列：2025年7月、GENIUS法が成立。2026年12月14日、OCCが申請と適用除外の受け付けを開始。2027年1月18日、法律が施行され、承認なしの発行は原則として犯罪に。2028年1月、12カ月の適用除外の最も遅い終了時期",
+            "ko": "타임라인: 2025년 7월 GENIUS법 제정, 2026년 12월 14일 OCC가 신청과 면제 요청 접수 시작, 2027년 1월 18일 법 시행으로 승인 없는 발행은 원칙적으로 범죄, 2028년 1월 12개월 면제의 가장 늦은 종료 시점",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="OCC Bulletin 2026-65, Dec. 14, 2026")},
+    ]
+
+
+def build_circle_pq_dec14():
+    """Circle's post-quantum readiness targets (Circle blog by Nikhil Chandhok, Dec. 14, 2026): fact card with the
+    March 31, 2027 target for the most sensitive keys + timeline (Dec. 4 phased plan; Dec. 14 target; PQ Key Registry
+    later this week; March 31, 2027 target and ecosystem readiness)."""
+    d = OUT / CIRCLEPQ1214_SLUG
+    fact = make_fact_card(
+        d / "fact-circle-march-31-2027-post-quantum-keys",
+        "Circle · post-quantum target · Dec. 14, 2026",
+        "March 31, 2027",
+        "Target to protect Circle's most sensitive keys (high-value administration, minting, custody) across 8 products incl. USDC. Holders: no action needed today.",
+        footer="Source: Circle blog, Dec. 14, 2026",
+    )
+    tl = make_timeline_card(
+        d / "timeline-circle-post-quantum-plan",
+        "Circle's post-quantum plan",
+        [("Dec. 4, 2026", "Circle outlines a phased plan, no date yet", (148, 163, 184)),
+         ("Dec. 14, 2026", "Sets March 31, 2027 target for its most sensitive keys", ORANGE),
+         ("This week", "Open PQ Key Registry due to launch", (45, 212, 191)),
+         ("Mar. 31, 2027", "Target date; Circle urges wallets and exchanges to be ready too", (59, 130, 246))],
+        footer="Source: Circle blog, Dec. 14, 2026",
+        margin=170, wrap_w=235,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Circle targets March 31, 2027 to protect its most sensitive keys, for high-value administration, minting and custody, across eight products including USDC; holders need no action today", {
+            "es": "Tarjeta de datos: Circle se fija el 31 de marzo de 2027 para proteger sus claves más sensibles, de administración de alto valor, emisión y custodia, en ocho productos, incluido USDC; los tenedores no deben hacer nada por ahora",
+            "pt": "Cartão de dados: a Circle mira 31 de março de 2027 para proteger suas chaves mais sensíveis, de administração de alto valor, emissão e custódia, em oito produtos, incluindo o USDC; quem tem a moeda não precisa fazer nada por enquanto",
+            "fr": "Fiche chiffrée : Circle vise le 31 mars 2027 pour protéger ses clés les plus sensibles, d'administration à forte valeur, d'émission et de conservation, sur huit produits dont l'USDC ; les détenteurs n'ont rien à faire pour l'instant",
+            "de": "Faktenkarte: Circle peilt den 31. März 2027 an, um seine sensibelsten Schlüssel für wertvolle Verwaltung, Ausgabe und Verwahrung in acht Produkten einschließlich USDC zu schützen; Inhaber müssen derzeit nichts tun",
+            "ru": "Карточка с фактами: Circle ставит цель к 31 марта 2027 года защитить свои самые важные ключи (администрирование крупных операций, выпуск и хранение) в восьми продуктах, включая USDC; держателям пока ничего делать не нужно",
+            "tr": "Bilgi kartı: Circle, USDC dahil sekiz üründe yüksek değerli yönetim, basım ve saklama için kullanılan en hassas anahtarlarını 31 Mart 2027'ye kadar korumayı hedefliyor; sahiplerin şimdilik bir şey yapması gerekmiyor",
+            "id": "Kartu fakta: Circle menargetkan 31 Maret 2027 untuk melindungi kunci paling sensitifnya, untuk administrasi bernilai tinggi, pencetakan, dan kustodi, di delapan produk termasuk USDC; pemegang belum perlu melakukan apa pun",
+            "ja": "ファクトカード：Circleは2027年3月31日を目標に、USDCを含む8製品で高額の管理、発行、保管に使う最も重要な鍵を保護する。保有者は今のところ対応不要",
+            "ko": "팩트 카드: 서클은 2027년 3월 31일까지 USDC를 포함한 8개 제품에서 고액 관리, 발행, 수탁에 쓰이는 가장 민감한 키를 보호하는 것을 목표로 한다. 보유자는 지금은 아무것도 할 필요가 없다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Circle blog, Dec. 14, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: Dec. 4, 2026, Circle outlines a phased plan without a date; Dec. 14, it sets a March 31, 2027 target for its most sensitive keys; this week, an open PQ Key Registry is due to launch; March 31, 2027, the target date, with wallets and exchanges urged to be ready too", {
+            "es": "Cronología: 4 de diciembre de 2026, Circle presenta un plan por fases sin fecha; 14 de diciembre, fija el 31 de marzo de 2027 para sus claves más sensibles; esta semana, debe lanzarse un registro abierto de claves PQ; 31 de marzo de 2027, fecha objetivo, y Circle pide a billeteras y exchanges estar listos también",
+            "pt": "Linha do tempo: 4 de dezembro de 2026, a Circle apresenta um plano em fases sem data; 14 de dezembro, fixa 31 de março de 2027 para suas chaves mais sensíveis; nesta semana, deve ser lançado um registro aberto de chaves PQ; 31 de março de 2027, data-alvo, e a Circle pede que carteiras e corretoras também estejam prontas",
+            "fr": "Chronologie : 4 décembre 2026, Circle présente un plan par étapes sans date ; 14 décembre, elle fixe le 31 mars 2027 pour ses clés les plus sensibles ; cette semaine, lancement prévu d'un registre ouvert de clés PQ ; 31 mars 2027, date cible, Circle invitant aussi portefeuilles et plateformes à être prêts",
+            "de": "Zeitleiste: 4. Dezember 2026, Circle stellt einen Stufenplan ohne Datum vor; 14. Dezember, Ziel 31. März 2027 für die sensibelsten Schlüssel; diese Woche soll ein offenes PQ-Schlüsselregister starten; 31. März 2027, Zieldatum, Circle fordert auch Wallets und Börsen auf, bereit zu sein",
+            "ru": "Хронология: 4 декабря 2026 года Circle представляет поэтапный план без даты; 14 декабря ставит цель к 31 марта 2027 года для самых важных ключей; на этой неделе должен заработать открытый реестр PQ-ключей; 31 марта 2027 года, целевая дата, к которой Circle призывает подготовиться и кошельки с биржами",
+            "tr": "Zaman çizelgesi: 4 Aralık 2026, Circle tarihsiz, aşamalı bir plan açıklıyor; 14 Aralık, en hassas anahtarları için 31 Mart 2027 hedefini koyuyor; bu hafta açık bir PQ anahtar kaydının başlaması bekleniyor; 31 Mart 2027, hedef tarih, Circle cüzdanların ve borsaların da hazır olmasını istiyor",
+            "id": "Linimasa: 4 Desember 2026, Circle memaparkan rencana bertahap tanpa tanggal; 14 Desember, menetapkan target 31 Maret 2027 untuk kunci paling sensitifnya; minggu ini, registri kunci PQ terbuka dijadwalkan meluncur; 31 Maret 2027, tanggal target, dan Circle meminta dompet serta bursa juga siap",
+            "ja": "時系列：2026年12月4日、Circleが日付なしの段階的計画を公表。12月14日、最も重要な鍵について2027年3月31日の目標を設定。今週、オープンなPQ鍵レジストリを公開予定。2027年3月31日、目標日。ウォレットや取引所にも準備を呼びかけ",
+            "ko": "타임라인: 2026년 12월 4일 서클이 날짜 없는 단계별 계획 발표, 12월 14일 가장 민감한 키에 대해 2027년 3월 31일 목표 설정, 이번 주 공개 PQ 키 레지스트리 출시 예정, 2027년 3월 31일 목표일로 지갑과 거래소에도 대비를 촉구",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Circle blog, Dec. 14, 2026")},
+    ]
+
+
 BUILDERS = {
+    "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026": "occ1214",
+    "circle-targets-march-31-2027-post-quantum-usdc-keys-pq-key-registry-dec-2026": "circlepq1214",
     "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026": "bamboo1214",
     "kraken-launches-onchain-borrow-usdc-loans-against-bitcoin-6-5-percent-dec-2026": "krborrow1214",
     "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": "btcwk1214",
@@ -12302,7 +12412,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "bamboo1214":
+    if key == "occ1214":
+        figs = build_occ_genius_dec14()
+    elif key == "circlepq1214":
+        figs = build_circle_pq_dec14()
+    elif key == "bamboo1214":
         figs = build_bamboo_dec14()
     elif key == "krborrow1214":
         figs = build_kraken_borrow_dec14()

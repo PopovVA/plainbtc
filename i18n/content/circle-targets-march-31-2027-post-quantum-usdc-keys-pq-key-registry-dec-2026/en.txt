@@ -1,0 +1,65 @@
+title: Circle sets March 31, 2027 target to shield USDC's most sensitive keys from quantum computers
+page_title: Circle sets March 2027 post-quantum target for USDC keys
+description: Circle aims to move the keys that control USDC minting, custody and high-value administration to post-quantum protection by March 31, 2027, and plans to launch an open PQ Key Registry this week.
+og_description: Circle says USDC and EURC holders do not need to act today. It wants wallets, exchanges and custodians to be ready for post-quantum signatures by the same date.
+label: Security
+summary: Circle, the company behind the USDC stablecoin, said on Monday it is targeting March 31, 2027 to harden its most sensitive keys against future quantum computers. It also plans to launch an open registry this week where any wallet can record a post-quantum proof of ownership.
+===
+
+Circle, the company that issues the USDC stablecoin, said on Monday, Dec. 14, that it is targeting <strong>March 31, 2027</strong> to protect its most sensitive cryptographic keys against attacks from future quantum computers. In a [blog post](L1), Chief Product and Technology Officer Nikhil Chandhok said the target covers the keys used for "high-value administration, minting, and custody."
+
+Circle also encouraged the rest of the industry, including wallets, custodians, exchanges and blockchains, to aim for post-quantum readiness by the same date.
+
+!takeaways
+- Circle is targeting March 31, 2027 to move its most sensitive keys (minting, custody and high-value administration) to post-quantum protection.
+- The plan covers eight products: USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC and USYC.
+- Circle plans to launch an open "PQ Key Registry" later this week so existing wallets can record a post-quantum proof of ownership.
+- USDC and EURC holders do not need to take any action today, Circle said.
+
+!figure:fact
+
+## Why quantum computers matter for crypto
+
+Blockchains and wallets rely on digital signatures to prove who owns what. Most of them use elliptic curve cryptography, which a powerful enough quantum computer could one day break. No such machine exists today, but the industry has spent much of December preparing. [Coinbase](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026) and [Binance](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026) have both announced their own post-quantum plans.
+
+Circle outlined a phased plan on Dec. 4 without a specific date. Monday's post is the first in a series of updates, and it adds the deadline.
+
+## What Circle is changing
+
+Circle said almost all of its smart contracts, including USDC, are upgradeable, so it can add new kinds of signatures without replacing the token. It said it is working with cryptographers and partners "with the goal to migrate all USDC to pq-safe keys," but, as [CoinMarketCap](L2) noted, it gave no separate date for that wider goal.
+
+The company listed three principles it follows and recommends to others:
+
+- <strong>Crypto-agility:</strong> design accounts, contracts and custody systems so new signature schemes can be swapped in as standards mature.
+- <strong>Hybrid verification:</strong> use classical and post-quantum checks together for critical, high-value operations.
+- <strong>Backwards compatibility:</strong> keep smart contracts that are already deployed working after the switch.
+
+On Arc, Circle's own blockchain, the main network already verifies SLH-DSA, a post-quantum signature scheme standardized by the U.S. National Institute of Standards and Technology (NIST). Circle plans to add a second one, ML-DSA-65.
+
+!figure:timeline
+
+!mid_cta
+
+## The PQ Key Registry
+
+The most practical piece for ordinary users is a new registry. Circle explained the problem this way: until blockchains support post-quantum signing, most existing accounts cannot move to a post-quantum key. If classical signatures were ever broken, "an attacker and the real owner would look the same onchain."
+
+The open PQ Key Registry, due "later this week," is meant to solve that ahead of time. Any account, from a personal self-custody wallet to an exchange, would sign one transaction on a supported chain to create a lasting post-quantum record of ownership. Circle said the records would work for any onchain asset and that other issuers, protocols and wallets could rely on them. It has not yet published the full launch details or the list of supported chains.
+
+## What this means for beginners
+
+If you hold USDC, nothing changes today, and Circle says it will share any guidance through official channels. Be careful, because scammers often use security news as bait. Circle said it "will never ask for your private keys or recovery phrase, including for a post-quantum upgrade." Treat any message that asks for your recovery phrase as a scam.
+
+If you buy or hold stablecoins on an exchange such as [Coinbase](REF), the exchange manages the keys for you. If you use your own wallet, our guide to [custodial vs. self-custody wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) explains the difference. Only invest money you can afford to lose. This is not financial advice.
+
+## What to watch next
+
+- The launch of Circle's PQ Key Registry and which blockchains it supports.
+- Whether wallets, exchanges and custodians commit to the March 31, 2027 date.
+- Further updates in Circle's post-quantum series.
+
+!soft: Related: [Bitcoin Core developers promise post-quantum upgrade proposals by the end of January 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026)
+
+!end_cta
+
+!disclosure

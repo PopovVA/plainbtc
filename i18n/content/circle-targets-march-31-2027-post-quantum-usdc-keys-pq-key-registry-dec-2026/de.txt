@@ -1,0 +1,65 @@
+title: Circle will die sensibelsten USDC-Schlüssel bis 31. März 2027 vor Quantencomputern schützen
+page_title: Circle setzt März 2027 als Post-Quanten-Ziel für USDC-Schlüssel
+description: Circle will die Schlüssel, die Ausgabe, Verwahrung und wertvolle Verwaltung von USDC steuern, bis zum 31. März 2027 auf Post-Quanten-Schutz umstellen und plant noch diese Woche ein offenes PQ-Schlüsselregister.
+og_description: Laut Circle müssen Inhaber von USDC und EURC derzeit nichts tun. Das Unternehmen will, dass Wallets, Börsen und Verwahrer bis zum selben Datum für Post-Quanten-Signaturen bereit sind.
+label: Sicherheit
+summary: Circle, das Unternehmen hinter dem Stablecoin USDC, hat am Montag den 31. März 2027 als Ziel genannt, um seine sensibelsten Schlüssel gegen künftige Quantencomputer abzusichern. Noch diese Woche soll ein offenes Register starten, in dem jede Wallet einen Post-Quanten-Eigentumsnachweis hinterlegen kann.
+===
+
+Circle, das Unternehmen, das den Stablecoin USDC ausgibt, hat am Montag, 14. Dezember, den <strong>31. März 2027</strong> als Ziel genannt, um seine sensibelsten kryptografischen Schlüssel vor Angriffen künftiger Quantencomputer zu schützen. In einem [Blogbeitrag](L1) schrieb Produkt- und Technologiechef Nikhil Chandhok, das Ziel umfasse die Schlüssel für „wertvolle Verwaltung, Ausgabe und Verwahrung“.
+
+Circle rief zudem den Rest der Branche, darunter Wallets, Verwahrer, Börsen und Blockchains, dazu auf, bis zum selben Datum für die Post-Quanten-Ära bereit zu sein.
+
+!takeaways
+- Circle will seine sensibelsten Schlüssel (Ausgabe, Verwahrung und wertvolle Verwaltung) bis zum 31. März 2027 auf Post-Quanten-Schutz umstellen.
+- Der Plan umfasst acht Produkte: USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC und USYC.
+- Circle will noch diese Woche ein offenes „PQ-Schlüsselregister“ starten, in dem bestehende Wallets einen Post-Quanten-Eigentumsnachweis hinterlegen können.
+- Inhaber von USDC und EURC müssen laut Circle derzeit nichts tun.
+
+!figure:fact
+
+## Warum Quantencomputer für Krypto wichtig sind
+
+Blockchains und Wallets nutzen digitale Signaturen, um zu beweisen, wem was gehört. Die meisten setzen auf Elliptische-Kurven-Kryptografie, die ein ausreichend leistungsfähiger Quantencomputer eines Tages knacken könnte. Eine solche Maschine gibt es heute nicht, aber die Branche hat einen großen Teil des Dezembers mit Vorbereitungen verbracht. [Coinbase](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026) und [Binance](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026) haben bereits eigene Post-Quanten-Pläne angekündigt.
+
+Circle hatte am 4. Dezember einen Stufenplan ohne konkretes Datum vorgestellt. Der Beitrag vom Montag ist der erste einer Reihe von Updates und nennt nun die Frist.
+
+## Was Circle ändert
+
+Fast alle Smart Contracts von Circle, auch der von USDC, lassen sich laut Unternehmen aktualisieren. Circle kann also neue Signaturarten einführen, ohne den Token zu ersetzen. Man arbeite mit Kryptografen und Partnern „mit dem Ziel, alle USDC auf quantensichere Schlüssel umzustellen“, nannte dafür aber, wie [CoinMarketCap](L2) anmerkte, kein eigenes Datum.
+
+Das Unternehmen nannte drei Grundsätze, die es befolgt und anderen empfiehlt:
+
+- <strong>Krypto-Agilität:</strong> Konten, Verträge und Verwahrsysteme so bauen, dass neue Signaturverfahren eingesetzt werden können, sobald Standards ausgereift sind.
+- <strong>Hybride Prüfung:</strong> bei kritischen, wertvollen Vorgängen klassische und Post-Quanten-Prüfungen gemeinsam einsetzen.
+- <strong>Abwärtskompatibilität:</strong> bereits eingesetzte Smart Contracts sollen nach der Umstellung weiter funktionieren.
+
+Auf Arc, Circles eigener Blockchain, prüft das Hauptnetz bereits SLH-DSA, ein vom US-amerikanischen National Institute of Standards and Technology (NIST) standardisiertes Post-Quanten-Signaturverfahren. Circle plant ein zweites, ML-DSA-65.
+
+!figure:timeline
+
+!mid_cta
+
+## Das PQ-Schlüsselregister
+
+Der praktischste Teil für normale Nutzer ist ein neues Register. Circle beschreibt das Problem so: Solange Blockchains keine Post-Quanten-Signaturen unterstützen, können die meisten bestehenden Konten nicht auf einen Post-Quanten-Schlüssel umziehen. Würden klassische Signaturen je geknackt, „sähen ein Angreifer und der echte Eigentümer onchain gleich aus“.
+
+Das offene PQ-Schlüsselregister, das „später in dieser Woche“ starten soll, soll dieses Problem im Voraus lösen. Jedes Konto, von der privaten Self-Custody-Wallet bis zur Börse, würde eine Transaktion auf einer unterstützten Chain signieren und so einen dauerhaften Post-Quanten-Eigentumsnachweis anlegen. Laut Circle sollen die Einträge für jeden Onchain-Vermögenswert gelten, und andere Emittenten, Protokolle und Wallets könnten sich darauf stützen. Alle Details zum Start und die Liste der unterstützten Chains hat Circle noch nicht veröffentlicht.
+
+## Was das für Einsteiger bedeutet
+
+Wenn Sie USDC halten, ändert sich heute nichts, und Circle will Hinweise über offizielle Kanäle teilen. Seien Sie vorsichtig, denn Betrüger nutzen Sicherheitsnachrichten oft als Köder. Circle erklärte, man werde „niemals nach Ihren privaten Schlüsseln oder Ihrer Wiederherstellungsphrase fragen, auch nicht für ein Post-Quanten-Upgrade“. Behandeln Sie jede Nachricht, die nach Ihrer Wiederherstellungsphrase fragt, als Betrug.
+
+Wenn Sie Stablecoins über eine Börse wie [Coinbase](REF) kaufen oder halten, verwaltet die Börse die Schlüssel für Sie. Wenn Sie eine eigene Wallet nutzen, erklärt unser Ratgeber [Was ist eine Krypto-Wallet?](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) den Unterschied. Investieren Sie nur Geld, dessen Verlust Sie verkraften können. Dies ist keine Finanzberatung.
+
+## Worauf man jetzt achten sollte
+
+- Den Start von Circles PQ-Schlüsselregister und welche Blockchains es unterstützt.
+- Ob sich Wallets, Börsen und Verwahrer auf den 31. März 2027 festlegen.
+- Weitere Updates aus Circles Post-Quanten-Reihe.
+
+!soft: Passend dazu: [Bitcoin-Core-Entwickler versprechen Vorschläge für ein Post-Quanten-Upgrade bis Ende Januar 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026)
+
+!end_cta
+
+!disclosure

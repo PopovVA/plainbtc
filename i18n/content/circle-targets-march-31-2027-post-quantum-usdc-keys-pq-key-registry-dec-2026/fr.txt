@@ -1,0 +1,65 @@
+title: Circle vise le 31 mars 2027 pour protéger des ordinateurs quantiques les clés les plus sensibles de l'USDC
+page_title: Circle fixe mars 2027 comme objectif post-quantique pour les clés de l'USDC
+description: Circle veut faire passer à une protection post-quantique, d'ici le 31 mars 2027, les clés qui contrôlent l'émission, la conservation et l'administration à forte valeur de l'USDC, et prévoit de lancer cette semaine un registre ouvert de clés PQ.
+og_description: Circle indique que les détenteurs d'USDC et d'EURC n'ont rien à faire pour l'instant. L'entreprise veut que portefeuilles, plateformes et dépositaires soient prêts pour les signatures post-quantiques à la même date.
+label: Sécurité
+summary: Circle, l'entreprise derrière le stablecoin USDC, a annoncé lundi viser le 31 mars 2027 pour renforcer ses clés les plus sensibles face aux futurs ordinateurs quantiques. Elle prévoit aussi de lancer cette semaine un registre ouvert où tout portefeuille pourra enregistrer une preuve de propriété post-quantique.
+===
+
+Circle, l'entreprise qui émet le stablecoin USDC, a annoncé le lundi 14 décembre qu'elle vise le <strong>31 mars 2027</strong> pour protéger ses clés cryptographiques les plus sensibles contre les attaques de futurs ordinateurs quantiques. Dans un [billet de blog](L1), son directeur produit et technologie, Nikhil Chandhok, précise que l'objectif couvre les clés utilisées pour « l'administration à forte valeur, l'émission et la conservation ».
+
+Circle a aussi encouragé le reste du secteur, y compris les portefeuilles, les dépositaires, les plateformes d'échange et les blockchains, à viser la même date pour être prêts.
+
+!takeaways
+- Circle vise le 31 mars 2027 pour faire passer ses clés les plus sensibles (émission, conservation et administration à forte valeur) à une protection post-quantique.
+- Le plan couvre huit produits : USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC et USYC.
+- Circle prévoit de lancer dès cette semaine un « registre de clés PQ » ouvert pour que les portefeuilles existants enregistrent une preuve de propriété post-quantique.
+- Les détenteurs d'USDC et d'EURC n'ont rien à faire pour l'instant, selon Circle.
+
+!figure:fact
+
+## Pourquoi les ordinateurs quantiques comptent pour la crypto
+
+Les blockchains et les portefeuilles s'appuient sur des signatures numériques pour prouver qui possède quoi. La plupart utilisent la cryptographie sur courbes elliptiques, qu'un ordinateur quantique assez puissant pourrait un jour casser. Une telle machine n'existe pas aujourd'hui, mais le secteur a passé une bonne partie de décembre à se préparer. [Coinbase](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026) et [Binance](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026) ont déjà annoncé leurs propres plans post-quantiques.
+
+Circle avait présenté le 4 décembre un plan par étapes, sans date précise. Le billet de lundi est le premier d'une série de points d'étape et ajoute l'échéance.
+
+## Ce que Circle change
+
+Circle indique que presque tous ses contrats intelligents, y compris celui de l'USDC, peuvent être mis à niveau : elle peut donc ajouter de nouveaux types de signatures sans remplacer le jeton. L'entreprise dit travailler avec des cryptographes et des partenaires « dans le but de migrer tout l'USDC vers des clés résistantes au quantique », mais, comme l'a relevé [CoinMarketCap](L2), elle n'a pas donné de date distincte pour cet objectif plus large.
+
+L'entreprise a cité trois principes qu'elle applique et recommande aux autres :
+
+- <strong>Agilité cryptographique :</strong> concevoir comptes, contrats et systèmes de conservation pour pouvoir adopter de nouveaux schémas de signature à mesure que les normes mûrissent.
+- <strong>Vérification hybride :</strong> combiner contrôles classiques et post-quantiques pour les opérations critiques et à forte valeur.
+- <strong>Rétrocompatibilité :</strong> faire en sorte que les contrats intelligents déjà déployés continuent de fonctionner après la transition.
+
+Sur Arc, la blockchain de Circle, le réseau principal vérifie déjà SLH-DSA, un schéma de signature post-quantique normalisé par l'Institut national des normes et de la technologie américain (NIST). Circle prévoit d'en ajouter un second, ML-DSA-65.
+
+!figure:timeline
+
+!mid_cta
+
+## Le registre de clés PQ
+
+L'élément le plus concret pour les utilisateurs ordinaires est un nouveau registre. Circle a expliqué le problème ainsi : tant que les blockchains ne prennent pas en charge les signatures post-quantiques, la plupart des comptes existants ne peuvent pas passer à une clé post-quantique. Si les signatures classiques étaient un jour cassées, « un attaquant et le véritable propriétaire paraîtraient identiques sur la chaîne ».
+
+Le registre ouvert de clés PQ, attendu « plus tard cette semaine », doit régler ce problème à l'avance. N'importe quel compte, d'un portefeuille personnel en auto-conservation à une plateforme d'échange, signerait une transaction sur une chaîne prise en charge pour créer une trace post-quantique durable de sa propriété. Circle dit que ces enregistrements fonctionneraient pour tout actif sur la chaîne et que d'autres émetteurs, protocoles et portefeuilles pourraient s'y fier. Elle n'a pas encore publié tous les détails du lancement ni la liste des chaînes prises en charge.
+
+## Ce que cela signifie pour les débutants
+
+Si vous détenez de l'USDC, rien ne change aujourd'hui, et Circle dit qu'elle communiquera toute consigne par ses canaux officiels. Méfiez-vous, car les escrocs se servent souvent de l'actualité de la sécurité comme appât. Circle a déclaré qu'elle « ne vous demandera jamais vos clés privées ni votre phrase de récupération, y compris pour une mise à niveau post-quantique ». Considérez tout message qui vous demande votre phrase de récupération comme une arnaque.
+
+Si vous achetez ou conservez des stablecoins sur une plateforme comme [Coinbase](REF), la plateforme gère les clés pour vous. Si vous utilisez votre propre portefeuille, notre guide [Qu'est-ce qu'un portefeuille crypto ?](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) explique la différence. N'investissez que l'argent que vous pouvez vous permettre de perdre. Ceci n'est pas un conseil financier.
+
+## À surveiller
+
+- Le lancement du registre de clés PQ de Circle et les blockchains qu'il prendra en charge.
+- L'engagement éventuel des portefeuilles, plateformes et dépositaires sur la date du 31 mars 2027.
+- Les prochains points d'étape de la série post-quantique de Circle.
+
+!soft: À lire aussi : [Des développeurs de Bitcoin Core promettent des propositions de mise à niveau post-quantique d'ici fin janvier 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026)
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,65 @@
+title: Circle, USDC'nin en hassas anahtarlarını kuantum bilgisayarlara karşı korumak için 31 Mart 2027'yi hedefliyor
+page_title: Circle, USDC anahtarları için Mart 2027 kuantum sonrası hedefini koydu
+description: Circle, USDC'nin basımını, saklamasını ve yüksek değerli yönetimini kontrol eden anahtarları 31 Mart 2027'ye kadar kuantum sonrası korumaya geçirmeyi ve bu hafta açık bir PQ anahtar kaydı başlatmayı planlıyor.
+og_description: Circle, USDC ve EURC sahiplerinin şimdilik bir şey yapması gerekmediğini söylüyor. Şirket, cüzdanların, borsaların ve saklama kuruluşlarının aynı tarihe kadar kuantum sonrası imzalara hazır olmasını istiyor.
+label: Güvenlik
+summary: USDC stablecoin'inin arkasındaki şirket Circle, en hassas anahtarlarını gelecekteki kuantum bilgisayarlara karşı güçlendirmek için 31 Mart 2027'yi hedeflediğini pazartesi günü açıkladı. Şirket bu hafta, her cüzdanın kuantum sonrası bir sahiplik kanıtı kaydedebileceği açık bir kayıt sistemi de başlatmayı planlıyor.
+===
+
+USDC stablecoin'ini çıkaran Circle, 14 Aralık Pazartesi günü, en hassas kriptografik anahtarlarını gelecekteki kuantum bilgisayarların saldırılarına karşı korumak için <strong>31 Mart 2027</strong>'yi hedeflediğini açıkladı. Ürün ve teknoloji direktörü Nikhil Chandhok, bir [blog yazısında](L1) hedefin "yüksek değerli yönetim, basım ve saklama" için kullanılan anahtarları kapsadığını söyledi.
+
+Circle, cüzdanlar, saklama kuruluşları, borsalar ve blokzincirler dahil sektörün geri kalanını da aynı tarihe kadar kuantum sonrası döneme hazır olmaya çağırdı.
+
+!takeaways
+- Circle, en hassas anahtarlarını (basım, saklama ve yüksek değerli yönetim) 31 Mart 2027'ye kadar kuantum sonrası korumaya geçirmeyi hedefliyor.
+- Plan sekiz ürünü kapsıyor: USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC ve USYC.
+- Circle, mevcut cüzdanların kuantum sonrası bir sahiplik kanıtı kaydedebilmesi için bu hafta açık bir "PQ anahtar kaydı" başlatmayı planlıyor.
+- Circle'a göre USDC ve EURC sahiplerinin şimdilik bir şey yapması gerekmiyor.
+
+!figure:fact
+
+## Kuantum bilgisayarlar kripto için neden önemli
+
+Blokzincirler ve cüzdanlar, neyin kime ait olduğunu kanıtlamak için dijital imzalara dayanır. Çoğu, yeterince güçlü bir kuantum bilgisayarın bir gün kırabileceği eliptik eğri kriptografisini kullanır. Bugün böyle bir makine yok, ancak sektör aralık ayının büyük bölümünü hazırlıkla geçirdi. [Coinbase](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026) ve [Binance](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026) kendi kuantum sonrası planlarını açıkladı.
+
+Circle, 4 Aralık'ta belirli bir tarih vermeden aşamalı bir plan duyurmuştu. Pazartesi günkü yazı bir dizi güncellemenin ilki ve son tarihi ekliyor.
+
+## Circle neyi değiştiriyor
+
+Circle, USDC dahil akıllı sözleşmelerinin neredeyse tamamının güncellenebilir olduğunu, dolayısıyla tokeni değiştirmeden yeni imza türleri ekleyebileceğini söyledi. Şirket, kriptograflar ve ortaklarla "tüm USDC'yi kuantuma dayanıklı anahtarlara taşıma hedefiyle" çalıştığını belirtti, ancak [CoinMarketCap](L2)'in de belirttiği gibi bu daha geniş hedef için ayrı bir tarih vermedi.
+
+Şirket, kendisinin uyguladığı ve başkalarına önerdiği üç ilkeyi sıraladı:
+
+- <strong>Kripto çevikliği:</strong> hesapları, sözleşmeleri ve saklama sistemlerini, standartlar olgunlaştıkça yeni imza şemalarına geçilebilecek şekilde tasarlamak.
+- <strong>Hibrit doğrulama:</strong> kritik ve yüksek değerli işlemlerde klasik ve kuantum sonrası kontrolleri birlikte kullanmak.
+- <strong>Geriye dönük uyumluluk:</strong> zaten devrede olan akıllı sözleşmelerin geçişten sonra da çalışmasını sağlamak.
+
+Circle'ın kendi blokzinciri Arc'ta ana ağ, ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından standartlaştırılmış bir kuantum sonrası imza şeması olan SLH-DSA'yı zaten doğruluyor. Circle ikinci bir şema olan ML-DSA-65'i eklemeyi planlıyor.
+
+!figure:timeline
+
+!mid_cta
+
+## PQ anahtar kaydı
+
+Sıradan kullanıcılar için en pratik parça yeni bir kayıt sistemi. Circle sorunu şöyle açıkladı: blokzincirler kuantum sonrası imzaları desteklemedikçe mevcut hesapların çoğu kuantum sonrası bir anahtara geçemez. Klasik imzalar bir gün kırılırsa "bir saldırgan ile gerçek sahip zincir üzerinde aynı görünür".
+
+"Bu haftanın ilerleyen günlerinde" açılması beklenen açık PQ anahtar kaydı, bu sorunu önceden çözmeyi amaçlıyor. Kişisel bir kendi saklama cüzdanından bir borsaya kadar her hesap, desteklenen bir zincirde tek bir işlem imzalayarak kalıcı, kuantum sonrası bir sahiplik kaydı oluşturacak. Circle, bu kayıtların zincir üzerindeki her varlık için geçerli olacağını ve diğer ihraççıların, protokollerin ve cüzdanların bunlara güvenebileceğini söyledi. Lansmanın tüm ayrıntılarını ve desteklenen zincirlerin listesini henüz yayımlamadı.
+
+## Yeni başlayanlar için ne anlama geliyor
+
+USDC tutuyorsanız bugün hiçbir şey değişmiyor; Circle her türlü yönlendirmeyi resmi kanallardan paylaşacağını söylüyor. Dikkatli olun, çünkü dolandırıcılar güvenlik haberlerini sık sık yem olarak kullanır. Circle, "kuantum sonrası bir yükseltme için bile olsa özel anahtarlarınızı ya da kurtarma ifadenizi asla istemeyeceğini" söyledi. Kurtarma ifadenizi isteyen her mesajı dolandırıcılık olarak görün.
+
+Stablecoin'leri [Coinbase](REF) gibi bir borsada alıyor ya da tutuyorsanız anahtarları sizin yerinize borsa yönetir. Kendi cüzdanınızı kullanıyorsanız [Kripto cüzdanı nedir?](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) rehberimiz farkı anlatıyor. Yalnızca kaybetmeyi göze alabileceğiniz parayla yatırım yapın. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neyi izlemeli
+
+- Circle'ın PQ anahtar kaydının açılışı ve hangi blokzincirleri desteklediği.
+- Cüzdanların, borsaların ve saklama kuruluşlarının 31 Mart 2027 tarihine bağlı kalıp kalmayacağı.
+- Circle'ın kuantum sonrası serisindeki yeni güncellemeler.
+
+!soft: İlgili: [Bitcoin Core geliştiricileri kuantum sonrası yükseltme önerilerini Ocak 2027 sonuna kadar hazırlamayı vaat etti](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026)
+
+!end_cta
+
+!disclosure

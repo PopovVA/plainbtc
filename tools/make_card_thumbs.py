@@ -7383,7 +7383,94 @@ def thumb_kraken_onchain_borrow():
     ], "note": "Editorial diagram by PlainBTC from Kraken's announcement; icon for identification only, no endorsement implied."}
 
 
+OCC_SEAL_SVG = "https://upload.wikimedia.org/wikipedia/commons/a/a0/Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg"
+USDC_LOGO_SVG = "https://upload.wikimedia.org/wikipedia/commons/4/4a/Circle_USDC_Logo.svg"
+
+
+def thumb_occ_genius_applications_dec14():
+    """Parchment 'license window open' board for the OCC's GENIUS Act application and waiver window (OCC NR 2026-115,
+    Bulletin 2026-65, Dec. 14, 2026): OCC seal (Wikimedia Commons, U.S. government work, public domain), an 'OPEN'
+    window stamp and tiles with Dec. 14 window, Jan. 18, 2027 effective date, waiver up to 12 months, 90 days after
+    denial."""
+    seal = Image.open(fetch(OCC_SEAL_SVG, CACHE / "occ-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(250, 245, 230), bottom=(232, 222, 196))
+    d = Draw(base)
+    green, ink, mute, red, gold = (20, 83, 45), (28, 25, 23), (87, 83, 78), (185, 28, 28), (161, 98, 7)
+    paste_contain(base, seal, (20, 20, 112, 112), pad=0)
+    d = Draw(base)
+    d.text((146, 24), "OCC \u00b7 GENIUS ACT \u00b7 DEC. 14, 2026", font=font(FONT_B, 11), fill=green)
+    d.text((146, 42), "Stablecoin license window", font=font(FONT_B, 22), fill=ink)
+    d.text((146, 72), "is now open", font=font(FONT_B, 22), fill=ink)
+    d.rounded_rectangle([146, 104, 290, 128], radius=6, outline=green, width=2)
+    d.text((218, 116), "APPLICATIONS + WAIVERS", font=font(FONT_B, 8), fill=green, anchor="mm")
+    tiles = [("WINDOW OPENED", "Dec. 14, 2026", green), ("LAW TAKES EFFECT", "Jan. 18, 2027", red),
+             ("WAIVER FOR ISSUERS", "Up to 12 months", gold), ("IF APPLICATION DENIED", "Waiver ends in 90 days", ink)]
+    for i, (k, v, col) in enumerate(tiles):
+        x, y = 20 + (i % 2) * 304, 146 + (i // 2) * 76
+        d.rounded_rectangle([x, y, x + 292, y + 66], radius=10, fill=(255, 252, 243), outline=(205, 190, 150), width=1)
+        d.text((x + 12, y + 10), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 12, y + 28), v, font=font(FONT_B, 20 if len(v) < 16 else 16), fill=col)
+    d.text((20, 306), "From Jan. 18, 2027, issuing a payment stablecoin in the U.S. without approval generally carries criminal penalties.", font=font(FONT_R, 9), fill=mute)
+    d.text((20, 324), "Source: OCC News Release 2026-115, Bulletin 2026-65 (Dec. 14, 2026). Seal: Wikimedia Commons (public domain)", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "credit": "OCC seal via Wikimedia Commons"},
+        {"file": "OCC News Release 2026-115 (Dec. 14, 2026)", "license": "Facts cited", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html", "credit": "OCC"},
+        {"file": "OCC Bulletin 2026-65 (Dec. 14, 2026)", "license": "Facts cited", "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html", "credit": "OCC"},
+    ], "note": "Editorial board by PlainBTC from OCC publications; seal shown for identification, no endorsement implied."}
+
+
+def thumb_circle_pq_target_dec14():
+    """Deep-teal 'quantum shield' board for Circle's post-quantum readiness targets (Circle blog, Dec. 14, 2026):
+    Circle USDC logo (Wikimedia Commons, identification only), a shield over a key, the March 31, 2027 target, the
+    eight products covered and the PQ Key Registry due this week."""
+    usdc = Image.open(fetch(USDC_LOGO_SVG, CACHE / "circle-usdc-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(8, 47, 73), bottom=(3, 16, 30))
+    d = Draw(base)
+    ink, mute, cyan, blue, amber = (236, 254, 255), (148, 190, 210), (34, 211, 238), (59, 130, 246), (251, 191, 36)
+    # quantum dots grid
+    for gx in range(330, 630, 22):
+        for gy in range(14, 150, 22):
+            d.ellipse([gx - 1, gy - 1, gx + 1, gy + 1], fill=(30, 90, 120))
+    paste_contain(base, usdc, (22, 18, 52, 52), pad=0)
+    d = Draw(base)
+    d.text((86, 20), "CIRCLE \u00b7 USDC \u00b7 POST-QUANTUM", font=font(FONT_B, 11), fill=cyan)
+    d.text((86, 38), "Quantum-safe keys target", font=font(FONT_B, 20), fill=ink)
+    # shield with key
+    sx, sy = 70, 92
+    d.polygon([(sx, sy), (sx + 50, sy + 14), (sx + 50, sy + 60), (sx, sy + 96), (sx - 50, sy + 60), (sx - 50, sy + 14)], fill=(14, 70, 100), outline=cyan)
+    d.ellipse([sx - 14, sy + 26, sx + 6, sy + 46], outline=amber, width=4)
+    d.line([(sx + 6, sy + 36), (sx + 30, sy + 36)], fill=amber, width=4)
+    d.line([(sx + 22, sy + 36), (sx + 22, sy + 46)], fill=amber, width=3)
+    d.rounded_rectangle([140, 86, 420, 186], radius=14, fill=(6, 30, 50), outline=cyan, width=2)
+    d.text((156, 96), "TARGET FOR MOST SENSITIVE KEYS", font=font(FONT_B, 9), fill=mute)
+    d.text((156, 114), "March 31, 2027", font=font(FONT_B, 30), fill=ink)
+    d.text((156, 160), "minting \u00b7 custody \u00b7 high-value admin", font=font(FONT_R, 10), fill=cyan)
+    d.rounded_rectangle([434, 86, 622, 186], radius=14, fill=(6, 30, 50), outline=(60, 110, 140), width=1)
+    d.text((448, 96), "THIS WEEK", font=font(FONT_B, 9), fill=mute)
+    d.text((448, 114), "PQ Key", font=font(FONT_B, 20), fill=amber)
+    d.text((448, 138), "Registry", font=font(FONT_B, 20), fill=amber)
+    d.text((448, 166), "proof of ownership", font=font(FONT_R, 10), fill=mute)
+    prods = ["USDC", "EURC", "Arc", "CCTP", "Gateway", "Circle Mint", "cirBTC", "USYC"]
+    x, y = 22, 214
+    d.text((22, 198), "8 PRODUCTS COVERED", font=font(FONT_B, 9), fill=mute)
+    for p in prods:
+        w = int(d.textlength(p, font=font(FONT_B, 12))) + 22
+        if x + w > 622:
+            x, y = 22, y + 34
+        d.rounded_rectangle([x, y, x + w, y + 26], radius=13, fill=(12, 56, 86), outline=blue, width=1)
+        d.text((x + w / 2, y + 13), p, font=font(FONT_B, 12), fill=ink, anchor="mm")
+        x += w + 8
+    d.text((22, 296), "USDC and EURC holders: no action required today. Circle will never ask for your recovery phrase.", font=font(FONT_R, 10), fill=(165, 243, 252))
+    d.text((22, 322), "Source: Circle blog (Nikhil Chandhok), Dec. 14, 2026. Logo: Circle USDC via Wikimedia Commons, identification only", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Circle_USDC_Logo.svg", "license": "Trademark of Circle Internet Group, used for identification only", "url": "https://commons.wikimedia.org/wiki/File:Circle_USDC_Logo.svg", "credit": "Circle USDC logo via Wikimedia Commons"},
+        {"file": "Circle's Post-Quantum Readiness Targets (Dec. 14, 2026)", "license": "Facts cited", "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets", "credit": "Circle"},
+    ], "note": "Editorial board by PlainBTC from Circle's announcement; logo for identification only, no endorsement implied."}
+
+
 BUILDERS = {
+    "occ-opens-genius-act-stablecoin-applications-waivers-before-jan-18-dec-2026": thumb_occ_genius_applications_dec14,
+    "circle-targets-march-31-2027-post-quantum-usdc-keys-pq-key-registry-dec-2026": thumb_circle_pq_target_dec14,
     "bamboo-crypto-app-enters-administration-10579-customers-unsecured-creditors-dec-2026": thumb_bamboo_administration,
     "kraken-launches-onchain-borrow-usdc-loans-against-bitcoin-6-5-percent-dec-2026": thumb_kraken_onchain_borrow,
     "bitcoin-ends-nine-week-losing-streak-first-weekly-gain-since-september-dec-2026": thumb_btc_weekly_streak_ends,

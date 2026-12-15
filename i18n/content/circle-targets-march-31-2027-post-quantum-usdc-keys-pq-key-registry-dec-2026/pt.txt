@@ -1,0 +1,65 @@
+title: Circle fixa 31 de março de 2027 como meta para proteger dos computadores quânticos as chaves mais sensíveis do USDC
+page_title: Circle fixa março de 2027 como meta pós-quântica para as chaves do USDC
+description: A Circle quer levar para uma proteção pós-quântica, até 31 de março de 2027, as chaves que controlam a emissão, a custódia e a administração de alto valor do USDC, e planeja lançar nesta semana um registro aberto de chaves PQ.
+og_description: A Circle diz que quem tem USDC e EURC não precisa fazer nada por enquanto. Ela quer que carteiras, corretoras e custodiantes estejam prontos para assinaturas pós-quânticas na mesma data.
+label: Segurança
+summary: A Circle, empresa por trás da stablecoin USDC, disse na segunda-feira que mira 31 de março de 2027 para blindar suas chaves mais sensíveis contra futuros computadores quânticos. Ela também planeja lançar nesta semana um registro aberto em que qualquer carteira poderá gravar uma prova pós-quântica de propriedade.
+===
+
+A Circle, empresa que emite a stablecoin USDC, disse na segunda-feira, 14 de dezembro, que mira <strong>31 de março de 2027</strong> para proteger suas chaves criptográficas mais sensíveis contra ataques de futuros computadores quânticos. Em um [post no blog](L1), o diretor de produto e tecnologia, Nikhil Chandhok, disse que a meta cobre as chaves usadas para "administração de alto valor, emissão e custódia".
+
+A Circle também incentivou o restante do setor, incluindo carteiras, custodiantes, corretoras e blockchains, a se preparar para a era pós-quântica na mesma data.
+
+!takeaways
+- A Circle mira 31 de março de 2027 para levar suas chaves mais sensíveis (emissão, custódia e administração de alto valor) para uma proteção pós-quântica.
+- O plano cobre oito produtos: USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC e USYC.
+- A Circle planeja lançar ainda nesta semana um "registro de chaves PQ" aberto para que carteiras existentes gravem uma prova pós-quântica de propriedade.
+- Quem tem USDC e EURC não precisa fazer nada por enquanto, segundo a Circle.
+
+!figure:fact
+
+## Por que computadores quânticos importam para cripto
+
+Blockchains e carteiras usam assinaturas digitais para provar quem é dono de quê. A maioria delas usa criptografia de curva elíptica, que um computador quântico suficientemente poderoso poderia quebrar um dia. Essa máquina não existe hoje, mas o setor passou boa parte de dezembro se preparando. A [Coinbase](/articles/coinbase-quantum-roadmap-all-stored-bitcoin-resistant-by-jan-19-dec-2026) e a [Binance](/articles/binance-post-quantum-cold-wallet-migration-10-million-support-program-dec-2026) já anunciaram seus próprios planos pós-quânticos.
+
+A Circle apresentou em 4 de dezembro um plano em fases, sem data específica. O post de segunda-feira é o primeiro de uma série de atualizações e acrescenta o prazo.
+
+## O que a Circle está mudando
+
+A Circle disse que quase todos os seus contratos inteligentes, incluindo o do USDC, podem ser atualizados, então ela pode adicionar novos tipos de assinatura sem substituir o token. A empresa afirmou que trabalha com criptógrafos e parceiros "com o objetivo de migrar todo o USDC para chaves seguras contra computação quântica", mas, como observou o [CoinMarketCap](L2), não deu uma data separada para esse objetivo mais amplo.
+
+A empresa listou três princípios que segue e recomenda aos outros:
+
+- <strong>Agilidade criptográfica:</strong> projetar contas, contratos e sistemas de custódia para que novos esquemas de assinatura possam entrar à medida que os padrões amadurecem.
+- <strong>Verificação híbrida:</strong> usar ao mesmo tempo checagens clássicas e pós-quânticas em operações críticas e de alto valor.
+- <strong>Compatibilidade retroativa:</strong> manter funcionando, depois da troca, os contratos inteligentes que já estão no ar.
+
+Na Arc, a blockchain própria da Circle, a rede principal já verifica o SLH-DSA, um esquema de assinatura pós-quântico padronizado pelo Instituto Nacional de Padrões e Tecnologia dos EUA (NIST). A Circle planeja adicionar um segundo, o ML-DSA-65.
+
+!figure:timeline
+
+!mid_cta
+
+## O registro de chaves PQ
+
+A parte mais prática para o usuário comum é um novo registro. A Circle explicou o problema assim: até que as blockchains aceitem assinaturas pós-quânticas, a maioria das contas existentes não consegue migrar para uma chave pós-quântica. Se as assinaturas clássicas um dia fossem quebradas, "um atacante e o verdadeiro dono pareceriam iguais na blockchain".
+
+O registro aberto de chaves PQ, previsto para "o fim desta semana", serve para resolver isso com antecedência. Qualquer conta, de uma carteira pessoal de autocustódia a uma corretora, assinaria uma transação em uma rede compatível para criar um registro pós-quântico duradouro de propriedade. A Circle disse que esses registros funcionariam para qualquer ativo na blockchain e que outros emissores, protocolos e carteiras poderiam confiar neles. Ela ainda não publicou todos os detalhes do lançamento nem a lista de redes compatíveis.
+
+## O que isso significa para iniciantes
+
+Se você tem USDC, nada muda hoje, e a Circle diz que vai divulgar qualquer orientação pelos canais oficiais. Cuidado, porque golpistas costumam usar notícias de segurança como isca. A Circle disse que "nunca vai pedir suas chaves privadas ou sua frase de recuperação, nem mesmo para uma atualização pós-quântica". Trate qualquer mensagem que peça sua frase de recuperação como golpe.
+
+Se você compra ou guarda stablecoins em uma corretora como a [Coinbase](REF), a corretora cuida das chaves para você. Se você usa sua própria carteira, nosso guia [O que é uma carteira cripto? Custódia vs. autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) explica a diferença. Invista apenas o dinheiro que você pode perder. Isto não é recomendação financeira.
+
+## O que acompanhar
+
+- O lançamento do registro de chaves PQ da Circle e quais blockchains ele aceita.
+- Se carteiras, corretoras e custodiantes vão se comprometer com a data de 31 de março de 2027.
+- Novas atualizações da série pós-quântica da Circle.
+
+!soft: Relacionado: [Desenvolvedores do Bitcoin Core prometem propostas de atualização pós-quântica até o fim de janeiro de 2027](/articles/bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026)
+
+!end_cta
+
+!disclosure
