@@ -1,0 +1,62 @@
+title: Rencana tanda tangan pascakuantum SHRINCS untuk Bitcoin mendapat nomor resmi: BIP 363
+page_title: Tanda tangan pascakuantum SHRINCS untuk Bitcoin jadi BIP 363
+description: SHRINCS, skema tanda tangan berbasis hash yang dirancang untuk melindungi bitcoin dari komputer kuantum masa depan, mendapat nomor proposal peningkatan 363 pada 15 Desember. Statusnya masih draf tanpa tanggal aktivasi. Apa artinya bagi pemegang.
+og_description: Skema tanda tangan pascakuantum SHRINCS kini punya nomor BIP, yaitu 363. Ukuran tanda tangannya 548 hingga 5.777 byte, dibanding 64 byte saat ini. Masih draf, tanpa perubahan konsensus maupun tanggal aktivasi.
+label: Keamanan
+summary: SHRINCS, skema tanda tangan pascakuantum yang dibangun di atas SHA-256, mendapat nomor proposal peningkatan Bitcoin 363 pada 15 Desember. Nomor ini memberi pengembang draf resmi untuk ditinjau, tetapi bukan persetujuan; mengaktifkannya di bitcoin membutuhkan proposal lain dan kesepakatan luas.
+===
+
+Pertahanan Bitcoin yang paling banyak dibicarakan terhadap komputer kuantum masa depan telah mengambil langkah resmi. <strong>SHRINCS</strong>, skema tanda tangan yang dibangun di atas fungsi hash SHA-256 yang sudah diandalkan bitcoin, mendapat nomor <strong>BIP 363</strong> pada 15 Desember, menurut [pull request](L1) proposal tersebut di repositori resmi Bitcoin Improvement Proposals di GitHub.
+
+Editor BIP Jon Atack menulis "Assigned 363" pada permintaan itu, dan para penulis memperbarui teks mereka dengan nomor tersebut pada hari yang sama. Spesifikasinya berstatus "Draft" (draf), seperti terlihat dalam [dokumennya](L2).
+
+!takeaways
+- SHRINCS, skema tanda tangan pascakuantum berbasis hash untuk bitcoin, kini memiliki nomor resmi BIP 363.
+- Nomor BIP tidak berarti persetujuan, konsensus, atau implementasi. Proposalnya masih draf dan pull request-nya belum digabungkan.
+- BIP 363 hanya mencakup kriptografinya. Untuk dipakai di jaringan, dibutuhkan proposal terpisah yang mengubah aturan bitcoin, dan belum ada jadwal aktivasi.
+- Bagi pemegang, tidak ada yang berubah hari ini. Waspadai siapa pun yang mendesak Anda memindahkan koin ke dompet "tahan kuantum" sekarang.
+
+!figure:fact
+
+## Arti nomor BIP
+
+Bitcoin Improvement Proposal (BIP) adalah dokumen rancangan yang menjelaskan perubahan atau standar untuk bitcoin. Editor memberi nomor ketika sebuah proposal siap untuk ditinjau secara resmi, dan hanya itu arti nomornya. "Menerima nomor BIP tidak berarti persetujuan, konsensus, atau implementasi," catat [CoinDesk](L3). Mengintegrasikan SHRINCS ke perangkat lunak bitcoin memerlukan proposal tambahan, pengujian ekstensif, dan konsensus jaringan.
+
+Penulis yang tercantum adalah conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas Nick, dan remix7531. Draf pertama diunggah ke milis pengembang bitcoin pada 26 Agustus 2026, dan pengajuan resminya diunggah ke GitHub pada 10 Desember, lapor [Crypto Briefing](L4).
+
+!figure:timeline
+
+## Cara kerja SHRINCS
+
+Setiap transaksi bitcoin disetujui dengan tanda tangan digital. Saat ini tanda tangan tersebut bergantung pada matematika kurva eliptik yang bisa dibobol oleh komputer kuantum yang cukup besar. SHRINCS ("Shrunken SPHINCS") hanya dibangun dari fungsi hash, yang menurut para penulisnya bertumpu pada asumsi konservatif. Menurut spesifikasinya, skema ini menargetkan kategori keamanan 1 NIST: keamanan klasik 128 bit dan 64 bit terhadap penyerang kuantum.
+
+Skema ini menggabungkan dua metode di bawah satu kunci publik berukuran 48 byte:
+
+- Metode <strong>stateful</strong> dengan tanda tangan kecil berukuran 548 hingga 4.615 byte. Dompet harus menyimpan penghitung jumlah tanda tangan yang telah dibuat, karena memakai ulang salah satu kunci sekali pakainya "akan merusak keamanan skema dan memungkinkan pemalsuan," demikian peringatan spesifikasinya.
+- Cadangan <strong>stateless</strong> dengan tanda tangan berukuran 5.777 byte. Metode ini tidak memerlukan penghitung, sehingga dompet bisa beralih ke sana jika penghitungnya hilang, misalnya setelah dipulihkan dari frasa seed. Ukuran ini sekitar 26% lebih kecil daripada skema standar SLH-DSA-SHA2-128s yang berukuran 7.856 byte.
+
+!mid_cta
+
+Sebagai perbandingan, tanda tangan Schnorr yang dipakai bitcoin saat ini berukuran 64 byte ([BIP-340](L6)). Tanda tangan yang lebih besar memakan lebih banyak ruang blok, yang bisa berarti biaya lebih tinggi per transaksi. Para penulis mengatakan itulah alasan mereka menambahkan opsi stateful yang ringkas, karena satu kunci bitcoin biasanya hanya dipakai beberapa kali.
+
+## Posisinya dalam rencana yang lebih besar
+
+SHRINCS adalah skema tanda tangan di pusat rancangan peningkatan yang lebih luas yang diunggah 10 pengembang di [Delving Bitcoin](L5) pada 7 Desember. Rancangan itu mengusulkan jenis output baru dengan SHRINCS sebagai dasar permanen dan jalur opsional yang memakai kurva eliptik P-521. Nomor BIP ini membawa satu komponen dari rencana tersebut ke proses resmi, tetapi jenis output itu sendiri masih memerlukan proposalnya sendiri.
+
+Peninjauan pekerjaan ini terus berlanjut. Bukti keamanan untuk SHRINCS masih diselesaikan, dan para penulis mengunggah perubahan lanjutan pada draf pada 15 Desember, termasuk satu perubahan yang memutus kompatibilitas dengan versi sebelumnya.
+
+## Apa artinya bagi Anda
+
+Tidak ada yang berubah untuk bitcoin Anda hari ini. Belum ada kode SHRINCS di perangkat lunak bitcoin dan belum ada tanggal untuk peningkatan apa pun. Jika suatu hari peningkatan diadopsi, pemegang kemungkinan perlu memindahkan koin ke jenis alamat baru setelah dompet atau bursa mereka mendukungnya. Penipu suka memanfaatkan berita soal kuantum, jadi abaikan siapa pun yang menyuruh Anda mengirim koin ke dompet "tahan kuantum" sekarang juga. Jika Anda baru mulai, bursa teregulasi seperti [Coinbase](REF) menangani penyimpanan untuk Anda, atau Anda bisa mempelajari pilihannya di [panduan dompet](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) kami. Ini bukan nasihat keuangan.
+
+## Yang perlu dipantau
+
+- Apakah BIP 363 digabungkan ke repositori sebagai draf setelah ditinjau.
+- Proposal terpisah untuk jenis output baru atau aturan skrip yang memungkinkan bitcoin benar-benar memakai SHRINCS.
+- Pengembang Bitcoin Core yang berjanji memprioritaskan tanda tangan pascakuantum menargetkan proposal paling lambat akhir Januari 2027.
+
+!soft: Latar belakang: [Pengembang Bitcoin memperkenalkan rancangan peningkatan kriptografi berbasis SHRINCS](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,62 @@
+title: Bitcoin's SHRINCS post-quantum signature plan gets a formal number: BIP 363
+page_title: Bitcoin's SHRINCS post-quantum signatures get BIP 363
+description: SHRINCS, a hash-based signature scheme meant to protect bitcoin from future quantum computers, was assigned Bitcoin Improvement Proposal 363 on Dec. 15. It is still a draft with no activation date. What it means for holders.
+og_description: The SHRINCS post-quantum signature scheme now has a BIP number, 363. Signatures run from 548 to 5,777 bytes versus 64 bytes today. It is a draft, with no consensus change or activation date yet.
+label: Security
+summary: SHRINCS, a post-quantum signature scheme built on SHA-256, was assigned Bitcoin Improvement Proposal 363 on Dec. 15. The number gives developers a formal draft to review, but it is not approval, and turning it on in bitcoin would need more proposals and broad agreement.
+===
+
+Bitcoin's most discussed defense against future quantum computers has taken a formal step. <strong>SHRINCS</strong>, a signature scheme built on the SHA-256 hash function that bitcoin already relies on, was assigned the number <strong>BIP 363</strong> on Dec. 15, according to the proposal's [pull request](L1) in the official Bitcoin Improvement Proposals repository on GitHub.
+
+BIP editor Jon Atack wrote "Assigned 363" on the request, and the authors updated their text with the number the same day. The specification lists its status as "Draft," [the document](L2) shows.
+
+!takeaways
+- SHRINCS, a hash-based post-quantum signature scheme for bitcoin, now has the formal number BIP 363.
+- A BIP number does not mean approval, consensus or implementation. The proposal is still a draft, and its pull request has not been merged.
+- BIP 363 covers only the cryptography. Using it on the network would require separate proposals that change bitcoin's rules, and there is no activation timeline.
+- Nothing changes for holders today. Be wary of anyone urging you to move coins to a "quantum-safe" wallet now.
+
+!figure:fact
+
+## What a BIP number means
+
+A Bitcoin Improvement Proposal is a design document that describes a change or a standard for bitcoin. Editors give a proposal a number when it is ready for formal review, and that is all the number means. "Receiving a BIP number does not signify approval, consensus or implementation," [CoinDesk](L3) noted. Integrating SHRINCS into bitcoin software would need additional proposals, extensive testing and network consensus.
+
+The listed authors are conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas Nick and remix7531. A first draft was posted to the bitcoin developer mailing list on Aug. 26, 2026, and the formal submission went up on GitHub on Dec. 10, [Crypto Briefing](L4) reported.
+
+!figure:timeline
+
+## How SHRINCS works
+
+Every bitcoin transaction is approved with a digital signature. Today those signatures rely on elliptic curve math that a large enough quantum computer could break. SHRINCS ("Shrunken SPHINCS") is built only from hash functions instead, which the authors describe as relying on conservative assumptions. According to the specification, it targets NIST security category 1: 128 bits of classical security and 64 bits against a quantum attacker.
+
+The scheme combines two methods under one public key of 48 bytes:
+
+- A <strong>stateful</strong> method with small signatures of 548 to 4,615 bytes. The wallet must keep a counter of how many signatures it has made, because reusing one of its one-time keys "will break the security of the scheme and permit forgeries," the specification warns.
+- A <strong>stateless</strong> backup with signatures of 5,777 bytes. It needs no counter, so a wallet can fall back on it if the counter is lost, for example after restoring from a seed phrase. That is about 26% smaller than the standardized SLH-DSA-SHA2-128s scheme at 7,856 bytes.
+
+!mid_cta
+
+For comparison, a Schnorr signature used in bitcoin today is 64 bytes ([BIP-340](L6)). Bigger signatures take more block space, which can mean higher fees per transaction. The authors say this is why they added the compact stateful option, since a bitcoin key is typically used only a few times.
+
+## Where it fits in the bigger plan
+
+SHRINCS is the signature scheme at the center of a broader upgrade design that 10 developers posted on [Delving Bitcoin](L5) on Dec. 7. That design proposed a new output type with SHRINCS as its permanent base and an optional path using the P-521 elliptic curve. The BIP number moves one building block of that plan into the formal process, but the output type itself still needs its own proposals.
+
+Reviews of the work in progress continue. A security proof for SHRINCS is still being finished, and the authors pushed further changes to the draft on Dec. 15, including one change that breaks compatibility with the earlier version.
+
+## What this means for you
+
+Nothing changes for your bitcoin today. There is no code in bitcoin's software for SHRINCS and no date for any upgrade. If an upgrade is adopted one day, holders would probably need to move coins to a new address type once their wallet or exchange supports it. Scammers like to exploit quantum headlines, so ignore anyone who tells you to send coins to a "quantum-safe" wallet right now. If you are just getting started, a regulated exchange such as [Coinbase](REF) handles storage for you, or you can learn the options in our [wallet guide](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody). This is not financial advice.
+
+## What to watch next
+
+- Whether BIP 363 is merged into the repository as a draft after review.
+- Separate proposals for a new output type or script rules that would let bitcoin actually use SHRINCS.
+- Bitcoin Core developers who pledged to prioritize post-quantum signatures aim to have proposals by the end of January 2027.
+
+!soft: Background: [Bitcoin developers unveil a cryptography upgrade design built on SHRINCS](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)
+
+!end_cta
+
+!disclosure

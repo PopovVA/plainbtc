@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fact",
+    "file": "fact-shrincs-assigned-bip-363-draft.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Fact card: BIP 363, SHRINCS, a hash-based post-quantum signature scheme built on SHA-256; status draft, assigned Dec. 15, 2026, with no consensus change and no activation date",
+      "es": "Tarjeta de datos: BIP 363, SHRINCS, un esquema de firmas poscuántico basado en hashes y construido sobre SHA-256; estado borrador, asignado el 15 de diciembre de 2026, sin cambio de consenso ni fecha de activación",
+      "pt": "Cartão de fatos: BIP 363, SHRINCS, um esquema de assinaturas pós-quântico baseado em hash e construído sobre SHA-256; status rascunho, atribuído em 15 de dezembro de 2026, sem mudança de consenso nem data de ativação",
+      "fr": "Fiche chiffrée : BIP 363, SHRINCS, un schéma de signature post-quantique fondé sur les fonctions de hachage et construit sur SHA-256 ; statut brouillon, numéro attribué le 15 décembre 2026, sans changement de consensus ni date d'activation",
+      "de": "Faktenkarte: BIP 363, SHRINCS, ein hashbasiertes Post-Quanten-Signaturverfahren auf Basis von SHA-256; Status Entwurf, Nummer vergeben am 15. Dezember 2026, ohne Konsensänderung und ohne Aktivierungsdatum",
+      "ru": "Карточка: BIP 363, SHRINCS, постквантовая схема подписей на основе хеш-функций, построенная на SHA-256; статус черновик, номер присвоен 15 декабря 2026 года, без изменения правил консенсуса и без даты активации",
+      "tr": "Bilgi kartı: BIP 363, SHRINCS, SHA-256 üzerine kurulu, hash tabanlı kuantum sonrası imza şeması; durum taslak, 15 Aralık 2026'da numara verildi, konsensüs değişikliği ve aktivasyon tarihi yok",
+      "id": "Kartu fakta: BIP 363, SHRINCS, skema tanda tangan pascakuantum berbasis hash yang dibangun di atas SHA-256; status draf, nomor diberikan 15 Desember 2026, tanpa perubahan konsensus dan tanpa tanggal aktivasi",
+      "ja": "ファクトカード：BIP 363、SHRINCS。SHA-256を基盤とするハッシュベースの耐量子署名方式。ステータスはドラフト、2026年12月15日に番号付与。コンセンサス変更も有効化日もなし",
+      "ko": "팩트 카드: BIP 363, SHRINCS, SHA-256 기반의 해시 기반 양자 내성 서명 방식. 상태는 초안이며 2026년 12월 15일 번호 부여, 합의 규칙 변경과 활성화 일정은 없음"
+    },
+    "caption": {
+      "en": "Source: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "es": "Fuente: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "pt": "Fonte: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "fr": "Source : bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "de": "Quelle: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "ru": "Источник: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "tr": "Kaynak: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "id": "Sumber: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "ja": "出典: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026",
+      "ko": "출처: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026"
+    }
+  },
+  {
+    "id": "timeline",
+    "file": "timeline-shrincs-road-to-bip-363.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "fact",
+    "alt": {
+      "en": "Timeline: on Aug. 26, 2026 the first SHRINCS draft was posted to the bitcoin developer mailing list; on Dec. 7 an upgrade design by 10 developers named SHRINCS as its base; on Dec. 10 the formal submission was opened on GitHub as pull request 2407; on Dec. 15 the number 363 was assigned and the proposal remains a draft",
+      "es": "Cronología: el 26 de agosto de 2026 se publicó el primer borrador de SHRINCS en la lista de correo de desarrolladores de bitcoin; el 7 de diciembre un diseño de actualización de 10 desarrolladores tomó SHRINCS como base; el 10 de diciembre se abrió la propuesta formal en GitHub como solicitud 2407; el 15 de diciembre se asignó el número 363 y la propuesta sigue siendo un borrador",
+      "pt": "Linha do tempo: em 26 de agosto de 2026 o primeiro rascunho do SHRINCS foi publicado na lista de e-mails de desenvolvedores do bitcoin; em 7 de dezembro um projeto de atualização de 10 desenvolvedores adotou o SHRINCS como base; em 10 de dezembro a proposta formal foi aberta no GitHub como pull request 2407; em 15 de dezembro o número 363 foi atribuído e a proposta continua em rascunho",
+      "fr": "Chronologie : le 26 août 2026, le premier brouillon de SHRINCS est publié sur la liste de diffusion des développeurs bitcoin ; le 7 décembre, un projet de mise à niveau de 10 développeurs fait de SHRINCS sa base ; le 10 décembre, la proposition formelle est ouverte sur GitHub (pull request 2407) ; le 15 décembre, le numéro 363 est attribué et la proposition reste un brouillon",
+      "de": "Zeitleiste: Am 26. August 2026 wurde der erste SHRINCS-Entwurf auf der Bitcoin-Entwickler-Mailingliste veröffentlicht; am 7. Dezember nannte ein Upgrade-Entwurf von 10 Entwicklern SHRINCS als Basis; am 10. Dezember wurde der formelle Vorschlag auf GitHub als Pull Request 2407 eröffnet; am 15. Dezember wurde die Nummer 363 vergeben, der Vorschlag bleibt ein Entwurf",
+      "ru": "Хронология: 26 августа 2026 года первый черновик SHRINCS опубликован в рассылке разработчиков биткоина; 7 декабря проект обновления от 10 разработчиков взял SHRINCS за основу; 10 декабря официальное предложение открыто на GitHub как pull request 2407; 15 декабря присвоен номер 363, предложение остается черновиком",
+      "tr": "Zaman çizelgesi: 26 Ağustos 2026'da ilk SHRINCS taslağı bitcoin geliştirici e-posta listesinde yayımlandı; 7 Aralık'ta 10 geliştiricinin yükseltme tasarımı SHRINCS'i temel aldı; 10 Aralık'ta resmî teklif GitHub'da 2407 numaralı pull request olarak açıldı; 15 Aralık'ta 363 numarası verildi ve teklif hâlâ taslak",
+      "id": "Linimasa: pada 26 Agustus 2026 draf pertama SHRINCS diunggah ke milis pengembang bitcoin; pada 7 Desember rancangan peningkatan oleh 10 pengembang menjadikan SHRINCS sebagai dasarnya; pada 10 Desember pengajuan resmi dibuka di GitHub sebagai pull request 2407; pada 15 Desember nomor 363 diberikan dan proposal masih berstatus draf",
+      "ja": "時系列：2026年8月26日にSHRINCSの最初の草案がビットコイン開発者メーリングリストに投稿。12月7日に開発者10人によるアップグレード設計がSHRINCSを基盤に採用。12月10日にGitHubで正式な提案（プルリクエスト2407）を提出。12月15日に363番が付与され、提案はドラフトのまま",
+      "ko": "타임라인: 2026년 8월 26일 SHRINCS 첫 초안이 비트코인 개발자 메일링 리스트에 게시, 12월 7일 개발자 10명의 업그레이드 설계가 SHRINCS를 기반으로 채택, 12월 10일 GitHub에 정식 제안(풀 리퀘스트 2407) 제출, 12월 15일 363번 부여, 제안은 여전히 초안"
+    },
+    "caption": {
+      "en": "Source: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "es": "Fuente: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "pt": "Fonte: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "fr": "Source : SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "de": "Quelle: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "ru": "Источник: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "tr": "Kaynak: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "id": "Sumber: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "ja": "出典: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026",
+      "ko": "출처: SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026"
+    }
+  }
+]

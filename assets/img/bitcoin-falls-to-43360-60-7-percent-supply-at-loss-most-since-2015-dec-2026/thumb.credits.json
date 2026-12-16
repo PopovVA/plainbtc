@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "K33 Research, Ahead of the Curve, Dec. 15, 2026",
+      "license": "Facts cited",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+      "credit": "K33 Research via The Block"
+    },
+    {
+      "file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD hourly candles",
+      "license": "Public market data",
+      "url": "https://exchange.coinbase.com/trade/BTC-USD",
+      "credit": "Coinbase Exchange"
+    },
+    {
+      "file": "Farside Investors: Bitcoin ETF Flow",
+      "license": "Facts cited",
+      "url": "https://farside.co.uk/btc/",
+      "credit": "Farside Investors"
+    }
+  ],
+  "note": "Grid, bars and line chart drawn by PlainBTC from the cited data; no logos or photos.",
+  "slug": "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026",
+  "generated": "2026-12-16T14:07Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026",
+ "date": "2026-12-16",
+ "readtime": 5,
+ "primary_partner": "coinbase",
+ "related": [
+  "bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026",
+  "bitcoin-core-developers-post-quantum-proposals-by-january-2027-dec-2026",
+  "tim-ruffing-says-moving-bitcoin-off-secp256k1-must-be-top-priority-dec-2026",
+  "what-is-a-crypto-wallet-custodial-vs-self-custody"
+ ],
+ "sources": [
+  {"url": "https://github.com/bitcoin/bips/pull/2407", "title": "GitHub, bitcoin/bips pull request #2407: BIP 363: SHRINCS: a hash-based semi-stateful signature scheme", "date": "Dec 15, 2026"},
+  {"url": "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md", "title": "SHRINCS: A Compact Hash-Based Signature Scheme (BIP 363 specification, draft)", "date": "Dec 15, 2026"},
+  {"url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge", "title": "CoinDesk live updates: Bitcoin's post-quantum development advances as SHRINCS assigned BIP 363", "date": "Dec 16, 2026"},
+  {"url": "https://cryptobriefing.com/bitcoin-shrincs-post-quantum-bip-363/", "title": "Crypto Briefing: Bitcoin's SHRINCS post-quantum signature scheme assigned BIP 363", "date": "Dec 15, 2026"},
+  {"url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338", "title": "Delving Bitcoin: Design for a Bitcoin cryptography upgrade (Antoine Poinsot and co-authors)", "date": "Dec 7, 2026"},
+  {"url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki", "title": "BIP-340: Schnorr Signatures for secp256k1", "date": "2020"}
+ ],
+ "disclosure_variant": "std"
+}

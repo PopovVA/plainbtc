@@ -1,0 +1,62 @@
+title: Bitcoins Post-Quanten-Signaturplan SHRINCS erhält eine offizielle Nummer: BIP 363
+page_title: Bitcoins Post-Quanten-Signaturen SHRINCS werden zu BIP 363
+description: SHRINCS, ein hashbasiertes Signaturverfahren, das Bitcoin vor künftigen Quantencomputern schützen soll, hat am 15. Dezember die Verbesserungsvorschlag-Nummer 363 erhalten. Es bleibt ein Entwurf ohne Aktivierungsdatum. Was das für Besitzer bedeutet.
+og_description: Das Post-Quanten-Signaturverfahren SHRINCS hat jetzt eine BIP-Nummer, 363. Die Signaturen sind 548 bis 5.777 Byte groß, heute sind es 64 Byte. Es ist ein Entwurf, ohne Konsensänderung und ohne Aktivierungsdatum.
+label: Sicherheit
+summary: SHRINCS, ein Post-Quanten-Signaturverfahren auf Basis von SHA-256, hat am 15. Dezember die Bitcoin-Verbesserungsvorschlag-Nummer 363 erhalten. Die Nummer gibt Entwicklern einen offiziellen Entwurf zur Prüfung, ist aber keine Zustimmung; eine Aktivierung in Bitcoin bräuchte weitere Vorschläge und breite Einigkeit.
+===
+
+Bitcoins meistdiskutierte Verteidigung gegen künftige Quantencomputer hat einen formalen Schritt gemacht. <strong>SHRINCS</strong>, ein Signaturverfahren auf Basis der Hashfunktion SHA-256, auf die Bitcoin bereits setzt, hat am 15. Dezember die Nummer <strong>BIP 363</strong> erhalten, wie der [Pull Request](L1) des Vorschlags im offiziellen Repository der Bitcoin-Verbesserungsvorschläge auf GitHub zeigt.
+
+BIP-Editor Jon Atack schrieb „Assigned 363“ unter den Antrag, und die Autoren übernahmen die Nummer noch am selben Tag in ihren Text. Die Spezifikation führt den Status „Draft“ (Entwurf), wie [das Dokument](L2) zeigt.
+
+!takeaways
+- SHRINCS, ein hashbasiertes Post-Quanten-Signaturverfahren für Bitcoin, trägt jetzt die offizielle Nummer BIP 363.
+- Eine BIP-Nummer bedeutet keine Zustimmung, keinen Konsens und keine Umsetzung. Der Vorschlag ist weiterhin ein Entwurf, und sein Pull Request wurde nicht zusammengeführt.
+- BIP 363 behandelt nur die Kryptografie. Für den Einsatz im Netzwerk wären eigene Vorschläge nötig, die Bitcoins Regeln ändern, und es gibt keinen Aktivierungszeitplan.
+- Für Besitzer ändert sich heute nichts. Seien Sie misstrauisch, wenn Sie jemand drängt, Ihre Coins jetzt auf eine „quantensichere“ Wallet zu übertragen.
+
+!figure:fact
+
+## Was eine BIP-Nummer bedeutet
+
+Ein Bitcoin Improvement Proposal (BIP) ist ein Designdokument, das eine Änderung oder einen Standard für Bitcoin beschreibt. Editoren vergeben eine Nummer, wenn ein Vorschlag reif für die formale Prüfung ist, und mehr bedeutet die Nummer nicht. „Eine BIP-Nummer bedeutet weder Zustimmung noch Konsens noch Umsetzung“, schrieb [CoinDesk](L3). SHRINCS in Bitcoin-Software einzubauen, würde weitere Vorschläge, umfangreiche Tests und Konsens im Netzwerk erfordern.
+
+Als Autoren genannt sind conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas Nick und remix7531. Ein erster Entwurf erschien am 26. August 2026 auf der Bitcoin-Entwickler-Mailingliste, die formelle Einreichung auf GitHub folgte am 10. Dezember, berichtete [Crypto Briefing](L4).
+
+!figure:timeline
+
+## So funktioniert SHRINCS
+
+Jede Bitcoin-Transaktion wird mit einer digitalen Signatur freigegeben. Diese Signaturen beruhen heute auf der Mathematik elliptischer Kurven, die ein ausreichend großer Quantencomputer brechen könnte. SHRINCS („Shrunken SPHINCS“) besteht dagegen nur aus Hashfunktionen, was laut den Autoren auf vorsichtigen Annahmen beruht. Laut Spezifikation zielt es auf NIST-Sicherheitskategorie 1: 128 Bit klassische Sicherheit und 64 Bit gegen einen Quantenangreifer.
+
+Das Verfahren verbindet zwei Methoden unter einem einzigen öffentlichen Schlüssel von 48 Byte:
+
+- Eine <strong>zustandsbehaftete</strong> Methode mit kleinen Signaturen von 548 bis 4.615 Byte. Die Wallet muss mitzählen, wie viele Signaturen sie erstellt hat, denn die Wiederverwendung eines ihrer Einmalschlüssel „bricht die Sicherheit des Verfahrens und ermöglicht Fälschungen“, warnt die Spezifikation.
+- Eine <strong>zustandslose</strong> Reserve mit Signaturen von 5.777 Byte. Sie braucht keinen Zähler, sodass eine Wallet darauf zurückgreifen kann, wenn der Zähler verloren geht, etwa nach der Wiederherstellung aus einer Seed-Phrase. Das ist etwa 26 % kleiner als das standardisierte Verfahren SLH-DSA-SHA2-128s mit 7.856 Byte.
+
+!mid_cta
+
+Zum Vergleich: Eine heute in Bitcoin genutzte Schnorr-Signatur ist 64 Byte groß ([BIP-340](L6)). Größere Signaturen belegen mehr Blockplatz, was höhere Gebühren pro Transaktion bedeuten kann. Die Autoren sagen, dass sie deshalb die kompakte zustandsbehaftete Option ergänzt haben, da ein Bitcoin-Schlüssel meist nur wenige Male verwendet wird.
+
+## Wo es in den größeren Plan passt
+
+SHRINCS ist das Signaturverfahren im Zentrum eines umfassenderen Upgrade-Entwurfs, den 10 Entwickler am 7. Dezember auf [Delving Bitcoin](L5) veröffentlichten. Dieser Entwurf schlug einen neuen Output-Typ mit SHRINCS als dauerhafter Basis und einem optionalen Pfad mit der elliptischen Kurve P-521 vor. Die BIP-Nummer bringt einen Baustein dieses Plans in den formalen Prozess, der Output-Typ selbst braucht aber noch eigene Vorschläge.
+
+Die Prüfung der Arbeit geht weiter. Ein Sicherheitsbeweis für SHRINCS wird noch fertiggestellt, und die Autoren haben am 15. Dezember weitere Änderungen am Entwurf vorgenommen, darunter eine, die die Kompatibilität mit der früheren Version bricht.
+
+## Was das für Sie bedeutet
+
+Für Ihre Bitcoin ändert sich heute nichts. In Bitcoins Software gibt es keinen Code für SHRINCS und kein Datum für ein Upgrade. Falls eines Tages ein Upgrade beschlossen wird, müssten Besitzer ihre Coins wahrscheinlich auf einen neuen Adresstyp verschieben, sobald ihre Wallet oder Börse ihn unterstützt. Betrüger nutzen Schlagzeilen über Quantencomputer gern aus, ignorieren Sie also jeden, der Ihnen rät, Coins jetzt auf eine „quantensichere“ Wallet zu schicken. Wenn Sie gerade anfangen, übernimmt eine regulierte Börse wie [Coinbase](REF) die Verwahrung für Sie, oder Sie lernen die Möglichkeiten in unserem [Wallet-Leitfaden](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) kennen. Dies ist keine Finanzberatung.
+
+## Worauf es jetzt ankommt
+
+- Ob BIP 363 nach der Prüfung als Entwurf in das Repository übernommen wird.
+- Eigene Vorschläge für einen neuen Output-Typ oder Skriptregeln, mit denen Bitcoin SHRINCS tatsächlich nutzen könnte.
+- Bitcoin-Core-Entwickler, die zugesagt haben, Post-Quanten-Signaturen zu priorisieren, wollen bis Ende Januar 2027 Vorschläge vorlegen.
+
+!soft: Hintergrund: [Bitcoin-Entwickler stellen einen Entwurf für ein Kryptografie-Upgrade auf Basis von SHRINCS vor](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)
+
+!end_cta
+
+!disclosure

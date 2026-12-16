@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026": "btc1216",
+    "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026": "bip363",
     "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026": "boe1215",
     "senators-press-occ-gould-world-liberty-trust-charter-usd1-hearing-dec-2026": "wlfhear1215",
     "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026": "cbperps1215",
@@ -12789,6 +12791,179 @@ def build_wisdomtree_tokenized_etf_dec15():
     ]
 
 
+
+BTC1216_SLUG = "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026"
+BIP363_SLUG = "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026"
+
+
+def build_btc_43360_dec16():
+    """Coinbase BTC-USD hourly candles Dec. 15 14:00 UTC to Dec. 16 14:00 UTC (frozen JSON
+    tools/data/coinbase-BTCUSD-1h-dec15-16-2026.json); K33 share of supply held at a loss (current 60.7%,
+    peaks Jan. 2015 64.2%, Feb. 2019 60.6%, 2022 55.1%, via The Block/FXStreet); Farside US spot bitcoin ETF
+    daily net flows Dec. 7 to Dec. 15, 2026."""
+    import datetime as _dt
+    import matplotlib.dates as mdates
+    d = OUT / BTC1216_SLUG
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec15-16-2026.json").read_text()))
+    t0 = _dt.datetime(2026, 12, 15, 13, tzinfo=_dt.UTC).timestamp()
+    t1 = _dt.datetime(2026, 12, 16, 13, tzinfo=_dt.UTC).timestamp()
+    rows = [r for r in rows if t0 <= r[0] <= t1]
+    xs = [_dt.datetime.fromtimestamp(r[0] + 3600, _dt.UTC) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    lo = min(rows, key=lambda r: r[1])
+    lo_x = _dt.datetime.fromtimestamp(lo[0], _dt.UTC) + _dt.timedelta(minutes=18)
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Coinbase, Dec. 15 to Dec. 16, 2026 (hourly closes, UTC)")
+    ax.plot(xs, ys, color="#f7931a", lw=2.8)
+    ax.fill_between(xs, ys, 43000, color="#f7931a", alpha=0.10)
+    ax.plot([lo_x], [lo[1]], marker="o", ms=9, color="#f87171")
+    ax.annotate(f"Low ${lo[1]:,.2f}\n(lowest since Dec. 6)", xy=(lo_x, lo[1]), xytext=(lo_x - _dt.timedelta(hours=9), 43150),
+                color="#fca5a5", fontsize=11.5, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.annotate(f"Dec. 15, 14:00 UTC\n${ys[0]:,.2f}", xy=(xs[0], ys[0]), xytext=(xs[2], 46150), color="#e2e8f0", fontsize=11,
+                arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.annotate(f"Dec. 16, 14:00 UTC\n${ys[-1]:,.2f}", xy=(xs[-1], ys[-1]), xytext=(xs[-1] - _dt.timedelta(hours=6), 45300), color="#e2e8f0",
+                fontsize=11, fontweight="bold", arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.set_ylim(43000, 46500)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"${x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-hourly-dec-15-16-2026-coinbase")
+
+    labs = ["Jan. 2015\npeak", "Feb. 2019\npeak", "2022\npeak", "Now\n(Dec. 15, 2026)"]
+    vals = [64.2, 60.6, 55.1, 60.7]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Share of bitcoin supply held at a loss, % (K33 Research)")
+    cols = ["#64748b", "#64748b", "#64748b", "#f87171"]
+    bars = ax.bar(labs, vals, color=cols, width=0.56, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        ax.text(b_.get_x() + b_.get_width() / 2, v + 1.2, f"{v:.1f}%", ha="center", va="bottom", color="#e2e8f0", fontsize=15, fontweight="bold")
+    ax.set_ylim(0, 75)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    ax.text(3, 70, "Highest since 2015", ha="center", color="#fca5a5", fontsize=12, fontweight="bold")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    supply = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-supply-at-loss-peaks-k33")
+
+    days = ["Mon\nDec 7", "Tue\nDec 8", "Wed\nDec 9", "Thu\nDec 10", "Fri\nDec 11", "Mon\nDec 14", "Tue\nDec 15"]
+    flows = [214.0, 418.2, 177.1, -40.8, -197.2, -289.0, -250.8]
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "U.S. spot bitcoin ETFs: daily net flows, US$ million (Farside Investors)")
+    cols = ["#34d399" if v > 0 else "#f87171" for v in flows]
+    bars = ax.bar(days, flows, color=cols, width=0.56, edgecolor="#0b1630")
+    for b_, v in zip(bars, flows):
+        x = b_.get_x() + b_.get_width() / 2
+        ax.text(x, v + (12 if v > 0 else -12), f"{'+' if v > 0 else '-'}${abs(v):,.1f}M", ha="center", va="bottom" if v > 0 else "top",
+                color="#e2e8f0", fontsize=12, fontweight="bold")
+    ax.axhline(0, color="#94a3b8", lw=1.2)
+    ax.set_ylim(-380, 500)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.tick_params(axis="x", labelsize=11, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    ax.text(4.5, 330, "Four straight days\nof outflows:\n-$777.8M", ha="center", color="#fca5a5", fontsize=12, fontweight="bold")
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    flows_img = save_image(Image.open(buf).convert("RGB"), d / "chart-spot-bitcoin-etf-flows-dec-7-15-2026-farside")
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin's hourly closes on Coinbase from Dec. 15 to Dec. 16, 2026: $45,767.55 at 14:00 UTC on Dec. 15, a slide late on Dec. 15, a low of $43,359.64 early on Dec. 16, the lowest since Dec. 6, and $43,741.55 at 14:00 UTC on Dec. 16", {
+            "es": "Gráfico de líneas con los cierres horarios de bitcoin en Coinbase del 15 al 16 de diciembre de 2026: 45.767,55 dólares a las 14:00 UTC del 15 de diciembre, caída a última hora del 15, mínimo de 43.359,64 dólares en la madrugada del 16, el más bajo desde el 6 de diciembre, y 43.741,55 dólares a las 14:00 UTC del 16 de diciembre",
+            "pt": "Gráfico de linhas com os fechamentos por hora do bitcoin na Coinbase de 15 a 16 de dezembro de 2026: US$ 45.767,55 às 14:00 UTC de 15 de dezembro, queda no fim do dia 15, mínima de US$ 43.359,64 na madrugada do dia 16, a menor desde 6 de dezembro, e US$ 43.741,55 às 14:00 UTC de 16 de dezembro",
+            "fr": "Graphique linéaire des clôtures horaires du bitcoin sur Coinbase du 15 au 16 décembre 2026 : 45 767,55 dollars à 14 h UTC le 15 décembre, recul tard le 15, plus bas de 43 359,64 dollars tôt le 16, le plus bas depuis le 6 décembre, et 43 741,55 dollars à 14 h UTC le 16 décembre",
+            "de": "Liniendiagramm der stündlichen Bitcoin-Schlusskurse auf Coinbase vom 15. bis 16. Dezember 2026: 45.767,55 Dollar am 15. Dezember um 14:00 UTC, Rückgang am späten 15. Dezember, Tief von 43.359,64 Dollar am frühen 16. Dezember, der tiefste Stand seit dem 6. Dezember, und 43.741,55 Dollar am 16. Dezember um 14:00 UTC",
+            "ru": "Линейный график часовых закрытий биткоина на Coinbase 15 и 16 декабря 2026 года: $45 767,55 в 14:00 UTC 15 декабря, снижение поздно вечером 15 декабря, минимум $43 359,64 ранним утром 16 декабря, самый низкий уровень с 6 декабря, и $43 741,55 в 14:00 UTC 16 декабря",
+            "tr": "Bitcoin'in 15 ve 16 Aralık 2026'da Coinbase'deki saatlik kapanışlarını gösteren çizgi grafik: 15 Aralık 14:00 UTC'de 45.767,55 dolar, 15 Aralık gecesi düşüş, 16 Aralık sabahın erken saatlerinde 6 Aralık'tan bu yana en düşük seviye olan 43.359,64 dolar ve 16 Aralık 14:00 UTC'de 43.741,55 dolar",
+            "id": "Grafik garis harga penutupan per jam bitcoin di Coinbase pada 15 hingga 16 Desember 2026: 45.767,55 dolar pada pukul 14.00 UTC 15 Desember, turun pada larut 15 Desember, titik terendah 43.359,64 dolar pada dini hari 16 Desember, terendah sejak 6 Desember, dan 43.741,55 dolar pada pukul 14.00 UTC 16 Desember",
+            "ja": "2026年12月15日から16日のCoinbaseにおけるビットコイン1時間足終値の折れ線グラフ：12月15日14時（UTC）に45,767.55ドル、15日深夜に下落し、16日未明に12月6日以来の安値43,359.64ドルを付け、16日14時（UTC）は43,741.55ドル",
+            "ko": "2026년 12월 15일부터 16일까지 코인베이스 비트코인 시간별 종가 선 그래프: 12월 15일 14시(UTC) 45,767.55달러, 15일 밤늦게 하락, 16일 새벽 12월 6일 이후 최저인 43,359.64달러, 16일 14시(UTC) 43,741.55달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Coinbase Exchange BTC-USD hourly candles, Dec. 15 to 16, 2026")},
+        {"id": "supply", "file": supply.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of the share of bitcoin supply held at a loss, per K33 Research: 64.2% at the January 2015 peak, 60.6% at the February 2019 peak, 55.1% at the 2022 peak and 60.7% now, the highest since 2015", {
+            "es": "Gráfico de barras del porcentaje de la oferta de bitcoin con pérdidas, según K33 Research: 64,2% en el pico de enero de 2015, 60,6% en el pico de febrero de 2019, 55,1% en el pico de 2022 y 60,7% ahora, el más alto desde 2015",
+            "pt": "Gráfico de barras da fatia da oferta de bitcoin no prejuízo, segundo a K33 Research: 64,2% no pico de janeiro de 2015, 60,6% no pico de fevereiro de 2019, 55,1% no pico de 2022 e 60,7% agora, a maior desde 2015",
+            "fr": "Graphique en barres de la part de l'offre de bitcoin détenue à perte, selon K33 Research : 64,2 % au pic de janvier 2015, 60,6 % au pic de février 2019, 55,1 % au pic de 2022 et 60,7 % aujourd'hui, le plus haut depuis 2015",
+            "de": "Balkendiagramm des Anteils des Bitcoin-Angebots, der im Verlust gehalten wird, laut K33 Research: 64,2 % beim Höchststand im Januar 2015, 60,6 % im Februar 2019, 55,1 % im Jahr 2022 und jetzt 60,7 %, der höchste Wert seit 2015",
+            "ru": "Столбчатая диаграмма доли предложения биткоина в убытке по данным K33 Research: 64,2% на пике в январе 2015 года, 60,6% на пике в феврале 2019 года, 55,1% на пике 2022 года и 60,7% сейчас, максимум с 2015 года",
+            "tr": "K33 Research verilerine göre zararda tutulan bitcoin arzının payını gösteren çubuk grafik: Ocak 2015 zirvesinde %64,2, Şubat 2019 zirvesinde %60,6, 2022 zirvesinde %55,1 ve şu anda 2015'ten bu yana en yüksek seviye olan %60,7",
+            "id": "Grafik batang porsi pasokan bitcoin yang dipegang dalam kondisi rugi menurut K33 Research: 64,2% pada puncak Januari 2015, 60,6% pada puncak Februari 2019, 55,1% pada puncak 2022, dan 60,7% saat ini, tertinggi sejak 2015",
+            "ja": "K33リサーチによる、含み損の状態にあるビットコイン供給量の割合の棒グラフ：2015年1月のピーク64.2%、2019年2月のピーク60.6%、2022年のピーク55.1%、現在は2015年以来最高の60.7%",
+            "ko": "K33 리서치 기준 손실 상태로 보유된 비트코인 공급량 비중 막대그래프: 2015년 1월 고점 64.2%, 2019년 2월 고점 60.6%, 2022년 고점 55.1%, 현재 2015년 이후 최고인 60.7%",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="K33 Research via The Block and FXStreet, Dec. 15, 2026")},
+        {"id": "flows", "file": flows_img.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of daily net flows into U.S. spot bitcoin ETFs: plus $214.0 million on Dec. 7, plus $418.2 million on Dec. 8, plus $177.1 million on Dec. 9, minus $40.8 million on Dec. 10, minus $197.2 million on Dec. 11, minus $289.0 million on Dec. 14 and minus $250.8 million on Dec. 15, four straight days of outflows totaling $777.8 million", {
+            "es": "Gráfico de barras de los flujos netos diarios de los ETF de bitcoin al contado de EE. UU.: más 214,0 millones de dólares el 7 de diciembre, más 418,2 millones el 8, más 177,1 millones el 9, menos 40,8 millones el 10, menos 197,2 millones el 11, menos 289,0 millones el 14 y menos 250,8 millones el 15 de diciembre, cuatro días seguidos de salidas por un total de 777,8 millones",
+            "pt": "Gráfico de barras dos fluxos líquidos diários dos ETFs de bitcoin à vista dos EUA: mais US$ 214,0 milhões em 7 de dezembro, mais 418,2 milhões em 8, mais 177,1 milhões em 9, menos 40,8 milhões em 10, menos 197,2 milhões em 11, menos 289,0 milhões em 14 e menos 250,8 milhões em 15 de dezembro, quatro dias seguidos de saídas que somam 777,8 milhões",
+            "fr": "Graphique en barres des flux nets quotidiens des ETF bitcoin au comptant américains : plus 214,0 millions de dollars le 7 décembre, plus 418,2 millions le 8, plus 177,1 millions le 9, moins 40,8 millions le 10, moins 197,2 millions le 11, moins 289,0 millions le 14 et moins 250,8 millions le 15 décembre, soit quatre jours de sorties d'affilée pour 777,8 millions au total",
+            "de": "Balkendiagramm der täglichen Nettozuflüsse der US-Spot-Bitcoin-ETFs: plus 214,0 Millionen Dollar am 7. Dezember, plus 418,2 Millionen am 8., plus 177,1 Millionen am 9., minus 40,8 Millionen am 10., minus 197,2 Millionen am 11., minus 289,0 Millionen am 14. und minus 250,8 Millionen am 15. Dezember, vier Abflusstage in Folge mit zusammen 777,8 Millionen",
+            "ru": "Столбчатая диаграмма ежедневных чистых потоков американских спотовых биткоин-ETF: плюс $214,0 млн 7 декабря, плюс $418,2 млн 8 декабря, плюс $177,1 млн 9 декабря, минус $40,8 млн 10 декабря, минус $197,2 млн 11 декабря, минус $289,0 млн 14 декабря и минус $250,8 млн 15 декабря, четыре дня оттока подряд на $777,8 млн",
+            "tr": "ABD spot bitcoin ETF'lerinin günlük net akışlarını gösteren çubuk grafik: 7 Aralık'ta artı 214,0 milyon dolar, 8 Aralık'ta artı 418,2 milyon, 9 Aralık'ta artı 177,1 milyon, 10 Aralık'ta eksi 40,8 milyon, 11 Aralık'ta eksi 197,2 milyon, 14 Aralık'ta eksi 289,0 milyon ve 15 Aralık'ta eksi 250,8 milyon; toplam 777,8 milyon dolarlık dört günlük çıkış serisi",
+            "id": "Grafik batang arus bersih harian ETF bitcoin spot AS: plus 214,0 juta dolar pada 7 Desember, plus 418,2 juta pada 8 Desember, plus 177,1 juta pada 9 Desember, minus 40,8 juta pada 10 Desember, minus 197,2 juta pada 11 Desember, minus 289,0 juta pada 14 Desember dan minus 250,8 juta pada 15 Desember, empat hari arus keluar berturut-turut dengan total 777,8 juta",
+            "ja": "米国の現物ビットコインETFの日次純流出入の棒グラフ：12月7日に2億1,400万ドルの流入、8日に4億1,820万ドルの流入、9日に1億7,710万ドルの流入、10日に4,080万ドルの流出、11日に1億9,720万ドルの流出、14日に2億8,900万ドルの流出、15日に2億5,080万ドルの流出。4日連続の流出で合計7億7,780万ドル",
+            "ko": "미국 현물 비트코인 ETF 일별 순유출입 막대그래프: 12월 7일 2억 1,400만 달러 유입, 8일 4억 1,820만 달러 유입, 9일 1억 7,710만 달러 유입, 10일 4,080만 달러 유출, 11일 1억 9,720만 달러 유출, 14일 2억 8,900만 달러 유출, 15일 2억 5,080만 달러 유출로 4일 연속 유출 합계 7억 7,780만 달러",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Farside Investors, US spot bitcoin ETF flows, Dec. 7 to 15, 2026")},
+    ]
+
+
+def build_bip363_dec16():
+    """Fact card with the BIP 363 header facts (bitcoin/bips PR #2407, SHRINCS.md) and a timeline card:
+    Aug. 26 first draft (bitcoindev), Dec. 7 Delving Bitcoin upgrade design, Dec. 10 GitHub submission,
+    Dec. 15 number assigned."""
+    d = OUT / BIP363_SLUG
+    fact = make_fact_card(
+        d / "fact-shrincs-assigned-bip-363-draft",
+        "bitcoin/bips \u00b7 Dec. 15, 2026",
+        "BIP 363",
+        "SHRINCS, a hash-based post-quantum signature scheme built on SHA-256. Status: Draft. Assigned Dec. 15, 2026. No consensus change, no activation date.",
+        footer="Source: bitcoin/bips pull request #2407; SHRINCS BIP 363 specification",
+    )
+    tl = make_timeline_card(
+        d / "timeline-shrincs-road-to-bip-363",
+        "SHRINCS: from mailing list to BIP number",
+        [("Aug. 26", "First draft posted to the bitcoin developer mailing list", (59, 130, 246)),
+         ("Dec. 7", "Upgrade design by 10 developers names SHRINCS as its base", (167, 139, 250)),
+         ("Dec. 10", "Formal submission opened on GitHub (pull request #2407)", ORANGE),
+         ("Dec. 15", "Number 363 assigned; still a draft", (52, 211, 153))],
+        footer="Sources: BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing",
+        margin=170, wrap_w=250,
+    )
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: BIP 363, SHRINCS, a hash-based post-quantum signature scheme built on SHA-256; status draft, assigned Dec. 15, 2026, with no consensus change and no activation date", {
+            "es": "Tarjeta de datos: BIP 363, SHRINCS, un esquema de firmas poscuántico basado en hashes y construido sobre SHA-256; estado borrador, asignado el 15 de diciembre de 2026, sin cambio de consenso ni fecha de activación",
+            "pt": "Cartão de fatos: BIP 363, SHRINCS, um esquema de assinaturas pós-quântico baseado em hash e construído sobre SHA-256; status rascunho, atribuído em 15 de dezembro de 2026, sem mudança de consenso nem data de ativação",
+            "fr": "Fiche chiffrée : BIP 363, SHRINCS, un schéma de signature post-quantique fondé sur les fonctions de hachage et construit sur SHA-256 ; statut brouillon, numéro attribué le 15 décembre 2026, sans changement de consensus ni date d'activation",
+            "de": "Faktenkarte: BIP 363, SHRINCS, ein hashbasiertes Post-Quanten-Signaturverfahren auf Basis von SHA-256; Status Entwurf, Nummer vergeben am 15. Dezember 2026, ohne Konsensänderung und ohne Aktivierungsdatum",
+            "ru": "Карточка: BIP 363, SHRINCS, постквантовая схема подписей на основе хеш-функций, построенная на SHA-256; статус черновик, номер присвоен 15 декабря 2026 года, без изменения правил консенсуса и без даты активации",
+            "tr": "Bilgi kartı: BIP 363, SHRINCS, SHA-256 üzerine kurulu, hash tabanlı kuantum sonrası imza şeması; durum taslak, 15 Aralık 2026'da numara verildi, konsensüs değişikliği ve aktivasyon tarihi yok",
+            "id": "Kartu fakta: BIP 363, SHRINCS, skema tanda tangan pascakuantum berbasis hash yang dibangun di atas SHA-256; status draf, nomor diberikan 15 Desember 2026, tanpa perubahan konsensus dan tanpa tanggal aktivasi",
+            "ja": "ファクトカード：BIP 363、SHRINCS。SHA-256を基盤とするハッシュベースの耐量子署名方式。ステータスはドラフト、2026年12月15日に番号付与。コンセンサス変更も有効化日もなし",
+            "ko": "팩트 카드: BIP 363, SHRINCS, SHA-256 기반의 해시 기반 양자 내성 서명 방식. 상태는 초안이며 2026년 12월 15일 번호 부여, 합의 규칙 변경과 활성화 일정은 없음",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="bitcoin/bips pull request #2407; SHRINCS BIP 363 specification, Dec. 15, 2026")},
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: on Aug. 26, 2026 the first SHRINCS draft was posted to the bitcoin developer mailing list; on Dec. 7 an upgrade design by 10 developers named SHRINCS as its base; on Dec. 10 the formal submission was opened on GitHub as pull request 2407; on Dec. 15 the number 363 was assigned and the proposal remains a draft", {
+            "es": "Cronología: el 26 de agosto de 2026 se publicó el primer borrador de SHRINCS en la lista de correo de desarrolladores de bitcoin; el 7 de diciembre un diseño de actualización de 10 desarrolladores tomó SHRINCS como base; el 10 de diciembre se abrió la propuesta formal en GitHub como solicitud 2407; el 15 de diciembre se asignó el número 363 y la propuesta sigue siendo un borrador",
+            "pt": "Linha do tempo: em 26 de agosto de 2026 o primeiro rascunho do SHRINCS foi publicado na lista de e-mails de desenvolvedores do bitcoin; em 7 de dezembro um projeto de atualização de 10 desenvolvedores adotou o SHRINCS como base; em 10 de dezembro a proposta formal foi aberta no GitHub como pull request 2407; em 15 de dezembro o número 363 foi atribuído e a proposta continua em rascunho",
+            "fr": "Chronologie : le 26 août 2026, le premier brouillon de SHRINCS est publié sur la liste de diffusion des développeurs bitcoin ; le 7 décembre, un projet de mise à niveau de 10 développeurs fait de SHRINCS sa base ; le 10 décembre, la proposition formelle est ouverte sur GitHub (pull request 2407) ; le 15 décembre, le numéro 363 est attribué et la proposition reste un brouillon",
+            "de": "Zeitleiste: Am 26. August 2026 wurde der erste SHRINCS-Entwurf auf der Bitcoin-Entwickler-Mailingliste veröffentlicht; am 7. Dezember nannte ein Upgrade-Entwurf von 10 Entwicklern SHRINCS als Basis; am 10. Dezember wurde der formelle Vorschlag auf GitHub als Pull Request 2407 eröffnet; am 15. Dezember wurde die Nummer 363 vergeben, der Vorschlag bleibt ein Entwurf",
+            "ru": "Хронология: 26 августа 2026 года первый черновик SHRINCS опубликован в рассылке разработчиков биткоина; 7 декабря проект обновления от 10 разработчиков взял SHRINCS за основу; 10 декабря официальное предложение открыто на GitHub как pull request 2407; 15 декабря присвоен номер 363, предложение остается черновиком",
+            "tr": "Zaman çizelgesi: 26 Ağustos 2026'da ilk SHRINCS taslağı bitcoin geliştirici e-posta listesinde yayımlandı; 7 Aralık'ta 10 geliştiricinin yükseltme tasarımı SHRINCS'i temel aldı; 10 Aralık'ta resmî teklif GitHub'da 2407 numaralı pull request olarak açıldı; 15 Aralık'ta 363 numarası verildi ve teklif hâlâ taslak",
+            "id": "Linimasa: pada 26 Agustus 2026 draf pertama SHRINCS diunggah ke milis pengembang bitcoin; pada 7 Desember rancangan peningkatan oleh 10 pengembang menjadikan SHRINCS sebagai dasarnya; pada 10 Desember pengajuan resmi dibuka di GitHub sebagai pull request 2407; pada 15 Desember nomor 363 diberikan dan proposal masih berstatus draf",
+            "ja": "時系列：2026年8月26日にSHRINCSの最初の草案がビットコイン開発者メーリングリストに投稿。12月7日に開発者10人によるアップグレード設計がSHRINCSを基盤に採用。12月10日にGitHubで正式な提案（プルリクエスト2407）を提出。12月15日に363番が付与され、提案はドラフトのまま",
+            "ko": "타임라인: 2026년 8월 26일 SHRINCS 첫 초안이 비트코인 개발자 메일링 리스트에 게시, 12월 7일 개발자 10명의 업그레이드 설계가 SHRINCS를 기반으로 채택, 12월 10일 GitHub에 정식 제안(풀 리퀘스트 2407) 제출, 12월 15일 363번 부여, 제안은 여전히 초안",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="SHRINCS BIP 363; bitcoin/bips #2407; Delving Bitcoin; Crypto Briefing, 2026")},
+    ]
+
+
 def build_slug(slug: str, btc=None):
     if btc is None and slug in (
         "bitcoin-loses-50-week-moving-average-nov-2026",
@@ -12797,7 +12972,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "boe1215":
+    if key == "btc1216":
+        figs = build_btc_43360_dec16()
+    elif key == "bip363":
+        figs = build_bip363_dec16()
+    elif key == "boe1215":
         figs = build_boe_stablecoin_dec15()
     elif key == "wlfhear1215":
         figs = build_wlf_hearing_dec15()

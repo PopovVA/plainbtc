@@ -1,0 +1,40 @@
+{
+  "kind": "diagram",
+  "sources": [
+    {
+      "file": "Bitcoin.svg",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+      "credit": "Bitcoin logo"
+    },
+    {
+      "file": "SHRINCS BIP 363 specification",
+      "license": "CC0-1.0 OR MIT (facts cited)",
+      "url": "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md",
+      "credit": "conduition and co-authors"
+    },
+    {
+      "file": "bitcoin/bips pull request #2407",
+      "license": "Facts cited",
+      "url": "https://github.com/bitcoin/bips/pull/2407",
+      "credit": "bitcoin/bips"
+    },
+    {
+      "file": "BIP-340",
+      "license": "Facts cited",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki",
+      "credit": "BIP-340"
+    }
+  ],
+  "note": "Editorial document-style diagram by PlainBTC; logo for identification only.",
+  "slug": "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026",
+  "generated": "2026-12-16T14:07Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

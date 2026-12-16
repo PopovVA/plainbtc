@@ -7756,7 +7756,127 @@ def thumb_wlf_senate_hearing_dec15():
     ], "note": "Editorial board by PlainBTC; seals shown for identification, no endorsement implied."}
 
 
+
+def thumb_btc_underwater_supply_dec16():
+    """Deep-teal 'underwater' board: K33 share of bitcoin supply held at a loss (60.7% now vs 64.2% Jan. 2015,
+    60.6% Feb. 2019, 55.1% 2022) as a 100-cell grid (61 cells below the waterline), bitcoin hourly closes on
+    Coinbase Dec. 15 14:00 to Dec. 16 14:00 UTC (frozen JSON tools/data/coinbase-BTCUSD-1h-dec15-16-2026.json)
+    with the $43,359.64 low, and Farside ETF tile (-$250.8M on Dec. 15, 4th outflow day). No logos."""
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec15-16-2026.json").read_text()))
+    t0 = datetime(2026, 12, 15, 13, tzinfo=timezone.utc).timestamp(); t1 = datetime(2026, 12, 16, 13, tzinfo=timezone.utc).timestamp()
+    rows = [r for r in rows if t0 <= r[0] <= t1]
+    ys = [float(r[4]) for r in rows]
+    lo_v = min(r[1] for r in rows)
+    base = gradient_bg(top=(8, 52, 66), bottom=(3, 14, 24))
+    d = Draw(base)
+    ink, mute, cyan, aqua, coral, sand = (236, 254, 255), (125, 190, 205), (34, 211, 238), (103, 232, 249), (251, 113, 133), (253, 230, 138)
+    d.text((22, 16), "K33 RESEARCH \u00b7 SHARE OF BITCOIN SUPPLY HELD AT A LOSS", font=font(FONT_B, 11), fill=aqua)
+    d.text((22, 32), "60.7%", font=font(FONT_B, 46), fill=ink)
+    d.text((196, 44), "underwater,", font=font(FONT_B, 15), fill=ink)
+    d.text((196, 63), "most since January 2015", font=font(FONT_R, 13), fill=mute)
+    # 100-cell grid: cells 0..60 underwater (coral), rest above water
+    gx, gy, c, gap = 24, 104, 17, 3
+    for i in range(100):
+        r_, k = divmod(i, 10)
+        x = gx + k * (c + gap); y = gy + (9 - r_) * (c + gap)
+        col = (190, 60, 90) if i < 61 else (24, 98, 118)
+        d.rounded_rectangle([x, y, x + c, y + c], radius=3, fill=col)
+    d.text((gx, gy + 10 * (c + gap) + 4), "Each square = 1% of all bitcoin; red = held at a loss", font=font(FONT_R, 9), fill=mute)
+    # past peaks
+    px = 238
+    d.text((px, 104), "PAST BEAR MARKET PEAKS", font=font(FONT_B, 9), fill=aqua)
+    for j, (lab, v, col) in enumerate([("Jan. 2015", 64.2, (148, 163, 184)), ("Feb. 2019", 60.6, (148, 163, 184)), ("2022", 55.1, (148, 163, 184)), ("Now", 60.7, coral)]):
+        y = 122 + j * 22
+        d.text((px, y + 1), lab, font=font(FONT_B if lab == "Now" else FONT_R, 10), fill=ink)
+        d.rounded_rectangle([px + 62, y, px + 62 + v * 1.25, y + 14], radius=4, fill=col)
+        d.text((px + 68 + v * 1.25, y + 1), f"{v}%", font=font(FONT_B, 10), fill=ink)
+    # price mini chart
+    d.rounded_rectangle([436, 18, 622, 156], radius=12, fill=(5, 30, 42), outline=(30, 90, 110), width=1)
+    d.text((448, 26), "BTC ON COINBASE, 24 HOURS", font=font(FONT_B, 9), fill=aqua)
+    x0, x1, y0, y1 = 448, 610, 48, 128
+    vmin, vmax = 43200, 46000
+    def Y(v): return y1 - (v - vmin) / (vmax - vmin) * (y1 - y0)
+    n = len(ys); pts = [(x0 + (x1 - x0) * i / (n - 1), Y(v)) for i, v in enumerate(ys)]
+    d.polygon(pts + [(x1, y1), (x0, y1)], fill=(10, 60, 76))
+    d.line(pts, fill=sand, width=3)
+    d.line([(x0, Y(lo_v)), (x1, Y(lo_v))], fill=coral, width=1)
+    d.text((448, 134), f"low ${lo_v:,.2f}", font=font(FONT_B, 11), fill=coral)
+    d.text((610, 134), "Dec. 16", font=font(FONT_R, 9), fill=mute, anchor="ra")
+    # tiles
+    d.rounded_rectangle([436, 166, 622, 232], radius=12, fill=(5, 30, 42), outline=(30, 90, 110), width=1)
+    d.text((448, 174), "SPOT BTC ETFs, TUE DEC. 15", font=font(FONT_B, 9), fill=aqua)
+    d.text((448, 190), "-$250.8M", font=font(FONT_B, 24), fill=coral)
+    d.text((448, 218), "4th outflow day in a row", font=font(FONT_R, 9), fill=mute)
+    d.rounded_rectangle([436, 242, 622, 300], radius=12, fill=(5, 30, 42), outline=(30, 90, 110), width=1)
+    d.text((448, 250), "LONG-TERM HOLDERS' SHARE", font=font(FONT_B, 9), fill=aqua)
+    d.text((448, 266), "78.5% \u2192 73.7%", font=font(FONT_B, 17), fill=ink)
+    d.text((448, 287), "in 10 days (K33)", font=font(FONT_R, 9), fill=mute)
+    d.text((238, 216), "Paper losses: coins whose last", font=font(FONT_R, 10), fill=mute)
+    d.text((238, 230), "on-chain move was at a higher", font=font(FONT_R, 10), fill=mute)
+    d.text((238, 244), "price than today's.", font=font(FONT_R, 10), fill=mute)
+    d.text((22, 326), "Data: K33 Research via The Block; Coinbase Exchange BTC-USD candles; Farside Investors. Graphic by PlainBTC", font=font(FONT_R, 9), fill=(110, 160, 175))
+    return base, {"kind": "composite", "sources": [
+        {"file": "K33 Research, Ahead of the Curve, Dec. 15, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632", "credit": "K33 Research via The Block"},
+        {"file": "Coinbase Exchange api.exchange.coinbase.com BTC-USD hourly candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+        {"file": "Farside Investors: Bitcoin ETF Flow", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+    ], "note": "Grid, bars and line chart drawn by PlainBTC from the cited data; no logos or photos."}
+
+
+def thumb_bip363_document_card():
+    """Light 'paper' board styled as the BIP 363 header (SHRINCS.md: BIP 363, Status Draft, Assigned 2026-12-15,
+    SHA-256, NIST category 1) with the size comparison from the spec (48-byte public key, stateful 548 to 4,615
+    bytes, stateless 5,777 bytes, SLH-DSA-SHA2-128s 7,856 bytes) and today's 64-byte Schnorr signature (BIP-340).
+    Bitcoin logo from Wikimedia Commons (public domain)."""
+    btc = Image.open(fetch("https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg", CACHE/"bitcoin-logo.svg")).convert("RGBA")
+    base = gradient_bg(top=(250, 246, 236), bottom=(236, 229, 212))
+    d = Draw(base)
+    ink, mute, green, orange, rule = (30, 32, 38), (100, 96, 88), (21, 128, 61), (194, 102, 10), (205, 196, 176)
+    MONO_B = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"; MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
+    d.rectangle([0, 0, 8, 360], fill=(247, 147, 26))
+    paste_contain(base, btc, (566, 14, 56, 56), pad=1)
+    d.text((24, 16), "BITCOIN IMPROVEMENT PROPOSAL \u00b7 bitcoin/bips #2407", font=font(FONT_B, 10), fill=orange)
+    d.text((24, 32), "BIP 363: SHRINCS", font=font(FONT_B, 28), fill=ink)
+    # header block like the spec
+    d.rounded_rectangle([24, 76, 300, 236], radius=8, fill=(255, 253, 247), outline=rule, width=1)
+    hdr = [("BIP:", "363"), ("Title:", "SHRINCS, hash-based"), ("", "post-quantum signatures"), ("Status:", "Draft"), ("Type:", "Specification"), ("Assigned:", "2026-12-15"), ("Hash:", "SHA-256 only"), ("Security:", "NIST category 1")]
+    for i, (k, v) in enumerate(hdr):
+        y = 86 + i * 18
+        d.text((36, y), k, font=font(MONO_B, 11), fill=mute)
+        d.text((118, y), v, font=font(MONO_B if k in ("BIP:", "Status:") else MONO, 11), fill=green if k == "Status:" else ink)
+    # size bars
+    d.text((320, 80), "SIGNATURE SIZE, BYTES (FROM THE SPEC)", font=font(FONT_B, 9), fill=orange)
+    bars = [("Schnorr today", 64, 64, (120, 113, 108)), ("SHRINCS stateful", 548, 4615, green), ("SHRINCS stateless", 5777, 5777, (22, 101, 52)), ("SLH-DSA-128s", 7856, 7856, (168, 162, 150))]
+    sc = 230 / 7856
+    for i, (lab, a, b_, col) in enumerate(bars):
+        y = 98 + i * 34
+        d.text((320, y), lab, font=font(FONT_B, 10), fill=ink)
+        if a != b_:
+            d.rounded_rectangle([320, y + 14, 320 + b_ * sc, y + 26], radius=3, fill=(187, 222, 196))
+        d.rounded_rectangle([320, y + 14, 320 + max(3, a * sc), y + 26], radius=3, fill=col)
+        txt = f"{a:,}" if a == b_ else f"{a:,} to {b_:,}"
+        d.text((326 + b_ * sc, y + 14), txt, font=font(FONT_B, 10), fill=ink)
+    d.text((320, 236), "Public key: 48 bytes", font=font(FONT_R, 10), fill=mute)
+    # bottom notes
+    d.rounded_rectangle([24, 250, 300, 306], radius=10, fill=(254, 243, 199), outline=(217, 180, 90), width=1)
+    d.text((36, 258), "A NUMBER, NOT APPROVAL", font=font(FONT_B, 10), fill=orange)
+    d.text((36, 274), "No consensus change, no code in", font=font(FONT_R, 10), fill=ink)
+    d.text((36, 288), "bitcoin's software, no activation date", font=font(FONT_R, 10), fill=ink)
+    d.rounded_rectangle([320, 250, 620, 306], radius=10, fill=(220, 252, 231), outline=(134, 197, 150), width=1)
+    d.text((332, 258), "STATEFUL PATH NEEDS A COUNTER", font=font(FONT_B, 10), fill=green)
+    d.text((332, 274), "Reusing a one-time key permits forgeries;", font=font(FONT_R, 10), fill=ink)
+    d.text((332, 288), "the stateless backup needs no counter", font=font(FONT_R, 10), fill=ink)
+    d.text((24, 322), "Sources: SHRINCS BIP 363 spec; bitcoin/bips #2407; BIP-340 \u00b7 Bitcoin logo: Wikimedia Commons, public domain", font=font(FONT_R, 8), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Bitcoin.svg", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg", "credit": "Bitcoin logo"},
+        {"file": "SHRINCS BIP 363 specification", "license": "CC0-1.0 OR MIT (facts cited)", "url": "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md", "credit": "conduition and co-authors"},
+        {"file": "bitcoin/bips pull request #2407", "license": "Facts cited", "url": "https://github.com/bitcoin/bips/pull/2407", "credit": "bitcoin/bips"},
+        {"file": "BIP-340", "license": "Facts cited", "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki", "credit": "BIP-340"},
+    ], "note": "Editorial document-style diagram by PlainBTC; logo for identification only."}
+
+
 BUILDERS = {
+    "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026": thumb_btc_underwater_supply_dec16,
+    "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026": thumb_bip363_document_card,
     "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026": thumb_boe_stablecoin_rules_dec15,
     "senators-press-occ-gould-world-liberty-trust-charter-usd1-hearing-dec-2026": thumb_wlf_senate_hearing_dec15,
     "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026": thumb_coinbase_stock_perps_dec15,

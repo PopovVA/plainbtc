@@ -1,0 +1,62 @@
+title: Bitcoin'in SHRINCS kuantum sonrası imza planı resmî numara aldı: BIP 363
+page_title: Bitcoin'in SHRINCS kuantum sonrası imzaları BIP 363 oldu
+description: Bitcoin'i gelecekteki kuantum bilgisayarlara karşı korumayı amaçlayan hash tabanlı imza şeması SHRINCS, 15 Aralık'ta 363 numaralı iyileştirme teklifi numarasını aldı. Hâlâ aktivasyon tarihi olmayan bir taslak. Sahipler için ne anlama geliyor?
+og_description: Kuantum sonrası imza şeması SHRINCS artık bir BIP numarasına sahip: 363. İmzalar 548 ile 5.777 bayt arasında, bugün ise 64 bayt. Konsensüs değişikliği ve aktivasyon tarihi olmayan bir taslak.
+label: Güvenlik
+summary: SHA-256 üzerine kurulu kuantum sonrası imza şeması SHRINCS, 15 Aralık'ta 363 numaralı Bitcoin iyileştirme teklifi numarasını aldı. Numara geliştiricilere incelenecek resmî bir taslak sunuyor ama onay anlamına gelmiyor; bitcoinde devreye alınması için ek teklifler ve geniş uzlaşı gerekiyor.
+===
+
+Bitcoin'in gelecekteki kuantum bilgisayarlara karşı en çok konuşulan savunması resmî bir adım attı. Bitcoinin zaten dayandığı SHA-256 hash fonksiyonu üzerine kurulu imza şeması <strong>SHRINCS</strong>, GitHub'daki resmî Bitcoin İyileştirme Teklifleri deposunda yer alan [pull request](L1) kaydına göre 15 Aralık'ta <strong>BIP 363</strong> numarasını aldı.
+
+BIP editörü Jon Atack talebe "Assigned 363" yazdı ve yazarlar aynı gün metinlerini bu numarayla güncelledi. [Belgede](L2) görüldüğü üzere şartnamenin durumu "Draft" (taslak).
+
+!takeaways
+- Bitcoin için hash tabanlı kuantum sonrası imza şeması SHRINCS artık resmî olarak BIP 363 numarasını taşıyor.
+- BIP numarası onay, konsensüs ya da uygulama anlamına gelmiyor. Teklif hâlâ taslak ve pull request birleştirilmedi.
+- BIP 363 yalnızca kriptografiyi kapsıyor. Ağda kullanılması için bitcoinin kurallarını değiştiren ayrı teklifler gerekir ve bir aktivasyon takvimi yok.
+- Sahipler için bugün hiçbir şey değişmiyor. Coinlerinizi şimdi "kuantuma dayanıklı" bir cüzdana taşımanız için baskı yapan herkese karşı dikkatli olun.
+
+!figure:fact
+
+## BIP numarası ne anlama geliyor?
+
+Bitcoin İyileştirme Teklifi (BIP), bitcoin için bir değişikliği ya da standardı anlatan bir tasarım belgesidir. Editörler, teklif resmî incelemeye hazır olduğunda ona bir numara verir ve numaranın anlamı bundan ibarettir. [CoinDesk](L3), "BIP numarası almak onay, konsensüs ya da uygulama anlamına gelmez" diye not etti. SHRINCS'in bitcoin yazılımına entegre edilmesi ek teklifler, kapsamlı testler ve ağ uzlaşısı gerektirir.
+
+Listelenen yazarlar conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas Nick ve remix7531. [Crypto Briefing](L4) haberine göre ilk taslak 26 Ağustos 2026'da bitcoin geliştirici e-posta listesinde yayımlandı, resmî başvuru ise 10 Aralık'ta GitHub'a yüklendi.
+
+!figure:timeline
+
+## SHRINCS nasıl çalışıyor?
+
+Her bitcoin işlemi dijital bir imzayla onaylanır. Bugün bu imzalar, yeterince büyük bir kuantum bilgisayarın kırabileceği eliptik eğri matematiğine dayanıyor. SHRINCS ("Shrunken SPHINCS") ise yalnızca hash fonksiyonlarından oluşuyor; yazarlara göre bu, temkinli varsayımlara dayanıyor. Şartnameye göre NIST güvenlik kategorisi 1'i hedefliyor: 128 bit klasik güvenlik ve kuantum saldırgana karşı 64 bit.
+
+Şema, 48 baytlık tek bir açık anahtar altında iki yöntemi birleştiriyor:
+
+- 548 ile 4.615 bayt arasında küçük imzalar üreten <strong>durum bilgili</strong> bir yöntem. Cüzdan kaç imza attığını gösteren bir sayaç tutmak zorunda, çünkü şartname tek kullanımlık anahtarlarından birinin yeniden kullanılmasının "şemanın güvenliğini bozacağı ve sahteciliğe izin vereceği" uyarısını yapıyor.
+- 5.777 baytlık imzalarla <strong>durum bilgisiz</strong> bir yedek. Sayaç gerektirmediği için cüzdan, örneğin bir kurtarma ifadesinden geri yüklendikten sonra sayacı kaybederse buna geçebilir. Bu, 7.856 baytlık standart SLH-DSA-SHA2-128s şemasından yaklaşık %26 daha küçük.
+
+!mid_cta
+
+Karşılaştırma için, bugün bitcoinde kullanılan bir Schnorr imzası 64 bayttır ([BIP-340](L6)). Daha büyük imzalar blokta daha fazla yer kaplar, bu da işlem başına daha yüksek ücret anlamına gelebilir. Yazarlar, bir bitcoin anahtarı genellikle yalnızca birkaç kez kullanıldığı için kompakt durum bilgili seçeneği bu yüzden eklediklerini söylüyor.
+
+## Daha büyük planın neresinde?
+
+SHRINCS, 10 geliştiricinin 7 Aralık'ta [Delving Bitcoin](L5) forumunda yayımladığı daha kapsamlı bir yükseltme tasarımının merkezindeki imza şeması. Bu tasarım, SHRINCS'i kalıcı temel alan ve P-521 eliptik eğrisini kullanan isteğe bağlı bir yol içeren yeni bir çıktı türü önerdi. BIP numarası bu planın bir yapı taşını resmî sürece taşıyor, ancak çıktı türünün kendisi için hâlâ ayrı teklifler gerekiyor.
+
+Çalışmanın incelenmesi sürüyor. SHRINCS için bir güvenlik kanıtı hâlâ tamamlanıyor ve yazarlar 15 Aralık'ta taslağa, önceki sürümle uyumluluğu bozan bir değişiklik de dahil olmak üzere yeni değişiklikler ekledi.
+
+## Sizin için ne anlama geliyor?
+
+Bugün bitcoinleriniz için hiçbir şey değişmiyor. Bitcoin yazılımında SHRINCS kodu yok ve herhangi bir yükseltme için tarih yok. Bir gün bir yükseltme kabul edilirse, sahiplerin muhtemelen cüzdanları ya da borsaları desteklediğinde coinlerini yeni bir adres türüne taşımaları gerekecek. Dolandırıcılar kuantum manşetlerini istismar etmeyi sever, bu yüzden coinlerinizi hemen şimdi "kuantuma dayanıklı" bir cüzdana göndermenizi söyleyen herkesi görmezden gelin. Yeni başlıyorsanız, [Coinbase](REF) gibi düzenlemeye tabi bir borsa saklamayı sizin yerinize üstlenir ya da seçenekleri [cüzdan rehberimizden](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) öğrenebilirsiniz. Bu bir yatırım tavsiyesi değildir.
+
+## Bundan sonra neye bakmalı?
+
+- BIP 363'ün inceleme sonrasında taslak olarak depoya birleştirilip birleştirilmeyeceği.
+- Bitcoinin SHRINCS'i gerçekten kullanmasını sağlayacak yeni bir çıktı türü ya da betik kuralları için ayrı teklifler.
+- Kuantum sonrası imzalara öncelik vereceklerini taahhüt eden Bitcoin Core geliştiricileri, Ocak 2027 sonuna kadar teklif hazırlamayı hedefliyor.
+
+!soft: Arka plan: [Bitcoin geliştiricileri SHRINCS üzerine kurulu bir kriptografi yükseltme tasarımı açıkladı](/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026)
+
+!end_cta
+
+!disclosure
