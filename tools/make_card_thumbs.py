@@ -7669,7 +7669,96 @@ def thumb_wisdomtree_tokenized_etf_dec15():
     ], "note": "Editorial diagram by PlainBTC; seal shown for identification, no endorsement implied."}
 
 
+
+BOE_BUILDING_JPG = "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg/1920px-Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg"
+SENATE_SEAL_SVG = "https://upload.wikimedia.org/wikipedia/commons/f/f0/Seal_of_the_United_States_Senate.svg"
+
+
+def thumb_boe_stablecoin_rules_dec15():
+    """Emerald/stone board for the Bank of England's final systemic stablecoin rules (final PS and Code of Practice,
+    Dec. 15, 2026): Bank of England building photo by Diliff (Wikimedia Commons, CC BY-SA 3.0) across the top, then
+    four tiles: £40bn issuance cap per coin, at least 30% at the Bank (no interest), redemption at par within 24 hours,
+    no interest for holders."""
+    photo = open_rgb(fetch(BOE_BUILDING_JPG, CACHE / "boe-building-diliff.jpg"))
+    base = gradient_bg(top=(6, 46, 34), bottom=(4, 20, 16))
+    band = cover_fit(photo, round(W * S), round(150 * S), cy=0.55)
+    band = Image.alpha_composite(band.convert("RGBA"), Image.new("RGBA", band.size, (4, 30, 22, 90))).convert("RGB")
+    base.paste(band, (0, 0))
+    fade = Image.new("RGBA", base.size, (0, 0, 0, 0)); fd = Draw(fade)
+    for i in range(40):
+        fd.rectangle([0, 110 + i, W, 111 + i], fill=(6, 40, 30, int(255 * i / 40)))
+    base = Image.alpha_composite(base.convert("RGBA"), fade).convert("RGB")
+    d = Draw(base)
+    ink, mute, mint, gold = (240, 253, 244), (167, 214, 190), (52, 211, 153), (250, 204, 21)
+    d.rounded_rectangle([16, 16, 338, 40], radius=8, fill=(4, 30, 22))
+    d.text((26, 22), "BANK OF ENGLAND \u00b7 FINAL RULES \u00b7 DEC. 15, 2026", font=font(FONT_B, 10), fill=mint)
+    d.text((20, 120), "Sterling stablecoins: the final rulebook", font=font(FONT_B, 21), fill=ink)
+    tiles = [("ISSUANCE CAP PER COIN", "\u00a340 billion", gold, "temporary; Bank expects to raise it"),
+             ("HELD AT THE BANK", "at least 30%", mint, "deposits that pay no interest"),
+             ("REDEMPTION AT PAR", "within 24 hours", ink, "after a full request"),
+             ("FOR HOLDERS", "no interest", (251, 146, 60), "payment rewards allowed")]
+    for i, (k, v, col, sub) in enumerate(tiles):
+        x, y = 20 + (i % 2) * 304, 158 + (i // 2) * 78
+        d.rounded_rectangle([x, y, x + 292, y + 68], radius=10, fill=(5, 34, 26), outline=(30, 90, 66), width=1)
+        d.text((x + 12, y + 9), k, font=font(FONT_B, 9), fill=mute)
+        d.text((x + 12, y + 24), v, font=font(FONT_B, 20), fill=col)
+        d.text((x + 12, y + 51), sub, font=font(FONT_R, 9), fill=mute)
+    d.text((20, 322), "Source: Bank of England final policy statement, Dec. 15, 2026. Photo: Diliff, Wikimedia Commons (CC BY-SA 3.0)", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bank_of_England_Building,_London,_UK_-_Diliff.jpg", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg", "credit": "Diliff / Wikimedia Commons"},
+        {"file": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice (Dec. 15, 2026)", "license": "Facts cited", "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice", "credit": "Bank of England"},
+    ], "note": "Editorial board by PlainBTC from the Bank of England's publication; building photo for identification, no endorsement implied."}
+
+
+def thumb_wlf_senate_hearing_dec15():
+    """Indigo/gold 'hearing room' board for the Senate Banking 'Oversight of Prudential Regulators' hearing (Dec. 15,
+    2026): U.S. Senate seal (Wikimedia Commons, CC BY-SA 2.5) and OCC seal (public domain), the witness table of four
+    regulators (Senate Banking hearing page), Gould's USD1 reserves quote and the August 2026 conditional charter
+    (CoinDesk, The Block)."""
+    senate = Image.open(fetch(SENATE_SEAL_SVG, CACHE / "senate-seal.svg")).convert("RGBA")
+    occ = Image.open(fetch(OCC_SEAL_SVG, CACHE / "occ-seal.svg")).convert("RGBA")
+    base = gradient_bg(top=(30, 27, 75), bottom=(9, 9, 28))
+    d = Draw(base)
+    ink, mute, gold, lav, red = (238, 242, 255), (165, 170, 220), (251, 191, 36), (199, 210, 254), (248, 113, 113)
+    paste_contain(base, senate, (18, 16, 74, 74), pad=0)
+    paste_contain(base, occ, (548, 16, 74, 74), pad=0)
+    d = Draw(base)
+    d.text((320, 26), "SENATE BANKING \u00b7 DEC. 15, 2026", font=font(FONT_B, 11), fill=gold, anchor="mm")
+    d.text((320, 52), "World Liberty's bank charter", font=font(FONT_B, 21), fill=ink, anchor="mm")
+    d.text((320, 78), "under questioning", font=font(FONT_B, 21), fill=ink, anchor="mm")
+    # quote panel
+    d.rounded_rectangle([18, 106, 622, 184], radius=14, fill=(20, 18, 56), outline=gold, width=2)
+    d.text((34, 114), "COMPTROLLER JONATHAN GOULD ON USD1", font=font(FONT_B, 9), fill=mute)
+    d.text((34, 132), "\u201cat all times\u201d had adequate reserves", font=font(FONT_B, 19), fill=gold)
+    d.text((34, 160), "to redeem dollar for dollar, he told senators", font=font(FONT_R, 11), fill=lav)
+    # witness table
+    d.text((18, 196), "WITNESS TABLE", font=font(FONT_B, 9), fill=mute)
+    wits = [("Bowman", "Fed"), ("Gould", "OCC"), ("Hill", "FDIC"), ("Crews", "NCUA")]
+    for i, (n, a) in enumerate(wits):
+        x = 18 + i * 152
+        hl = n == "Gould"
+        d.rounded_rectangle([x, 212, x + 142, 256], radius=10, fill=(60, 50, 10) if hl else (24, 22, 62), outline=gold if hl else (70, 70, 130), width=1)
+        d.text((x + 71, 226), n, font=font(FONT_B, 14), fill=gold if hl else ink, anchor="mm")
+        d.text((x + 71, 244), a, font=font(FONT_R, 10), fill=mute, anchor="mm")
+    d.rounded_rectangle([18, 266, 312, 306], radius=10, fill=(24, 22, 62), outline=(70, 70, 130), width=1)
+    d.text((30, 272), "CHARTER STATUS", font=font(FONT_B, 8), fill=mute)
+    d.text((30, 286), "Conditional, granted Aug. 2026", font=font(FONT_B, 11), fill=ink)
+    d.rounded_rectangle([328, 266, 622, 306], radius=10, fill=(24, 22, 62), outline=(70, 70, 130), width=1)
+    d.text((340, 272), "LATE NOVEMBER", font=font(FONT_B, 8), fill=mute)
+    d.text((340, 286), "WLFI -50%+, USD1 near $0.94", font=font(FONT_B, 11), fill=red)
+    d.text((18, 320), "Sources: Senate Banking Committee, CoinDesk, The Block (Dec. 15, 2026). Seals: Wikimedia Commons", font=font(FONT_R, 8.5), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Seal_of_the_United_States_Senate.svg", "license": "CC BY-SA 2.5", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Senate.svg", "credit": "Wikimedia Commons (vectorized U.S. Senate seal)"},
+        {"file": "Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "license": "Public domain (U.S. government)", "url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Office_of_the_Comptroller_of_the_Currency.svg", "credit": "Wikimedia Commons"},
+        {"file": "Oversight of Prudential Regulators (Dec. 15, 2026)", "license": "Facts cited", "url": "https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/", "credit": "U.S. Senate Banking Committee"},
+        {"file": "CoinDesk, Dec. 15, 2026", "license": "Facts cited", "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty", "credit": "CoinDesk"},
+        {"file": "The Block, Dec. 15, 2026", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693", "credit": "The Block"},
+    ], "note": "Editorial board by PlainBTC; seals shown for identification, no endorsement implied."}
+
+
 BUILDERS = {
+    "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026": thumb_boe_stablecoin_rules_dec15,
+    "senators-press-occ-gould-world-liberty-trust-charter-usd1-hearing-dec-2026": thumb_wlf_senate_hearing_dec15,
     "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026": thumb_coinbase_stock_perps_dec15,
     "sec-no-action-letter-wisdomtree-tokenized-etf-shares-500-digital-dec-2026": thumb_wisdomtree_tokenized_etf_dec15,
     "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026": thumb_btc_overnight_low_dec15,

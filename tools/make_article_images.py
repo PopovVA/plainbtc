@@ -10818,7 +10818,141 @@ def build_circle_pq_dec14():
     ]
 
 
+
+BOE1215_SLUG = "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026"
+WLFHEAR1215_SLUG = "senators-press-occ-gould-world-liberty-trust-charter-usd1-hearing-dec-2026"
+
+
+def make_boe_backing_chart(path: Path, w=1200, h=630) -> Path:
+    """Stacked horizontal bars: minimum Bank of England deposits vs maximum short-term UK government debt, in the
+    2025 proposal (40/60) and the final Dec. 15, 2026 rules (30/70). Figures from the Bank of England final PS."""
+    fig, ax = plt.subplots(figsize=(w / 100, h / 100), dpi=100)
+    style_axes(ax, "How a systemic sterling stablecoin must be backed")
+    ax.set_axisbelow(True)
+    rows = [("2025 proposal", 40, 60), ("Final rules\n(Dec. 15, 2026)", 30, 70)]
+    green, gold = "#34d399", "#f7931a"
+    for i, (_lab, dep, gilt) in enumerate(rows):
+        ax.barh(i, dep, color=green, height=0.5, edgecolor="#0b1630")
+        ax.barh(i, gilt, left=dep, color=gold, height=0.5, edgecolor="#0b1630")
+        ax.text(dep / 2, i, f"at least {dep}%\nBank deposits (no interest)", ha="center", va="center", color="#0b1630", fontsize=12, fontweight="bold")
+        ax.text(dep + gilt / 2, i, f"up to {gilt}%\nUK government debt (6 months or less)", ha="center", va="center", color="#0b1630", fontsize=12, fontweight="bold")
+    ax.set_yticks(range(len(rows)), [r[0] for r in rows])
+    ax.tick_params(axis="y", labelsize=13, colors="#e2e8f0")
+    ax.set_xlim(0, 100)
+    ax.set_ylim(1.6, -0.6)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:.0f}%")
+    ax.set_xlabel("Share of backing assets", color="#94a3b8")
+    ax.grid(True, axis="x"); ax.grid(False, axis="y")
+    fig.text(0.01, 0.01, "Firms systemic at launch may start with up to 95% in government debt, stepping down to 70%. Source: Bank of England, Dec. 15, 2026",
+             color="#94a3b8", ha="left", fontsize=10)
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2, rect=(0, 0.04, 1, 1))
+    buf = io.BytesIO()
+    fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor())
+    plt.close(fig)
+    buf.seek(0)
+    return save_image(Image.open(buf).convert("RGB"), path)
+
+
+def build_boe_stablecoin_dec15():
+    """Bank of England final systemic stablecoin rules (final PS and Code of Practice, Dec. 15, 2026): fact card with
+    the £40 billion temporary issuance cap + backing chart (40/60 proposal vs 30/70 final)."""
+    d = OUT / BOE1215_SLUG
+    fact = make_fact_card(
+        d / "fact-boe-40-billion-cap-per-systemic-stablecoin",
+        "Bank of England · final rules · Dec. 15, 2026",
+        "£40 billion",
+        "Temporary issuance cap per systemic sterling stablecoin. At least 30% of backing held at the Bank; redemption at par within 24 hours.",
+        footer="Source: Bank of England final policy statement, Dec. 15, 2026",
+    )
+    chart = make_boe_backing_chart(d / "chart-boe-stablecoin-backing-30-70")
+    return [
+        {"id": "fact", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: each systemic sterling stablecoin faces a temporary issuance cap of £40 billion under the Bank of England's final rules; at least 30% of backing must be held at the Bank and coins must be redeemed at par within 24 hours", {
+            "es": "Tarjeta de datos: cada stablecoin sistémica en libras tiene un límite temporal de emisión de 40.000 millones de libras según las normas finales del Banco de Inglaterra; al menos el 30 % del respaldo debe estar en el Banco y las monedas deben canjearse a la par en 24 horas",
+            "pt": "Cartão de dados: cada stablecoin sistêmica em libras tem um limite temporário de emissão de 40 bilhões de libras pelas regras finais do Banco da Inglaterra; ao menos 30% do lastro deve ficar no Banco e as moedas devem ser resgatadas ao par em até 24 horas",
+            "fr": "Fiche chiffrée : chaque stablecoin systémique en livres est soumis à un plafond d'émission temporaire de 40 milliards de livres selon les règles finales de la Banque d'Angleterre ; au moins 30 % de la réserve doit être déposée à la Banque et les jetons doivent être remboursés au pair sous 24 heures",
+            "de": "Faktenkarte: Jeder systemische Pfund-Stablecoin unterliegt nach den endgültigen Regeln der Bank of England einer vorläufigen Emissionsobergrenze von 40 Milliarden Pfund; mindestens 30 % der Deckung liegen bei der Bank, Rücknahmen zum Nennwert binnen 24 Stunden",
+            "ru": "Карточка с фактами: по окончательным правилам Банка Англии каждый системный стейблкоин в фунтах ограничен временным лимитом выпуска в 40 млрд фунтов; не менее 30% обеспечения хранится в Банке, а погашение по номиналу должно проходить в течение 24 часов",
+            "tr": "Bilgi kartı: İngiltere Merkez Bankası'nın nihai kurallarına göre her sistemik sterlin stablecoin için geçici ihraç tavanı 40 milyar sterlin; teminatın en az %30'u Banka'da tutulmalı ve coinler 24 saat içinde nominal değerden geri ödenmeli",
+            "id": "Kartu fakta: menurut aturan final Bank of England, setiap stablecoin sterling sistemik dibatasi sementara hingga 40 miliar pound; minimal 30% aset cadangan disimpan di Bank dan koin wajib ditebus sesuai nilai nominal dalam 24 jam",
+            "ja": "ファクトカード：イングランド銀行の最終規則で、システミックなポンド建てステーブルコインは1銘柄あたり400億ポンドの暫定発行上限。裏付け資産の30%以上を同行に預け、24時間以内に額面で償還",
+            "ko": "팩트 카드: 영란은행 최종 규칙에 따라 시스템적 파운드 스테이블코인은 종목당 400억 파운드의 임시 발행 한도를 적용받는다. 준비자산의 30% 이상을 은행에 예치하고 24시간 안에 액면가로 상환해야 한다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Bank of England final policy statement, Dec. 15, 2026")},
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart: the Bank of England's 2025 proposal required at least 40% of backing in Bank deposits and up to 60% in short-term UK government debt; the final rules of Dec. 15, 2026 require at least 30% in deposits and allow up to 70% in government debt", {
+            "es": "Gráfico de barras: la propuesta de 2025 del Banco de Inglaterra exigía al menos un 40 % del respaldo en depósitos en el Banco y hasta un 60 % en deuda pública británica a corto plazo; las normas finales del 15 de diciembre de 2026 exigen al menos un 30 % en depósitos y permiten hasta un 70 % en deuda pública",
+            "pt": "Gráfico de barras: a proposta de 2025 do Banco da Inglaterra exigia ao menos 40% do lastro em depósitos no Banco e até 60% em títulos públicos britânicos de curto prazo; as regras finais de 15 de dezembro de 2026 exigem ao menos 30% em depósitos e permitem até 70% em títulos públicos",
+            "fr": "Graphique à barres : la proposition de 2025 de la Banque d'Angleterre exigeait au moins 40 % de la réserve en dépôts à la Banque et jusqu'à 60 % en dette publique britannique à court terme ; les règles finales du 15 décembre 2026 exigent au moins 30 % en dépôts et autorisent jusqu'à 70 % en dette publique",
+            "de": "Balkendiagramm: Der Vorschlag der Bank of England von 2025 verlangte mindestens 40 % der Deckung als Einlagen bei der Bank und bis zu 60 % in kurzfristigen britischen Staatsanleihen; die endgültigen Regeln vom 15. Dezember 2026 verlangen mindestens 30 % Einlagen und erlauben bis zu 70 % Staatsanleihen",
+            "ru": "Столбчатая диаграмма: проект Банка Англии 2025 года требовал держать не менее 40% обеспечения на депозитах в Банке и до 60% в краткосрочных гособлигациях Великобритании; окончательные правила от 15 декабря 2026 года требуют не менее 30% на депозитах и допускают до 70% в гособлигациях",
+            "tr": "Çubuk grafik: İngiltere Merkez Bankası'nın 2025 önerisi teminatın en az %40'ının Banka mevduatında, en fazla %60'ının kısa vadeli İngiliz devlet borçlanma senetlerinde tutulmasını istiyordu; 15 Aralık 2026 tarihli nihai kurallar en az %30 mevduat şartı koyuyor ve en fazla %70 devlet borcuna izin veriyor",
+            "id": "Diagram batang: usulan Bank of England tahun 2025 mewajibkan minimal 40% aset cadangan berupa simpanan di Bank dan maksimal 60% surat utang pemerintah Inggris jangka pendek; aturan final 15 Desember 2026 mewajibkan minimal 30% simpanan dan mengizinkan hingga 70% surat utang pemerintah",
+            "ja": "棒グラフ：イングランド銀行の2025年案は裏付け資産の40%以上を同行預金、最大60%を短期英国債としていた。2026年12月15日の最終規則では預金30%以上、国債は最大70%まで",
+            "ko": "막대 차트: 영란은행의 2025년 제안은 준비자산의 40% 이상을 은행 예치금으로, 최대 60%를 단기 영국 국채로 두도록 했다. 2026년 12월 15일 최종 규칙은 예치금 30% 이상, 국채 최대 70%를 허용한다",
+         }),
+         "caption": tr_map(CAPTION_CHART, src="Bank of England final policy statement, Dec. 15, 2026")},
+    ]
+
+
+def build_wlf_hearing_dec15():
+    """Senate Banking 'Oversight of Prudential Regulators' hearing (Dec. 15, 2026): timeline of the World Liberty trust
+    charter (Aug. 2026 conditional approval; late Nov. WLFI -50%+, USD1 ~$0.94; Dec. 15 hearing; Warren expected to
+    chair from January 2027) + compare card of senators' questions vs Gould's answers (CoinDesk, The Block)."""
+    d = OUT / WLFHEAR1215_SLUG
+    tl = make_timeline_card(
+        d / "timeline-world-liberty-trust-charter-senate-hearing",
+        "World Liberty's trust bank charter",
+        [("Aug. 2026", "OCC grants preliminary conditional charter", (148, 163, 184)),
+         ("Late Nov.", "WLFI falls 50%+; USD1 briefly near $0.94", (239, 68, 68)),
+         ("Dec. 15, 2026", "Senators question Comptroller Gould", ORANGE),
+         ("Jan. 2027", "Warren expected to chair Senate Banking", (59, 130, 246))],
+        footer="Sources: CoinDesk, The Block, Dec. 15, 2026",
+        margin=170, wrap_w=235,
+    )
+    cmp_ = make_compare_card(
+        d / "compare-senators-questions-gould-answers",
+        "Senate Banking hearing, Dec. 15, 2026",
+        "Senators asked", "Gould answered",
+        [("Warren", "Does the CEO have \"sufficient relevant banking experience\"?", "Refer to our issued decision; CEOs need not be former bank CEOs"),
+         ("Alsobrooks", "Could USD1's depeg justify revoking the approval?", "USD1 \"at all times\" had adequate reserves"),
+         ("Rounds", "Any issue that should have blocked approval?", "\"I'm not aware of any issues\"")],
+        footer="Sources: CoinDesk, The Block, Dec. 15, 2026",
+    )
+    return [
+        {"id": "timeline", "file": tl.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Timeline: August 2026, the OCC grants World Liberty's affiliate a preliminary conditional trust charter; late November 2026, WLFI falls more than 50% and USD1 briefly trades near $0.94; Dec. 15, 2026, senators question Comptroller Gould; January 2027, Sen. Warren is expected to chair the Senate Banking Committee", {
+            "es": "Cronología: agosto de 2026, la OCC concede a la filial de World Liberty una licencia fiduciaria condicional preliminar; finales de noviembre de 2026, WLFI cae más de un 50 % y USD1 cotiza brevemente cerca de 0,94 dólares; 15 de diciembre de 2026, senadores interrogan al contralor Gould; enero de 2027, se espera que la senadora Warren presida el Comité Bancario del Senado",
+            "pt": "Linha do tempo: agosto de 2026, o OCC concede à afiliada da World Liberty uma licença fiduciária condicional preliminar; fim de novembro de 2026, o WLFI cai mais de 50% e o USD1 é negociado por pouco tempo perto de US$ 0,94; 15 de dezembro de 2026, senadores questionam o controlador Gould; janeiro de 2027, a senadora Warren deve presidir o Comitê Bancário do Senado",
+            "fr": "Chronologie : août 2026, l'OCC accorde à la filiale de World Liberty un agrément fiduciaire conditionnel préliminaire ; fin novembre 2026, le WLFI chute de plus de 50 % et l'USD1 s'échange brièvement vers 0,94 dollar ; 15 décembre 2026, des sénateurs interrogent le contrôleur Gould ; janvier 2027, la sénatrice Warren devrait présider la commission bancaire du Sénat",
+            "de": "Zeitleiste: August 2026, die OCC erteilt der World-Liberty-Tochter eine vorläufige bedingte Treuhandbank-Lizenz; Ende November 2026 fällt WLFI um mehr als 50 % und USD1 notiert kurz bei etwa 0,94 Dollar; 15. Dezember 2026, Senatoren befragen Comptroller Gould; Januar 2027, Senatorin Warren soll den Bankenausschuss des Senats leiten",
+            "ru": "Хронология: август 2026 года, OCC выдаёт структуре World Liberty предварительное условное разрешение на трастовый банк; конец ноября 2026 года, WLFI падает более чем на 50%, а USD1 ненадолго опускается примерно до $0,94; 15 декабря 2026 года, сенаторы задают вопросы главе OCC Гулду; январь 2027 года, сенатор Уоррен, как ожидается, возглавит банковский комитет Сената",
+            "tr": "Zaman çizelgesi: Ağustos 2026, OCC World Liberty iştirakine ön koşullu güven bankası lisansı veriyor; Kasım 2026 sonu, WLFI %50'den fazla düşüyor ve USD1 kısa süre 0,94 dolar civarına iniyor; 15 Aralık 2026, senatörler Kontrolör Gould'u sorguluyor; Ocak 2027, Senatör Warren'ın Senato Bankacılık Komitesi'nin başkanı olması bekleniyor",
+            "id": "Linimasa: Agustus 2026, OCC memberi afiliasi World Liberty izin bank trust bersyarat awal; akhir November 2026, WLFI turun lebih dari 50% dan USD1 sempat sekitar $0,94; 15 Desember 2026, para senator mencecar Comptroller Gould; Januari 2027, Senator Warren diperkirakan memimpin Komite Perbankan Senat",
+            "ja": "時系列：2026年8月、OCCがワールド・リバティ関連会社に信託銀行の予備的な条件付き認可。2026年11月下旬、WLFIが50%超下落しUSD1が一時約0.94ドルに。2026年12月15日、上院議員がグールド通貨監督官に質問。2027年1月、ウォーレン議員が上院銀行委員会の委員長に就く見通し",
+            "ko": "타임라인: 2026년 8월 OCC가 월드 리버티 계열사에 예비 조건부 신탁은행 인가, 2026년 11월 말 WLFI 50% 넘게 하락하고 USD1 한때 약 0.94달러, 2026년 12월 15일 상원의원들이 굴드 통화감독청장에게 질의, 2027년 1월 워런 의원이 상원 은행위원장을 맡을 전망",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CoinDesk, The Block, Dec. 15, 2026")},
+        {"id": "compare", "file": cmp_.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Comparison card of the Dec. 15, 2026 Senate Banking hearing: Sen. Warren asked whether the CEO has sufficient relevant banking experience, and Gould referred to the OCC's issued decision; Sen. Alsobrooks asked whether USD1's depeg could justify revoking the approval, and Gould said USD1 at all times had adequate reserves; Sen. Rounds asked about any blocking issue, and Gould said he was not aware of any", {
+            "es": "Tarjeta comparativa de la audiencia bancaria del Senado del 15 de diciembre de 2026: la senadora Warren preguntó si el director ejecutivo tiene suficiente experiencia bancaria y Gould remitió a la decisión publicada por la OCC; la senadora Alsobrooks preguntó si la pérdida de paridad de USD1 podría justificar revocar la aprobación y Gould dijo que USD1 tuvo en todo momento reservas adecuadas; el senador Rounds preguntó por algún impedimento y Gould dijo no conocer ninguno",
+            "pt": "Cartão comparativo da audiência bancária do Senado de 15 de dezembro de 2026: a senadora Warren perguntou se o CEO tem experiência bancária suficiente e Gould remeteu à decisão publicada pelo OCC; a senadora Alsobrooks perguntou se o descolamento do USD1 poderia justificar revogar a aprovação e Gould disse que o USD1 sempre teve reservas adequadas; o senador Rounds perguntou sobre algum impedimento e Gould disse não ter conhecimento de nenhum",
+            "fr": "Carte comparative de l'audition bancaire du Sénat du 15 décembre 2026 : la sénatrice Warren a demandé si le directeur général a une expérience bancaire suffisante et Gould a renvoyé à la décision publiée de l'OCC ; la sénatrice Alsobrooks a demandé si le décrochage de l'USD1 pouvait justifier un retrait de l'approbation et Gould a répondu que l'USD1 a toujours eu des réserves suffisantes ; le sénateur Rounds a demandé s'il existait un obstacle et Gould a dit n'en connaître aucun",
+            "de": "Vergleichskarte zur Bankenanhörung im Senat am 15. Dezember 2026: Senatorin Warren fragte, ob der CEO ausreichende Bankerfahrung hat, Gould verwies auf die veröffentlichte Entscheidung der OCC; Senatorin Alsobrooks fragte, ob die Entkopplung von USD1 einen Widerruf rechtfertigen könnte, Gould sagte, USD1 habe jederzeit ausreichende Reserven gehabt; Senator Rounds fragte nach Hinderungsgründen, Gould sagte, ihm seien keine bekannt",
+            "ru": "Сравнительная карточка слушаний в банковском комитете Сената 15 декабря 2026 года: сенатор Уоррен спросила, достаточно ли у гендиректора банковского опыта, и Гулд сослался на опубликованное решение OCC; сенатор Олсбрукс спросила, может ли отвязка USD1 стать поводом отозвать одобрение, и Гулд ответил, что у USD1 всегда было достаточно резервов; сенатор Раундс спросил о препятствиях, и Гулд сказал, что ему о них неизвестно",
+            "tr": "15 Aralık 2026 Senato Bankacılık oturumunun karşılaştırma kartı: Senatör Warren CEO'nun yeterli bankacılık deneyimi olup olmadığını sordu, Gould OCC'nin yayımlanan kararına atıf yaptı; Senatör Alsobrooks USD1'in sabitlikten sapmasının onayın iptalini haklı kılıp kılmayacağını sordu, Gould USD1'in her zaman yeterli rezervi olduğunu söyledi; Senatör Rounds engel olup olmadığını sordu, Gould bildiği bir sorun olmadığını söyledi",
+            "id": "Kartu perbandingan sidang perbankan Senat 15 Desember 2026: Senator Warren bertanya apakah CEO punya pengalaman perbankan yang memadai dan Gould merujuk pada keputusan OCC yang telah terbit; Senator Alsobrooks bertanya apakah lepasnya patokan USD1 bisa menjadi alasan mencabut persetujuan dan Gould mengatakan USD1 selalu memiliki cadangan yang memadai; Senator Rounds bertanya soal hambatan dan Gould mengatakan tidak mengetahui masalah apa pun",
+            "ja": "2026年12月15日の上院銀行委員会公聴会の比較カード：ウォーレン議員はCEOに十分な銀行経験があるかを質問し、グールド氏はOCCの公表済み決定を参照するよう回答。オルソブルックス議員はUSD1のペッグ外れが承認取り消しの理由になるかを質問し、グールド氏はUSD1は常に十分な準備金があったと回答。ラウンズ議員は承認を妨げる問題の有無を質問し、グールド氏は把握していないと回答",
+            "ko": "2026년 12월 15일 상원 은행위원회 청문회 비교 카드: 워런 의원은 CEO에게 충분한 은행 경력이 있는지 물었고 굴드 청장은 OCC가 공개한 결정을 참고하라고 답했다. 올스브룩스 의원은 USD1 디페그가 승인 취소 사유가 될 수 있는지 물었고 굴드 청장은 USD1이 항상 충분한 준비금을 보유했다고 답했다. 라운즈 의원은 승인을 막을 문제가 있었는지 물었고 굴드 청장은 아는 바 없다고 답했다",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CoinDesk, The Block, Dec. 15, 2026")},
+    ]
+
+
 BUILDERS = {
+    "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026": "boe1215",
+    "senators-press-occ-gould-world-liberty-trust-charter-usd1-hearing-dec-2026": "wlfhear1215",
     "coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026": "cbperps1215",
     "sec-no-action-letter-wisdomtree-tokenized-etf-shares-500-digital-dec-2026": "wttok1215",
     "bitcoin-drops-to-43629-lowest-since-dec-5-etf-outflows-289-million-dec-2026": "btc1215",
@@ -12663,7 +12797,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "cbperps1215":
+    if key == "boe1215":
+        figs = build_boe_stablecoin_dec15()
+    elif key == "wlfhear1215":
+        figs = build_wlf_hearing_dec15()
+    elif key == "cbperps1215":
         figs = build_cb_stock_perps_dec15()
     elif key == "wttok1215":
         figs = build_wisdomtree_tokenized_etf_dec15()
