@@ -1,0 +1,49 @@
+title: Coinbase lance 11 jetons d'ETF BlackRock iShares sur Base, du S&P 500 à l'or et au bitcoin
+page_title: Coinbase lance 11 jetons d'ETF BlackRock iShares sur Base
+description: Coinbase a lancé sur Base 11 jetons liés à des ETF BlackRock iShares dont IVVc (S&P 500), IBITc (bitcoin), IAUc (or) et TLTc (bons du Trésor), adossés à 1 pour 1 en fiducie pour les utilisateurs éligibles hors États-Unis.
+og_description: Coinbase met 11 jetons d'ETF BlackRock iShares sur Base (IVVc, IBITc, IAUc, TLTc et 7 autres), adossés 1:1 à des parts en fiducie et échangeables 24 h/24 sur la DeFi hors États-Unis.
+label: Entreprises
+summary: Coinbase a commencé à émettre sur son réseau Base 11 jetons adossés à des ETF BlackRock iShares couvrant le S&P 500, le bitcoin, l'or, les bons du Trésor et d'autres actifs. Chaque jeton est garanti à 1 pour 1 par une part d'ETF en fiducie et s'échange 24 h/24 sur Base, mais les clients américains sont exclus pour l'instant.
+===
+
+Coinbase fait entrer les fonds négociés en bourse (ETF) sur son réseau de couche 2 Ethereum. L'entreprise a commencé mercredi 16 décembre à émettre <strong>11 nouveaux jetons sur Base</strong> liés à des ETF BlackRock iShares, offrant aux investisseurs éligibles hors des États-Unis une exposition on-chain continue à des fonds traditionnels d'actions, d'or, d'obligations et de bitcoin, a rapporté [Unchained](L1) le 17 décembre.
+
+Chaque jeton reprend le symbole du fonds suivi d'un "c" minuscule. La sélection comprend <strong>IVVc</strong> pour l'iShares Core S&P 500 ETF, <strong>IBITc</strong> pour l'iShares Bitcoin Trust, <strong>IAUc</strong> pour l'iShares Gold Trust et <strong>TLTc</strong> pour l'iShares 20+ Year Treasury Bond ETF. Les sept autres jetons suivent des fonds iShares dédiés au Nasdaq 100, aux actions internationales développées et émergentes, aux semi-conducteurs, à l'intelligence artificielle et à la tech, à l'argent et aux bons du Trésor à court terme.
+
+!takeaways
+- Coinbase a lancé 11 jetons sur Base suivant des ETF BlackRock iShares, dont IVVc (S&P 500), IBITc (bitcoin), IAUc (or) et TLTc (bons du Trésor à 20 ans et plus).
+- Chaque jeton est émis par Coinbase Onchain SPV, Ltd. et adossé à 1 pour 1 à une véritable part d'ETF conservée en fiducie par un dépositaire réglementé.
+- Les détenteurs éligibles hors États-Unis peuvent les conserver en auto-garde et les échanger 24 h/24 sur des applications DeFi de Base comme Aerodrome, 0x, LiFi et KyberSwap.
+- Les investisseurs américains n'y ont pas encore accès car l'ordonnance de la SEC de septembre portait sur les actions tokenisées et non sur les fonds, selon The Inference.
+
+!figure:tokens
+
+## Comment fonctionnent les jetons d'ETF 1:1 sur Base
+
+Selon l'annonce de Coinbase citée par Unchained, l'émetteur est <strong>Coinbase Onchain SPV, Ltd.</strong> Chaque jeton en circulation est adossé à raison d'un pour un à une vraie part de l'ETF iShares correspondant détenue en fiducie par un dépositaire réglementé, selon le même schéma que les actions tokenisées de Coinbase.
+
+Point juridique important pour les débutants : détenir l'un de ces jetons ne fait <strong>pas</strong> de l'acheteur un actionnaire direct du fonds BlackRock iShares sous-jacent. Le jeton réplique uniquement son exposition sur la blockchain.
+
+Une fois émis, aucun feu vert de Coinbase n'est requis pour les transférer ou les échanger. Les utilisateurs situés dans des juridictions éligibles les conservent dans leurs propres portefeuilles d'auto-garde et peuvent les échanger à toute heure, y compris lorsque les bourses américaines sont fermées, sur des applications DeFi de Base telles que <strong>Aerodrome, 0x, LiFi et KyberSwap</strong>.
+
+« Il y a un an, si vous vouliez le S&P 500, l'or et les bons du Trésor au même endroit, il vous fallait un compte-titres et respecter les horaires de marché », a déclaré Jesse Pollak, créateur de Base. « Aujourd'hui, si vous êtes client dans une juridiction éligible, un portefeuille sur Base suffit. »
+
+!mid_cta
+
+## Dans la foulée de 11 milliards de dollars d'actions tokenisées sur Base
+
+Ce lancement prolonge l'essor rapide de la tokenisation sur Base. Coinbase a lancé plus de <strong>200 actions américaines tokenisées</strong> sur Base en août 2026 après en avoir présenté le projet en juin. Depuis, l'entreprise indique que ces actions tokenisées ont dépassé <strong>11 milliards de dollars</strong> de volume cumulé sur les plateformes décentralisées, avec un volume hebdomadaire supérieur à <strong>1 milliard de dollars</strong>.
+
+L'initiative renforce aussi les liens avec BlackRock, dont la branche iShares gère plus de 6 000 milliards de dollars. Coinbase s'est associé à la plateforme Aladdin de BlackRock en 2022 et assure déjà la conservation des cryptomonnaies des ETF crypto au comptant du gestionnaire. Elise Terry, responsable d'iShares pour les Amériques chez BlackRock, a souligné que Coinbase élargit le choix des investisseurs.
+
+!figure:mechanics
+
+## Pourquoi les clients américains restent exclus pour le moment
+
+Pour les débutants aux États-Unis, le principal frein reste l'accès. Comme l'a rappelé [The Inference](L2) le 17 décembre, ces jetons de fonds iShares excluent les clients américains car l'ordonnance de la SEC de septembre autorisant le négoce tokenisé sur le territoire concernait les actions, pas les fonds. L'ouverture éventuelle aux ETF tokenisés aux États-Unis reste débattue alors que la SEC recueille les commentaires publics sur ses règles crypto pour courtiers jusqu'en février 2027.
+
+En attendant, les investisseurs souhaitant une exposition directe au bitcoin peuvent toujours acheter du bitcoin au comptant sur une plateforme régulée comme [Coinbase](REF), ou investir dans des ETF bitcoin au comptant classiques via un compte de courtage pendant les horaires de bourse.
+
+!end_cta
+
+!disclosure

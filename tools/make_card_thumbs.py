@@ -7874,7 +7874,102 @@ def thumb_bip363_document_card():
     ], "note": "Editorial document-style diagram by PlainBTC; logo for identification only."}
 
 
+def thumb_btc_rebound_etf_outflows_dec17():
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec16-17-2026.json").read_text()))[-48:]
+    ys = [float(r[4]) for r in rows]
+    lo_v = min(float(r[1]) for r in rows)
+    hi_v = max(float(r[2]) for r in rows)
+
+    base = gradient_bg(top=(16, 26, 22), bottom=(10, 16, 15))
+    d = Draw(base)
+    ink, mute, green, bright, coral, amber = (241, 245, 249), (148, 163, 184), (34, 197, 94), (134, 239, 172), (248, 113, 113), (251, 191, 36)
+    d.rectangle([0, 0, 640, 5], fill=green)
+    d.text((22, 16), "BITCOIN REBOUND vs. ETF OUTFLOWS · DEC. 17, 2026", font=font(FONT_B, 10), fill=bright)
+    d.text((22, 32), "$46,444 peak", font=font(FONT_B, 34), fill=ink)
+    d.text((306, 46), "+9.4% off Dec. 16 low", font=font(FONT_B, 13), fill=green)
+
+    d.rounded_rectangle([22, 82, 392, 312], radius=12, fill=(14, 34, 27), outline=(34, 88, 64), width=1)
+    d.text((34, 92), "BTC-USD ON COINBASE (48 HOURS, HOURLY)", font=font(FONT_B, 9), fill=bright)
+    x0, x1, y0, y1 = 38, 376, 122, 268
+    vmin, vmax = 42000, 46800
+    def Y(v): return y1 - (v - vmin) / (vmax - vmin) * (y1 - y0)
+    n = len(ys)
+    pts = [(x0 + (x1 - x0) * i / (n - 1), Y(v)) for i, v in enumerate(ys)]
+    d.polygon(pts + [(x1, y1), (x0, y1)], fill=(19, 62, 45))
+    d.line(pts, fill=green, width=3)
+    d.line([(x0, Y(hi_v)), (x1, Y(hi_v))], fill=(74, 222, 128), width=1)
+    d.line([(x0, Y(lo_v)), (x1, Y(lo_v))], fill=coral, width=1)
+    d.text((38, 278), "Low $" + f"{lo_v:,.0f} (Dec. 16)", font=font(FONT_B, 11), fill=coral)
+    d.text((376, 278), "Peak $" + f"{hi_v:,.2f}", font=font(FONT_B, 11), fill=bright, anchor="ra")
+
+    d.rounded_rectangle([408, 82, 618, 190], radius=12, fill=(28, 25, 18), outline=(120, 90, 30), width=1)
+    d.text((422, 92), "24H CRYPTO LIQUIDATIONS", font=font(FONT_B, 9), fill=amber)
+    d.text((422, 108), ">$500M", font=font(FONT_B, 30), fill=ink)
+    d.text((422, 146), "$374.3M shorts · $131.4M longs", font=font(FONT_B, 10), fill=amber)
+    d.text((422, 164), "Nearly 95,000 traders (CoinGlass)", font=font(FONT_R, 10), fill=mute)
+
+    d.rounded_rectangle([408, 202, 618, 312], radius=12, fill=(36, 18, 22), outline=(136, 48, 60), width=1)
+    d.text((422, 212), "SPOT BTC ETFs · 5-DAY OUTFLOW", font=font(FONT_B, 9), fill=coral)
+    d.text((422, 228), "-$1.064B", font=font(FONT_B, 30), fill=coral)
+    d.text((422, 266), "Holdings: 1.20M BTC (19-mo low)", font=font(FONT_B, 10), fill=ink)
+    d.text((422, 284), "Fidelity + BlackRock = 92% of exits", font=font(FONT_R, 10), fill=mute)
+
+    d.text((22, 326), "Data: Coinbase Exchange BTC-USD candles; CoinGlass via The Block; SoSoValue & CryptoQuant. Graphic by PlainBTC", font=font(FONT_R, 9), fill=(120, 150, 138))
+    return base, {"kind": "composite", "sources": [
+        {"file": "Coinbase Exchange BTC-USD hourly candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+        {"file": "CoinGlass liquidation data via The Block", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966", "credit": "The Block / CoinGlass"},
+        {"file": "SoSoValue & CryptoQuant ETF flow data via Bitcoin.com News", "license": "Facts cited", "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/", "credit": "SoSoValue / CryptoQuant"},
+    ], "note": "Chart and tiles drawn by PlainBTC from cited market data; no logos or photos."}
+
+
+def thumb_coinbase_ishares_base_dec17():
+    base = gradient_bg(top=(246, 249, 255), bottom=(228, 238, 255))
+    d = Draw(base)
+    blue, ink, mute, border = (0, 82, 255), (15, 23, 42), (71, 85, 105), (191, 211, 255)
+    d.rectangle([0, 0, 640, 8], fill=blue)
+    d.rounded_rectangle([24, 22, 168, 46], radius=12, fill=blue)
+    d.text((96, 34), "COINBASE ON BASE", font=font(FONT_B, 10), fill=(255, 255, 255), anchor="mm")
+    d.text((182, 28), "TOKENIZED ETFs · DEC. 2026", font=font(FONT_B, 10), fill=blue)
+
+    d.text((24, 54), "11 BlackRock iShares ETF Tokens", font=font(FONT_B, 28), fill=ink)
+    d.text((24, 90), "Backed 1:1 by ETF shares in trust · 24/7 Base DeFi · Eligible non-U.S. users", font=font(FONT_R, 12), fill=mute)
+
+    cards = [
+        ("IVVc", "S&P 500", "iShares Core S&P 500", (0, 82, 255)),
+        ("IBITc", "Bitcoin", "iShares Bitcoin Trust", (247, 147, 26)),
+        ("IAUc", "Gold", "iShares Gold Trust", (180, 130, 18)),
+        ("TLTc", "Treasuries", "20+ Yr Treasury Bond", (15, 118, 110)),
+    ]
+    cw, gap = 140, 10
+    for i, (tkr, cat, sub, col) in enumerate(cards):
+        x = 24 + i * (cw + gap)
+        d.rounded_rectangle([x, 120, x + cw, 236], radius=12, fill=(255, 255, 255), outline=border, width=1)
+        d.rounded_rectangle([x, 120, x + cw, 128], radius=4, fill=col)
+        d.text((x + 12, 140), tkr, font=font(FONT_B, 24), fill=ink)
+        d.text((x + 12, 174), cat, font=font(FONT_B, 12), fill=col)
+        d.text((x + 12, 194), sub, font=font(FONT_R, 9), fill=mute)
+        d.text((x + 12, 212), "1:1 ETF-backed", font=font(FONT_B, 9), fill=(100, 116, 139))
+
+    d.rounded_rectangle([24, 252, 336, 312], radius=10, fill=(255, 255, 255), outline=border, width=1)
+    d.text((38, 260), "+7 MORE iSHARES FUNDS ON BASE", font=font(FONT_B, 10), fill=blue)
+    d.text((38, 278), "Nasdaq 100, global stocks, AI/tech, chips, silver & T-bills", font=font(FONT_R, 10), fill=ink)
+    d.text((38, 294), "Self-custody wallets · Aerodrome, 0x, LiFi, KyberSwap", font=font(FONT_R, 9), fill=mute)
+
+    d.rounded_rectangle([348, 252, 616, 312], radius=10, fill=(15, 23, 42), outline=(30, 41, 59), width=1)
+    d.text((362, 260), "BASE TOKENIZED STOCKS SO FAR", font=font(FONT_B, 9), fill=(147, 197, 253))
+    d.text((362, 276), "$11B+ DEX volume", font=font(FONT_B, 18), fill=(255, 255, 255))
+    d.text((362, 298), "200+ U.S. stocks since Aug. 2026", font=font(FONT_R, 9), fill=(148, 163, 184))
+
+    d.text((24, 326), "Sources: Coinbase announcement via Unchained & The Inference, Dec. 17, 2026 · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Coinbase Base iShares ETF tokens announcement via Unchained", "license": "Facts cited", "url": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/", "credit": "Unchained / Coinbase"},
+        {"file": "The Inference coverage of Coinbase Base tokens", "license": "Facts cited", "url": "https://theinference.org/article/sec-proposes-first-customer-protection-rule-for-crypto-held-at-broker-dealers", "credit": "The Inference"},
+    ], "note": "Editorial ticker and mechanics graphic by PlainBTC from cited facts; no logos or photos."}
+
+
 BUILDERS = {
+    "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026": thumb_btc_rebound_etf_outflows_dec17,
+    "coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026": thumb_coinbase_ishares_base_dec17,
     "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026": thumb_btc_underwater_supply_dec16,
     "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026": thumb_bip363_document_card,
     "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026": thumb_boe_stablecoin_rules_dec15,

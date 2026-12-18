@@ -1,0 +1,49 @@
+title: CoinbaseがBase上でBlackRock iShares ETF連動トークン11銘柄を開始 S&P 500や金、ビットコインも対象
+page_title: CoinbaseがBase上でBlackRock iShares ETFトークン11銘柄を開始
+description: CoinbaseはS&P 500のIVVc、ビットコインのIBITc、金のIAUc、米国債のTLTcなどBlackRock iShares ETF連動トークン11銘柄をBaseで開始。実物ETFで1対1裏付け、米国外の適格利用者が対象。
+og_description: CoinbaseがBase上でBlackRock iShares ETFトークン11銘柄（IVVc、IBITc、IAUc、TLTcほか7銘柄）を開始。信託保管ETFで1対1裏付け、米国外で24時間DeFi取引が可能。
+label: ビジネス
+summary: Coinbaseは独自ネットワークBase上で、S&P 500、ビットコイン、金、米国債などを対象とするBlackRock iShares ETF連動トークン11銘柄の発行を開始した。各トークンは信託保管される実物ETF口数で1対1裏付けされ、BaseのDeFiアプリで24時間取引できるが、米国居住者は現時点で対象外となっている。
+===
+
+Coinbaseが上場投資信託（ETF）を独自のイーサリアム・レイヤー2ネットワークへ広げている。同社は12月16日水曜日、BlackRock iShares ETFに連動する<strong>11銘柄の新トークンをBase上で発行開始</strong>し、米国外の適格投資家に対し株式・金・債券・ビットコインの各ファンドへの24時間オンチェーン投資手段を提供したと、[Unchained](L1)が12月17日に報じた。
+
+各トークンの銘柄コードは、対象ETFのティッカー末尾に小文字の「c」を付けた形式だ。iShares Core S&P 500 ETFの<strong>IVVc</strong>、iShares Bitcoin Trustの<strong>IBITc</strong>、iShares Gold Trustの<strong>IAUc</strong>、iShares 20+ Year Treasury Bond ETFの<strong>TLTc</strong>が含まれる。残り7銘柄はナスダック100、先進国・新興国株、半導体、AI・テクノロジー企業、銀、短期米国債のiSharesファンドに連動する。
+
+!takeaways
+- CoinbaseはBase上でIVVc（S&P 500）、IBITc（ビットコイン）、IAUc（金）、TLTc（20年超米国債）など11銘柄のBlackRock iShares ETFトークンを開始した。
+- 発行体はCoinbase Onchain SPV, Ltd.で、規制対象カストディアンが信託保管する実物ETF口数により1対1で裏付けられる。
+- 米国外の適格保有者は自己管理ウォレットで保有でき、Aerodrome、0x、LiFi、KyberSwapなどのBase上のDeFiアプリで24時間取引できる。
+- The Inferenceによると、SECの9月命令はファンドではなく株式を対象としていたため、米国投資家は現時点で新ファンドトークンを購入できない。
+
+!figure:tokens
+
+## Base上の1対1裏付けETFトークンの仕組み
+
+Unchainedが引用したCoinbaseの発表によると、発行体は<strong>Coinbase Onchain SPV, Ltd.</strong>となる。流通するすべてのトークンは、Coinbaseのトークン化株式と同じ仕組みで、規制対象カストディアンが信託保管する対応iShares ETFの実物口数によって1対1で裏付けられている。
+
+初心者にとって重要な法的な違いもある。これらのトークンを保有しても、購入者が対象BlackRock iSharesファンドの<strong>直接の株主になるわけではない</strong>。あくまでブロックチェーン上でファンドへのエクスポージャーを追跡する仕組みだ。
+
+発行後は送金や交換にCoinbaseの承認は不要となる。対象地域の利用者は自己管理ウォレットで保有し、米株式市場が閉まっている時間帯でも、<strong>Aerodrome、0x、LiFi、KyberSwap</strong>などのBase上のDeFiアプリでいつでも取引できる。
+
+Base創設者のジェシー・ポラック氏は発表で「1年前ならS&P 500、金、米国債を1カ所で持つには証券口座と取引時間が必要だった。今は対象地域の顧客であればBase上のウォレットだけで済む」と述べた。
+
+!mid_cta
+
+## Baseのトークン化株式110億ドル超の実績を拡大
+
+今回のETF展開は、Base上で急成長するトークン化戦略の延長線上にある。Coinbaseは6月に計画を示した後、2026年8月にBase上で<strong>200銘柄超のトークン化米国株</strong>を開始した。同社によると、開始以降の分散型取引所（DEX）での累計取引高は<strong>110億ドル</strong>を突破し、週間取引高も直近で<strong>10億ドル</strong>を超えている。
+
+また、iShares部門で6兆ドル超を運用するBlackRockとの関係も一段と深まる。Coinbaseは2022年にBlackRockのAladdinプラットフォームと提携し、BlackRockの現物暗号資産ETFのカストディアンも務めている。BlackRock米州iShares責任者のエリース・テリー氏は、Coinbaseが投資家の選択肢を広げているとコメントした。
+
+!figure:mechanics
+
+## 米国顧客が依然として対象外である理由
+
+米国の初心者にとって最大の注意点は利用資格だ。[The Inference](L2)が12月17日に指摘したように、米証券取引委員会（SEC）が9月に出した国内トークン化取引の認可命令は株式を対象としており、ファンドは含まれていなかったため、今回のiSharesファンドトークンは米国顧客を対象外としている。SECが2027年2月までブローカーディーラー向け暗号資産規則案のパブリックコメントを受け付けるなか、米国でトークン化ETFへの道が開かれるかは今後の焦点となる。
+
+当面、トークン化ファンドではなくビットコインそのものへ直接投資したい利用者は、[Coinbase](REF)のような規制対象取引所で現物ビットコインを購入するか、通常の証券口座で取引時間内に従来の現物ビットコインETFを購入する形となる。
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,49 @@
+title: Coinbase, Base üzerinde S&P 500'den altın ve bitcoine 11 BlackRock iShares ETF tokenı başlattı
+page_title: Coinbase, Base üzerinde 11 BlackRock iShares ETF tokenı başlattı
+description: Coinbase, ABD dışındaki uygun kullanıcılar için tröstte 1:1 desteklenen IVVc (S&P 500), IBITc (bitcoin), IAUc (altın) ve TLTc (ABD tahvilleri) dahil 11 BlackRock iShares ETF tokenını Base ağında kullanıma sundu.
+og_description: Coinbase, Base ağında 11 BlackRock iShares ETF tokenı (IVVc, IBITc, IAUc, TLTc ve 7 fon daha) başlattı; her token tröstte 1:1 destekleniyor ve ABD dışında 7/24 işlem görüyor.
+label: İş dünyası
+summary: Coinbase, Base ağında S&P 500, bitcoin, altın, ABD tahvilleri ve daha fazlasını kapsayan 11 BlackRock iShares ETF tokenı ihraç etmeye başladı. Her token tröstte tutulan gerçek bir ETF payıyla 1:1 destekleniyor ve Base DeFi uygulamalarında 7/24 işlem görüyor, ancak ABD'li müşteriler şimdilik kapsam dışında.
+===
+
+Coinbase, borsa yatırım fonlarını (ETF) Ethereum Katman 2 ağına taşıyor. Şirket, 16 Aralık Çarşamba günü BlackRock iShares ETF'lerine bağlı <strong>11 yeni tokenı Base üzerinde</strong> ihraç etmeye başlayarak ABD dışındaki uygun yatırımcılara hisse senedi, altın, tahvil ve bitcoin fonlarına kesintisiz zincir üstü erişim sundu; gelişmeyi [Unchained](L1) 17 Aralık'ta aktardı.
+
+Her token, dayanak fonun borsa kodunun sonuna küçük "c" eklenerek adlandırılıyor. Listede iShares Core S&P 500 ETF için <strong>IVVc</strong>, iShares Bitcoin Trust için <strong>IBITc</strong>, iShares Gold Trust için <strong>IAUc</strong> ve iShares 20+ Year Treasury Bond ETF için <strong>TLTc</strong> yer alıyor. Diğer yedi token ise Nasdaq 100, gelişmiş ve gelişmekte olan uluslararası hisseler, yarı iletkenler, yapay zekâ ve teknoloji şirketleri, gümüş ve kısa vadeli ABD tahvillerini izleyen iShares fonlarına bağlı.
+
+!takeaways
+- Coinbase, Base ağında IVVc (S&P 500), IBITc (bitcoin), IAUc (altın) ve TLTc (20+ yıllık ABD tahvilleri) dahil 11 BlackRock iShares ETF tokenı başlattı.
+- Her token Coinbase Onchain SPV, Ltd. tarafından ihraç ediliyor ve düzenlenmiş bir saklama kuruluşunda tröstte tutulan 1 gerçek ETF payıyla 1:1 destekleniyor.
+- ABD dışındaki uygun kullanıcılar tokenları kişisel cüzdanlarında tutabiliyor ve Aerodrome, 0x, LiFi ve KyberSwap gibi Base DeFi uygulamalarında 7/24 takas edebiliyor.
+- The Inference'a göre SEC'in Eylül ayındaki tokenize işlem kararı fonları değil hisseleri kapsadığı için ABD'li yatırımcılar bu yeni fon tokenlarını henüz alamıyor.
+
+!figure:tokens
+
+## Base üzerindeki 1:1 ETF tokenları nasıl çalışıyor?
+
+Unchained'in aktardığı Coinbase duyurusuna göre tokenların ihraççısı <strong>Coinbase Onchain SPV, Ltd.</strong> Dolaşımdaki her bir token, Coinbase'in tokenize hisse senetlerinde kullandığı yapıya benzer şekilde, düzenlenmiş bir saklama kuruluşunun tröstte tuttuğu gerçek bir iShares ETF payıyla bire bir destekleniyor.
+
+Yeni başlayanlar için önemli bir hukuki ayrım var: bu tokenlardan birini tutmak, alıcıyı dayanak BlackRock iShares fonunun doğrudan pay sahibi yapmıyor. Token yalnızca fonun fiyat performansını blokzincir üzerinde yansıtıyor.
+
+İhraç edildikten sonra transfer veya takas için Coinbase onayı gerekmiyor. Uygun ülkelerdeki kullanıcılar tokenları kendi cüzdanlarında saklayıp ABD borsaları kapalıyken bile <strong>Aerodrome, 0x, LiFi ve KyberSwap</strong> gibi Base DeFi uygulamalarında diledikleri saatte işlem yapabiliyor.
+
+Base'in kurucusu Jesse Pollak duyuruda, "Bir yıl önce S&P 500, altın ve ABD tahvillerini tek yerde görmek için aracı kurum hesabı ve piyasa saatleri gerekiyordu," dedi. "Şimdi uygun bir ülkedeyseniz Base üzerinde bir cüzdan yeterli."
+
+!mid_cta
+
+## Base'deki 11 milyar dolarlık tokenize hisse hacminin devamı
+
+ETF adımı, Base üzerindeki hızlı tokenizasyon büyümesini genişletiyor. Coinbase, Haziran ayında planını duyurduktan sonra Ağustos 2026'da Base'de <strong>200'den fazla tokenize ABD hissesi</strong> başlatmıştı. Şirket, o tarihten bu yana bu hisselerin merkeziyetsiz borsalarda toplam <strong>11 milyar doları</strong> aşan işlem hacmine ulaştığını ve haftalık hacmin son dönemde <strong>1 milyar doları</strong> geçtiğini belirtiyor.
+
+Adım aynı zamanda iShares birimi 6 trilyon dolardan fazla varlık yöneten BlackRock ile bağı güçlendiriyor. Coinbase, 2022'de BlackRock'ın Aladdin platformuyla iş birliği yapmış ve BlackRock'ın spot kripto ETF'lerinin saklama kuruluşu olmuştu. BlackRock Amerika iShares başkanı Elise Terry, Coinbase'in yatırımcılara daha fazla seçenek sunduğunu ifade etti.
+
+!figure:mechanics
+
+## ABD'li müşteriler neden şimdilik dışarıda?
+
+ABD'deki yeni başlayanlar için temel engel erişim. [The Inference](L2) tarafından 17 Aralık'ta belirtildiği gibi, SEC'in Eylül ayındaki yerli tokenize işlem izni fonları değil yalnızca hisseleri kapsadığı için yeni iShares fon tokenları ABD'li müşterilere kapalı. SEC'in Şubat 2027'ye kadar aracı kurum kripto kuralları için kamu görüşü topladığı süreçte tokenize ETF paylarına ABD'de yol açılıp açılmayacağı belirsizliğini koruyor.
+
+Bu arada tokenize fon sarmalayıcıları yerine doğrudan bitcoin edinmek isteyen yatırımcılar, [Coinbase](REF) gibi düzenlenmiş bir borsa üzerinden spot bitcoin alabilir ya da piyasa saatlerinde normal aracı kurum hesaplarıyla geleneksel spot bitcoin ETF'lerine yatırım yapabilir.
+
+!end_cta
+
+!disclosure

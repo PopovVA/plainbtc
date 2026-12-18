@@ -1,0 +1,34 @@
+{
+  "kind": "composite",
+  "sources": [
+    {
+      "file": "Coinbase Exchange BTC-USD hourly candles",
+      "license": "Public market data",
+      "url": "https://exchange.coinbase.com/trade/BTC-USD",
+      "credit": "Coinbase Exchange"
+    },
+    {
+      "file": "CoinGlass liquidation data via The Block",
+      "license": "Facts cited",
+      "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "credit": "The Block / CoinGlass"
+    },
+    {
+      "file": "SoSoValue & CryptoQuant ETF flow data via Bitcoin.com News",
+      "license": "Facts cited",
+      "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/",
+      "credit": "SoSoValue / CryptoQuant"
+    }
+  ],
+  "note": "Chart and tiles drawn by PlainBTC from cited market data; no logos or photos.",
+  "slug": "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026",
+  "generated": "2026-12-18T00:11Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

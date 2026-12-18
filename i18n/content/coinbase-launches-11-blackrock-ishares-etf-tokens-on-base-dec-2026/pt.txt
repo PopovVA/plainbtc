@@ -1,0 +1,49 @@
+title: Coinbase lança 11 tokens de ETFs iShares da BlackRock na Base, do S&P 500 ao ouro e bitcoin
+page_title: Coinbase lança 11 tokens de ETFs iShares da BlackRock na Base
+description: A Coinbase lançou na Base 11 tokens ligados a ETFs iShares da BlackRock, incluindo IVVc (S&P 500), IBITc (bitcoin), IAUc (ouro) e TLTc (Tesouro dos EUA), lastreados 1:1 em custódia fiduciária para usuários elegíveis fora dos EUA.
+og_description: A Coinbase colocou 11 tokens de ETFs iShares da BlackRock na Base (IVVc, IBITc, IAUc, TLTc e mais 7), lastreados 1:1 em cotas de ETF e negociáveis 24/7 em apps DeFi fora dos EUA.
+label: Negócios
+summary: A Coinbase passou a emitir na rede Base 11 tokens ligados a ETFs iShares da BlackRock, cobrindo S&P 500, bitcoin, ouro, títulos do Tesouro e outros mercados. Cada token tem lastro 1:1 em cota real mantida em trust e negocia 24/7 em apps DeFi na Base, mas clientes nos EUA seguem fora por enquanto.
+===
+
+A Coinbase está levando fundos negociados em bolsa (ETFs) para sua rede de segunda camada sobre o Ethereum. Na quarta-feira, 16 de dezembro, a empresa começou a emitir <strong>11 novos tokens na Base</strong> ligados a ETFs iShares da BlackRock, oferecendo a investidores elegíveis fora dos Estados Unidos exposição on-chain 24 horas por dia a fundos tradicionais de ações, ouro, títulos e bitcoin, informou a [Unchained](L1) em 17 de dezembro.
+
+Cada token usa o código do fundo original com a letra "c" minúscula no final. A lista inclui <strong>IVVc</strong> para o iShares Core S&P 500 ETF, <strong>IBITc</strong> para o iShares Bitcoin Trust, <strong>IAUc</strong> para o iShares Gold Trust e <strong>TLTc</strong> para o iShares 20+ Year Treasury Bond ETF. Os outros sete tokens acompanham fundos iShares de Nasdaq 100, ações internacionais desenvolvidas e emergentes, semicondutores, inteligência artificial e tecnologia, prata e títulos do Tesouro de curto prazo.
+
+!takeaways
+- A Coinbase lançou 11 tokens na Base ligados a ETFs iShares da BlackRock, incluindo IVVc (S&P 500), IBITc (bitcoin), IAUc (ouro) e TLTc (títulos do Tesouro de 20+ anos).
+- Cada token é emitido pela Coinbase Onchain SPV, Ltd. e lastreado 1:1 em uma cota real do ETF mantida em trust por um custodiante regulado.
+- Investidores elegíveis fora dos EUA podem guardar os tokens em carteiras de autocustódia e negociá-los 24/7 em apps DeFi na Base como Aerodrome, 0x, LiFi e KyberSwap.
+- Clientes nos EUA ainda não podem comprar os tokens porque a ordem da SEC de setembro cobriu ações tokenizadas, não fundos, segundo o The Inference.
+
+!figure:tokens
+
+## Como funcionam os tokens de ETF 1:1 na Base
+
+Segundo o anúncio da Coinbase citado pela Unchained, a emissora é a <strong>Coinbase Onchain SPV, Ltd.</strong> Cada token em circulação é lastreado um para um em uma cota real do ETF iShares correspondente mantida em trust por um custodiante regulado, seguindo o mesmo modelo das ações tokenizadas da empresa.
+
+Há uma diferença jurídica importante para iniciantes: ter um desses tokens <strong>não</strong> torna o comprador cotista direto do fundo iShares da BlackRock. O token apenas espelha a exposição ao fundo na blockchain.
+
+Depois de emitidos, não é preciso autorização da Coinbase para transferi-los ou trocá-los. Usuários em jurisdições elegíveis mantêm os tokens em carteiras de autocustódia e podem negociar a qualquer hora, mesmo com as bolsas americanas fechadas, em apps DeFi na Base como <strong>Aerodrome, 0x, LiFi e KyberSwap</strong>.
+
+"Há um ano, se você quisesse S&P 500, ouro e títulos do Tesouro em um só lugar, precisava de uma corretora e do horário de mercado", disse Jesse Pollak, criador da Base, no comunicado. "Agora, se você é cliente em uma jurisdição elegível, só precisa de uma carteira na Base."
+
+!mid_cta
+
+## Embalado por US$ 11 bilhões em ações tokenizadas na Base
+
+A estreia dos ETFs amplia uma ofensiva rápida de tokenização na Base. A Coinbase lançou mais de <strong>200 ações americanas tokenizadas</strong> na Base em agosto de 2026 após apresentar o plano em junho. Desde então, a empresa afirma que essas ações tokenizadas superaram <strong>US$ 11 bilhões</strong> em volume acumulado em corretoras descentralizadas, com volume semanal recente acima de <strong>US$ 1 bilhão</strong>.
+
+O lançamento também aprofunda a parceria com a BlackRock, cuja divisão iShares administra mais de US$ 6 trilhões. A Coinbase firmou parceria com a plataforma Aladdin da BlackRock em 2022 e já atua como custodiante das criptomoedas dos ETFs cripto à vista da gestora. Elise Terry, chefe da iShares nas Américas na BlackRock, afirmou que a Coinbase amplia as opções dos investidores.
+
+!figure:mechanics
+
+## Por que clientes dos EUA ainda ficam de fora
+
+Para iniciantes nos EUA, o principal limite é a elegibilidade. Como destacou o [The Inference](L2) em 17 de dezembro, os novos tokens de fundos iShares excluem clientes americanos porque a ordem de setembro da SEC que autorizou negociação tokenizada local cobriu ações, e não fundos. Se os reguladores abrirão caminho para cotas de ETFs tokenizadas nos EUA segue em discussão enquanto a SEC colhe comentários sobre regras cripto para corretoras até fevereiro de 2027.
+
+Enquanto isso, quem busca exposição direta ao bitcoin em vez de fundos tokenizados pode comprar bitcoin à vista em uma corretora regulada como a [Coinbase](REF), ou investir em ETFs tradicionais de bitcoin à vista por meio de uma corretora comum no horário do pregão.
+
+!end_cta
+
+!disclosure

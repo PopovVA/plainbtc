@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026": "btc1217",
+    "coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026": "cbishares1217",
     "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026": "btc1216",
     "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026": "bip363",
     "bank-of-england-final-stablecoin-rules-40-billion-cap-30-percent-reserves-dec-2026": "boe1215",
@@ -12792,6 +12794,156 @@ def build_wisdomtree_tokenized_etf_dec15():
 
 
 
+BTC1217_SLUG = "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026"
+CBISHARES1217_SLUG = "coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026"
+
+
+def build_btc_rebound_dec17():
+    import datetime as _dt
+    import matplotlib.dates as mdates
+    d = OUT / BTC1217_SLUG
+    rows = sorted(json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec16-17-2026.json").read_text()))
+    rows = rows[-48:]
+    xs = [_dt.datetime.fromtimestamp(r[0] + 3600, _dt.UTC) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    lo = min(rows, key=lambda r: r[1])
+    hi = max(rows, key=lambda r: r[2])
+    lo_x = _dt.datetime.fromtimestamp(lo[0] + 1800, _dt.UTC)
+    hi_x = _dt.datetime.fromtimestamp(hi[0] + 1800, _dt.UTC)
+
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Coinbase, Dec. 16 to Dec. 17, 2026 (hourly closes, UTC)")
+    ax.plot(xs, ys, color="#22c55e", lw=2.8)
+    ax.fill_between(xs, ys, 42000, color="#22c55e", alpha=0.10)
+    ax.plot([lo_x], [lo[1]], marker="o", ms=9, color="#f87171")
+    ax.plot([hi_x], [hi[2]], marker="o", ms=9, color="#4ade80")
+    ax.annotate("Low $" + f"{lo[1]:,.0f}\nDec. 16, 18:00 UTC", xy=(lo_x, lo[1]),
+                xytext=(lo_x - _dt.timedelta(hours=11), 42650),
+                color="#fca5a5", fontsize=11.5, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.annotate("Peak $" + f"{hi[2]:,.2f}\n(+9.4% from low)", xy=(hi_x, hi[2]),
+                xytext=(hi_x - _dt.timedelta(hours=16), 46150),
+                color="#86efac", fontsize=11.5, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#86efac"))
+    ax.annotate("Latest $" + f"{ys[-1]:,.0f}\nDec. 18, 00:00 UTC", xy=(xs[-1], ys[-1]),
+                xytext=(xs[-1] - _dt.timedelta(hours=11), 43550),
+                color="#e2e8f0", fontsize=11, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#94a3b8"))
+    ax.set_ylim(42000, 47200)
+    ax.yaxis.set_major_formatter(lambda x, _p: "$" + f"{x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    fig.text(0.99, 0.01, "plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-bitcoin-rebound-dec-16-17-2026-coinbase")
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 6.3), dpi=100)
+    fig.patch.set_facecolor("#0b1630")
+    style_axes(ax1, "24h Crypto Liquidations (CoinGlass)")
+    l_labs = ["Shorts", "Longs"]
+    l_vals = [374.3, 131.4]
+    b1 = ax1.bar(l_labs, l_vals, color=["#22c55e", "#f87171"], width=0.52, edgecolor="#0b1630")
+    for b_, v in zip(b1, l_vals):
+        ax1.text(b_.get_x() + b_.get_width()/2, v + 10, "$" + f"{v:.1f}M", ha="center", va="bottom", color="#e2e8f0", fontsize=14, fontweight="bold")
+    ax1.set_ylim(0, 450)
+    ax1.yaxis.set_major_formatter(lambda x, _p: "$" + f"{x:.0f}M")
+    ax1.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax1.grid(False, axis="x")
+    ax1.text(0.5, 0.92, "Total >$500M across ~95,000 traders", transform=ax1.transAxes, ha="center", color="#94a3b8", fontsize=10.5)
+
+    style_axes(ax2, "5-Day Spot BTC ETF Outflows ($1.064B)")
+    e_labs = ["Fidelity\n(FBTC)", "BlackRock\n(IBIT)", "Other\nfunds"]
+    e_vals = [527.0, 450.0, 87.0]
+    b2 = ax2.bar(e_labs, e_vals, color=["#f87171", "#fb7185", "#64748b"], width=0.52, edgecolor="#0b1630")
+    for b_, v in zip(b2, e_vals):
+        ax2.text(b_.get_x() + b_.get_width()/2, v + 14, "-$" + f"{v:.0f}M", ha="center", va="bottom", color="#e2e8f0", fontsize=13.5, fontweight="bold")
+    ax2.set_ylim(0, 630)
+    ax2.yaxis.set_major_formatter(lambda x, _p: "$" + f"{x:.0f}M")
+    ax2.tick_params(axis="x", labelsize=11.5, colors="#e2e8f0")
+    ax2.grid(False, axis="x")
+    ax2.text(0.5, 0.92, "Fidelity + BlackRock = 92% of 5-day withdrawals", transform=ax2.transAxes, ha="center", color="#fca5a5", fontsize=10.5)
+
+    fig.text(0.99, 0.01, "Sources: CoinGlass via The Block; SoSoValue via Bitcoin.com News · plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.6)
+    buf2 = io.BytesIO(); fig.savefig(buf2, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf2.seek(0)
+    flows = save_image(Image.open(buf2).convert("RGB"), d / "chart-liquidations-and-etf-outflows-dec-17-2026")
+
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin hourly closes on Coinbase from Dec. 16 to Dec. 17, 2026: a low of $42,450 on Dec. 16 at 18:00 UTC, a 9.4% rebound to a peak of $46,444.44 on Dec. 17 at 18:00 UTC, and a latest close near $45,058 at 00:00 UTC on Dec. 18", {
+            "es": "Gráfico de líneas de cierres horarios de bitcoin en Coinbase del 16 al 17 de diciembre de 2026: mínimo de 42.450 dólares el 16 de diciembre a las 18:00 UTC, rebote del 9,4% hasta un máximo de 46.444,44 dólares el 17 de diciembre a las 18:00 UTC y cierre reciente cerca de 45.058 dólares a las 00:00 UTC del 18 de diciembre",
+            "pt": "Gráfico de linhas dos fechamentos horários do bitcoin na Coinbase de 16 a 17 de dezembro de 2026: mínima de US$ 42.450 em 16 de dezembro às 18:00 UTC, repique de 9,4% até o pico de US$ 46.444,44 em 17 de dezembro às 18:00 UTC e fechamento recente perto de US$ 45.058 às 00:00 UTC de 18 de dezembro",
+            "fr": "Graphique linéaire des clôtures horaires du bitcoin sur Coinbase du 16 au 17 décembre 2026 : plus bas de 42 450 dollars le 16 décembre à 18 h UTC, rebond de 9,4 % jusqu'à un pic de 46 444,44 dollars le 17 décembre à 18 h UTC et dernière clôture près de 45 058 dollars à 00 h UTC le 18 décembre",
+            "de": "Liniendiagramm der stündlichen Bitcoin-Schlusskurse auf Coinbase vom 16. bis 17. Dezember 2026: Tief von 42.450 Dollar am 16. Dezember um 18:00 UTC, Erholung um 9,4 % auf ein Hoch von 46.444,44 Dollar am 17. Dezember um 18:00 UTC und letzter Schlusskurs nahe 45.058 Dollar um 00:00 UTC am 18. Dezember",
+            "ru": "Линейный график часовых закрытий биткоина на Coinbase 16 и 17 декабря 2026 года: минимум $42 450 16 декабря в 18:00 UTC, отскок на 9,4% до пика $46 444,44 17 декабря в 18:00 UTC и последнее закрытие около $45 058 в 00:00 UTC 18 декабря",
+            "tr": "16-17 Aralık 2026 tarihlerinde Coinbase'de bitcoin saatlik kapanış çizgi grafiği: 16 Aralık 18:00 UTC'de 42.450 dolar dip, 17 Aralık 18:00 UTC'de 46.444,44 dolar zirveye %9,4 toparlanma ve 18 Aralık 00:00 UTC'de 45.058 dolar civarında son kapanış",
+            "id": "Grafik garis penutupan per jam bitcoin di Coinbase pada 16 hingga 17 Desember 2026: titik terendah 42.450 dolar pada 16 Desember pukul 18.00 UTC, rebound 9,4% ke puncak 46.444,44 dolar pada 17 Desember pukul 18.00 UTC, dan penutupan terakhir dekat 45.058 dolar pada 18 Desember pukul 00.00 UTC",
+            "ja": "2026年12月16日から17日のCoinbaseにおけるビットコイン1時間足終値グラフ：16日18時（UTC）の安値42,450ドルから9.4%反発し、17日18時（UTC）に高値46,444.44ドルを付け、18日0時（UTC）は45,058ドル付近で推移",
+            "ko": "2026년 12월 16일부터 17일까지 Coinbase 비트코인 시간별 종가 선 그래프: 16일 18:00 UTC 저점 42,450달러에서 9.4% 반등해 17일 18:00 UTC 고점 46,444.44달러를 기록한 뒤 18일 00:00 UTC 기준 45,058달러 부근 마감",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase Exchange public BTC-USD hourly candles, Dec. 16 to Dec. 18, 2026")},
+        {"id": "flows", "file": flows.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Side-by-side bar charts showing 24-hour crypto liquidations totaling over $500 million ($374.3 million shorts and $131.4 million longs across nearly 95,000 traders, per CoinGlass) and five-day U.S. spot bitcoin ETF outflows totaling $1.064 billion (Fidelity FBTC about $527 million, BlackRock IBIT about $450 million, other funds about $87 million, per SoSoValue)", {
+            "es": "Gráficos de barras comparativos de liquidaciones cripto en 24 horas por más de 500 millones de dólares (374,3 millones en cortos y 131,4 millones en largos entre casi 95.000 operadores, según CoinGlass) y salidas en cinco días de los ETF spot de bitcoin en EE. UU. por 1.064 millones de dólares (Fidelity FBTC cerca de 527 millones, BlackRock IBIT cerca de 450 millones y otros fondos cerca de 87 millones, según SoSoValue)",
+            "pt": "Gráficos de barras lado a lado mostrando liquidações cripto em 24 horas acima de US$ 500 milhões (US$ 374,3 milhões em vendidos e US$ 131,4 milhões em comprados entre quase 95.000 traders, segundo a CoinGlass) e saídas de cinco dias dos ETFs à vista de bitcoin nos EUA somando US$ 1,064 bilhão (Fidelity FBTC cerca de US$ 527 milhões, BlackRock IBIT cerca de US$ 450 milhões e outros fundos cerca de US$ 87 milhões, segundo a SoSoValue)",
+            "fr": "Graphiques en barres côte à côte montrant plus de 500 millions de dollars de liquidations crypto en 24 heures (374,3 millions en positions vendeuses et 131,4 millions en positions acheteuses sur près de 95 000 traders, selon CoinGlass) et 1,064 milliard de dollars de sorties en cinq jours des ETF bitcoin au comptant américains (Fidelity FBTC environ 527 millions, BlackRock IBIT environ 450 millions, autres fonds environ 87 millions, selon SoSoValue)",
+            "de": "Balkendiagramme nebeneinander zu Krypto-Liquidationen über 500 Millionen Dollar in 24 Stunden (374,3 Millionen Short- und 131,4 Millionen Long-Positionen bei fast 95.000 Tradern laut CoinGlass) sowie fünftägigen Abflüssen aus US-Bitcoin-Spot-ETFs von 1,064 Milliarden Dollar (Fidelity FBTC rund 527 Millionen, BlackRock IBIT rund 450 Millionen, übrige Fonds rund 87 Millionen laut SoSoValue)",
+            "ru": "Две столбчатые диаграммы: суточные ликвидации на крипторынке свыше $500 млн ($374,3 млн шортов и $131,4 млн лонгов почти у 95 000 трейдеров, по данным CoinGlass) и пятидневный отток из американских спотовых биткоин-ETF на $1,064 млрд (Fidelity FBTC около $527 млн, BlackRock IBIT около $450 млн, прочие фонды около $87 млн, по данным SoSoValue)",
+            "tr": "24 saatlik kripto tasfiyelerinin 500 milyon doları aştığını (CoinGlass verisine göre yaklaşık 95.000 yatırımcıda 374,3 milyon dolar kısa ve 131,4 milyon dolar uzun pozisyon) ve ABD spot bitcoin ETF'lerinden beş günlük çıkışın 1,064 milyar dolara ulaştığını (SoSoValue verisine göre Fidelity FBTC yaklaşık 527 milyon, BlackRock IBIT yaklaşık 450 milyon, diğer fonlar yaklaşık 87 milyon dolar) gösteren yan yana sütun grafikler",
+            "id": "Grafik batang berdampingan yang menampilkan likuidasi kripto 24 jam lebih dari 500 juta dolar (374,3 juta posisi short dan 131,4 juta posisi long dari hampir 95.000 trader menurut CoinGlass) serta arus keluar lima hari ETF bitcoin spot AS sebesar 1,064 miliar dolar (Fidelity FBTC sekitar 527 juta, BlackRock IBIT sekitar 450 juta, dana lain sekitar 87 juta menurut SoSoValue)",
+            "ja": "24時間の暗号資産清算額5億ドル超（CoinGlass調べ：約95,000人のトレーダーでショート3億7,430万ドル、ロング1億3,140万ドル）と、米現物ビットコインETFの5日間純流出10億6,400万ドル（SoSoValue調べ：Fidelity FBTC約5億2,700万ドル、BlackRock IBIT約4億5,000万ドル、その他約8,700万ドル）を並べた棒グラフ",
+            "ko": "24시간 암호화폐 청산 규모 5억 달러 돌파(CoinGlass 기준 약 9만5천 명 트레이더, 숏 3억7,430만 달러·롱 1억3,140만 달러)와 미국 현물 비트코인 ETF 5거래일 순유출 10억6,400만 달러(SoSoValue 기준 Fidelity FBTC 약 5억2,700만 달러, BlackRock IBIT 약 4억5,000만 달러, 기타 약 8,700만 달러)를 나란히 보여 주는 막대그래프",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CoinGlass via The Block; SoSoValue via Bitcoin.com News, Dec. 17, 2026")},
+    ]
+
+
+def build_cb_ishares_base_dec17():
+    d = OUT / CBISHARES1217_SLUG
+    fact = make_fact_card(
+        d / "fact-coinbase-base-ishares-etf-tokens-dec-2026",
+        label="COINBASE ON BASE · 11 BLACKROCK iSHARES ETF TOKENS",
+        big="IVVc · IBITc · IAUc · TLTc",
+        sub="11 iShares ETF tokens on Base backed 1:1 by real ETF shares held in trust. Tradable 24/7 on Base DeFi apps (Aerodrome, 0x, LiFi, KyberSwap) for eligible non-U.S. users.",
+        footer="Source: Coinbase announcement via Unchained and The Inference, Dec. 17, 2026 · plainbtc.com",
+    )
+    mech = make_fact_card(
+        d / "fact-coinbase-base-etf-token-mechanics-dec-2026",
+        label="TOKENIZED ASSETS ON BASE · MECHANICS & SCALE",
+        big="$11B+ DEX volume",
+        sub="Issued by Coinbase Onchain SPV, Ltd. Holders keep tokens in self-custody wallets (no shareholder rights in the ETF). Follows 200+ tokenized U.S. stocks on Base since August 2026, now topping $1B weekly.",
+        footer="Source: Coinbase via Unchained and The Inference, Dec. 17, 2026 · plainbtc.com",
+    )
+    return [
+        {"id": "tokens", "file": fact.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card: Coinbase launched 11 BlackRock iShares ETF tokens on Base including IVVc for the S&P 500, IBITc for bitcoin, IAUc for gold and TLTc for 20+ year Treasuries, backed 1:1 by ETF shares held in trust and available to eligible non-U.S. users", {
+            "es": "Tarjeta de datos: Coinbase lanzó 11 tokens de ETF de BlackRock iShares en Base, entre ellos IVVc para el S&P 500, IBITc para bitcoin, IAUc para oro y TLTc para bonos del Tesoro a más de 20 años, respaldados 1:1 por acciones de ETF en fideicomiso y disponibles para usuarios elegibles fuera de EE. UU.",
+            "pt": "Cartão de fatos: a Coinbase lançou 11 tokens de ETFs iShares da BlackRock na Base, incluindo IVVc para o S&P 500, IBITc para bitcoin, IAUc para ouro e TLTc para títulos do Tesouro de mais de 20 anos, lastreados 1:1 em cotas de ETF em custódia fiduciária e disponíveis para usuários elegíveis fora dos EUA",
+            "fr": "Fiche chiffrée : Coinbase a lancé 11 jetons d'ETF BlackRock iShares sur Base, dont IVVc pour le S&P 500, IBITc pour le bitcoin, IAUc pour l'or et TLTc pour les bons du Trésor à plus de 20 ans, adossés à 1 pour 1 à des parts d'ETF en fiducie et réservés aux utilisateurs éligibles hors États-Unis",
+            "de": "Faktenkarte: Coinbase startete 11 BlackRock-iShares-ETF-Token auf Base, darunter IVVc für den S&P 500, IBITc für Bitcoin, IAUc für Gold und TLTc für 20-jährige US-Staatsanleihen, 1:1 durch treuhänderisch verwahrte ETF-Anteile gedeckt und für berechtigte Nutzer außerhalb der USA verfügbar",
+            "ru": "Карточка: Coinbase запустила на сети Base 11 токенов на ETF BlackRock iShares, включая IVVc (S&P 500), IBITc (биткоин), IAUc (золото) и TLTc (казначейские облигации США 20+ лет), обеспеченных 1:1 акциями ETF в трасте и доступных пользователям за пределами США",
+            "tr": "Bilgi kartı: Coinbase, Base ağında S&P 500 için IVVc, bitcoin için IBITc, altın için IAUc ve 20+ yıllık ABD tahvilleri için TLTc dahil 11 BlackRock iShares ETF tokenı başlattı; her token tröstte tutulan 1 ETF payıyla destekleniyor ve ABD dışındaki uygun kullanıcılara açık",
+            "id": "Kartu fakta: Coinbase meluncurkan 11 token ETF BlackRock iShares di Base termasuk IVVc untuk S&P 500, IBITc untuk bitcoin, IAUc untuk emas, dan TLTc untuk obligasi Treasury 20+ tahun, didukung 1:1 oleh saham ETF dalam trust dan tersedia bagi pengguna memenuhi syarat di luar AS",
+            "ja": "ファクトカード：CoinbaseがBase上でBlackRock iShares ETFに連動する11銘柄のトークン（S&P 500のIVVc、ビットコインのIBITc、金のIAUc、20年超米国債のTLTcなど）を開始。信託保管のETF口数で1対1裏付け、対象は米国外の適格利用者",
+            "ko": "팩트 카드: Coinbase가 Base 네트워크에 S&P 500(IVVc), 비트코인(IBITc), 금(IAUc), 20년 이상 미국 국채(TLTc) 등 BlackRock iShares ETF 토큰 11종을 출시했으며, 신탁 보관 ETF 지분으로 1:1 뒷받침되고 미국 외 적격 이용자에게 제공됨",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase announcement via Unchained and The Inference, Dec. 17, 2026")},
+        {"id": "mechanics", "file": mech.name, "w": 1200, "h": 630, "kind": "fact",
+         "alt": alts("Fact card explaining how Coinbase's Base ETF tokens work: issued by Coinbase Onchain SPV, Ltd., backed by real ETF shares at a regulated custodian, held in self-custody wallets, tradable 24/7 on Aerodrome, 0x, LiFi and KyberSwap, building on over $11 billion in tokenized stock volume on Base since August 2026", {
+            "es": "Tarjeta de datos sobre cómo funcionan los tokens de ETF de Coinbase en Base: emitidos por Coinbase Onchain SPV, Ltd., respaldados por acciones reales de ETF en un custodio regulado, guardados en billeteras de autocustodia, negociables 24/7 en Aerodrome, 0x, LiFi y KyberSwap, sobre la base de más de 11.000 millones de dólares en volumen de acciones tokenizadas en Base desde agosto de 2026",
+            "pt": "Cartão de fatos explicando como funcionam os tokens de ETF da Coinbase na Base: emitidos pela Coinbase Onchain SPV, Ltd., lastreados em cotas reais em custodiante regulado, mantidos em carteiras de autocustódia, negociáveis 24/7 na Aerodrome, 0x, LiFi e KyberSwap, após mais de US$ 11 bilhões em volume de ações tokenizadas na Base desde agosto de 2026",
+            "fr": "Fiche explicative du fonctionnement des jetons d'ETF Coinbase sur Base : émis par Coinbase Onchain SPV, Ltd., adossés à des parts réelles chez un dépositaire réglementé, conservés en auto-garde, échangeables 24 h/24 sur Aerodrome, 0x, LiFi et KyberSwap, après plus de 11 milliards de dollars de volume d'actions tokenisées sur Base depuis août 2026",
+            "de": "Faktenkarte zur Funktionsweise der Base-ETF-Token von Coinbase: herausgegeben von Coinbase Onchain SPV, Ltd., gedeckt durch echte ETF-Anteile bei einer regulierten Verwahrstelle, verwahrt in Self-Custody-Wallets, rund um die Uhr handelbar auf Aerodrome, 0x, LiFi und KyberSwap, aufbauend auf über 11 Milliarden Dollar Volumen tokenisierter Aktien auf Base seit August 2026",
+            "ru": "Карточка с механизмом работы ETF-токенов Coinbase на Base: эмитент Coinbase Onchain SPV, Ltd., обеспечение реальными акциями ETF у регулируемого кастодиана, хранение в некастодиальных кошельках, круглосуточный обмен на Aerodrome, 0x, LiFi и KyberSwap, в продолжение более $11 млрд оборота токенизированных акций на Base с августа 2026 года",
+            "tr": "Coinbase'in Base ETF tokenlarının çalışma şeklini özetleyen bilgi kartı: Coinbase Onchain SPV, Ltd. tarafından ihraç edilir, düzenlenmiş saklama kuruluşundaki gerçek ETF paylarıyla desteklenir, kişisel cüzdanlarda tutulur, Aerodrome, 0x, LiFi ve KyberSwap'ta 7/24 işlem görür ve Ağustos 2026'dan bu yana Base'de 11 milyar doları aşan tokenize hisse hacminin üzerine inşa edilir",
+            "id": "Kartu fakta cara kerja token ETF Base dari Coinbase: diterbitkan oleh Coinbase Onchain SPV, Ltd., didukung saham ETF asli di kustodian teregulasi, disimpan di dompet kustodi mandiri, diperdagangkan 24/7 di Aerodrome, 0x, LiFi, dan KyberSwap, melanjutkan volume saham tertokenisasi di Base yang melampaui 11 miliar dolar sejak Agustus 2026",
+            "ja": "CoinbaseのBase上ETFトークンの仕組みを示すファクトカード：発行体はCoinbase Onchain SPV, Ltd.、規制対象カストディアンが実物ETFを保管、自己管理ウォレットで保有しAerodrome・0x・LiFi・KyberSwapで24時間取引可能。2026年8月以降のBase上のトークン化株式取引高110億ドル超に続く展開",
+            "ko": "Coinbase Base ETF 토큰의 작동 방식을 정리한 팩트 카드: Coinbase Onchain SPV, Ltd.가 발행하고 규제 수탁기관이 실제 ETF 지분을 보관하며, 개인 지갑에 보관해 Aerodrome·0x·LiFi·KyberSwap에서 24시간 거래 가능. 2026년 8월 이후 Base 토큰화 주식 누적 거래량 110억 달러 돌파에 이은 출시",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase via Unchained and The Inference, Dec. 17, 2026")},
+    ]
+
+
 BTC1216_SLUG = "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026"
 BIP363_SLUG = "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026"
 
@@ -12972,7 +13124,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc1216":
+    if key == "btc1217":
+        figs = build_btc_rebound_dec17()
+    elif key == "cbishares1217":
+        figs = build_cb_ishares_base_dec17()
+    elif key == "btc1216":
         figs = build_btc_43360_dec16()
     elif key == "bip363":
         figs = build_bip363_dec16()

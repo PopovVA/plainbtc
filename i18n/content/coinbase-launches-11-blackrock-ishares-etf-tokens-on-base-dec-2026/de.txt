@@ -1,0 +1,49 @@
+title: Coinbase startet 11 BlackRock-iShares-ETF-Token auf Base, vom S&P 500 bis zu Gold und Bitcoin
+page_title: Coinbase startet 11 BlackRock-iShares-ETF-Token auf Base
+description: Coinbase hat auf Base 11 Token für BlackRock-iShares-ETFs gestartet, darunter IVVc (S&P 500), IBITc (Bitcoin), IAUc (Gold) und TLTc (US-Staatsanleihen), 1:1 treuhänderisch gedeckt für berechtigte Nutzer außerhalb der USA.
+og_description: Coinbase bringt 11 BlackRock-iShares-ETF-Token auf Base (IVVc, IBITc, IAUc, TLTc und 7 weitere), 1:1 durch ETF-Anteile gedeckt und rund um die Uhr auf Base-DeFi-Apps außerhalb der USA handelbar.
+label: Wirtschaft
+summary: Coinbase gibt auf seinem Base-Netzwerk 11 Blockchain-Token aus, die BlackRock-iShares-ETFs für den S&P 500, Bitcoin, Gold, Staatsanleihen und mehr abbilden. Jeder Token ist 1:1 durch einen echten ETF-Anteil im Treuhanddepot gedeckt und rund um die Uhr auf Base handelbar, US-Kunden bleiben jedoch vorerst ausgeschlossen.
+===
+
+Coinbase bringt börsengehandelte Fonds (ETFs) auf sein Ethereum-Layer-2-Netzwerk. Am Mittwoch, den 16. Dezember, begann das Unternehmen mit der Ausgabe von <strong>11 neuen Token auf Base</strong>, die an BlackRock-iShares-ETFs gekoppelt sind. Berechtigte Anleger außerhalb der Vereinigten Staaten erhalten damit rund um die Uhr On-Chain-Zugang zu traditionellen Fonds für Aktien, Gold, Anleihen und Bitcoin, berichtete [Unchained](L1) am 17. Dezember.
+
+Jeder Token trägt das Kürzel des zugrunde liegenden Fonds mit einem angehängten kleinen "c". Zum Angebot gehören <strong>IVVc</strong> für den iShares Core S&P 500 ETF, <strong>IBITc</strong> für den iShares Bitcoin Trust, <strong>IAUc</strong> für den iShares Gold Trust und <strong>TLTc</strong> für den iShares 20+ Year Treasury Bond ETF. Die übrigen sieben Token bilden iShares-Fonds für den Nasdaq 100, internationale Industrie- und Schwellenländeraktien, Halbleiter, künstliche Intelligenz und Technologie, Silber sowie kurzlaufende US-Staatsanleihen ab.
+
+!takeaways
+- Coinbase startete 11 Token auf Base für BlackRock-iShares-ETFs, darunter IVVc (S&P 500), IBITc (Bitcoin), IAUc (Gold) und TLTc (20-jährige US-Staatsanleihen).
+- Emittent ist Coinbase Onchain SPV, Ltd.; jeder Token ist 1:1 durch einen echten ETF-Anteil bei einer regulierten Verwahrstelle im Trust gedeckt.
+- Berechtigte Nutzer außerhalb der USA können die Token in Self-Custody-Wallets halten und rund um die Uhr auf Base-DeFi-Apps wie Aerodrome, 0x, LiFi und KyberSwap handeln.
+- US-Anleger können die neuen Fonds-Token noch nicht kaufen, weil die SEC-Verfügung vom September Aktien, aber keine Fonds abdeckte, laut The Inference.
+
+!figure:tokens
+
+## So funktionieren die 1:1-ETF-Token auf Base
+
+Laut der von Unchained zitierten Coinbase-Mitteilung werden die Token von <strong>Coinbase Onchain SPV, Ltd.</strong> ausgegeben. Jeder umlaufende Token ist eins zu eins durch einen realen Anteil des jeweiligen iShares-ETF gedeckt, den eine regulierte Verwahrstelle treuhänderisch hält, analog zur Struktur von Coinbases tokenisierten Aktien.
+
+Für Einsteiger gibt es eine wichtige rechtliche Unterscheidung: Der Besitz eines solchen Tokens macht Käufer <strong>nicht</strong> zu direkten Anteilseignern des zugrunde liegenden BlackRock-iShares-Fonds. Der Token bildet lediglich die Wertentwicklung on-chain ab.
+
+Nach der Ausgabe ist keine Zustimmung von Coinbase für Transfers oder Tauschgeschäfte nötig. Nutzer in berechtigten Ländern verwahren die Token in eigenen Self-Custody-Wallets und handeln sie rund um die Uhr, auch wenn die US-Börsen geschlossen sind, über Base-DeFi-Apps wie <strong>Aerodrome, 0x, LiFi und KyberSwap</strong>.
+
+"Vor einem Jahr brauchte man für S&P 500, Gold und Staatsanleihen an einem Ort noch ein Brokerkonto und Handelszeiten", sagte Base-Schöpfer Jesse Pollak in der Mitteilung. "Heute reicht als Kunde in einer berechtigten Jurisdiktion eine Wallet auf Base."
+
+!mid_cta
+
+## Aufbauend auf 11 Milliarden Dollar Volumen bei tokenisierten Aktien
+
+Der ETF-Start baut auf dem schnellen Wachstum tokenisierter Wertpapiere auf Base auf. Coinbase brachte im August 2026 mehr als <strong>200 tokenisierte US-Aktien</strong> auf Base, nachdem die Pläne im Juni vorgestellt worden waren. Seitdem haben diese Aktien-Token laut Coinbase über <strong>11 Milliarden Dollar</strong> kumuliertes Handelsvolumen auf dezentralen Börsen erreicht, bei zuletzt mehr als <strong>1 Milliarde Dollar</strong> pro Woche.
+
+Zugleich vertieft der Schritt die Partnerschaft mit BlackRock, dessen iShares-Sparte über 6 Billionen Dollar verwaltet. Coinbase kooperiert seit 2022 mit BlackRocks Aladdin-Plattform und verwahrt bereits die Kryptowährungen der BlackRock-Krypto-Spot-ETFs. Elise Terry, iShares-Chefin für Amerika bei BlackRock, betonte, Coinbase erweitere die Auswahl für Anleger.
+
+!figure:mechanics
+
+## Warum US-Kunden weiter außen vor bleiben
+
+Für Einsteiger in den USA liegt der Haken in der Verfügbarkeit. Wie [The Inference](L2) am 17. Dezember erläuterte, schließen die neuen iShares-Fonds-Token US-Kunden aus, da die SEC-Verfügung vom September für den Onshore-Handel tokenisierter Wertpapiere nur Aktien und keine Fonds abdeckte. Ob Regulierer künftig auch tokenisierte ETF-Anteile in den USA zulassen, bleibt offen, während die SEC noch bis Februar 2027 Stellungnahmen zu Krypto-Regeln für Broker-Dealer sammelt.
+
+Bis dahin können Anleger, die direkten Bitcoin-Zugang statt tokenisierter Fonds-Wrapper suchen, Spot-Bitcoin über eine regulierte Börse wie [Coinbase](REF) kaufen oder klassische Bitcoin-Spot-ETFs zu regulären Börsenzeiten über ein Depot erwerben.
+
+!end_cta
+
+!disclosure

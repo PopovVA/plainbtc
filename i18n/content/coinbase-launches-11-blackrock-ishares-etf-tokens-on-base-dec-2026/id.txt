@@ -1,0 +1,49 @@
+title: Coinbase meluncurkan 11 token ETF BlackRock iShares di Base, dari S&P 500 hingga emas dan bitcoin
+page_title: Coinbase meluncurkan 11 token ETF BlackRock iShares di Base
+description: Coinbase meluncurkan 11 token di Base yang terkait dengan ETF BlackRock iShares termasuk IVVc (S&P 500), IBITc (bitcoin), IAUc (emas), dan TLTc (Treasury AS), didukung 1:1 dalam trust bagi pengguna memenuhi syarat di luar AS.
+og_description: Coinbase menghadirkan 11 token ETF BlackRock iShares di Base (IVVc, IBITc, IAUc, TLTc dan 7 lainnya), didukung 1:1 oleh saham ETF dalam trust dan dapat diperdagangkan 24/7 di DeFi Base di luar AS.
+label: Bisnis
+summary: Coinbase mulai menerbitkan 11 token blockchain di jaringan Base yang mengikuti ETF BlackRock iShares, mencakup S&P 500, bitcoin, emas, obligasi Treasury, dan lainnya. Setiap token didukung 1:1 oleh saham ETF asli dalam trust dan dapat diperdagangkan 24/7 di aplikasi DeFi Base, namun pelanggan AS masih dikecualikan.
+===
+
+Coinbase membawa dana yang diperdagangkan di bursa (ETF) ke jaringan Layer 2 Ethereum miliknya. Pada Rabu, 16 Desember, perusahaan mulai menerbitkan <strong>11 token baru di Base</strong> yang terkait dengan ETF BlackRock iShares, memberi investor yang memenuhi syarat di luar Amerika Serikat akses on-chain 24 jam ke dana tradisional untuk saham, emas, obligasi, dan bitcoin, lapor [Unchained](L1) pada 17 Desember.
+
+Setiap token memakai kode ticker dana aslinya dengan tambahan huruf "c" kecil di akhir. Jajarannya mencakup <strong>IVVc</strong> untuk iShares Core S&P 500 ETF, <strong>IBITc</strong> untuk iShares Bitcoin Trust, <strong>IAUc</strong> untuk iShares Gold Trust, dan <strong>TLTc</strong> untuk iShares 20+ Year Treasury Bond ETF. Tujuh token lainnya melacak dana iShares untuk Nasdaq 100, saham internasional negara maju dan berkembang, semikonduktor, kecerdasan buatan dan teknologi, perak, serta obligasi Treasury jangka pendek.
+
+!takeaways
+- Coinbase meluncurkan 11 token di Base yang melacak ETF BlackRock iShares, termasuk IVVc (S&P 500), IBITc (bitcoin), IAUc (emas), dan TLTc (Treasury 20+ tahun).
+- Setiap token diterbitkan oleh Coinbase Onchain SPV, Ltd. dan didukung 1:1 oleh saham ETF asli yang disimpan dalam trust oleh kustodian teregulasi.
+- Pemegang yang memenuhi syarat di luar AS dapat menyimpan token di dompet kustodi mandiri dan memperdagangkannya 24/7 di aplikasi DeFi Base seperti Aerodrome, 0x, LiFi, dan KyberSwap.
+- Investor AS belum dapat membeli token dana baru ini karena izin perdagangan tertokenisasi SEC pada September hanya mencakup saham, bukan ETF, menurut The Inference.
+
+!figure:tokens
+
+## Cara kerja token ETF 1:1 di Base
+
+Menurut pengumuman Coinbase yang dikutip Unchained, token-token ini diterbitkan oleh <strong>Coinbase Onchain SPV, Ltd.</strong> Setiap token yang beredar didukung satu banding satu oleh saham nyata ETF iShares terkait yang disimpan dalam trust oleh kustodian teregulasi, mengikuti struktur yang sudah digunakan Coinbase untuk saham tertokenisasi.
+
+Ada perbedaan hukum penting bagi pemula: memiliki salah satu token ini <strong>tidak</strong> menjadikan pembeli sebagai pemegang saham langsung di dana BlackRock iShares yang mendasarinya. Token hanya melacak eksposur dana tersebut di blockchain.
+
+Setelah diterbitkan, pemegang tidak memerlukan persetujuan Coinbase untuk mengirim atau menukarnya. Pengguna di yurisdiksi yang memenuhi syarat dapat menyimpan token di dompet kustodi mandiri dan memperdagangkannya kapan saja, bahkan saat bursa saham AS tutup, melalui aplikasi DeFi Base seperti <strong>Aerodrome, 0x, LiFi, dan KyberSwap</strong>.
+
+"Setahun lalu, jika Anda menginginkan S&P 500, emas, dan obligasi Treasury di satu tempat, Anda membutuhkan akun broker dan jam bursa," kata pencipta Base Jesse Pollak dalam pengumuman tersebut. "Sekarang, jika Anda pelanggan di yurisdiksi yang memenuhi syarat, Anda hanya perlu dompet di Base."
+
+!mid_cta
+
+## Melanjutkan volume saham tertokenisasi Base sebesar $11 miliar
+
+Peluncuran ETF ini memperluas dorongan tokenisasi yang tumbuh cepat di Base. Coinbase meluncurkan lebih dari <strong>200 saham AS tertokenisasi</strong> di Base pada Agustus 2026 setelah memaparkan rencananya pada Juni. Sejak diluncurkan, Coinbase menyebut saham tertokenisasi tersebut telah mencatat lebih dari <strong>$11 miliar</strong> volume perdagangan kumulatif di bursa terdesentralisasi, dengan volume mingguan baru-baru ini menembus <strong>$1 miliar</strong>.
+
+Langkah ini juga mempererat kerja sama Coinbase dengan BlackRock, yang unit iShares-nya mengelola lebih dari $6 triliun. Coinbase bermitra dengan platform Aladdin milik BlackRock pada 2022 dan sudah menjadi kustodian kripto bagi ETF kripto spot BlackRock. Kepala iShares Amerika BlackRock, Elise Terry, menyatakan Coinbase memperluas pilihan bagi investor.
+
+!figure:mechanics
+
+## Mengapa pelanggan AS masih belum bisa mengakses
+
+Bagi pemula di AS, kendala utamanya adalah ketersediaan. Seperti dicatat [The Inference](L2) pada 17 Desember, token dana iShares baru ini mengecualikan pelanggan AS karena keputusan SEC pada September yang mengizinkan perdagangan tertokenisasi domestik hanya mencakup saham, bukan dana ETF. Apakah regulator kelak membuka jalur bagi saham ETF tertokenisasi di AS masih menjadi pertanyaan terbuka saat SEC menerima komentar publik atas aturan kripto broker-dealer hingga Februari 2027.
+
+Sementara itu, investor yang menginginkan eksposur bitcoin langsung tanpa pembungkus dana tertokenisasi tetap dapat membeli bitcoin spot melalui bursa teregulasi seperti [Coinbase](REF), atau membeli ETF bitcoin spot tradisional lewat akun broker biasa selama jam perdagangan.
+
+!end_cta
+
+!disclosure
