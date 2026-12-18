@@ -1,0 +1,47 @@
+title: Coinbase, üçüncü taraf müşteri veri ihlalinin ardından kimlik doğrulama şirketi AU10TIX ile yollarını ayırdı
+page_title: Coinbase, veri ihlali sonrası AU10TIX ile bağlarını kopardı
+description: Coinbase, 18 Aralık'ta küçük bir müşteri grubunun verilerinin etkilendiği tedarikçi ihlali sonrası kimlik doğrulama sağlayıcısı AU10TIX ile çalışmayı bıraktı. Fonlar, SSN'ler, banka bilgileri ve giriş bilgileri etkilenmedi.
+og_description: Coinbase, KYC tedarikçisi AU10TIX'teki ihlal sonrası küçük bir kullanıcı grubunu bilgilendirdi ve sağlayıcı değiştirdi. Fonlar, SSN'ler, banka bilgileri ve giriş bilgileri güvende.
+label: Güvenlik
+summary: Coinbase, 18 Aralık 2026'da üçüncü taraf bir ihlalin küçük bir Coinbase müşteri grubunun verilerini etkilemesinin ardından kimlik doğrulama sağlayıcısı AU10TIX ile veri paylaşımını durdurduğunu ve başka bir sağlayıcıya geçtiğini açıkladı. Borsa; müşteri fonlarının, Coinbase sistemlerinin, Sosyal Güvenlik numaralarının, ödeme bilgilerinin ve giriş kimlik bilgilerinin erişime uğramadığını doğruladı.
+===
+
+Coinbase, 18 Aralık 2026'da üçüncü taraf kimlik doğrulama sağlayıcısı <strong>AU10TIX</strong> sistemlerinde yaşanan ve küçük bir Coinbase müşteri grubunun verilerini etkileyen güvenlik olayının ardından bu şirketle bağlarını kopardığını duyurdu. [Coinbase Support'un X üzerindeki resmi açıklamasına](L1) göre borsa, etkilenmiş olabilecek tüm kullanıcılarla doğrudan iletişime geçti ve kimlik doğrulama işlemlerini başka bir sağlayıcıya aktardı.
+
+Borsa, kendi sistemlerinin ihlal edilmediğini ve müşteri bakiyelerinin güvende olduğunu vurguladı. Yine de bu açıklama, düzenlemeye tabi kripto platformlarında sıkça görülen bir zayıf noktayı hatırlatıyor: bir borsanın çekirdek altyapısı sağlam kalsa bile müşteri tanıma (KYC) veya analiz hizmeti sunan dış tedarikçiler kişisel bilgileri riske atabiliyor.
+
+!takeaways
+- Coinbase, yalnızca üçüncü taraf tedarikçi AU10TIX'in sistemleriyle sınırlı kalan ihlalin ardından 18 Aralık'ta küçük bir müşteri grubunu doğrudan bilgilendirdi.
+- Coinbase; müşteri fonlarının, Coinbase sistemlerinin, Sosyal Güvenlik numaralarının, ödeme veya banka bilgilerinin ve giriş bilgilerinin erişime uğramadığını teyit etti.
+- AU10TIX, 25 Kasım'da depolanan doğrulama verilerine yetkisiz erişim tespit etti, açığı saatler içinde kapattı ve olayı 5 Aralık'ta kamuoyuna açıkladı.
+- Coinbase, AU10TIX'e veri göndermeyi durdurdu, KYC kontrollerini adı açıklanmayan yeni bir sağlayıcıya taşıdı ve tedarikçide kalan verileri korumak için ek adımlar attı.
+
+!figure:scope
+
+## Coinbase'e göre neler etkilendi, neler güvende kaldı
+
+Coinbase, 18 Aralık tarihli bildiriminde olayın AU10TIX sistemleriyle sınırlı olduğunu ve diğer AU10TIX müşterilerinin verilerinin yanı sıra bazı Coinbase müşteri verilerini içerdiğini belirtti. Ne Coinbase ne de AU10TIX kaç Coinbase kullanıcısının etkilendiğini veya hangi veri alanlarının sızdığını kamuoyuyla paylaştı; ancak [Decrypt](L2), KYC doğrulama firmalarının genellikle resmi kimlik belgelerini ve yüz fotoğraflarını işlediğine dikkat çekti.
+
+Coinbase, etkilenmeyen alanlar konusunda net bir çizgi çizdi: <strong>hiçbir Sosyal Güvenlik numarası, ödeme veya banka hesabı bilgisi ve giriş kimlik bilgisi</strong> erişime uğramadı. Şirket ayrıca tüm tedarikçilerden yüksek güvenlik standartları beklediğini ve müşteri güvenini koruyamayan hiçbir sağlayıcıyla çalışmaya devam etmeyeceğini bildirdi.
+
+!mid_cta
+
+## AU10TIX ihlali nasıl gerçekleşti
+
+Büyük teknoloji ve finans şirketlerine hizmet veren İsrail merkezli kimlik doğrulama şirketi AU10TIX, olayı ilk kez 5 Aralık 2026'da duyurdu. [Protos](L3) ve [Decrypt](L2) haberlerine göre AU10TIX, <strong>25 Kasım 2026</strong> tarihinde depolanan kimlik doğrulama verilerine yetkisiz erişim tespit etti.
+
+Tedarikçi, bir saldırganın müşteri hesaplarından biri aracılığıyla oluşturulan meşru doğrulama bağlantılarını kullanarak platformdaki bir güvenlik açığından yararlandığını ve sınırlı sayıdaki kurumsal müşterinin verilerine eriştiğini açıkladı. AU10TIX, açığı saatler içinde yamaladığını ve olayı araştırmak ile güvenlik önlemlerini doğrulamak için bağımsız bir siber güvenlik firması tuttuğunu belirtti.
+
+!figure:timeline
+
+## Kripto sektöründe art arda üçüncü taraf veri sızıntıları
+
+Coinbase için AU10TIX, yaklaşık iki ay içinde açıklanan ikinci üçüncü taraf tedarikçi ihlali oldu. <strong>Ekim 2026</strong>'da Coinbase, analiz sağlayıcısı Amplitude'daki bir ihlalin küçük bir müşteri grubunun iletişim bilgilerini açığa çıkardığını doğrulamıştı. Daha önce <strong>Mayıs 2025</strong>'te ise Coinbase, yurt dışındaki destek temsilcilerine rüşvet verilmesi sonucu yaklaşık <strong>70.000 kullanıcıyı</strong> etkileyen daha büyük bir içeriden sızıntı açıklamış ve <strong>20 milyon dolarlık</strong> fidye talebini reddetmişti. [Protos](L3) haberine göre donanım cüzdanı üreticileri Ledger ve Trezor da Aralık 2026'da ayrı üçüncü taraf müşteri veri ihlalleri bildirdi.
+
+Yeni başlayan kullanıcılar için çıkarılacak ders panik değil pratik önlemlerdir. [Coinbase](REF) gibi düzenlemeye tabi borsalar yasa gereği müşteri kimliklerini doğrulamak zorundadır ve bu olayda müşteri fonlarına dokunulmamıştır. Yine de sızdırılan iletişim veya KYC bilgileri sıkça hedefli oltalama e-postalarına, sahte destek aramalarına veya SIM değiştirme girişimlerine zemin hazırlar.
+
+Coinbase veya başka bir büyük borsa kullanıyorsanız üç hızlı önlem alın: SMS yerine doğrulayıcı uygulama veya donanım geçiş anahtarı (passkey) kullanın, sizden kod veya kurtarma ifadesi isteyen ve kendini destek ekibi olarak tanıtan beklenmedik arama ya da e-postaları dolandırıcılık sayın ve hesabınızın etkilenip etkilenmediğini görmek için Coinbase'den gelen resmi e-posta kutunuzu kontrol edin.
+
+!end_cta
+
+!disclosure

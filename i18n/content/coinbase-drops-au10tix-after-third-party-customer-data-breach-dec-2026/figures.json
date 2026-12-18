@@ -1,0 +1,64 @@
+[
+  {
+    "id": "scope",
+    "file": "diagram-coinbase-au10tix-breach-scope-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Comparison chart of the Dec. 18, 2026 Coinbase and AU10TIX incident: AU10TIX third-party verification systems and a small group of Coinbase customers were affected, while Coinbase systems, customer funds, SSNs, bank details, and login credentials were not accessed",
+      "es": "Cuadro comparativo del incidente de Coinbase y AU10TIX del 18 de diciembre de 2026: los sistemas externos de AU10TIX y un pequeño grupo de clientes resultaron afectados, mientras que los sistemas de Coinbase, los fondos, los SSN, los datos bancarios y las credenciales de acceso no se vieron comprometidos",
+      "pt": "Quadro comparativo do incidente da Coinbase e da AU10TIX em 18 de dezembro de 2026: os sistemas terceirizados da AU10TIX e um pequeno grupo de clientes foram afetados, enquanto os sistemas da Coinbase, os fundos, os SSNs, os dados bancários e as credenciais de login não foram acessados",
+      "fr": "Tableau comparatif de l'incident Coinbase et AU10TIX du 18 décembre 2026 : les systèmes tiers d'AU10TIX et un petit groupe de clients ont été touchés, tandis que les systèmes de Coinbase, les fonds, les SSN, les coordonnées bancaires et les identifiants n'ont pas été consultés",
+      "de": "Vergleichsgrafik zum Coinbase- und AU10TIX-Vorfall vom 18. Dezember 2026: Betroffen waren Drittsysteme von AU10TIX und eine kleine Kundengruppe, während Coinbase-Systeme, Kundengelder, SSNs, Bankdaten und Zugangsdaten nicht betroffen waren",
+      "ru": "Сравнительная схема инцидента Coinbase и AU10TIX от 18 декабря 2026 года: затронуты сторонние системы AU10TIX и небольшая группа клиентов, тогда как системы Coinbase, средства, SSN, банковские данные и учетные данные для входа не пострадали",
+      "tr": "18 Aralık 2026 tarihli Coinbase ve AU10TIX olayının karşılaştırma şeması: AU10TIX'in üçüncü taraf sistemleri ve küçük bir müşteri grubu etkilendi; Coinbase sistemleri, müşteri fonları, SSN'ler, banka bilgileri ve giriş bilgileri erişime uğramadı",
+      "id": "Bagan perbandingan insiden Coinbase dan AU10TIX pada 18 Desember 2026: sistem verifikasi pihak ketiga AU10TIX dan sebagian kecil pelanggan terdampak, sedangkan sistem Coinbase, dana pelanggan, SSN, data bank, dan kredensial login tidak diakses",
+      "ja": "2026年12月18日のCoinbaseとAU10TIXの事案比較図：AU10TIXの外部本人確認システムと少数の顧客が影響を受けた一方、Coinbaseのシステム、顧客資金、SSN、銀行情報、ログイン情報はアクセスされなかった",
+      "ko": "2026년 12월 18일 Coinbase와 AU10TIX 사건 비교 도표: AU10TIX의 외부 신원확인 시스템과 소수 고객이 영향을 받았으며, Coinbase 시스템, 고객 자금, SSN, 은행 정보 및 로그인 자격 증명은 접근되지 않음"
+    },
+    "caption": {
+      "en": "Source: Coinbase Support (@CoinbaseSupport, Dec. 18, 2026), Decrypt, and Protos",
+      "es": "Fuente: Coinbase Support (@CoinbaseSupport, 18 de dic. de 2026), Decrypt y Protos",
+      "pt": "Fonte: Coinbase Support (@CoinbaseSupport, 18 de dez. de 2026), Decrypt e Protos",
+      "fr": "Source : Coinbase Support (@CoinbaseSupport, 18 déc. 2026), Decrypt et Protos",
+      "de": "Quelle: Coinbase Support (@CoinbaseSupport, 18. Dez. 2026), Decrypt und Protos",
+      "ru": "Источник: Coinbase Support (@CoinbaseSupport, 18 дек. 2026), Decrypt и Protos",
+      "tr": "Kaynak: Coinbase Support (@CoinbaseSupport, 18 Ara 2026), Decrypt ve Protos",
+      "id": "Sumber: Coinbase Support (@CoinbaseSupport, 18 Des 2026), Decrypt, dan Protos",
+      "ja": "出典: Coinbase Support（@CoinbaseSupport、2026年12月18日）、Decrypt、Protos",
+      "ko": "출처: Coinbase Support(@CoinbaseSupport, 2026년 12월 18일), Decrypt, Protos"
+    }
+  },
+  {
+    "id": "timeline",
+    "file": "timeline-coinbase-vendor-security-incidents-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Timeline of recent Coinbase security disclosures from May 2025 to Dec. 18, 2026: May 2025 support-agent breach affecting nearly 70,000 users, Oct. 2026 Amplitude analytics vendor breach, Nov. 25 AU10TIX intrusion, Dec. 5 AU10TIX public disclosure, and Dec. 18 Coinbase vendor termination",
+      "es": "Línea de tiempo de las divulgaciones de seguridad de Coinbase de mayo de 2025 al 18 de diciembre de 2026: brecha de agentes de soporte en mayo de 2025 (~70.000 usuarios), brecha del proveedor Amplitude en octubre de 2026, intrusión en AU10TIX el 25 de noviembre, aviso de AU10TIX el 5 de diciembre y ruptura con AU10TIX el 18 de diciembre",
+      "pt": "Linha do tempo das divulgações de segurança da Coinbase de maio de 2025 a 18 de dezembro de 2026: violação de agentes de suporte em maio de 2025 (~70.000 usuários), incidente na Amplitude em outubro de 2026, invasão da AU10TIX em 25 de novembro, comunicado da AU10TIX em 5 de dezembro e encerramento do contrato pela Coinbase em 18 de dezembro",
+      "fr": "Chronologie des incidents de sécurité divulgués par Coinbase de mai 2025 au 18 décembre 2026 : fuite d'agents du support en mai 2025 (~70 000 utilisateurs), faille chez Amplitude en octobre 2026, intrusion chez AU10TIX le 25 novembre, annonce d'AU10TIX le 5 décembre et rupture par Coinbase le 18 décembre",
+      "de": "Zeitstrahl der Coinbase-Sicherheitsmeldungen von Mai 2025 bis 18. Dezember 2026: Support-Vorfall im Mai 2025 (~70.000 Nutzer), Amplitude-Vorfall im Oktober 2026, AU10TIX-Einbruch am 25. November, AU10TIX-Meldung am 5. Dezember und Trennung durch Coinbase am 18. Dezember",
+      "ru": "Хронология раскрытых инцидентов безопасности Coinbase с мая 2025 по 18 декабря 2026 года: утечка через агентов поддержки в мае 2025 (~70 000 пользователей), инцидент у провайдера Amplitude в октябре 2026, взлом AU10TIX 25 ноября, раскрытие AU10TIX 5 декабря и отказ Coinbase от AU10TIX 18 декабря",
+      "tr": "Mayıs 2025 ile 18 Aralık 2026 arasındaki Coinbase güvenlik bildirimlerinin zaman çizelgesi: Mayıs 2025 destek personeli ihlali (~70.000 kullanıcı), Ekim 2026 Amplitude tedarikçi ihlali, 25 Kasım AU10TIX yetkisiz erişimi, 5 Aralık AU10TIX açıklaması ve 18 Aralık Coinbase sözleşme feshi",
+      "id": "Linimasa pengungkapan keamanan Coinbase dari Mei 2025 hingga 18 Desember 2026: kebocoran agen dukungan Mei 2025 (~70.000 pengguna), insiden vendor Amplitude Oktober 2026, penyusupan AU10TIX 25 November, pengumuman AU10TIX 5 Desember, dan pemutusan kontrak oleh Coinbase 18 Desember",
+      "ja": "2025年5月から2026年12月18日までのCoinbase関連セキュリティ公表の年表：2025年5月のサポート担当者不正（約7万人）、2026年10月のAmplitude社侵害、11月25日のAU10TIX不正アクセス、12月5日のAU10TIX公表、12月18日のCoinbaseによる契約終了",
+      "ko": "2025년 5월부터 2026년 12월 18일까지의 Coinbase 보안 공지 연표: 2025년 5월 지원 상담원 유출(약 7만 명), 2026년 10월 Amplitude 외부 업체 침해, 11월 25일 AU10TIX 침입, 12월 5일 AU10TIX 공개, 12월 18일 Coinbase 계약 해지"
+    },
+    "caption": {
+      "en": "Sources: Coinbase Support (@CoinbaseSupport), Decrypt, and Protos (Dec. 18, 2026)",
+      "es": "Fuentes: Coinbase Support (@CoinbaseSupport), Decrypt y Protos (18 de dic. de 2026)",
+      "pt": "Fontes: Coinbase Support (@CoinbaseSupport), Decrypt e Protos (18 de dez. de 2026)",
+      "fr": "Sources : Coinbase Support (@CoinbaseSupport), Decrypt et Protos (18 déc. 2026)",
+      "de": "Quellen: Coinbase Support (@CoinbaseSupport), Decrypt und Protos (18. Dez. 2026)",
+      "ru": "Источники: Coinbase Support (@CoinbaseSupport), Decrypt и Protos (18 дек. 2026)",
+      "tr": "Kaynaklar: Coinbase Support (@CoinbaseSupport), Decrypt ve Protos (18 Ara 2026)",
+      "id": "Sumber: Coinbase Support (@CoinbaseSupport), Decrypt, dan Protos (18 Des 2026)",
+      "ja": "出典: Coinbase Support（@CoinbaseSupport）、Decrypt、Protos（2026年12月18日）",
+      "ko": "출처: Coinbase Support(@CoinbaseSupport), Decrypt, Protos(2026년 12월 18일)"
+    }
+  }
+]

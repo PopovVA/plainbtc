@@ -1,0 +1,51 @@
+title: SEC veröffentlicht sofort wirksame Nasdaq-Mitteilung für GraniteShares 3x Long Bitcoin- und Ether-ETFs
+page_title: SEC veröffentlicht Nasdaq-Mitteilung für GraniteShares 3x-ETFs
+description: Die SEC veröffentlichte am 18. Dezember 2026 im Federal Register (91 FR 83900) die sofort wirksame Nasdaq-Zulassungsregel für die GraniteShares 3x Long Bitcoin- und Ether-ETFs; der Handel startet aber erst nach wirksamer Registrierung.
+og_description: Federal Register 91 FR 83900 setzt die Nasdaq-Regel für GraniteShares 3x Long Bitcoin- und Ether-ETFs sofort in Kraft, doch der Handel bleibt bis zur wirksamen Fondsregistrierung blockiert.
+label: ETFs & Regulierung
+summary: Am 18. Dezember 2026 veröffentlichte die US-Börsenaufsicht SEC die sofort wirksame Nasdaq-Regeländerung (91 FR 83900) für den GraniteShares 3x Long Bitcoin ETF und den GraniteShares 3x Long Ether ETF. Obwohl die SEC auf die übliche 30-tägige Wartefrist verzichtete, können Anleger noch keine Anteile kaufen, bis die Registrierung des Trusts wirksam wird.
+===
+
+Die US-Börsenaufsicht SEC hat am 18. Dezember 2026 eine offizielle Mitteilung im [Federal Register (91 FR 83900)](L1) veröffentlicht und damit bestätigt, dass die Nasdaq-Regeländerung zur Notierung und zum Handel des <strong>GraniteShares 3x Long Bitcoin ETF</strong> und des <strong>GraniteShares 3x Long Ether ETF</strong> sofort wirksam ist. Die unter Release No. 34-107181 (Aktenzeichen SR-NASDAQ-2026-118) geführte Mitteilung streicht die reguläre <strong>30-tägige Wartefrist</strong> nach dem Nasdaq-Antrag vom 11. Dezember.
+
+Für Privatanleger gibt es jedoch einen wichtigen Haken: Eine wirksame Börsenregel bedeutet nicht, dass die Fonds heute schon handelbar sind. Laut Einreichung <strong>dürfen die Anteile an der Nasdaq nicht gehandelt werden</strong>, solange die Registrierungserklärung des GraniteShares ETP Trust nicht wirksam geworden ist.
+
+!takeaways
+- Die SEC veröffentlichte am 18. Dezember 2026 die sofort wirksame Nasdaq-Regel (91 FR 83900) und verzichtete auf die übliche 30-tägige Wartefrist.
+- Ein Handel ist erst möglich, wenn die Registrierung des GraniteShares ETP Trust wirksam wird und zum Start mindestens 40.000 Anteile ausgegeben sind.
+- Ticker-Symbole, Verwaltungsgebühren und Startdatum nennt die Mitteilung noch nicht; die SEC behält sich bis zum 9. Februar 2027 ein 60-tägiges Aussetzungsrecht vor.
+- Beide Fonds setzen auf CME-Futures, Swaps und Geldmarktmittel statt auf Spot-Bitcoin oder Spot-Ether und zielen vor Gebühren auf die dreifache (3x) Tagesrendite.
+
+!figure:pipeline
+
+## Was die SEC tatsächlich freigegeben hat und was den Handel noch bremst
+
+Die allgemeinen Zulassungsregeln der Nasdaq untersagen es Commodity-Based Trust Shares üblicherweise, gehebelte Vielfache eines Referenzindex abzubilden. Um die geplanten Produkte von GraniteShares unter Nasdaq Rule 5711(d) zuzulassen, reichte die Börse am 11. Dezember eine gesonderte Regeländerung ein. Die SEC erließ ihre Mitteilung am 15. Dezember und veröffentlichte sie am 18. Dezember im Federal Register.
+
+Wie [crypto.news](L2) berichtete, gewährte die SEC den Fristverzicht, da der Antrag keine neuen regulatorischen Fragen über eine frühere Prüfung vergleichbarer gehebelter Krypto-Futures-Produkte an der Cboe BZX hinaus aufwarf. Dennoch bleiben vor dem Handelsstart konkrete Hürden bestehen, wie [BTCRepublic](L3) hervorhob:
+
+- <strong>Wirksame Registrierung:</strong> Die Registrierungserklärung des GraniteShares ETP Trust muss vor dem ersten Handelstag für wirksam erklärt werden.
+- <strong>Mindestgröße und offene Details:</strong> Zum Handelsbeginn müssen mindestens <strong>40.000 Anteile</strong> pro Fonds ausstehen; Ticker, Gebührensatz und Starttermin fehlen in der Mitteilung noch.
+- <strong>60-tägiges SEC-Aussetzungsrecht:</strong> Gemäß dem Exchange Act kann die SEC die Regeländerung binnen <strong>60 Tagen</strong> ab dem Antrag vom 11. Dezember (bis 9. Februar 2027) vorübergehend aussetzen, falls der Anlegerschutz eine Prüfung erfordert.
+
+!mid_cta
+
+## Wie die 3x-Krypto-Fonds von GraniteShares funktionieren
+
+Obwohl beide Produkte "ETF" im Namen tragen, handelt es sich weder um Spot-Krypto-Fonds noch um nach dem Investment Company Act von 1940 registrierte Investmentgesellschaften. Sie sind als Commodity-Based Trust Shares strukturiert und werden von <strong>GraniteShares Advisors</strong> verwaltet, einem bei der CFTC registrierten Commodity Pool Operator.
+
+Statt direkt Bitcoin oder Ether zu halten, streben die Fonds vor Gebühren und Kosten <strong>das Dreifache (3x) der täglichen Wertentwicklung</strong> des <strong>Solactive Bitcoin Futures Index</strong> beziehungsweise des <strong>Solactive Ether Futures Index</strong> an. Beide Indizes bilden an der Chicago Mercantile Exchange (CME) gehandelte Futures ab; die Fonds wollen CME-Futures mit Swaps und liquiden Mitteln kombinieren, um das tägliche 3x-Ziel zu erreichen.
+
+!figure:math
+
+## Warum tägliche 3x-Hebelprodukte für Einsteiger riskant sind
+
+Gehebelte Krypto-Produkte richten sich an kurzfristige Trader, nicht an langfristige Anleger. Weil der Hebel an jedem Handelstag neu angepasst wird, können schwankungsreiche Märkte Renditen selbst dann aufzehren, wenn sich der Basiswert kaum bewegt.
+
+Ein einfaches Zwei-Tages-Beispiel vor Gebühren: Steigt ein Futures-Index an Tag 1 um <strong>10 %</strong> und fällt an Tag 2 um <strong>10 %</strong>, entwickelt sich eine 1x-Anlage von 100 $ auf 110 $ und danach auf <strong>99 $ (-1,0 %)</strong>. Ein täglicher 3x-Fonds steigt dagegen um 30 % auf 130 $ und fällt anschließend um 30 % auf <strong>91 $ (-9,0 %)</strong>. In der Praxis kommen Verwaltungsgebühren und Kosten für das Rollen von Futures hinzu.
+
+Für Einsteiger, die unkomplizierten Zugang zu Bitcoin ohne täglichen Hebelverlust und Derivatekomplexität suchen, bleibt der direkte Kauf von Spot-Bitcoin über eine regulierte Börse wie [Coinbase](REF) deutlich einfacher zu verstehen und langfristig zu halten.
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,51 @@
+title: La SEC publica el aviso de vigencia inmediata de Nasdaq para los ETF GraniteShares 3x Long Bitcoin y Ether
+page_title: La SEC publica el aviso de Nasdaq para los ETF 3x de GraniteShares
+description: La SEC publicó el 18 de diciembre de 2026 el aviso de vigencia inmediata de Nasdaq (91 FR 83900) para los ETF GraniteShares 3x Long Bitcoin y 3x Long Ether, aunque aún no pueden cotizar hasta que el registro sea efectivo.
+og_description: El Registro Federal 91 FR 83900 hace efectiva de inmediato la regla de Nasdaq para los ETF 3x Long Bitcoin y Ether de GraniteShares, pero su negociación sigue bloqueada hasta completarse el registro.
+label: ETF y Regulación
+summary: El 18 de diciembre de 2026, la Comisión de Bolsa y Valores de EE. UU. (SEC) publicó la modificación reglamentaria de vigencia inmediata de Nasdaq (91 FR 83900) para los ETF GraniteShares 3x Long Bitcoin y GraniteShares 3x Long Ether. Aunque la SEC eliminó el plazo habitual de espera de 30 días, los inversores aún no pueden comprar acciones hasta que la declaración de registro del fideicomiso entre en vigor.
+===
+
+La Comisión de Bolsa y Valores de EE. UU. (SEC) publicó el 18 de diciembre de 2026 un aviso formal en el [Registro Federal (91 FR 83900)](L1) confirmando que el cambio de norma de Nasdaq para listar y negociar el <strong>GraniteShares 3x Long Bitcoin ETF</strong> y el <strong>GraniteShares 3x Long Ether ETF</strong> entra en vigor de inmediato. El aviso, emitido como Release No. 34-107181 bajo el expediente SR-NASDAQ-2026-118, elimina el periodo habitual de espera de <strong>30 días</strong> tras la presentación de Nasdaq el 11 de diciembre.
+
+Sin embargo, para los inversores minoristas hay un matiz clave: aprobar la norma de cotización del mercado no significa que los fondos ya estén operando hoy. Según establece el documento, las acciones <strong>no pueden comenzar a cotizar en Nasdaq</strong> hasta que la declaración de registro de GraniteShares ETP Trust sea efectiva.
+
+!takeaways
+- La SEC publicó el 18 de diciembre de 2026 el aviso de vigencia inmediata de Nasdaq (91 FR 83900), eliminando la espera habitual de 30 días.
+- Las acciones aún no pueden negociarse hasta que la declaración de registro de GraniteShares ETP Trust entre en vigor y existan al menos 40.000 acciones emitidas al inicio.
+- El aviso no especifica símbolos bursátiles, comisiones de gestión ni fecha de lanzamiento, y la SEC conserva un plazo de suspensión sumaria de 60 días hasta el 9 de febrero de 2027.
+- Ambos fondos mantendrán futuros de CME, swaps y equivalentes de efectivo en lugar de bitcoin o ether al contado, buscando el triple (3x) del rendimiento diario antes de comisiones.
+
+!figure:pipeline
+
+## Qué aprobó realmente la SEC y qué sigue impidiendo la negociación
+
+Las reglas generales de cotización de Nasdaq normalmente prohíben que los fideicomisos de materias primas busquen múltiplos apalancados de un índice de referencia. Para listar los productos propuestos por GraniteShares bajo la Regla 5711(d) de Nasdaq, la bolsa presentó una solicitud específica el 11 de diciembre. La SEC emitió su aviso el 15 de diciembre y lo imprimió en el Registro Federal el 18 de diciembre.
+
+Según informó [crypto.news](L2), la SEC concedió la dispensa al concluir que la solicitud no planteaba cuestiones regulatorias nuevas respecto a su revisión previa de productos apalancados similares sobre futuros cripto en Cboe BZX. Aun así, persisten obstáculos concretos antes de que cualquier inversor pueda comprar una acción, tal como destacó [BTCRepublic](L3):
+
+- <strong>Declaración de registro efectiva:</strong> El registro de GraniteShares ETP Trust debe ser declarado efectivo antes del inicio de la negociación.
+- <strong>Tamaño mínimo inicial y datos pendientes:</strong> Debe haber al menos <strong>40.000 acciones</strong> en circulación de cada fondo al comenzar la cotización, y el aviso aún no revela ticker, comisión ni fecha de estreno.
+- <strong>Ventana de suspensión de 60 días de la SEC:</strong> Según las normas bursátiles, la SEC puede suspender temporalmente el cambio reglamentario dentro de los <strong>60 días</strong> posteriores a la presentación del 11 de diciembre (hasta el 9 de febrero de 2027) si considera necesaria una revisión por protección al inversor.
+
+!mid_cta
+
+## Cómo funcionan los fondos cripto 3x de GraniteShares
+
+Aunque llevan "ETF" en su nombre, ninguno de los dos productos es un fondo cripto al contado ni está registrado bajo la Ley de Sociedades de Inversión de 1940. Ambos operarán como participaciones de fideicomisos de materias primas gestionados por <strong>GraniteShares Advisors</strong>, un operador de fondos de materias primas registrado ante la CFTC.
+
+En lugar de custodiar bitcoin o ether reales, los fondos buscan <strong>tres veces (3x) el rendimiento diario</strong>, antes de comisiones y gastos, del <strong>Solactive Bitcoin Futures Index</strong> y del <strong>Solactive Ether Futures Index</strong>. Ambos índices siguen contratos de futuros negociados en el Chicago Mercantile Exchange (CME), y los fondos planean combinar futuros de CME con swaps y equivalentes de efectivo para alcanzar su objetivo diario 3x.
+
+!figure:math
+
+## Por qué los productos con reinicio diario 3x son arriesgados para principiantes
+
+Los productos cripto apalancados están diseñados para operadores de muy corto plazo, no para inversores que compran y mantienen a largo plazo. Como el apalancamiento se reinicia cada día bursátil, los mercados volátiles pueden erosionar el capital incluso si el activo subyacente apenas se mueve.
+
+Veamos un ejemplo sencillo de dos días antes de comisiones: si un índice de futuros sube un <strong>10%</strong> el Día 1 y baja un <strong>10%</strong> el Día 2, una inversión 1x de $100 pasa a $110 y luego a <strong>$99 (-1,0%)</strong>. En esos mismos dos días, un fondo diario 3x sube un 30% hasta $130 y luego cae un 30% hasta <strong>$91 (-9,0%)</strong>. En la práctica, además, se suman las comisiones de gestión y los costos de renovación de contratos de futuros.
+
+Para los principiantes que buscan una exposición sencilla a bitcoin sin el desgaste del apalancamiento diario ni la complejidad de los derivados, comprar bitcoin al contado directamente en una plataforma regulada como [Coinbase](REF) sigue siendo mucho más fácil de entender y mantener en el tiempo.
+
+!end_cta
+
+!disclosure

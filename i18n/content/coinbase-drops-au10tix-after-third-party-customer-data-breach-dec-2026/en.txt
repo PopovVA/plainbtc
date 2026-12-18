@@ -1,0 +1,47 @@
+title: Coinbase drops identity verification vendor AU10TIX after third-party customer data breach
+page_title: Coinbase drops AU10TIX after third-party data breach
+description: Coinbase cut ties with identity verification provider AU10TIX on Dec. 18 after a vendor breach exposed data for a small group of customers. Customer funds, SSNs, bank details, and logins were not accessed.
+og_description: Coinbase notified a small group of users after a breach at KYC vendor AU10TIX and switched providers. Funds, SSNs, bank info, and login credentials were not accessed.
+label: Security
+summary: Coinbase announced on Dec. 18, 2026 that it stopped sharing data with identity verification provider AU10TIX and moved to a replacement vendor after a third-party breach exposed data belonging to a small group of Coinbase customers. The exchange confirmed that customer funds, Coinbase systems, Social Security numbers, payment details, and login credentials were not accessed.
+===
+
+Coinbase announced on Dec. 18, 2026 that it has cut ties with third-party identity verification provider <strong>AU10TIX</strong> after a security incident on the vendor's systems exposed data belonging to a small group of Coinbase customers. According to an [official Coinbase Support post on X](L1), the exchange has already contacted all potentially affected users directly and transferred its identity verification operations to another provider.
+
+The exchange emphasized that its own systems were not breached and that customer balances remain safe. Still, the disclosure underscores a recurring weak spot across regulated crypto platforms: even when an exchange's core infrastructure stays intact, outside vendors that handle know-your-customer (KYC) checks or analytics can expose personal information.
+
+!takeaways
+- Coinbase notified a small group of customers directly on Dec. 18 after a breach limited to third-party vendor AU10TIX's systems.
+- Coinbase confirmed that customer funds, Coinbase systems, Social Security numbers, payment or bank information, and login credentials were not accessed.
+- AU10TIX detected unauthorized access to stored verification data on Nov. 25, patched the flaw within hours, and publicly disclosed the incident on Dec. 5.
+- Coinbase stopped sending data to AU10TIX, moved KYC checks to an unnamed replacement provider, and took extra steps to protect data still held by the vendor.
+
+!figure:scope
+
+## What Coinbase says was exposed and what stayed safe
+
+In its Dec. 18 notice, Coinbase said the incident was confined to AU10TIX's systems and involved some Coinbase customer data alongside information belonging to other AU10TIX clients. Neither Coinbase nor AU10TIX has publicly disclosed how many Coinbase customers were affected or the exact data fields exposed, though [Decrypt](L2) noted that KYC verification firms typically process government-issued ID documents and facial photos.
+
+Coinbase drew a clear line around what was not compromised: <strong>no Social Security numbers, no payment or bank account information, and no login credentials</strong> were accessed. The company also stated that it holds vendors to high security standards and will not keep working with a provider that fails to maintain customer trust.
+
+!mid_cta
+
+## How the AU10TIX breach happened
+
+AU10TIX, an Israeli identity verification company whose clients include major technology and financial firms, first disclosed the incident on Dec. 5, 2026. According to reporting by [Protos](L3) and [Decrypt](L2), AU10TIX detected unauthorized access to stored identity verification data on <strong>Nov. 25, 2026</strong>.
+
+The vendor said an attacker used legitimate verification links issued through one of its client accounts to exploit a platform vulnerability and access data across a limited number of client organizations. AU10TIX stated that it patched the flaw within hours and hired an independent cybersecurity firm to investigate the breach and verify its safeguards.
+
+!figure:timeline
+
+## A string of third-party crypto data leaks
+
+For Coinbase, AU10TIX is the second third-party vendor breach disclosed in roughly two months. In <strong>October 2026</strong>, Coinbase confirmed that a breach at analytics vendor Amplitude exposed contact information for a small subset of customers. Earlier, in <strong>May 2025</strong>, Coinbase disclosed a larger insider incident affecting nearly <strong>70,000 users</strong> after criminals bribed overseas support agents, where the company refused a <strong>$20 million</strong> ransom demand. Hardware wallet makers Ledger and Trezor also disclosed separate third-party customer data incidents in December 2026, according to [Protos](L3).
+
+For everyday U.S. beginners, the takeaway is practical rather than panic-inducing. Regulated exchanges such as [Coinbase](REF) are required by law to verify customer identities, and customer funds were not touched in this incident. Even so, leaked contact or KYC details often fuel targeted phishing emails, fake support calls, or SIM-swap attempts.
+
+If you use Coinbase or any other major exchange, take three quick precautions: use an authenticator app or hardware passkey instead of SMS two-factor authentication, treat any unsolicited call or email claiming to be "Coinbase support" asking for codes or seed phrases as a scam, and check your official inbox for any direct notice from Coinbase if you want to confirm whether your account was included.
+
+!end_cta
+
+!disclosure

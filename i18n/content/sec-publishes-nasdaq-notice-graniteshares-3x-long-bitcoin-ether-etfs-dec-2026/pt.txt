@@ -1,0 +1,51 @@
+title: SEC publica aviso de vigência imediata da Nasdaq para ETFs GraniteShares 3x Long Bitcoin e Ether
+page_title: SEC publica aviso da Nasdaq para ETFs 3x da GraniteShares
+description: A SEC publicou em 18 de dezembro de 2026 o aviso de vigência imediata da Nasdaq (91 FR 83900) para os ETFs GraniteShares 3x Long Bitcoin e 3x Long Ether, mas as cotas ainda não podem ser negociadas até a efetivação do registro.
+og_description: O Federal Register 91 FR 83900 torna imediata a regra da Nasdaq para os ETFs 3x Long Bitcoin e Ether da GraniteShares, mas a negociação segue bloqueada até a aprovação do registro.
+label: ETFs e Regulação
+summary: Em 18 de dezembro de 2026, a Comissão de Valores Mobiliários dos EUA (SEC) publicou a mudança de regra de vigência imediata da Nasdaq (91 FR 83900) para os ETFs GraniteShares 3x Long Bitcoin e GraniteShares 3x Long Ether. Embora a SEC tenha dispensado o período padrão de espera de 30 dias, investidores ainda não podem comprar cotas até que o registro do fundo se torne efetivo.
+===
+
+A Comissão de Valores Mobiliários dos EUA (SEC) publicou um aviso formal no [Federal Register (91 FR 83900)](L1) em 18 de dezembro de 2026, confirmando que a mudança de regra da Nasdaq para listar e negociar o <strong>GraniteShares 3x Long Bitcoin ETF</strong> e o <strong>GraniteShares 3x Long Ether ETF</strong> entra em vigor imediatamente. O aviso, emitido como Release No. 34-107181 no processo SR-NASDAQ-2026-118, dispensa o prazo normal de <strong>30 dias</strong> após o protocolo feito pela Nasdaq em 11 de dezembro.
+
+Para investidores comuns, porém, há um detalhe essencial: liberar a regra de listagem da bolsa não significa que os fundos já estejam disponíveis para compra hoje. Conforme o documento, as cotas <strong>não podem começar a ser negociadas na Nasdaq</strong> até que a declaração de registro do GraniteShares ETP Trust se torne efetiva.
+
+!takeaways
+- A SEC publicou em 18 de dezembro de 2026 o aviso de vigência imediata da Nasdaq (91 FR 83900), dispensando a espera habitual de 30 dias.
+- As cotas ainda não podem ser negociadas até que a declaração de registro do GraniteShares ETP Trust fique efetiva e haja ao menos 40.000 cotas emitidas no lançamento.
+- O aviso não informa códigos de negociação, taxas de administração nem data de estreia, e a SEC mantém uma janela de suspensão sumária de 60 dias até 9 de fevereiro de 2027.
+- Ambos os fundos deterão futuros da CME, swaps e equivalentes de caixa, e não bitcoin ou ether à vista, buscando 3x o desempenho diário antes de taxas.
+
+!figure:pipeline
+
+## O que a SEC realmente liberou e o que ainda impede a negociação
+
+As regras genéricas de listagem da Nasdaq normalmente proíbem que cotas de fundos de commodities busquem múltiplos alavancados de um índice de referência. Para listar os produtos propostos pela GraniteShares sob a Regra 5711(d) da Nasdaq, a bolsa protocolou uma alteração individual em 11 de dezembro. A SEC emitiu o aviso em 15 de dezembro e o publicou no Federal Register em 18 de dezembro.
+
+Segundo o [crypto.news](L2), a SEC concedeu a dispensa após concluir que o pedido não trazia questões regulatórias inéditas além da análise anterior de produtos alavancados de futuros cripto na Cboe BZX. Ainda assim, permanecem etapas obrigatórias antes de qualquer investidor poder comprar uma cota, conforme destacou o [BTCRepublic](L3):
+
+- <strong>Registro efetivo:</strong> A declaração de registro do GraniteShares ETP Trust precisa ser declarada efetiva antes do início das negociações.
+- <strong>Tamanho mínimo inicial e dados pendentes:</strong> Pelo menos <strong>40.000 cotas</strong> de cada fundo devem estar em circulação no início das operações, e o aviso não informa ticker, taxa nem data de lançamento.
+- <strong>Janela de suspensão de 60 dias da SEC:</strong> Pelas regras do Exchange Act, a SEC pode suspender sumariamente a mudança de regra em até <strong>60 dias</strong> após o protocolo de 11 de dezembro (até 9 de fevereiro de 2027) caso julgue necessária revisão para proteger investidores.
+
+!mid_cta
+
+## Como funcionam os fundos cripto 3x da GraniteShares
+
+Apesar de trazerem "ETF" no nome, nenhum dos dois produtos é um fundo cripto à vista nem é registrado sob o Investment Company Act de 1940. Ambos operarão como cotas de trust de commodities administradas pela <strong>GraniteShares Advisors</strong>, uma operadora de pool de commodities registrada na CFTC.
+
+Em vez de guardar bitcoin ou ether diretamente, os fundos buscam <strong>três vezes (3x) o desempenho diário</strong>, antes de taxas e despesas, do <strong>Solactive Bitcoin Futures Index</strong> e do <strong>Solactive Ether Futures Index</strong>. Os dois índices acompanham contratos futuros negociados na Chicago Mercantile Exchange (CME), e os fundos planejam combinar futuros da CME com swaps e equivalentes de caixa para atingir a meta diária de 3x.
+
+!figure:math
+
+## Por que produtos com ajuste diário 3x são arriscados para iniciantes
+
+Produtos cripto alavancados são voltados para traders de curtíssimo prazo, não para investidores de longo prazo. Como a alavancagem é reajustada a cada pregão, mercados voláteis podem corroer retornos mesmo quando o ativo de referência quase não sai do lugar.
+
+Veja um exemplo simples de dois dias antes de taxas: se um índice de futuros sobe <strong>10%</strong> no Dia 1 e cai <strong>10%</strong> no Dia 2, uma aplicação 1x de US$ 100 vai para US$ 110 e depois para <strong>US$ 99 (-1,0%)</strong>. Nos mesmos dois dias, um fundo diário 3x sobe 30% para US$ 130 e depois recua 30% para <strong>US$ 91 (-9,0%)</strong>. Na prática, resultados reais ainda sofrem impacto de taxas de administração e custos de rolagem dos futuros.
+
+Para iniciantes que desejam exposição direta ao bitcoin sem o desgaste da alavancagem diária nem a complexidade de derivativos, comprar bitcoin à vista em uma corretora regulada como a [Coinbase](REF) continua sendo uma alternativa muito mais simples de entender e manter ao longo do tempo.
+
+!end_cta
+
+!disclosure

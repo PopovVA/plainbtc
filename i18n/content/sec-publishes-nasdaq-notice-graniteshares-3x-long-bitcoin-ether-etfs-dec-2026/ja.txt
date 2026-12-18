@@ -1,0 +1,51 @@
+title: 米SEC、GraniteShares 3倍ロング・ビットコインおよびイーサETFのNasdaq即時発効通知を官報掲載
+page_title: 米SEC、GraniteShares 3倍BTC・ETH ETFのNasdaq通知を掲載
+description: 米SECは2026年12月18日、GraniteShares 3x Long Bitcoin ETFおよび3x Long Ether ETFに関するNasdaqの即時発効上場規則通知（91 FR 83900）を連邦官報に掲載した。ただし登録届出書の効力発生まで取引は開始されない。
+og_description: 連邦官報91 FR 83900によりGraniteSharesの3倍BTC・ETH ETFのNasdaq上場規則が即時発効したものの、信託の登録効力発生まで取引は始まらない。
+label: ETF・規制
+summary: 2026年12月18日、米証券取引委員会（SEC）はGraniteShares 3x Long Bitcoin ETFおよびGraniteShares 3x Long Ether ETFに関するNasdaqの即時発効上場規則変更（91 FR 83900）を連邦官報に掲載した。SECは通常の30日間の待機期間を免除したが、信託の登録届出書が発効するまで投資家は購入できない。
+===
+
+米証券取引委員会（SEC）は2026年12月18日、[連邦官報（91 FR 83900）](L1)に公式通知を掲載し、<strong>GraniteShares 3x Long Bitcoin ETF</strong>および<strong>GraniteShares 3x Long Ether ETF</strong>の上場・取引に向けたNasdaqの規則変更が即時発効することを確認した。Release No. 34-107181（ファイル番号SR-NASDAQ-2026-118）として公表されたこの通知は、12月11日のNasdaq申請後、通常の<strong>30日間の発効待機期間</strong>を免除している。
+
+もっとも、一般投資家には重要な注意点がある。取引所の上場規則が通ったからといって今日すぐ取引できるわけではない。提出書類に明記されている通り、GraniteShares ETP Trustの登録届出書が発効するまで、口数は<strong>Nasdaqで取引を開始できない</strong>。
+
+!takeaways
+- 米SECは2026年12月18日、通常の30日間の待機期間を免除したNasdaqの即時発効上場通知（91 FR 83900）を連邦官報に掲載した。
+- GraniteShares ETP Trustの登録届出書が発効し、上場開始時に最低40,000口が発行されるまで取引は開始されない。
+- ティッカー、信託報酬、上場日はまだ記載されておらず、SECは2027年2月9日まで60日間の即時停止権限を保持している。
+- 両ファンドは現物BTC・ETHを保有せず、CME先物・スワップ・現金同等物を用いて手数料前の日次3倍の成績を目指す。
+
+!figure:pipeline
+
+## SECが実際に承認した内容と取引開始を阻む残り条件
+
+Nasdaqの一般的な上場基準は通常、コモディティ型信託口が原指数のレバレッジ倍率を目指すことを認めていない。Nasdaq規則5711(d)のもとでGraniteSharesの申請商品を上場させるため、取引所は12月11日に個別の規則変更を提出した。SECは12月15日に通知を出し、12月18日に連邦官報へ掲載した。
+
+[crypto.news](L2)の報道によると、SECはCboe BZXで先に審査された類似のレバレッジ型暗号資産先物商品を超える新たな規制上の論点はないと判断し、待機期間の免除を認めた。それでも[BTCRepublic](L3)が指摘するように、投資家が購入できるまでには明確な関門が残っている。
+
+- <strong>登録届出書の効力発生:</strong> 取引開始前にGraniteShares ETP Trustの登録届出書が有効になる必要がある。
+- <strong>最低口数と未公表項目:</strong> 取引開始時点で各ファンド最低<strong>40,000口</strong>が発行済みである必要があり、通知にティッカー、経費率、開始日の記載はない。
+- <strong>SECの60日間停止ウィンドウ:</strong> 証券取引所法に基づき、SECは投資家保護のため審査が必要と判断すれば、12月11日の申請から<strong>60日間</strong>（2027年2月9日まで）いつでも規則変更を一時停止できる。
+
+!mid_cta
+
+## GraniteShares 3倍暗号資産ファンドの仕組み
+
+名称に「ETF」と付いているものの、両商品はいずれも現物暗号資産ファンドではなく、1940年投資会社法に基づく登録ファンドでもない。CFTC登録の商品プール運用業者である<strong>GraniteShares Advisors</strong>が運用するコモディティ型信託口として機能する。
+
+現物のビットコインやイーサを保有する代わりに、両ファンドは手数料・費用控除前で<strong>Solactive Bitcoin Futures Index</strong>および<strong>Solactive Ether Futures Index</strong>の<strong>日次パフォーマンスの3倍（3x）</strong>を目指す。両指数はいずれもシカゴ・マーカンタイル取引所（CME）に上場する先物契約に連動しており、ファンドはCME先物にスワップと現金同等物を組み合わせて日次3倍目標の達成を図る。
+
+!figure:math
+
+## 日次3倍リセット商品が初心者に高リスクな理由
+
+レバレッジ型暗号資産商品は長期保有の投資家ではなく、短期トレーダー向けに設計されている。レバレッジが毎営業日リセットされるため、値動きの荒い相場では原資産がほとんど変わらなくてもリターンが目減りしやすい。
+
+手数料前の単純な2日間の例を見てみよう。先物指数が1日目に<strong>10%</strong>上昇し、2日目に<strong>10%</strong>下落すると、1倍の100ドル投資は110ドルから<strong>99ドル（-1.0%）</strong>になる。一方、同じ2日間で日次3倍ファンドは30%上昇して130ドルになった後、30%下落して<strong>91ドル（-9.0%）</strong>に沈む。実際の運用ではさらに管理報酬や先物ロールコストが加わる。
+
+日次レバレッジの減価やデリバティブの複雑さを避けてシンプルにビットコインへ投資したい初心者にとっては、[Coinbase](REF)のような規制下の取引所で現物ビットコインを直接保有する方がはるかに分かりやすく長期保有に適している。
+
+!end_cta
+
+!disclosure

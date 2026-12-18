@@ -1,0 +1,47 @@
+title: Coinbase putus hubungan dengan vendor verifikasi AU10TIX usai kebocoran data pelanggan pihak ketiga
+page_title: Coinbase putus kerja sama dengan AU10TIX usai kebocoran data
+description: Coinbase menghentikan kerja sama dengan penyedia verifikasi identitas AU10TIX pada 18 Desember setelah kebocoran vendor mengekspos data sebagian kecil pelanggan. Dana, SSN, data bank, dan login tidak diakses.
+og_description: Coinbase memberi tahu sebagian kecil pengguna setelah insiden di vendor KYC AU10TIX dan beralih penyedia. Dana, SSN, data bank, dan kredensial login tetap aman.
+label: Keamanan
+summary: Coinbase mengumumkan pada 18 Desember 2026 bahwa mereka berhenti berbagi data dengan penyedia verifikasi identitas AU10TIX dan beralih ke vendor pengganti setelah kebocoran pihak ketiga mengekspos data sebagian kecil pelanggan Coinbase. Bursa tersebut memastikan dana pelanggan, sistem Coinbase, nomor Jaminan Sosial, detail pembayaran, dan kredensial login tidak diakses.
+===
+
+Coinbase mengumumkan pada 18 Desember 2026 bahwa mereka telah memutus hubungan dengan penyedia verifikasi identitas pihak ketiga <strong>AU10TIX</strong> setelah insiden keamanan pada sistem vendor tersebut mengekspos data milik sebagian kecil pelanggan Coinbase. Menurut [pernyataan resmi Coinbase Support di X](L1), bursa tersebut telah menghubungi langsung seluruh pengguna yang berpotensi terdampak dan memindahkan layanan verifikasi identitasnya ke penyedia lain.
+
+Bursa itu menegaskan bahwa sistem internalnya tidak diretas dan saldo pelanggan tetap aman. Meski begitu, pengungkapan ini menyoroti titik lemah yang berulang di platform kripto teregulasi: bahkan ketika infrastruktur inti bursa tetap aman, vendor eksternal yang menangani pemeriksaan know-your-customer (KYC) atau analitik dapat mengekspos data pribadi.
+
+!takeaways
+- Coinbase memberi tahu sebagian kecil pelanggan secara langsung pada 18 Desember setelah kebocoran yang terbatas pada sistem vendor pihak ketiga AU10TIX.
+- Coinbase memastikan bahwa dana pelanggan, sistem Coinbase, nomor Jaminan Sosial (SSN), informasi pembayaran atau bank, dan kredensial login tidak diakses.
+- AU10TIX mendeteksi akses tidak sah terhadap data verifikasi tersimpan pada 25 November, menambal celah dalam hitungan jam, dan mengumumkan insiden pada 5 Desember.
+- Coinbase berhenti mengirim data ke AU10TIX, memindahkan pemeriksaan KYC ke penyedia pengganti yang tidak disebutkan namanya, serta mengambil langkah tambahan untuk melindungi data yang masih disimpan vendor.
+
+!figure:scope
+
+## Apa yang disebut Coinbase terdampak dan apa yang tetap aman
+
+Dalam pemberitahuan 18 Desember, Coinbase menyatakan insiden itu hanya terjadi pada sistem AU10TIX dan melibatkan sebagian data pelanggan Coinbase bersama data milik klien AU10TIX lainnya. Baik Coinbase maupun AU10TIX belum mengungkapkan secara publik jumlah pelanggan Coinbase yang terdampak ataupun jenis data spesifik yang terekspos, meskipun [Decrypt](L2) mencatat bahwa perusahaan verifikasi KYC biasanya memproses dokumen identitas resmi dan foto wajah.
+
+Coinbase menegaskan batas yang jelas mengenai apa yang tidak terdampak: <strong>tidak ada nomor Jaminan Sosial, tidak ada informasi pembayaran atau rekening bank, dan tidak ada kredensial login</strong> yang diakses. Perusahaan juga menyatakan menerapkan standar keamanan tinggi kepada semua vendor dan tidak akan terus bekerja sama dengan penyedia yang gagal menjaga kepercayaan pelanggan.
+
+!mid_cta
+
+## Bagaimana kebocoran AU10TIX terjadi
+
+AU10TIX, perusahaan verifikasi identitas asal Israel yang melayani perusahaan teknologi dan keuangan besar, pertama kali mengungkapkan insiden ini pada 5 Desember 2026. Menurut laporan [Protos](L3) dan [Decrypt](L2), AU10TIX mendeteksi akses tidak sah terhadap data verifikasi identitas yang tersimpan pada <strong>25 November 2026</strong>.
+
+Vendor tersebut menjelaskan bahwa penyerang memanfaatkan tautan verifikasi sah yang diterbitkan melalui salah satu akun kliennya untuk mengeksploitasi kerentanan platform dan mengakses data milik sejumlah terbatas organisasi klien. AU10TIX menyatakan telah menambal celah tersebut dalam hitungan jam dan menunjuk firma keamanan siber independen untuk menyelidiki insiden serta memverifikasi langkah pengamanannya.
+
+!figure:timeline
+
+## Rangkaian kebocoran data pihak ketiga di industri kripto
+
+Bagi Coinbase, AU10TIX merupakan kebocoran vendor pihak ketiga kedua yang diungkapkan dalam sekitar dua bulan. Pada <strong>Oktober 2026</strong>, Coinbase mengonfirmasi bahwa kebocoran pada vendor analitik Amplitude mengekspos informasi kontak sebagian kecil pelanggan. Sebelumnya, pada <strong>Mei 2025</strong>, Coinbase mengungkapkan insiden internal yang lebih besar yang berdampak pada hampir <strong>70.000 pengguna</strong> setelah pelaku menyuap agen dukungan di luar negeri, dan perusahaan menolak tebusan sebesar <strong>$20 juta</strong>. Produsen dompet perangkat keras Ledger dan Trezor juga melaporkan insiden data pelanggan pihak ketiga terpisah pada Desember 2026, menurut [Protos](L3).
+
+Bagi pemula, pelajaran utamanya bersifat praktis dan bukan alasan untuk panik. Bursa teregulasi seperti [Coinbase](REF) diwajibkan oleh hukum untuk memverifikasi identitas pelanggan, dan dana pelanggan sama sekali tidak tersentuh dalam insiden ini. Meski demikian, data kontak atau KYC yang bocor sering dimanfaatkan untuk email phishing tertarget, panggilan palsu mengatasnamakan dukungan, atau upaya pembajakan SIM.
+
+Jika Anda menggunakan Coinbase atau bursa besar lainnya, lakukan tiga langkah cepat: gunakan aplikasi autentikator atau kunci sandi perangkat keras alih-alih SMS dua faktor, anggap setiap panggilan atau email tak terduga yang mengaku sebagai dukungan dan meminta kode atau frasa pemulihan sebagai penipuan, serta periksa kotak masuk resmi Anda untuk melihat apakah ada pemberitahuan langsung dari Coinbase.
+
+!end_cta
+
+!disclosure

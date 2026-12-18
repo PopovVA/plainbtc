@@ -1,0 +1,47 @@
+title: Coinbase rompe com fornecedora de verificação AU10TIX após vazamento de dados de clientes
+page_title: Coinbase encerra parceria com AU10TIX após vazamento
+description: A Coinbase encerrou o vínculo com a provedora de verificação de identidade AU10TIX em 18 de dezembro após um incidente externo expor dados de um pequeno grupo de clientes. Fundos, SSNs, dados bancários e logins não foram acessados.
+og_description: A Coinbase notificou um pequeno grupo de usuários após uma invasão na provedora KYC AU10TIX e trocou de fornecedora. Fundos, SSNs, dados bancários e credenciais de login permaneceram seguros.
+label: Segurança
+summary: A Coinbase anunciou em 18 de dezembro de 2026 que deixou de compartilhar dados com a provedora de verificação de identidade AU10TIX e migrou para outra fornecedora depois que um incidente de terceiros expôs dados de um pequeno grupo de clientes. A corretora confirmou que fundos de clientes, sistemas da Coinbase, números de Seguro Social, dados bancários e credenciais de login não foram acessados.
+===
+
+A Coinbase anunciou em 18 de dezembro de 2026 que encerrou sua parceria com a provedora terceirizada de verificação de identidade <strong>AU10TIX</strong> após um incidente de segurança nos sistemas da fornecedora expor dados de um pequeno grupo de clientes da Coinbase. De acordo com uma [publicação oficial do Coinbase Support no X](L1), a corretora já entrou em contato diretamente com todos os usuários potencialmente afetados e transferiu suas operações de verificação de identidade para outro provedor.
+
+A corretora ressaltou que seus próprios sistemas não foram invadidos e que os saldos dos clientes permanecem seguros. Ainda assim, o episódio reforça um ponto frágil recorrente em plataformas cripto reguladas: mesmo quando a infraestrutura principal continua intacta, fornecedores externos responsáveis por verificações KYC ou análise de dados podem expor informações pessoais.
+
+!takeaways
+- A Coinbase notificou diretamente em 18 de dezembro um pequeno grupo de clientes após um incidente limitado aos sistemas da fornecedora terceirizada AU10TIX.
+- A Coinbase confirmou que fundos de clientes, sistemas da Coinbase, números de Seguro Social, informações bancárias ou de pagamento e credenciais de login não foram acessados.
+- A AU10TIX detectou acesso não autorizado a dados de verificação armazenados em 25 de novembro, corrigiu a falha em poucas horas e divulgou o incidente em 5 de dezembro.
+- A Coinbase interrompeu o envio de dados para a AU10TIX, transferiu os processos KYC para outra provedora não revelada e adotou medidas extras para proteger dados ainda mantidos pela empresa.
+
+!figure:scope
+
+## O que a Coinbase diz que foi exposto e o que permaneceu seguro
+
+Em seu comunicado de 18 de dezembro, a Coinbase informou que o incidente ficou restrito aos sistemas da AU10TIX e envolveu alguns dados de clientes da Coinbase, além de dados de outros clientes da AU10TIX. Nem a Coinbase nem a AU10TIX divulgaram publicamente quantos clientes da Coinbase foram afetados nem quais campos exatos foram expostos, embora o [Decrypt](L2) tenha destacado que empresas de verificação KYC costumam processar documentos oficiais de identidade e fotos faciais.
+
+A Coinbase traçou um limite claro sobre o que não foi comprometido: <strong>nenhum número de Seguro Social, dado bancário ou de pagamento nem credenciais de login</strong> foram acessados. A empresa afirmou ainda que exige altos padrões de segurança de seus fornecedores e que não continuará trabalhando com parceiros que não mantenham a confiança dos clientes.
+
+!mid_cta
+
+## Como ocorreu a invasão na AU10TIX
+
+A AU10TIX, uma empresa israelense de verificação de identidade que atende grandes companhias de tecnologia e finanças, divulgou o incidente pela primeira vez em 5 de dezembro de 2026. Segundo reportagens do [Protos](L3) e do [Decrypt](L2), a AU10TIX detectou acesso não autorizado a dados de verificação armazenados em <strong>25 de novembro de 2026</strong>.
+
+A fornecedora afirmou que um invasor utilizou links legítimos de verificação emitidos por uma das contas de seus clientes para explorar uma vulnerabilidade da plataforma e acessar informações de um número limitado de organizações. A AU10TIX disse ter corrigido a brecha em poucas horas e contratado uma consultoria independente de cibersegurança para investigar o caso e validar suas proteções.
+
+!figure:timeline
+
+## Uma sequência de vazamentos terceirizados no setor cripto
+
+Para a Coinbase, a AU10TIX é o segundo incidente envolvendo fornecedores terceirizados divulgado em cerca de dois meses. Em <strong>outubro de 2026</strong>, a Coinbase confirmou que uma invasão na provedora de analytics Amplitude expôs informações de contato de um pequeno grupo de clientes. Antes disso, em <strong>maio de 2025</strong>, a Coinbase divulgou um incidente interno maior que afetou quase <strong>70.000 usuários</strong> após criminosos subornarem agentes de suporte no exterior, ocasião em que a empresa recusou um pedido de resgate de <strong>US$ 20 milhões</strong>. As fabricantes de carteiras físicas Ledger e Trezor também relataram vazamentos separados de dados de terceiros em dezembro de 2026, segundo o [Protos](L3).
+
+Para investidores iniciantes, a lição é prática e não motivo para pânico. Corretoras reguladas como a [Coinbase](REF) são obrigadas por lei a verificar a identidade dos clientes, e nenhum saldo foi tocado nesse incidente. Mesmo assim, dados de contato ou KYC vazados costumam alimentar campanhas de phishing, ligações falsas de suporte e tentativas de troca de chip (SIM swap).
+
+Se você usa a Coinbase ou qualquer outra grande corretora, adote três cuidados simples: prefira um aplicativo autenticador ou chave física (passkey) em vez de autenticação por SMS, trate qualquer ligação ou e-mail inesperado que se passe pelo suporte pedindo códigos ou frases-semente como golpe, e verifique sua caixa de entrada oficial para saber se recebeu alguma notificação direta da Coinbase.
+
+!end_cta
+
+!disclosure

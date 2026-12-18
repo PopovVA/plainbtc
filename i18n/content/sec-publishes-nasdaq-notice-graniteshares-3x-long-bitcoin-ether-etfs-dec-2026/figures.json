@@ -1,0 +1,64 @@
+[
+  {
+    "id": "pipeline",
+    "file": "diagram-graniteshares-3x-etf-approval-pipeline-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Five-step regulatory pipeline for the GraniteShares 3x Long Bitcoin and 3x Long Ether ETFs: Nasdaq filed Dec. 11, SEC waived the 30-day delay Dec. 15, Federal Register published 91 FR 83900 on Dec. 18, while Trust registration and at least 40,000 shares remain required before launch",
+      "es": "Proceso regulatorio en cinco pasos para los ETF GraniteShares 3x Long Bitcoin y 3x Long Ether: Nasdaq presentó la solicitud el 11 de dic., la SEC eliminó la espera de 30 días el 15 de dic., el Registro Federal publicó 91 FR 83900 el 18 de dic., y aún faltan el registro efectivo y al menos 40.000 acciones para operar",
+      "pt": "Fluxo regulatório em cinco etapas para os ETFs GraniteShares 3x Long Bitcoin e 3x Long Ether: protocolo na Nasdaq em 11 de dez., dispensa do prazo de 30 dias pela SEC em 15 de dez., publicação no Federal Register 91 FR 83900 em 18 de dez., restando registro efetivo e 40.000 cotas antes do lançamento",
+      "fr": "Processus réglementaire en cinq étapes pour les ETF GraniteShares 3x Long Bitcoin et 3x Long Ether : dépôt Nasdaq le 11 déc., levée du délai de 30 jours par la SEC le 15 déc., publication au Federal Register 91 FR 83900 le 18 déc., en attendant l'enregistrement effectif et au moins 40 000 actions",
+      "de": "Fünfstufiger Genehmigungsprozess für die GraniteShares 3x Long Bitcoin- und Ether-ETFs: Nasdaq-Antrag am 11. Dez., SEC-Verzicht auf die 30-Tage-Frist am 15. Dez., Veröffentlichung im Federal Register 91 FR 83900 am 18. Dez.; wirksame Registrierung und mindestens 40.000 Anteile stehen noch aus",
+      "ru": "Пять этапов регуляторного допуска ETF GraniteShares 3x Long Bitcoin и 3x Long Ether: заявка Nasdaq 11 дек., отмена 30-дневной задержки SEC 15 дек., публикация в Federal Register 91 FR 83900 18 дек.; для запуска еще нужны вступление регистрации в силу и минимум 40 000 акций",
+      "tr": "GraniteShares 3x Long Bitcoin ve 3x Long Ether ETF'leri için beş adımlı süreç: Nasdaq başvurusu 11 Ara, SEC'in 30 günlük beklemeyi kaldırması 15 Ara, 18 Ara'da Federal Register 91 FR 83900 yayını; işlem için etkili kayıt ve en az 40.000 pay bekleniyor",
+      "id": "Alur regulasi lima tahap untuk ETF GraniteShares 3x Long Bitcoin dan 3x Long Ether: pengajuan Nasdaq 11 Des, penghapusan jeda 30 hari oleh SEC 15 Des, publikasi Federal Register 91 FR 83900 pada 18 Des, sementara pendaftaran Trust dan minimal 40.000 saham masih diperlukan sebelum perdagangan",
+      "ja": "GraniteShares 3x Long BitcoinおよびEther ETFの5段階の上場プロセス：12月11日にNasdaqが申請、12月15日にSECが30日間の待機を免除、12月18日に連邦官報91 FR 83900掲載。取引開始には登録届出書の効力発生と最低40,000口が必要",
+      "ko": "GraniteShares 3x Long Bitcoin·Ether ETF의 5단계 상장 절차: 12월 11일 나스닥 신청, 12월 15일 SEC 30일 대기 면제, 12월 18일 연방관보 91 FR 83900 게재, 거래 개시 전 신탁 등록 효력 및 최소 40,000주 발행 필요"
+    },
+    "caption": {
+      "en": "Source: U.S. SEC Notice, Federal Register 91 FR 83900 (Dec. 18, 2026)",
+      "es": "Fuente: Aviso de la SEC de EE. UU., Federal Register 91 FR 83900 (18 de dic. de 2026)",
+      "pt": "Fonte: Aviso da SEC dos EUA, Federal Register 91 FR 83900 (18 de dez. de 2026)",
+      "fr": "Source : Avis de la SEC américaine, Federal Register 91 FR 83900 (18 déc. 2026)",
+      "de": "Quelle: Mitteilung der US-SEC, Federal Register 91 FR 83900 (18. Dez. 2026)",
+      "ru": "Источник: уведомление SEC США, Federal Register 91 FR 83900 (18 дек. 2026)",
+      "tr": "Kaynak: ABD SEC Bildirimi, Federal Register 91 FR 83900 (18 Ara 2026)",
+      "id": "Sumber: Pemberitahuan SEC AS, Federal Register 91 FR 83900 (18 Des 2026)",
+      "ja": "出典: 米国SEC通知、連邦官報 91 FR 83900（2026年12月18日）",
+      "ko": "출처: 미국 SEC 공지, 연방관보 91 FR 83900(2026년 12월 18일)"
+    }
+  },
+  {
+    "id": "math",
+    "file": "chart-3x-daily-leverage-compounding-example-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Line chart illustrating 3x daily leverage reset math over two days: a +10% day followed by a -10% day takes a 1x index from $100 to $110 to $99 (-1.0%), while a 3x daily ETF moves from $100 to $130 to $91 (-9.0% before fees)",
+      "es": "Gráfico ilustrativo del efecto del reinicio diario 3x en dos días: una subida del 10% seguida de una caída del 10% lleva un índice 1x de $100 a $110 y luego a $99 (-1,0%), mientras que un ETF diario 3x pasa de $100 a $130 y luego a $91 (-9,0% antes de comisiones)",
+      "pt": "Gráfico ilustrativo da matemática do ajuste diário 3x em dois dias: uma alta de 10% seguida de queda de 10% leva um índice 1x de US$ 100 a US$ 110 e US$ 99 (-1,0%), enquanto um ETF diário 3x vai de US$ 100 a US$ 130 e US$ 91 (-9,0% antes de taxas)",
+      "fr": "Graphique illustrant le calcul du rééquilibrage quotidien 3x sur deux jours : une hausse de 10 % suivie d'une baisse de 10 % fait passer un indice 1x de 100 $ à 110 $ puis 99 $ (-1,0 %), contre 100 $ à 130 $ puis 91 $ (-9,0 % avant frais) pour un ETF 3x quotidien",
+      "de": "Liniendiagramm zur täglichen 3x-Hebel-Mathematik über zwei Tage: Nach +10 % und -10 % steht ein 1x-Index bei 99 $ (-1,0 %), während ein täglicher 3x-ETF von 100 $ über 130 $ auf 91 $ (-9,0 % vor Gebühren) fällt",
+      "ru": "График с примером математики ежедневного плеча 3x за два дня: после +10% и -10% индекс 1x меняется со $100 до $110 и $99 (-1,0%), а дневной ETF 3x падает со $100 до $130 и $91 (-9,0% до комиссий)",
+      "tr": "İki günlük 3x günlük kaldıraç sıfırlama matematiğini gösteren grafik: %10 yükseliş ve ardından %10 düşüş 1x endeksi 100 dolardan 110 ve 99 dolara (-%1,0) taşırken, 3x günlük ETF 100 dolardan 130 ve 91 dolara (-%9,0, ücretler hariç) düşer",
+      "id": "Grafik ilustrasi matematika reset harian leverage 3x dalam dua hari: kenaikan 10% diikuti penurunan 10% membawa indeks 1x dari $100 ke $110 lalu $99 (-1,0%), sedangkan ETF harian 3x bergerak dari $100 ke $130 lalu $91 (-9,0% sebelum biaya)",
+      "ja": "2日間の3倍日次リセットの計算例グラフ：+10%の翌日に-10%動くと1倍指数は100ドルから110ドルを経て99ドル（-1.0%）になる一方、3倍日次ETFは100ドルから130ドルを経て91ドル（手数料前で-9.0%）になる",
+      "ko": "이틀간 3배 일일 레버리지 리셋 계산 예시 그래프: +10% 후 -10% 변동 시 1배 지수는 100달러에서 110달러를 거쳐 99달러(-1.0%)가 되지만 3배 일일 ETF는 100달러에서 130달러를 거쳐 91달러(수수료 전 -9.0%)가 됨"
+    },
+    "caption": {
+      "en": "Illustrative compounding calculation based on daily leverage reset described in SEC Filing SR-NASDAQ-2026-118",
+      "es": "Cálculo ilustrativo del efecto compuesto basado en el reinicio diario descrito en el expediente SR-NASDAQ-2026-118 de la SEC",
+      "pt": "Cálculo ilustrativo de capitalização diária baseado no ajuste descrito no processo SR-NASDAQ-2026-118 da SEC",
+      "fr": "Calcul illustratif de composition quotidienne basé sur le mécanisme décrit dans le dépôt SEC SR-NASDAQ-2026-118",
+      "de": "Beispielrechnung zur täglichen Hebelanpassung gemäß SEC-Einreichung SR-NASDAQ-2026-118",
+      "ru": "Иллюстративный расчет ежедневного ребалансирования по механизму из заявки SEC SR-NASDAQ-2026-118",
+      "tr": "SEC başvurusu SR-NASDAQ-2026-118'de açıklanan günlük kaldıraç sıfırlamasına dayalı örnek hesaplama",
+      "id": "Perhitungan ilustratif efek majemuk berdasarkan reset leverage harian dalam dokumen SEC SR-NASDAQ-2026-118",
+      "ja": "SEC提出書類SR-NASDAQ-2026-118に記載された日次リセットに基づく試算例",
+      "ko": "SEC 공시 SR-NASDAQ-2026-118에 설명된 일일 레버리지 리셋 기반 예시 계산"
+    }
+  }
+]

@@ -1,0 +1,51 @@
+title: La SEC publie l'avis d'effet immédiat du Nasdaq pour les ETF GraniteShares 3x Long Bitcoin et Ether
+page_title: La SEC publie l'avis du Nasdaq pour les ETF 3x GraniteShares
+description: La SEC a publié le 18 décembre 2026 l'avis d'effet immédiat du Nasdaq (91 FR 83900) pour les ETF GraniteShares 3x Long Bitcoin et 3x Long Ether, bien que la négociation reste bloquée tant que l'enregistrement n'est pas effectif.
+og_description: Le Federal Register 91 FR 83900 rend immédiatement effective la règle du Nasdaq pour les ETF 3x Long Bitcoin et Ether de GraniteShares, mais aucune part ne peut encore s'échanger avant la validation de l'enregistrement.
+label: ETF et Régulation
+summary: Le 18 décembre 2026, la SEC américaine a publié la modification de règle immédiatement effective du Nasdaq (91 FR 83900) concernant les ETF GraniteShares 3x Long Bitcoin et GraniteShares 3x Long Ether. Bien que la SEC ait levé le délai d'attente habituel de 30 jours, les investisseurs ne peuvent toujours pas acheter de parts tant que la déclaration d'enregistrement du trust n'est pas effective.
+===
+
+La Securities and Exchange Commission (SEC) des États-Unis a publié le 18 décembre 2026 un avis officiel au [Federal Register (91 FR 83900)](L1) confirmant que la modification de règle du Nasdaq visant à coter et négocier le <strong>GraniteShares 3x Long Bitcoin ETF</strong> et le <strong>GraniteShares 3x Long Ether ETF</strong> prend effet immédiatement. L'avis, publié sous la référence Release No. 34-107181 (dossier SR-NASDAQ-2026-118), lève le délai opérationnel habituel de <strong>30 jours</strong> après le dépôt du Nasdaq le 11 décembre.
+
+Pour les investisseurs particuliers, une nuance majeure s'impose toutefois : la validation de la règle boursière ne signifie pas que ces fonds sont négociables aujourd'hui. Comme le précise le texte, les parts <strong>ne peuvent pas commencer à s'échanger sur le Nasdaq</strong> tant que la déclaration d'enregistrement de GraniteShares ETP Trust n'est pas devenue effective.
+
+!takeaways
+- La SEC a publié le 18 décembre 2026 l'avis d'effet immédiat du Nasdaq (91 FR 83900), levant la période d'attente standard de 30 jours.
+- Les parts ne peuvent toujours pas s'échanger tant que l'enregistrement de GraniteShares ETP Trust n'est pas effectif et qu'au moins 40 000 parts ne sont pas en circulation au lancement.
+- Aucun symbole boursier, frais de gestion ni date de lancement ne figure dans l'avis, et la SEC conserve une fenêtre de suspension sommaire de 60 jours jusqu'au 9 février 2027.
+- Les deux fonds détiendront des contrats à terme CME, des swaps et des équivalents de trésorerie plutôt que du bitcoin ou de l'ether au comptant, en visant 3x la performance quotidienne avant frais.
+
+!figure:pipeline
+
+## Ce que la SEC a réellement autorisé et ce qui bloque encore la cotation
+
+Les règles génériques du Nasdaq interdisent habituellement aux trusts de matières premières de viser des multiples à effet de levier d'un indice de référence. Pour coter les produits proposés par GraniteShares en vertu de la règle 5711(d) du Nasdaq, la bourse a soumis une demande spécifique le 11 décembre. La SEC a émis son avis le 15 décembre avant de le publier au Federal Register le 18 décembre.
+
+Comme l'a rapporté [crypto.news](L2), la SEC a accordé cette dérogation en estimant que le dossier ne soulevait aucune question réglementaire nouvelle par rapport à son examen antérieur de produits similaires à effet de levier sur contrats à terme crypto sur Cboe BZX. Malgré tout, plusieurs étapes concrètes restent nécessaires avant qu'un particulier puisse acheter une part, comme l'a souligné [BTCRepublic](L3) :
+
+- <strong>Déclaration d'enregistrement effective :</strong> L'enregistrement de GraniteShares ETP Trust doit être déclaré effectif avant tout début de négociation.
+- <strong>Taille minimale initiale et détails manquants :</strong> Au moins <strong>40 000 parts</strong> de chaque fonds doivent être en circulation au lancement, et l'avis ne communique ni ticker, ni frais annuels, ni date d'ouverture.
+- <strong>Fenêtre de suspension de 60 jours de la SEC :</strong> En vertu de l'Exchange Act, la SEC peut suspendre sommairement la règle dans les <strong>60 jours</strong> suivant le dépôt du 11 décembre (jusqu'au 9 février 2027) si la protection des investisseurs exige un réexamen.
+
+!mid_cta
+
+## Comment fonctionnent les fonds crypto 3x de GraniteShares
+
+Bien qu'ils portent la mention « ETF » dans leur nom, aucun des deux produits n'est un fonds crypto au comptant et aucun n'est enregistré en vertu de l'Investment Company Act de 1940. Les deux fonctionneront comme des parts de trust de matières premières gérées par <strong>GraniteShares Advisors</strong>, un opérateur enregistré auprès de la CFTC.
+
+Au lieu de détenir directement du bitcoin ou de l'ether, les fonds visent <strong>trois fois (3x) la performance quotidienne</strong>, avant frais et dépenses, du <strong>Solactive Bitcoin Futures Index</strong> et du <strong>Solactive Ether Futures Index</strong>. Ces deux indices suivent des contrats à terme cotés au Chicago Mercantile Exchange (CME), et les fonds prévoient de combiner contrats à terme CME, swaps et liquidités pour atteindre leur objectif quotidien 3x.
+
+!figure:math
+
+## Pourquoi les produits à rééquilibrage quotidien 3x sont risqués pour les débutants
+
+Les produits crypto à effet de levier sont conçus pour des traders à très court terme, non pour des investisseurs de long terme. Comme l'effet de levier est réinitialisé chaque jour de bourse, les marchés agités peuvent éroder le capital même lorsque l'actif sous-jacent termine presque inchangé.
+
+Prenons un exemple simple sur deux jours avant frais : si un indice à terme monte de <strong>10 %</strong> le Jour 1 puis baisse de <strong>10 %</strong> le Jour 2, un placement 1x de 100 $ passe à 110 $ puis à <strong>99 $ (-1,0 %)</strong>. Sur ces mêmes deux jours, un fonds quotidien 3x grimpe de 30 % à 130 $ puis chute de 30 % à <strong>91 $ (-9,0 %)</strong>. Dans la réalité, les frais de gestion et le coût de renouvellement des contrats à terme s'ajoutent encore à cet écart.
+
+Pour les débutants qui recherchent une exposition simple au bitcoin sans érosion liée au levier quotidien ni complexité des produits dérivés, détenir directement du bitcoin au comptant via une plateforme régulée telle que [Coinbase](REF) reste bien plus clair et plus adapté dans la durée.
+
+!end_cta
+
+!disclosure

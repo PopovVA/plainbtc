@@ -1,0 +1,47 @@
+title: Coinbase rompt avec le prestataire de vérification AU10TIX après une fuite de données tierce
+page_title: Coinbase quitte AU10TIX après une fuite de données
+description: Coinbase a mis fin à sa collaboration avec le prestataire de vérification d'identité AU10TIX le 18 décembre après une faille externe exposant les données d'un petit groupe de clients. Les fonds, SSN, données bancaires et identifiants n'ont pas été touchés.
+og_description: Coinbase a averti un petit groupe d'utilisateurs après une intrusion chez son prestataire KYC AU10TIX et changé de fournisseur. Les fonds, SSN, coordonnées bancaires et identifiants restent sûrs.
+label: Sécurité
+summary: Coinbase a annoncé le 18 décembre 2026 avoir cessé de transmettre des données au prestataire de vérification d'identité AU10TIX et migré vers un autre fournisseur après qu'une faille tierce a exposé les données d'un petit groupe de clients. La plateforme a confirmé que les fonds, les systèmes de Coinbase, les numéros de sécurité sociale, les informations bancaires et les identifiants de connexion n'ont pas été consultés.
+===
+
+Coinbase a annoncé le 18 décembre 2026 avoir rompu ses liens avec le prestataire externe de vérification d'identité <strong>AU10TIX</strong> après qu'un incident de sécurité sur les systèmes du fournisseur a exposé les données d'un petit groupe de clients de Coinbase. Selon une [publication officielle de Coinbase Support sur X](L1), la plateforme a déjà contacté directement tous les utilisateurs potentiellement concernés et transféré ses opérations de vérification d'identité vers un autre prestataire.
+
+La plateforme a souligné que ses propres systèmes n'avaient pas été compromis et que les soldes des clients restaient en sécurité. Cet épisode rappelle néanmoins un point faible récurrent des plateformes crypto régulées : même lorsque l'infrastructure principale demeure intacte, des sous-traitants chargés des contrôles KYC ou de l'analyse peuvent exposer des données personnelles.
+
+!takeaways
+- Coinbase a averti directement le 18 décembre un petit groupe de clients après une faille limitée aux systèmes du prestataire tiers AU10TIX.
+- Coinbase a confirmé que les fonds des clients, les systèmes de Coinbase, les numéros de sécurité sociale, les coordonnées bancaires ou de paiement et les identifiants de connexion n'ont pas été consultés.
+- AU10TIX a détecté un accès non autorisé à des données de vérification stockées le 25 novembre, corrigé la faille en quelques heures et publié un avis le 5 décembre.
+- Coinbase a cessé d'envoyer des données à AU10TIX, transféré ses contrôles KYC à un nouveau prestataire non nommé et pris des mesures supplémentaires pour protéger les données encore détenues par l'entreprise.
+
+!figure:scope
+
+## Ce que Coinbase indique comme exposé et ce qui reste protégé
+
+Dans son avis du 18 décembre, Coinbase a précisé que l'incident se limitait aux systèmes d'AU10TIX et concernait certaines données de clients Coinbase ainsi que celles d'autres clients d'AU10TIX. Ni Coinbase ni AU10TIX n'ont précisé publiquement le nombre d'utilisateurs Coinbase concernés ni les champs exacts exposés, même si [Decrypt](L2) a rappelé que les prestataires KYC traitent habituellement des pièces d'identité officielles et des photographies faciales.
+
+Coinbase a clairement délimité ce qui n'a pas été compromis : <strong>aucun numéro de sécurité sociale, aucune coordonnée bancaire ou de paiement et aucun identifiant de connexion</strong> n'ont été consultés. L'entreprise a également indiqué imposer des normes de sécurité strictes à ses fournisseurs et refuser de poursuivre avec tout partenaire qui ne préserve pas la confiance de ses clients.
+
+!mid_cta
+
+## Comment la faille chez AU10TIX s'est produite
+
+AU10TIX, une société israélienne de vérification d'identité travaillant avec de grands groupes technologiques et financiers, a rendu l'incident public le 5 décembre 2026. Selon les informations de [Protos](L3) et de [Decrypt](L2), AU10TIX a détecté un accès non autorisé à des données de vérification stockées le <strong>25 novembre 2026</strong>.
+
+Le prestataire a expliqué qu'un attaquant avait utilisé des liens de vérification légitimes émis via l'un de ses comptes clients pour exploiter une vulnérabilité de sa plateforme et accéder aux données d'un nombre limité d'organisations. AU10TIX affirme avoir corrigé la faille en quelques heures et mandaté un cabinet indépendant de cybersécurité pour mener l'enquête et vérifier ses protections.
+
+!figure:timeline
+
+## Une série de fuites tierces dans le secteur crypto
+
+Pour Coinbase, AU10TIX constitue le deuxième incident lié à un fournisseur externe révélé en environ deux mois. En <strong>octobre 2026</strong>, Coinbase avait confirmé qu'une faille chez le prestataire d'analytique Amplitude avait exposé les coordonnées d'un petit groupe de clients. Plus tôt, en <strong>mai 2025</strong>, Coinbase avait révélé un incident interne plus vaste touchant près de <strong>70 000 utilisateurs</strong> après la corruption d'agents de support à l'étranger, refusant alors une rançon de <strong>20 millions de dollars</strong>. Les fabricants de portefeuilles matériels Ledger et Trezor ont eux aussi signalé en décembre 2026 des fuites distinctes liées à des tiers, selon [Protos](L3).
+
+Pour les débutants, la leçon reste pratique et non alarmiste. Les plateformes régulées comme [Coinbase](REF) sont légalement tenues de vérifier l'identité de leurs clients, et aucun fonds n'a été touché lors de cet incident. Néanmoins, des coordonnées ou données KYC divulguées servent souvent à alimenter des courriels d'hameçonnage ciblés, de faux appels du support ou des tentatives de piratage de carte SIM.
+
+Si vous utilisez Coinbase ou toute autre grande plateforme, appliquez trois réflexes simples : privilégiez une application d'authentification ou une clé matérielle plutôt que les SMS, considérez tout appel ou courriel non sollicité se présentant comme le support et demandant des codes ou une phrase de récupération comme une arnaque, et vérifiez votre messagerie officielle pour voir si Coinbase vous a envoyé un avis direct.
+
+!end_cta
+
+!disclosure
