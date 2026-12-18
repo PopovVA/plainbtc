@@ -7967,7 +7967,103 @@ def thumb_coinbase_ishares_base_dec17():
     ], "note": "Editorial ticker and mechanics graphic by PlainBTC from cited facts; no logos or photos."}
 
 
+
+
+def thumb_boj_rate_hike_btc_dec18():
+    base = gradient_bg(top=(252, 247, 240), bottom=(242, 234, 224))
+    d = Draw(base)
+    crimson, navy, ink, mute, border = (196, 38, 45), (22, 34, 56), (20, 24, 34), (88, 96, 112), (218, 206, 192)
+    d.rectangle([0, 0, 640, 8], fill=crimson)
+    # Japanese editorial pill
+    d.rounded_rectangle([24, 22, 212, 46], radius=12, fill=crimson)
+    d.text((118, 34), "BANK OF JAPAN · 31-YR HIGH", font=font(FONT_B, 10), fill=(255, 255, 255), anchor="mm")
+    d.text((226, 28), "DEC. 18, 2026 · 7-2 VOTE", font=font(FONT_B, 10), fill=navy)
+
+    d.text((24, 56), "BOJ Hikes to 1.50%", font=font(FONT_B, 34), fill=ink)
+    d.text((24, 98), "Third hike of 2026 (first 3-hike year since 1989) as BTC slips under $44K", font=font(FONT_R, 12), fill=mute)
+
+    # Left panel: BOJ 2026 rate staircase
+    d.rounded_rectangle([24, 126, 366, 310], radius=12, fill=(255, 255, 255), outline=border, width=1)
+    d.text((38, 136), "BOJ POLICY RATE IN 2026 (3 HIKES, +75 BPS)", font=font(FONT_B, 9), fill=navy)
+    steps = [("Start '26", 0.75, (148, 163, 184)), ("Jun", 1.00, (100, 116, 139)), ("Sep", 1.25, (30, 58, 138)), ("Dec 18", 1.50, crimson)]
+    bx0, bw, gap = 46, 62, 16
+    base_y = 278
+    for i, (lbl, val, col) in enumerate(steps):
+        x = bx0 + i * (bw + gap)
+        bh = int((val / 1.65) * 112)
+        d.rounded_rectangle([x, base_y - bh, x + bw, base_y], radius=6, fill=col)
+        d.text((x + bw // 2, base_y - bh - 16), f"{val:.2f}%", font=font(FONT_B, 12), fill=col if i == 3 else ink, anchor="mm")
+        d.text((x + bw // 2, base_y + 14), lbl, font=font(FONT_B, 10), fill=mute, anchor="mm")
+
+    # Right top panel: BTC dip
+    d.rounded_rectangle([382, 126, 616, 212], radius=12, fill=navy, outline=(40, 56, 86), width=1)
+    d.text((396, 136), "BITCOIN ON COINBASE (DEC. 18)", font=font(FONT_B, 9), fill=(147, 197, 253))
+    d.text((396, 152), "$43,774 low", font=font(FONT_B, 25), fill=(255, 255, 255))
+    d.text((396, 186), "Down from $46,444 Thu. peak", font=font(FONT_R, 10), fill=(203, 213, 225))
+
+    # Right bottom panel: 6-day ETF outflows
+    d.rounded_rectangle([382, 224, 616, 310], radius=12, fill=(254, 242, 242), outline=(248, 180, 180), width=1)
+    d.text((396, 234), "U.S. SPOT BTC ETFs · 6-DAY STREAK", font=font(FONT_B, 9), fill=crimson)
+    d.text((396, 250), "-$1.153B", font=font(FONT_B, 25), fill=crimson)
+    d.text((396, 284), "-$89.4M Dec. 17 · ETH ETFs +$49.2M", font=font(FONT_R, 10), fill=ink)
+
+    d.text((24, 326), "Sources: Bank of Japan, Reuters, Coinbase Exchange, Farside Investors (Dec. 18, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "composite", "sources": [
+        {"file": "Bank of Japan Dec. 18, 2026 policy rate decision via Reuters & Kyodo", "license": "Facts cited", "url": "https://english.kyodonews.net/articles/-/94956", "credit": "Kyodo News / Reuters"},
+        {"file": "Coinbase Exchange BTC-USD hourly candles", "license": "Public market data", "url": "https://exchange.coinbase.com/trade/BTC-USD", "credit": "Coinbase Exchange"},
+        {"file": "Farside Investors US spot Bitcoin and Ethereum ETF flow tables", "license": "Facts cited", "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/", "credit": "Farside Investors"},
+    ], "note": "Editorial rate-step and market-data graphic by PlainBTC from cited sources; no logos or photos."}
+
+
+def thumb_cleanspark_btc_texas_dec18():
+    base = gradient_bg(top=(18, 21, 28), bottom=(11, 14, 20))
+    d = Draw(base)
+    amber, cyan, ink, mute = (245, 158, 11), (56, 189, 248), (248, 250, 252), (148, 163, 184)
+    d.rectangle([0, 0, 640, 6], fill=amber)
+    d.rounded_rectangle([24, 20, 198, 44], radius=12, fill=(48, 34, 12), outline=amber, width=1)
+    d.text((111, 32), "CLEANSPARK (CLSK)", font=font(FONT_B, 10), fill=amber, anchor="mm")
+    d.text((212, 26), "TREASURY SALE + TEXAS POWER · DEC. 2026", font=font(FONT_B, 10), fill=cyan)
+
+    d.text((24, 54), "7,442 BTC Sold for $372M", font=font(FONT_B, 31), fill=ink)
+    d.text((24, 92), "Miner funds Texas AI data center buildout after 585 MW ERCOT approval", font=font(FONT_R, 12), fill=mute)
+
+    # Left card: Bitcoin treasury shift
+    d.rounded_rectangle([24, 122, 314, 310], radius=12, fill=(28, 24, 18), outline=(130, 88, 24), width=1)
+    d.text((40, 134), "BITCOIN TREASURY (SINCE SEPT. 30)", font=font(FONT_B, 9), fill=amber)
+    d.text((40, 154), "7,442 BTC sold", font=font(FONT_B, 24), fill=ink)
+    d.text((40, 186), "~$372M gross (~$49,990 / BTC avg.)", font=font(FONT_B, 11), fill=amber)
+    d.line([(40, 212), (298, 212)], fill=(70, 54, 30), width=1)
+    d.text((40, 224), "REMAINING AS OF DEC. 15", font=font(FONT_B, 9), fill=mute)
+    d.text((40, 240), "7,543 BTC", font=font(FONT_B, 22), fill=ink)
+    d.text((40, 270), "Down 44% from 13,530 BTC on Sept. 30", font=font(FONT_R, 10), fill=mute)
+    d.text((40, 286), "Hedged with ~$45,000 put protection", font=font(FONT_B, 10), fill=(253, 224, 71))
+
+    # Right card: ERCOT 585 MW power
+    d.rounded_rectangle([330, 122, 616, 310], radius=12, fill=(14, 28, 40), outline=(34, 102, 148), width=1)
+    d.text((346, 134), "ERCOT FINAL BASE LOAD APPROVAL", font=font(FONT_B, 9), fill=cyan)
+    d.text((346, 154), "585 MW", font=font(FONT_B, 28), fill=ink)
+    d.text((484, 166), "Texas campuses", font=font(FONT_B, 12), fill=cyan)
+    # Two site rows
+    d.rounded_rectangle([346, 198, 600, 240], radius=8, fill=(20, 40, 58), outline=(42, 110, 156), width=1)
+    d.text((358, 206), "Sealy, TX", font=font(FONT_B, 11), fill=ink)
+    d.text((588, 206), "285 MW", font=font(FONT_B, 12), fill=cyan, anchor="ra")
+    d.text((358, 222), "Initial energization: mid-2027", font=font(FONT_R, 9), fill=mute)
+
+    d.rounded_rectangle([346, 250, 600, 294], radius=8, fill=(20, 40, 58), outline=(42, 110, 156), width=1)
+    d.text((358, 258), "Brazoria, TX", font=font(FONT_B, 11), fill=ink)
+    d.text((588, 258), "300 MW", font=font(FONT_B, 12), fill=cyan, anchor="ra")
+    d.text((358, 274), "Year-end 2027 (+300 MW studied mid-2028)", font=font(FONT_R, 9), fill=mute)
+
+    d.text((24, 326), "Source: CleanSpark press release (PR Newswire) & Bitcoin Magazine, Dec. 17, 2026 · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "CleanSpark Dec. 17, 2026 press release (PR Newswire)", "license": "Facts cited", "url": "https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Announces-Key-Texas-Power-Milestone-and-Strategic-Monetization-of-Bitcoin/", "credit": "CleanSpark, Inc."},
+        {"file": "Bitcoin Magazine coverage of CleanSpark BTC sale", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin", "credit": "Bitcoin Magazine"},
+    ], "note": "Editorial treasury and Texas power capacity graphic by PlainBTC from cited company disclosures; no logos or photos."}
+
+
 BUILDERS = {
+    "bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026": thumb_boj_rate_hike_btc_dec18,
+    "cleanspark-sells-7442-bitcoin-372-million-secures-585-mw-texas-ercot-data-centers-dec-2026": thumb_cleanspark_btc_texas_dec18,
     "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026": thumb_btc_rebound_etf_outflows_dec17,
     "coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026": thumb_coinbase_ishares_base_dec17,
     "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026": thumb_btc_underwater_supply_dec16,

@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026": "boj1218",
+    "cleanspark-sells-7442-bitcoin-372-million-secures-585-mw-texas-ercot-data-centers-dec-2026": "clsk1218",
     "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026": "btc1217",
     "coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026": "cbishares1217",
     "bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026": "btc1216",
@@ -12794,6 +12796,203 @@ def build_wisdomtree_tokenized_etf_dec15():
 
 
 
+BOJ1218_SLUG = "bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026"
+CLSK1218_SLUG = "cleanspark-sells-7442-bitcoin-372-million-secures-585-mw-texas-ercot-data-centers-dec-2026"
+
+
+def build_boj_rate_hike_dec18():
+    import datetime as _dt
+    import matplotlib.dates as mdates
+    d = OUT / BOJ1218_SLUG
+    raw = json.loads((ROOT / "tools" / "data" / "coinbase-BTCUSD-1h-dec16-18-2026.json").read_text())
+    rows = sorted(raw["candles"])[-56:]
+    xs = [_dt.datetime.fromtimestamp(r[0] + 3600, _dt.UTC) for r in rows]
+    ys = [float(r[4]) for r in rows]
+    hi = max(rows, key=lambda r: r[2])
+    dec18_rows = [r for r in rows if _dt.datetime.fromtimestamp(r[0], _dt.UTC).day == 18]
+    lo18 = min(dec18_rows, key=lambda r: r[1])
+    hi_x = _dt.datetime.fromtimestamp(hi[0] + 1800, _dt.UTC)
+    lo_x = _dt.datetime.fromtimestamp(lo18[0] + 1800, _dt.UTC)
+    boj_x = _dt.datetime(2026, 12, 18, 3, 0, tzinfo=_dt.UTC)
+
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    style_axes(ax, "Bitcoin on Coinbase around Bank of Japan 1.50% hike (Dec. 16 to Dec. 18, 2026, UTC)")
+    ax.plot(xs, ys, color="#38bdf8", lw=2.8)
+    ax.fill_between(xs, ys, 42000, color="#38bdf8", alpha=0.09)
+    ax.axvline(boj_x, color="#f43f5e", ls="--", lw=1.8, alpha=0.85)
+    ax.text(boj_x + _dt.timedelta(minutes=30), 46750, "BOJ hikes to 1.50%\n(31-year high)", color="#fda4af", fontsize=10.5, fontweight="bold", va="top")
+    ax.plot([hi_x], [hi[2]], marker="o", ms=9, color="#4ade80")
+    ax.plot([lo_x], [lo18[1]], marker="o", ms=9, color="#f87171")
+    ax.annotate("Thu. peak $" + f"{hi[2]:,.2f}\nDec. 17, 18:00 UTC", xy=(hi_x, hi[2]),
+                xytext=(hi_x - _dt.timedelta(hours=17), 46200),
+                color="#86efac", fontsize=11, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#86efac"))
+    ax.annotate("Fri. low $" + f"{lo18[1]:,.2f}\nDec. 18, 13:00 UTC", xy=(lo_x, lo18[1]),
+                xytext=(lo_x - _dt.timedelta(hours=18), 42650),
+                color="#fca5a5", fontsize=11, fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color="#fca5a5"))
+    ax.set_ylim(42000, 47200)
+    ax.yaxis.set_major_formatter(lambda x, _p: "$" + f"{x:,.0f}")
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d\n%H:%M"))
+    fig.text(0.99, 0.01, "Source: Coinbase Exchange BTC-USD 1h candles · plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.2)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    chart = save_image(Image.open(buf).convert("RGB"), d / "chart-boj-rate-hike-btc-hourly-dec-18-2026")
+
+    # Figure 2: 6-day spot BTC ETF outflows + Dec 17 BTC vs ETH divergence
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 6.3), dpi=100, gridspec_kw={"width_ratios": [1.65, 1.0]})
+    fig.patch.set_facecolor("#0b1630")
+    style_axes(ax1, "U.S. Spot Bitcoin ETF Daily Net Flows (Dec. 10 to Dec. 17)")
+    days = ["Dec 10", "Dec 11", "Dec 14", "Dec 15", "Dec 16", "Dec 17"]
+    vals = [-40.8, -197.2, -293.2, -250.8, -281.6, -89.4]
+    bars = ax1.bar(days, vals, color=["#f87171"] * 5 + ["#fb923c"], width=0.58, edgecolor="#0b1630")
+    for b_, v in zip(bars, vals):
+        ax1.text(b_.get_x() + b_.get_width() / 2, v - 10, "-$" + f"{abs(v):.1f}M", ha="center", va="top", color="#fecaca", fontsize=10.5, fontweight="bold")
+    ax1.axhline(0, color="#64748b", lw=1)
+    ax1.set_ylim(-355, 65)
+    ax1.yaxis.set_major_formatter(lambda x, _p: ("-$" if x < 0 else "$") + f"{abs(x):.0f}M")
+    ax1.tick_params(axis="x", labelsize=10.5, colors="#e2e8f0")
+    ax1.grid(False, axis="x")
+    ax1.text(0.5, 0.93, "6 straight days of outflows: -$1,153.0M total", transform=ax1.transAxes, ha="center", color="#fca5a5", fontsize=11, fontweight="bold")
+
+    style_axes(ax2, "Dec. 17 Split: BTC vs. ETH ETFs")
+    s_labs = ["Spot BTC\nETFs", "Spot ETH\nETFs"]
+    s_vals = [-89.4, 49.2]
+    b2 = ax2.bar(s_labs, s_vals, color=["#f87171", "#34d399"], width=0.50, edgecolor="#0b1630")
+    ax2.text(b2[0].get_x() + b2[0].get_width() / 2, -89.4 - 7, "-$89.4M", ha="center", va="top", color="#fecaca", fontsize=12.5, fontweight="bold")
+    ax2.text(b2[1].get_x() + b2[1].get_width() / 2, 49.2 + 5, "+$49.2M", ha="center", va="bottom", color="#6ee7b7", fontsize=12.5, fontweight="bold")
+    ax2.axhline(0, color="#64748b", lw=1)
+    ax2.set_ylim(-135, 108)
+    ax2.yaxis.set_major_formatter(lambda x, _p: ("-$" if x < 0 else "$") + f"{abs(x):.0f}M")
+    ax2.tick_params(axis="x", labelsize=11, colors="#e2e8f0")
+    ax2.grid(False, axis="x")
+    ax2.text(0.5, 0.93, "BlackRock ETHA drew +$48.5M", transform=ax2.transAxes, ha="center", color="#6ee7b7", fontsize=10)
+
+    fig.text(0.99, 0.01, "Source: Farside Investors U.S. spot ETF flow tables, Dec. 18, 2026 · plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.5)
+    buf2 = io.BytesIO(); fig.savefig(buf2, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf2.seek(0)
+    flows = save_image(Image.open(buf2).convert("RGB"), d / "chart-etf-six-day-outflows-dec-10-17-2026")
+
+    return [
+        {"id": "chart", "file": chart.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Line chart of bitcoin hourly closes on Coinbase from Dec. 16 to Dec. 18, 2026, showing Thursday's $46,444.44 peak, the Bank of Japan rate hike to 1.50%, and Friday's dip to $43,773.67 at 13:00 UTC", {
+            "es": "Gráfico de cierres horarios de bitcoin en Coinbase del 16 al 18 de diciembre de 2026, mostrando el máximo del jueves de 46.444,44 dólares, la subida de tasas del Banco de Japón al 1,50% y la caída del viernes a 43.773,67 dólares a las 13:00 UTC",
+            "pt": "Gráfico de fechamentos horários do bitcoin na Coinbase de 16 a 18 de dezembro de 2026, mostrando o pico de US$ 46.444,44 na quinta, a alta de juros do Banco do Japão para 1,50% e a queda na sexta para US$ 43.773,67 às 13:00 UTC",
+            "fr": "Graphique des clôtures horaires du bitcoin sur Coinbase du 16 au 18 décembre 2026, montrant le pic de jeudi à 46 444,44 dollars, la hausse des taux de la Banque du Japon à 1,50 % et le repli de vendredi à 43 773,67 dollars à 13 h UTC",
+            "de": "Liniendiagramm der stündlichen Bitcoin-Schlusskurse auf Coinbase vom 16. bis 18. Dezember 2026 mit dem Donnerstagshoch von 46.444,44 Dollar, der Zinserhöhung der Bank of Japan auf 1,50 % und dem Freitagstief von 43.773,67 Dollar um 13:00 UTC",
+            "ru": "График часовых закрытий биткоина на Coinbase с 16 по 18 декабря 2026 года: пик четверга $46 444,44, повышение ставки Банка Японии до 1,50% и снижение в пятницу до $43 773,67 в 13:00 UTC",
+            "tr": "16-18 Aralık 2026 tarihlerinde Coinbase'de bitcoin saatlik kapanış çizgi grafiği: Perşembe günkü 46.444,44 dolar zirvesi, Japonya Merkez Bankası'nın %1,50'lik faiz artışı ve Cuma 13:00 UTC'de 43.773,67 dolara gerileme",
+            "id": "Grafik penutupan per jam bitcoin di Coinbase dari 16 hingga 18 Desember 2026, menampilkan puncak Kamis 46.444,44 dolar, kenaikan suku bunga Bank of Japan ke 1,50%, dan penurunan Jumat ke 43.773,67 dolar pada 13.00 UTC",
+            "ja": "2026年12月16日から18日のCoinbaseビットコイン1時間足終値グラフ：木曜日の高値46,444.44ドル、日銀の1.50%利上げ、金曜日13時（UTC）の安値43,773.67ドルを表示",
+            "ko": "2026년 12월 16일부터 18일까지 Coinbase 비트코인 시간별 종가 그래프: 목요일 고점 46,444.44달러, 일본은행의 1.50% 금리 인상, 금요일 13:00 UTC 저점 43,773.67달러 표시",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Coinbase Exchange public BTC-USD hourly candles, Dec. 16 to Dec. 18, 2026")},
+        {"id": "flows", "file": flows.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar charts of six consecutive days of U.S. spot bitcoin ETF outflows from Dec. 10 to Dec. 17, 2026 totaling $1,153.0 million (-$40.8M, -$197.2M, -$293.2M, -$250.8M, -$281.6M, -$89.4M) alongside the Dec. 17 split between spot bitcoin ETFs (-$89.4M) and spot ether ETFs (+$49.2M), per Farside Investors", {
+            "es": "Gráficos de barras de seis días seguidos de salidas en los ETF spot de bitcoin en EE. UU. del 10 al 17 de diciembre de 2026 por un total de 1.153,0 millones de dólares (-40,8M, -197,2M, -293,2M, -250,8M, -281,6M, -89,4M) junto con el contraste del 17 de diciembre entre ETF de bitcoin (-89,4M) y de ether (+49,2M), según Farside Investors",
+            "pt": "Gráficos de barras de seis dias seguidos de saídas nos ETFs à vista de bitcoin nos EUA de 10 a 17 de dezembro de 2026 totalizando US$ 1.153,0 milhão (-40,8M, -197,2M, -293,2M, -250,8M, -281,6M, -89,4M) ao lado do contraste de 17 de dezembro entre ETFs de bitcoin (-89,4M) e de ether (+49,2M), segundo a Farside Investors",
+            "fr": "Graphiques en barres de six séances consécutives de sorties des ETF bitcoin au comptant américains du 10 au 17 décembre 2026 totalisant 1 153,0 millions de dollars (-40,8M, -197,2M, -293,2M, -250,8M, -281,6M, -89,4M) ainsi que la divergence du 17 décembre entre les ETF bitcoin (-89,4M) et ether (+49,2M), selon Farside Investors",
+            "de": "Balkendiagramme zu sechs aufeinanderfolgenden Handelstagen mit Abflüssen aus US-Bitcoin-Spot-ETFs vom 10. bis 17. Dezember 2026 über insgesamt 1.153,0 Millionen Dollar (-40,8M, -197,2M, -293,2M, -250,8M, -281,6M, -89,4M) neben der Divergenz am 17. Dezember zwischen Bitcoin-ETFs (-89,4M) und Ether-ETFs (+49,2M) laut Farside Investors",
+            "ru": "Столбчатые диаграммы шестидневного оттока из американских спотовых биткоин-ETF с 10 по 17 декабря 2026 года на общую сумму $1 153,0 млн (-$40,8 млн, -$197,2 млн, -$293,2 млн, -$250,8 млн, -$281,6 млн, -$89,4 млн) и сравнение за 17 декабря между биткоин-ETF (-$89,4 млн) и эфир-ETF (+$49,2 млн), по данным Farside Investors",
+            "tr": "10-17 Aralık 2026 arasında ABD spot bitcoin ETF'lerinden üst üste altı işlem günü süren ve toplam 1.153,0 milyon dolara ulaşan çıkışlar (-40,8M, -197,2M, -293,2M, -250,8M, -281,6M, -89,4M) ile 17 Aralık'taki spot bitcoin ETF (-89,4M) ve spot ether ETF (+49,2M) ayrışmasını gösteren sütun grafikler, Farside Investors",
+            "id": "Grafik batang arus keluar enam hari berturut-turut ETF bitcoin spot AS dari 10 hingga 17 Desember 2026 sebesar total 1.153,0 juta dolar (-40,8M, -197,2M, -293,2M, -250,8M, -281,6M, -89,4M) serta perbandingan 17 Desember antara ETF bitcoin (-89,4M) dan ETF ether (+49,2M), menurut Farside Investors",
+            "ja": "2026年12月10日から17日の米現物ビットコインETFの6営業日連続純流出合計11億5,300万ドル（-40.8M、-197.2M、-293.2M、-250.8M、-281.6M、-89.4M）と、12月17日のビットコインETF（-89.4M）対イーサETF（+49.2M）の対比を示す棒グラフ（Farside Investors）",
+            "ko": "2026년 12월 10일부터 17일까지 미국 현물 비트코인 ETF 6거래일 연속 순유출 합계 11억5,300만 달러(-40.8M, -197.2M, -293.2M, -250.8M, -281.6M, -89.4M)와 12월 17일 비트코인 ETF(-89.4M) 대 이더 ETF(+49.2M) 흐름을 나란히 보여 주는 막대그래프(Farside Investors)",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="Farside Investors U.S. spot Bitcoin and Ethereum ETF flow tables, Dec. 18, 2026")},
+    ]
+
+
+def build_cleanspark_texas_dec18():
+    d = OUT / CLSK1218_SLUG
+
+    # Figure 1: CleanSpark Bitcoin Treasury Shift
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    fig.patch.set_facecolor("#0b1630")
+    style_axes(ax, "CleanSpark Bitcoin Treasury Shift (Sept. 30 to Dec. 15, 2026)")
+    cats = ["Holdings on\nSept. 30, 2026", "Sold since\nSept. 30 (~$372M)", "Remaining on\nDec. 15, 2026"]
+    vals = [13530, 7442, 7543]
+    cols = ["#38bdf8", "#f59e0b", "#22c55e"]
+    bars = ax.bar(cats, vals, color=cols, width=0.50, edgecolor="#0b1630")
+    labels_sub = ["Fiscal year-end\n(incl. collateral)", "~$49,990 / BTC avg.\n(> FY26 mined: 7,253)", "Down 44% net\nHedged w/ ~$45K puts"]
+    for b_, v, sub in zip(bars, vals, labels_sub):
+        cx = b_.get_x() + b_.get_width() / 2
+        ax.text(cx, v + 320, f"{v:,} BTC", ha="center", va="bottom", color="#f8fafc", fontsize=15, fontweight="bold")
+        ax.text(cx, v / 2, sub, ha="center", va="center", color="#0b1630", fontsize=10.5, fontweight="bold",
+                bbox=dict(boxstyle="round,pad=0.35", facecolor="#f8fafc", edgecolor="none", alpha=0.88))
+    ax.set_ylim(0, 16200)
+    ax.yaxis.set_major_formatter(lambda x, _p: f"{x:,.0f}")
+    ax.set_ylabel("Bitcoin (BTC)", color="#cbd5e1", fontsize=11.5)
+    ax.tick_params(axis="x", labelsize=12, colors="#e2e8f0")
+    ax.grid(False, axis="x")
+    ax.text(0.5, 0.92, "CleanSpark added ~1,455 BTC over the period while selling 7,442 BTC to fund Texas data centers",
+            transform=ax.transAxes, ha="center", color="#fde68a", fontsize=10.5)
+    fig.text(0.99, 0.01, "Sources: CleanSpark press release (Dec. 17, 2026); Bitcoin Magazine · plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.4)
+    buf = io.BytesIO(); fig.savefig(buf, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf.seek(0)
+    treasury = save_image(Image.open(buf).convert("RGB"), d / "chart-cleanspark-bitcoin-treasury-shift-dec-2026")
+
+    # Figure 2: CleanSpark Texas ERCOT Power Pipeline
+    fig, ax = plt.subplots(figsize=(12, 6.3), dpi=100)
+    fig.patch.set_facecolor("#0b1630")
+    style_axes(ax, "CleanSpark Texas ERCOT Batch Zero Power Capacity (885 MW Pipeline)")
+    sites = [
+        "Brazoria Phase 2\n(Batch Zero Studied Load)",
+        "Brazoria Phase 1\n(Final Base Load)",
+        "Sealy Campus\n(Final Base Load)",
+    ]
+    mws = [300, 300, 285]
+    cols2 = ["#64748b", "#38bdf8", "#0ea5e9"]
+    timelines = ["Anticipated energization: mid-2028", "Anticipated energization: year-end 2027", "Anticipated energization: mid-2027"]
+    y_pos = range(len(sites))
+    bars2 = ax.barh(y_pos, mws, color=cols2, height=0.52, edgecolor="#0b1630")
+    for b_, mw, tl in zip(bars2, mws, timelines):
+        cy = b_.get_y() + b_.get_height() / 2
+        ax.text(mw + 8, cy + 0.07, f"{mw} MW", ha="left", va="center", color="#f8fafc", fontsize=14.5, fontweight="bold")
+        ax.text(mw + 8, cy - 0.14, tl, ha="left", va="center", color="#cbd5e1", fontsize=10.5)
+    ax.set_yticks(list(y_pos))
+    ax.set_yticklabels(sites, fontsize=11.5, color="#e2e8f0")
+    ax.set_xlim(0, 520)
+    ax.set_ylim(-0.55, 2.85)
+    ax.xaxis.set_major_formatter(lambda x, _p: f"{x:.0f} MW")
+    ax.grid(False, axis="y")
+    ax.text(0.5, 0.93, "585 MW received final ERCOT Base Load approval (Sealy 285 MW + Brazoria 300 MW)",
+            transform=ax.transAxes, ha="center", color="#7dd3fc", fontsize=11, fontweight="bold")
+    fig.text(0.99, 0.01, "Source: CleanSpark, Inc. press release (PR Newswire), Dec. 17, 2026 · plainbtc.com", color="#64748b", ha="right", fontsize=9)
+    plt.tight_layout(pad=1.5)
+    buf2 = io.BytesIO(); fig.savefig(buf2, format="png", dpi=100, facecolor=fig.get_facecolor()); plt.close(fig); buf2.seek(0)
+    power = save_image(Image.open(buf2).convert("RGB"), d / "chart-cleanspark-texas-ercot-power-dec-2026")
+
+    return [
+        {"id": "treasury", "file": treasury.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Bar chart of CleanSpark's bitcoin treasury shift between Sept. 30 and Dec. 15, 2026: 13,530 BTC held on Sept. 30, approximately 7,442 BTC sold for $372 million (about $49,990 average), and 7,543 BTC remaining on Dec. 15 with put protection near $45,000", {
+            "es": "Gráfico de barras del cambio en la tesorería de bitcoin de CleanSpark entre el 30 de septiembre y el 15 de diciembre de 2026: 13.530 BTC el 30 de septiembre, unos 7.442 BTC vendidos por 372 millones de dólares (promedio cercano a 49.990 dólares) y 7.543 BTC restantes el 15 de diciembre con opciones put cerca de 45.000 dólares",
+            "pt": "Gráfico de barras da mudança na tesouraria de bitcoin da CleanSpark entre 30 de setembro e 15 de dezembro de 2026: 13.530 BTC em 30 de setembro, cerca de 7.442 BTC vendidos por US$ 372 milhões (média de cerca de US$ 49.990) e 7.543 BTC restantes em 15 de dezembro com proteção put perto de US$ 45.000",
+            "fr": "Graphique en barres de l'évolution de la trésorerie en bitcoin de CleanSpark entre le 30 septembre et le 15 décembre 2026 : 13 530 BTC au 30 septembre, environ 7 442 BTC vendus pour 372 millions de dollars (moyenne d'environ 49 990 dollars) et 7 543 BTC restants au 15 décembre avec une protection par options de vente près de 45 000 dollars",
+            "de": "Balkendiagramm zur Veränderung von CleanSparks Bitcoin-Bestand zwischen 30. September und 15. Dezember 2026: 13.530 BTC am 30. September, rund 7.442 BTC verkauft für 372 Millionen Dollar (Durchschnitt etwa 49.990 Dollar) und 7.543 BTC verbleibend am 15. Dezember mit Put-Absicherung nahe 45.000 Dollar",
+            "ru": "Столбчатая диаграмма изменений биткоин-резерва CleanSpark с 30 сентября по 15 декабря 2026 года: 13 530 BTC на 30 сентября, продано около 7 442 BTC на $372 млн (в среднем около $49 990) и осталось 7 543 BTC на 15 декабря с пут-защитой около $45 000",
+            "tr": "CleanSpark'ın 30 Eylül ile 15 Aralık 2026 arasındaki bitcoin hazinesi değişimini gösteren sütun grafik: 30 Eylül'de 13.530 BTC, 372 milyon dolara satılan yaklaşık 7.442 BTC (ortalama yaklaşık 49.990 dolar) ve 15 Aralık'ta yaklaşık 45.000 dolar put korumasıyla kalan 7.543 BTC",
+            "id": "Grafik batang perubahan kas bitcoin CleanSpark antara 30 September dan 15 Desember 2026: 13.530 BTC pada 30 September, sekitar 7.442 BTC dijual seharga 372 juta dolar (rata-rata sekitar 49.990 dolar), dan 7.543 BTC tersisa pada 15 Desember dengan perlindungan opsi put di kisaran 45.000 dolar",
+            "ja": "2026年9月30日から12月15日にかけてのCleanSparkのビットコイン保有量推移グラフ：9月30日時点13,530 BTC、約7,442 BTCを3億7,200万ドル（平均約49,990ドル）で売却、12月15日時点で7,543 BTCを保有（約45,000ドルのプット保護付き）",
+            "ko": "2026년 9월 30일부터 12월 15일까지 CleanSpark의 비트코인 보유량 변화를 보여 주는 막대그래프: 9월 30일 13,530 BTC, 약 7,442 BTC를 3억7,200만 달러(평균 약 49,990달러)에 매도, 12월 15일 기준 약 45,000달러 풋옵션 보호가 적용된 7,543 BTC 보유",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CleanSpark, Inc. press release (Dec. 17, 2026) and Bitcoin Magazine")},
+        {"id": "power", "file": power.name, "w": 1200, "h": 630, "kind": "chart",
+         "alt": alts("Horizontal bar chart of CleanSpark's 885 MW Texas ERCOT Batch Zero power pipeline: Sealy campus 285 MW Final Base Load (mid-2027), Brazoria Phase 1 300 MW Final Base Load (year-end 2027), and Brazoria Phase 2 300 MW Batch Zero Studied Load (mid-2028)", {
+            "es": "Gráfico de barras horizontales de la cartera eléctrica de 885 MW de CleanSpark en ERCOT Texas Batch Zero: campus de Sealy con 285 MW de carga base final (mediados de 2027), Brazoria fase 1 con 300 MW de carga base final (fines de 2027) y Brazoria fase 2 con 300 MW en estudio (mediados de 2028)",
+            "pt": "Gráfico de barras horizontais do pipeline de 885 MW da CleanSpark no ERCOT Texas Batch Zero: campus Sealy com 285 MW em carga base final (meados de 2027), Brazoria fase 1 com 300 MW em carga base final (fim de 2027) e Brazoria fase 2 com 300 MW em estudo (meados de 2028)",
+            "fr": "Graphique en barres horizontales du portefeuille électrique de 885 MW de CleanSpark dans ERCOT Texas Batch Zero : campus de Sealy 285 MW en charge de base finale (mi-2027), Brazoria phase 1 de 300 MW en charge de base finale (fin 2027) et Brazoria phase 2 de 300 MW en étude (mi-2028)",
+            "de": "Horizontales Balkendiagramm zu CleanSparks 885-MW-Strompipeline bei ERCOT Texas Batch Zero: Campus Sealy 285 MW Final Base Load (Mitte 2027), Brazoria Phase 1 mit 300 MW Final Base Load (Jahresende 2027) und Brazoria Phase 2 mit 300 MW Studied Load (Mitte 2028)",
+            "ru": "Горизонтальная диаграмма энергомощностей CleanSpark на 885 МВт в ERCOT Texas Batch Zero: кампус Sealy 285 МВт Final Base Load (середина 2027), Brazoria фаза 1 на 300 МВт Final Base Load (конец 2027) и Brazoria фаза 2 на 300 МВт в стадии изучения (середина 2028)",
+            "tr": "CleanSpark'ın ERCOT Teksas Batch Zero 885 MW güç hattını gösteren yatay sütun grafik: Sealy kampüsü 285 MW Final Base Load (2027 ortası), Brazoria 1. Faz 300 MW Final Base Load (2027 sonu) ve Brazoria 2. Faz 300 MW Studied Load (2028 ortası)",
+            "id": "Grafik batang horizontal kapasitas listrik 885 MW CleanSpark di ERCOT Texas Batch Zero: kampus Sealy 285 MW Final Base Load (pertengahan 2027), Brazoria Tahap 1 300 MW Final Base Load (akhir 2027), dan Brazoria Tahap 2 300 MW Studied Load (pertengahan 2028)",
+            "ja": "CleanSparkのテキサスERCOT Batch Zero電力計画885 MWの横棒グラフ：Sealy拠点285 MW確定ベースロード（2027年半ば）、Brazoria第1期300 MW確定ベースロード（2027年末）、Brazoria第2期300 MW調査段階（2028年半ば）",
+            "ko": "CleanSpark의 텍사스 ERCOT Batch Zero 885 MW 전력 파이프라인 가로 막대그래프: Sealy 캠퍼스 285 MW 최종 기저부하(2027년 중반), Brazoria 1단계 300 MW 최종 기저부하(2027년 말), Brazoria 2단계 300 MW 검토 단계(2028년 중반)",
+         }),
+         "caption": tr_map(CAPTION_SOURCE, src="CleanSpark, Inc. press release (PR Newswire), Dec. 17, 2026")},
+    ]
+
+
 BTC1217_SLUG = "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026"
 CBISHARES1217_SLUG = "coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026"
 
@@ -13124,7 +13323,11 @@ def build_slug(slug: str, btc=None):
     ):
         btc = fetch_btc_prices(90)
     key = BUILDERS[slug]
-    if key == "btc1217":
+    if key == "boj1218":
+        figs = build_boj_rate_hike_dec18()
+    elif key == "clsk1218":
+        figs = build_cleanspark_texas_dec18()
+    elif key == "btc1217":
         figs = build_btc_rebound_dec17()
     elif key == "cbishares1217":
         figs = build_cb_ishares_base_dec17()
