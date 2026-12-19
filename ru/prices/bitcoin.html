@@ -243,8 +243,8 @@
           <form class="tool-card" data-tool="compare">
             <h3>Как изменилась цена</h3>
             <div class="tool-fields">
-              <label><span>С</span><input type="date" name="from" min="2015-07-20" max="2026-12-18" required></label>
-              <label><span>По</span><input type="date" name="to" min="2015-07-20" max="2026-12-18" required></label>
+              <label><span>С</span><input type="date" name="from" min="2015-07-20" max="2026-12-19" required></label>
+              <label><span>По</span><input type="date" name="to" min="2015-07-20" max="2026-12-19" required></label>
             </div>
             <button type="submit" class="btn btn-primary">Сравнить</button>
             <div class="tool-out" aria-live="polite"></div>
@@ -252,7 +252,7 @@
           <form class="tool-card" data-tool="day">
             <h3>Курс биткоина на конкретный день</h3>
             <div class="tool-fields">
-              <label><span>Дата</span><input type="date" name="day" min="2015-07-20" max="2026-12-18" required></label>
+              <label><span>Дата</span><input type="date" name="day" min="2015-07-20" max="2026-12-19" required></label>
             </div>
             <button type="submit" class="btn btn-primary">Показать курс</button>
             <div class="tool-out" aria-live="polite"></div>
@@ -311,6 +311,18 @@
       <section class="price-section price-news-section" aria-labelledby="news-h">
         <h2 id="news-h">Новости: Биткоин</h2>
         <div class="article-grid">
+      <article class="card" data-kind="news">
+        <a class="card-thumb" href="/ru/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026" tabindex="-1" aria-hidden="true">
+          <img src="/assets/img/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026/thumb.webp" width="640" height="360" alt="Bitcoin поднялся выше $47 000 на 6%, ликвидировав шорты на $313 млн на фоне возвращения притоков в спотовые ETF" loading="lazy" decoding="async">
+        </a>
+        <div class="card-body">
+          <div class="meta"><span class="kicker">Рынки</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-12-19">19 декабря 2026 г.</time><span class="sep" aria-hidden="true"> · </span><span>~4 мин чтения</span></div>
+          <h3><a href="/ru/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026">Bitcoin поднялся выше $47 000 на 6%, ликвидировав шорты на $313 млн на фоне возвращения притоков в спотовые ETF</a></h3>
+          <p>В субботу, 19 декабря 2026 года, биткоин вырос более чем на 6% и вновь поднялся выше $47 000, а широкий отскок крипторынка привел к ликвидации шортов по биткоину и эфиру на $313,4 млн. Этому предшествовал разворот потоков в спотовых ETF США в пятницу: фонды на BTC привлекли $12,6 млн, а фонды на ETH получили $43 млн.</p>
+          <a class="read-more" href="/ru/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026" tabindex="-1" aria-hidden="true">Читать статью →</a>
+        </div>
+      </article>
+
       <article class="card" data-kind="news">
         <a class="card-thumb" href="/ru/articles/bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026" tabindex="-1" aria-hidden="true">
           <img src="/assets/img/bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026/thumb.webp" width="640" height="360" alt="Банк Японии повысил ставку до 31-летнего максимума 1,5%, биткоин опустился ниже $44 000, а отток из ETF достиг $1,15 млрд" loading="lazy" decoding="async">
@@ -371,6 +383,9 @@
         </div>
       </article>
 
+      <details class="older">
+        <summary>Более ранние статьи</summary>
+        <div class="article-grid">
       <article class="card" data-kind="news">
         <a class="card-thumb" href="/ru/articles/coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026" tabindex="-1" aria-hidden="true">
           <img src="/assets/img/coinbase-launches-11-blackrock-ishares-etf-tokens-on-base-dec-2026/thumb.webp" width="640" height="360" alt="Coinbase запустила на Base 11 токенов на ETF BlackRock iShares: от S&amp;P 500 до золота и биткоина" loading="lazy" decoding="async">
@@ -383,9 +398,6 @@
         </div>
       </article>
 
-      <details class="older">
-        <summary>Более ранние статьи</summary>
-        <div class="article-grid">
       <article class="card" data-kind="news">
         <a class="card-thumb" href="/ru/articles/bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026" tabindex="-1" aria-hidden="true">
           <img src="/assets/img/bitcoin-falls-to-43360-60-7-percent-supply-at-loss-most-since-2015-dec-2026/thumb.webp" width="640" height="360" alt="Биткоин упал до $43 360, а 60,7% его предложения находится в убытке, больше всего с 2015 года" loading="lazy" decoding="async">
@@ -659,18 +671,6 @@
           <h3><a href="/ru/articles/bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026">Серия падений биткоина достигла девяти недель и повторила рекорд 2022 года на фоне ожидаемого повышения ставки ФРС</a></h3>
           <p>Биткоин только что завершил девятую убыточную неделю подряд, повторив рекорд 2022 года, после падения примерно на 23% за прошлую неделю. В понедельник он отскочил от минимума выходных около $40 700, но рынок ожидает, что ФРС повысит ставку в среду, 9 декабря.</p>
           <a class="read-more" href="/ru/articles/bitcoin-ninth-straight-weekly-loss-ties-record-fed-rate-hike-week-dec-2026" tabindex="-1" aria-hidden="true">Читать статью →</a>
-        </div>
-      </article>
-
-      <article class="card" data-kind="news">
-        <a class="card-thumb" href="/ru/articles/strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026" tabindex="-1" aria-hidden="true">
-          <img src="/assets/img/strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026/thumb.webp" width="640" height="360" alt="Strategy купила 500 биткоинов по $48 270 и потратила $292,7 млн на выкуп STRC" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <div class="meta"><span class="kicker">Бизнес</span><span class="sep" aria-hidden="true"> · </span><time datetime="2026-12-07">7 декабря 2026 г.</time><span class="sep" aria-hidden="true"> · </span><span>~5 мин чтения</span></div>
-          <h3><a href="/ru/articles/strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026">Strategy купила 500 биткоинов по $48 270 и потратила $292,7 млн на выкуп STRC</a></h3>
-          <p>Strategy, крупнейший корпоративный держатель биткоина, купила 500 биткоинов за $24,1 млн с 30 ноября по 6 декабря по средней цене $48 270, говорится в отчёте за понедельник. Гораздо больше, $292,7 млн, компания потратила на выкуп своих привилегированных акций STRC. Теперь у неё 853 000 BTC.</p>
-          <a class="read-more" href="/ru/articles/strategy-buys-500-bitcoin-48270-repurchases-293-million-strc-dec-2026" tabindex="-1" aria-hidden="true">Читать статью →</a>
         </div>
       </article>
         </div>

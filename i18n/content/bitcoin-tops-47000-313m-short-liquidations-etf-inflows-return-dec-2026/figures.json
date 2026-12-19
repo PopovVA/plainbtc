@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart",
+    "file": "chart-btc-4h-rally-above-47000-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Four-hour candlestick chart of Bitcoin (BTC/USD) on Kraken from Dec. 16 to Dec. 19, 2026, showing a rebound from $42,451 to a 24-hour high of $47,445 above the $47,000 level",
+      "es": "Grafico de velas de cuatro horas de Bitcoin (BTC/USD) en Kraken del 16 al 19 de diciembre de 2026, mostrando un rebote desde $42,451 hasta un maximo de 24 horas de $47,445 por encima de $47,000",
+      "pt": "Grafico de velas de quatro horas do Bitcoin (BTC/USD) na Kraken de 16 a 19 de dezembro de 2026, mostrando recuperacao de US$ 42.451 para maxima de 24 horas de US$ 47.445 acima de US$ 47.000",
+      "fr": "Graphique en bougies de quatre heures du Bitcoin (BTC/USD) sur Kraken du 16 au 19 decembre 2026, montrant un rebond de 42 451 dollars a un plus haut sur 24 heures de 47 445 dollars au-dessus de 47 000 dollars",
+      "de": "Vier-Stunden-Kerzenchart von Bitcoin (BTC/USD) auf Kraken vom 16. bis 19. Dezember 2026 mit einem Rebound von 42.451 US-Dollar auf ein 24-Stunden-Hoch von 47.445 US-Dollar ueber 47.000 US-Dollar",
+      "ru": "Четырехчасовой свечной график Bitcoin (BTC/USD) на Kraken с 16 по 19 декабря 2026 года: отскок с $42 451 до 24-часового максимума $47 445 выше уровня $47 000",
+      "tr": "16-19 Aralik 2026 tarihleri arasinda Kraken uzerindeki dort saatlik Bitcoin (BTC/USD) mum grafigi, 42.451 dolardan 47.000 dolar uzerindeki 47.445 dolar 24 saatlik zirvesine toparlanmayi gosteriyor",
+      "id": "Grafik kandil empat jam Bitcoin (BTC/USD) di Kraken dari 16 hingga 19 Desember 2026, menunjukkan pantulan dari $42.451 ke level tertinggi 24 jam $47.445 di atas $47.000",
+      "ja": "2026年12月16日から19日のKrakenにおけるビットコイン（BTC/USD）4時間足チャート。42,451ドルから47,000ドル超の24時間高値47,445ドルへの反発を表示",
+      "ko": "2026년 12월 16일부터 19일까지 크라켄의 비트코인(BTC/USD) 4시간 캔들 차트. 42,451달러에서 47,000달러를 넘어선 24시간 고점 47,445달러로의 반등을 보여줌"
+    },
+    "caption": {
+      "en": "Source: Kraken public OHLC API (BTC/USD 4-hour candles, Dec. 16 to Dec. 19, 2026)",
+      "es": "Fuente: API publica OHLC de Kraken (velas de 4 horas BTC/USD, 16 al 19 de dic. de 2026)",
+      "pt": "Fonte: API publica OHLC da Kraken (velas de 4 horas BTC/USD, 16 a 19 de dez. de 2026)",
+      "fr": "Source : API publique OHLC de Kraken (bougies 4 heures BTC/USD, 16 au 19 dec. 2026)",
+      "de": "Quelle: Oeffentliche Kraken-OHLC-API (4-Stunden-Kerzen BTC/USD, 16. bis 19. Dez. 2026)",
+      "ru": "Источник: публичный OHLC API Kraken (4-часовые свечи BTC/USD, 16-19 декабря 2026 года)",
+      "tr": "Kaynak: Kraken acik OHLC API (4 saatlik BTC/USD mumlari, 16-19 Aralik 2026)",
+      "id": "Sumber: API OHLC publik Kraken (kandil 4 jam BTC/USD, 16 hingga 19 Des 2026)",
+      "ja": "出典：Kraken公開OHLC API（BTC/USD 4時間足、2026年12月16日〜19日）",
+      "ko": "출처: 크라켄 공개 OHLC API(BTC/USD 4시간 봉, 2026년 12월 16일~19일)"
+    }
+  },
+  {
+    "id": "breakdown",
+    "file": "card-short-liquidations-etf-inflows-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "factcard",
+    "alt": {
+      "en": "Data summary card comparing $313.4 million in 24-hour BTC and ETH short liquidations, diverging futures open interest ($36.8B BTC down 1.74% vs. $21.2B ETH up 0.71%), and Dec. 18 U.S. spot ETF inflows (+$12.6M BTC, +$43.0M ETH)",
+      "es": "Tarjeta resumen de datos que compara $313.4 millones en liquidaciones cortas de BTC y ETH en 24 horas, divergencia en interes abierto de futuros ($36.8B BTC -1.74% frente a $21.2B ETH +0.71%) y entradas en ETF al contado de EE. UU. el 18 de dic. (+$12.6M BTC, +$43.0M ETH)",
+      "pt": "Cartao de dados comparando US$ 313,4 milhoes em liquidacoes vendidas de BTC e ETH em 24 horas, divergencia no interesse aberto de futuros (US$ 36,8 bi BTC -1,74% vs. US$ 21,2 bi ETH +0,71%) e entradas em ETFs a vista nos EUA em 18 de dez. (+US$ 12,6 mi BTC, +US$ 43,0 mi ETH)",
+      "fr": "Fiche de donnees comparant 313,4 millions de dollars de liquidations vendeuses sur BTC et ETH en 24 heures, la divergence de l'interet ouvert (36,8 Md$ BTC -1,74 % contre 21,2 Md$ ETH +0,71 %) et les entrees dans les ETF spot americains le 18 decembre (+12,6 M$ BTC, +43,0 M$ ETH)",
+      "de": "Datenuebersicht zu 313,4 Mio. US-Dollar an 24-Stunden-Short-Liquidationen bei BTC und ETH, divergierendem Futures Open Interest (36,8 Mrd. USD BTC -1,74 % vs. 21,2 Mrd. USD ETH +0,71 %) und US-Spot-ETF-Zufluessen am 18. Dez. (+12,6 Mio. USD BTC, +43,0 Mio. USD ETH)",
+      "ru": "Сводная карточка данных: $313,4 млн ликвидаций шортов по BTC и ETH за 24 часа, расхождение открытого интереса ($36,8 млрд по BTC, -1,74% против $21,2 млрд по ETH, +0,71%) и притоки в спотовые ETF США 18 декабря (+$12,6 млн в BTC, +$43,0 млн в ETH)",
+      "tr": "24 saatlik 313,4 milyon dolarlik BTC ve ETH kisa pozisyon tasfiyelerini, vadeli acik pozisyon ayrismasini (BTC 36,8 milyar dolar -%1,74, ETH 21,2 milyar dolar +%0,71) ve 18 Aralik ABD spot ETF girislerini (+12,6M$ BTC, +43,0M$ ETH) karsilastiran veri karti",
+      "id": "Kartu ringkasan data yang membandingkan likuidasi short BTC dan ETH 24 jam sebesar $313,4 juta, divergensi open interest futures ($36,8M BTC turun 1,74% vs $21,2M ETH naik 0,71%), dan arus masuk ETF spot AS 18 Des (+$12,6J BTC, +$43,0J ETH)",
+      "ja": "24時間のBTC・ETHショート清算3億1,340万ドル、先物建玉の乖離（BTC 368億ドル・-1.74%対ETH 212億ドル・+0.71%）、12月18日の米国現物ETF流入（BTC +1,260万ドル、ETH +4,300万ドル）をまとめたデータカード",
+      "ko": "24시간 BTC 및 ETH 숏 청산 3억 1,340만 달러, 선물 미결제약정 괴리(BTC 368억 달러 -1.74% 대 ETH 212억 달러 +0.71%), 12월 18일 미국 현물 ETF 순유입(BTC +1,260만 달러, ETH +4,300만 달러) 요약 카드"
+    },
+    "caption": {
+      "en": "Sources: CoinDesk, CoinGlass, Farside Investors and SoSoValue (Dec. 18 to Dec. 19, 2026)",
+      "es": "Fuentes: CoinDesk, CoinGlass, Farside Investors y SoSoValue (18 y 19 de dic. de 2026)",
+      "pt": "Fontes: CoinDesk, CoinGlass, Farside Investors e SoSoValue (18 e 19 de dez. de 2026)",
+      "fr": "Sources : CoinDesk, CoinGlass, Farside Investors et SoSoValue (18 et 19 dec. 2026)",
+      "de": "Quellen: CoinDesk, CoinGlass, Farside Investors und SoSoValue (18. und 19. Dez. 2026)",
+      "ru": "Источники: CoinDesk, CoinGlass, Farside Investors и SoSoValue (18-19 декабря 2026 года)",
+      "tr": "Kaynaklar: CoinDesk, CoinGlass, Farside Investors ve SoSoValue (18-19 Aralik 2026)",
+      "id": "Sumber: CoinDesk, CoinGlass, Farside Investors, dan SoSoValue (18-19 Des 2026)",
+      "ja": "出典：CoinDesk、CoinGlass、Farside Investors、SoSoValue（2026年12月18日〜19日）",
+      "ko": "출처: CoinDesk, CoinGlass, Farside Investors, SoSoValue(2026년 12월 18일~19일)"
+    }
+  }
+]

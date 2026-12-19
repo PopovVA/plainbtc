@@ -1,0 +1,19 @@
+{
+  "slug": "bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026",
+  "kind": "custom-chart-board",
+  "generated": "2026-12-19T14:05:00Z",
+  "sources": [
+    {
+      "name": "Kraken Public OHLC API (BTC/USD 4H)",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=240"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+    },
+    {
+      "name": "Farside Investors / SoSoValue",
+      "url": "https://defillama.com/etfs"
+    }
+  ]
+}

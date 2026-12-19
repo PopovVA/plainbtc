@@ -1,0 +1,64 @@
+[
+  {
+    "id": "bridge",
+    "file": "diagram-equiniti-digital-share-bridge-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Diagram of Equiniti's Digital Share Bridge showing how traditional DTC book-entry shares move through an Equiniti omnibus custody sub-account into tokenized on-chain format and back while keeping the same security, rights, and owner",
+      "es": "Diagrama del Digital Share Bridge de Equiniti que muestra como las acciones tradicionales en DTC pasan por una subcuenta de custodia omnibus de Equiniti a formato tokenizado en cadena y viceversa manteniendo el mismo valor, derechos y titular",
+      "pt": "Diagrama do Digital Share Bridge da Equiniti mostrando como acoes tradicionais na DTC passam por uma subconta de custodia omnibus da Equiniti para formato tokenizado on-chain e vice-versa mantendo o mesmo ativo, direitos e titular",
+      "fr": "Schema du Digital Share Bridge d'Equiniti montrant comment des actions traditionnelles DTC passent par un sous-compte de conservation omnibus vers un format tokenise sur blockchain et inversement en conservant le meme titre, les memes droits et le meme proprietaire",
+      "de": "Diagramm der Equiniti Digital Share Bridge: Traditionelle DTC-Buchungsaktien wechseln ueber ein Omnibus-Verwahr-Unterkonto in tokenisierte On-Chain-Form und zurueck bei identischem Wertpapier, gleichen Rechten und demselben Eigentuemer",
+      "ru": "Схема Digital Share Bridge от Equiniti: перевод традиционных акций в учетной системе DTC через омнибусный субсчет хранения Equiniti в токенизированный формат в блокчейне и обратно с сохранением той же ценной бумаги, прав и владельца",
+      "tr": "Equiniti'nin Digital Share Bridge semasi: geleneksel DTC kaydi hisselerinin Equiniti omnibus saklama alt hesabi uzerinden ayni menkul kiymet, haklar ve sahip korunarak blokzincir token formatina ve geriye donusturulmesini gosterir",
+      "id": "Diagram Digital Share Bridge Equiniti yang menunjukkan bagaimana saham tradisional DTC berpindah melalui sub-akun kustodi omnibus Equiniti ke format token on-chain dan sebaliknya dengan sekuritas, hak, dan pemilik yang tetap sama",
+      "ja": "EquinitiのDigital Share Bridgeの図解。従来のDTC振替株式がEquinitiのオムニバス保管サブ口座を通じてオンチェーンのトークン形式へ双方向変換され、同一証券・同一権利・同一所有者が維持される仕組みを表示",
+      "ko": "Equiniti의 Digital Share Bridge 도표. 기존 DTC 전자등록 주식이 Equiniti 옴니버스 수탁 하위 계좌를 거쳐 온체인 토큰 형식으로 양방향 변환되며 동일한 증권, 권리, 소유자가 유지되는 구조를 보여줌"
+    },
+    "caption": {
+      "en": "Sources: U.S. SEC Division of Corporation Finance (Dec. 18, 2026) and Coinspeaker",
+      "es": "Fuentes: Division de Finanzas Corporativas de la SEC de EE. UU. (18 de dic. de 2026) y Coinspeaker",
+      "pt": "Fontes: Divisao de Financas Corporativas da SEC dos EUA (18 de dez. de 2026) e Coinspeaker",
+      "fr": "Sources : Division of Corporation Finance de la SEC americaine (18 dec. 2026) et Coinspeaker",
+      "de": "Quellen: US-SEC Division of Corporation Finance (18. Dez. 2026) und Coinspeaker",
+      "ru": "Источники: Отдел корпоративных финансов SEC США (18 декабря 2026 года) и Coinspeaker",
+      "tr": "Kaynaklar: ABD SEC Kurumsal Finansman Bolumu (18 Aralik 2026) ve Coinspeaker",
+      "id": "Sumber: Divisi Keuangan Korporasi SEC AS (18 Des 2026) dan Coinspeaker",
+      "ja": "出典：米国SEC企業財務局（2026年12月18日）およびCoinspeaker",
+      "ko": "출처: 미국 SEC 기업금융국(2026년 12월 18일) 및 Coinspeaker"
+    }
+  },
+  {
+    "id": "timeline",
+    "file": "card-sec-no-action-conditions-timeline-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "factcard",
+    "alt": {
+      "en": "Timeline and fact card showing the Dec. 15 Equiniti request, Dec. 17 regulatory approvals for Bullish's $4.2 billion Equiniti buyout, Dec. 18 SEC staff no-action letter, Jan. 6, 2027 expected close, and the four representations cited by SEC staff",
+      "es": "Cronologia y ficha con la solicitud de Equiniti del 15 de dic., aprobaciones regulatorias del 17 de dic. para la compra de Equiniti por Bullish por $4.2B, carta de no accion de la SEC del 18 de dic., cierre previsto el 6 de ene. de 2027 y las cuatro condiciones clave",
+      "pt": "Linha do tempo e cartao de fatos mostrando o pedido da Equiniti em 15 de dez., aprovacoes em 17 de dez. para a compra de US$ 4,2 bi pela Bullish, carta da SEC em 18 de dez., fechamento previsto em 6 de jan. de 2027 e as quatro representacoes citadas",
+      "fr": "Chronologie et fiche recapitulant la demande d'Equiniti du 15 decembre, les approbations du 17 decembre pour le rachat de 4,2 Md$ par Bullish, la lettre de non-intervention de la SEC du 18 decembre, la cloture prevue le 6 janvier 2027 et les quatre conditions",
+      "de": "Zeitstrahl und Infokarte zum Equiniti-Antrag vom 15. Dez., den Genehmigungen am 17. Dez. fuer Bullishs 4,2-Mrd.-USD-Uebernahme, dem SEC-No-Action-Schreiben vom 18. Dez., dem geplanten Abschluss am 6. Jan. 2027 und den vier SEC-Bedingungen",
+      "ru": "Хронология и карточка фактов: запрос Equiniti от 15 декабря, регуляторные одобрения сделки Bullish на $4,2 млрд от 17 декабря, письмо SEC от 18 декабря, ожидаемое закрытие 6 января 2027 года и четыре условия, отмеченные сотрудниками SEC",
+      "tr": "15 Aralik Equiniti basvurusunu, Bullish'in 4,2 milyar dolarlik satin almasi icin 17 Aralik onaylarini, 18 Aralik SEC no-action mektubunu, 6 Ocak 2027 kapanis hedefini ve SEC personelinin dort kosulunu gosteren zaman cizelgesi karti",
+      "id": "Linimasa dan kartu fakta yang menampilkan permohonan Equiniti 15 Des, persetujuan akuisisi Bullish senilai $4,2 miliar pada 17 Des, surat no-action SEC 18 Des, target penutupan 6 Jan 2027, dan empat syarat utama SEC",
+      "ja": "12月15日のEquiniti申請、12月17日のBullishによる42億ドル買収の当局承認、12月18日のSECノーアクションレター、2027年1月6日の買収完了予定、およびSEC職員が挙げた4条件を示すタイムラインカード",
+      "ko": "12월 15일 Equiniti 요청, 12월 17일 Bullish의 42억 달러 인수 승인, 12월 18일 SEC 무조치 서한, 2027년 1월 6일 거래 종결 예정일 및 SEC 직원이 명시한 4가지 조건을 정리한 타임라인 카드"
+    },
+    "caption": {
+      "en": "Source: U.S. SEC Division of Corporation Finance No-Action Letter (Dec. 18, 2026)",
+      "es": "Fuente: Carta de no accion de la Division de Finanzas Corporativas de la SEC (18 de dic. de 2026)",
+      "pt": "Fonte: Carta de no-action da Divisao de Financas Corporativas da SEC (18 de dez. de 2026)",
+      "fr": "Source : Lettre de non-intervention de la Division of Corporation Finance de la SEC (18 dec. 2026)",
+      "de": "Quelle: No-Action-Schreiben der US-SEC Division of Corporation Finance (18. Dez. 2026)",
+      "ru": "Источник: письмо о неприменении санкций Отдела корпоративных финансов SEC США (18 декабря 2026 года)",
+      "tr": "Kaynak: ABD SEC Kurumsal Finansman Bolumu No-Action Mektubu (18 Aralik 2026)",
+      "id": "Sumber: Surat No-Action Divisi Keuangan Korporasi SEC AS (18 Des 2026)",
+      "ja": "出典：米国SEC企業財務局ノーアクションレター（2026年12月18日）",
+      "ko": "출처: 미국 SEC 기업금융국 무조치 서한(2026년 12월 18일)"
+    }
+  }
+]
