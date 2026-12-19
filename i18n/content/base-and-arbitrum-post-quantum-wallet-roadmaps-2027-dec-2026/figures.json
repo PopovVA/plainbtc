@@ -1,0 +1,64 @@
+[
+  {
+    "id": "compare",
+    "file": "compare-base-arbitrum-2027-pq-roadmaps-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Side-by-side comparison table of Base and Arbitrum's 2027 post-quantum wallet roadmaps, covering timelines, NIST signatures versus Frame Transactions, wallet migration, governance, and smart contract compatibility.",
+      "es": "Tabla comparativa de las hojas de ruta poscuanticas 2027 de Base y Arbitrum sobre plazos, firmas NIST frente a Frame Transactions, migracion de billeteras, gobernanza y compatibilidad.",
+      "pt": "Tabela comparativa dos roadmaps pos-quanticos de 2027 da Base e da Arbitrum cobrindo prazos, assinaturas NIST versus Frame Transactions, migracao de carteiras, governanca e compatibilidade.",
+      "fr": "Tableau comparatif des feuilles de route post-quantiques 2027 de Base et Arbitrum couvrant le calendrier, les signatures NIST face aux Frame Transactions, la migration des portefeuilles et la gouvernance.",
+      "de": "Vergleichstabelle der Post-Quanten-Roadmaps 2027 von Base und Arbitrum zu Zeitplaenen, NIST-Signaturen gegenueber Frame Transactions, Wallet-Migration, Governance und Kompatibilitaet.",
+      "ru": "Сравнительная таблица постквантовых дорожных карт Base и Arbitrum на 2027 год: сроки, подписи NIST против Frame Transactions, миграция кошельков, управление и совместимость смарт-контрактов.",
+      "tr": "Base ve Arbitrum'un 2027 kuantum sonrasi cuzdan yol haritalarini zaman cizelgesi, NIST imzalari ile Frame Transactions, cuzdan gecisi, yonetisim ve uyumluluk acisindan karsilastiran tablo.",
+      "id": "Tabel perbandingan peta jalan dompet pascakuantum 2027 Base dan Arbitrum yang mencakup linimasa, tanda tangan NIST versus Frame Transactions, migrasi dompet, tata kelola, dan kompatibilitas.",
+      "ja": "BaseとArbitrumの2027年耐量子ウォレット計画を比較した表。スケジュール、NIST署名とFrame Transactions、ウォレット移行、ガバナンス、互換性を整理。",
+      "ko": "베이스와 아비트럼의 2027년 양자내성 지갑 로드맵 비교표: 일정, NIST 서명 대 프레임 트랜잭션, 지갑 이전, 거버넌스, 스마트 계약 호환성 정리."
+    },
+    "caption": {
+      "en": "Side-by-side comparison of Base and Arbitrum's 2027 post-quantum wallet upgrade plans. Sources: Base, Offchain Labs / Arbitrum, Decrypt (Dec. 17 to 19, 2026).",
+      "es": "Comparativa de los planes 2027 de Base y Arbitrum para actualizar billeteras contra ataques cuanticos. Fuentes: Base, Offchain Labs / Arbitrum y Decrypt (17 a 19 de diciembre de 2026).",
+      "pt": "Comparacao dos planos de 2027 da Base e da Arbitrum para carteiras resistentes a computacao quantica. Fontes: Base, Offchain Labs / Arbitrum e Decrypt (17 a 19 de dezembro de 2026).",
+      "fr": "Comparaison des plans 2027 de Base et d'Arbitrum pour des portefeuilles resistants au quantique. Sources : Base, Offchain Labs / Arbitrum et Decrypt (17 au 19 decembre 2026).",
+      "de": "Vergleich der Post-Quanten-Plaene 2027 von Base und Arbitrum fuer Krypto-Wallets. Quellen: Base, Offchain Labs / Arbitrum und Decrypt (17. bis 19. Dezember 2026).",
+      "ru": "Сравнение планов Base и Arbitrum на 2027 год по переводу криптокошельков на постквантовую защиту. Источники: Base, Offchain Labs / Arbitrum, Decrypt (17-19 декабря 2026 г.).",
+      "tr": "Base ve Arbitrum'un 2027 kuantum direncli cuzdan planlarinin karsilastirmasi. Kaynaklar: Base, Offchain Labs / Arbitrum, Decrypt (17-19 Aralik 2026).",
+      "id": "Perbandingan rencana peningkatan dompet pascakuantum 2027 dari Base dan Arbitrum. Sumber: Base, Offchain Labs / Arbitrum, Decrypt (17-19 Desember 2026).",
+      "ja": "BaseとArbitrumによる2027年耐量子ウォレット計画の比較。出典：Base、Offchain Labs / Arbitrum、Decrypt（2026年12月17日〜19日）。",
+      "ko": "베이스와 아비트럼의 2027년 양자내성 지갑 업그레이드 계획 비교. 출처: Base, Offchain Labs / Arbitrum, Decrypt(2026년 12월 17~19일)."
+    }
+  },
+  {
+    "id": "safety",
+    "file": "diagram-pq-wallet-migration-user-safety-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Three-step beginner guide showing that no wallet action is needed today, 2027 upgrades will arrive through normal wallet software updates, and users must ignore scams asking for seed phrases or transfers to quantum-safe addresses.",
+      "es": "Guia en tres pasos para principiantes: hoy no hace falta mover fondos, las mejoras de 2027 llegaran via actualizaciones de billetera y se deben ignorar estafas que pidan frases semilla o envios a direcciones cuanticas.",
+      "pt": "Guia em tres passos para iniciantes: nenhuma acao e necessaria hoje, as atualizacoes de 2027 virao pelos aplicativos de carteira e golpes pedindo frases-semente ou transferencias devem ser ignorados.",
+      "fr": "Guide en trois etapes pour debutants : aucune action n'est requise aujourd'hui, les mises a jour 2027 passeront par les portefeuilles et il faut ignorer les arnaques demandant des phrases de recuperation.",
+      "de": "Drei-Schritte-Leitfaden fuer Einsteiger: Heute ist kein Handeln noetig, 2027 folgen regulaere Wallet-Updates, und Betrugsversuche mit angeblich quantensicheren Adressen sollten ignoriert werden.",
+      "ru": "Трехшаговая памятка для новичков: сегодня никаких действий не требуется, обновления 2027 года придут через кошельки, а просьбы перевести средства на «квантово-безопасные» адреса или назвать сид-фразу являются мошенничеством.",
+      "tr": "Yeni baslayanlar icin uc adimli rehber: bugun islem gerekmiyor, 2027 guncellemeleri cuzdan yazilimlariyla gelecek ve kurtarma ifadesi isteyen dolandiriciliklar gormezden gelinmeli.",
+      "id": "Panduan tiga langkah bagi pemula: tidak perlu memindahkan dana hari ini, pembaruan 2027 hadir lewat aplikasi dompet, dan abaikan penipuan yang meminta frasa pemulihan atau transfer ke alamat tahan kuantum.",
+      "ja": "初心者向け3ステップ案内：今は資金移動不要、2027年の対応は通常のウォレット更新で導入、シードフレーズや耐量子アドレス送金を求める詐欺は無視すべきと説明。",
+      "ko": "초보자용 3단계 안내: 지금은 자금 이동 불필요, 2027년 지갑 소프트웨어 업데이트로 적용, 복구 문구나 양자안전 주소 송금을 요구하는 사기 주의."
+    },
+    "caption": {
+      "en": "What Base and Arbitrum say everyday crypto users should do today and how to spot quantum-themed wallet scams. Sources: Base, Offchain Labs, Decrypt (Dec. 17 to 19, 2026).",
+      "es": "Lo que Base y Arbitrum recomiendan hacer hoy a los usuarios y como detectar estafas con tematica cuantica. Fuentes: Base, Offchain Labs y Decrypt (17 a 19 de diciembre de 2026).",
+      "pt": "O que Base e Arbitrum orientam aos usuarios hoje e como identificar golpes com tema quantico. Fontes: Base, Offchain Labs e Decrypt (17 a 19 de dezembro de 2026).",
+      "fr": "Les recommandations de Base et d'Arbitrum aux utilisateurs aujourd'hui et comment reperer les arnaques liees au quantique. Sources : Base, Offchain Labs et Decrypt (17 au 19 decembre 2026).",
+      "de": "Was Base und Arbitrum Nutzern heute raten und woran man Betrug rund um Quantensicherheit erkennt. Quellen: Base, Offchain Labs und Decrypt (17. bis 19. Dezember 2026).",
+      "ru": "Рекомендации Base и Arbitrum для пользователей и признаки мошенничества на теме квантовой безопасности. Источники: Base, Offchain Labs, Decrypt (17-19 декабря 2026 г.).",
+      "tr": "Base ve Arbitrum'un kullanicilara bugun icin onerileri ve kuantum temali dolandiricilik uyarilari. Kaynaklar: Base, Offchain Labs, Decrypt (17-19 Aralik 2026).",
+      "id": "Anjuran Base dan Arbitrum bagi pengguna kripto hari ini serta cara mengenali penipuan bertema kuantum. Sumber: Base, Offchain Labs, Decrypt (17-19 Desember 2026).",
+      "ja": "BaseとArbitrumが一般ユーザーに示す当面の対応と耐量子関連詐欺への注意点。出典：Base、Offchain Labs、Decrypt（2026年12月17日〜19日）。",
+      "ko": "베이스와 아비트럼이 일반 사용자에게 권고하는 현재 대응 방안 및 양자 테마 사기 주의사항. 출처: Base, Offchain Labs, Decrypt(2026년 12월 17~19일)."
+    }
+  }
+]

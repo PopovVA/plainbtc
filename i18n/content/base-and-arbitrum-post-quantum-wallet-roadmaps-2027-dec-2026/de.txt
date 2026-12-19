@@ -1,0 +1,48 @@
+title: Base und Arbitrum stellen Plaene fuer quantensichere Krypto-Wallets ab 2027 vor
+page_title: Base und Arbitrum planen quantensichere Wallets fuer 2027
+description: Die Ethereum-Layer-2-Netzwerke Base und Arbitrum haben ihre Post-Quanten-Roadmaps fuer 2027 veroeffentlicht: Base startet eine Arbeitsgruppe mit 33 Mitgliedern fuer Q1 2027, Arbitrum will bestehende Adressen erhalten.
+og_description: Base gruendet eine 33-koepfige Arbeitsgruppe fuer Post-Quanten-Konten in Q1 2027, waehrend Arbitrum Schluessel-Upgrades ohne Adresswechsel vorschlaegt.
+label: Sicherheit
+summary: Zwei der groessten Ethereum-Layer-2-Netzwerke, Base und Arbitrum, haben ihre Plaene fuer quantenresistente Krypto-Wallets im Jahr 2027 vorgestellt. Base gewann 33 Gruendungsmitglieder wie Ledger, Uniswap und Aave, waehrend Arbitrum ueber Frame Transactions dieselbe Adresse beibehalten will.
+===
+
+Zwei der groessten Skalierungsnetzwerke auf Ethereum, <strong>Base</strong> und <strong>Arbitrum</strong>, haben technische Roadmaps vorgestellt, um Krypto-Wallets im Jahr 2027 gegen kuenftige Quantenangriffe abzusichern. Wie [Decrypt](L1) am 19. Dezember 2026 begleitend zu offiziellen Ankuendigungen von [Base](L2) und [Offchain Labs](L3) berichtete, wollen beide Teams Wallets und Anwendungen rechtzeitig vorbereiten, bevor Quantencomputer heutige digitale Signaturen gefaehrden koennen.
+
+Bei jeder Ether-Ueberweisung oder Token-Freigabe erzeugt eine Wallet eine elliptische Signatur. Ein ausreichend leistungsfaehiger Quantencomputer koennte eines Tages aus einem offengelegten oeffentlichen Schluessel den privaten Schluessel berechnen. Beide Teams betonen, dass kein oeffentlich bekannter Angriff dies heute ermoeglicht, ziehen den Zeitplan aber vorsorglich vor.
+
+!takeaways
+- Das von Coinbase entwickelte Netzwerk Base startet im Januar 2027 eine Post-Quanten-Arbeitsgruppe mit 33 Gruendungsmitgliedern, darunter Coinbase, Ledger, Uniswap, Aave, Fireblocks und Phantom.
+- Base peilt das erste Quartal 2027 fuer Post-Quanten-Konten mit NIST-standardisierten Signaturen an; die uebrige Kerninfrastruktur soll bis Mitte 2027 folgen.
+- Offchain Labs stellte Arbitrums 2027-Roadmap gegen Quanten- und KI-Angriffe (PQAI) vor; mehrere Upgrades sollen in der ersten Jahreshalfte 2027 bereitstehen und beduerfen der Zustimmung der Arbitrum-DAO.
+- Arbitrum plant Frame Transactions im Zuge von Ethereums Hegota-Upgrade, sodass Nutzer neue Schluessel registrieren koennen, ohne ihre Wallet-Adresse zu aendern.
+- Nutzer muessen heute nichts unternehmen; Base warnte vor Betruegern, die unter Verweis auf eine NSA-Mitteilung nach Recovery-Phrasen fragen oder Transfers an "quantensichere" Adressen fordern.
+
+!figure:compare
+
+## Bases Arbeitsgruppe mit 33 Mitgliedern zielt auf Q1 2027
+
+Base setzt auf breite Abstimmung im gesamten Oekosystem. Selbst wenn eine Wallet NIST-standardisierte Signaturen erzeugt, muessen Smart Contracts fuer Swaps oder Zahlungen diese auch pruefen koennen, da viele Vertraege bisher feste Formate und Groessen erwarten.
+
+Daher brachte Base 33 Gruendungsmitglieder aus den Bereichen Wallets, Boersen, DeFi und Infrastruktur zusammen, darunter Ledger, Uniswap, Aave, Alchemy, Morpho, Rainbow, Phantom, Pyth und Coinbase. Bis Ende Januar sollen Abhaengigkeiten erfasst, danach Alltagsablaeufe im Base-Testnet geprueft und schliesslich der Mainnet-Start koordiniert werden.
+
+## Arbitrums Ansatz: neue Schluessel bei gleicher Adresse
+
+Offchain Labs richtet Arbitrums 2027-Plan sowohl gegen Quantencomputer als auch gegen KI-gestuetzte Kryptoanalyse (PQAI) aus. Zunaechst wird die Multisig-Sicherung des Arbitrum Security Council umgestellt, ohne dass Nutzer etwas tun muessen.
+
+Fuer normale Konten schlaegt Offchain Labs <strong>Frame Transactions</strong> gemeinsam mit Ethereums Hegota-Upgrade vor. Damit koennen Nutzer ueber ihre Wallet-Software einen neuen Post-Quanten-Schluessel hinterlegen und ihre bisherige Adresse samt Guthaben behalten. Da groessere Signaturen mehr Datenplatz auf Ethereum beanspruchen, forscht Offchain Labs zudem an der Buendelung vieler Signaturen in einem einzigen kryptografischen Beweis. Aenderungen an Arbitrum One muessen von der Arbitrum-DAO genehmigt werden.
+
+!figure:safety
+
+!mid_cta
+
+## Was Krypto-Nutzer heute tun sollten
+
+Fuer Einsteiger und Langfristanleger gilt bei beiden Ankuendigungen: <strong>Heute ist kein Handeln noetig</strong>. Niemand muss Coins verschieben oder eine neue Wallet anlegen.
+
+Base warnte ausdruecklich vor Websites oder Nachrichten, die unter Berufung auf eine NSA-Warnung nach Wiederherstellungsphrasen fragen oder zu Ueberweisungen an angeblich "quantensichere" Adressen draengen: Das sind Betrugsversuche. Wer sich nicht selbst um technische Wallet-Migrationen kuemmern moechte, kann fuer erste Schritte auf regulierte Plattformen wie [Coinbase](REF) setzen, die Verwahrungs-Upgrades im Hintergrund erledigen.
+
+!soft: Du verfolgst die Post-Quanten-Entwicklung? Lies unseren Bericht ueber [den Waystone-Vorschlag der Bitcoin-Entwickler fuer Quantensicherheit](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

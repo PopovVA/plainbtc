@@ -1,0 +1,48 @@
+title: Base dan Arbitrum umumkan rencana 2027 untuk dompet kripto tahan kuantum
+page_title: Base dan Arbitrum umumkan rencana dompet tahan kuantum 2027
+description: Jaringan Layer-2 Ethereum Base dan Arbitrum merilis peta jalan 2027 untuk dompet tahan kuantum: Base membentuk kelompok kerja 33 anggota untuk kuartal I 2027 dan Arbitrum mengusulkan pembaruan kunci tanpa mengganti alamat.
+og_description: Base membentuk kelompok 33 anggota untuk akun pascakuantum pada kuartal I 2027, sementara Arbitrum mengusulkan pembaruan kunci yang mempertahankan alamat dompet lama.
+label: Keamanan
+summary: Dua jaringan Layer-2 terbesar Ethereum, Base dan Arbitrum, memaparkan rencana perlindungan dompet kripto terhadap ancaman kuantum pada 2027. Base menggandeng 33 anggota pendiri termasuk Ledger, Uniswap, dan Aave, sedangkan Arbitrum mengusulkan Frame Transactions tanpa mengganti alamat.
+===
+
+Dua jaringan penskalaan terbesar Ethereum, <strong>Base</strong> dan <strong>Arbitrum</strong>, merilis peta jalan teknis untuk melindungi dompet kripto dari potensi serangan komputer kuantum pada 2027. Seperti dilaporkan [Decrypt](L1) pada 19 Desember 2026 bersama pengumuman resmi [Base](L2) dan [Offchain Labs](L3), kedua tim ingin dompet serta aplikasi siap jauh sebelum komputer kuantum mampu membobol tanda tangan digital saat ini.
+
+Setiap kali pengguna mengirim ether atau menyetujui pertukaran token, dompet menghasilkan tanda tangan kriptografi kurva eliptik. Komputer kuantum yang cukup kuat suatu hari dapat membalikkan kunci publik untuk memperoleh kunci privat. Kedua jaringan menegaskan belum ada serangan publik yang mampu melakukan hal itu hari ini, tetapi persiapan dipercepat.
+
+!takeaways
+- Base yang dikembangkan Coinbase meluncurkan Kelompok Kerja Pascakuantum berisi 33 anggota pendiri, termasuk Coinbase, Ledger, Uniswap, Aave, Fireblocks, dan Phantom, mulai Januari 2027.
+- Base menargetkan kuartal I 2027 untuk dukungan akun pascakuantum berbasis tanda tangan standar NIST AS, serta pertengahan 2027 untuk infrastruktur inti lainnya.
+- Offchain Labs menerbitkan peta jalan Arbitrum 2027 tahan kuantum dan AI (PQAI), dengan beberapa pembaruan siap pada paruh pertama 2027 dan memerlukan persetujuan Arbitrum DAO.
+- Arbitrum berencana memakai Frame Transactions bersama pembaruan Hegota Ethereum agar pengguna bisa mendaftarkan kunci baru tanpa mengganti alamat atau memindahkan saldo.
+- Tidak ada tindakan yang perlu dilakukan pengguna hari ini; Base mengingatkan bahwa pihak yang mencatut imbauan NSA untuk meminta frasa pemulihan atau transfer ke alamat "tahan kuantum" adalah penipu.
+
+!figure:compare
+
+## Kelompok kerja 33 anggota Base bidik kuartal I 2027
+
+Inisiatif Base berfokus pada koordinasi ekosistem. Sekalipun dompet sudah mendukung tanda tangan standar NIST, kontrak pintar untuk perdagangan dan pembayaran tetap harus mengenalinya, padahal banyak kontrak saat ini mengasumsikan format dan ukuran tetap.
+
+Base menghimpun 33 anggota pendiri dari penyedia dompet, bursa, protokol DeFi, dan infrastruktur, termasuk Ledger, Uniswap, Aave, Alchemy, Morpho, Rainbow, Phantom, Pyth, dan Coinbase. Anggota akan mengaudit ketergantungan tanda tangan hingga akhir Januari, menguji alur transaksi normal di testnet Base, lalu menyelaraskan peluncuran di mainnet.
+
+## Rencana Arbitrum: kunci baru dengan alamat yang sama
+
+Offchain Labs merancang peta jalan 2027 Arbitrum terhadap komputer kuantum sekaligus kriptoanalisis berbantuan AI (PQAI). Langkah awal yang sedang dikerjakan adalah memutakhirkan multisig Dewan Keamanan Arbitrum tanpa memerlukan tindakan pengguna.
+
+Untuk akun biasa, Offchain Labs mengusulkan <strong>Frame Transactions</strong> selaras dengan pembaruan Hegota Ethereum. Pengguna cukup mendaftarkan kunci pascakuantum baru lewat aplikasi dompet sambil mempertahankan alamat serta saldo lama. Karena tanda tangan pascakuantum berukuran lebih besar, Offchain Labs juga meneliti kompresi kumpulan tanda tangan menjadi satu bukti kriptografi agar biaya data Ethereum tetap terkendali. Perubahan Arbitrum One tetap menunggu persetujuan DAO.
+
+!figure:safety
+
+!mid_cta
+
+## Yang perlu dilakukan pengguna kripto hari ini
+
+Pesan utama bagi pemula dan pemegang jangka panjang sangat jelas: <strong>tidak perlu melakukan apa pun hari ini</strong>. Anda tidak perlu memindahkan koin atau membuat dompet baru.
+
+Base secara khusus memperingatkan agar mengabaikan situs atau pesan yang menyebut imbauan NSA untuk meminta frasa pemulihan atau menyuruh transfer ke alamat "aman kuantum", karena itu adalah penipuan. Pemula yang tidak ingin mengurus pembaruan dompet mandiri dapat menggunakan bursa teregulasi seperti [Coinbase](REF) yang menangani pembaruan keamanan kustodian secara langsung.
+
+!soft: Mengikuti perkembangan keamanan pascakuantum? Baca ulasan kami tentang [proposal peningkatan kuantum Waystone dari pengembang Bitcoin](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

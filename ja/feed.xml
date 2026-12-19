@@ -5,7 +5,7 @@
     <link>https://plainbtc.com/ja/</link>
     <description>初心者向けに、やさしい言葉でお届けするビットコイン＆暗号資産ニュース</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>日銀が31年ぶり高水準の1.5%へ利上げ、ビットコインは4万4000ドル割れ・ETF流出は11.5億ドルに</title>
@@ -1702,6 +1702,22 @@
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>規制</category>
       <description>米国証券取引委員会（SEC）企業財務局の職員は2026年12月18日、Equinitiトークン化プログラムに対するノーアクションレターを発出しました。発行体は新たな証券法登録を行わずに既存の適格株式を従来の帳簿記録とブロックチェーントークンの間で形式変換でき、Bullishの42億ドル規模のEquiniti買収とDigital Share Bridge構想を後押しします。</description>
+    </item>
+    <item>
+      <title>BaseとArbitrum、2027年に向けた暗号資産ウォレットの耐量子化計画を発表</title>
+      <link>https://plainbtc.com/ja/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>イーサリアム主要L2のBaseとArbitrumが、2027年に向けた耐量子ウォレット計画を明らかにしました。BaseはLedgerやUniswap、Aaveなど33団体で作業部会を設立し、ArbitrumはFrame Transactionsで既存アドレスを維持した移行を提案しています。</description>
+    </item>
+    <item>
+      <title>Gala Gamesのブリッジ攻撃で約450万ドル流出、約1,880億GALAが不正発行</title>
+      <link>https://plainbtc.com/ja/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>2026年12月19日公開のオンチェーン分析によると、18日に攻撃者がGala GamesのSolanaとEthereumのブリッジから約450万ドル（約3,000 ETH）を流出させ、約1,880億GALAを不正発行し、他トークン約250万ドル分を引き出してTornado Cashへ送金しました。</description>
     </item>
   </channel>
 </rss>

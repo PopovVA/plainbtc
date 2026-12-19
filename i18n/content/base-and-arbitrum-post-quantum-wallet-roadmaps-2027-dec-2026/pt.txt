@@ -1,0 +1,48 @@
+title: Base e Arbitrum revelam planos de 2027 para proteger carteiras cripto contra computacao quantica
+page_title: Base e Arbitrum revelam planos pos-quanticos para 2027
+description: As redes de camada 2 do Ethereum Base e Arbitrum publicaram roadmaps para 2027 com carteiras resistentes a ataques quanticos: a Base reuniu 33 membros para o 1o trimestre e a Arbitrum propoe manter o mesmo endereco.
+og_description: A Base criou um grupo de 33 membros para contas pos-quanticas no 1o trimestre de 2027 e a Arbitrum propos atualizacoes que preservam o endereco atual da carteira.
+label: Seguranca
+summary: Duas das maiores redes de camada 2 do Ethereum, Base e Arbitrum, detalharam planos para carteiras cripto resistentes a computacao quantica em 2027. A Base reuniu 33 membros fundadores como Ledger, Uniswap e Aave, enquanto a Arbitrum propoe Frame Transactions para trocar chaves sem mudar de endereco.
+===
+
+Duas das principais redes de escalabilidade do Ethereum, <strong>Base</strong> e <strong>Arbitrum</strong>, divulgaram roteiros tecnicos para proteger carteiras cripto contra futuros ataques de computacao quantica em 2027. Segundo reportagem da [Decrypt](L1) de 19 de dezembro de 2026 e anuncios oficiais da [Base](L2) e da [Offchain Labs](L3), ambas querem preparar carteiras e aplicativos antes que maquinas quanticas ameacem as assinaturas digitais atuais.
+
+Sempre que um usuario envia ether ou aprova uma troca, a carteira cria uma assinatura criptografica de curva eliptica. No futuro, um computador quantico potente o suficiente poderia derivar a chave privada a partir de uma chave publica exposta. As duas equipes ressaltaram que nao existe nenhum ataque publico capaz disso hoje, mas aceleraram a preparacao.
+
+!takeaways
+- A Base, criada pela Coinbase, lancou um Grupo de Trabalho Pos-Quantico com 33 membros fundadores, incluindo Coinbase, Ledger, Uniswap, Aave, Fireblocks e Phantom, com inicio em janeiro de 2027.
+- A Base mira o primeiro trimestre de 2027 para contas pos-quanticas com assinaturas padronizadas pelo NIST dos EUA e meados de 2027 para o restante da infraestrutura central.
+- A Offchain Labs publicou o roadmap 2027 da Arbitrum contra ameacas quanticas e de IA (PQAI), prevendo varias entregas no primeiro semestre mediante aprovacao da DAO da Arbitrum.
+- A Arbitrum planeja usar Frame Transactions junto a atualizacao Hegota do Ethereum para que usuarios registrem uma nova chave sem mudar de endereco nem transferir saldos.
+- Nenhuma rede pede que usuarios movam fundos hoje; a Base alertou que pedidos de frase-semente ou transferencias para enderecos "seguros contra quantica" citando a NSA sao golpes.
+
+!figure:compare
+
+## Grupo de 33 membros da Base mira o 1o trimestre de 2027
+
+A iniciativa da Base prioriza a coordenacao de todo o ecossistema. Mesmo que uma carteira gere assinaturas padronizadas pelo NIST, os contratos inteligentes de trocas e pagamentos precisam reconhece-las, e muitos hoje esperam um formato e tamanho fixos.
+
+Para superar isso, a Base reuniu 33 membros fundadores entre carteiras, corretoras, protocolos DeFi e provedores de infraestrutura, como Ledger, Uniswap, Aave, Alchemy, Morpho, Rainbow, Phantom, Pyth e Coinbase. Os participantes devem mapear dependencias ate o fim de janeiro, testar fluxos reais na testnet da Base e alinhar o lancamento na mainnet.
+
+## Plano da Arbitrum: novas chaves sem trocar de endereco
+
+A Offchain Labs estruturou seu roteiro 2027 contra computadores quanticos e criptoanalise assistida por IA (PQAI). O primeiro passo ja em andamento e atualizar o multisig do Conselho de Seguranca da Arbitrum, sem exigir nenhuma acao dos usuarios.
+
+Para contas comuns, a Arbitrum propoe adotar <strong>Frame Transactions</strong> em sintonia com a atualizacao Hegota do Ethereum. O recurso permite registrar uma nova chave pos-quantica mantendo exatamente o mesmo endereco e os mesmos saldos. Como assinaturas pos-quanticas ocupam mais espaco, a Offchain Labs tambem pesquisa compactar lotes de assinaturas em uma unica prova criptografica para conter custos no Ethereum. Mudancas na Arbitrum One dependerao de votacao da DAO.
+
+!figure:safety
+
+!mid_cta
+
+## O que os usuarios devem fazer agora
+
+Para usuarios comuns, a orientacao e direta: <strong>nao e preciso fazer nada hoje</strong>. Nao ha necessidade de trocar de carteira nem transferir moedas.
+
+A Base alertou expressamente para ignorar sites ou mensagens que citem um alerta da NSA para pedir frases de recuperacao ou transferencias a enderecos "seguros contra quantica", pois sao golpes. Iniciantes que preferem nao cuidar de atualizacoes de autocustodia podem utilizar plataformas reguladas como a [Coinbase](REF), onde a seguranca de custodia e atualizada pela propria plataforma.
+
+!soft: Acompanhando a corrida pos-quantica? Leia nossa materia sobre [a proposta Waystone dos desenvolvedores do Bitcoin para protecao quantica](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

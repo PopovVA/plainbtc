@@ -1,0 +1,48 @@
+title: Base and Arbitrum unveil 2027 plans to quantum-proof crypto wallets
+page_title: Base and Arbitrum unveil 2027 plans to quantum-proof wallets
+description: Ethereum Layer-2 networks Base and Arbitrum published 2027 roadmaps for quantum-resistant wallets, with Base launching a 33-member working group for Q1 2027 accounts and Arbitrum proposing key upgrades that keep existing addresses.
+og_description: Base formed a 33-member working group targeting Q1 2027 post-quantum accounts, while Arbitrum proposed H1 2027 upgrades that let users keep their existing wallet addresses.
+label: Security
+summary: Two of Ethereum's largest Layer-2 networks, Coinbase-developed Base and Offchain Labs' Arbitrum, outlined plans for quantum-resistant crypto wallets in 2027. Base recruited 33 founding members including Ledger, Uniswap, and Aave to target Q1 2027 account support, while Arbitrum proposed Frame Transactions so users can register post-quantum keys without changing wallet addresses.
+===
+
+Two of Ethereum's biggest scaling networks, <strong>Base</strong> and <strong>Arbitrum</strong>, have laid out competing technical roadmaps to shield everyday crypto wallets from future quantum computing attacks in 2027. As reported by [Decrypt](L1) on Dec. 19, 2026 alongside official announcements from [Base](L2) and [Offchain Labs](L3), both teams want wallet providers and decentralized apps to prepare well before any quantum machine can threaten today's digital signatures.
+
+Every time someone sends ether or approves a token swap, their wallet creates an elliptic-curve cryptographic signature to prove they authorized the transaction. A sufficiently powerful quantum computer could eventually work backward from an exposed public key to derive the private key and forge signatures. Both teams stressed that no publicly disclosed breakthrough can do that today, but accelerating research has pushed networks across Bitcoin and Ethereum to move timelines forward.
+
+!takeaways
+- Coinbase-developed Base launched a Post-Quantum Working Group with 33 founding members, including Coinbase, Ledger, Uniswap, Aave, Fireblocks, and Phantom, kicking off in January 2027.
+- Base targets Q1 2027 for post-quantum account support using signatures standardized by the U.S. National Institute of Standards and Technology (NIST), with core infrastructure upgrades planned by mid-2027.
+- Offchain Labs published Arbitrum's proposed 2027 post-quantum and AI-resistant (PQAI) roadmap, aiming to have several upgrades ready in the first half of 2027 subject to Arbitrum DAO approval.
+- Arbitrum plans to use Frame Transactions alongside Ethereum's upcoming Hegota upgrade so users can register a new post-quantum signing key while keeping their existing wallet address and balances.
+- Neither network is asking users to move funds today, and Base warned that anyone citing an NSA advisory to request seed phrases or transfers to a "quantum-safe" address is running a scam.
+
+!figure:compare
+
+## Base's 33-member working group targets Q1 2027
+
+Base's initiative focuses on ecosystem coordination because quantum-resistant wallets cannot work in isolation. Even if a hardware or mobile wallet can generate a new NIST-standardized signature, every smart contract handling a swap, loan, or checkout still has to verify it, and many existing contracts assume signatures have a fixed format and byte size.
+
+To solve that bottleneck, Base assembled 33 founding members spanning wallets, exchanges, DeFi protocols, bridges, and infrastructure providers, including Ledger, Uniswap, Aave, Alchemy, Morpho, Rainbow, Phantom, Pyth, and Coinbase. Under the timeline published on Base's blog, working group members aim to audit their signature dependencies by the end of January, test everyday flows (such as canceled checkouts and dropped connections) on Base testnet, and coordinate support around mainnet rollout.
+
+## Arbitrum's plan: new keys without changing your address
+
+Offchain Labs, the core developer behind Arbitrum, framed its 2027 roadmap around both quantum computers and frontier AI-assisted cryptanalysis (calling the effort post-quantum and AI-resistant, or PQAI). Engineering work is already underway to upgrade the Arbitrum Security Council's smart-contract multisig first, which requires no action from everyday users.
+
+For regular Arbitrum accounts, Offchain Labs proposes introducing <strong>Frame Transactions</strong> in step with Ethereum's upcoming Hegota upgrade. That design lets an account define its own transaction-verification rules, allowing users to register a new post-quantum signing key through their wallet software while keeping the exact same wallet address and token balances. Because post-quantum signatures take up significantly more data than current signatures, Offchain Labs is also researching ways to compress batches of signatures into a single cryptographic proof so Ethereum data-posting fees stay manageable. Any protocol changes to Arbitrum One will still require approval from the Arbitrum DAO.
+
+!figure:safety
+
+!mid_cta
+
+## What everyday crypto users should do right now
+
+For beginners and long-term holders, the most important takeaway from both announcements is simple: <strong>do nothing today</strong>. You do not need to create a new wallet, move coins off Base or Arbitrum, or pay a service to "upgrade" your address.
+
+Scammers frequently exploit technical headlines to create fake urgency. Base specifically cautioned users to ignore any website, email, or direct message citing a recent National Security Agency (NSA) advisory to ask for a wallet's recovery phrase or tell you to transfer assets to a "quantum-safe" address. Official migration steps in 2027 will come directly through your wallet software and official network channels. If you are just getting started with bitcoin or ether and prefer not to manage self-custody upgrades yourself, using a regulated U.S. exchange such as [Coinbase](REF) means the platform handles underlying custody security updates on its side.
+
+!soft: Following the broader post-quantum race? Read our breakdown of [Bitcoin developers' Waystone quantum upgrade proposal](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

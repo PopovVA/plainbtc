@@ -1,0 +1,48 @@
+title: Base y Arbitrum presentan planes para blindar billeteras cripto contra ataques cuanticos en 2027
+page_title: Base y Arbitrum presentan planes poscuanticos para 2027
+description: Las redes de capa 2 de Ethereum Base y Arbitrum publicaron hojas de ruta para 2027 con billeteras resistentes a computacion cuantica: Base reune 33 miembros para el primer trimestre y Arbitrum propone mantener la misma direccion.
+og_description: Base formo un grupo de 33 miembros para cuentas poscuanticas en el primer trimestre de 2027 y Arbitrum propuso actualizar claves sin cambiar la direccion de billetera.
+label: Seguridad
+summary: Dos de las mayores redes de capa 2 de Ethereum, Base y Arbitrum, presentaron planes para proteger billeteras cripto contra ataques cuanticos en 2027. Base sumo a 33 miembros fundadores como Ledger, Uniswap y Aave, mientras Arbitrum propone Frame Transactions para conservar la misma direccion.
+===
+
+Dos de las principales redes de escalado de Ethereum, <strong>Base</strong> y <strong>Arbitrum</strong>, presentaron hojas de ruta tecnicas para proteger las billeteras cripto frente a futuros ataques cuanticos en 2027. Segun informo [Decrypt](L1) el 19 de diciembre de 2026 junto con anuncios oficiales de [Base](L2) y [Offchain Labs](L3), ambos equipos buscan preparar billeteras y aplicaciones antes de que las computadoras cuanticas amenacen las firmas digitales actuales.
+
+Cada vez que alguien envia ether o aprueba un intercambio, su billetera genera una firma criptografica de curva eliptica. En el futuro, una computadora cuantica lo bastante potente podria deducir la clave privada desde una clave publica expuesta. Ambas redes subrayaron que hoy no existe ningun ataque publico capaz de lograrlo, pero prefieren adelantar la transicion.
+
+!takeaways
+- Base, desarrollada por Coinbase, lanzo un Grupo de Trabajo Poscuantico con 33 miembros fundadores, incluidos Coinbase, Ledger, Uniswap, Aave, Fireblocks y Phantom, que arrancara en enero de 2027.
+- Base apunta al primer trimestre de 2027 para cuentas poscuanticas con firmas estandarizadas por el NIST estadounidense y a mediados de 2027 para su infraestructura central.
+- Offchain Labs publico la hoja de ruta 2027 de Arbitrum contra amenazas cuanticas y de IA (PQAI), con varias mejoras previstas para el primer semestre sujetas a aprobacion de la DAO de Arbitrum.
+- Arbitrum propone Frame Transactions junto con la actualizacion Hegota de Ethereum para registrar una nueva clave poscuantica sin cambiar de direccion ni mover fondos.
+- Ninguna red pide mover fondos hoy; Base advirtio que cualquiera que cite un aviso de la NSA para pedir frases semilla o envios a una direccion "cuanticamente segura" es un estafador.
+
+!figure:compare
+
+## El grupo de 33 miembros de Base apunta al primer trimestre de 2027
+
+El plan de Base prioriza la coordinacion de todo el ecosistema. Aunque una billetera pueda generar firmas estandarizadas por el NIST, los contratos inteligentes que procesan pagos o intercambios deben reconocerlas, y muchos esperan firmas con formato y tamano fijos.
+
+Por ello, Base reunio a 33 miembros fundadores entre billeteras, exchanges, protocolos DeFi e infraestructura, incluidos Ledger, Uniswap, Aave, Alchemy, Morpho, Rainbow, Phantom, Pyth y Coinbase. Los participantes revisaran sus dependencias antes de fin de enero, probaran flujos cotidianos en la red de pruebas de Base y coordinaran el despliegue en la red principal.
+
+## El enfoque de Arbitrum: nueva clave con la misma direccion
+
+Offchain Labs enfoco su hoja de ruta 2027 tanto contra computadoras cuanticas como contra criptoanalisis asistido por IA (PQAI). El primer paso ya en marcha es actualizar el contrato multifirma del Consejo de Seguridad de Arbitrum, sin requerir ninguna accion de los usuarios.
+
+Para las cuentas comunes, Arbitrum propone incorporar <strong>Frame Transactions</strong> junto con la actualizacion Hegota de Ethereum. Asi, cada usuario podra registrar una nueva clave poscuantica desde su billetera manteniendo exactamente la misma direccion y sus saldos. Como estas firmas ocupan mas espacio, Offchain Labs tambien investiga como comprimir lotes de firmas en una sola prueba criptografica para mantener bajos los costos de datos en Ethereum. Los cambios en Arbitrum One deberan ser aprobados por la DAO.
+
+!figure:safety
+
+!mid_cta
+
+## Que deben hacer los usuarios ahora
+
+Para los usuarios cotidianos, el mensaje de ambas redes es claro: <strong>no hace falta hacer nada hoy</strong>. No hay que crear otra billetera ni transferir fondos.
+
+Base advirtio especificamente contra sitios o mensajes que citen un aviso reciente de la NSA para pedir frases de recuperacion o sugerir envios a direcciones "seguras contra la cuantica": se trata de estafas. Quienes recien empiezan y prefieren no gestionar actualizaciones de autocustodia pueden operar en plataformas reguladas como [Coinbase](REF), donde la custodia se actualiza del lado de la plataforma.
+
+!soft: Sigues la carrera poscuantica? Lee nuestro analisis sobre [la propuesta Waystone de los desarrolladores de Bitcoin para proteccion cuantica](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

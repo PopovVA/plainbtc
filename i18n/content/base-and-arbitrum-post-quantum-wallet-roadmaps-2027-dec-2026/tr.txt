@@ -1,0 +1,48 @@
+title: Base ve Arbitrum 2027'de kripto cuzdanlari kuantuma dayanikli hale getirme planlarini acikladi
+page_title: Base ve Arbitrum 2027 kuantum sonrasi cuzdan planlarini duyurdu
+description: Ethereum Katman-2 aglari Base ve Arbitrum 2027 kuantum direncli cuzdan yol haritalarini paylasti: Base ilk ceyrek icin 33 uyeli calisma grubu kurdu, Arbitrum ayni adresi korumayi oneriyor.
+og_description: Base, 2027 ilk ceyreginde kuantum sonrasi hesaplar icin 33 uyeli grup kurarken Arbitrum kullanicilarin mevcut cuzdan adreslerini koruyabilecegi guncellemeler onerdi.
+label: Guvenlik
+summary: Ethereum'un en buyuk iki Katman-2 agi Base ve Arbitrum, 2027'de kripto cuzdanlari kuantum saldirilarina karsi koruma planlarini acikladi. Base, Ledger, Uniswap ve Aave dahil 33 kurucu uye toplarken Arbitrum, adres degistirmeden anahtar yenilemeyi hedefliyor.
+===
+
+Ethereum'un en buyuk iki olcekleme agi <strong>Base</strong> ve <strong>Arbitrum</strong>, 2027 yilinda kripto cuzdanlarini gelecekteki kuantum bilgisayar saldirilarindan korumaya yonelik teknik yol haritalarini acikladi. [Decrypt](L1) tarafindan 19 Aralik 2026'da aktarilan haber ile [Base](L2) ve [Offchain Labs](L3) duyurularina gore her iki ekip de mevcut dijital imzalar tehdit altina girmeden once cuzdanlari ve uygulamalari hazirlamayi amacliyor.
+
+Bir kullanici ether gonderdiginde veya takas onayladiginda cuzdan eliptik egri imzasi uretir. Yeterince guclu bir kuantum bilgisayari ileride acik anahtardan ozel anahtara ulasabilir. Her iki ag da bugun bunu yapabilen kamuya acik bir saldiri olmadigini vurguladi ancak hazirliklari hizlandirdi.
+
+!takeaways
+- Coinbase gelistirmesi Base, Ocak 2027'de baslayacak ve Coinbase, Ledger, Uniswap, Aave, Fireblocks ile Phantom dahil 33 kurucu uyeden olusan Kuantum Sonrasi Calisma Grubu'nu duyurdu.
+- Base, ABD NIST standartli imzalarla 2027 ilk ceyreginde kuantum sonrasi hesap destegini, yil ortasina kadar da temel altyapi guncellemesini hedefliyor.
+- Offchain Labs, Arbitrum'un kuantum ve yapay zeka direncli (PQAI) 2027 yol haritasini paylasti; guncellemelerin bir kismi 2027 ilk yarisinda hazir olacak ve Arbitrum DAO onayina sunulacak.
+- Arbitrum, Ethereum'un Hegota guncellemesiyle birlikte Frame Transactions kullanarak kullanicilarin mevcut cuzdan adreslerini degistirmeden yeni anahtar tanimlamasini oneriyor.
+- Bugun fon tasimak gerekmiyor; Base, NSA uyarisini one surerek kurtarma ifadesi veya "kuantum guvenli" adrese transfer isteyenlerin dolandirici oldugunu vurguladi.
+
+!figure:compare
+
+## Base'in 33 uyeli calisma grubu 2027 ilk ceyregini hedefliyor
+
+Base'in plani tum ekosistemin uyumlu hareket etmesine odaklanir. Bir cuzdan NIST imzasi uretse bile takas veya odeme islemlerini yoneten akilli sozlesmelerin bunu dogrulamasi gerekir.
+
+Bu nedenle Base, Ledger, Uniswap, Aave, Alchemy, Morpho, Rainbow, Phantom, Pyth ve Coinbase dahil 33 kurucu uyeyi bir araya getirdi. Uyeler Ocak sonuna kadar imza bagimliliklarini belirleyecek, Base test aginda gunluk islem senaryolarini deneyecek ve ana ag gecisini koordine edecek.
+
+## Arbitrum plani: ayni adres, yeni anahtar
+
+Offchain Labs, 2027 yol haritasini hem kuantum bilgisayarlara hem de yapay zeka destekli kriptoanalize (PQAI) karsi kurguladi. Ilk olarak Arbitrum Guvenlik Konseyi'nin coklu imza sozlesmesi guncelleniyor ve kullanicilarin islem yapmasi gerekmiyor.
+
+Bireysel hesaplar icin Arbitrum, Ethereum'un Hegota guncellemesiyle uyumlu <strong>Frame Transactions</strong> ozelligini oneriyor. Boylece kullanicilar mevcut adreslerini ve bakiyelerini koruyarak yeni bir kuantum sonrasi anahtar kaydedebilecek. Yeni imzalar daha fazla veri kapladigi icin Offchain Labs toplu imza sikistirma yontemleri uzerinde de calisiyor. Arbitrum One degisiklikleri DAO onayina tabi olacak.
+
+!figure:safety
+
+!mid_cta
+
+## Kullanicilar bugun ne yapmali
+
+Gunluk kripto kullanicilari icin mesaj acik: <strong>bugun hicbir islem yapmaniza gerek yok</strong>. Fonlarinizi tasimaniz veya yeni cuzdan acmaniz gerekmiyor.
+
+Base ozellikle NSA uyarisini gerekce gostererek kurtarma ifadesi isteyen veya "kuantum guvenli" adrese transfer talep eden site ve mesajlarin dolandiricilik oldugunu belirtti. Teknik cuzdan gecisleriyle ugrasmak istemeyen yeni baslayanlar, saklama guvenligi guncellemelerini kendi tarafinda yuruten [Coinbase](REF) gibi duzenlenmis borsalari kullanabilir.
+
+!soft: Kuantum sonrasi yarisini takip ediyor musunuz? [Bitcoin gelistiricilerinin Waystone kuantum guncelleme onerisine dair haberimizi](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) okuyun.
+
+!end_cta
+
+!disclosure

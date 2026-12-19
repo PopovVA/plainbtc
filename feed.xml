@@ -5,7 +5,7 @@
     <link>https://plainbtc.com/</link>
     <description>Plain-English Bitcoin &amp; crypto news for beginners</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Bank of Japan hikes rate to 31-year high of 1.5% as bitcoin slips below $44,000 and ETF outflows reach $1.15B</title>
@@ -1718,6 +1718,22 @@
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Regulation</category>
       <description>Staff at the U.S. Securities and Exchange Commission's Division of Corporation Finance issued a no-action letter on Dec. 18, 2026 for the Equiniti Tokenization Program. The response clears issuers to reformat existing eligible shares between traditional book-entry records and blockchain tokens without registering the conversion as a new securities offering, supporting Bullish's Digital Share Bridge ahead of its $4.2 billion Equiniti acquisition.</description>
+    </item>
+    <item>
+      <title>Base and Arbitrum unveil 2027 plans to quantum-proof crypto wallets</title>
+      <link>https://plainbtc.com/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Two of Ethereum's largest Layer-2 networks, Coinbase-developed Base and Offchain Labs' Arbitrum, outlined plans for quantum-resistant crypto wallets in 2027. Base recruited 33 founding members including Ledger, Uniswap, and Aave to target Q1 2027 account support, while Arbitrum proposed Frame Transactions so users can register post-quantum keys without changing wallet addresses.</description>
+    </item>
+    <item>
+      <title>Gala Games bridge exploit drains $4.5 million after attacker mints nearly 188 billion GALA</title>
+      <link>https://plainbtc.com/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Onchain analysis published Dec. 19, 2026 shows a hacker drained an estimated $4.5 million (about 3,000 ETH) from Gala Games' Solana and Ethereum bridges on Friday, minting nearly 188 billion GALA and withdrawing $2.5 million in other tokens before routing funds into Tornado Cash. An independent security researcher also flagged onchain links that may connect the attack to November's $2 million Fusionist bridge hack.</description>
     </item>
   </channel>
 </rss>
