@@ -1,0 +1,53 @@
+title: Pengembang Bitcoin usulkan pembaruan kuantum 'Waystone' dan hapus mekanisme Tripwire
+page_title: Pengembang Bitcoin usulkan pembaruan kuantum Waystone
+description: Pengembang Bitcoin Pieter Wuille menerbitkan Waystone pada 17 Desember 2026, proposal kriptografi revisi dengan alamat P2MR bc1z, tanda tangan P-521 dan SHRINCS tanpa mekanisme Tripwire.
+og_description: Proposal revisi Waystone menggabungkan tanda tangan P-521 Schnorr dan SHRINCS pada alamat P2MR bc1z serta menghapus penghenti darurat Tripwire.
+label: Protokol
+summary: Pengembang Bitcoin Pieter Wuille menerbitkan rencana pembaruan kriptografi revisi bernama Waystone di Delving Bitcoin pada 17 Desember 2026. Draf ini menghapus mekanisme penonaktifan Tripwire setelah penolakan komunitas dan memberi pengguna opsi tanda tangan P-521 Schnorr, tanda tangan hash pascakuantum SHRINCS, atau kombinasi hibrida dalam jenis alamat P2MR baru.
+===
+
+Para pengembang Bitcoin merilis peta jalan revisi untuk memperkuat kriptografi jaringan terhadap komputer kuantum di masa depan. Dipublikasikan di [Delving Bitcoin](L1) pada 17 Desember 2026 oleh kontributor lama Bitcoin Core Pieter Wuille (dikenal sebagai sipa) dan diberitakan [CoinDesk](L2) serta [Decrypt](L3) pada 18 Desember, draf terbaru ini dinamai <strong>Waystone</strong>, yang diibaratkan Wuille seperti batu penanda di tepi jalan untuk menunjukkan arah dan jarak yang telah ditempuh.
+
+Perubahan paling penting adalah penghapusan <strong>Tripwire</strong>, mekanisme penonaktifan otomatis dari versi sebelumnya yang menuai penolakan kuat dari komunitas. Alih-alih memaksakan jalur pemutusan darurat ke dalam pembaruan inti, Waystone berfokus memberi pengembang dompet dan pemegang koin jalur lebih sederhana menuju tanda tangan yang lebih kuat saat ini, sambil memisahkan diskusi opsi penguncian sukarela ke pembahasan lain.
+
+!takeaways
+- Pieter Wuille menerbitkan proposal revisi Waystone di Delving Bitcoin pada 17 Desember 2026 dan menghapus mekanisme penonaktifan Tripwire setelah penolakan komunitas.
+- Waystone mengadaptasi draf BIP 360 Pay-to-Merkle-Root (P2MR) dengan alamat baru <code>bc1z</code> dan satu byte awalan kunci publik untuk memilih skema tanda tangan.
+- Opsi yang didukung mencakup tanda tangan Schnorr <code>secp521r1</code> (P-521, kunci 66 byte, tanda tangan 131 byte), tanda tangan hash pascakuantum SHRINCS (BIP 363), dan kombinasi hibrida.
+- Tanda tangan <code>secp256k1</code> mandiri dikecualikan dari P2MR, meski <code>secp256k1</code> masih dapat ditambahkan sebagai lapisan ekstra opsional.
+- Waystone masih berupa draf awal tanpa tanggal aktivasi dan memerlukan konsensus luas jaringan Bitcoin sebelum diterapkan di jaringan utama.
+
+!figure:architecture
+
+## Mengapa pengembang menghapus Tripwire
+
+Pada draf sebelumnya, pengembang khawatir pengguna yang berpindah ke kurva eliptik lebih besar <code>secp521r1</code> (P-521) akan bertahan di sana tanpa batas waktu meski perangkat keras kuantum berkembang lebih cepat dari perkiraan. Untuk mencegah ketergantungan jangka panjang hanya pada P-521, rancangan awal mengusulkan mekanisme "Tripwire" yang dapat menonaktifkan pengeluaran P-521 dan mewajibkan cabang cadangan SHRINCS.
+
+Pendekatan tersebut menghadapi skeptisisme besar dari para kontributor yang menilai aturan penonaktifan wajib akan membuat konsensus jauh lebih sulit dicapai. Dalam unggahan 17 Desember, Wuille mengakui bahwa migrasi kriptografi tidak dapat berjalan tanpa adopsi luas, lalu menghapus Tripwire sepenuhnya. Cabang cadangan SHRINCS kini bersifat opsional, sementara ide penguncian sukarela seperti Miner Lockdown atau SCRAM dapat dikaji secara terpisah.
+
+## Cara kerja Waystone di balik layar
+
+Saat ini Bitcoin melindungi transaksi dengan tanda tangan digital <code>secp256k1</code>. Komputer biasa tidak dapat memecahkannya, tetapi peneliti terus memperbarui perkiraan risiko komputer kuantum di masa depan terhadap kunci publik yang terekspos. Makalah 8 Desember dari Google Quantum AI dan KTH Royal Institute of Technology Swedia memperkirakan 13 komputer kuantum yang bekerja bersamaan dapat menurunkan kunci privat dari kunci publik yang terekspos dalam sekitar 21 detik, meskipun perangkat keras berskala itu belum ada.
+
+Waystone mengadaptasi draf BIP 360 (P2MR) dengan satu tipe daun skrip yang sesuai dengan opcode Tapscript saat ini (<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code>, dan <code>OP_CHECKSIGADD</code>) serta menambahkan satu byte awalan pada kunci publik. Pengguna mendapat empat pilihan utama:
+
+- <strong>P-521 Schnorr:</strong> kunci publik 66 byte dan tanda tangan 131 byte, menawarkan kurva eliptik lebih besar dengan ukuran transaksi ringkas agar mudah diadopsi dompet.
+- <strong>SHRINCS (BIP 363):</strong> tanda tangan pascakuantum berbasis hash yang hanya bertumpu pada SHA-256, dengan kunci publik 48 byte, tanda tangan stateless 5.777 byte, atau stateful 548 hingga 4.615 byte.
+- <strong>Hibrida P-521 plus SHRINCS:</strong> kunci dan tanda tangan gabungan di mana SHRINCS juga mencakup tanda tangan P-521.
+- <strong>Varian tambahan secp256k1:</strong> salah satu dari tiga opsi di atas dipadukan dengan tanda tangan <code>secp256k1</code> (BIP 340) saat ini sebagai lapisan tambahan, sementara <code>secp256k1</code> mandiri dikecualikan dari P2MR.
+
+!figure:comparison
+
+!mid_cta
+
+## Arti Waystone bagi pemegang Bitcoin sehari-hari
+
+Bagi pembeli pemula maupun pengguna harian, tidak ada yang berubah saat ini. Waystone adalah proposal teknis awal, bukan pembaruan jaringan aktif, sehingga alamat Bitcoin yang ada tetap bekerja normal. Bahkan jika spesifikasi rampung dan dompet menambahkan dukungan, aktivasi soft fork Bitcoin biasanya membutuhkan waktu berbulan-bulan atau bertahun-tahun.
+
+Namun, proposal ini menunjukkan komunitas protokol Bitcoin aktif menyiapkan jalur pascakuantum yang realistis tanpa menunggu perangkat keras kuantum hadir. Pemula yang membeli bitcoin melalui platform teregulasi seperti [Coinbase](REF) atau menyimpannya di dompet kustodi mandiri tidak perlu memindahkan dana hari ini karena Waystone, walau menghindari penggunaan ulang alamat tetap menjadi kebiasaan baik karena menjaga kunci publik tersembunyi hingga koin dibelanjakan.
+
+!soft: Baru belajar mengelola kunci sendiri? Baca panduan kami tentang [dompet kustodian versus kustodi mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

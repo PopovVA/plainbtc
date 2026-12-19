@@ -1,0 +1,53 @@
+title: Les developpeurs Bitcoin proposent 'Waystone', une mise a niveau post-quantique sans coupe-circuit Tripwire
+page_title: Les developpeurs Bitcoin proposent Waystone contre le risque quantique
+description: Le developpeur Bitcoin Pieter Wuille a publie Waystone le 17 decembre 2026, un projet revise utilisant des adresses P2MR bc1z avec P-521 et SHRINCS tout en supprimant le mecanisme Tripwire.
+og_description: La proposition revisee Waystone associe signatures P-521 Schnorr et SHRINCS dans des adresses P2MR bc1z et abandonne le coupe-circuit Tripwire.
+label: Protocole
+summary: Le developpeur Bitcoin Pieter Wuille a publie sur Delving Bitcoin le 17 decembre 2026 un plan revise de mise a niveau cryptographique baptise Waystone. Ce projet abandonne le mecanisme controverse de desactivation Tripwire apres des critiques de la communaute et permet de proteger les fonds avec des signatures P-521 Schnorr, des signatures post-quantiques SHRINCS ou des combinaisons hybrides dans un nouveau type d'adresse P2MR.
+===
+
+Les developpeurs de Bitcoin ont presente une feuille de route revisee pour renforcer la cryptographie du reseau face aux futurs ordinateurs quantiques. Publie sur [Delving Bitcoin](L1) le 17 decembre 2026 par le contributeur historique de Bitcoin Core Pieter Wuille (connu sous le pseudonyme sipa) et relaye par [CoinDesk](L2) et [Decrypt](L3) le 18 decembre, ce projet actualise porte le nom de <strong>Waystone</strong>, compare par Wuille a une borne au bord de la route indiquant le chemin et la distance parcourue.
+
+La modification la plus importante consiste a retirer <strong>Tripwire</strong>, un mecanisme de desactivation automatique issu d'une version precedente qui avait suscite de vives reserves. Plutot que d'imposer une coupure d'urgence dans la mise a niveau principale, Waystone vise a offrir aux portefeuilles et aux detenteurs une transition plus simple vers des signatures plus robustes des aujourd'hui, tout en laissant les options de verrouillage a des discussions separees.
+
+!takeaways
+- Pieter Wuille a publie la proposition revisee Waystone sur Delving Bitcoin le 17 decembre 2026, en retirant le mecanisme de desactivation Tripwire apres les critiques de la communaute.
+- Waystone adapte le projet BIP 360 de sorties Pay-to-Merkle-Root (P2MR) avec de nouvelles adresses <code>bc1z</code> et un octet de prefixe sur la cle publique indiquant le schema de signature.
+- Les options prises en charge comprennent les signatures Schnorr <code>secp521r1</code> (P-521, cles de 66 octets et signatures de 131 octets), les signatures post-quantiques SHRINCS basees sur le hachage (BIP 363) et des modes hybrides.
+- Les signatures <code>secp256k1</code> seules sont exclues de P2MR, mais <code>secp256k1</code> peut rester ajoutee comme couche supplementaire facultative.
+- Waystone demeure un avant-projet sans date d'activation et necessiterait un large consensus du reseau Bitcoin avant toute mise en oeuvre.
+
+!figure:architecture
+
+## Pourquoi les developpeurs ont abandonne Tripwire
+
+Dans le projet initial, les developpeurs craignaient que les utilisateurs migrant vers la courbe elliptique plus grande <code>secp521r1</code> (ou P-521) y restent indefiniment meme si le materiel quantique progressait plus vite que prevu. Pour eviter une dependance durable a la seule courbe P-521, la premiere version prevoyait un mecanisme « Tripwire » pouvant desactiver les depenses P-521 et imposer des branches de secours SHRINCS.
+
+Cette approche a rencontre un fort scepticisme chez des contributeurs estimant que des regles obligatoires de desactivation compliqueraient grandement le consensus. Dans sa publication du 17 decembre, Wuille a reconnu qu'une migration cryptographique ne peut aboutir sans large adoption et a retire Tripwire integralement. Les branches de secours SHRINCS deviennent facultatives, et des pistes de verrouillage volontaire comme Miner Lockdown ou SCRAM pourront etre etudiees separement.
+
+## Comment fonctionne Waystone
+
+Bitcoin protege aujourd'hui les transactions grace aux signatures numeriques <code>secp256k1</code>. Les ordinateurs classiques ne peuvent pas les casser, mais la recherche affine les estimations sur la menace que feraient peser de futures machines quantiques sur les cles publiques exposees. Une etude du 8 decembre de Google Quantum AI et de l'Institut royal de technologie KTH de Suede a estime que 13 ordinateurs quantiques travaillant en parallele pourraient retrouver une cle privee a partir d'une cle publique exposee en environ 21 secondes, bien qu'un tel materiel n'existe pas encore.
+
+Waystone adapte le projet BIP 360 (P2MR) avec un type de feuille de script reprenant les opcodes actuels de Tapscript (<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code> et <code>OP_CHECKSIGADD</code>) et ajoute un octet de prefixe aux cles publiques pour designer le schema. Quatre options principales sont proposees :
+
+- <strong>P-521 Schnorr :</strong> cles publiques de 66 octets et signatures de 131 octets, offrant une courbe elliptique plus robuste avec des transactions compactes.
+- <strong>SHRINCS (BIP 363) :</strong> signatures post-quantiques basees sur le hachage reposant uniquement sur SHA-256, avec des cles publiques de 48 octets, des signatures sans etat de 5 777 octets ou avec etat de 548 a 4 615 octets.
+- <strong>Hybride P-521 plus SHRINCS :</strong> cles et signatures concatenees ou SHRINCS couvre egalement la signature P-521.
+- <strong>Variantes additives avec secp256k1 :</strong> chacune des trois options ci-dessus associee a la signature actuelle <code>secp256k1</code> (BIP 340) en couche supplementaire, tandis que <code>secp256k1</code> seule est exclue de P2MR.
+
+!figure:comparison
+
+!mid_cta
+
+## Ce que Waystone implique pour les detenteurs de Bitcoin
+
+Pour les acheteurs et debutants, rien ne change dans l'immediat. Waystone est une proposition technique preliminaire, pas une mise a jour active du reseau, et les adresses Bitcoin actuelles continuent de fonctionner normalement. Meme si les specifications aboutissent et que les portefeuilles les prennent en charge, l'activation d'un soft fork sur Bitcoin prend generalement des mois voire des annees d'examen.
+
+Cette demarche montre toutefois que les developpeurs du protocole affinent deja des trajectoires post-quantiques concretes sans attendre l'arrivee de machines quantiques. Les debutants qui achetent du bitcoin sur des plateformes regulees comme [Coinbase](REF) ou conservent leurs fonds en auto-garde n'ont aucune action urgente a effectuer aujourd'hui, meme si eviter la reutilisation d'adresses reste une bonne pratique durable car elle garde les cles publiques cachees jusqu'a la depense.
+
+!soft: Vous debutez avec vos propres cles ? Consultez notre guide sur les [portefeuilles avec garde contre auto-garde](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,28 @@
+{
+  "kind": "diagram",
+  "sources": [
+    {
+      "file": "Pieter Wuille (sipa), Waystone: Bitcoin cryptography upgrade proposal",
+      "license": "Facts cited",
+      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+      "credit": "Delving Bitcoin"
+    },
+    {
+      "file": "CoinDesk coverage of Waystone proposal",
+      "license": "Facts cited",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "credit": "CoinDesk"
+    }
+  ],
+  "note": "Editorial technical architecture graphic by PlainBTC from cited sources; no logos or photos.",
+  "slug": "bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026",
+  "generated": "2026-12-19T00:10Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

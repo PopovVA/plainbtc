@@ -1,0 +1,53 @@
+title: Bitcoin gelistiricileri 'Waystone' kuantum yukseltme onerisini sundu ve Tripwire kapatmasini kaldirdi
+page_title: Bitcoin gelistiricileri Waystone kuantum yukseltme onerisini sundu
+description: Bitcoin gelistiricisi Pieter Wuille, 17 Aralik 2026'da P2MR bc1z adresleriyle P-521 ve SHRINCS imzalarini destekleyen ve Tripwire mekanizmasini kaldiran Waystone onerisini yayimladi.
+og_description: Revize edilen Waystone onerisi, P2MR bc1z adreslerinde P-521 Schnorr ve SHRINCS imzalarini birlestiriyor ve Tripwire kapatmasini birakiyor.
+label: Protokol
+summary: Bitcoin gelistiricisi Pieter Wuille, 17 Aralik 2026'da Delving Bitcoin'de Waystone adli revize kriptografi yukseltme planini yayimladi. Taslak, topluluk tepkisinin ardindan tartismali Tripwire devre disi birakma mekanizmasini kaldiriyor ve kullanicilara yeni P2MR adres turu altinda P-521 Schnorr, kuantum sonrasi SHRINCS veya hibrit imzalar sunuyor.
+===
+
+Bitcoin gelistiricileri, agin kriptografisini gelecekteki kuantum bilgisayarlara karsi guclendirmek icin revize edilmis bir yol haritasi paylasti. Uzun yillardir Bitcoin Core katkicisi olan Pieter Wuille (sipa) tarafindan 17 Aralik 2026'da [Delving Bitcoin](L1) uzerinde yayimlanan ve 18 Aralik'ta [CoinDesk](L2) ile [Decrypt](L3) tarafindan aktarilan yeni taslak <strong>Waystone</strong> adini tasiyor. Wuille bu ismi, yol kenarinda rotayi ve kat edilen mesafeyi gosteren bir tasa benzetti.
+
+En onemli degisiklik, onceki surumde topluluktan guclu tepki ceken otomatik devre disi birakma mekanizmasi <strong>Tripwire</strong>'in tamamen kaldirilmasi oldu. Cekirdek yukseltmeye zorunlu bir acil kapatma yolu eklemek yerine Waystone, cuzdan gelistiricilerine ve kullanicilara bugun daha guclu imzalara gecis icin daha basit bir yol sunmayi hedefliyor.
+
+!takeaways
+- Pieter Wuille, 17 Aralik 2026'da Delving Bitcoin'de revize Waystone onerisini yayimladi ve tepkiler uzerine onceki Tripwire devre disi birakma mekanizmasini kaldirdi.
+- Waystone, taslak BIP 360 Pay-to-Merkle-Root (P2MR) cikti turunu yeni <code>bc1z</code> adresleri ve imza semasini secen bir acik anahtar onek baytiyla uyarliyor.
+- Desteklenen secenekler arasinda <code>secp521r1</code> (P-521) Schnorr imzalari (66 bayt anahtar, 131 bayt imza), kuantum sonrasi SHRINCS ozet imzalari (BIP 363) ve hibrit kombinasyonlar yer aliyor.
+- Tek basina <code>secp256k1</code> imzalari P2MR disinda birakiliyor, ancak istege bagli ek katman olarak eklenebiliyor.
+- Waystone aktivasyon tarihi olmayan erken bir protokol taslagi olup ana ag degisikligi icin genis Bitcoin uzlasisi gerektiriyor.
+
+!figure:architecture
+
+## Gelistiriciler Tripwire'i neden kaldirdi
+
+Onceki taslakta gelistiriciler, daha buyuk eliptik egri <code>secp521r1</code> (P-521) secenegine gecen kullanicilarin kuantum donanimi beklenenden hizli gelisse bile uzun sure burada kalmasindan endise ediyordu. Yalnizca P-521'e uzun vadeli bagimliligi onlemek icin ilk tasarim, P-521 harcamasini devre disi birakabilen bir "Tripwire" ve zorunlu SHRINCS yedek dallari onermisti.
+
+Bu tasarim, zorunlu devre disi birakma kurallarinin uzlasiyi cok zorlastiracagini savunan katkicilardan guclu itiraz gordu. Wuille, 17 Aralik tarihli paylasiminda genis benimseme olmadan kriptografi gecisinin basarili olamayacagini belirterek Tripwire'i tamamen kaldirdi. SHRINCS yedek dallari artik istege bagli hale gelirken, Miner Lockdown veya SCRAM gibi gonullu kilitleme fikirleri ayri olarak tartisilabilecek.
+
+## Waystone teknik olarak nasil calisiyor
+
+Bitcoin su anda islemleri <code>secp256k1</code> dijital imzalariyla koruyor. Klasik bilgisayarlar bu imzalari kiramiyor, ancak arastirmacilar gelecekteki kuantum makinelerinin aciga cikmis acik anahtarlar uzerindeki riskini incelemeyi surduruyor. Google Quantum AI ve Isvec KTH Kraliyet Teknoloji Enstitusu tarafindan 8 Aralik'ta yayimlanan bir calisma, 13 kuantum bilgisayarin es zamanli calisarak aciga cikmis bir acik anahtardan ozel anahtari yaklasik 21 saniyede turetebilecegini tahmin etti; ancak bu olcekte donanim henuz mevcut degil.
+
+Waystone, taslak BIP 360'i (P2MR) mevcut Tapscript islem kodlariyla (<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code> ve <code>OP_CHECKSIGADD</code>) uyumlu tek bir betik yapragiyla uyarliyor ve acik anahtarlara sema belirleyen bir onek bayti ekliyor. Kullanicilara dort ana secenek sunuluyor:
+
+- <strong>P-521 Schnorr:</strong> 66 bayt acik anahtar ve 131 bayt imza ile daha buyuk eliptik egri ve kompakt islem boyutu.
+- <strong>SHRINCS (BIP 363):</strong> yalnizca SHA-256'ya dayanan kuantum sonrasi ozet imzalari; 48 bayt acik anahtar, 5.777 bayt durumsuz veya 548 ile 4.615 bayt arasi durumlu imza.
+- <strong>P-521 ve SHRINCS hibriti:</strong> SHRINCS imzasinin P-521 imzasini da kapsadigi birlesik anahtar ve imzalar.
+- <strong>Eklemeli secp256k1 varyantlari:</strong> yukaridaki uc secenekten herhangi birinin bugunku <code>secp256k1</code> (BIP 340) imzasiyla ek katman olarak birlestirilmesi; tek basina <code>secp256k1</code> ise P2MR'de yer almiyor.
+
+!figure:comparison
+
+!mid_cta
+
+## Waystone gunluk Bitcoin kullanicilari icin ne anlama geliyor
+
+Gunluk alicilar ve yeni baslayanlar icin hemen degisen bir sey yok. Waystone aktif bir ag yukseltmesi degil, erken asama bir teknik oneri; mevcut Bitcoin adresleri normal sekilde calismaya devam ediyor. Spesifikasyonlar tamamlansa ve cuzdan destegi eklense bile Bitcoin'de bir soft fork aktivasyonu genellikle aylar veya yillar suruyor.
+
+Yine de bu oneri, Bitcoin protokol toplulugunun kuantum donanimi ortaya cikmadan once pratik kuantum sonrasi cozumler gelistirdigini gosteriyor. [Coinbase](REF) gibi duzenlenmis platformlardan bitcoin alan veya kendi cuzdaninda saklayan kullanicilarin bugun Waystone nedeniyle fon tasimasina gerek yok; ancak adresleri tekrar kullanmamak, harcama anina kadar acik anahtarlari gizli tuttugu icin iyi bir uzun vadeli aliskanlik olmayi surduruyor.
+
+!soft: Kendi anahtarlarinizi yonetmeye yeni mi basliyorsunuz? [Emanet ve oz-saklama kripto cuzdanlari rehberimizi](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) okuyun.
+
+!end_cta
+
+!disclosure

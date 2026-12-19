@@ -1,0 +1,53 @@
+title: Bitcoin developers pitch 'Waystone' quantum upgrade proposal and drop Tripwire shutoff
+page_title: Bitcoin developers pitch 'Waystone' quantum upgrade proposal
+description: Bitcoin developer Pieter Wuille published Waystone on Dec. 17, 2026, a revised cryptography upgrade using P2MR bc1z addresses with P-521 and SHRINCS signatures while removing the controversial Tripwire shutoff.
+og_description: Bitcoin's revised Waystone proposal pairs P-521 Schnorr and SHRINCS post-quantum signatures in P2MR bc1z addresses and drops the earlier Tripwire shutoff.
+label: Protocol
+summary: Bitcoin developer Pieter Wuille published a revised cryptography upgrade plan called Waystone on Delving Bitcoin on Dec. 17, 2026. The draft drops the controversial Tripwire disabling mechanism after community pushback and lets users secure coins with P-521 Schnorr signatures, post-quantum SHRINCS hash signatures, or hybrid combinations under a new P2MR address type.
+===
+
+Bitcoin developers have unveiled a revised roadmap for strengthening the network's cryptography against future quantum computers. Posted on [Delving Bitcoin](L1) on Dec. 17, 2026 by longtime Bitcoin Core contributor Pieter Wuille (known online as sipa) and covered by [CoinDesk](L2) and [Decrypt](L3) on Dec. 18, the updated draft is named <strong>Waystone</strong>, which Wuille compared to a stone beside a road marking the route and how far the network has come.
+
+The most consequential revision is the removal of <strong>Tripwire</strong>, an automatic disabling mechanism from an earlier version of the plan that drew strong community pushback. Instead of forcing an emergency cutoff path into the core upgrade, Waystone focuses on giving wallet builders and holders a simpler path to stronger signatures today while leaving optional lockdown ideas for separate discussion later.
+
+!takeaways
+- Pieter Wuille published the revised Waystone proposal on Delving Bitcoin on Dec. 17, 2026, dropping the earlier Tripwire disabling mechanism after developer and community pushback.
+- Waystone adapts the draft BIP 360 Pay-to-Merkle-Root (P2MR) output type with new <code>bc1z</code> addresses and a public-key prefix byte selecting the signature scheme.
+- Supported options include <code>secp521r1</code> (P-521) Schnorr signatures (66-byte keys, 131-byte signatures), post-quantum SHRINCS hash-based signatures (BIP 363), and hybrid combinations.
+- Standalone <code>secp256k1</code> signatures are excluded from P2MR, though <code>secp256k1</code> can still be added as an optional extra layer.
+- Waystone is an early protocol draft with no activation date and would require broad Bitcoin network consensus before any mainnet change.
+
+!figure:architecture
+
+## Why developers dropped Tripwire
+
+In the earlier draft, developers worried that users who migrated to the larger elliptic curve <code>secp521r1</code> (also called P-521) might stay there indefinitely even if quantum hardware advanced faster than expected. To prevent long-term reliance on P-521 alone, the original design proposed a NUMS-spend "Tripwire" that could disable P-521 spending and require backup SHRINCS branches.
+
+That design met heavy skepticism from contributors who argued that mandatory disabling rules would make consensus much harder to reach. In the Dec. 17 post, Wuille acknowledged that a cryptography migration cannot succeed without broad adoption and removed Tripwire entirely. Backup SHRINCS branches are now optional rather than required, and opt-in lockdown concepts such as Miner Lockdown or SCRAM can be studied separately without holding up the core upgrade.
+
+## How Waystone works under the hood
+
+Bitcoin currently secures transactions with <code>secp256k1</code> digital signatures. Ordinary computers cannot break them, but researchers have continued refining estimates of how future quantum machines might threaten exposed public keys. A Dec. 8 paper from Google Quantum AI and Sweden's KTH Royal Institute of Technology estimated that 13 quantum computers working concurrently could derive a private key from an exposed public key in about 21 seconds, even though hardware of that scale does not yet exist.
+
+Waystone adapts draft BIP 360 (P2MR) with one script leaf type matching existing Tapscript opcodes (<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code>, and <code>OP_CHECKSIGADD</code>) and adds a prefix byte to public keys to identify the scheme. Users get four main options:
+
+- <strong>P-521 Schnorr:</strong> 66-byte public keys and 131-byte signatures, offering a larger elliptic curve with compact transaction sizes for easier wallet adoption.
+- <strong>SHRINCS (BIP 363):</strong> hash-based post-quantum signatures resting solely on SHA-256, with 48-byte public keys, 5,777-byte stateless signatures, or stateful signatures ranging from 548 to 4,615 bytes.
+- <strong>P-521 plus SHRINCS hybrid:</strong> concatenated keys and signatures where SHRINCS also covers the P-521 signature.
+- <strong>Additive secp256k1 variants:</strong> any of the three choices above paired with today's <code>secp256k1</code> (BIP 340) signature as an extra layer, while standalone <code>secp256k1</code> is excluded from P2MR.
+
+!figure:comparison
+
+!mid_cta
+
+## What Waystone means for everyday Bitcoin holders
+
+For everyday buyers and beginners, nothing changes immediately. Waystone is an early technical proposal, not an active network upgrade, and existing Bitcoin addresses continue working normally. Even if developers finalize specifications and wallet software adds support, activating a Bitcoin soft fork typically takes months or years of review and consensus building.
+
+Still, the proposal shows that Bitcoin's core protocol community is actively refining practical post-quantum paths rather than waiting for quantum hardware to arrive. Beginners buying bitcoin through regulated U.S. platforms such as [Coinbase](REF) or storing coins in self-custody wallets do not need to move funds because of Waystone today, though avoiding address reuse remains a good long-term habit because it keeps public keys hidden until coins are spent.
+
+!soft: New to holding your own keys? Read our guide on [custodial versus self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

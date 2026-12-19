@@ -1,0 +1,64 @@
+[
+  {
+    "id": "architecture",
+    "file": "diagram-waystone-p2mr-signature-options-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Diagram of the four Waystone P2MR signature options: P-521 Schnorr (66-byte key, 131-byte signature), SHRINCS BIP 363 (48-byte key, 548 to 4,615-byte stateful or 5,777-byte stateless signature), P-521 plus SHRINCS hybrid, and optional secp256k1 additive variants",
+      "es": "Diagrama de las cuatro opciones de firma P2MR de Waystone: P-521 Schnorr (clave de 66 bytes, firma de 131 bytes), SHRINCS BIP 363 (clave de 48 bytes, firma con estado de 548 a 4,615 bytes o sin estado de 5,777 bytes), hibrido P-521 mas SHRINCS y variantes opcionales con secp256k1",
+      "pt": "Diagrama das quatro opcoes de assinatura P2MR do Waystone: P-521 Schnorr (chave de 66 bytes, assinatura de 131 bytes), SHRINCS BIP 363 (chave de 48 bytes, assinatura com estado de 548 a 4.615 bytes ou sem estado de 5.777 bytes), hibrido P-521 mais SHRINCS e variantes opcionais com secp256k1",
+      "fr": "Schema des quatre options de signature P2MR de Waystone : P-521 Schnorr (cle de 66 octets, signature de 131 octets), SHRINCS BIP 363 (cle de 48 octets, signature de 548 a 4 615 octets avec etat ou 5 777 octets sans etat), hybride P-521 plus SHRINCS et variantes optionnelles avec secp256k1",
+      "de": "Diagramm der vier Waystone-P2MR-Signaturoptionen: P-521 Schnorr (66-Byte-Schluessel, 131-Byte-Signatur), SHRINCS BIP 363 (48-Byte-Schluessel, 548 bis 4.615 Byte zustandsbehaftet oder 5.777 Byte zustandslos), P-521-SHRINCS-Hybrid und optionale secp256k1-Varianten",
+      "ru": "Схема четырех вариантов подписи P2MR в предложении Waystone: P-521 Schnorr (ключ 66 байт, подпись 131 байт), SHRINCS BIP 363 (ключ 48 байт, подпись от 548 до 4615 байт или 5777 байт), гибрид P-521 и SHRINCS, а также опциональный слой secp256k1",
+      "tr": "Waystone P2MR dort imza secenegi semasi: P-521 Schnorr (66 bayt anahtar, 131 bayt imza), SHRINCS BIP 363 (48 bayt anahtar, 548 ile 4.615 bayt durumlu veya 5.777 bayt durumsuz imza), P-521 ve SHRINCS hibriti ile istege bagli secp256k1 katmani",
+      "id": "Diagram empat opsi tanda tangan P2MR Waystone: P-521 Schnorr (kunci 66 byte, tanda tangan 131 byte), SHRINCS BIP 363 (kunci 48 byte, tanda tangan stateful 548 hingga 4.615 byte atau stateless 5.777 byte), hibrida P-521 plus SHRINCS, dan varian tambahan secp256k1 opsional",
+      "ja": "WaystoneのP2MR署名オプション4種の図解：P-521 Schnorr（66バイト鍵、131バイト署名）、SHRINCS BIP 363（48バイト鍵、ステートフル548〜4,615バイトまたはステートレス5,777バイト）、P-521とSHRINCSのハイブリッド、任意のsecp256k1追加層",
+      "ko": "Waystone P2MR 서명 옵션 4가지 도표: P-521 Schnorr(66바이트 키, 131바이트 서명), SHRINCS BIP 363(48바이트 키, 상태 유지 548~4,615바이트 또는 무상태 5,777바이트), P-521 및 SHRINCS 하이브리드, 선택적 secp256k1 추가 계층"
+    },
+    "caption": {
+      "en": "Source: Pieter Wuille (sipa), Delving Bitcoin (Dec. 17, 2026)",
+      "es": "Fuente: Pieter Wuille (sipa), Delving Bitcoin (17 de dic. de 2026)",
+      "pt": "Fonte: Pieter Wuille (sipa), Delving Bitcoin (17 de dez. de 2026)",
+      "fr": "Source : Pieter Wuille (sipa), Delving Bitcoin (17 dec. 2026)",
+      "de": "Quelle: Pieter Wuille (sipa), Delving Bitcoin (17. Dez. 2026)",
+      "ru": "Источник: Питер Вюйле (sipa), Delving Bitcoin (17 дек. 2026)",
+      "tr": "Kaynak: Pieter Wuille (sipa), Delving Bitcoin (17 Ara 2026)",
+      "id": "Sumber: Pieter Wuille (sipa), Delving Bitcoin (17 Des 2026)",
+      "ja": "出典：Pieter Wuille（sipa）、Delving Bitcoin（2026年12月17日）",
+      "ko": "출처: Pieter Wuille(sipa), Delving Bitcoin(2026년 12월 17일)"
+    }
+  },
+  {
+    "id": "comparison",
+    "file": "comparison-earlier-draft-vs-waystone-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Comparison table between the earlier Bitcoin post-quantum draft and the revised Dec. 17, 2026 Waystone proposal showing Tripwire removal, optional SHRINCS backup, bc1z P2MR addresses, and exclusion of standalone secp256k1",
+      "es": "Tabla comparativa entre el borrador poscuantico anterior de Bitcoin y la propuesta revisada Waystone del 17 de diciembre de 2026, mostrando la eliminacion de Tripwire, el respaldo opcional SHRINCS, las direcciones bc1z P2MR y la exclusion de secp256k1 en solitario",
+      "pt": "Tabela comparativa entre o rascunho pos-quantico anterior do Bitcoin e a proposta revisada Waystone de 17 de dezembro de 2026, mostrando a remocao do Tripwire, backup SHRINCS opcional, enderecos bc1z P2MR e exclusao do secp256k1 isolado",
+      "fr": "Tableau comparatif entre l'ancien projet post-quantique de Bitcoin et la proposition revisee Waystone du 17 decembre 2026, montrant la suppression de Tripwire, la sauvegarde SHRINCS optionnelle, les adresses bc1z P2MR et l'exclusion de secp256k1 seul",
+      "de": "Vergleichstabelle zwischen dem frueheren Post-Quanten-Entwurf fuer Bitcoin und dem ueberarbeiteten Waystone-Vorschlag vom 17. Dezember 2026 mit Wegfall von Tripwire, optionalem SHRINCS-Backup, bc1z-P2MR-Adressen und Ausschluss von alleinigem secp256k1",
+      "ru": "Сравнительная таблица прежнего постквантового черновика Bitcoin и обновленного предложения Waystone от 17 декабря 2026 года: удаление Tripwire, необязательный резерв SHRINCS, адреса bc1z P2MR и исключение одиночного secp256k1",
+      "tr": "Onceki Bitcoin kuantum sonrasi taslagi ile 17 Aralik 2026 tarihli revize Waystone onerisinin karsilastirma tablosu: Tripwire'in kaldirilmasi, istege bagli SHRINCS yedegi, bc1z P2MR adresleri ve tek basina secp256k1'in dislanmasi",
+      "id": "Tabel perbandingan antara draf pascakuantum Bitcoin sebelumnya dan proposal revisi Waystone 17 Desember 2026 yang menunjukkan penghapusan Tripwire, cadangan SHRINCS opsional, alamat bc1z P2MR, dan pengecualian secp256k1 mandiri",
+      "ja": "従来のビットコイン耐量子草案と2026年12月17日の改訂提案Waystoneの比較表：Tripwire削除、SHRINCSバックアップ任意化、bc1z P2MRアドレス、secp256k1単独使用の除外",
+      "ko": "기존 비트코인 양자내성 초안과 2026년 12월 17일 개정 Waystone 제안 비교표: Tripwire 제거, SHRINCS 백업 선택화, bc1z P2MR 주소, 단독 secp256k1 제외"
+    },
+    "caption": {
+      "en": "Source: Delving Bitcoin (Dec. 17, 2026), CoinDesk, and Decrypt",
+      "es": "Fuente: Delving Bitcoin (17 de dic. de 2026), CoinDesk y Decrypt",
+      "pt": "Fonte: Delving Bitcoin (17 de dez. de 2026), CoinDesk e Decrypt",
+      "fr": "Source : Delving Bitcoin (17 dec. 2026), CoinDesk et Decrypt",
+      "de": "Quelle: Delving Bitcoin (17. Dez. 2026), CoinDesk und Decrypt",
+      "ru": "Источник: Delving Bitcoin (17 дек. 2026), CoinDesk и Decrypt",
+      "tr": "Kaynak: Delving Bitcoin (17 Ara 2026), CoinDesk ve Decrypt",
+      "id": "Sumber: Delving Bitcoin (17 Des 2026), CoinDesk, dan Decrypt",
+      "ja": "出典：Delving Bitcoin（2026年12月17日）、CoinDesk、Decrypt",
+      "ko": "출처: Delving Bitcoin(2026년 12월 17일), CoinDesk, Decrypt"
+    }
+  }
+]

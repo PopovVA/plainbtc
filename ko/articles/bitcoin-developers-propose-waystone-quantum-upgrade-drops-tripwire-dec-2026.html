@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.ad75349a4e.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (한국어)" href="/ko/feed.xml">
+  <title>비트코인 개발자들, 양자 대비 업그레이드 제안 'Waystone' 공개 | PlainBTC</title>
+  <meta name="description" content="비트코인 개발자 Pieter Wuille가 2026년 12월 17일 P2MR bc1z 주소와 P-521 및 SHRINCS 서명을 지원하고 논란이 된 Tripwire 기능을 제거한 개정 제안 Waystone을 발표했습니다.">
+  <link rel="canonical" href="https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 &#x27;Waystone&#x27; 공개">
+  <meta property="og:description" content="개정된 Waystone 제안은 P2MR bc1z 주소에서 P-521 Schnorr와 SHRINCS 양자내성 서명을 결합하며 기존 Tripwire 차단 기능을 삭제했습니다.">
+  <meta property="og:url" content="https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:section" content="프로토콜">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 &#x27;Waystone&#x27; 공개">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PlainBTCnews">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026-v2.jpg">
+  <meta name="twitter:title" content="비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 &#x27;Waystone&#x27; 공개">
+  <meta name="twitter:description" content="개정된 Waystone 제안은 P2MR bc1z 주소에서 P-521 Schnorr와 SHRINCS 양자내성 서명을 결합하며 기존 Tripwire 차단 기능을 삭제했습니다.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 'Waystone' 공개",
+    "name": "비트코인 개발자들, 양자 대비 업그레이드 제안 'Waystone' 공개 | PlainBTC",
+    "description": "비트코인 개발자 Pieter Wuille가 2026년 12월 17일 P2MR bc1z 주소와 P-521 및 SHRINCS 서명을 지원하고 논란이 된 Tripwire 기능을 제거한 개정 제안 Waystone을 발표했습니다.",
+    "datePublished": "2026-12-18T12:00:00+00:00",
+    "dateModified": "2026-12-18T12:00:00+00:00",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/PlainBTCnews"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026"
+    },
+    "url": "https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "프로토콜",
+    "isAccessibleForFree": true,
+    "inLanguage": "ko"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://plainbtc.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 'Waystone' 공개",
+        "item": "https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="메뉴">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ko/#articles">기사</a>
+        <a href="/ko/#guides">가이드</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="이 페이지에서" data-nl="새 글을 이메일로 받아보세요" data-nl-cta="구독하기" data-close="닫기">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ko/#articles">기사</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">프로토콜</div>
+        <h1>비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 'Waystone' 공개</h1>
+        <div class="meta">게시일 <time datetime="2026-12-18">2026년 12월 18일</time> · PlainBTC · 미국<span class="meta-read"> · 약 4분 소요</span></div>
+        <nav class="coin-chips" aria-label="시세"><a class="coin-chip" href="/ko/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">오늘의 비트코인 시세</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="공유">
+          <span class="share-label">공유</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Fbitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%93%A4%2C%20Tripwire%20%EC%B0%A8%EB%8B%A8%20%EA%B8%B0%EB%8A%A5%20%EB%BA%80%20%EC%96%91%EC%9E%90%20%EB%8C%80%EB%B9%84%20%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C%20%EC%A0%9C%EC%95%88%20%27Waystone%27%20%EA%B3%B5%EA%B0%9C" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Fbitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" data-copied="링크를 복사했습니다" aria-label="링크 복사" title="링크 복사" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026-v2.jpg" width="1200" height="630" alt="비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 &#x27;Waystone&#x27; 공개" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>비트코인 개발자들이 미래의 양자 컴퓨터에 대비해 네트워크 암호화를 강화하는 개정 로드맵을 내놓았습니다. 오랜 Bitcoin Core 기여자인 Pieter Wuille(sipa)가 2026년 12월 17일 <a href="https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" target="_blank" rel="noopener">Delving Bitcoin</a>에 게시하고 12월 18일 <a href="https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers" target="_blank" rel="noopener">CoinDesk</a>와 <a href="https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone" target="_blank" rel="noopener">Decrypt</a>가 보도한 새 초안의 이름은 <strong>Waystone</strong>입니다. Wuille는 길가에서 경로와 이동 거리를 알려 주는 이정표 돌에 빗대어 이름을 붙였습니다.</p>
+      <p>가장 큰 변화는 이전 초안에서 커뮤니티의 강한 반발을 샀던 자동 비활성화 장치 <strong>Tripwire</strong>의 삭제입니다. 핵심 업그레이드에 강제 차단 경로를 넣는 대신, Waystone은 지갑 개발자와 보유자가 오늘날 더 강력한 서명으로 쉽게 전환하도록 돕고 선택적 잠금 아이디어는 별도 논의로 넘겼습니다.</p>
+
+      <div class="takeaways">
+        <h2>핵심 요약</h2>
+        <ul>
+          <li>Pieter Wuille는 2026년 12월 17일 Delving Bitcoin에 개정 제안 Waystone을 공개하며 커뮤니티 반발을 부른 기존 Tripwire 비활성화 메커니즘을 제거했습니다.</li>
+          <li>Waystone은 초안 BIP 360의 Pay-to-Merkle-Root(P2MR) 출력 형식을 적용해 새로운 <code>bc1z</code> 주소와 서명 방식을 구분하는 공개키 접두사 바이트를 도입합니다.</li>
+          <li>지원 방식에는 <code>secp521r1</code>(P-521) Schnorr 서명(66바이트 키, 131바이트 서명), 양자내성 해시 서명 SHRINCS(BIP 363), 하이브리드 조합이 포함됩니다.</li>
+          <li>단독 <code>secp256k1</code> 서명은 P2MR에서 제외되지만, 선택적 추가 보안 계층으로는 결합할 수 있습니다.</li>
+          <li>Waystone은 활성화 일정이 없는 초기 초안이며, 메인넷 변경 전 광범위한 비트코인 네트워크 합의가 필요합니다.</li>
+        </ul>
+      </div>
+
+      <figure class="article-figure">
+        <img src="/assets/img/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026/diagram-waystone-p2mr-signature-options-dec-2026.webp" width="1200" height="630" alt="Waystone P2MR 서명 옵션 4가지 도표: P-521 Schnorr(66바이트 키, 131바이트 서명), SHRINCS BIP 363(48바이트 키, 상태 유지 548~4,615바이트 또는 무상태 5,777바이트), P-521 및 SHRINCS 하이브리드, 선택적 secp256k1 추가 계층" loading="lazy" decoding="async">
+        <figcaption>출처: Pieter Wuille(sipa), Delving Bitcoin(2026년 12월 17일)</figcaption>
+      </figure>
+
+      <h2>개발자들이 Tripwire를 제거한 이유</h2>
+      <p>이전 초안에서는 더 큰 타원곡선인 <code>secp521r1</code>(P-521)으로 옮긴 사용자들이 양자 하드웨어가 예상보다 빠르게 발전해도 그대로 머무를 수 있다는 우려가 제기됐습니다. P-521 단독 의존이 장기화하는 것을 막기 위해 초기 설계는 P-521 지출을 비활성화할 수 있는 "Tripwire"와 필수 SHRINCS 백업 분기를 제안했습니다.</p>
+      <p>그러나 강제 비활성화 규칙이 합의를 훨씬 어렵게 만들 것이라는 반론이 잇따랐습니다. Wuille는 12월 17일 글에서 광범위한 채택 없이는 암호화 전환이 성공할 수 없다고 인정하고 Tripwire를 완전히 삭제했습니다. 이제 SHRINCS 백업 분기는 선택 사항이 되었으며, Miner Lockdown이나 SCRAM 같은 자발적 잠금 방안은 핵심 제안을 지연시키지 않고 별도로 검토할 수 있습니다.</p>
+      <h2>Waystone의 작동 방식</h2>
+      <p>현재 비트코인은 <code>secp256k1</code> 디지털 서명으로 거래를 보호합니다. 일반 컴퓨터로는 이를 풀 수 없지만, 연구자들은 미래의 양자 기계가 노출된 공개키에 미칠 위협을 계속 분석하고 있습니다. 12월 8일 Google Quantum AI와 스웨덴 KTH 왕립공과대학이 발표한 논문은 양자 컴퓨터 13대가 동시에 작동하면 노출된 공개키에서 개인키를 약 21초 만에 도출할 수 있다고 추정했지만, 그런 규모의 하드웨어는 아직 존재하지 않습니다.</p>
+      <p>Waystone은 초안 BIP 360(P2MR)을 적용해 기존 Tapscript 연산코드(<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code>, <code>OP_CHECKSIGADD</code>)와 동일한 스크립트 리프를 사용하며, 공개키에 접두사 바이트를 붙입니다. 주요 옵션은 네 가지입니다.</p>
+      <ul>
+        <li><strong>P-521 Schnorr:</strong> 66바이트 공개키와 131바이트 서명으로, 더 큰 타원곡선을 제공하면서도 거래 크기가 작아 지갑 도입이 수월합니다.</li>
+        <li><strong>SHRINCS(BIP 363):</strong> SHA-256에만 보안을 의존하는 양자내성 해시 서명으로, 48바이트 공개키와 5,777바이트 무상태 서명 또는 548~4,615바이트 상태 유지 서명을 사용합니다.</li>
+        <li><strong>P-521 및 SHRINCS 하이브리드:</strong> 두 키와 서명을 결합하며 SHRINCS 서명이 P-521 서명까지 함께 보호합니다.</li>
+        <li><strong>secp256k1 추가 변형:</strong> 위 세 가지 중 하나에 기존 <code>secp256k1</code>(BIP 340) 서명을 추가 계층으로 결합하며, 단독 <code>secp256k1</code>은 P2MR에서 제외됩니다.</li>
+      </ul>
+
+      <figure class="article-figure">
+        <img src="/assets/img/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026/comparison-earlier-draft-vs-waystone-dec-2026.webp" width="1200" height="630" alt="기존 비트코인 양자내성 초안과 2026년 12월 17일 개정 Waystone 제안 비교표: Tripwire 제거, SHRINCS 백업 선택화, bc1z P2MR 주소, 단독 secp256k1 제외" loading="lazy" decoding="async">
+        <figcaption>출처: Delving Bitcoin(2026년 12월 17일), CoinDesk, Decrypt</figcaption>
+      </figure>
+
+      <h2>일반 비트코인 보유자에게 미치는 영향</h2>
+      <p>일반 투자자와 초보자에게 당장 달라지는 점은 없습니다. Waystone은 활성화된 네트워크 업그레이드가 아니라 초기 기술 제안이며, 기존 비트코인 주소는 그대로 정상 작동합니다. 명세가 확정되고 지갑 지원이 추가되더라도 비트코인 소프트포크 활성화에는 보통 수개월에서 수년이 걸립니다.</p>
+      <p>그럼에도 이번 제안은 비트코인 프로토콜 커뮤니티가 양자 컴퓨터가 등장하기 전에 실용적인 양자내성 전환 경로를 적극적으로 다듬고 있음을 보여 줍니다. Coinbase 같은 규제 플랫폼에서 비트코인을 매수하거나 자체 보관 지갑을 쓰는 초보자도 Waystone 때문에 지금 자산을 옮길 필요는 없지만, 지출 전까지 공개키 노출을 막아 주는 주소 재사용 방지 습관은 여전히 중요합니다.</p>
+
+      <p class="soft-guide">개인키 직접 보관이 처음이신가요? <a href="/ko/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">수탁형 대 자체 보관 암호화폐 지갑 가이드</a>를 확인해 보세요.</p>
+
+      <div class="cta">
+        <h2>초보자를 위한 가이드를 더 보시겠어요?</h2>
+        <p>이 페이지에서 뉴스레터를 구독하거나 아래 PlainBTC 커뮤니티에 참여해 보세요. 관련 기사는 그 아래에 있습니다.</p>
+      </div>
+
+      <div class="disclosure">
+        <strong>투자 조언이 아닙니다.</strong> 이 기사는 정보 제공과 교육만을 목적으로 합니다. 투자, 거래, 법률 또는 세무 조언이 아닙니다. 암호화폐는 변동성이 크며 원금을 잃을 수 있습니다. 직접 조사하시고, 금융 결정을 내리기 전에 필요하면 자격을 갖춘 전문가와 상담하세요.
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="PlainBTC 후원">
+        <p>도움이 되셨나요? PlainBTC는 유료 장벽과 과장 없이 운영되는 무료 독립 미디어입니다. 응원하고 싶으시다면 커피 한 잔을 사 주세요.</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ 커피 사 주기</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="커뮤니티 링크">
+        <h2>커뮤니티에 참여하세요</h2>
+        <p>뉴스, 초보 질문, 설문: Discord·Facebook·X에서 PlainBTC를 팔로우하세요.</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">새 글을 이메일로 받아보세요</h2>
+        <p>초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스를 글이 올라올 때마다 이메일로 보내드립니다. 스팸 없이, 언제든 구독 해지할 수 있습니다.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="거의 끝났습니다. 받은편지함에서 확인 링크를 눌러 주세요." data-invalid="올바른 이메일 주소를 입력해 주세요." data-rate="시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요." data-error="문제가 발생했습니다. 다시 시도해 주세요." data-sending="전송 중…">
+          <input type="hidden" name="lang" value="ko">
+          <input type="hidden" name="source" value="/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">이메일 주소</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">구독하기</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">이메일 주소는 PlainBTC 새 글 알림 발송에만 사용합니다. 확인 절차가 필요합니다. <a href="/ko/disclosure">개인정보 안내</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="관련 기사">
+        <h2>관련 기사</h2>
+        <ul>
+          <li><a href="/ko/articles/bitcoin-developers-shrincs-p-521-cryptography-upgrade-design-tripwire-dec-2026">비트코인 개발자들, 암호 업그레이드 설계안 공개: SHRINCS 서명, P-521 곡선, 그리고 '트립와이어'</a></li>
+          <li><a href="/ko/articles/bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026">비트코인 양자 내성 서명 계획 SHRINCS, 정식 번호 'BIP 363' 받아</a></li>
+          <li><a href="/ko/articles/what-is-a-crypto-wallet-custodial-vs-self-custody">암호화폐 지갑이란? 수탁형과 자기 수탁형, 초보자를 위한 설명</a></li>
+          <li><a href="/ko/articles/how-to-buy-first-bitcoin-coinbase">Coinbase에서 첫 비트코인 사는 방법(미국 초보자 가이드)</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="출처">
+        <h2>출처</h2>
+        <ol>
+          <li><a href="https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" target="_blank" rel="noopener">Delving Bitcoin: Waystone: Bitcoin cryptography upgrade proposal (Pieter Wuille)</a> (2026년 12월 17일)</li>
+          <li><a href="https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers" target="_blank" rel="noopener">CoinDesk: Bitcoin developers pitch 'Waystone' to guard against quantum computers</a> (2026년 12월 18일)</li>
+          <li><a href="https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone" target="_blank" rel="noopener">Decrypt: Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'</a> (2026년 12월 18일)</li>
+        </ol>
+        <p class="sources-note">출처 제목은 원문 언어로 표시됩니다.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ko/">홈</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+        <a href="/ko/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="커뮤니티 링크"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

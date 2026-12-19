@@ -1,0 +1,53 @@
+title: Desenvolvedores do Bitcoin apresentam proposta pos-quantica 'Waystone' e retiram mecanismo Tripwire
+page_title: Desenvolvedores do Bitcoin apresentam proposta pos-quantica Waystone
+description: O desenvolvedor do Bitcoin Pieter Wuille publicou em 17 de dezembro de 2026 a proposta revisada Waystone com enderecos P2MR bc1z, assinaturas P-521 e SHRINCS, removendo o mecanismo Tripwire.
+og_description: A proposta revisada Waystone combina assinaturas P-521 Schnorr e SHRINCS em enderecos P2MR bc1z e remove o polemico desligamento Tripwire.
+label: Protocolo
+summary: O desenvolvedor do Bitcoin Pieter Wuille publicou no Delving Bitcoin em 17 de dezembro de 2026 um plano revisado de atualizacao criptografica chamado Waystone. O rascunho remove o polemico mecanismo de desativacao Tripwire apos resistencia da comunidade e permite proteger moedas com assinaturas P-521 Schnorr, assinaturas hash pos-quanticas SHRINCS ou combinacoes hibridas em um novo tipo de endereco P2MR.
+===
+
+Os desenvolvedores do Bitcoin apresentaram um roteiro revisado para fortalecer a criptografia da rede contra futuros computadores quanticos. Publicado no [Delving Bitcoin](L1) em 17 de dezembro de 2026 pelo veterano colaborador do Bitcoin Core Pieter Wuille (conhecido como sipa) e noticiado pela [CoinDesk](L2) e pela [Decrypt](L3) em 18 de dezembro, o rascunho atualizado se chama <strong>Waystone</strong>, nome que Wuille comparou a uma pedra a beira da estrada que marca a rota e o quanto ja foi percorrido.
+
+A revisao mais importante e a remocao do <strong>Tripwire</strong>, um mecanismo de desativacao automatica presente em uma versao anterior do plano que gerou forte resistencia na comunidade. Em vez de impor um corte de emergencia dentro da atualizacao principal, o Waystone busca oferecer a desenvolvedores de carteiras e usuarios um caminho mais simples para assinaturas mais fortes hoje, deixando ideias opcionais de bloqueio para discussoes separadas no futuro.
+
+!takeaways
+- Pieter Wuille publicou a proposta revisada Waystone no Delving Bitcoin em 17 de dezembro de 2026, removendo o mecanismo de desativacao Tripwire apos criticas da comunidade.
+- O Waystone adapta o rascunho BIP 360 de saidas Pay-to-Merkle-Root (P2MR) com novos enderecos <code>bc1z</code> e um byte de prefixo na chave publica que seleciona o esquema de assinatura.
+- As opcoes suportadas incluem assinaturas Schnorr <code>secp521r1</code> (P-521, chaves de 66 bytes e assinaturas de 131 bytes), assinaturas pos-quanticas SHRINCS baseadas em hash (BIP 363) e combinacoes hibridas.
+- Assinaturas <code>secp256k1</code> isoladas ficam excluidas do P2MR, embora <code>secp256k1</code> ainda possa ser adicionada como camada extra opcional.
+- O Waystone e um rascunho inicial sem data de ativacao e exigiria amplo consenso da rede Bitcoin antes de qualquer mudanca na rede principal.
+
+!figure:architecture
+
+## Por que os desenvolvedores retiraram o Tripwire
+
+No rascunho anterior, os desenvolvedores temiam que usuarios que migrassem para a curva eliptica maior <code>secp521r1</code> (tambem chamada P-521) permanecessem nela indefinidamente mesmo que o hardware quantico avancasse mais rapido do que o esperado. Para evitar dependencia prolongada apenas da P-521, o desenho original propunha um mecanismo "Tripwire" capaz de desativar gastos com P-521 e exigir ramos de backup com SHRINCS.
+
+Esse modelo enfrentou forte ceticismo de colaboradores que argumentaram que regras obrigatorias de desativacao tornariam o consenso muito mais dificil. Na publicacao de 17 de dezembro, Wuille reconheceu que uma migracao criptografica nao avanca sem ampla adocao e retirou o Tripwire por completo. Os ramos de backup SHRINCS agora sao opcionais, e ideias voluntarias de bloqueio como Miner Lockdown ou SCRAM podem ser avaliadas separadamente sem atrasar a proposta central.
+
+## Como o Waystone funciona na pratica
+
+Atualmente, o Bitcoin protege transacoes com assinaturas digitais <code>secp256k1</code>. Computadores comuns nao conseguem quebra-las, mas pesquisadores continuam refinando estimativas de como futuras maquinas quanticas poderiam ameacar chaves publicas expostas. Um artigo de 8 de dezembro da Google Quantum AI e do Instituto Real de Tecnologia KTH da Suecia estimou que 13 computadores quanticos em paralelo poderiam derivar uma chave privada a partir de uma chave publica exposta em cerca de 21 segundos, embora hardware dessa escala ainda nao exista.
+
+O Waystone adapta o rascunho BIP 360 (P2MR) com um tipo de folha de script compativel com os opcodes atuais do Tapscript (<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code> e <code>OP_CHECKSIGADD</code>) e adiciona um byte de prefixo as chaves publicas para identificar o esquema. Os usuarios ganham quatro opcoes principais:
+
+- <strong>P-521 Schnorr:</strong> chaves publicas de 66 bytes e assinaturas de 131 bytes, oferecendo uma curva eliptica maior com transacoes compactas para facilitar a adocao em carteiras.
+- <strong>SHRINCS (BIP 363):</strong> assinaturas pos-quanticas baseadas em hash apoiadas apenas em SHA-256, com chaves publicas de 48 bytes, assinaturas sem estado de 5.777 bytes ou assinaturas com estado de 548 a 4.615 bytes.
+- <strong>Hibrido P-521 mais SHRINCS:</strong> chaves e assinaturas concatenadas nas quais o SHRINCS tambem cobre a assinatura P-521.
+- <strong>Variantes aditivas com secp256k1:</strong> qualquer uma das tres opcoes acima combinada com a assinatura atual <code>secp256k1</code> (BIP 340) como camada extra, enquanto <code>secp256k1</code> isolada fica excluida do P2MR.
+
+!figure:comparison
+
+!mid_cta
+
+## O que o Waystone significa para quem possui Bitcoin
+
+Para compradores comuns e iniciantes, nada muda de imediato. O Waystone e uma proposta tecnica inicial, nao uma atualizacao ativa da rede, e os enderecos Bitcoin existentes continuam funcionando normalmente. Mesmo que os desenvolvedores concluam as especificacoes e as carteiras adicionem suporte, ativar um soft fork no Bitcoin costuma levar meses ou anos de revisao e construcao de consenso.
+
+Ainda assim, a proposta mostra que a comunidade do protocolo Bitcoin esta refinando caminhos pos-quanticos praticos em vez de esperar o surgimento de computadores quanticos capazes de quebrar chaves. Iniciantes que compram bitcoin em plataformas reguladas como a [Coinbase](REF) ou guardam moedas em autocustodia nao precisam mover seus fundos hoje por causa do Waystone, embora evitar a reutilizacao de enderecos continue sendo um bom habito de longo prazo por manter chaves publicas ocultas ate o gasto.
+
+!soft: Novo na gestao das proprias chaves? Leia nosso guia sobre [carteiras custodiais versus autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

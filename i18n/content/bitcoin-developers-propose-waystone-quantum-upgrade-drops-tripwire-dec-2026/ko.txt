@@ -1,0 +1,53 @@
+title: 비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 'Waystone' 공개
+page_title: 비트코인 개발자들, 양자 대비 업그레이드 제안 'Waystone' 공개
+description: 비트코인 개발자 Pieter Wuille가 2026년 12월 17일 P2MR bc1z 주소와 P-521 및 SHRINCS 서명을 지원하고 논란이 된 Tripwire 기능을 제거한 개정 제안 Waystone을 발표했습니다.
+og_description: 개정된 Waystone 제안은 P2MR bc1z 주소에서 P-521 Schnorr와 SHRINCS 양자내성 서명을 결합하며 기존 Tripwire 차단 기능을 삭제했습니다.
+label: 프로토콜
+summary: 비트코인 개발자 Pieter Wuille는 2026년 12월 17일 Delving Bitcoin에 Waystone이라는 개정 암호화 업그레이드 초안을 공개했습니다. 커뮤니티 반발에 따라 논란이 된 Tripwire 비활성화 메커니즘을 제거하고, 새로운 P2MR 주소 형식에서 P-521 Schnorr, 양자내성 해시 서명 SHRINCS 또는 하이브리드 조합을 선택할 수 있게 했습니다.
+===
+
+비트코인 개발자들이 미래의 양자 컴퓨터에 대비해 네트워크 암호화를 강화하는 개정 로드맵을 내놓았습니다. 오랜 Bitcoin Core 기여자인 Pieter Wuille(sipa)가 2026년 12월 17일 [Delving Bitcoin](L1)에 게시하고 12월 18일 [CoinDesk](L2)와 [Decrypt](L3)가 보도한 새 초안의 이름은 <strong>Waystone</strong>입니다. Wuille는 길가에서 경로와 이동 거리를 알려 주는 이정표 돌에 빗대어 이름을 붙였습니다.
+
+가장 큰 변화는 이전 초안에서 커뮤니티의 강한 반발을 샀던 자동 비활성화 장치 <strong>Tripwire</strong>의 삭제입니다. 핵심 업그레이드에 강제 차단 경로를 넣는 대신, Waystone은 지갑 개발자와 보유자가 오늘날 더 강력한 서명으로 쉽게 전환하도록 돕고 선택적 잠금 아이디어는 별도 논의로 넘겼습니다.
+
+!takeaways
+- Pieter Wuille는 2026년 12월 17일 Delving Bitcoin에 개정 제안 Waystone을 공개하며 커뮤니티 반발을 부른 기존 Tripwire 비활성화 메커니즘을 제거했습니다.
+- Waystone은 초안 BIP 360의 Pay-to-Merkle-Root(P2MR) 출력 형식을 적용해 새로운 <code>bc1z</code> 주소와 서명 방식을 구분하는 공개키 접두사 바이트를 도입합니다.
+- 지원 방식에는 <code>secp521r1</code>(P-521) Schnorr 서명(66바이트 키, 131바이트 서명), 양자내성 해시 서명 SHRINCS(BIP 363), 하이브리드 조합이 포함됩니다.
+- 단독 <code>secp256k1</code> 서명은 P2MR에서 제외되지만, 선택적 추가 보안 계층으로는 결합할 수 있습니다.
+- Waystone은 활성화 일정이 없는 초기 초안이며, 메인넷 변경 전 광범위한 비트코인 네트워크 합의가 필요합니다.
+
+!figure:architecture
+
+## 개발자들이 Tripwire를 제거한 이유
+
+이전 초안에서는 더 큰 타원곡선인 <code>secp521r1</code>(P-521)으로 옮긴 사용자들이 양자 하드웨어가 예상보다 빠르게 발전해도 그대로 머무를 수 있다는 우려가 제기됐습니다. P-521 단독 의존이 장기화하는 것을 막기 위해 초기 설계는 P-521 지출을 비활성화할 수 있는 "Tripwire"와 필수 SHRINCS 백업 분기를 제안했습니다.
+
+그러나 강제 비활성화 규칙이 합의를 훨씬 어렵게 만들 것이라는 반론이 잇따랐습니다. Wuille는 12월 17일 글에서 광범위한 채택 없이는 암호화 전환이 성공할 수 없다고 인정하고 Tripwire를 완전히 삭제했습니다. 이제 SHRINCS 백업 분기는 선택 사항이 되었으며, Miner Lockdown이나 SCRAM 같은 자발적 잠금 방안은 핵심 제안을 지연시키지 않고 별도로 검토할 수 있습니다.
+
+## Waystone의 작동 방식
+
+현재 비트코인은 <code>secp256k1</code> 디지털 서명으로 거래를 보호합니다. 일반 컴퓨터로는 이를 풀 수 없지만, 연구자들은 미래의 양자 기계가 노출된 공개키에 미칠 위협을 계속 분석하고 있습니다. 12월 8일 Google Quantum AI와 스웨덴 KTH 왕립공과대학이 발표한 논문은 양자 컴퓨터 13대가 동시에 작동하면 노출된 공개키에서 개인키를 약 21초 만에 도출할 수 있다고 추정했지만, 그런 규모의 하드웨어는 아직 존재하지 않습니다.
+
+Waystone은 초안 BIP 360(P2MR)을 적용해 기존 Tapscript 연산코드(<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code>, <code>OP_CHECKSIGADD</code>)와 동일한 스크립트 리프를 사용하며, 공개키에 접두사 바이트를 붙입니다. 주요 옵션은 네 가지입니다.
+
+- <strong>P-521 Schnorr:</strong> 66바이트 공개키와 131바이트 서명으로, 더 큰 타원곡선을 제공하면서도 거래 크기가 작아 지갑 도입이 수월합니다.
+- <strong>SHRINCS(BIP 363):</strong> SHA-256에만 보안을 의존하는 양자내성 해시 서명으로, 48바이트 공개키와 5,777바이트 무상태 서명 또는 548~4,615바이트 상태 유지 서명을 사용합니다.
+- <strong>P-521 및 SHRINCS 하이브리드:</strong> 두 키와 서명을 결합하며 SHRINCS 서명이 P-521 서명까지 함께 보호합니다.
+- <strong>secp256k1 추가 변형:</strong> 위 세 가지 중 하나에 기존 <code>secp256k1</code>(BIP 340) 서명을 추가 계층으로 결합하며, 단독 <code>secp256k1</code>은 P2MR에서 제외됩니다.
+
+!figure:comparison
+
+!mid_cta
+
+## 일반 비트코인 보유자에게 미치는 영향
+
+일반 투자자와 초보자에게 당장 달라지는 점은 없습니다. Waystone은 활성화된 네트워크 업그레이드가 아니라 초기 기술 제안이며, 기존 비트코인 주소는 그대로 정상 작동합니다. 명세가 확정되고 지갑 지원이 추가되더라도 비트코인 소프트포크 활성화에는 보통 수개월에서 수년이 걸립니다.
+
+그럼에도 이번 제안은 비트코인 프로토콜 커뮤니티가 양자 컴퓨터가 등장하기 전에 실용적인 양자내성 전환 경로를 적극적으로 다듬고 있음을 보여 줍니다. [Coinbase](REF) 같은 규제 플랫폼에서 비트코인을 매수하거나 자체 보관 지갑을 쓰는 초보자도 Waystone 때문에 지금 자산을 옮길 필요는 없지만, 지출 전까지 공개키 노출을 막아 주는 주소 재사용 방지 습관은 여전히 중요합니다.
+
+!soft: 개인키 직접 보관이 처음이신가요? [수탁형 대 자체 보관 암호화폐 지갑 가이드](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody)를 확인해 보세요.
+
+!end_cta
+
+!disclosure

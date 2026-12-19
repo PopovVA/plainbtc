@@ -1,0 +1,53 @@
+title: Bitcoin-Entwickler stellen Quanten-Upgrade 'Waystone' vor und streichen Tripwire-Abschaltung
+page_title: Bitcoin-Entwickler stellen Quanten-Upgrade Waystone vor
+description: Bitcoin-Entwickler Pieter Wuille veroeffentlichte am 17. Dezember 2026 den ueberarbeiteten Vorschlag Waystone mit P2MR-bc1z-Adressen, P-521- und SHRINCS-Signaturen ohne den umstrittenen Tripwire-Mechanismus.
+og_description: Der ueberarbeitete Waystone-Vorschlag kombiniert P-521-Schnorr- und SHRINCS-Signaturen in P2MR-bc1z-Adressen und streicht die Tripwire-Abschaltung.
+label: Protokoll
+summary: Bitcoin-Entwickler Pieter Wuille veroeffentlichte am 17. Dezember 2026 auf Delving Bitcoin einen ueberarbeiteten Kryptografie-Vorschlag namens Waystone. Der Entwurf streicht nach Kritik aus der Community den umstrittenen Tripwire-Abschaltmechanismus und erlaubt P-521-Schnorr-Signaturen, quantenresistente SHRINCS-Hash-Signaturen oder Hybrid-Kombinationen unter einem neuen P2MR-Adresstyp.
+===
+
+Bitcoin-Entwickler haben einen ueberarbeiteten Fahrplan vorgelegt, um die Kryptografie des Netzwerks gegen kuenftige Quantencomputer abzusichern. Der am 17. Dezember 2026 vom langjaehrigen Bitcoin-Core-Entwickler Pieter Wuille (bekannt als sipa) auf [Delving Bitcoin](L1) veroeffentlichte und am 18. Dezember von [CoinDesk](L2) und [Decrypt](L3) aufgegriffene Entwurf traegt den Namen <strong>Waystone</strong>. Wuille verglich den Namen mit einem Wegstein, der die Route und den bisherigen Fortschritt markiert.
+
+Die wichtigste Aenderung ist die Streichung von <strong>Tripwire</strong>, einem automatischen Abschaltmechanismus aus einer frueheren Fassung, der auf starken Widerstand stiess. Statt eine Notabschaltung in das Kern-Upgrade einzubauen, konzentriert sich Waystone darauf, Wallet-Anbietern und Nutzern heute einen einfacheren Weg zu staerkeren Signaturen zu bieten und optionale Sperrmodelle getrennt zu diskutieren.
+
+!takeaways
+- Pieter Wuille veroeffentlichte den ueberarbeiteten Waystone-Vorschlag am 17. Dezember 2026 auf Delving Bitcoin und strich den frueheren Tripwire-Abschaltmechanismus nach Kritik aus der Community.
+- Waystone nutzt den BIP-360-Entwurf fuer Pay-to-Merkle-Root-Ausgaenge (P2MR) mit neuen <code>bc1z</code>-Adressen und einem Praefix-Byte fuer den Signaturtyp.
+- Unterstuetzt werden <code>secp521r1</code>-(P-521)-Schnorr-Signaturen (66-Byte-Schluessel, 131-Byte-Signaturen), quantenresistente SHRINCS-Hash-Signaturen (BIP 363) sowie Hybrid-Varianten.
+- Alleinige <code>secp256k1</code>-Signaturen sind in P2MR ausgeschlossen, koennen aber als optionale Zusatzschicht kombiniert werden.
+- Waystone ist ein frueher Protokollentwurf ohne Aktivierungsdatum und erfordert vor einer Aenderung im Hauptnetz breiten Konsens.
+
+!figure:architecture
+
+## Warum Entwickler Tripwire gestrichen haben
+
+Im frueheren Entwurf befuerchteten Entwickler, dass Nutzer nach einem Wechsel zur groesseren elliptischen Kurve <code>secp521r1</code> (P-521) dauerhaft dort bleiben koennten, selbst wenn Quantenhardware schneller vorankommt als erwartet. Um eine langfristige Abhaengigkeit allein von P-521 zu vermeiden, sah der erste Entwurf einen "Tripwire"-Mechanismus vor, der P-521-Ausgaben haette sperren koennen und SHRINCS-Reservepfade verlangte.
+
+Dieses Konzept stiess auf deutliche Skepsis, da verpflichtende Abschaltregeln den Konsens erheblich erschweren wuerden. In seinem Beitrag vom 17. Dezember raeumte Wuille ein, dass eine Kryptografie-Migration ohne breite Akzeptanz nicht gelingen kann, und entfernte Tripwire vollstaendig. SHRINCS-Reservepfade sind nun optional, und freiwillige Sperrideen wie Miner Lockdown oder SCRAM koennen separat geprueft werden.
+
+## Wie Waystone technisch funktioniert
+
+Derzeit schuetzt Bitcoin Transaktionen mit digitalen Signaturen nach <code>secp256k1</code>. Klassische Computer koennen diese nicht brechen, doch Forscher praezisieren laufend Schaetzungen fuer kuenftige Quantenmaschinen bei offengelegten oeffentlichen Schluesseln. Eine am 8. Dezember veroeffentlichte Studie von Google Quantum AI und der schwedischen KTH schaetzte, dass 13 parallel arbeitende Quantencomputer einen privaten Schluessel aus einem offengelegten oeffentlichen Schluessel in rund 21 Sekunden ableiten koennten, obwohl entsprechende Hardware bislang nicht existiert.
+
+Waystone adaptiert den Entwurf BIP 360 (P2MR) mit einem Skript-Blatttyp, der bestehende Tapscript-Opcodes (<code>OP_CHECKSIG</code>, <code>OP_CHECKSIGVERIFY</code> und <code>OP_CHECKSIGADD</code>) uebernimmt, und versieht oeffentliche Schluessel mit einem Praefix-Byte. Nutzer erhalten vier Hauptoptionen:
+
+- <strong>P-521 Schnorr:</strong> 66-Byte-Schluessel und 131-Byte-Signaturen fuer eine groessere elliptische Kurve bei kompakten Transaktionsgroessen.
+- <strong>SHRINCS (BIP 363):</strong> hashbasierte Post-Quanten-Signaturen allein auf Basis von SHA-256 mit 48-Byte-Schluesseln, 5.777 Byte zustandslos oder 548 bis 4.615 Byte zustandsbehaftet.
+- <strong>P-521 plus SHRINCS Hybrid:</strong> kombinierte Schluessel und Signaturen, wobei SHRINCS zusaetzlich die P-521-Signatur absichert.
+- <strong>Additive secp256k1-Varianten:</strong> jede der drei genannten Optionen ergaenzt um eine heutige <code>secp256k1</code>-(BIP-340)-Signatur als Zusatzschicht, waehrend alleiniges <code>secp256k1</code> in P2MR ausgeschlossen bleibt.
+
+!figure:comparison
+
+!mid_cta
+
+## Was Waystone fuer Bitcoin-Anleger bedeutet
+
+Fuer Anleger und Einsteiger aendert sich sofort nichts. Waystone ist ein frueher technischer Vorschlag, kein aktives Netzwerk-Upgrade, und bestehende Bitcoin-Adressen funktionieren unveraendert weiter. Selbst wenn Spezifikationen abgeschlossen und Wallets angepasst werden, dauert die Aktivierung eines Bitcoin-Soft-Forks meist Monate oder Jahre.
+
+Dennoch zeigt der Entwurf, dass die Bitcoin-Protokollgemeinschaft aktiv an praktischen Post-Quanten-Loesungen arbeitet, bevor entsprechende Quantencomputer verfuegbar sind. Wer Bitcoin ueber regulierte Plattformen wie [Coinbase](REF) kauft oder in einer eigenen Wallet verwahrt, muss wegen Waystone heute keine Coins verschieben; Adressen nicht mehrfach zu verwenden bleibt jedoch eine sinnvolle Langzeitgewohnheit, da oeffentliche Schluessel so bis zur Ausgabe verborgen bleiben.
+
+!soft: Neu bei der eigenen Verwahrung? Lies unseren Ratgeber zu [Verwahr-Wallets im Vergleich zur Selbstverwahrung](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,48 @@
+title: Crypto thefts hit a record $10 billion in 2026 as service hacks and AI exploits surge, Chainalysis says
+page_title: Crypto thefts hit a record $10 billion in 2026, Chainalysis says
+description: Chainalysis reported that crypto thefts topped $10 billion through early December 2026, more than double 2025's $4.34 billion, led by 350+ service hacks, North Korea-linked attacks, and rising personal wallet losses.
+og_description: Over $10 billion in crypto was stolen in 2026, more than double 2025's $4.34B total, with service hacks at ~$9B and personal wallet losses above $1.3B.
+label: Security
+summary: Blockchain analytics firm Chainalysis reported on Dec. 17, 2026 that more than $10 billion in cryptocurrency was stolen from January to early December 2026, more than double the $4.34 billion stolen in all of 2025. Service hacks accounted for 88% of losses (~$9 billion across 350+ incidents), while personal wallet compromises topped $1.3 billion across roughly 105,000 victim clusters.
+===
+
+Cryptocurrency thefts reached an all-time high of more than <strong>$10 billion</strong> from January through early December 2026, more than double the $4.34 billion stolen in all of 2025, according to a preview of [Chainalysis's 2027 Crypto Crime Report](L1) published Dec. 17, 2026 and covered by [The Record](L2) on Dec. 18.
+
+While a single record-breaking breach, October's $6.4 billion Binance hack, accounted for roughly 65% of 2026's stolen value, Chainalysis emphasized that security losses climbed broadly across the ecosystem. Even when excluding the Binance hack from 2026 and the Bybit hack (about 35% of 2025 losses) from the prior year, total stolen funds still rose by well over $500 million year over year.
+
+!takeaways
+- Over $10 billion in crypto was stolen from January to early December 2026, more than double the $4.34 billion stolen in all of 2025.
+- Crypto service hacks totaled nearly $9 billion (88% of stolen value) across more than 350 incidents, nearly triple 2025's count and the highest annual total since Chainalysis began tracking in 2021.
+- Suspected North Korea-linked groups were tied to nearly $8 billion across 41 attacks (about 86% of total stolen value despite representing roughly 11% of incidents).
+- Personal wallet compromises exceeded $1.3 billion (12% of total losses), with distinct victim clusters rising nearly 9% to about 105,000 and theft transfers passing 293,000 (+16% vs. 2025).
+- Code-related exploits climbed alongside open-weight AI model releases, with baseline compromises more than doubling from around 2 per week in spring 2026 to over 4 per week by fall.
+
+!figure:breakdown
+
+## Massive service breaches and social engineering dominated 2026
+
+Service hacks made up 88% of stolen funds in 2026, led by four major incidents that together accounted for roughly $7.4 billion. Alongside the $6.4 billion Binance breach, The Record cited major 2026 losses including a reported $387 million theft at Bitget in September and a $280 million exploit at decentralized trading platform Drift Protocol in April.
+
+Chainalysis noted that suspected North Korea-linked groups (which U.S. agencies have linked to TraderTraitor, while North Korean spokesperson Kim Yo Jong denied involvement) relied heavily on patient social engineering rather than purely technical bugs. In the Binance case, attackers used a fraudulent job offer to trick an employee into downloading malware months before the theft; in the Drift Protocol attack, intruders spent six months posing as representatives of a legitimate trading firm.
+
+## Personal wallets and AI-assisted exploits also rose
+
+Even though individual users accounted for a smaller share of total dollars lost (just over $1.3 billion, or 12%, which Chainalysis called a lower-bound estimate), everyday holders faced growing pressure. Distinct victim clusters rose nearly 9% to roughly 105,000, and transfers from victim wallets to stolen-fund clusters surpassed 293,000 by early December, already 16% above full-year 2025.
+
+Attackers also appeared to hunt specifically for higher-value wallets rather than relying only on broad phishing nets. In the $116 million Coldcard hardware wallet firmware compromise, Chainalysis observed attackers prioritizing large balances early in the sweep, including a single wallet holding $1.8 million. The report also flagged a clear rise in code-related exploits around releases of open-weight AI models, with baseline compromises climbing from about 2 per week in spring 2026 to more than 4 per week by fall.
+
+!figure:trends
+
+!mid_cta
+
+## Practical takeaways for U.S. crypto beginners
+
+For beginners, the $10 billion headline is a reminder that crypto security comes down to two distinct risks: platform risk when an exchange holds your coins, and personal security risk when you control your own wallet. Neither option eliminates risk on its own, so basic hygiene matters on both sides.
+
+If you buy bitcoin on a regulated U.S. exchange such as [Coinbase](REF), use hardware-key or app-based two-factor authentication (never SMS alone), keep a unique password, and ignore unsolicited job offers, support messages, or urgent "verification" links. If you move coins to self-custody, buy hardware wallets only from the manufacturer, verify firmware updates carefully, and never type your recovery phrase into any website or app.
+
+!soft: Want a plain-English breakdown of how to keep your coins safe? Read our guide on [custodial versus self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
