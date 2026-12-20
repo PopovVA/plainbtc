@@ -1,0 +1,58 @@
+title: Canton Network mengaktifkan tanda tangan pascakuantum di mainnet, 11 hari setelah mempercepat peluncuran
+page_title: Canton Network mengaktifkan tanda tangan pascakuantum
+description: Canton Network mengaktifkan tanda tangan pascakuantum ML-DSA-65 standar NIST di mainnet pada 19 Desember 2026, 11 hari setelah Canton Foundation memajukan peluncurannya. Pengguna masih memerlukan dompet yang kompatibel untuk menggunakannya.
+og_description: Canton mengaktifkan tanda tangan pascakuantum ML-DSA-65 di mainnet pada 19 Desember 2026, setelah pemungutan suara 13 banding 0 oleh para supervalidatornya. Dukungan dompet dan migrasi kunci masih menyusul.
+label: Keamanan
+summary: Canton Network mengaktifkan ML-DSA-65, skema tanda tangan pascakuantum yang distandardisasi NIST, di mainnet pada Sabtu, 19 Desember 2026, 11 hari setelah Canton Foundation mempercepat rencananya. Untuk saat ini pemegang harus memindahkan aset ke dompet yang kompatibel, dan peralihan dompet yang ada ke kunci pascakuantum direncanakan pada kuartal pertama 2027.
+===
+
+<strong>Canton Network</strong> mengaktifkan tanda tangan pascakuantum di mainnet pada Sabtu, 19 Desember 2026, hanya 11 hari setelah Canton Foundation, yang mengawasi jaringan tersebut, mengumumkan percepatan peluncuran. "Penandatanganan pascakuantum kini tersedia untuk penggunaan produksi di Canton MainNet," tulis jaringan itu di X pada pukul 9.43 ET, menurut [The Block](L1).
+
+Peningkatan ini mengaktifkan <strong>ML-DSA-65</strong>, skema tanda tangan digital yang distandardisasi oleh National Institute of Standards and Technology (NIST) Amerika Serikat dan dirancang untuk tahan terhadap serangan komputer kuantum di masa depan. Tanda tangan digital adalah cara sebuah dompet membuktikan bahwa pemiliknya menyetujui suatu transaksi.
+
+!takeaways
+- Canton mengaktifkan tanda tangan pascakuantum ML-DSA-65 di mainnet pada 19 Desember 2026, 11 hari setelah Canton Foundation menerbitkan peta jalan yang dipercepat pada 8 Desember.
+- Para supervalidator Canton memberikan suara 13 banding 0 untuk mengaktifkan tanda tangan baru tersebut, menurut pelacak tata kelola CCTools.
+- Untuk saat ini, pemegang harus memindahkan aset mereka ke dompet yang kompatibel untuk menggunakan tanda tangan baru. Kemungkinan dompet dan validator yang ada beralih ke kunci pascakuantum direncanakan pada kuartal pertama 2027.
+- Canton menargetkan penambahan skema tanda tangan pascakuantum lain dan enkripsi pascakuantum pada paruh pertama 2027, dengan seluruh rangkaian aktif paling lambat Juli 2027.
+- Canton Coin (CC) nyaris tidak bergerak setelah berita ini dan diperdagangkan sekitar 0,078 dolar AS di Kraken pada Sabtu malam.
+
+!figure:timeline
+
+## Mengapa jadwalnya dimajukan
+
+Perangkat lunak Canton sebenarnya sudah mendukung tanda tangan ML-DSA, tetapi hanya dalam mode eksperimental. Yayasan memajukan jadwal migrasinya pada 8 Desember, enam hari setelah National Security Agency (NSA) Amerika Serikat meminta operator sistem keamanan nasional mempercepat peralihan ke kriptografi pascakuantum, demikian dilaporkan [The Block](L1). [Tulisan Canton Foundation tertanggal 8 Desember](L2) menetapkan 19 Desember sebagai tanggal mainnet, setelah aktivasi di jaringan pengembang (DevNet) pada 14 Desember dan jaringan uji (TestNet) pada 15 Desember.
+
+Panduan NSA muncul pada hari yang sama ketika lembaga-lembaga AS menyatakan bahwa perusahaan AI Amerika telah mengungkapkan temuan yang memengaruhi sebagian kriptografi yang digunakan. The New York Times kemudian melaporkan bahwa model AI dari Anthropic dan OpenAI menemukan kelemahan pada kriptografi kurva eliptik, dasar matematika sebagian besar tanda tangan blockchain. Kekhawatiran yang disampaikan tokoh seperti salah satu pendiri Ethereum, Vitalik Buterin, menambah tekanan bagi proyek blockchain untuk bersiap.
+
+Menurut [CantonNews](L3), peralihan ini menggunakan Logical Synchronizer Upgrade, mekanisme yang memindahkan jaringan ke versi yang diperbarui tanpa hard fork, yang dijadwalkan pukul 14.00 UTC (9.00 ET). Node harus menjalankan Splice versi 0.10.6 tepat waktu, dan pelacak peningkatan CCTools mencatat 691 dari 731 validator yang baru-baru ini aktif melaporkan versi tersebut atau yang lebih baru.
+
+## Tersedia belum berarti digunakan
+
+Mengaktifkan fitur ini tidak berarti semua orang sudah terlindungi. Untuk menggunakan tanda tangan baru, pengguna saat ini harus memindahkan aset mereka ke dompet yang kompatibel, menurut yayasan. The Block melaporkan bahwa pengguna juga dapat menjalankan dompet kompatibel tersebut melalui validator baru yang disiapkan untuk ML-DSA-65 guna mencakup sisa proses penandatanganan.
+
+"Institusi perlu berkoordinasi dengan penyedia kustodi dan perangkat keras untuk menguji tanda tangan baru, termasuk bagaimana sistem mereka menangani transaksi yang lebih besar saat volume puncak," kata yayasan, seperti dikutip The Block. Canton berencana mengizinkan operator memindahkan dompet dan validator mereka yang ada ke kunci pascakuantum pada kuartal pertama 2027.
+
+CantonNews juga melaporkan bahwa Digital Asset, perusahaan yang mengembangkan Canton dengan mempertimbangkan lembaga keuangan, menyatakan kunci di akar identitas Canton saat ini tidak dapat dirotasi, dan pekerjaan yang didanainya mencakup cara agar kunci tersebut dapat menyerahkan wewenangnya kepada kunci pengganti, dengan target 31 Maret 2027.
+
+!figure:chart
+
+!mid_cta
+
+## Apa selanjutnya dalam peta jalan Canton
+
+Penandatanganan hanyalah satu lapisan. Menjaga kerahasiaan isi transaksi adalah tugas enkripsi, yang di Canton masih menggunakan algoritma klasik. Yayasan berencana meluncurkan enkripsi pascakuantum untuk data transaksi pribadi pada paruh pertama 2027. Dukungan untuk skema tanda tangan lain, termasuk ML-DSA-87 dan SLH-DSA, dijadwalkan pada periode yang sama, dengan seluruh rangkaian direncanakan aktif paling lambat Juli 2027.
+
+Canton tidak sendirian. Bittensor, yang menjalankan pasar terdesentralisasi untuk layanan komputasi dan AI, mengatakan pada hari Jumat bahwa mereka telah memindahkan validatornya ke tanda tangan pascakuantum, meskipun, seperti Canton, migrasi dompet diserahkan kepada masing-masing pemegang. Pada November, Divisi Keuangan Korporasi Komisi Sekuritas dan Bursa AS (SEC) menyatakan dalam surat tanpa tindakan bahwa mereka memandang Canton Coin sebagai komoditas digital.
+
+## Apa artinya bagi pemula
+
+Bagi sebagian besar pengguna kripto sehari-hari, tidak ada yang berubah hari ini. Canton adalah jaringan yang dibangun terutama untuk institusi, dan tanda tangan baru bersifat opsional. Pelajarannya secara umum lebih sederhana: proyek di seluruh kripto berlomba bersiap menghadapi komputer kuantum, tetapi peningkatan biasanya datang bertahap, dan dukungan dompet sering tertinggal dari jaringannya sendiri. Waspadalah terhadap siapa pun yang mengatakan Anda harus segera memindahkan dana ke dompet "aman kuantum", dan andalkan hanya pengumuman resmi dari proyek atau dompet yang Anda gunakan.
+
+Jika Anda baru mengenal kripto dan ingin membeli bitcoin atau koin besar lainnya di platform AS yang teregulasi, Anda dapat membandingkan pilihan seperti [Coinbase](REF) sebelum memutuskan dari mana memulai.
+
+!soft: Mengikuti perlombaan keamanan kuantum? Baca bagaimana [Base dan Arbitrum berencana membuat dompet kripto tahan kuantum pada 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

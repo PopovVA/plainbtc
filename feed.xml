@@ -8,6 +8,54 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Canton Network turns on post-quantum signatures on mainnet, 11 days after speeding up its rollout</title>
+      <link>https://plainbtc.com/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Canton Network activated ML-DSA-65, a post-quantum signature scheme standardized by NIST, on its mainnet on Saturday, Dec. 19, 2026, 11 days after the Canton Foundation sped up its plans. Holders must move assets to a compatible wallet for now, and switching existing wallets to post-quantum keys is planned for the first quarter of 2027.</description>
+    </item>
+    <item>
+      <title>Audited DeFi protocols Panoptic and EVAA lose more than $1.5 million in separate exploits</title>
+      <link>https://plainbtc.com/articles/panoptic-and-evaa-exploits-audited-defi-lose-1-5-million-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/panoptic-and-evaa-exploits-audited-defi-lose-1-5-million-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Two DeFi protocols that had each been through multiple security audits paused operations after losing more than $1.5 million combined in separate exploits that began Friday evening, Dec. 18, 2026. An attacker took 351,024 USDC from Panoptic's V2 markets on Ethereum, and hours later another attacker borrowed about $1.21 million from EVAA's Main Pool on TON with collateral worth about $90.</description>
+    </item>
+    <item>
+      <title>Gala Games bridge exploit drains $4.5 million after attacker mints nearly 188 billion GALA</title>
+      <link>https://plainbtc.com/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Onchain analysis published Dec. 19, 2026 shows a hacker drained an estimated $4.5 million (about 3,000 ETH) from Gala Games' Solana and Ethereum bridges on Friday, minting nearly 188 billion GALA and withdrawing $2.5 million in other tokens before routing funds into Tornado Cash. An independent security researcher also flagged onchain links that may connect the attack to November's $2 million Fusionist bridge hack.</description>
+    </item>
+    <item>
+      <title>Base and Arbitrum unveil 2027 plans to quantum-proof crypto wallets</title>
+      <link>https://plainbtc.com/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Two of Ethereum's largest Layer-2 networks, Coinbase-developed Base and Offchain Labs' Arbitrum, outlined plans for quantum-resistant crypto wallets in 2027. Base recruited 33 founding members including Ledger, Uniswap, and Aave to target Q1 2027 account support, while Arbitrum proposed Frame Transactions so users can register post-quantum keys without changing wallet addresses.</description>
+    </item>
+    <item>
+      <title>SEC staff issue no-action relief for Bullish and Equiniti’s tokenized stock bridge</title>
+      <link>https://plainbtc.com/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Regulation</category>
+      <description>Staff at the U.S. Securities and Exchange Commission's Division of Corporation Finance issued a no-action letter on Dec. 18, 2026 for the Equiniti Tokenization Program. The response clears issuers to reformat existing eligible shares between traditional book-entry records and blockchain tokens without registering the conversion as a new securities offering, supporting Bullish's Digital Share Bridge ahead of its $4.2 billion Equiniti acquisition.</description>
+    </item>
+    <item>
+      <title>Bitcoin tops $47,000 in 6% jump as $313M in shorts wipe out and spot ETFs turn positive</title>
+      <link>https://plainbtc.com/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Markets</category>
+      <description>Bitcoin climbed more than 6% on Saturday, Dec. 19, 2026, breaking back above $47,000 as a broad crypto rebound liquidated $313.4 million in bitcoin and ether short positions. The move followed a Friday turnaround in U.S. spot ETFs, where bitcoin funds added $12.6 million to end a six-day outflow streak and ether funds drew $43 million to close out an 11-week run of net redemptions.</description>
+    </item>
+    <item>
       <title>Bank of Japan hikes rate to 31-year high of 1.5% as bitcoin slips below $44,000 and ETF outflows reach $1.15B</title>
       <link>https://plainbtc.com/articles/bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/articles/bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026</guid>
@@ -1702,38 +1750,6 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <category>Security</category>
       <description>StarkWare CEO Eli Ben-Sasson gave three precautions for crypto holders worried about an unverified AI attack on wallet keys: stay calm and ignore fear-driven links, split funds across several addresses, and consider addresses that have never sent a transaction. Starknet's STRK token jumped 63.79% in 24 hours on Sunday.</description>
-    </item>
-    <item>
-      <title>Bitcoin tops $47,000 in 6% jump as $313M in shorts wipe out and spot ETFs turn positive</title>
-      <link>https://plainbtc.com/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Markets</category>
-      <description>Bitcoin climbed more than 6% on Saturday, Dec. 19, 2026, breaking back above $47,000 as a broad crypto rebound liquidated $313.4 million in bitcoin and ether short positions. The move followed a Friday turnaround in U.S. spot ETFs, where bitcoin funds added $12.6 million to end a six-day outflow streak and ether funds drew $43 million to close out an 11-week run of net redemptions.</description>
-    </item>
-    <item>
-      <title>SEC staff issue no-action relief for Bullish and Equiniti’s tokenized stock bridge</title>
-      <link>https://plainbtc.com/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Regulation</category>
-      <description>Staff at the U.S. Securities and Exchange Commission's Division of Corporation Finance issued a no-action letter on Dec. 18, 2026 for the Equiniti Tokenization Program. The response clears issuers to reformat existing eligible shares between traditional book-entry records and blockchain tokens without registering the conversion as a new securities offering, supporting Bullish's Digital Share Bridge ahead of its $4.2 billion Equiniti acquisition.</description>
-    </item>
-    <item>
-      <title>Base and Arbitrum unveil 2027 plans to quantum-proof crypto wallets</title>
-      <link>https://plainbtc.com/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Two of Ethereum's largest Layer-2 networks, Coinbase-developed Base and Offchain Labs' Arbitrum, outlined plans for quantum-resistant crypto wallets in 2027. Base recruited 33 founding members including Ledger, Uniswap, and Aave to target Q1 2027 account support, while Arbitrum proposed Frame Transactions so users can register post-quantum keys without changing wallet addresses.</description>
-    </item>
-    <item>
-      <title>Gala Games bridge exploit drains $4.5 million after attacker mints nearly 188 billion GALA</title>
-      <link>https://plainbtc.com/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Onchain analysis published Dec. 19, 2026 shows a hacker drained an estimated $4.5 million (about 3,000 ETH) from Gala Games' Solana and Ethereum bridges on Friday, minting nearly 188 billion GALA and withdrawing $2.5 million in other tokens before routing funds into Tornado Cash. An independent security researcher also flagged onchain links that may connect the attack to November's $2 million Fusionist bridge hack.</description>
     </item>
   </channel>
 </rss>

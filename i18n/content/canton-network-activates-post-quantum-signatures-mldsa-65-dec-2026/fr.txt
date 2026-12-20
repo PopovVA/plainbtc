@@ -1,0 +1,58 @@
+title: Canton Network active les signatures post-quantiques sur son réseau principal, 11 jours après avoir accéléré son déploiement
+page_title: Canton Network active les signatures post-quantiques
+description: Canton Network a activé les signatures post-quantiques ML-DSA-65, normalisées par le NIST, sur son réseau principal le 19 décembre 2026, 11 jours après que la Canton Foundation a avancé son déploiement. Les utilisateurs ont encore besoin d'un portefeuille compatible pour les utiliser.
+og_description: Canton a activé les signatures post-quantiques ML-DSA-65 sur son réseau principal le 19 décembre 2026, après un vote de 13 voix contre 0 de ses super validateurs. La prise en charge par les portefeuilles et la migration des clés restent à venir.
+label: Securite
+summary: Canton Network a activé ML-DSA-65, un schéma de signature post-quantique normalisé par le NIST, sur son réseau principal le samedi 19 décembre 2026, 11 jours après que la Canton Foundation a accéléré ses plans. Pour l'instant, les détenteurs doivent transférer leurs actifs vers un portefeuille compatible, et le passage des portefeuilles existants à des clés post-quantiques est prévu pour le premier trimestre 2027.
+===
+
+<strong>Canton Network</strong> a activé les signatures post-quantiques sur son réseau principal le samedi 19 décembre 2026, seulement 11 jours après que la Canton Foundation, qui supervise le réseau, a annoncé l'accélération du déploiement. « La signature post-quantique est désormais disponible pour une utilisation en production sur Canton MainNet », a écrit le réseau sur X à 9 h 43 ET, selon [The Block](L1).
+
+La mise à jour a activé <strong>ML-DSA-65</strong>, un schéma de signature numérique normalisé par l'Institut national américain des normes et de la technologie (NIST) et conçu pour résister aux attaques de futurs ordinateurs quantiques. Une signature numérique est le moyen par lequel un portefeuille prouve que son propriétaire a approuvé une transaction.
+
+!takeaways
+- Canton a activé les signatures post-quantiques ML-DSA-65 sur son réseau principal le 19 décembre 2026, 11 jours après que la Canton Foundation a publié une feuille de route accélérée le 8 décembre.
+- Les super validateurs de Canton ont voté 13 voix contre 0 pour activer les nouvelles signatures, selon l'outil de suivi de gouvernance CCTools.
+- Pour l'instant, les détenteurs doivent transférer leurs actifs vers un portefeuille compatible pour utiliser les nouvelles signatures. La possibilité pour les portefeuilles et validateurs existants de passer à des clés post-quantiques est prévue pour le premier trimestre 2027.
+- Canton vise à ajouter d'autres schémas de signature post-quantique et un chiffrement post-quantique au premier semestre 2027, l'ensemble devant être actif d'ici juillet 2027.
+- Le Canton Coin (CC) a à peine bougé à l'annonce et s'échangeait autour de 0,078 dollar sur Kraken samedi soir.
+
+!figure:timeline
+
+## Pourquoi le calendrier a été avancé
+
+Le logiciel de Canton prenait déjà en charge les signatures ML-DSA, mais seulement en mode expérimental. La fondation a avancé son calendrier de migration le 8 décembre, six jours après que la National Security Agency (NSA) américaine a demandé aux opérateurs de systèmes de sécurité nationale d'accélérer leur passage à la cryptographie post-quantique, a rapporté [The Block](L1). Le [billet de la Canton Foundation du 8 décembre](L2) fixait le 19 décembre comme date pour le réseau principal, après une activation sur son réseau de développement (DevNet) le 14 décembre et sur son réseau de test (TestNet) le 15 décembre.
+
+Les recommandations de la NSA sont tombées le même jour où des agences américaines ont indiqué que des entreprises américaines d'IA avaient divulgué des découvertes touchant une partie de la cryptographie utilisée. Le New York Times a ensuite rapporté que des modèles d'IA d'Anthropic et d'OpenAI avaient trouvé une faiblesse dans la cryptographie sur courbes elliptiques, la base mathématique de la plupart des signatures blockchain. Les inquiétudes exprimées par des personnalités comme le cofondateur d'Ethereum, Vitalik Buterin, ont accru la pression sur les projets blockchain pour qu'ils se préparent.
+
+Selon [CantonNews](L3), le changement a utilisé une mise à niveau logique du synchroniseur (Logical Synchronizer Upgrade), un mécanisme qui fait passer le réseau à une version mise à jour sans hard fork, prévue à 14 h 00 UTC (9 h 00 ET). Les nœuds devaient exécuter à temps la version 0.10.6 de Splice, et l'outil de suivi des mises à jour de CCTools a compté 691 des 731 validateurs récemment actifs déclarant cette version ou une version ultérieure.
+
+## Disponible ne veut pas dire utilisé
+
+Activer la fonction ne signifie pas que tout le monde est déjà protégé. Pour utiliser les nouvelles signatures, les utilisateurs actuels doivent transférer leurs actifs vers un portefeuille compatible, selon la fondation. The Block a rapporté que les utilisateurs peuvent aussi faire fonctionner ce portefeuille compatible via un nouveau validateur configuré pour ML-DSA-65 afin de couvrir le reste du processus de signature.
+
+« Les institutions devront se coordonner avec les prestataires de conservation et de matériel pour tester les nouvelles signatures, notamment la façon dont leurs systèmes gèrent des transactions plus volumineuses lors des pics d'activité », a noté la fondation, citée par The Block. Canton prévoit de permettre aux opérateurs de faire passer leurs portefeuilles et validateurs existants à des clés post-quantiques au premier trimestre 2027.
+
+CantonNews a également rapporté que Digital Asset, l'entreprise qui a développé Canton en pensant aux institutions financières, affirme que la clé à la racine d'une identité Canton ne peut pas être renouvelée actuellement, et que ses travaux financés prévoient un moyen pour cette clé de transmettre son autorité à une clé de remplacement, avec un objectif au 31 mars 2027.
+
+!figure:chart
+
+!mid_cta
+
+## La suite de la feuille de route de Canton
+
+La signature n'est qu'une couche. Garder privé le contenu d'une transaction relève du chiffrement, qui sur Canton utilise encore des algorithmes classiques. La fondation prévoit de déployer un chiffrement post-quantique pour les données privées des transactions au premier semestre 2027. La prise en charge d'autres schémas de signature, dont ML-DSA-87 et SLH-DSA, est attendue sur la même période, l'ensemble devant être actif d'ici juillet 2027.
+
+Canton n'est pas seule. Bittensor, qui exploite une place de marché décentralisée de services de calcul et d'IA, a déclaré vendredi avoir fait passer ses validateurs aux signatures post-quantiques, tout en laissant, comme Canton, la migration des portefeuilles à chaque détenteur. En novembre, la Division of Corporation Finance de la Securities and Exchange Commission (SEC) américaine a indiqué dans une lettre de non-intervention qu'elle considérait le Canton Coin comme une matière première numérique.
+
+## Ce que cela signifie pour les débutants
+
+Pour la plupart des utilisateurs ordinaires de cryptomonnaies, rien ne change aujourd'hui. Canton est un réseau conçu surtout pour les institutions, et les nouvelles signatures sont facultatives. La leçon générale est plus simple : les projets de tout le secteur crypto se préparent à la course aux ordinateurs quantiques, mais les mises à niveau arrivent généralement par étapes, et la prise en charge par les portefeuilles est souvent en retard sur le réseau lui-même. Méfiez-vous de quiconque affirme que vous devez transférer d'urgence vos fonds vers un portefeuille « résistant au quantique », et fiez-vous uniquement aux annonces officielles du projet ou du portefeuille que vous utilisez.
+
+Si vous débutez dans la crypto et souhaitez acheter du bitcoin ou d'autres grandes cryptomonnaies sur une plateforme réglementée aux États-Unis, vous pouvez comparer des options comme [Coinbase](REF) avant de choisir par où commencer.
+
+!soft: Vous suivez la course à la sécurité quantique ? Découvrez comment [Base et Arbitrum prévoient des portefeuilles crypto résistants au quantique en 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

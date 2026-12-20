@@ -1,0 +1,58 @@
+title: Canton Network aktiviert Post-Quanten-Signaturen im Mainnet, 11 Tage nach der Beschleunigung des Rollouts
+page_title: Canton Network aktiviert Post-Quanten-Signaturen
+description: Canton Network hat am 19. Dezember 2026 die vom NIST standardisierten Post-Quanten-Signaturen ML-DSA-65 im Mainnet aktiviert, 11 Tage nachdem die Canton Foundation den Rollout vorgezogen hatte. Nutzer benötigen dafür weiterhin eine kompatible Wallet.
+og_description: Canton hat am 19. Dezember 2026 nach einer Abstimmung seiner Super-Validatoren mit 13 zu 0 die Post-Quanten-Signaturen ML-DSA-65 im Mainnet eingeschaltet. Wallet-Unterstützung und Schlüsselmigration stehen noch aus.
+label: Sicherheit
+summary: Canton Network hat am Samstag, dem 19. Dezember 2026, ML-DSA-65, ein vom NIST standardisiertes Post-Quanten-Signaturverfahren, im Mainnet aktiviert, 11 Tage nachdem die Canton Foundation ihre Pläne beschleunigt hatte. Inhaber müssen ihre Vermögenswerte vorerst in eine kompatible Wallet verschieben, und die Umstellung bestehender Wallets auf Post-Quanten-Schlüssel ist für das erste Quartal 2027 geplant.
+===
+
+<strong>Canton Network</strong> hat am Samstag, dem 19. Dezember 2026, Post-Quanten-Signaturen im Mainnet aktiviert, nur 11 Tage nachdem die Canton Foundation, die das Netzwerk beaufsichtigt, angekündigt hatte, den Rollout zu beschleunigen. "Post-Quanten-Signaturen sind jetzt für den Produktionseinsatz auf Canton MainNet verfügbar", schrieb das Netzwerk laut [The Block](L1) um 9:43 Uhr ET auf X.
+
+Das Upgrade aktivierte <strong>ML-DSA-65</strong>, ein digitales Signaturverfahren, das vom US-amerikanischen National Institute of Standards and Technology (NIST) standardisiert wurde und Angriffen künftiger Quantencomputer standhalten soll. Eine digitale Signatur ist die Art, wie eine Wallet nachweist, dass ihr Besitzer eine Transaktion genehmigt hat.
+
+!takeaways
+- Canton hat am 19. Dezember 2026 die Post-Quanten-Signaturen ML-DSA-65 im Mainnet aktiviert, 11 Tage nachdem die Canton Foundation am 8. Dezember einen beschleunigten Fahrplan veröffentlicht hatte.
+- Die Super-Validatoren von Canton stimmten laut dem Governance-Tracker CCTools mit 13 zu 0 für die Aktivierung der neuen Signaturen.
+- Inhaber müssen ihre Vermögenswerte vorerst in eine kompatible Wallet verschieben, um die neuen Signaturen zu nutzen. Dass bestehende Wallets und Validatoren auf Post-Quanten-Schlüssel umstellen können, ist für das erste Quartal 2027 geplant.
+- Canton will in der ersten Jahreshälfte 2027 weitere Post-Quanten-Signaturverfahren und Post-Quanten-Verschlüsselung hinzufügen, bis Juli 2027 soll der vollständige Satz aktiv sein.
+- Canton Coin (CC) bewegte sich kaum auf die Nachricht und wurde am Samstagabend auf Kraken bei etwa 0,078 US-Dollar gehandelt.
+
+!figure:timeline
+
+## Warum der Zeitplan vorgezogen wurde
+
+Die Software von Canton unterstützte ML-DSA-Signaturen bereits, allerdings nur in einem experimentellen Modus. Die Foundation zog ihren Migrationszeitplan am 8. Dezember vor, sechs Tage nachdem die US-Behörde National Security Agency (NSA) Betreiber von Systemen der nationalen Sicherheit aufgefordert hatte, ihren Umstieg auf Post-Quanten-Kryptografie zu beschleunigen, berichtete [The Block](L1). Der [Beitrag der Canton Foundation vom 8. Dezember](L2) legte den 19. Dezember als Mainnet-Termin fest, nach der Aktivierung im Entwicklernetzwerk (DevNet) am 14. Dezember und im Testnetzwerk (TestNet) am 15. Dezember.
+
+Die NSA-Leitlinie kam am selben Tag, an dem US-Behörden mitteilten, dass amerikanische KI-Firmen Erkenntnisse offengelegt hatten, die Teile der genutzten Kryptografie betreffen. Die New York Times berichtete später, dass KI-Modelle von Anthropic und OpenAI eine Schwäche in der Elliptische-Kurven-Kryptografie gefunden hatten, der mathematischen Grundlage der meisten Blockchain-Signaturen. Sorgen, die von Persönlichkeiten wie dem Ethereum-Mitgründer Vitalik Buterin geäußert wurden, haben den Druck auf Blockchain-Projekte erhöht, sich vorzubereiten.
+
+Laut [CantonNews](L3) nutzte die Umstellung ein Logical Synchronizer Upgrade, einen Mechanismus, der das Netzwerk ohne Hard Fork auf eine aktualisierte Version umstellt, geplant für 14:00 UTC (9:00 Uhr ET). Die Nodes mussten rechtzeitig Splice in Version 0.10.6 ausführen, und der Upgrade-Tracker von CCTools zählte 691 von 731 zuletzt aktiven Validatoren, die diese oder eine neuere Version meldeten.
+
+## Verfügbar heißt noch nicht genutzt
+
+Das Einschalten der Funktion bedeutet nicht, dass schon alle geschützt sind. Um die neuen Signaturen zu nutzen, müssen aktuelle Nutzer ihre Vermögenswerte laut der Foundation in eine kompatible Wallet verschieben. The Block berichtete, dass Nutzer diese kompatible Wallet auch über einen neuen, für ML-DSA-65 eingerichteten Validator betreiben können, um den Rest des Signaturprozesses abzudecken.
+
+"Institutionen müssen sich mit Verwahr- und Hardware-Anbietern abstimmen, um die neuen Signaturen zu testen, einschließlich der Frage, wie ihre Systeme größere Transaktionen bei Spitzenlast handhaben", merkte die Foundation an, wie The Block zitierte. Canton plant, Betreibern im ersten Quartal 2027 zu erlauben, ihre bestehenden Wallets und Validatoren auf Post-Quanten-Schlüssel umzustellen.
+
+CantonNews berichtete außerdem, dass Digital Asset, das Unternehmen, das Canton mit Blick auf Finanzinstitute entwickelt hat, angibt, dass der Schlüssel an der Wurzel einer Canton-Identität derzeit nicht rotiert werden kann. Die finanzierte Arbeit umfasse einen Weg, wie dieser Schlüssel seine Befugnisse an einen Ersatz übertragen kann, mit Zieltermin 31. März 2027.
+
+!figure:chart
+
+!mid_cta
+
+## Was als Nächstes auf Cantons Fahrplan steht
+
+Signaturen sind nur eine Ebene. Den Inhalt einer Transaktion privat zu halten, ist Aufgabe der Verschlüsselung, die bei Canton noch klassische Algorithmen verwendet. Die Foundation plant, in der ersten Jahreshälfte 2027 Post-Quanten-Verschlüsselung für private Transaktionsdaten einzuführen. Die Unterstützung weiterer Signaturverfahren, darunter ML-DSA-87 und SLH-DSA, ist für denselben Zeitraum vorgesehen, und der vollständige Satz soll bis Juli 2027 aktiv sein.
+
+Canton ist nicht allein. Bittensor, das einen dezentralen Marktplatz für Rechen- und KI-Dienste betreibt, teilte am Freitag mit, seine Validatoren auf Post-Quanten-Signaturen umgestellt zu haben, überließ die Wallet-Migration aber wie Canton den einzelnen Inhabern. Im November erklärte die Division of Corporation Finance der US-Börsenaufsicht SEC in einem No-Action-Schreiben, dass sie Canton Coin als digitalen Rohstoff (Digital Commodity) betrachtet.
+
+## Was das für Einsteiger bedeutet
+
+Für die meisten alltäglichen Krypto-Nutzer ändert sich heute nichts. Canton ist ein Netzwerk, das vor allem für Institutionen gebaut wurde, und die neuen Signaturen sind freiwillig. Die allgemeine Lehre ist einfacher: Projekte in der gesamten Kryptobranche bereiten sich im Wettlauf auf Quantencomputer vor, doch Upgrades kommen meist in Etappen, und die Wallet-Unterstützung hinkt dem Netzwerk oft hinterher. Seien Sie misstrauisch, wenn jemand behauptet, Sie müssten dringend Gelder in eine "quantensichere" Wallet verschieben, und verlassen Sie sich nur auf offizielle Ankündigungen des Projekts oder der Wallet, die Sie nutzen.
+
+Wenn Sie neu im Kryptobereich sind und Bitcoin oder andere wichtige Coins auf einer regulierten US-Plattform kaufen möchten, können Sie Angebote wie [Coinbase](REF) vergleichen, bevor Sie entscheiden, wo Sie anfangen.
+
+!soft: Verfolgen Sie das Rennen um Quantensicherheit? Lesen Sie, wie [Base und Arbitrum 2027 quantensichere Krypto-Wallets planen](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+ {
+  "id": "timeline",
+  "file": "timeline-canton-post-quantum-rollout-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "kind": "diagram",
+  "alt": {
+   "en": "Timeline of Canton's post-quantum rollout: NSA advisory on Dec. 2, 2026, Canton Foundation accelerated roadmap on Dec. 8, DevNet activation on Dec. 14, TestNet on Dec. 15, 13-0 super validator vote on Dec. 18, mainnet activation of ML-DSA-65 on Dec. 19, planned switch of existing wallets in Q1 2027, and full planned algorithm set by July 2027.",
+   "es": "Cronologia del despliegue poscuantico acelerado de Canton: aviso de la NSA el 2 de diciembre de 2026, hoja de ruta acelerada de la Canton Foundation el 8 de diciembre, activacion en DevNet el 14 de diciembre, en TestNet el 15 de diciembre, voto de 13 a 0 de los supervalidadores el 18 de diciembre, activacion de ML-DSA-65 en la red principal el 19 de diciembre, cambio previsto de billeteras existentes en el primer trimestre de 2027 y conjunto completo de algoritmos previsto para julio de 2027.",
+   "pt": "Linha do tempo do lancamento pos-quantico acelerado da Canton: alerta da NSA em 2 de dezembro de 2026, roteiro acelerado da Canton Foundation em 8 de dezembro, ativacao na DevNet em 14 de dezembro, na TestNet em 15 de dezembro, votacao de 13 a 0 dos supervalidadores em 18 de dezembro, ativacao do ML-DSA-65 na rede principal em 19 de dezembro, troca prevista das carteiras existentes no primeiro trimestre de 2027 e conjunto completo de algoritmos previsto para julho de 2027.",
+   "fr": "Chronologie du deploiement post-quantique accelere de Canton : avis de la NSA le 2 decembre 2026, feuille de route acceleree de la Canton Foundation le 8 decembre, activation sur DevNet le 14 decembre, sur TestNet le 15 decembre, vote de 13 voix contre 0 des super validateurs le 18 decembre, activation de ML-DSA-65 sur le reseau principal le 19 decembre, passage prevu des portefeuilles existants au premier trimestre 2027 et ensemble complet des algorithmes prevu d'ici juillet 2027.",
+   "de": "Zeitstrahl des beschleunigten Post-Quanten-Rollouts von Canton: NSA-Hinweis am 2. Dezember 2026, beschleunigter Fahrplan der Canton Foundation am 8. Dezember, Aktivierung im DevNet am 14. Dezember, im TestNet am 15. Dezember, Abstimmung der Super-Validatoren mit 13 zu 0 am 18. Dezember, Aktivierung von ML-DSA-65 im Mainnet am 19. Dezember, geplante Umstellung bestehender Wallets im ersten Quartal 2027 und vollstandiger geplanter Algorithmensatz bis Juli 2027.",
+   "ru": "Хронология ускоренного внедрения постквантовой защиты в Canton: предупреждение NSA 2 декабря 2026 года, ускоренная дорожная карта Canton Foundation 8 декабря, активация в DevNet 14 декабря, в TestNet 15 декабря, голосование супервалидаторов со счетом 13:0 18 декабря, активация ML-DSA-65 в основной сети 19 декабря, запланированный перевод существующих кошельков в первом квартале 2027 года и полный набор запланированных алгоритмов к июлю 2027 года.",
+   "tr": "Canton'un hizlandirilmis kuantum sonrasi gecisinin zaman cizelgesi: 2 Aralik 2026'da NSA uyarisi, 8 Aralik'ta Canton Foundation'in hizlandirilmis yol haritasi, 14 Aralik'ta DevNet, 15 Aralik'ta TestNet etkinlestirmesi, 18 Aralik'ta super dogrulayicilarin 13'e 0 oyu, 19 Aralik'ta ana agda ML-DSA-65 etkinlestirmesi, 2027'nin ilk ceyreginde mevcut cuzdanlarin planlanan gecisi ve Temmuz 2027'ye kadar planlanan tum algoritma seti.",
+   "id": "Linimasa peluncuran pascakuantum Canton yang dipercepat: peringatan NSA pada 2 Desember 2026, peta jalan yang dipercepat dari Canton Foundation pada 8 Desember, aktivasi DevNet pada 14 Desember, TestNet pada 15 Desember, pemungutan suara supervalidator 13 banding 0 pada 18 Desember, aktivasi ML-DSA-65 di mainnet pada 19 Desember, peralihan dompet yang ada yang direncanakan pada kuartal pertama 2027, dan seluruh rangkaian algoritma yang direncanakan paling lambat Juli 2027.",
+   "ja": "Cantonの加速された耐量子移行のタイムライン。2026年12月2日のNSAの指針、12月8日のCanton Foundationの加速ロードマップ、12月14日のDevNet、12月15日のTestNetでの有効化、12月18日のスーパーバリデーターの13対0の投票、12月19日のメインネットでのML-DSA-65の有効化、2027年第1四半期に予定される既存ウォレットの切り替え、2027年7月までに予定される計画全体のアルゴリズム。",
+   "ko": "Canton의 가속된 양자내성 전환 타임라인: 2026년 12월 2일 NSA 지침, 12월 8일 Canton Foundation의 가속 로드맵, 12월 14일 DevNet, 12월 15일 TestNet 활성화, 12월 18일 슈퍼 밸리데이터의 13대 0 투표, 12월 19일 메인넷 ML-DSA-65 활성화, 2027년 1분기로 예정된 기존 지갑 전환, 2027년 7월까지 예정된 계획 전체 알고리즘."
+  },
+  "caption": {
+   "en": "Timeline of Canton's accelerated post-quantum rollout. Sources: Canton Foundation (Dec. 8, 2026), CantonNews and The Block (Dec. 19, 2026).",
+   "es": "Cronologia del despliegue poscuantico acelerado de Canton. Fuentes: Canton Foundation (8 de diciembre de 2026), CantonNews y The Block (19 de diciembre de 2026).",
+   "pt": "Linha do tempo do lancamento pos-quantico acelerado da Canton. Fontes: Canton Foundation (8 de dezembro de 2026), CantonNews e The Block (19 de dezembro de 2026).",
+   "fr": "Chronologie du deploiement post-quantique accelere de Canton. Sources : Canton Foundation (8 decembre 2026), CantonNews et The Block (19 decembre 2026).",
+   "de": "Zeitstrahl des beschleunigten Post-Quanten-Rollouts von Canton. Quellen: Canton Foundation (8. Dezember 2026), CantonNews und The Block (19. Dezember 2026).",
+   "ru": "Хронология ускоренного внедрения постквантовой защиты в Canton. Источники: Canton Foundation (8 декабря 2026 г.), CantonNews и The Block (19 декабря 2026 г.).",
+   "tr": "Canton'un hizlandirilmis kuantum sonrasi gecisinin zaman cizelgesi. Kaynaklar: Canton Foundation (8 Aralik 2026), CantonNews ve The Block (19 Aralik 2026).",
+   "id": "Linimasa peluncuran pascakuantum Canton yang dipercepat. Sumber: Canton Foundation (8 Desember 2026), CantonNews dan The Block (19 Desember 2026).",
+   "ja": "Cantonの加速された耐量子移行のタイムライン。出典：Canton Foundation（2026年12月8日）、CantonNewsおよびThe Block（2026年12月19日）。",
+   "ko": "Canton의 가속된 양자내성 전환 타임라인. 출처: Canton Foundation(2026년 12월 8일), CantonNews 및 The Block(2026년 12월 19일)."
+  }
+ },
+ {
+  "id": "chart",
+  "file": "chart-canton-coin-price-kraken-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "kind": "chart",
+  "alt": {
+   "en": "Line chart of Canton Coin (CC) hourly closing prices on Kraken from Dec. 17 to Dec. 19, 2026, ranging from about $0.0724 to $0.0793, with a marker at the mainnet activation scheduled for 14:00 UTC on Dec. 19.",
+   "es": "Grafico de lineas de los precios de cierre por hora de Canton Coin (CC) en Kraken del 17 al 19 de diciembre de 2026, entre unos 0,0724 y 0,0793 dolares, con un marcador en la activacion de la red principal programada para las 14:00 UTC del 19 de diciembre.",
+   "pt": "Grafico de linhas dos precos de fechamento por hora da Canton Coin (CC) na Kraken de 17 a 19 de dezembro de 2026, entre cerca de US$ 0,0724 e US$ 0,0793, com um marcador na ativacao da rede principal programada para 14h00 UTC de 19 de dezembro.",
+   "fr": "Graphique lineaire des cours de cloture horaires du Canton Coin (CC) sur Kraken du 17 au 19 decembre 2026, entre environ 0,0724 et 0,0793 dollar, avec un repere a l'activation du reseau principal prevue a 14 h 00 UTC le 19 decembre.",
+   "de": "Liniendiagramm der stundlichen Schlusskurse von Canton Coin (CC) auf Kraken vom 17. bis 19. Dezember 2026, zwischen etwa 0,0724 und 0,0793 US-Dollar, mit einer Markierung bei der fur 14:00 UTC am 19. Dezember geplanten Mainnet-Aktivierung.",
+   "ru": "Линейный график почасовых цен закрытия Canton Coin (CC) на Kraken с 17 по 19 декабря 2026 года, от примерно 0,0724 до 0,0793 доллара, с отметкой активации основной сети, запланированной на 14:00 UTC 19 декабря.",
+   "tr": "Kraken'de Canton Coin (CC) icin 17-19 Aralik 2026 arasindaki saatlik kapanis fiyatlarini gosteren, yaklasik 0,0724 ile 0,0793 dolar arasinda seyreden ve 19 Aralik 14.00 UTC icin planlanan ana ag etkinlestirmesinde isaret bulunan cizgi grafik.",
+   "id": "Grafik garis harga penutupan per jam Canton Coin (CC) di Kraken dari 17 hingga 19 Desember 2026, berkisar antara sekitar 0,0724 dan 0,0793 dolar AS, dengan penanda pada aktivasi mainnet yang dijadwalkan pukul 14.00 UTC pada 19 Desember.",
+   "ja": "2026年12月17日から19日までのKrakenにおけるCanton Coin（CC）の1時間足終値の折れ線グラフ。約0.0724ドルから0.0793ドルの範囲で推移し、12月19日の協定世界時14時00分に予定されたメインネット有効化に印が付いている。",
+   "ko": "2026년 12월 17일부터 19일까지 Kraken의 Canton Coin(CC) 1시간봉 종가를 보여주는 선 그래프. 약 0.0724달러에서 0.0793달러 사이에서 움직였으며, 12월 19일 협정세계시 14시 00분으로 예정된 메인넷 활성화에 표시가 있다."
+  },
+  "caption": {
+   "en": "Canton Coin (CC) hourly closes on Kraken, Dec. 17 to 19, 2026 (UTC). Source: Kraken public OHLC data; activation time from CantonNews and the Canton Foundation.",
+   "es": "Cierres por hora de Canton Coin (CC) en Kraken, del 17 al 19 de diciembre de 2026 (UTC). Fuente: datos OHLC publicos de Kraken; hora de activacion segun CantonNews y la Canton Foundation.",
+   "pt": "Fechamentos por hora da Canton Coin (CC) na Kraken, de 17 a 19 de dezembro de 2026 (UTC). Fonte: dados OHLC publicos da Kraken; horario de ativacao segundo a CantonNews e a Canton Foundation.",
+   "fr": "Clotures horaires du Canton Coin (CC) sur Kraken, du 17 au 19 decembre 2026 (UTC). Source : donnees OHLC publiques de Kraken ; heure d'activation selon CantonNews et la Canton Foundation.",
+   "de": "Stundliche Schlusskurse von Canton Coin (CC) auf Kraken, 17. bis 19. Dezember 2026 (UTC). Quelle: offentliche OHLC-Daten von Kraken; Aktivierungszeit laut CantonNews und Canton Foundation.",
+   "ru": "Почасовые цены закрытия Canton Coin (CC) на Kraken с 17 по 19 декабря 2026 года (UTC). Источник: открытые данные OHLC Kraken; время активации по данным CantonNews и Canton Foundation.",
+   "tr": "Kraken'de Canton Coin (CC) saatlik kapanislari, 17-19 Aralik 2026 (UTC). Kaynak: Kraken'in herkese acik OHLC verileri; etkinlestirme zamani CantonNews ve Canton Foundation'a gore.",
+   "id": "Penutupan per jam Canton Coin (CC) di Kraken, 17 hingga 19 Desember 2026 (UTC). Sumber: data OHLC publik Kraken; waktu aktivasi menurut CantonNews dan Canton Foundation.",
+   "ja": "KrakenにおけるCanton Coin（CC）の1時間足終値、2026年12月17日から19日（UTC）。出典：Krakenの公開OHLCデータ。有効化時刻はCantonNewsおよびCanton Foundationによる。",
+   "ko": "Kraken의 Canton Coin(CC) 1시간봉 종가, 2026년 12월 17~19일(UTC). 출처: Kraken 공개 OHLC 데이터. 활성화 시각은 CantonNews 및 Canton Foundation 기준."
+  }
+ }
+]

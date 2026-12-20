@@ -1,0 +1,58 @@
+title: Canton Network turns on post-quantum signatures on mainnet, 11 days after speeding up its rollout
+page_title: Canton Network activates post-quantum signatures
+description: Canton Network activated NIST-standard ML-DSA-65 post-quantum signatures on its mainnet on Dec. 19, 2026, 11 days after the Canton Foundation moved up its rollout. Users still need a compatible wallet to use them.
+og_description: Canton switched on ML-DSA-65 post-quantum signatures on mainnet on Dec. 19, 2026, after a 13-0 vote by its super validators. Wallet support and key migration are still to come.
+label: Security
+summary: Canton Network activated ML-DSA-65, a post-quantum signature scheme standardized by NIST, on its mainnet on Saturday, Dec. 19, 2026, 11 days after the Canton Foundation sped up its plans. Holders must move assets to a compatible wallet for now, and switching existing wallets to post-quantum keys is planned for the first quarter of 2027.
+===
+
+<strong>Canton Network</strong> turned on post-quantum signatures on its mainnet on Saturday, Dec. 19, 2026, just 11 days after the Canton Foundation, which oversees the network, announced it would speed up the rollout. "Post-quantum signing is now available for production use on Canton MainNet," the network wrote on X at 9:43 a.m. ET, according to [The Block](L1).
+
+The upgrade enabled <strong>ML-DSA-65</strong>, a digital signature scheme standardized by the U.S. National Institute of Standards and Technology (NIST) and designed to resist attacks from future quantum computers. A digital signature is how a wallet proves that its owner approved a transaction.
+
+!takeaways
+- Canton activated ML-DSA-65 post-quantum signatures on its mainnet on Dec. 19, 2026, 11 days after the Canton Foundation published an accelerated roadmap on Dec. 8.
+- Canton's super validators voted 13-0 to enable the new signatures, according to governance tracker CCTools.
+- For now, holders must move their assets to a compatible wallet to use the new signatures. Letting existing wallets and validators switch to post-quantum keys is planned for the first quarter of 2027.
+- Canton aims to add more post-quantum signature schemes and post-quantum encryption in the first half of 2027, with the full set live by July 2027.
+- Canton Coin (CC) barely moved on the news, trading around $0.078 on Kraken on Saturday evening.
+
+!figure:timeline
+
+## Why the timeline moved up
+
+Canton's software already supported ML-DSA signatures, but only in an experimental mode. The foundation moved up its migration schedule on Dec. 8, six days after the U.S. National Security Agency told operators of national security systems to speed up their move to post-quantum cryptography, [The Block](L1) reported. The [Canton Foundation's Dec. 8 post](L2) set Dec. 19 as the mainnet date, following activation on its developer network (DevNet) on Dec. 14 and its test network (TestNet) on Dec. 15.
+
+The NSA's guidance came the same day U.S. agencies said American AI firms had disclosed discoveries affecting some cryptography in use. The New York Times later reported that AI models from Anthropic and OpenAI had found a weakness in elliptic-curve cryptography, the math behind most blockchain signatures. Concerns raised by figures such as Ethereum co-founder Vitalik Buterin have added to the pressure on blockchain projects to prepare.
+
+According to [CantonNews](L3), the switch used a Logical Synchronizer Upgrade, a mechanism that moves the network to an upgraded version without a hard fork, scheduled for 14:00 UTC (9:00 a.m. ET). Nodes had to run Splice version 0.10.6 in time, and the CCTools upgrade tracker counted 691 of 731 recently active validators reporting that version or later.
+
+## Available is not the same as in use
+
+Turning the feature on does not mean everyone is protected yet. To use the new signatures, current users have to move their assets to a compatible wallet, according to the foundation. The Block reported that users can also run that compatible wallet through a new validator set up for ML-DSA-65 to cover the rest of the signing process.
+
+"Institutions will need to coordinate with custody and hardware providers to test the new signatures, including how their systems handle larger transactions at peak volumes," the foundation noted, as quoted by The Block. Canton plans to let operators switch their existing wallets and validators to post-quantum keys in the first quarter of 2027.
+
+CantonNews also reported that Digital Asset, the company that developed Canton with financial institutions in mind, says the key at the root of a Canton identity cannot currently be rotated, and that its funded work includes a way for that key to hand authority to a replacement, targeted for March 31, 2027.
+
+!figure:chart
+
+!mid_cta
+
+## What comes next on Canton's roadmap
+
+Signing is only one layer. Keeping a transaction's contents private is the job of encryption, which on Canton still uses classical algorithms. The foundation plans to roll out post-quantum encryption for private transaction data in the first half of 2027. Support for more signature schemes, including ML-DSA-87 and SLH-DSA, is due in the same period, with the full set planned to be live by July 2027.
+
+Canton is not alone. Bittensor, which runs a decentralized marketplace for computing and AI services, said on Friday that it had moved its validators to post-quantum signatures, though, like Canton, it left wallet migration up to individual holders. In November, the U.S. Securities and Exchange Commission's Division of Corporation Finance said in a no-action letter that it views Canton Coin as a digital commodity.
+
+## What this means for beginners
+
+For most everyday crypto users, nothing changes today. Canton is a network built mainly for institutions, and the new signatures are opt-in. The broader lesson is simpler: projects across crypto are racing to prepare for quantum computers, but the upgrades usually arrive in stages, and wallet support often lags behind the network itself. Be wary of anyone who says you must urgently move funds to a "quantum-safe" wallet, and rely only on official announcements from the project or wallet you use.
+
+If you are new to crypto and want to buy bitcoin or other major coins on a regulated U.S. platform, you can compare options such as [Coinbase](REF) before choosing where to start.
+
+!soft: Following the quantum security race? Read how [Base and Arbitrum plan to quantum-proof crypto wallets in 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

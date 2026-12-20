@@ -1,0 +1,58 @@
+title: Canton Network activa las firmas poscuánticas en su red principal, 11 días después de acelerar su despliegue
+page_title: Canton Network activa las firmas poscuánticas
+description: Canton Network activó las firmas poscuánticas ML-DSA-65, estándar del NIST, en su red principal el 19 de diciembre de 2026, 11 días después de que la Canton Foundation adelantara su despliegue. Los usuarios todavía necesitan una billetera compatible para usarlas.
+og_description: Canton activó las firmas poscuánticas ML-DSA-65 en su red principal el 19 de diciembre de 2026, tras un voto de 13 a 0 de sus supervalidadores. El soporte en billeteras y la migración de claves aún están pendientes.
+label: Seguridad
+summary: Canton Network activó ML-DSA-65, un esquema de firma poscuántica estandarizado por el NIST, en su red principal el sábado 19 de diciembre de 2026, 11 días después de que la Canton Foundation acelerara sus planes. Por ahora, los titulares deben mover sus activos a una billetera compatible, y el cambio de las billeteras existentes a claves poscuánticas está previsto para el primer trimestre de 2027.
+===
+
+<strong>Canton Network</strong> activó las firmas poscuánticas en su red principal el sábado 19 de diciembre de 2026, apenas 11 días después de que la Canton Foundation, que supervisa la red, anunciara que aceleraría el despliegue. "La firma poscuántica ya está disponible para uso en producción en Canton MainNet", escribió la red en X a las 9:43 a. m. ET, según [The Block](L1).
+
+La actualización habilitó <strong>ML-DSA-65</strong>, un esquema de firma digital estandarizado por el Instituto Nacional de Estándares y Tecnología de EE. UU. (NIST) y diseñado para resistir ataques de futuras computadoras cuánticas. Una firma digital es la forma en que una billetera demuestra que su propietario aprobó una transacción.
+
+!takeaways
+- Canton activó las firmas poscuánticas ML-DSA-65 en su red principal el 19 de diciembre de 2026, 11 días después de que la Canton Foundation publicara una hoja de ruta acelerada el 8 de diciembre.
+- Los supervalidadores de Canton votaron 13 a 0 a favor de habilitar las nuevas firmas, según el rastreador de gobernanza CCTools.
+- Por ahora, los titulares deben mover sus activos a una billetera compatible para usar las nuevas firmas. Permitir que las billeteras y los validadores existentes cambien a claves poscuánticas está previsto para el primer trimestre de 2027.
+- Canton aspira a añadir más esquemas de firma poscuántica y cifrado poscuántico en el primer semestre de 2027, con el conjunto completo activo en julio de 2027.
+- Canton Coin (CC) apenas se movió con la noticia y cotizaba en torno a 0,078 dólares en Kraken el sábado por la tarde.
+
+!figure:timeline
+
+## Por qué se adelantó el calendario
+
+El software de Canton ya admitía firmas ML-DSA, pero solo en modo experimental. La fundación adelantó su calendario de migración el 8 de diciembre, seis días después de que la Agencia de Seguridad Nacional de EE. UU. (NSA) pidiera a los operadores de sistemas de seguridad nacional acelerar su transición a la criptografía poscuántica, informó [The Block](L1). La [publicación de la Canton Foundation del 8 de diciembre](L2) fijó el 19 de diciembre como fecha para la red principal, tras la activación en su red de desarrollo (DevNet) el 14 de diciembre y en su red de pruebas (TestNet) el 15 de diciembre.
+
+La guía de la NSA llegó el mismo día en que agencias estadounidenses informaron de que empresas de IA de ese país habían revelado descubrimientos que afectaban a parte de la criptografía en uso. The New York Times informó después de que modelos de IA de Anthropic y OpenAI habían encontrado una debilidad en la criptografía de curva elíptica, la base matemática de la mayoría de las firmas de blockchain. Las preocupaciones expresadas por figuras como el cofundador de Ethereum, Vitalik Buterin, han aumentado la presión sobre los proyectos blockchain para prepararse.
+
+Según [CantonNews](L3), el cambio utilizó una actualización lógica del sincronizador (Logical Synchronizer Upgrade), un mecanismo que traslada la red a una versión actualizada sin una bifurcación dura, programada para las 14:00 UTC (9:00 a. m. ET). Los nodos debían ejecutar a tiempo la versión 0.10.6 de Splice, y el rastreador de actualizaciones de CCTools contó 691 de 731 validadores activos recientemente que declaraban esa versión o una posterior.
+
+## Disponible no significa que ya se use
+
+Activar la función no significa que todos estén protegidos todavía. Para usar las nuevas firmas, los usuarios actuales tienen que mover sus activos a una billetera compatible, según la fundación. The Block informó de que los usuarios también pueden ejecutar esa billetera compatible a través de un nuevo validador configurado para ML-DSA-65 para cubrir el resto del proceso de firma.
+
+"Las instituciones tendrán que coordinarse con los proveedores de custodia y hardware para probar las nuevas firmas, incluido cómo manejan sus sistemas transacciones más grandes en momentos de máximo volumen", señaló la fundación, según citó The Block. Canton planea permitir que los operadores cambien sus billeteras y validadores existentes a claves poscuánticas en el primer trimestre de 2027.
+
+CantonNews también informó de que Digital Asset, la empresa que desarrolló Canton pensando en las instituciones financieras, afirma que la clave raíz de una identidad de Canton no se puede rotar actualmente, y que su trabajo financiado incluye una forma de que esa clave transfiera su autoridad a una de reemplazo, con objetivo para el 31 de marzo de 2027.
+
+!figure:chart
+
+!mid_cta
+
+## Qué sigue en la hoja de ruta de Canton
+
+La firma es solo una capa. Mantener privado el contenido de una transacción es tarea del cifrado, que en Canton todavía usa algoritmos clásicos. La fundación planea desplegar cifrado poscuántico para los datos privados de las transacciones en el primer semestre de 2027. El soporte para más esquemas de firma, incluidos ML-DSA-87 y SLH-DSA, llegará en el mismo periodo, y se prevé que el conjunto completo esté activo en julio de 2027.
+
+Canton no está sola. Bittensor, que opera un mercado descentralizado de servicios de computación e IA, dijo el viernes que había trasladado sus validadores a firmas poscuánticas, aunque, al igual que Canton, dejó la migración de billeteras en manos de cada titular. En noviembre, la División de Finanzas Corporativas de la Comisión de Bolsa y Valores de EE. UU. (SEC) dijo en una carta de no acción que considera Canton Coin una materia prima digital.
+
+## Qué significa para principiantes
+
+Para la mayoría de los usuarios comunes de cripto, hoy no cambia nada. Canton es una red pensada principalmente para instituciones, y las nuevas firmas son opcionales. La lección general es más sencilla: los proyectos de todo el sector cripto compiten por prepararse para las computadoras cuánticas, pero las actualizaciones suelen llegar por etapas, y el soporte de las billeteras a menudo va por detrás de la propia red. Desconfía de quien diga que debes mover fondos con urgencia a una billetera "a prueba de cuántica" y confía solo en los anuncios oficiales del proyecto o la billetera que uses.
+
+Si eres nuevo en cripto y quieres comprar bitcoin u otras monedas importantes en una plataforma regulada de EE. UU., puedes comparar opciones como [Coinbase](REF) antes de elegir por dónde empezar.
+
+!soft: ¿Sigues la carrera por la seguridad cuántica? Lee cómo [Base y Arbitrum planean billeteras cripto a prueba de cuántica en 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

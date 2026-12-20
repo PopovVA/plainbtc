@@ -8,6 +8,54 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Canton Networkがメインネットで耐量子署名を有効化、計画前倒しから11日後</title>
+      <link>https://plainbtc.com/ja/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>Canton Networkは2026年12月19日（土）、Canton Foundationが計画を加速してから11日後に、NISTが標準化した耐量子署名方式ML-DSA-65をメインネットで有効化しました。保有者は当面、資産を対応ウォレットへ移す必要があり、既存ウォレットの耐量子鍵への切り替えは2027年第1四半期に予定されています。</description>
+    </item>
+    <item>
+      <title>監査済みDeFiプロトコルのPanopticとEVAA、別々のエクスプロイトで150万ドル超の被害</title>
+      <link>https://plainbtc.com/ja/articles/panoptic-and-evaa-exploits-audited-defi-lose-1-5-million-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/panoptic-and-evaa-exploits-audited-defi-lose-1-5-million-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>それぞれ複数のセキュリティ監査を受けていた2つのDeFiプロトコルが、2026年12月18日（金）夕方に始まった別々のエクスプロイトで合計150万ドル超を失い、運用を停止しました。攻撃者はイーサリアム上のPanoptic V2市場から351,024 USDCを持ち去り、その数時間後に別の攻撃者が約90ドル相当の担保でTON上のEVAAのMain Poolから約121万ドルを借り出しました。</description>
+    </item>
+    <item>
+      <title>Gala Gamesのブリッジ攻撃で約450万ドル流出、約1,880億GALAが不正発行</title>
+      <link>https://plainbtc.com/ja/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>2026年12月19日公開のオンチェーン分析によると、18日に攻撃者がGala GamesのSolanaとEthereumのブリッジから約450万ドル（約3,000 ETH）を流出させ、約1,880億GALAを不正発行し、他トークン約250万ドル分を引き出してTornado Cashへ送金しました。</description>
+    </item>
+    <item>
+      <title>BaseとArbitrum、2027年に向けた暗号資産ウォレットの耐量子化計画を発表</title>
+      <link>https://plainbtc.com/ja/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>イーサリアム主要L2のBaseとArbitrumが、2027年に向けた耐量子ウォレット計画を明らかにしました。BaseはLedgerやUniswap、Aaveなど33団体で作業部会を設立し、ArbitrumはFrame Transactionsで既存アドレスを維持した移行を提案しています。</description>
+    </item>
+    <item>
+      <title>米国SEC職員、BullishとEquinitiのトークン化株式ブリッジにノーアクションレターを発出</title>
+      <link>https://plainbtc.com/ja/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>規制</category>
+      <description>米国証券取引委員会（SEC）企業財務局の職員は2026年12月18日、Equinitiトークン化プログラムに対するノーアクションレターを発出しました。発行体は新たな証券法登録を行わずに既存の適格株式を従来の帳簿記録とブロックチェーントークンの間で形式変換でき、Bullishの42億ドル規模のEquiniti買収とDigital Share Bridge構想を後押しします。</description>
+    </item>
+    <item>
+      <title>ビットコインが6%急伸し47,000ドル突破、3億1,300万ドルのショート清算と現物ETFの流入転換</title>
+      <link>https://plainbtc.com/ja/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>市場</category>
+      <description>2026年12月19日（土）、ビットコインは24時間で6%超上昇して47,000ドルを回復し、暗号資産市場全体の反発によりBTCとETHで計3億1,340万ドルのショートポジションが清算されました。前日の18日には米国現物ビットコインETFが+1,260万ドル、イーサリアムETFが+4,300万ドルの純流入へ転じています。</description>
+    </item>
+    <item>
       <title>日銀が31年ぶり高水準の1.5%へ利上げ、ビットコインは4万4000ドル割れ・ETF流出は11.5億ドルに</title>
       <link>https://plainbtc.com/ja/articles/bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/ja/articles/bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026</guid>
@@ -1686,38 +1734,6 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <category>セキュリティ</category>
       <description>StarkWareのEli Ben-Sasson CEOは、ウォレットの鍵を狙う未確認のAI攻撃を心配する保有者に向け、3つの注意点を示した。落ち着いて恐怖をあおるリンクを無視する、資金を複数のアドレスに分ける、一度も送金していないアドレスの利用を検討する。StarknetのSTRKトークンは日曜日、24時間で63.79%上昇した。</description>
-    </item>
-    <item>
-      <title>ビットコインが6%急伸し47,000ドル突破、3億1,300万ドルのショート清算と現物ETFの流入転換</title>
-      <link>https://plainbtc.com/ja/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>市場</category>
-      <description>2026年12月19日（土）、ビットコインは24時間で6%超上昇して47,000ドルを回復し、暗号資産市場全体の反発によりBTCとETHで計3億1,340万ドルのショートポジションが清算されました。前日の18日には米国現物ビットコインETFが+1,260万ドル、イーサリアムETFが+4,300万ドルの純流入へ転じています。</description>
-    </item>
-    <item>
-      <title>米国SEC職員、BullishとEquinitiのトークン化株式ブリッジにノーアクションレターを発出</title>
-      <link>https://plainbtc.com/ja/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/ja/articles/sec-staff-no-action-relief-bullish-equiniti-tokenized-stocks-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>規制</category>
-      <description>米国証券取引委員会（SEC）企業財務局の職員は2026年12月18日、Equinitiトークン化プログラムに対するノーアクションレターを発出しました。発行体は新たな証券法登録を行わずに既存の適格株式を従来の帳簿記録とブロックチェーントークンの間で形式変換でき、Bullishの42億ドル規模のEquiniti買収とDigital Share Bridge構想を後押しします。</description>
-    </item>
-    <item>
-      <title>BaseとArbitrum、2027年に向けた暗号資産ウォレットの耐量子化計画を発表</title>
-      <link>https://plainbtc.com/ja/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/ja/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>セキュリティ</category>
-      <description>イーサリアム主要L2のBaseとArbitrumが、2027年に向けた耐量子ウォレット計画を明らかにしました。BaseはLedgerやUniswap、Aaveなど33団体で作業部会を設立し、ArbitrumはFrame Transactionsで既存アドレスを維持した移行を提案しています。</description>
-    </item>
-    <item>
-      <title>Gala Gamesのブリッジ攻撃で約450万ドル流出、約1,880億GALAが不正発行</title>
-      <link>https://plainbtc.com/ja/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</link>
-      <guid isPermaLink="true">https://plainbtc.com/ja/articles/gala-games-bridge-exploit-4-5-million-188-billion-gala-minted-dec-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>セキュリティ</category>
-      <description>2026年12月19日公開のオンチェーン分析によると、18日に攻撃者がGala GamesのSolanaとEthereumのブリッジから約450万ドル（約3,000 ETH）を流出させ、約1,880億GALAを不正発行し、他トークン約250万ドル分を引き出してTornado Cashへ送金しました。</description>
     </item>
   </channel>
 </rss>

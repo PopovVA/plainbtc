@@ -1,0 +1,58 @@
+title: Canton Network, planını hızlandırdıktan 11 gün sonra ana ağda kuantum sonrası imzaları etkinleştirdi
+page_title: Canton Network kuantum sonrası imzaları etkinleştirdi
+description: Canton Network, Canton Foundation'ın geçiş planını öne çekmesinden 11 gün sonra, 19 Aralık 2026'da NIST standardı ML-DSA-65 kuantum sonrası imzalarını ana ağında etkinleştirdi. Kullanıcıların bunları kullanmak için hâlâ uyumlu bir cüzdana ihtiyacı var.
+og_description: Canton, süper doğrulayıcılarının 13'e 0 oyuyla 19 Aralık 2026'da ana ağda ML-DSA-65 kuantum sonrası imzalarını açtı. Cüzdan desteği ve anahtar geçişi henüz tamamlanmadı.
+label: Guvenlik
+summary: Canton Network, Canton Foundation'ın planlarını hızlandırmasından 11 gün sonra, 19 Aralık 2026 Cumartesi günü NIST tarafından standartlaştırılan kuantum sonrası imza şeması ML-DSA-65'i ana ağında etkinleştirdi. Sahiplerin şimdilik varlıklarını uyumlu bir cüzdana taşıması gerekiyor ve mevcut cüzdanların kuantum sonrası anahtarlara geçişi 2027'nin ilk çeyreği için planlanıyor.
+===
+
+<strong>Canton Network</strong>, ağı denetleyen Canton Foundation'ın geçişi hızlandıracağını açıklamasından yalnızca 11 gün sonra, 19 Aralık 2026 Cumartesi günü ana ağında kuantum sonrası imzaları açtı. [The Block](L1) tarafından aktarıldığına göre ağ, saat 9.43 ET'de X'te "Kuantum sonrası imzalama artık Canton MainNet'te üretim kullanımı için mevcut" yazdı.
+
+Güncelleme, ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından standartlaştırılan ve gelecekteki kuantum bilgisayarların saldırılarına dayanacak şekilde tasarlanan dijital imza şeması <strong>ML-DSA-65</strong>'i etkinleştirdi. Dijital imza, bir cüzdanın sahibinin bir işlemi onayladığını kanıtlama yöntemidir.
+
+!takeaways
+- Canton, Canton Foundation'ın 8 Aralık'ta hızlandırılmış bir yol haritası yayımlamasından 11 gün sonra, 19 Aralık 2026'da ana ağında ML-DSA-65 kuantum sonrası imzalarını etkinleştirdi.
+- Yönetişim takip aracı CCTools'a göre Canton'un süper doğrulayıcıları yeni imzaların etkinleştirilmesi için 13'e 0 oy verdi.
+- Sahiplerin yeni imzaları kullanmak için şimdilik varlıklarını uyumlu bir cüzdana taşıması gerekiyor. Mevcut cüzdanların ve doğrulayıcıların kuantum sonrası anahtarlara geçebilmesi 2027'nin ilk çeyreği için planlanıyor.
+- Canton, 2027'nin ilk yarısında daha fazla kuantum sonrası imza şeması ve kuantum sonrası şifreleme eklemeyi, Temmuz 2027'ye kadar da tüm seti devreye almayı hedefliyor.
+- Canton Coin (CC) habere neredeyse hiç tepki vermedi ve cumartesi akşamı Kraken'de 0,078 dolar civarında işlem gördü.
+
+!figure:timeline
+
+## Takvim neden öne çekildi
+
+Canton'un yazılımı ML-DSA imzalarını zaten destekliyordu, ancak yalnızca deneysel modda. [The Block](L1), vakfın geçiş takvimini 8 Aralık'ta, ABD Ulusal Güvenlik Ajansı'nın (NSA) ulusal güvenlik sistemlerinin operatörlerine kuantum sonrası kriptografiye geçişi hızlandırma çağrısı yapmasından altı gün sonra öne çektiğini bildirdi. [Canton Foundation'ın 8 Aralık tarihli yazısı](L2), geliştirici ağında (DevNet) 14 Aralık'ta ve test ağında (TestNet) 15 Aralık'ta yapılan etkinleştirmenin ardından ana ağ için 19 Aralık'ı tarih olarak belirledi.
+
+NSA'nın rehberi, ABD kurumlarının Amerikan yapay zeka şirketlerinin kullanımda olan bazı kriptografi yöntemlerini etkileyen keşifleri açıkladığını bildirdiği günle aynı gün geldi. The New York Times daha sonra Anthropic ve OpenAI'nin yapay zeka modellerinin, çoğu blokzincir imzasının matematiksel temeli olan eliptik eğri kriptografisinde bir zayıflık bulduğunu bildirdi. Ethereum kurucu ortağı Vitalik Buterin gibi isimlerin dile getirdiği endişeler, blokzincir projeleri üzerindeki hazırlık baskısını artırdı.
+
+[CantonNews](L3) tarafından aktarıldığına göre geçiş, ağı sert çatal olmadan güncellenmiş bir sürüme taşıyan bir mekanizma olan Mantıksal Senkronizör Güncellemesi'ni (Logical Synchronizer Upgrade) kullandı ve 14.00 UTC (9.00 ET) için planlanmıştı. Düğümlerin zamanında Splice 0.10.6 sürümünü çalıştırması gerekiyordu ve CCTools güncelleme takip aracı, yakın zamanda aktif olan 731 doğrulayıcıdan 691'inin bu sürümü veya daha yenisini bildirdiğini saydı.
+
+## Kullanılabilir olması kullanıldığı anlamına gelmiyor
+
+Özelliği açmak, herkesin şimdiden korunduğu anlamına gelmiyor. Vakfa göre mevcut kullanıcıların yeni imzaları kullanmak için varlıklarını uyumlu bir cüzdana taşıması gerekiyor. The Block, kullanıcıların imzalama sürecinin geri kalanını karşılamak için bu uyumlu cüzdanı ML-DSA-65 için kurulmuş yeni bir doğrulayıcı üzerinden de çalıştırabileceğini bildirdi.
+
+The Block'un aktardığına göre vakıf, "Kurumların yeni imzaları, sistemlerinin yoğun dönemlerde daha büyük işlemleri nasıl ele aldığı dahil olmak üzere test etmek için saklama ve donanım sağlayıcılarıyla koordinasyon kurması gerekecek" dedi. Canton, operatörlerin mevcut cüzdanlarını ve doğrulayıcılarını 2027'nin ilk çeyreğinde kuantum sonrası anahtarlara geçirmesine izin vermeyi planlıyor.
+
+CantonNews ayrıca, Canton'u finans kurumlarını düşünerek geliştiren şirket olan Digital Asset'in, bir Canton kimliğinin kökündeki anahtarın şu anda değiştirilemediğini söylediğini ve finanse edilen çalışmalarının bu anahtarın yetkisini yeni bir anahtara devretmesinin bir yolunu içerdiğini, hedef tarihin ise 31 Mart 2027 olduğunu bildirdi.
+
+!figure:chart
+
+!mid_cta
+
+## Canton'un yol haritasında sırada ne var
+
+İmzalama yalnızca bir katman. Bir işlemin içeriğini gizli tutmak şifrelemenin işi ve Canton'da şifreleme hâlâ klasik algoritmalar kullanıyor. Vakıf, özel işlem verileri için kuantum sonrası şifrelemeyi 2027'nin ilk yarısında devreye almayı planlıyor. ML-DSA-87 ve SLH-DSA dahil daha fazla imza şeması için destek aynı dönemde bekleniyor ve tüm setin Temmuz 2027'ye kadar devrede olması planlanıyor.
+
+Canton yalnız değil. Bilgi işlem ve yapay zeka hizmetleri için merkeziyetsiz bir pazar işleten Bittensor, cuma günü doğrulayıcılarını kuantum sonrası imzalara taşıdığını söyledi, ancak Canton gibi cüzdan geçişini bireysel sahiplerin kararına bıraktı. Kasım ayında ABD Menkul Kıymetler ve Borsa Komisyonu'nun (SEC) Kurumsal Finansman Bölümü, bir işlem yapmama mektubunda Canton Coin'i dijital emtia olarak gördüğünü belirtmişti.
+
+## Bu yeni başlayanlar için ne anlama geliyor
+
+Çoğu sıradan kripto kullanıcısı için bugün hiçbir şey değişmiyor. Canton ağırlıklı olarak kurumlar için kurulmuş bir ağ ve yeni imzalar isteğe bağlı. Daha genel ders daha basit: Kripto genelindeki projeler kuantum bilgisayarlara hazırlanmak için yarışıyor, ancak güncellemeler genellikle aşamalı geliyor ve cüzdan desteği çoğu zaman ağın kendisinin gerisinde kalıyor. Fonlarınızı acilen "kuantuma dayanıklı" bir cüzdana taşımanız gerektiğini söyleyenlere karşı dikkatli olun ve yalnızca kullandığınız projenin veya cüzdanın resmi duyurularına güvenin.
+
+Kriptoya yeni başladıysanız ve bitcoin veya diğer büyük coinleri düzenlemeye tabi bir ABD platformunda almak istiyorsanız, nereden başlayacağınıza karar vermeden önce [Coinbase](REF) gibi seçenekleri karşılaştırabilirsiniz.
+
+!soft: Kuantum güvenliği yarışını mı takip ediyorsunuz? [Base ve Arbitrum'un 2027'de kripto cüzdanlarını kuantuma dayanıklı hale getirme planlarını](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026) okuyun.
+
+!end_cta
+
+!disclosure

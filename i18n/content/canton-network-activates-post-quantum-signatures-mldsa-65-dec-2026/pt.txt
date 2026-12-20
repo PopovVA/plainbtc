@@ -1,0 +1,58 @@
+title: Canton Network ativa assinaturas pós-quânticas na rede principal, 11 dias após acelerar o lançamento
+page_title: Canton Network ativa assinaturas pós-quânticas
+description: A Canton Network ativou as assinaturas pós-quânticas ML-DSA-65, padrão do NIST, em sua rede principal em 19 de dezembro de 2026, 11 dias depois de a Canton Foundation antecipar o lançamento. Os usuários ainda precisam de uma carteira compatível para usá-las.
+og_description: A Canton ativou as assinaturas pós-quânticas ML-DSA-65 na rede principal em 19 de dezembro de 2026, após votação de 13 a 0 de seus supervalidadores. O suporte em carteiras e a migração de chaves ainda estão por vir.
+label: Seguranca
+summary: A Canton Network ativou o ML-DSA-65, um esquema de assinatura pós-quântica padronizado pelo NIST, em sua rede principal no sábado, 19 de dezembro de 2026, 11 dias depois de a Canton Foundation acelerar seus planos. Por enquanto, os detentores precisam mover seus ativos para uma carteira compatível, e a troca das carteiras existentes para chaves pós-quânticas está prevista para o primeiro trimestre de 2027.
+===
+
+A <strong>Canton Network</strong> ativou as assinaturas pós-quânticas em sua rede principal no sábado, 19 de dezembro de 2026, apenas 11 dias depois de a Canton Foundation, que supervisiona a rede, anunciar que aceleraria o lançamento. "A assinatura pós-quântica já está disponível para uso em produção na Canton MainNet", escreveu a rede no X às 9h43 ET, segundo [The Block](L1).
+
+A atualização habilitou o <strong>ML-DSA-65</strong>, um esquema de assinatura digital padronizado pelo Instituto Nacional de Padrões e Tecnologia dos EUA (NIST) e projetado para resistir a ataques de futuros computadores quânticos. Uma assinatura digital é a forma como uma carteira prova que seu dono aprovou uma transação.
+
+!takeaways
+- A Canton ativou as assinaturas pós-quânticas ML-DSA-65 em sua rede principal em 19 de dezembro de 2026, 11 dias depois de a Canton Foundation publicar um roteiro acelerado em 8 de dezembro.
+- Os supervalidadores da Canton votaram 13 a 0 pela habilitação das novas assinaturas, segundo o rastreador de governança CCTools.
+- Por enquanto, os detentores precisam mover seus ativos para uma carteira compatível para usar as novas assinaturas. Permitir que carteiras e validadores existentes migrem para chaves pós-quânticas está previsto para o primeiro trimestre de 2027.
+- A Canton pretende adicionar mais esquemas de assinatura pós-quântica e criptografia pós-quântica no primeiro semestre de 2027, com o conjunto completo ativo até julho de 2027.
+- A Canton Coin (CC) quase não se mexeu com a notícia e era negociada perto de US$ 0,078 na Kraken no sábado à noite.
+
+!figure:timeline
+
+## Por que o cronograma foi antecipado
+
+O software da Canton já suportava assinaturas ML-DSA, mas apenas em modo experimental. A fundação antecipou seu cronograma de migração em 8 de dezembro, seis dias depois de a Agência de Segurança Nacional dos EUA (NSA) orientar os operadores de sistemas de segurança nacional a acelerar a transição para a criptografia pós-quântica, informou [The Block](L1). A [publicação da Canton Foundation de 8 de dezembro](L2) definiu 19 de dezembro como data para a rede principal, após a ativação na rede de desenvolvimento (DevNet) em 14 de dezembro e na rede de testes (TestNet) em 15 de dezembro.
+
+A orientação da NSA veio no mesmo dia em que agências americanas disseram que empresas de IA dos EUA haviam revelado descobertas que afetavam parte da criptografia em uso. O New York Times informou depois que modelos de IA da Anthropic e da OpenAI haviam encontrado uma fraqueza na criptografia de curva elíptica, a base matemática da maioria das assinaturas de blockchain. Preocupações levantadas por nomes como o cofundador da Ethereum, Vitalik Buterin, aumentaram a pressão sobre projetos de blockchain para se prepararem.
+
+Segundo a [CantonNews](L3), a mudança usou uma atualização lógica do sincronizador (Logical Synchronizer Upgrade), um mecanismo que leva a rede a uma versão atualizada sem um hard fork, programada para 14h00 UTC (9h00 ET). Os nós precisavam rodar a tempo a versão 0.10.6 do Splice, e o rastreador de atualizações da CCTools contou 691 de 731 validadores ativos recentemente informando essa versão ou uma posterior.
+
+## Disponível não é o mesmo que em uso
+
+Ativar o recurso não significa que todos já estejam protegidos. Para usar as novas assinaturas, os usuários atuais precisam mover seus ativos para uma carteira compatível, segundo a fundação. The Block informou que os usuários também podem operar essa carteira compatível por meio de um novo validador configurado para ML-DSA-65, cobrindo o restante do processo de assinatura.
+
+"As instituições precisarão se coordenar com provedores de custódia e hardware para testar as novas assinaturas, inclusive como seus sistemas lidam com transações maiores em picos de volume", observou a fundação, citada por The Block. A Canton planeja permitir que operadores migrem suas carteiras e validadores existentes para chaves pós-quânticas no primeiro trimestre de 2027.
+
+A CantonNews também informou que a Digital Asset, empresa que desenvolveu a Canton pensando em instituições financeiras, diz que a chave na raiz de uma identidade da Canton não pode ser rotacionada atualmente, e que seu trabalho financiado inclui uma forma de essa chave transferir autoridade para uma substituta, com meta para 31 de março de 2027.
+
+!figure:chart
+
+!mid_cta
+
+## O que vem a seguir no roteiro da Canton
+
+A assinatura é apenas uma camada. Manter privado o conteúdo de uma transação é tarefa da criptografia, que na Canton ainda usa algoritmos clássicos. A fundação planeja lançar criptografia pós-quântica para dados privados de transações no primeiro semestre de 2027. O suporte a mais esquemas de assinatura, incluindo ML-DSA-87 e SLH-DSA, está previsto para o mesmo período, com o conjunto completo planejado para estar ativo até julho de 2027.
+
+A Canton não está sozinha. A Bittensor, que opera um mercado descentralizado de serviços de computação e IA, disse na sexta-feira que havia migrado seus validadores para assinaturas pós-quânticas, embora, como a Canton, tenha deixado a migração de carteiras a cargo de cada detentor. Em novembro, a Divisão de Finanças Corporativas da Comissão de Valores Mobiliários dos EUA (SEC) disse em uma carta de não ação que considera a Canton Coin uma commodity digital.
+
+## O que isso significa para iniciantes
+
+Para a maioria dos usuários comuns de cripto, nada muda hoje. A Canton é uma rede voltada principalmente a instituições, e as novas assinaturas são opcionais. A lição mais ampla é mais simples: projetos em todo o setor cripto correm para se preparar para computadores quânticos, mas as atualizações costumam chegar em etapas, e o suporte das carteiras muitas vezes fica atrás da própria rede. Desconfie de quem disser que você precisa mover fundos com urgência para uma carteira "à prova de computação quântica" e confie apenas em anúncios oficiais do projeto ou da carteira que você usa.
+
+Se você é novo em cripto e quer comprar bitcoin ou outras moedas importantes em uma plataforma regulada nos EUA, pode comparar opções como a [Coinbase](REF) antes de escolher por onde começar.
+
+!soft: Está acompanhando a corrida pela segurança quântica? Leia como [Base e Arbitrum planejam carteiras cripto à prova de computação quântica em 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure
