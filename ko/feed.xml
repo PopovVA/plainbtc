@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>이더리움, 지갑이 자금을 옮기지 않고 기존 키를 폐기할 수 있도록 Hegota 업그레이드 2건 예정</title>
+      <link>https://plainbtc.com/ko/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ko/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>보안</category>
+      <description>이더리움 핵심 개발자들은 2026년 12월 17일 Hegota 업그레이드에 EIP-7851과 EIP-8151을 포함하기로 했다. 이 제안들은 지갑이 원래의 ECDSA 키를 영구적으로 비활성화할 수 있게 하고 이전을 마친 계정에 대한 ecRecover 서명 확인을 제한하므로, 사용자는 주소를 바꾸지 않고 양자 내성 승인 방식으로 옮길 수 있게 된다. Hegota의 활성화 날짜는 아직 정해지지 않았다.</description>
+    </item>
+    <item>
+      <title>메타플래닛, 임시 주주총회 정족수에 371,104개 의결권 미달, 자본금 감소 표결은 12월 30일로 연기</title>
+      <link>https://plainbtc.com/ko/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ko/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>비즈니스</category>
+      <description>메타플래닛의 2026년 12월 18일 임시 주주총회에서는 의결권의 30.61%만 대표되어 3분의 1 정족수에 371,104개가 부족했고, 이에 따라 약 556억 엔을 기타 자본잉여금으로 옮기는 계획은 심의되지 못했다. 온라인 속행 총회는 12월 30일로 예정되어 있으며, 사전에 행사된 의결권은 계속 유효하다.</description>
+    </item>
+    <item>
       <title>Canton Network, 계획 앞당긴 지 11일 만에 메인넷에서 양자내성 서명 활성화</title>
       <link>https://plainbtc.com/ko/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/ko/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>

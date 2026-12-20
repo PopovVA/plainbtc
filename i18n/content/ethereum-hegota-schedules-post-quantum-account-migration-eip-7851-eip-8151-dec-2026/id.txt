@@ -1,0 +1,62 @@
+title: Ethereum menjadwalkan dua peningkatan Hegota agar dompet dapat memensiunkan kunci lama tanpa memindahkan dana
+page_title: Ethereum menjadwalkan migrasi akun pascakuantum
+description: Pengembang inti Ethereum menjadwalkan EIP-7851 dan EIP-8151 untuk peningkatan Hegota pada 17 Desember 2026, sehingga dompet dapat menonaktifkan kunci ECDSA aslinya dan membatasi ecRecover untuk akun yang sudah bermigrasi. Hegota belum memiliki tanggal aktivasi.
+og_description: EIP-7851 dapat menonaktifkan kunci ECDSA lama sebuah dompet secara permanen, dan EIP-8151 membatasi ecRecover untuk akun yang sudah bermigrasi. Keduanya dijadwalkan untuk Hegota, yang belum memiliki tanggal aktivasi.
+label: Keamanan
+summary: Pengembang inti Ethereum menjadwalkan EIP-7851 dan EIP-8151 untuk peningkatan Hegota pada 17 Desember 2026. Proposal tersebut memungkinkan dompet menonaktifkan kunci ECDSA aslinya secara permanen dan membatasi pemeriksaan tanda tangan ecRecover untuk akun yang sudah bermigrasi, sehingga pengguna dapat beralih ke otorisasi pascakuantum tanpa mengganti alamat. Hegota belum memiliki tanggal aktivasi.
+===
+
+Pengembang inti <strong>Ethereum</strong> telah menjadwalkan dua peningkatan yang memungkinkan sebuah dompet menjadi tahan komputasi kuantum tanpa mengirim dananya ke alamat baru. Pada panggilan All Core Devs Execution (ACDE) ke-251 hari Kamis, 17 Desember 2026, para pengembang menjadwalkan proposal <strong>EIP-7851</strong> dan <strong>EIP-8151</strong> untuk Hegota, peningkatan jaringan yang direncanakan setelah Glamsterdam, menurut [ringkasan di pq.ethereum.org](L1), situs informasi pascakuantum Ethereum Foundation.
+
+Berita ini kembali menarik perhatian akhir pekan ini. Cointelegraph melaporkan pada Minggu, 20 Desember, bahwa dompet Ethereum seharusnya menjadi aman dari komputasi kuantum tanpa memindahkan dana pada 2027, dengan merujuk pada peningkatan yang dijadwalkan ([Cointelegraph](L2)). Hegota belum memiliki tanggal aktivasi.
+
+!takeaways
+- Pada 17 Desember 2026, pengembang inti Ethereum menjadwalkan EIP-7851 dan EIP-8151 untuk peningkatan Hegota.
+- EIP-7851 memungkinkan dompet yang sudah mendelegasikan ke kode smart contract mengubah delegasi itu melalui kode dan menonaktifkan kunci ECDSA aslinya secara permanen.
+- EIP-8151 mengubah ecRecover, pemeriksaan tanda tangan bawaan, sehingga mengembalikan hasil kosong untuk akun yang sudah bermigrasi kecuali akun tersebut menjamin tanda tangan tertentu itu.
+- Panggilan yang sama menolak 20 proposal lain dalam satu keputusan bersama dan mengonfirmasi 26 Januari 2027 sebagai tanggal mainnet Glamsterdam.
+- Hegota belum memiliki tanggal aktivasi. Pembekuan spesifikasi ditargetkan pada panggilan ACDE 29 Desember pukul 14.00 UTC, yang menurut catatan panggilan tidak dapat dijamin.
+
+## Mengapa kunci lama menjadi titik lemah
+
+Akun Ethereum standar dikendalikan oleh kunci privat, dan transaksi disetujui dengan skema tanda tangan digital bernama ECDSA. Komputer kuantum yang cukup kuat suatu hari dapat menghitung kunci privat dari kunci publik yang telah terekspos, lalu menandatangani transaksi seolah-olah pemiliknya. Peneliti dan pengembang di seluruh industri kripto sedang mengerjakan pengganti yang diperkirakan tidak dapat dipecahkan komputer kuantum.
+
+Banyak dompet sudah dapat menyerahkan kendali akun ke kode smart contract menggunakan fitur bernama EIP-7702, yang dikenal sebagai delegasi. Kode itu dapat memeriksa jenis tanda tangan lain, termasuk yang pascakuantum. Masalahnya, kunci ECDSA asli dapat tetap memiliki kewenangan, sehingga penyerang yang kelak memulihkan kunci itu masih bisa bertindak atas nama akun.
+
+!figure:diagram
+
+## EIP-7851: menonaktifkan kunci lama untuk selamanya
+
+[EIP-7851](L3), berjudul "Code-Controlled EOA Delegation", menambahkan instruksi baru bernama SETSELFDELEGATE. Kode dompet dapat menggunakannya untuk memperbarui delegasi akun dan menandai kunci ECDSA asli sebagai nonaktif. "Invarian yang tidak dapat dibalik adalah bahwa begitu kewenangan ECDSA dinonaktifkan, ia tidak akan pernah dapat dipulihkan," demikian bunyi proposal tersebut. Dompet masih dapat mengubah kode yang didelegasikan nanti, tetapi hanya melalui kode dompet, bukan dengan kunci lama.
+
+Proposal ini sebelumnya pernah ditolak. Pada 8 Desember, para pengembang memilih SETSELFDELEGATE dibanding ide pesaingnya, SETCODEFROM (EIP-8298), untuk jaringan uji pertama Hegota, dan panggilan 17 Desember membatalkan penolakan sebelumnya lalu menjadwalkannya, lapor [Altcoin Buzz](L4).
+
+## EIP-8151: menutup pintu samping
+
+Proposal kedua berkaitan dengan aplikasi, bukan transaksi yang dikirim langsung dari dompet. Banyak smart contract, termasuk fungsi "permit" token, memeriksa tanda tangan dengan alat bawaan bernama ecRecover. [EIP-8151](L5) memperingatkan bahwa "penyerang berkemampuan kuantum yang memperoleh kunci privat ECDSA lama masih dapat mengotorisasi transfer token melalui kontrak, termasuk implementasi permit ERC-20".
+
+Dengan perubahan ini, ecRecover hanya mengembalikan alamat penanda tangan jika akun tersebut tidak memiliki kode atau memiliki delegasi EIP-7702 standar. Jika tidak, ia mengembalikan hasil kosong, sama seperti pemeriksaan yang gagal. Akun yang sudah bermigrasi masih dapat menyetujui satu tanda tangan dengan "menjaminnya" dari kodenya sendiri. Proposal menetapkan biaya dasar pemeriksaan sebesar 2,800 gas, ditambah biaya untuk membaca akun.
+
+!figure:timeline
+
+!mid_cta
+
+## Keputusan lain dalam panggilan tersebut
+
+Panggilan 17 Desember juga menjadwalkan EIP-8163, yang mencadangkan sebuah opcode, dan menolak EIP-8298 serta EIP-8148, ambang penyapuan khusus untuk validator, untuk Hegota. Panggilan itu menolak 20 proposal lain sekaligus. Verifikator tanda tangan tambahan, termasuk SLH-DSA dan ML-DSA-44, dikeluarkan dari cakupan bawaan, sementara opcode permutasi Keccak menjadi bawaan untuk disertakan tetapi masih memerlukan keputusan penjadwalan, kata ringkasan pq.ethereum.org. Para pengembang mengonfirmasi 26 Januari 2027 untuk Glamsterdam di mainnet.
+
+Jaringan uji kedua Hegota, devnet 1, ditargetkan pada 21 Desember, lapor Altcoin Buzz. Panggilan lapisan eksekusi berikutnya, ACDE ke-252, dipindahkan ke Selasa, 29 Desember, pukul 14.00 UTC dan menjadi target untuk membekukan spesifikasi Hegota.
+
+## Apa artinya bagi pemula
+
+Hari ini tidak ada yang berubah bagi pengguna Ethereum, dan tidak ada yang perlu memindahkan dana. Para pengembang mengimbau agar tidak terburu-buru: dalam panggilan komunitas pertama Ethereum tentang pascakuantum dan AI, peneliti Ethlabs Derek Chiang mengatakan pengguna sudah dapat menyiapkan dompet yang diamankan dengan tanda tangan pascakuantum, tetapi ia tidak akan merekomendasikannya bagi sebagian besar pengguna, lapor Cointelegraph. Panduan pascakuantum resmi Ethereum juga memperingatkan bahwa beberapa pengaturan dompet tahan kuantum yang tersedia saat ini membawa risiko, termasuk terkunci dari akun sendiri.
+
+Peningkatan yang direncanakan dirancang agar nantinya sebuah dompet dapat beralih ke pemeriksaan tanda tangan baru di alamat yang sama. Sampai saat itu, langkah paling aman adalah mengikuti pengumuman resmi dari Ethereum dan penyedia dompet Anda, serta mengabaikan pesan yang mendesak Anda segera "bermigrasi" ke dompet yang "aman dari kuantum".
+
+Jika Anda baru mengenal kripto dan ingin membeli ether atau bitcoin di platform teregulasi di AS, Anda dapat membandingkan pilihan seperti [Coinbase](REF) sebelum memutuskan dari mana memulai.
+
+!soft: Mengikuti perlombaan keamanan kuantum? Baca bagaimana [Base dan Arbitrum berencana melindungi dompet kripto dari komputasi kuantum pada 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

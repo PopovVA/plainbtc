@@ -1,0 +1,62 @@
+title: Ethereum programa dos mejoras de Hegota para que las carteras puedan retirar sus claves antiguas sin mover fondos
+page_title: Ethereum programa la migración de cuentas poscuántica
+description: Los desarrolladores principales de Ethereum programaron EIP-7851 y EIP-8151 para la actualización Hegota el 17 de diciembre de 2026, lo que permitiría a las carteras desactivar sus claves ECDSA originales y limitaría ecRecover para las cuentas migradas. Hegota aún no tiene fecha de activación.
+og_description: EIP-7851 puede desactivar de forma permanente la antigua clave ECDSA de una cartera, y EIP-8151 limita ecRecover para las cuentas migradas. Ambas están programadas para Hegota, que aún no tiene fecha de activación.
+label: Seguridad
+summary: Los desarrolladores principales de Ethereum programaron EIP-7851 y EIP-8151 para la actualización Hegota el 17 de diciembre de 2026. Las propuestas permiten a una cartera desactivar de forma permanente su clave ECDSA original y limitan la comprobación de firmas ecRecover para las cuentas migradas, de modo que los usuarios podrían pasar a una autorización poscuántica sin cambiar de dirección. Hegota aún no tiene fecha de activación.
+===
+
+Los desarrolladores principales de <strong>Ethereum</strong> han programado dos mejoras que permitirían a una cartera volverse resistente a la computación cuántica sin enviar sus fondos a una nueva dirección. En la llamada All Core Devs Execution (ACDE) n.º 251 del jueves 17 de diciembre de 2026, los desarrolladores programaron las propuestas <strong>EIP-7851</strong> y <strong>EIP-8151</strong> para Hegota, la actualización de la red prevista después de Glamsterdam, según un [resumen en pq.ethereum.org](L1), el sitio de información poscuántica de la Ethereum Foundation.
+
+La noticia recibió nueva atención durante el fin de semana. Cointelegraph informó el domingo 20 de diciembre que las carteras de Ethereum deberían volverse seguras frente a la computación cuántica sin mover fondos en 2027, citando las mejoras programadas ([Cointelegraph](L2)). Hegota aún no tiene fecha de activación.
+
+!takeaways
+- El 17 de diciembre de 2026, los desarrolladores principales de Ethereum programaron EIP-7851 y EIP-8151 para la actualización Hegota.
+- EIP-7851 permite a una cartera que ya delega en código de contrato inteligente cambiar esa delegación mediante código y desactivar de forma permanente su clave ECDSA original.
+- EIP-8151 cambia ecRecover, una comprobación de firmas integrada, para que devuelva un resultado vacío en las cuentas migradas salvo que la cuenta avale esa firma concreta.
+- En la misma llamada se rechazaron 20 propuestas más en una decisión conjunta y se confirmó el 26 de enero de 2027 como fecha de Glamsterdam en la red principal.
+- Hegota no tiene fecha de activación. El congelamiento de la especificación está previsto para la llamada ACDE del 29 de diciembre a las 14:00 UTC, que según el acta de la llamada no puede garantizarse.
+
+## Por qué las claves antiguas son el punto débil
+
+Una cuenta estándar de Ethereum está controlada por una clave privada, y las transacciones se aprueban con un esquema de firma digital llamado ECDSA. Un ordenador cuántico lo bastante potente podría algún día deducir una clave privada a partir de una clave pública que haya quedado expuesta, y luego firmar transacciones como si fuera el propietario. Investigadores y desarrolladores de todo el sector cripto trabajan en alternativas que, según se espera, los ordenadores cuánticos no podrán romper.
+
+Muchas carteras ya pueden ceder el control de una cuenta a código de contrato inteligente mediante una función llamada EIP-7702, conocida como delegación. Ese código puede comprobar otro tipo de firma, incluida una poscuántica. El problema es que la clave ECDSA original puede conservar su autoridad, de modo que un atacante que más adelante recuperara esa clave aún podría actuar en nombre de la cuenta.
+
+!figure:diagram
+
+## EIP-7851: desactivar la clave antigua para siempre
+
+[EIP-7851](L3), titulado "Code-Controlled EOA Delegation", añade una nueva instrucción llamada SETSELFDELEGATE. El código de la cartera puede usarla para actualizar la delegación de la cuenta y marcar la clave ECDSA original como desactivada. "La invariante irreversible es que, una vez desactivada la autoridad ECDSA, nunca puede restaurarse", dice la propuesta. La cartera aún puede cambiar más adelante el código al que delega, pero solo a través del código de la cartera, no con la clave antigua.
+
+La propuesta había sido rechazada antes. El 8 de diciembre, los desarrolladores eligieron SETSELFDELEGATE frente a una idea competidora, SETCODEFROM (EIP-8298), para la primera red de pruebas de Hegota, y la llamada del 17 de diciembre revirtió el rechazo anterior y la programó, según informó [Altcoin Buzz](L4).
+
+## EIP-8151: cerrar una puerta lateral
+
+La segunda propuesta se ocupa de las aplicaciones, no de las transacciones enviadas directamente desde una cartera. Muchos contratos inteligentes, incluidas las funciones "permit" de los tokens, comprueban firmas con una herramienta integrada llamada ecRecover. [EIP-8151](L5) advierte que "un atacante con capacidad cuántica que obtenga la antigua clave privada ECDSA aún podría autorizar transferencias de tokens a través de contratos, incluidas las implementaciones de permit de ERC-20".
+
+Con el cambio, ecRecover devuelve la dirección del firmante solo si esa cuenta no tiene código o tiene una delegación EIP-7702 estándar. En caso contrario, devuelve un resultado vacío, igual que una comprobación fallida. Una cuenta migrada aún puede aprobar una sola firma "avalándola" desde su propio código. La propuesta fija el coste base de la comprobación en 2,800 gas, más una tarifa por leer la cuenta.
+
+!figure:timeline
+
+!mid_cta
+
+## Qué más decidió la llamada
+
+La llamada del 17 de diciembre también programó EIP-8163, que reserva un opcode, y rechazó EIP-8298 y EIP-8148, un umbral de barrido personalizado para validadores, para Hegota. Rechazó otras 20 propuestas en bloque. Los verificadores de firmas adicionales, incluidos SLH-DSA y ML-DSA-44, quedaron fuera del alcance por defecto, mientras que un opcode de permutación Keccak es la opción por defecto para incluir, aunque aún necesita una decisión de programación, según el resumen de pq.ethereum.org. Los desarrolladores confirmaron el 26 de enero de 2027 para Glamsterdam en la red principal.
+
+La segunda red de pruebas de Hegota, devnet 1, estaba prevista para el 21 de diciembre, según Altcoin Buzz. La siguiente llamada de la capa de ejecución, ACDE n.º 252, se trasladó al martes 29 de diciembre a las 14:00 UTC y es el objetivo para congelar la especificación de Hegota.
+
+## Qué significa para principiantes
+
+Hoy nada cambia para los usuarios de Ethereum, y nadie necesita mover fondos. Los desarrolladores han pedido cautela ante las prisas: durante la primera llamada comunitaria de Ethereum sobre poscuántica e IA, el investigador de Ethlabs Derek Chiang dijo que los usuarios ya pueden configurar carteras protegidas con firmas poscuánticas, pero que no lo recomendaría a la mayoría, según informó Cointelegraph. La guía poscuántica oficial de Ethereum también ha advertido que algunas configuraciones de carteras resistentes a la computación cuántica disponibles hoy conllevan riesgos, incluido quedarse sin acceso a la cuenta.
+
+Las mejoras previstas están diseñadas para que, más adelante, una cartera pueda pasar a nuevas comprobaciones de firma en la misma dirección. Hasta entonces, lo más seguro es seguir los anuncios oficiales de Ethereum y de tu proveedor de cartera, e ignorar los mensajes que te pidan "migrar" de inmediato a una cartera segura frente a la computación cuántica.
+
+Si eres nuevo en cripto y quieres comprar ether o bitcoin en una plataforma regulada de EE. UU., puedes comparar opciones como [Coinbase](REF) antes de elegir por dónde empezar.
+
+!soft: ¿Sigues la carrera por la seguridad cuántica? Lee cómo [Base y Arbitrum planean proteger las carteras cripto frente a la computación cuántica en 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

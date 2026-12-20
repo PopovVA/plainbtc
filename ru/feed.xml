@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ru/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ethereum запланировал два обновления Hegota, чтобы кошельки могли отказаться от старых ключей без перевода средств</title>
+      <link>https://plainbtc.com/ru/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ru/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Безопасность</category>
+      <description>Основные разработчики Ethereum 17 декабря 2026 года запланировали EIP-7851 и EIP-8151 для обновления Hegota. Предложения позволяют кошельку навсегда отключить исходный ключ ECDSA и ограничивают проверку подписей ecRecover для мигрировавших аккаунтов, чтобы пользователи могли перейти на постквантовую авторизацию без смены адреса. У Hegota пока нет даты активации.</description>
+    </item>
+    <item>
+      <title>Metaplanet не набрала кворум на 371 104 голоса и перенесла голосование по уменьшению капитала на 30 декабря</title>
+      <link>https://plainbtc.com/ru/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ru/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Бизнес</category>
+      <description>На внеочередном собрании акционеров Metaplanet 18 декабря 2026 года было представлено лишь 30,61% голосов, на 371 104 меньше кворума в одну треть, поэтому план перенести около 55,6 млрд иен в прочий добавочный капитал не обсуждался. Перенесенное онлайн-собрание назначено на 30 декабря, и голоса, поданные заранее, продолжают учитываться.</description>
+    </item>
+    <item>
       <title>Canton Network включила постквантовые подписи в основной сети через 11 дней после ускорения планов</title>
       <link>https://plainbtc.com/ru/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/ru/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>

@@ -1,0 +1,62 @@
+title: Ethereum plant zwei Hegota-Upgrades, mit denen Wallets alte Schlüssel ohne Verschieben von Guthaben stilllegen können
+page_title: Ethereum plant Post-Quanten-Kontomigration
+description: Die Core-Entwickler von Ethereum haben am 17. Dezember 2026 EIP-7851 und EIP-8151 für das Hegota-Upgrade eingeplant, damit Wallets ihre ursprünglichen ECDSA-Schlüssel abschalten können und ecRecover für migrierte Konten eingeschränkt wird. Hegota hat noch kein Aktivierungsdatum.
+og_description: EIP-7851 kann den alten ECDSA-Schlüssel einer Wallet dauerhaft abschalten, und EIP-8151 schränkt ecRecover für migrierte Konten ein. Beide sind für Hegota eingeplant, das noch kein Aktivierungsdatum hat.
+label: Sicherheit
+summary: Die Core-Entwickler von Ethereum haben am 17. Dezember 2026 EIP-7851 und EIP-8151 für das Hegota-Upgrade eingeplant. Die Vorschläge ermöglichen es einer Wallet, ihren ursprünglichen ECDSA-Schlüssel dauerhaft abzuschalten, und schränken die Signaturprüfung ecRecover für migrierte Konten ein, sodass Nutzer ohne Adresswechsel auf Post-Quanten-Autorisierung umstellen könnten. Hegota hat noch kein Aktivierungsdatum.
+===
+
+Die Core-Entwickler von <strong>Ethereum</strong> haben zwei Upgrades eingeplant, mit denen eine Wallet quantensicher werden könnte, ohne ihr Guthaben an eine neue Adresse zu senden. Beim All Core Devs Execution (ACDE) Call Nr. 251 am Donnerstag, dem 17. Dezember 2026, planten die Entwickler die Vorschläge <strong>EIP-7851</strong> und <strong>EIP-8151</strong> für Hegota ein, das Netzwerk-Upgrade nach Glamsterdam, wie aus einer [Kurzfassung auf pq.ethereum.org](L1) hervorgeht, der Post-Quanten-Informationsseite der Ethereum Foundation.
+
+Am Wochenende erhielt die Nachricht neue Aufmerksamkeit. Cointelegraph berichtete am Sonntag, dem 20. Dezember, dass Ethereum-Wallets 2027 ohne Verschieben von Guthaben quantensicher werden sollen, und verwies dabei auf die eingeplanten Upgrades ([Cointelegraph](L2)). Hegota hat noch kein Aktivierungsdatum.
+
+!takeaways
+- Am 17. Dezember 2026 haben die Core-Entwickler von Ethereum EIP-7851 und EIP-8151 für das Hegota-Upgrade eingeplant.
+- EIP-7851 erlaubt es einer Wallet, die bereits an Smart-Contract-Code delegiert, diese Delegation per Code zu ändern und ihren ursprünglichen ECDSA-Schlüssel dauerhaft abzuschalten.
+- EIP-8151 ändert ecRecover, eine eingebaute Signaturprüfung, sodass sie für migrierte Konten ein leeres Ergebnis zurückgibt, sofern das Konto diese bestimmte Signatur nicht bestätigt.
+- Im selben Call wurden 20 weitere Vorschläge in einer Sammelentscheidung abgelehnt und der 26. Januar 2027 als Mainnet-Datum für Glamsterdam bestätigt.
+- Hegota hat kein Aktivierungsdatum. Ein Einfrieren der Spezifikation ist für den ACDE Call am 29. Dezember um 14:00 UTC anvisiert, was laut Protokoll des Calls nicht garantiert werden kann.
+
+## Warum alte Schlüssel die Schwachstelle sind
+
+Ein normales Ethereum-Konto wird von einem privaten Schlüssel kontrolliert, und Transaktionen werden mit einem digitalen Signaturverfahren namens ECDSA freigegeben. Ein ausreichend leistungsfähiger Quantencomputer könnte eines Tages aus einem offengelegten öffentlichen Schlüssel den privaten Schlüssel berechnen und dann Transaktionen wie der Eigentümer signieren. Forscher und Entwickler in der gesamten Kryptobranche arbeiten an Alternativen, die Quantencomputer voraussichtlich nicht brechen können.
+
+Viele Wallets können die Kontrolle über ein Konto bereits mit einer Funktion namens EIP-7702, bekannt als Delegation, an Smart-Contract-Code übergeben. Dieser Code kann eine andere Art von Signatur prüfen, auch eine Post-Quanten-Signatur. Das Problem: Der ursprüngliche ECDSA-Schlüssel kann seine Befugnis behalten, sodass ein Angreifer, der diesen Schlüssel später wiederherstellt, weiterhin für das Konto handeln könnte.
+
+!figure:diagram
+
+## EIP-7851: den alten Schlüssel endgültig abschalten
+
+[EIP-7851](L3) mit dem Titel „Code-Controlled EOA Delegation“ fügt eine neue Anweisung namens SETSELFDELEGATE hinzu. Wallet-Code kann damit die Delegation des Kontos aktualisieren und den ursprünglichen ECDSA-Schlüssel als deaktiviert markieren. „Die unumkehrbare Invariante ist, dass die ECDSA-Befugnis, einmal deaktiviert, nie wiederhergestellt werden kann“, heißt es in dem Vorschlag. Die Wallet kann später weiterhin ändern, an welchen Code sie delegiert, aber nur über den Wallet-Code, nicht mit dem alten Schlüssel.
+
+Der Vorschlag war zuvor abgelehnt worden. Am 8. Dezember entschieden sich die Entwickler für das erste Hegota-Testnetz für SETSELFDELEGATE statt für die konkurrierende Idee SETCODEFROM (EIP-8298), und der Call am 17. Dezember machte die frühere Ablehnung rückgängig und plante ihn ein, berichtete [Altcoin Buzz](L4).
+
+## EIP-8151: eine Seitentür schließen
+
+Der zweite Vorschlag betrifft Apps, nicht Transaktionen, die direkt von einer Wallet gesendet werden. Viele Smart Contracts, darunter „Permit“-Funktionen von Token, prüfen Signaturen mit einem eingebauten Werkzeug namens ecRecover. [EIP-8151](L5) warnt, dass „ein quantenfähiger Angreifer, der den alten privaten ECDSA-Schlüssel ableitet, weiterhin Token-Übertragungen über Contracts autorisieren könnte, einschließlich ERC-20-Permit-Implementierungen“.
+
+Mit der Änderung gibt ecRecover die Adresse des Unterzeichners nur zurück, wenn dieses Konto keinen Code oder eine Standard-EIP-7702-Delegation hat. Andernfalls gibt es ein leeres Ergebnis zurück, genau wie bei einer fehlgeschlagenen Prüfung. Ein migriertes Konto kann eine einzelne Signatur weiterhin genehmigen, indem es sie aus seinem eigenen Code heraus „bestätigt“. Der Vorschlag legt die Grundkosten der Prüfung auf 2.800 Gas fest, zuzüglich einer Gebühr für das Lesen des Kontos.
+
+!figure:timeline
+
+!mid_cta
+
+## Was der Call sonst noch entschied
+
+Der Call am 17. Dezember plante außerdem EIP-8163 ein, das einen Opcode reserviert, und lehnte EIP-8298 sowie EIP-8148, eine individuelle Sweep-Schwelle für Validatoren, für Hegota ab. Er lehnte 20 weitere Vorschläge gesammelt ab. Zusätzliche Signaturprüfer, darunter SLH-DSA und ML-DSA-44, blieben außerhalb des Standardumfangs, während ein Keccak-Permutations-Opcode standardmäßig aufgenommen werden soll, aber noch eine Entscheidung zur Einplanung braucht, heißt es in der Kurzfassung von pq.ethereum.org. Die Entwickler bestätigten den 26. Januar 2027 für Glamsterdam im Mainnet.
+
+Das zweite Hegota-Testnetz, Devnet 1, war für den 21. Dezember anvisiert, berichtete Altcoin Buzz. Der nächste Call der Ausführungsebene, ACDE Nr. 252, wurde auf Dienstag, den 29. Dezember, um 14:00 UTC verschoben und ist das Ziel für das Einfrieren der Hegota-Spezifikation.
+
+## Was das für Einsteiger bedeutet
+
+Für Ethereum-Nutzer ändert sich heute nichts, und niemand muss Guthaben verschieben. Entwickler haben zur Vorsicht vor übereilten Schritten geraten: Beim ersten Community-Call von Ethereum zu Post-Quanten und KI sagte der Ethlabs-Forscher Derek Chiang, Nutzer könnten bereits Wallets mit Post-Quanten-Signaturen einrichten, er würde es aber den meisten Nutzern nicht empfehlen, berichtete Cointelegraph. Die offizielle Post-Quanten-Leitlinie von Ethereum hat zudem gewarnt, dass einige heute verfügbare quantenresistente Wallet-Konfigurationen Risiken bergen, darunter das Aussperren aus dem eigenen Konto.
+
+Die geplanten Upgrades sind so angelegt, dass eine Wallet später an derselben Adresse auf neue Signaturprüfungen umstellen könnte. Bis dahin ist es am sichersten, offiziellen Ankündigungen von Ethereum und dem eigenen Wallet-Anbieter zu folgen und Nachrichten zu ignorieren, die dazu drängen, sofort auf eine „quantensichere“ Wallet zu migrieren.
+
+Wenn Sie neu im Kryptobereich sind und Ether oder Bitcoin auf einer regulierten US-Plattform kaufen möchten, können Sie Angebote wie [Coinbase](REF) vergleichen, bevor Sie entscheiden, wo Sie anfangen.
+
+!soft: Sie verfolgen das Rennen um Quantensicherheit? Lesen Sie, wie [Base und Arbitrum Krypto-Wallets 2027 quantensicher machen wollen](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

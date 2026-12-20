@@ -1,0 +1,62 @@
+title: Ethereum programme deux évolutions de Hegota pour que les portefeuilles puissent retirer leurs anciennes clés sans déplacer de fonds
+page_title: Ethereum programme la migration post-quantique des comptes
+description: Les développeurs principaux d'Ethereum ont programmé l'EIP-7851 et l'EIP-8151 pour la mise à jour Hegota le 17 décembre 2026, ce qui permettrait aux portefeuilles de désactiver leurs clés ECDSA d'origine et limiterait ecRecover pour les comptes migrés. Hegota n'a pas encore de date d'activation.
+og_description: L'EIP-7851 peut désactiver définitivement l'ancienne clé ECDSA d'un portefeuille, et l'EIP-8151 limite ecRecover pour les comptes migrés. Les deux sont programmées pour Hegota, qui n'a pas encore de date d'activation.
+label: Sécurité
+summary: Les développeurs principaux d'Ethereum ont programmé l'EIP-7851 et l'EIP-8151 pour la mise à jour Hegota le 17 décembre 2026. Les propositions permettent à un portefeuille de désactiver définitivement sa clé ECDSA d'origine et limitent la vérification de signature ecRecover pour les comptes migrés, afin que les utilisateurs puissent passer à une autorisation post-quantique sans changer d'adresse. Hegota n'a pas encore de date d'activation.
+===
+
+Les développeurs principaux d'<strong>Ethereum</strong> ont programmé deux évolutions qui permettraient à un portefeuille de devenir résistant à l'informatique quantique sans envoyer ses fonds vers une nouvelle adresse. Lors de l'appel All Core Devs Execution (ACDE) n° 251 du jeudi 17 décembre 2026, les développeurs ont programmé les propositions <strong>EIP-7851</strong> et <strong>EIP-8151</strong> pour Hegota, la mise à jour du réseau prévue après Glamsterdam, selon une [note sur pq.ethereum.org](L1), le site d'information post-quantique de l'Ethereum Foundation.
+
+L'information a de nouveau attiré l'attention ce week-end. Cointelegraph a rapporté le dimanche 20 décembre que les portefeuilles Ethereum devraient devenir sûrs face à l'informatique quantique sans déplacer de fonds en 2027, en citant les évolutions programmées ([Cointelegraph](L2)). Hegota n'a pas encore de date d'activation.
+
+!takeaways
+- Le 17 décembre 2026, les développeurs principaux d'Ethereum ont programmé l'EIP-7851 et l'EIP-8151 pour la mise à jour Hegota.
+- L'EIP-7851 permet à un portefeuille qui délègue déjà à du code de contrat intelligent de modifier cette délégation par le code et de désactiver définitivement sa clé ECDSA d'origine.
+- L'EIP-8151 modifie ecRecover, une vérification de signature intégrée, afin qu'elle renvoie un résultat vide pour les comptes migrés, sauf si le compte se porte garant de cette signature précise.
+- Lors du même appel, 20 autres propositions ont été rejetées par une décision groupée, et le 26 janvier 2027 a été confirmé comme date de Glamsterdam sur le réseau principal.
+- Hegota n'a pas de date d'activation. Le gel de la spécification est visé lors de l'appel ACDE du 29 décembre à 14 h 00 UTC, qui, selon le compte rendu de l'appel, ne peut pas être garanti.
+
+## Pourquoi les anciennes clés sont le point faible
+
+Un compte Ethereum standard est contrôlé par une clé privée, et les transactions sont approuvées par un schéma de signature numérique appelé ECDSA. Un ordinateur quantique suffisamment puissant pourrait un jour retrouver une clé privée à partir d'une clé publique exposée, puis signer des transactions à la place du propriétaire. Des chercheurs et développeurs de tout le secteur crypto travaillent sur des alternatives que les ordinateurs quantiques ne devraient pas pouvoir casser.
+
+De nombreux portefeuilles peuvent déjà confier le contrôle d'un compte à du code de contrat intelligent grâce à une fonction appelée EIP-7702, connue sous le nom de délégation. Ce code peut vérifier un autre type de signature, y compris une signature post-quantique. Le problème est que la clé ECDSA d'origine peut conserver son autorité, si bien qu'un attaquant qui récupérerait plus tard cette clé pourrait encore agir pour le compte.
+
+!figure:diagram
+
+## EIP-7851 : désactiver l'ancienne clé pour de bon
+
+L'[EIP-7851](L3), intitulée « Code-Controlled EOA Delegation », ajoute une nouvelle instruction appelée SETSELFDELEGATE. Le code du portefeuille peut l'utiliser pour mettre à jour la délégation du compte et marquer la clé ECDSA d'origine comme désactivée. « L'invariant irréversible est qu'une fois l'autorité ECDSA désactivée, elle ne peut jamais être restaurée », indique la proposition. Le portefeuille peut toujours changer plus tard le code auquel il délègue, mais uniquement par le code du portefeuille, pas avec l'ancienne clé.
+
+La proposition avait été rejetée auparavant. Le 8 décembre, les développeurs ont retenu SETSELFDELEGATE plutôt qu'une idée concurrente, SETCODEFROM (EIP-8298), pour le premier réseau de test de Hegota, et l'appel du 17 décembre est revenu sur ce rejet et l'a programmée, a rapporté [Altcoin Buzz](L4).
+
+## EIP-8151 : fermer une porte dérobée
+
+La seconde proposition concerne les applications, et non les transactions envoyées directement depuis un portefeuille. De nombreux contrats intelligents, y compris les fonctions « permit » des jetons, vérifient les signatures avec un outil intégré appelé ecRecover. L'[EIP-8151](L5) avertit qu'« un attaquant doté de capacités quantiques qui retrouverait l'ancienne clé privée ECDSA pourrait encore autoriser des transferts de jetons via des contrats, y compris les implémentations permit d'ERC-20 ».
+
+Avec ce changement, ecRecover ne renvoie l'adresse du signataire que si ce compte n'a pas de code ou possède une délégation EIP-7702 standard. Sinon, il renvoie un résultat vide, comme pour une vérification échouée. Un compte migré peut toujours approuver une signature unique en s'en « portant garant » depuis son propre code. La proposition fixe le coût de base de la vérification à 2 800 gas, plus des frais pour lire le compte.
+
+!figure:timeline
+
+!mid_cta
+
+## Ce que l'appel a décidé d'autre
+
+L'appel du 17 décembre a aussi programmé l'EIP-8163, qui réserve un opcode, et a rejeté l'EIP-8298 ainsi que l'EIP-8148, un seuil de balayage personnalisé pour les validateurs, pour Hegota. Il a rejeté 20 autres propositions en bloc. Les vérificateurs de signature supplémentaires, dont SLH-DSA et ML-DSA-44, ont été laissés hors du périmètre par défaut, tandis qu'un opcode de permutation Keccak est prévu par défaut, mais doit encore faire l'objet d'une décision de programmation, indique la note de pq.ethereum.org. Les développeurs ont confirmé le 26 janvier 2027 pour Glamsterdam sur le réseau principal.
+
+Le deuxième réseau de test de Hegota, devnet 1, était visé pour le 21 décembre, a rapporté Altcoin Buzz. Le prochain appel de la couche d'exécution, ACDE n° 252, a été déplacé au mardi 29 décembre à 14 h 00 UTC et constitue l'objectif pour geler la spécification de Hegota.
+
+## Ce que cela signifie pour les débutants
+
+Rien ne change aujourd'hui pour les utilisateurs d'Ethereum, et personne n'a besoin de déplacer ses fonds. Les développeurs ont appelé à la prudence face à la précipitation : lors du premier appel communautaire d'Ethereum sur le post-quantique et l'IA, le chercheur d'Ethlabs Derek Chiang a déclaré que les utilisateurs peuvent déjà configurer des portefeuilles protégés par des signatures post-quantiques, mais qu'il ne le recommanderait pas à la plupart d'entre eux, a rapporté Cointelegraph. Les recommandations post-quantiques officielles d'Ethereum ont aussi averti que certaines configurations de portefeuilles résistants au quantique disponibles aujourd'hui comportent des risques, notamment celui de se retrouver bloqué hors de son compte.
+
+Les évolutions prévues sont conçues pour qu'un portefeuille puisse, plus tard, passer à de nouvelles vérifications de signature à la même adresse. D'ici là, le plus sûr est de suivre les annonces officielles d'Ethereum et de votre fournisseur de portefeuille, et d'ignorer les messages vous pressant de « migrer » immédiatement vers un portefeuille résistant au quantique.
+
+Si vous débutez dans la crypto et souhaitez acheter de l'ether ou du bitcoin sur une plateforme américaine réglementée, vous pouvez comparer des options comme [Coinbase](REF) avant de choisir par où commencer.
+
+!soft: Vous suivez la course à la sécurité quantique ? Lisez comment [Base et Arbitrum prévoient de protéger les portefeuilles crypto contre l'informatique quantique en 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

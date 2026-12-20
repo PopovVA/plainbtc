@@ -1,0 +1,62 @@
+title: Ethereum schedules two Hegota upgrades so wallets can retire old keys without moving funds
+page_title: Ethereum schedules post-quantum account migration
+description: Ethereum core developers scheduled EIP-7851 and EIP-8151 for the Hegota upgrade on Dec. 17, 2026, letting wallets switch off their original ECDSA keys and limiting ecRecover for migrated accounts. Hegota has no activation date.
+og_description: EIP-7851 can permanently disable a wallet's old ECDSA key, and EIP-8151 limits ecRecover for migrated accounts. Both are scheduled for Hegota, which has no activation date yet.
+label: Security
+summary: Ethereum core developers scheduled EIP-7851 and EIP-8151 for the Hegota upgrade on Dec. 17, 2026. The proposals let a wallet permanently switch off its original ECDSA key and limit the ecRecover signature check for migrated accounts, so users could move to post-quantum authorization without changing addresses. Hegota has no activation date yet.
+===
+
+<strong>Ethereum</strong> core developers have scheduled two upgrades that would let a wallet become quantum-safe without sending its funds to a new address. At the All Core Devs Execution (ACDE) call #251 on Thursday, Dec. 17, 2026, developers scheduled the proposals <strong>EIP-7851</strong> and <strong>EIP-8151</strong> for Hegota, the network upgrade planned after Glamsterdam, according to a [brief on pq.ethereum.org](L1), the Ethereum Foundation's post-quantum information site.
+
+The news drew fresh attention over the weekend. Cointelegraph reported on Sunday, Dec. 20, that Ethereum wallets should become quantum-safe without moving funds in 2027, citing the scheduled upgrades ([Cointelegraph](L2)). Hegota has no activation date yet.
+
+!takeaways
+- On Dec. 17, 2026, Ethereum core developers scheduled EIP-7851 and EIP-8151 for the Hegota upgrade.
+- EIP-7851 lets a wallet that already delegates to smart-contract code change that delegation through code and permanently switch off its original ECDSA key.
+- EIP-8151 changes ecRecover, a built-in signature check, so it returns an empty result for migrated accounts unless the account vouches for that specific signature.
+- The same call declined 20 other proposals in one bulk decision and confirmed Jan. 26, 2027, as the Glamsterdam mainnet date.
+- Hegota has no activation date. A specification freeze is targeted for the ACDE call on Dec. 29 at 14:00 UTC, which the call record says cannot be guaranteed.
+
+## Why old keys are the weak spot
+
+A standard Ethereum account is controlled by a private key, and transactions are approved with a digital signature scheme called ECDSA. A powerful enough quantum computer could one day work out a private key from a public key that has been exposed, and then sign transactions as the owner. Researchers and developers across crypto have been working on replacements that quantum computers are not expected to break.
+
+Many wallets can already hand control of an account to smart-contract code using a feature called EIP-7702, known as delegation. That code can check a different kind of signature, including a post-quantum one. The catch is that the original ECDSA key can keep its authority, so an attacker who later recovered that key might still be able to act for the account.
+
+!figure:diagram
+
+## EIP-7851: switching the old key off for good
+
+[EIP-7851](L3), titled "Code-Controlled EOA Delegation," adds a new instruction called SETSELFDELEGATE. Wallet code can use it to update the account's delegation and mark the original ECDSA key as disabled. "The irreversible invariant is that once ECDSA authority is disabled, it can never be restored," the proposal says. The wallet can still change which code it delegates to later, but only through the wallet code, not with the old key.
+
+The proposal had been turned down earlier. On Dec. 8, developers picked SETSELFDELEGATE over a competing idea, SETCODEFROM (EIP-8298), for the first Hegota test network, and the Dec. 17 call reversed the earlier decline and scheduled it, [Altcoin Buzz](L4) reported.
+
+## EIP-8151: closing a side door
+
+The second proposal deals with apps, not transactions sent directly from a wallet. Many smart contracts, including token "permit" functions, check signatures with a built-in tool called ecRecover. [EIP-8151](L5) warns that "a quantum-capable attacker deriving the old ECDSA private key could still authorize token transfers through contracts, including ERC-20 permit implementations."
+
+Under the change, ecRecover returns the signer's address only if that account has no code or a standard EIP-7702 delegation. Otherwise it returns an empty result, the same as a failed check. A migrated account can still approve a single signature by "vouching" for it from its own code. The proposal sets the base cost of the check at 2,800 gas, plus a fee for reading the account.
+
+!figure:timeline
+
+!mid_cta
+
+## What else the call decided
+
+The Dec. 17 call also scheduled EIP-8163, which reserves an opcode, and declined EIP-8298 and EIP-8148, a custom sweep threshold for validators, for Hegota. It declined 20 other proposals in bulk. Extra signature verifiers, including SLH-DSA and ML-DSA-44, were left out of the default scope, while a Keccak permutation opcode is the default to include but still needs a scheduling decision, the pq.ethereum.org brief says. Developers confirmed Jan. 26, 2027, for Glamsterdam on mainnet.
+
+Hegota's second test network, devnet 1, was targeted for Dec. 21, Altcoin Buzz reported. The next execution-layer call, ACDE #252, moved to Tuesday, Dec. 29, at 14:00 UTC and is the target for freezing the Hegota specification.
+
+## What it means for beginners
+
+Nothing changes for Ethereum users today, and no one needs to move funds. Developers have urged caution about rushing: during Ethereum's first post-quantum and AI community call, Ethlabs researcher Derek Chiang said users can already set up wallets secured by post-quantum signatures but that he would not recommend it for most users, Cointelegraph reported. Ethereum's official post-quantum guidance has also warned that some quantum-resistant wallet setups available today carry risks, including locking yourself out.
+
+The planned upgrades are designed so that, later on, a wallet could switch to new signature checks at the same address. Until then, the safest approach is to follow official announcements from Ethereum and your wallet provider, and to ignore messages urging you to "migrate" to a quantum-safe wallet right away.
+
+If you are new to crypto and want to buy ether or bitcoin on a regulated U.S. platform, you can compare options such as [Coinbase](REF) before choosing where to start.
+
+!soft: Following the quantum security race? Read how [Base and Arbitrum plan to quantum-proof crypto wallets in 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

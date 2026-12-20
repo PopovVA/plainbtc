@@ -1,0 +1,64 @@
+[
+ {
+  "id": "diagram",
+  "file": "diagram-ethereum-account-migration-hegota-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "kind": "diagram",
+  "alt": {
+   "en": "Four-step diagram of Ethereum's planned account migration: a wallet delegates to smart-contract code under EIP-7702 using its original key, the wallet code calls SETSELFDELEGATE under EIP-7851, the original ECDSA key is permanently disabled, and under EIP-8151 ecRecover returns an empty result for the migrated account unless the account vouches for that signature.",
+   "es": "Diagrama de cuatro pasos de la migración de cuentas prevista en Ethereum: una cartera delega en código de contrato inteligente según EIP-7702 usando su clave original, el código de la cartera llama a SETSELFDELEGATE según EIP-7851, la clave ECDSA original se desactiva de forma permanente y, según EIP-8151, ecRecover devuelve un resultado vacío para la cuenta migrada salvo que la cuenta avale esa firma.",
+   "pt": "Diagrama de quatro etapas da migração de contas planejada no Ethereum: uma carteira delega para código de contrato inteligente pela EIP-7702 usando sua chave original, o código da carteira chama SETSELFDELEGATE pela EIP-7851, a chave ECDSA original é desativada permanentemente e, pela EIP-8151, o ecRecover retorna um resultado vazio para a conta migrada, a menos que a conta endosse aquela assinatura.",
+   "fr": "Schéma en quatre étapes de la migration de comptes prévue sur Ethereum : un portefeuille délègue à du code de contrat intelligent via l'EIP-7702 avec sa clé d'origine, le code du portefeuille appelle SETSELFDELEGATE via l'EIP-7851, la clé ECDSA d'origine est désactivée définitivement et, via l'EIP-8151, ecRecover renvoie un résultat vide pour le compte migré sauf si le compte se porte garant de cette signature.",
+   "de": "Vierstufiges Diagramm der geplanten Kontomigration bei Ethereum: Eine Wallet delegiert mit ihrem ursprünglichen Schlüssel nach EIP-7702 an Smart-Contract-Code, der Wallet-Code ruft nach EIP-7851 SETSELFDELEGATE auf, der ursprüngliche ECDSA-Schlüssel wird dauerhaft deaktiviert, und nach EIP-8151 gibt ecRecover für das migrierte Konto ein leeres Ergebnis zurück, sofern das Konto diese Signatur nicht bestätigt.",
+   "ru": "Четырехэтапная схема планируемой миграции аккаунтов Ethereum: кошелек делегирует управление коду смарт-контракта по EIP-7702 с помощью исходного ключа, код кошелька вызывает SETSELFDELEGATE по EIP-7851, исходный ключ ECDSA навсегда отключается, а по EIP-8151 ecRecover возвращает пустой результат для мигрировавшего аккаунта, если аккаунт не подтвердит эту подпись.",
+   "tr": "Ethereum'un planlanan hesap geçişinin dört adımlı şeması: bir cüzdan orijinal anahtarını kullanarak EIP-7702 kapsamında akıllı sözleşme koduna yetki devreder, cüzdan kodu EIP-7851 kapsamında SETSELFDELEGATE'i çağırır, orijinal ECDSA anahtarı kalıcı olarak devre dışı bırakılır ve EIP-8151 kapsamında hesap o imzayı onaylamadıkça ecRecover geçiş yapmış hesap için boş sonuç döndürür.",
+   "id": "Diagram empat langkah migrasi akun yang direncanakan Ethereum: dompet mendelegasikan ke kode smart contract berdasarkan EIP-7702 menggunakan kunci aslinya, kode dompet memanggil SETSELFDELEGATE berdasarkan EIP-7851, kunci ECDSA asli dinonaktifkan secara permanen, dan berdasarkan EIP-8151 ecRecover mengembalikan hasil kosong untuk akun yang sudah bermigrasi kecuali akun tersebut menjamin tanda tangan itu.",
+   "ja": "イーサリアムで予定されているアカウント移行の4段階の図。ウォレットが元の鍵を使ってEIP-7702によりスマートコントラクトのコードへ委任し、ウォレットのコードがEIP-7851によりSETSELFDELEGATEを呼び出し、元のECDSA鍵が恒久的に無効化され、EIP-8151により、アカウントがその署名を保証しない限りecRecoverは移行済みアカウントについて空の結果を返す。",
+   "ko": "이더리움의 예정된 계정 이전을 보여주는 4단계 도식. 지갑이 원래 키를 사용해 EIP-7702에 따라 스마트 컨트랙트 코드에 권한을 위임하고, 지갑 코드가 EIP-7851에 따라 SETSELFDELEGATE를 호출하며, 원래의 ECDSA 키가 영구적으로 비활성화되고, EIP-8151에 따라 계정이 해당 서명을 보증하지 않는 한 ecRecover는 이전을 마친 계정에 대해 빈 결과를 반환한다."
+  },
+  "caption": {
+   "en": "How the two scheduled proposals fit together for a wallet that moves to post-quantum authorization. Sources: EIP-7851 and EIP-8151 texts on eips.ethereum.org.",
+   "es": "Cómo encajan las dos propuestas programadas para una cartera que pasa a una autorización poscuántica. Fuentes: textos de EIP-7851 y EIP-8151 en eips.ethereum.org.",
+   "pt": "Como as duas propostas agendadas se combinam para uma carteira que passa para uma autorização pós-quântica. Fontes: textos da EIP-7851 e da EIP-8151 em eips.ethereum.org.",
+   "fr": "Comment les deux propositions programmées s'articulent pour un portefeuille qui passe à une autorisation post-quantique. Sources : textes de l'EIP-7851 et de l'EIP-8151 sur eips.ethereum.org.",
+   "de": "Wie die beiden eingeplanten Vorschläge für eine Wallet zusammenwirken, die auf Post-Quanten-Autorisierung umstellt. Quellen: Texte von EIP-7851 und EIP-8151 auf eips.ethereum.org.",
+   "ru": "Как два запланированных предложения работают вместе для кошелька, переходящего на постквантовую авторизацию. Источники: тексты EIP-7851 и EIP-8151 на eips.ethereum.org.",
+   "tr": "Planlanan iki önerinin kuantum sonrası yetkilendirmeye geçen bir cüzdan için nasıl birlikte çalıştığı. Kaynaklar: eips.ethereum.org üzerindeki EIP-7851 ve EIP-8151 metinleri.",
+   "id": "Bagaimana dua proposal yang dijadwalkan saling melengkapi untuk dompet yang beralih ke otorisasi pascakuantum. Sumber: teks EIP-7851 dan EIP-8151 di eips.ethereum.org.",
+   "ja": "耐量子計算機の承認方式へ移行するウォレットについて、予定された2つの提案がどう組み合わさるか。出典：eips.ethereum.orgのEIP-7851とEIP-8151の文書。",
+   "ko": "양자 내성 승인 방식으로 옮기는 지갑에서 예정된 두 제안이 어떻게 함께 작동하는지. 출처: eips.ethereum.org의 EIP-7851 및 EIP-8151 문서."
+  }
+ },
+ {
+  "id": "timeline",
+  "file": "timeline-ethereum-hegota-post-quantum-schedule-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "kind": "timeline",
+  "alt": {
+   "en": "Timeline: Dec. 8, 2026, SETSELFDELEGATE chosen over SETCODEFROM for Hegota devnet 0; Dec. 17, ACDE 251 schedules EIP-7851 and EIP-8151 for Hegota; Dec. 21, Hegota devnet 1 targeted; Dec. 29, ACDE 252 at 14:00 UTC, target for the specification freeze; Jan. 26, 2027, Glamsterdam mainnet date confirmed.",
+   "es": "Cronología: 8 de diciembre de 2026, se elige SETSELFDELEGATE frente a SETCODEFROM para la devnet 0 de Hegota; 17 de diciembre, ACDE 251 programa EIP-7851 y EIP-8151 para Hegota; 21 de diciembre, objetivo para la devnet 1 de Hegota; 29 de diciembre, ACDE 252 a las 14:00 UTC, objetivo para congelar la especificación; 26 de enero de 2027, fecha confirmada de Glamsterdam en la red principal.",
+   "pt": "Linha do tempo: 8 de dezembro de 2026, SETSELFDELEGATE escolhido em vez de SETCODEFROM para a devnet 0 da Hegota; 17 de dezembro, a ACDE 251 agenda a EIP-7851 e a EIP-8151 para a Hegota; 21 de dezembro, meta para a devnet 1 da Hegota; 29 de dezembro, ACDE 252 às 14:00 UTC, meta para o congelamento da especificação; 26 de janeiro de 2027, data confirmada da Glamsterdam na rede principal.",
+   "fr": "Chronologie : 8 décembre 2026, SETSELFDELEGATE retenu plutôt que SETCODEFROM pour la devnet 0 de Hegota ; 17 décembre, l'ACDE 251 programme l'EIP-7851 et l'EIP-8151 pour Hegota ; 21 décembre, date visée pour la devnet 1 de Hegota ; 29 décembre, ACDE 252 à 14 h 00 UTC, objectif pour le gel de la spécification ; 26 janvier 2027, date confirmée de Glamsterdam sur le réseau principal.",
+   "de": "Zeitleiste: 8. Dezember 2026, SETSELFDELEGATE statt SETCODEFROM für Hegota Devnet 0 gewählt; 17. Dezember, ACDE 251 plant EIP-7851 und EIP-8151 für Hegota ein; 21. Dezember, Hegota Devnet 1 anvisiert; 29. Dezember, ACDE 252 um 14:00 UTC, Ziel für das Einfrieren der Spezifikation; 26. Januar 2027, bestätigtes Mainnet-Datum für Glamsterdam.",
+   "ru": "Хронология: 8 декабря 2026 года выбран SETSELFDELEGATE вместо SETCODEFROM для devnet 0 Hegota; 17 декабря ACDE 251 запланировал EIP-7851 и EIP-8151 для Hegota; 21 декабря намечена devnet 1 Hegota; 29 декабря ACDE 252 в 14:00 UTC, целевая дата заморозки спецификации; 26 января 2027 года подтвержденная дата Glamsterdam в основной сети.",
+   "tr": "Zaman çizelgesi: 8 Aralık 2026, Hegota devnet 0 için SETCODEFROM yerine SETSELFDELEGATE seçildi; 17 Aralık, ACDE 251 Hegota için EIP-7851 ve EIP-8151'i planladı; 21 Aralık, Hegota devnet 1 hedeflendi; 29 Aralık, 14.00 UTC'de ACDE 252, spesifikasyonun dondurulması için hedef; 26 Ocak 2027, Glamsterdam'ın onaylanan ana ağ tarihi.",
+   "id": "Linimasa: 8 Desember 2026, SETSELFDELEGATE dipilih dibanding SETCODEFROM untuk devnet 0 Hegota; 17 Desember, ACDE 251 menjadwalkan EIP-7851 dan EIP-8151 untuk Hegota; 21 Desember, devnet 1 Hegota ditargetkan; 29 Desember, ACDE 252 pukul 14.00 UTC, target pembekuan spesifikasi; 26 Januari 2027, tanggal mainnet Glamsterdam dikonfirmasi.",
+   "ja": "年表：2026年12月8日、Hegota devnet 0向けにSETCODEFROMではなくSETSELFDELEGATEが選択される。12月17日、ACDE 251がHegotaにEIP-7851とEIP-8151を組み込む。12月21日、Hegota devnet 1が目標。12月29日、14:00 UTCにACDE 252、仕様凍結の目標。2027年1月26日、Glamsterdamのメインネット日程が確認される。",
+   "ko": "타임라인: 2026년 12월 8일, Hegota devnet 0에 대해 SETCODEFROM 대신 SETSELFDELEGATE 선택. 12월 17일, ACDE 251이 Hegota에 EIP-7851과 EIP-8151 포함. 12월 21일, Hegota devnet 1 목표. 12월 29일, 14:00 UTC ACDE 252, 사양 동결 목표. 2027년 1월 26일, Glamsterdam 메인넷 날짜 확인."
+  },
+  "caption": {
+   "en": "Key dates around Ethereum's Hegota planning. Sources: All Core Devs Execution call agenda and summary (Dec. 17, 2026) and pq.ethereum.org brief (status Dec. 19, 2026).",
+   "es": "Fechas clave de la planificación de Hegota en Ethereum. Fuentes: agenda y resumen de la llamada All Core Devs Execution (17 de diciembre de 2026) y resumen de pq.ethereum.org (estado al 19 de diciembre de 2026).",
+   "pt": "Datas importantes do planejamento da Hegota no Ethereum. Fontes: pauta e resumo da chamada All Core Devs Execution (17 de dezembro de 2026) e resumo do pq.ethereum.org (situação em 19 de dezembro de 2026).",
+   "fr": "Dates clés de la planification de Hegota sur Ethereum. Sources : ordre du jour et compte rendu de l'appel All Core Devs Execution (17 décembre 2026) et note de pq.ethereum.org (état au 19 décembre 2026).",
+   "de": "Wichtige Termine rund um die Hegota-Planung von Ethereum. Quellen: Agenda und Zusammenfassung des All Core Devs Execution Calls (17. Dezember 2026) und Kurzfassung von pq.ethereum.org (Stand 19. Dezember 2026).",
+   "ru": "Ключевые даты планирования Hegota в Ethereum. Источники: повестка и итоги созвона All Core Devs Execution (17 декабря 2026 года) и обзор pq.ethereum.org (состояние на 19 декабря 2026 года).",
+   "tr": "Ethereum'un Hegota planlamasındaki önemli tarihler. Kaynaklar: All Core Devs Execution çağrısının gündemi ve özeti (17 Aralık 2026) ile pq.ethereum.org özeti (19 Aralık 2026 itibarıyla durum).",
+   "id": "Tanggal penting seputar perencanaan Hegota Ethereum. Sumber: agenda dan ringkasan panggilan All Core Devs Execution (17 Desember 2026) dan ringkasan pq.ethereum.org (status 19 Desember 2026).",
+   "ja": "イーサリアムのHegota計画をめぐる主な日程。出典：All Core Devs Execution通話の議題と要約（2026年12月17日）、pq.ethereum.orgの概要（2026年12月19日時点）。",
+   "ko": "이더리움 Hegota 계획의 주요 일정. 출처: All Core Devs Execution 통화 안건 및 요약(2026년 12월 17일), pq.ethereum.org 요약(2026년 12월 19일 기준)."
+  }
+ }
+]

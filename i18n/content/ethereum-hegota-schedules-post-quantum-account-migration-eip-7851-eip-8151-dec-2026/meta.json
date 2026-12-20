@@ -1,0 +1,44 @@
+{
+  "slug": "ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026",
+  "date": "2026-12-20",
+  "readtime": 4,
+  "related": [
+    "base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026",
+    "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026",
+    "canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026",
+    "circle-targets-march-31-2027-post-quantum-usdc-keys-pq-key-registry-dec-2026"
+  ],
+  "sources": [
+    {
+      "url": "https://pq.ethereum.org/briefs/acde251/",
+      "title": "pq.ethereum.org: ACDE #251 / Hegota schedules two account migration proposals",
+      "date": "Dec 17, 2026 (status Dec 19, 2026)"
+    },
+    {
+      "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-251-december-17-2026",
+      "title": "Ethereum Magicians: All Core Devs Execution (ACDE) #251, December 17, 2026",
+      "date": "Dec 17, 2026"
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-7851",
+      "title": "EIP-7851: Code-Controlled EOA Delegation",
+      "date": "draft"
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-8151",
+      "title": "EIP-8151: Account Code Restricted ecRecover",
+      "date": "draft"
+    },
+    {
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+      "title": "Cointelegraph: Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "date": "Dec 20, 2026"
+    },
+    {
+      "url": "https://www.altcoinbuzz.io/ethereum-quantum-account-migration",
+      "title": "Altcoin Buzz: Ethereum's Quantum Fix Can Permanently Kill Your Old Key",
+      "date": "Dec 20, 2026"
+    }
+  ],
+  "disclosure_variant": "std"
+}

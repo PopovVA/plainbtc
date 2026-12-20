@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>イーサリアム、資金を移動せずに古い鍵を無効化できる2つのHegotaアップグレードを予定に組み込む</title>
+      <link>https://plainbtc.com/ja/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>イーサリアムのコア開発者は2026年12月17日、HegotaアップグレードにEIP-7851とEIP-8151を組み込むことを決めた。これらの提案により、ウォレットは元のECDSA鍵を恒久的に無効化でき、移行済みアカウントに対するecRecoverの署名確認が制限されるため、ユーザーはアドレスを変えずに耐量子計算機の承認方式へ移行できる可能性がある。Hegotaの有効化日はまだ決まっていない。</description>
+    </item>
+    <item>
+      <title>メタプラネット、臨時株主総会で定足数に371,104個届かず、資本金減少の議案は12月30日に持ち越し</title>
+      <link>https://plainbtc.com/ja/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>ビジネス</category>
+      <description>メタプラネットの2026年12月18日の臨時株主総会では、議決権の30.61%しか代表されず、3分の1の定足数に371,104個届かなかったため、約556億円をその他資本剰余金へ振り替える計画は審議されなかった。オンラインによる延会は12月30日に予定されており、事前に行使された議決権は引き続き有効となる。</description>
+    </item>
+    <item>
       <title>Canton Networkがメインネットで耐量子署名を有効化、計画前倒しから11日後</title>
       <link>https://plainbtc.com/ja/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/ja/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>

@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ethereum schedules two Hegota upgrades so wallets can retire old keys without moving funds</title>
+      <link>https://plainbtc.com/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Ethereum core developers scheduled EIP-7851 and EIP-8151 for the Hegota upgrade on Dec. 17, 2026. The proposals let a wallet permanently switch off its original ECDSA key and limit the ecRecover signature check for migrated accounts, so users could move to post-quantum authorization without changing addresses. Hegota has no activation date yet.</description>
+    </item>
+    <item>
+      <title>Metaplanet misses shareholder quorum by 371,104 voting rights, pushes capital cut vote to Dec. 30</title>
+      <link>https://plainbtc.com/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Business</category>
+      <description>Metaplanet's extraordinary shareholder meeting on Dec. 18, 2026 drew only 30.61% of eligible voting rights, 371,104 short of the one-third quorum, so its plan to move about 55.6 billion yen into other capital surplus was not discussed. An adjourned online meeting is set for Dec. 30, and votes cast in advance still count.</description>
+    </item>
+    <item>
       <title>Canton Network turns on post-quantum signatures on mainnet, 11 days after speeding up its rollout</title>
       <link>https://plainbtc.com/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>

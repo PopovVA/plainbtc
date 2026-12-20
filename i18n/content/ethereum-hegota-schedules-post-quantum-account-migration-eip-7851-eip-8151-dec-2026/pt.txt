@@ -1,0 +1,62 @@
+title: Ethereum agenda duas melhorias da Hegota para que carteiras possam aposentar chaves antigas sem mover fundos
+page_title: Ethereum agenda migração de contas pós-quântica
+description: Os desenvolvedores principais do Ethereum agendaram a EIP-7851 e a EIP-8151 para a atualização Hegota em 17 de dezembro de 2026, permitindo que carteiras desativem suas chaves ECDSA originais e limitando o ecRecover para contas migradas. A Hegota ainda não tem data de ativação.
+og_description: A EIP-7851 pode desativar permanentemente a antiga chave ECDSA de uma carteira, e a EIP-8151 limita o ecRecover para contas migradas. Ambas estão agendadas para a Hegota, que ainda não tem data de ativação.
+label: Segurança
+summary: Os desenvolvedores principais do Ethereum agendaram a EIP-7851 e a EIP-8151 para a atualização Hegota em 17 de dezembro de 2026. As propostas permitem que uma carteira desative permanentemente sua chave ECDSA original e limitam a verificação de assinaturas ecRecover para contas migradas, de modo que os usuários poderiam passar para uma autorização pós-quântica sem trocar de endereço. A Hegota ainda não tem data de ativação.
+===
+
+Os desenvolvedores principais do <strong>Ethereum</strong> agendaram duas melhorias que permitiriam a uma carteira se tornar resistente à computação quântica sem enviar seus fundos para um novo endereço. Na chamada All Core Devs Execution (ACDE) nº 251 de quinta-feira, 17 de dezembro de 2026, os desenvolvedores agendaram as propostas <strong>EIP-7851</strong> e <strong>EIP-8151</strong> para a Hegota, a atualização da rede planejada depois da Glamsterdam, segundo um [resumo no pq.ethereum.org](L1), o site de informações pós-quânticas da Ethereum Foundation.
+
+A notícia ganhou nova atenção no fim de semana. O Cointelegraph informou no domingo, 20 de dezembro, que as carteiras do Ethereum devem se tornar seguras contra a computação quântica sem mover fundos em 2027, citando as melhorias agendadas ([Cointelegraph](L2)). A Hegota ainda não tem data de ativação.
+
+!takeaways
+- Em 17 de dezembro de 2026, os desenvolvedores principais do Ethereum agendaram a EIP-7851 e a EIP-8151 para a atualização Hegota.
+- A EIP-7851 permite que uma carteira que já delega para código de contrato inteligente altere essa delegação por meio de código e desative permanentemente sua chave ECDSA original.
+- A EIP-8151 altera o ecRecover, uma verificação de assinaturas integrada, para que ele retorne um resultado vazio para contas migradas, a menos que a conta endosse aquela assinatura específica.
+- Na mesma chamada, outras 20 propostas foram recusadas em uma decisão conjunta, e 26 de janeiro de 2027 foi confirmado como data da Glamsterdam na rede principal.
+- A Hegota não tem data de ativação. O congelamento da especificação está previsto para a chamada ACDE de 29 de dezembro, às 14:00 UTC, que, segundo a ata da chamada, não pode ser garantido.
+
+## Por que as chaves antigas são o ponto fraco
+
+Uma conta padrão do Ethereum é controlada por uma chave privada, e as transações são aprovadas com um esquema de assinatura digital chamado ECDSA. Um computador quântico poderoso o bastante poderia um dia descobrir uma chave privada a partir de uma chave pública que tenha sido exposta e, então, assinar transações como se fosse o dono. Pesquisadores e desenvolvedores de todo o setor cripto trabalham em substitutos que, espera-se, computadores quânticos não consigam quebrar.
+
+Muitas carteiras já podem passar o controle de uma conta para código de contrato inteligente usando um recurso chamado EIP-7702, conhecido como delegação. Esse código pode verificar outro tipo de assinatura, inclusive uma pós-quântica. O problema é que a chave ECDSA original pode manter sua autoridade, de modo que um atacante que mais tarde recuperasse essa chave ainda poderia agir em nome da conta.
+
+!figure:diagram
+
+## EIP-7851: desativar a chave antiga de vez
+
+A [EIP-7851](L3), intitulada "Code-Controlled EOA Delegation", adiciona uma nova instrução chamada SETSELFDELEGATE. O código da carteira pode usá-la para atualizar a delegação da conta e marcar a chave ECDSA original como desativada. "A invariante irreversível é que, uma vez desativada a autoridade ECDSA, ela nunca pode ser restaurada", diz a proposta. A carteira ainda pode mudar depois o código para o qual delega, mas apenas por meio do código da carteira, não com a chave antiga.
+
+A proposta já havia sido recusada antes. Em 8 de dezembro, os desenvolvedores escolheram o SETSELFDELEGATE em vez de uma ideia concorrente, o SETCODEFROM (EIP-8298), para a primeira rede de testes da Hegota, e a chamada de 17 de dezembro reverteu a recusa anterior e a agendou, informou o [Altcoin Buzz](L4).
+
+## EIP-8151: fechar uma porta lateral
+
+A segunda proposta trata dos aplicativos, não das transações enviadas diretamente de uma carteira. Muitos contratos inteligentes, incluindo as funções "permit" de tokens, verificam assinaturas com uma ferramenta integrada chamada ecRecover. A [EIP-8151](L5) alerta que "um atacante com capacidade quântica que obtenha a antiga chave privada ECDSA ainda poderia autorizar transferências de tokens por meio de contratos, incluindo implementações de permit do ERC-20".
+
+Com a mudança, o ecRecover retorna o endereço do signatário apenas se essa conta não tiver código ou tiver uma delegação EIP-7702 padrão. Caso contrário, retorna um resultado vazio, o mesmo de uma verificação malsucedida. Uma conta migrada ainda pode aprovar uma única assinatura "endossando-a" a partir de seu próprio código. A proposta define o custo base da verificação em 2,800 de gas, mais uma taxa pela leitura da conta.
+
+!figure:timeline
+
+!mid_cta
+
+## O que mais a chamada decidiu
+
+A chamada de 17 de dezembro também agendou a EIP-8163, que reserva um opcode, e recusou a EIP-8298 e a EIP-8148, um limite de varredura personalizado para validadores, para a Hegota. Ela recusou outras 20 propostas em bloco. Verificadores de assinatura adicionais, incluindo SLH-DSA e ML-DSA-44, ficaram fora do escopo padrão, enquanto um opcode de permutação Keccak é o padrão a incluir, mas ainda precisa de uma decisão de agendamento, diz o resumo do pq.ethereum.org. Os desenvolvedores confirmaram 26 de janeiro de 2027 para a Glamsterdam na rede principal.
+
+A segunda rede de testes da Hegota, a devnet 1, estava prevista para 21 de dezembro, informou o Altcoin Buzz. A próxima chamada da camada de execução, a ACDE nº 252, foi transferida para terça-feira, 29 de dezembro, às 14:00 UTC, e é a meta para congelar a especificação da Hegota.
+
+## O que isso significa para iniciantes
+
+Hoje nada muda para os usuários do Ethereum, e ninguém precisa mover fundos. Os desenvolvedores pediram cautela contra a pressa: durante a primeira chamada comunitária do Ethereum sobre pós-quântica e IA, o pesquisador da Ethlabs Derek Chiang disse que os usuários já podem configurar carteiras protegidas por assinaturas pós-quânticas, mas que não recomendaria isso para a maioria, informou o Cointelegraph. A orientação pós-quântica oficial do Ethereum também alertou que algumas configurações de carteiras resistentes à computação quântica disponíveis hoje trazem riscos, incluindo ficar sem acesso à conta.
+
+As melhorias planejadas foram projetadas para que, mais tarde, uma carteira possa passar a novas verificações de assinatura no mesmo endereço. Até lá, o mais seguro é seguir os anúncios oficiais do Ethereum e do seu provedor de carteira e ignorar mensagens pedindo que você "migre" imediatamente para uma carteira segura contra computação quântica.
+
+Se você é novo no mundo cripto e quer comprar ether ou bitcoin em uma plataforma regulada dos EUA, pode comparar opções como a [Coinbase](REF) antes de escolher por onde começar.
+
+!soft: Acompanhando a corrida pela segurança quântica? Leia como [Base e Arbitrum planejam proteger carteiras cripto contra a computação quântica em 2027](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,62 @@
+title: Ethereum, cüzdanların fonları taşımadan eski anahtarları emekliye ayırabilmesi için iki Hegota yükseltmesini planladı
+page_title: Ethereum kuantum sonrası hesap geçişini planladı
+description: Ethereum çekirdek geliştiricileri 17 Aralık 2026'da Hegota yükseltmesi için EIP-7851 ve EIP-8151'i planladı; bu, cüzdanların orijinal ECDSA anahtarlarını kapatmasına olanak tanıyor ve geçiş yapmış hesaplar için ecRecover'ı sınırlıyor. Hegota'nın henüz bir etkinleştirme tarihi yok.
+og_description: EIP-7851 bir cüzdanın eski ECDSA anahtarını kalıcı olarak kapatabilir, EIP-8151 ise geçiş yapmış hesaplar için ecRecover'ı sınırlar. İkisi de henüz etkinleştirme tarihi olmayan Hegota için planlandı.
+label: Güvenlik
+summary: Ethereum çekirdek geliştiricileri 17 Aralık 2026'da Hegota yükseltmesi için EIP-7851 ve EIP-8151'i planladı. Öneriler, bir cüzdanın orijinal ECDSA anahtarını kalıcı olarak kapatmasına olanak tanıyor ve geçiş yapmış hesaplar için ecRecover imza kontrolünü sınırlıyor, böylece kullanıcılar adres değiştirmeden kuantum sonrası yetkilendirmeye geçebilecek. Hegota'nın henüz bir etkinleştirme tarihi yok.
+===
+
+<strong>Ethereum</strong> çekirdek geliştiricileri, bir cüzdanın fonlarını yeni bir adrese göndermeden kuantum bilgisayarlara dayanıklı hale gelmesini sağlayabilecek iki yükseltmeyi planladı. 17 Aralık 2026 Perşembe günkü All Core Devs Execution (ACDE) 251 numaralı çağrıda geliştiriciler, Glamsterdam'dan sonra planlanan ağ yükseltmesi Hegota için <strong>EIP-7851</strong> ve <strong>EIP-8151</strong> önerilerini planladı; bu, Ethereum Foundation'ın kuantum sonrası bilgi sitesi olan [pq.ethereum.org'daki özette](L1) yer alıyor.
+
+Haber hafta sonu yeniden ilgi gördü. Cointelegraph, 20 Aralık Pazar günü, planlanan yükseltmelere atıfta bulunarak Ethereum cüzdanlarının 2027'de fonları taşımadan kuantum bilgisayarlara karşı güvenli hale gelmesi gerektiğini bildirdi ([Cointelegraph](L2)). Hegota'nın henüz bir etkinleştirme tarihi yok.
+
+!takeaways
+- 17 Aralık 2026'da Ethereum çekirdek geliştiricileri Hegota yükseltmesi için EIP-7851 ve EIP-8151'i planladı.
+- EIP-7851, halihazırda akıllı sözleşme koduna yetki devreden bir cüzdanın bu devri kod aracılığıyla değiştirmesine ve orijinal ECDSA anahtarını kalıcı olarak kapatmasına olanak tanır.
+- EIP-8151, yerleşik bir imza kontrolü olan ecRecover'ı değiştirir; böylece hesap o belirli imzayı onaylamadıkça geçiş yapmış hesaplar için boş sonuç döndürür.
+- Aynı çağrıda 20 öneri daha tek bir toplu kararla reddedildi ve Glamsterdam'ın ana ağ tarihi olarak 26 Ocak 2027 onaylandı.
+- Hegota'nın etkinleştirme tarihi yok. Spesifikasyonun dondurulması 29 Aralık saat 14.00 UTC'deki ACDE çağrısı için hedefleniyor; çağrı tutanağı bunun garanti edilemeyeceğini belirtiyor.
+
+## Eski anahtarlar neden zayıf nokta
+
+Standart bir Ethereum hesabı özel bir anahtarla kontrol edilir ve işlemler ECDSA adı verilen dijital imza şemasıyla onaylanır. Yeterince güçlü bir kuantum bilgisayar, bir gün açığa çıkmış bir açık anahtardan özel anahtarı hesaplayabilir ve ardından sahibiymiş gibi işlemleri imzalayabilir. Kripto genelinde araştırmacılar ve geliştiriciler, kuantum bilgisayarların kıramayacağı düşünülen alternatifler üzerinde çalışıyor.
+
+Birçok cüzdan, EIP-7702 adı verilen ve yetki devri olarak bilinen bir özellik sayesinde bir hesabın kontrolünü zaten akıllı sözleşme koduna devredebiliyor. Bu kod, kuantum sonrası imzalar dahil farklı türde bir imzayı kontrol edebilir. Sorun şu ki orijinal ECDSA anahtarı yetkisini koruyabilir; bu nedenle daha sonra bu anahtarı ele geçiren bir saldırgan hesap adına hâlâ işlem yapabilir.
+
+!figure:diagram
+
+## EIP-7851: eski anahtarı kalıcı olarak kapatmak
+
+"Code-Controlled EOA Delegation" başlıklı [EIP-7851](L3), SETSELFDELEGATE adlı yeni bir talimat ekliyor. Cüzdan kodu bunu hesabın yetki devrini güncellemek ve orijinal ECDSA anahtarını devre dışı olarak işaretlemek için kullanabilir. Öneride "Geri döndürülemez değişmez kural şudur: ECDSA yetkisi bir kez devre dışı bırakıldığında asla geri getirilemez" deniyor. Cüzdan daha sonra hangi koda yetki devrettiğini yine değiştirebilir, ancak yalnızca cüzdan kodu aracılığıyla, eski anahtarla değil.
+
+Öneri daha önce reddedilmişti. 8 Aralık'ta geliştiriciler ilk Hegota test ağı için rakip bir fikir olan SETCODEFROM (EIP-8298) yerine SETSELFDELEGATE'i seçti ve 17 Aralık'taki çağrı önceki reddi geri alarak onu planladı; bunu [Altcoin Buzz](L4) bildirdi.
+
+## EIP-8151: yan kapıyı kapatmak
+
+İkinci öneri, doğrudan bir cüzdandan gönderilen işlemlerle değil, uygulamalarla ilgili. Token "permit" işlevleri dahil birçok akıllı sözleşme, imzaları ecRecover adlı yerleşik bir araçla kontrol eder. [EIP-8151](L5), "eski ECDSA özel anahtarını elde eden kuantum yetenekli bir saldırganın, ERC-20 permit uygulamaları dahil sözleşmeler aracılığıyla token transferlerini hâlâ yetkilendirebileceği" uyarısında bulunuyor.
+
+Değişiklikle birlikte ecRecover, imzalayanın adresini yalnızca o hesabın kodu yoksa veya standart bir EIP-7702 yetki devri varsa döndürür. Aksi halde, başarısız bir kontrolde olduğu gibi boş sonuç döndürür. Geçiş yapmış bir hesap, kendi kodundan "onaylayarak" tek bir imzayı yine de onaylayabilir. Öneri, kontrolün temel maliyetini 2.800 gas olarak belirler, buna hesabı okuma ücreti eklenir.
+
+!figure:timeline
+
+!mid_cta
+
+## Çağrıda başka neler kararlaştırıldı
+
+17 Aralık'taki çağrı, bir opcode'u rezerve eden EIP-8163'ü de planladı ve Hegota için EIP-8298 ile doğrulayıcılar için özel bir süpürme eşiği olan EIP-8148'i reddetti. 20 öneri daha toplu olarak reddedildi. SLH-DSA ve ML-DSA-44 dahil ek imza doğrulayıcıları varsayılan kapsamın dışında bırakıldı; bir Keccak permütasyon opcode'u ise varsayılan olarak dahil edilecek, ancak hâlâ bir planlama kararına ihtiyaç duyuyor; pq.ethereum.org özeti bunu belirtiyor. Geliştiriciler Glamsterdam'ın ana ağ için 26 Ocak 2027 tarihini onayladı.
+
+Hegota'nın ikinci test ağı olan devnet 1, 21 Aralık için hedeflenmişti; Altcoin Buzz bunu bildirdi. Bir sonraki yürütme katmanı çağrısı ACDE 252, 29 Aralık Salı saat 14.00 UTC'ye alındı ve Hegota spesifikasyonunu dondurmak için hedef olarak belirlendi.
+
+## Yeni başlayanlar için ne anlama geliyor
+
+Bugün Ethereum kullanıcıları için hiçbir şey değişmiyor ve kimsenin fonlarını taşıması gerekmiyor. Geliştiriciler acele etmemeye çağırdı: Ethereum'un kuantum sonrası ve yapay zeka konulu ilk topluluk çağrısında Ethlabs araştırmacısı Derek Chiang, kullanıcıların kuantum sonrası imzalarla korunan cüzdanlar kurabileceğini, ancak bunu çoğu kullanıcıya önermeyeceğini söyledi; Cointelegraph bunu bildirdi. Ethereum'un resmi kuantum sonrası rehberi de bugün mevcut olan bazı kuantum dirençli cüzdan kurulumlarının, hesaba erişimi kaybetmek dahil riskler taşıdığı konusunda uyarmıştı.
+
+Planlanan yükseltmeler, bir cüzdanın daha sonra aynı adreste yeni imza kontrollerine geçebilmesi için tasarlandı. O zamana kadar en güvenli yaklaşım, Ethereum'un ve cüzdan sağlayıcınızın resmi duyurularını takip etmek ve sizi hemen "kuantum güvenli" bir cüzdana "geçiş yapmaya" çağıran mesajları dikkate almamaktır.
+
+Kriptoda yeniyseniz ve ABD'de düzenlemeye tabi bir platformdan ether veya bitcoin almak istiyorsanız, nereden başlayacağınıza karar vermeden önce [Coinbase](REF) gibi seçenekleri karşılaştırabilirsiniz.
+
+!soft: Kuantum güvenliği yarışını mı takip ediyorsunuz? [Base ve Arbitrum'un 2027'de kripto cüzdanlarını kuantum bilgisayarlara karşı korumayı nasıl planladığını](/articles/base-and-arbitrum-post-quantum-wallet-roadmaps-2027-dec-2026) okuyun.
+
+!end_cta
+
+!disclosure

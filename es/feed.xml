@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ethereum programa dos mejoras de Hegota para que las carteras puedan retirar sus claves antiguas sin mover fondos</title>
+      <link>https://plainbtc.com/es/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/es/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Seguridad</category>
+      <description>Los desarrolladores principales de Ethereum programaron EIP-7851 y EIP-8151 para la actualización Hegota el 17 de diciembre de 2026. Las propuestas permiten a una cartera desactivar de forma permanente su clave ECDSA original y limitan la comprobación de firmas ecRecover para las cuentas migradas, de modo que los usuarios podrían pasar a una autorización poscuántica sin cambiar de dirección. Hegota aún no tiene fecha de activación.</description>
+    </item>
+    <item>
+      <title>Metaplanet no alcanza el quorum por 371.104 derechos de voto y aplaza al 30 de diciembre la votación sobre la reducción de capital</title>
+      <link>https://plainbtc.com/es/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/es/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Empresas</category>
+      <description>La junta extraordinaria de accionistas de Metaplanet del 18 de diciembre de 2026 reunió solo el 30,61% de los derechos de voto, 371.104 menos que el quorum de un tercio, por lo que no se debatió su plan para trasladar unos 55.600 millones de yenes a otro excedente de capital. La reunión aplazada en línea está fijada para el 30 de diciembre, y los votos emitidos por anticipado siguen contando.</description>
+    </item>
+    <item>
       <title>Canton Network activa las firmas poscuánticas en su red principal, 11 días después de acelerar su despliegue</title>
       <link>https://plainbtc.com/es/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/es/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>

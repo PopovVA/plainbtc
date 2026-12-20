@@ -8,6 +8,22 @@
     <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ethereum programme deux évolutions de Hegota pour que les portefeuilles puissent retirer leurs anciennes clés sans déplacer de fonds</title>
+      <link>https://plainbtc.com/fr/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/fr/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sécurité</category>
+      <description>Les développeurs principaux d'Ethereum ont programmé l'EIP-7851 et l'EIP-8151 pour la mise à jour Hegota le 17 décembre 2026. Les propositions permettent à un portefeuille de désactiver définitivement sa clé ECDSA d'origine et limitent la vérification de signature ecRecover pour les comptes migrés, afin que les utilisateurs puissent passer à une autorisation post-quantique sans changer d'adresse. Hegota n'a pas encore de date d'activation.</description>
+    </item>
+    <item>
+      <title>Metaplanet manque le quorum de 371 104 droits de vote et reporte au 30 décembre le vote sur la réduction de capital</title>
+      <link>https://plainbtc.com/fr/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/fr/articles/metaplanet-misses-quorum-371104-voting-rights-capital-cut-vote-dec-30-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Entreprises</category>
+      <description>L'assemblée générale extraordinaire de Metaplanet du 18 décembre 2026 n'a réuni que 30,61 % des droits de vote, soit 371 104 de moins que le quorum d'un tiers, et son projet de transférer environ 55,6 milliards de yens vers d'autres excédents de capital n'a donc pas été examiné. Une assemblée ajournée en ligne est prévue le 30 décembre, et les votes exprimés à l'avance restent valables.</description>
+    </item>
+    <item>
       <title>Canton Network active les signatures post-quantiques sur son réseau principal, 11 jours après avoir accéléré son déploiement</title>
       <link>https://plainbtc.com/fr/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</link>
       <guid isPermaLink="true">https://plainbtc.com/fr/articles/canton-network-activates-post-quantum-signatures-mldsa-65-dec-2026</guid>
