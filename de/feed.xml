@@ -5,8 +5,24 @@
     <link>https://plainbtc.com/de/</link>
     <description>Bitcoin- und Krypto-News in einfacher Sprache für Einsteiger</description>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/de/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Senat bestätigt vier SEC- und CFTC-Kommissare mit 50 zu 47 Stimmen und stellt überparteiliche Besetzung wieder her</title>
+      <link>https://plainbtc.com/de/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/de/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Regulierung</category>
+      <description>Der US-Senat bestätigte in der Nacht zum 20. Dezember 2026 vier neue Kommissare für SEC und CFTC und stimmte mit 50 zu 47 für ein Paket von 103 Nominierungen. Kristin Johnson und Steven Levine wechseln zur SEC, Nathan Anonick und Matthew Rowland zur CFTC, sodass jede Behörde ein demokratisches Mitglied erhält.</description>
+    </item>
+    <item>
+      <title>Bitcoin-Entwickler gespalten über Hashstone, einen konkurrierenden Quanten-Vorschlag, der die heutigen Signaturen behält</title>
+      <link>https://plainbtc.com/de/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/de/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sicherheit</category>
+      <description>James O'Beirne veröffentlichte am 19. Dezember 2026 Hashstone, eine kleinere Alternative zum Quanten-Upgrade Waystone, die eigenständige secp256k1-Schlüssel in neuen bc1z-Adressen weiterhin erlauben würde. Die Waystone-Mitautoren Pieter Wuille und Matt Corallo warnen, dass ein Verlass auf secp256k1 Nutzer gefährden könnte. Keiner der beiden Vorschläge hat ein Aktivierungsdatum.</description>
+    </item>
     <item>
       <title>Ethereum plant zwei Hegota-Upgrades, mit denen Wallets alte Schlüssel ohne Verschieben von Guthaben stilllegen können</title>
       <link>https://plainbtc.com/de/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>

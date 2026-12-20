@@ -1,0 +1,40 @@
+{
+ "slug": "bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026",
+ "date": "2026-12-20",
+ "readtime": 4,
+ "related": [
+  "bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026",
+  "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026",
+  "ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026",
+  "bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026"
+ ],
+ "sources": [
+  {
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "title": "The Block: Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'",
+   "date": "Dec 20, 2026"
+  },
+  {
+   "url": "https://hashstone.org/",
+   "title": "Hashstone: safeguarding Bitcoin from an ECC break",
+   "date": "updated Dec 19, 2026"
+  },
+  {
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+   "title": "Delving Bitcoin: Hashstone: Hashcover + P-521",
+   "date": "Dec 19 to 20, 2026"
+  },
+  {
+   "url": "https://bitcoinnews.com/p/hashstone-soft-fork-waystone-secp256k1",
+   "title": "Bitcoin News: Hashstone Soft Fork Proposal Challenges Waystone Over Keeping secp256k1",
+   "date": "Dec 20, 2026"
+  },
+  {
+   "url": "https://cryptobriefing.com/james-obeirne-hashstone-secp256k1-p2mr/",
+   "title": "Crypto Briefing: James O'Beirne's Hashstone proposal would keep secp256k1 keys in P2MR outputs",
+   "date": "Dec 19, 2026"
+  }
+ ],
+ "disclosure_variant": "std",
+ "primary_partner": "coinbase"
+}

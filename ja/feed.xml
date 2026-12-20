@@ -5,8 +5,24 @@
     <link>https://plainbtc.com/ja/</link>
     <description>初心者向けに、やさしい言葉でお届けするビットコイン＆暗号資産ニュース</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>米上院がSECとCFTCの委員4人を50対47で承認、超党派の構成が復活へ</title>
+      <link>https://plainbtc.com/ja/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>規制</category>
+      <description>米上院は2026年12月20日未明、103件の指名をまとめた一括案を50対47で可決し、SECとCFTCの新しい委員4人を承認しました。クリスティン・ジョンソン氏とスティーブン・レヴィン氏がSECに、ネイサン・アノニック氏とマシュー・ローランド氏がCFTCに加わり、それぞれの機関に民主党の委員が1人加わります。</description>
+    </item>
+    <item>
+      <title>現行の署名方式を残す対抗案「Hashstone」をめぐり、ビットコイン開発者の意見が分かれる</title>
+      <link>https://plainbtc.com/ja/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ja/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>セキュリティ</category>
+      <description>ジェームズ・オバーン氏は2026年12月19日、量子対策アップグレード案Waystoneのより小規模な代替案であるHashstoneを公開しました。この案では、新しいbc1zアドレスでもsecp256k1鍵を単独で使えるようになります。Waystoneの共同執筆者であるピーター・ウイユ氏とマット・コラロ氏は、secp256k1に依存するとユーザーが危険にさらされる可能性があると警告しています。どちらの提案にも有効化の日程はありません。</description>
+    </item>
     <item>
       <title>イーサリアム、資金を移動せずに古い鍵を無効化できる2つのHegotaアップグレードを予定に組み込む</title>
       <link>https://plainbtc.com/ja/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>

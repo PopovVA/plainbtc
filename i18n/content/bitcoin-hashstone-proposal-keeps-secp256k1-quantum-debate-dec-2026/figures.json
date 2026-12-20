@@ -1,0 +1,64 @@
+[
+ {
+  "id": "diagram",
+  "file": "diagram-hashstone-vs-waystone-p2mr-options-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "kind": "diagram",
+  "alt": {
+   "en": "Side-by-side diagram of the spending options a new P2MR (bc1z) address could offer under Hashstone and under Waystone. Both allow P-521, SHRINCS and combinations. Only Hashstone allows a secp256k1-only option.",
+   "es": "Diagrama comparativo de las opciones de gasto que una nueva dirección P2MR (bc1z) podría ofrecer con Hashstone y con Waystone. Ambas permiten P-521, SHRINCS y combinaciones. Solo Hashstone permite una opción solo con secp256k1.",
+   "pt": "Diagrama comparativo das opções de gasto que um novo endereço P2MR (bc1z) poderia oferecer com o Hashstone e com o Waystone. Ambos permitem P-521, SHRINCS e combinações. Apenas o Hashstone permite uma opção somente com secp256k1.",
+   "fr": "Schéma comparatif des options de dépense qu'une nouvelle adresse P2MR (bc1z) pourrait offrir avec Hashstone et avec Waystone. Les deux autorisent P-521, SHRINCS et des combinaisons. Seul Hashstone autorise une option secp256k1 seule.",
+   "de": "Vergleichsdiagramm der Ausgabemöglichkeiten, die eine neue P2MR-Adresse (bc1z) unter Hashstone und unter Waystone bieten könnte. Beide erlauben P-521, SHRINCS und Kombinationen. Nur Hashstone erlaubt eine reine secp256k1-Option.",
+   "ru": "Сравнительная схема вариантов расходования, которые новый адрес P2MR (bc1z) мог бы предлагать при Hashstone и при Waystone. Оба допускают P-521, SHRINCS и комбинации. Только Hashstone допускает вариант только с secp256k1.",
+   "tr": "Yeni bir P2MR (bc1z) adresinin Hashstone ve Waystone altında sunabileceği harcama seçeneklerini yan yana gösteren şema. İkisi de P-521, SHRINCS ve kombinasyonlara izin veriyor. Yalnızca secp256k1 seçeneğine sadece Hashstone izin veriyor.",
+   "id": "Diagram berdampingan tentang opsi pembelanjaan yang dapat ditawarkan alamat P2MR (bc1z) baru menurut Hashstone dan menurut Waystone. Keduanya mengizinkan P-521, SHRINCS, dan kombinasi. Hanya Hashstone yang mengizinkan opsi khusus secp256k1.",
+   "ja": "新しいP2MR（bc1z）アドレスがHashstoneとWaystoneのもとで提供し得る支出方法を並べて比較した図。どちらもP-521、SHRINCS、組み合わせを認める。secp256k1単独の選択肢を認めるのはHashstoneだけ。",
+   "ko": "새로운 P2MR(bc1z) 주소가 Hashstone과 Waystone에서 제공할 수 있는 지출 옵션을 나란히 비교한 도표. 둘 다 P-521, SHRINCS 및 조합을 허용한다. secp256k1 단독 옵션은 Hashstone만 허용한다."
+  },
+  "caption": {
+   "en": "What a new bc1z (P2MR) address could use under each proposal. Sources: hashstone.org; Bitcoin News; The Block (Dec. 19 to 20, 2026).",
+   "es": "Lo que una nueva dirección bc1z (P2MR) podría usar con cada propuesta. Fuentes: hashstone.org; Bitcoin News; The Block (19 y 20 de diciembre de 2026).",
+   "pt": "O que um novo endereço bc1z (P2MR) poderia usar em cada proposta. Fontes: hashstone.org; Bitcoin News; The Block (19 e 20 de dezembro de 2026).",
+   "fr": "Ce qu'une nouvelle adresse bc1z (P2MR) pourrait utiliser selon chaque proposition. Sources : hashstone.org ; Bitcoin News ; The Block (19 et 20 décembre 2026).",
+   "de": "Was eine neue bc1z-Adresse (P2MR) unter jedem Vorschlag nutzen könnte. Quellen: hashstone.org; Bitcoin News; The Block (19. bis 20. Dezember 2026).",
+   "ru": "Что новый адрес bc1z (P2MR) мог бы использовать при каждом предложении. Источники: hashstone.org; Bitcoin News; The Block (19 и 20 декабря 2026 года).",
+   "tr": "Yeni bir bc1z (P2MR) adresinin her öneri altında kullanabilecekleri. Kaynaklar: hashstone.org; Bitcoin News; The Block (19 ve 20 Aralık 2026).",
+   "id": "Apa yang dapat digunakan alamat bc1z (P2MR) baru menurut masing-masing proposal. Sumber: hashstone.org; Bitcoin News; The Block (19 hingga 20 Desember 2026).",
+   "ja": "新しいbc1z（P2MR）アドレスで各提案のもとで使える方式。出典：hashstone.org、Bitcoin News、The Block（2026年12月19日から20日）。",
+   "ko": "새로운 bc1z(P2MR) 주소에서 각 제안에 따라 사용할 수 있는 방식. 출처: hashstone.org, Bitcoin News, The Block(2026년 12월 19~20일)."
+  }
+ },
+ {
+  "id": "quotes",
+  "file": "quotes-hashstone-waystone-debate-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "kind": "fact",
+  "alt": {
+   "en": "Quote card with three statements from the Hashstone debate: James O'Beirne saying Bitcoin users should have the choice, Pieter Wuille warning that address reuse at scale creates a systemic risk, and Matt Corallo saying he is concerned about snake oil being sold as the security model for Bitcoin's future.",
+   "es": "Tarjeta de citas con tres declaraciones del debate sobre Hashstone: James O'Beirne dice que los usuarios de Bitcoin deberían tener la opción de elegir, Pieter Wuille advierte de que la reutilización de direcciones a gran escala crea un riesgo sistémico, y Matt Corallo dice que le preocupa que se venda humo como modelo de seguridad para el futuro del sistema Bitcoin.",
+   "pt": "Cartão de citações com três declarações do debate sobre o Hashstone: James O'Beirne diz que os usuários de Bitcoin deveriam ter a escolha, Pieter Wuille alerta que a reutilização de endereços em grande escala cria um risco sistêmico, e Matt Corallo diz estar preocupado com a venda de conversa fiada como modelo de segurança para o futuro do sistema Bitcoin.",
+   "fr": "Carte de citations avec trois déclarations du débat sur Hashstone : James O'Beirne affirme que les utilisateurs de Bitcoin devraient avoir le choix, Pieter Wuille avertit que la réutilisation d'adresses à grande échelle crée un risque systémique, et Matt Corallo se dit préoccupé par la vente de poudre de perlimpinpin comme modèle de sécurité pour l'avenir du système Bitcoin.",
+   "de": "Zitatkarte mit drei Aussagen aus der Hashstone-Debatte: James O'Beirne sagt, Bitcoin-Nutzer sollten die Wahl haben, Pieter Wuille warnt, dass Adresswiederverwendung in großem Maßstab ein systemisches Risiko schafft, und Matt Corallo sagt, er sei besorgt über Schlangenöl, das als Sicherheitsmodell für die Zukunft des Bitcoin-Systems verkauft werde.",
+   "ru": "Карточка с тремя цитатами из дебатов о Hashstone: Джеймс О'Бёрн говорит, что пользователи биткоина должны иметь выбор, Питер Вуйле предупреждает, что повторное использование адресов в массовом масштабе создает системный риск, а Мэтт Коралло говорит, что его беспокоит продажа шарлатанства в качестве модели безопасности для будущего системы биткоина.",
+   "tr": "Hashstone tartışmasından üç açıklamayı içeren alıntı kartı: James O'Beirne Bitcoin kullanıcılarının seçme hakkı olması gerektiğini söylüyor, Pieter Wuille adres tekrar kullanımının büyük ölçekte sistemik bir risk yarattığı uyarısında bulunuyor ve Matt Corallo Bitcoin sisteminin geleceği için güvenlik modeli olarak şarlatanlık satılmasından endişe duyduğunu söylüyor.",
+   "id": "Kartu kutipan dengan tiga pernyataan dari debat Hashstone: James O'Beirne mengatakan pengguna Bitcoin seharusnya punya pilihan, Pieter Wuille memperingatkan bahwa penggunaan ulang alamat dalam skala besar menciptakan risiko sistemik, dan Matt Corallo mengatakan ia khawatir obat palsu dijual sebagai model keamanan bagi masa depan sistem Bitcoin.",
+   "ja": "Hashstoneをめぐる議論からの3つの発言をまとめた引用カード。ジェームズ・オバーン氏はビットコインのユーザーには選択の自由があるべきだと述べ、ピーター・ウイユ氏はアドレスの再利用が大規模に起きればシステミックリスクになると警告し、マット・コラロ氏はビットコインシステムの将来のセキュリティモデルとしていんちき商法が売られていることに懸念を示している。",
+   "ko": "Hashstone 논쟁의 세 가지 발언을 담은 인용 카드. 제임스 오베언은 비트코인 사용자에게 선택권이 있어야 한다고 말하고, 피터 윌은 주소 재사용이 대규모로 일어나면 시스템 리스크가 생긴다고 경고하며, 맷 코랄로는 비트코인 시스템의 미래를 위한 보안 모델로서 엉터리 해결책이 팔리는 것이 우려스럽다고 말한다."
+  },
+  "caption": {
+   "en": "Three voices in the debate over standalone secp256k1 in bc1z addresses. Sources: James O'Beirne on X, as quoted by The Block; Pieter Wuille and Matt Corallo, as quoted by The Block (Dec. 20, 2026).",
+   "es": "Tres voces en el debate sobre secp256k1 por sí sola en las direcciones bc1z. Fuentes: James O'Beirne en X, citado por The Block; Pieter Wuille y Matt Corallo, citados por The Block (20 de diciembre de 2026).",
+   "pt": "Três vozes no debate sobre a secp256k1 isolada nos endereços bc1z. Fontes: James O'Beirne no X, citado pelo The Block; Pieter Wuille e Matt Corallo, citados pelo The Block (20 de dezembro de 2026).",
+   "fr": "Trois voix dans le débat sur secp256k1 seule dans les adresses bc1z. Sources : James O'Beirne sur X, cité par The Block ; Pieter Wuille et Matt Corallo, cités par The Block (20 décembre 2026).",
+   "de": "Drei Stimmen in der Debatte über eigenständiges secp256k1 in bc1z-Adressen. Quellen: James O'Beirne auf X, zitiert von The Block; Pieter Wuille und Matt Corallo, zitiert von The Block (20. Dezember 2026).",
+   "ru": "Три мнения в споре об отдельном использовании secp256k1 в адресах bc1z. Источники: Джеймс О'Бёрн в X, в изложении The Block; Питер Вуйле и Мэтт Коралло, в изложении The Block (20 декабря 2026 года).",
+   "tr": "bc1z adreslerinde tek başına secp256k1 tartışmasında üç ses. Kaynaklar: The Block'un aktardığı şekliyle X'te James O'Beirne; The Block'un aktardığı şekliyle Pieter Wuille ve Matt Corallo (20 Aralık 2026).",
+   "id": "Tiga suara dalam debat tentang secp256k1 berdiri sendiri di alamat bc1z. Sumber: James O'Beirne di X, dikutip oleh The Block; Pieter Wuille dan Matt Corallo, dikutip oleh The Block (20 Desember 2026).",
+   "ja": "bc1zアドレスでのsecp256k1単独利用をめぐる議論の3つの声。出典：The Blockが引用したX上のジェームズ・オバーン氏の発言、The Blockが引用したピーター・ウイユ氏とマット・コラロ氏の発言（2026年12月20日）。",
+   "ko": "bc1z 주소에서 secp256k1 단독 사용을 둘러싼 논쟁의 세 가지 목소리. 출처: The Block이 인용한 X의 제임스 오베언 발언, The Block이 인용한 피터 윌과 맷 코랄로 발언(2026년 12월 20일)."
+  }
+ }
+]

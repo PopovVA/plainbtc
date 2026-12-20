@@ -1,0 +1,70 @@
+title: Bitcoin-Entwickler gespalten über Hashstone, einen konkurrierenden Quanten-Vorschlag, der die heutigen Signaturen behält
+page_title: Hashstone gegen Waystone: Bitcoins Quanten-Debatte
+description: Bitcoin-Entwickler James O'Beirne schlug am 19. Dezember 2026 Hashstone vor, eine kleinere Alternative zum Quanten-Upgrade Waystone, die es Nutzern weiterhin erlauben würde, in neuen bc1z-Adressen mit Bitcoins heutigen secp256k1-Schlüsseln zu signieren. Die Waystone-Autoren warnen vor einem systemischen Risiko.
+og_description: Hashstone würde P2MR-Adressen sowie SHRINCS- und P-521-Signaturen hinzufügen und eigenständiges secp256k1 behalten. Waystone würde in jeder bc1z-Adresse eines der neuen Verfahren verlangen.
+label: Sicherheit
+summary: James O'Beirne veröffentlichte am 19. Dezember 2026 Hashstone, eine kleinere Alternative zum Quanten-Upgrade Waystone, die eigenständige secp256k1-Schlüssel in neuen bc1z-Adressen weiterhin erlauben würde. Die Waystone-Mitautoren Pieter Wuille und Matt Corallo warnen, dass ein Verlass auf secp256k1 Nutzer gefährden könnte. Keiner der beiden Vorschläge hat ein Aktivierungsdatum.
+===
+
+Bitcoin-Entwickler diskutieren über zwei konkurrierende Pläne, die das Netzwerk auf eine Zukunft vorbereiten sollen, in der seine heutige Kryptografie gebrochen werden könnte. Am Samstag, dem 19. Dezember 2026, veröffentlichte der Entwickler <strong>James O'Beirne</strong> <strong>Hashstone</strong>, einen Vorschlag, der es Bitcoin-Haltern erlauben würde, Transaktionen weiterhin mit Bitcoins heutigem Signatursystem zu signieren und zugleich eine quantenresistente Absicherung hinzuzufügen. Er kam zwei Tage, nachdem eine andere Gruppe von Entwicklern [Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) veröffentlicht hatte, einen überarbeiteten Vorschlag, der diese Option im neuen Adresstyp nicht zulassen würde.
+
+„Bitcoin-Nutzer sollten die Wahl haben“, schrieb O'Beirne auf X, wie [The Block](L1) berichtet. Waystone wirke „immer noch sowohl übermäßig eingeschränkt als auch übermäßig kompliziert“, sagte er. Waystone-Mitautor Pieter Wuille warnte dagegen, dass es zu einem „systemischen Risiko“ werden könnte, wenn Halter in den neuen Adressen allein auf Bitcoins heutige Kryptografie setzen und dies in großem Maßstab geschieht.
+
+!takeaways
+- Hashstone, veröffentlicht am 19. Dezember 2026, schlägt drei Änderungen vor: den Adresstyp P2MR (BIP 360), hashbasierte SHRINCS-Signaturen und Signaturen auf der größeren Kurve P-521.
+- Anders als Waystone erlaubt Hashstone eigenständige secp256k1-Schlüssel, Bitcoins heutiges Signatursystem, innerhalb der neuen P2MR-Adressen, die mit bc1z beginnen.
+- Die Waystone-Autoren Pieter Wuille und Matt Corallo argumentieren, dass Adresswiederverwendung und geteilte öffentliche Schlüssel viele Nutzer gefährden würden, selbst wenn eine quantenresistente Absicherung existiert.
+- Keiner der Vorschläge hat ein Aktivierungsdatum. Die Hashstone-Autoren sagen, sie stellen gerade Entwürfe für BIPs fertig und werden bald Testsoftware für Bitcoin Core, rbitcoin und Libbitcoin veröffentlichen.
+- Für Bitcoin-Halter ändert sich heute nichts. Beide Pläne sind Vorschläge, und ein Wechsel zu einem neuen Adresstyp wäre freiwillig.
+
+## Was Hashstone hinzufügen würde
+
+Die [Hashstone-Website](L2) beschreibt den Plan als „einen Vorschlag, Bitcoin mit minimalem Risiko vor einem Bruch der ECC zu schützen“. ECC steht für Elliptische-Kurven-Kryptografie, die Mathematik hinter Bitcoins heutigen Signaturen. Die Autoren schreiben, ihnen seien „keine stichhaltigen Belege für einen ECC-Bruch bekannt“, doch „Vorsicht und Planung sind dennoch vernünftig“. Die Debatte folgt auf Enthüllungen von Anthropic und OpenAI Anfang des Monats, wonach deren Forscher Schwachstellen in Teilen der Kryptografie gefunden hatten, die das Internet absichert. Keines der beiden Unternehmen sagte, ob seine Erkenntnisse für Bitcoin gelten, berichtete The Block.
+
+Hashstone nennt drei Änderungen und sagt, es werde „keine weiteren größeren Änderungen“ geben:
+
+- <strong>Pay-to-Merkle-Root (P2MR)</strong>, beschrieben in BIP 360, ein neuer Output-Typ, der einen Baum von Ausgabebedingungen hinter einem Hash verbirgt. Seine Adressen beginnen mit bc1z.
+- <strong>SHRINCS</strong>, ein kompaktes Signaturverfahren auf Basis von Hashfunktionen, das Angriffen künftiger Quantencomputer standhalten soll. Es erhielt vergangene Woche die Nummer [BIP 363](/articles/bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026).
+- <strong>P-521 (secp521r1)</strong>, eine größere elliptische Kurve, die als Reaktion auf jüngste Fortschritte in der KI-gestützten Kryptografieforschung gewählt wurde. P-521 selbst ist nicht quantenresistent.
+
+Laut seiner Website ist Hashstone ein früherer Entwurf namens Hashcover „mit der Ergänzung der 521r-Kurve“, die „nach erheblicher Nachfrage der Community nach zusätzlichen ECC-Optionen“ hinzugefügt wurde. Die Website nennt O'Beirne und acht weitere Mitwirkende, darunter Entwickler mit Verbindungen zu Bull Bitcoin und dem Wallet-Hersteller Nunchuk.
+
+!figure:diagram
+
+## Der eine große Unterschied: eigenständiges secp256k1
+
+Beide Vorschläge nutzen dieselben Bausteine. Umstritten ist, ob Nutzer der neuen bc1z-Adressen sich weiterhin allein auf secp256k1 verlassen dürfen, die Kurve, die Bitcoin heute verwendet. Waystone „verlangt, dass jeder P2MR-Schlüssel secp521r1, SHRINCS oder eine Kombination aus beiden enthält“, heißt es auf der Hashstone-Website, was secp256k1 in neuen Output-Typen „faktisch“ abschafft. Hashstone erlaubt neben den neuen Verfahren eine Ausgabemöglichkeit nur mit secp256k1.
+
+Die Hashstone-Autoren beschreiben eine sparsame Variante: einen P2MR-Output mit einer reinen secp256k1-Option und einer alternativen Option mit P-521, SHRINCS oder beiden. Solange der Nutzer keine Adressen wiederverwendet, schreiben sie, können Menschen so „Bitcoin ausgeben wie heute“ mit einer effizienten Signatur und behalten Rückfalloptionen auf andere Systeme. Sie argumentieren außerdem, dass das Beibehalten von secp256k1 es bestehenden Layer-2-Netzwerken und Wallets erleichtern würde, auf den neuen Adresstyp umzusteigen.
+
+Am Sonntag zeigte Nunchuk einen Proof of Concept einer solchen Wallet, berichtete The Block. Er umfasste eine günstige Option mit einer SHRINCS-Absicherung und eine Option, die für jede Transaktion alle drei Signaturen verlangt und laut dem Unternehmen etwa 10-mal so hohe Gebühren kosten würde.
+
+## Warum die Waystone-Autoren widersprechen
+
+Wuilles Sorge ist, dass viele Nutzer die günstigere secp256k1-Option wählen und weiter Adressen wiederverwenden, wodurch ihre öffentlichen Schlüssel offenliegen. In diesem Fall könnte jeder, der secp256k1 brechen kann, die Coins an sich nehmen, selbst wenn eine quantenresistente Absicherung existiert. „Weil die Wiederverwendung von Adressen so weit verbreitet und scheinbar unvermeidlich ist, habe ich keine Hoffnung, dass sich diese Praxis kurz- oder mittelfristig wesentlich ändert“, sagte er The Block per E-Mail. „Nutzer können das für ihre eigenen Coins sehr vernünftigerweise in Kauf nehmen, aber wenn es in großem Maßstab geschieht, entsteht ein systemisches Risiko.“
+
+Waystone-Mitautor Matt Corallo bezweifelte, dass Halter ihre öffentlichen Schlüssel realistisch bis zum Ausgeben geheim halten können. Hardware-Wallets teilen Informationen über öffentliche Schlüssel mit den Computern, mit denen sie verbunden sind, merkte er an, ebenso die Mitunterzeichner von Multisig-Wallets. Im [Diskussionsthread auf Delving Bitcoin](L3) schrieb Corallo, Hashstone „verstärkt den verbreiteten Irrglauben“, Bitcoin könne geschützt werden, indem man darauf hofft, dass das Ökosystem so umgebaut wird, dass öffentliche Schlüssel nicht offengelegt werden. Er fügte hinzu: „Ich bin äußerst besorgt über die offensichtliche Bereitschaft, Schlangenöl als Sicherheitsmodell für die Zukunft des Bitcoin-Systems zu verkaufen.“
+
+!figure:quotes
+
+!mid_cta
+
+## Befürworter, Skeptiker und ein möglicher Mittelweg
+
+Hashstone hat auch Unterstützung erhalten. Die Anlagestrategin Lyn Alden und Swan-Bitcoin-Gründer Cory Klippsten stellten sich auf X dahinter, berichtete The Block. Bull-Bitcoin-Chef Francis Pouliot schrieb am Samstag auf Delving Bitcoin: „Ich unterstütze diesen Vorschlag so, wie er ist“, sagte aber am Sonntag, er glaube nicht, dass Hashstone „in absehbarer Zeit (oder überhaupt jemals!)“ aktiviert werden sollte, weil er secp256k1 für „völlig in Ordnung“ hält. Strategy-Executive-Chairman Michael Saylor argumentierte am Sonntag, Post-Quanten-Signaturen sollten freiwillig eingeführt werden, ohne Bitcoins heutige Kryptografie abzuschaffen, ohne einen der beiden Vorschläge zu nennen.
+
+Andere schlugen vor zu warten. Im Delving-Bitcoin-Thread fragte ein Teilnehmer, der als Specter1 schreibt, ob eigenständiges secp256k1 für ein Jahr aus P2MR herausgehalten werden könnte, während Forscher die Erkenntnisse der KI-Labore untersuchen, da es später leichter hinzuzufügen als zu entfernen wäre, sobald viele Nutzer davon abhängen. Der Entwickler Jonas Schnelli schrieb, er neige aus ähnlichen Gründen „dazu, eigenständiges secp256k1 vorerst aus bc1z herauszuhalten“, und die beiden Vorschläge seien „sich jetzt sehr nahe“. „Das schlimmste Ergebnis wäre, an einer relativ kleinen Meinungsverschiedenheit hängen zu bleiben und nichts zu liefern“, schrieb er, laut [Bitcoin News](L4).
+
+## Wie es weitergeht
+
+O'Beirne sagte, die Hashstone-Gruppe stelle gerade Entwürfe für Bitcoin Improvement Proposals (BIPs) fertig und werde bald Testversionen der Software für Bitcoin Core und zwei weitere Node-Implementierungen veröffentlichen, berichtete The Block. Die Waystone-Autoren wollen ihre Entwürfe im Januar fertigstellen. Keine der beiden Gruppen hat ein Aktivierungsdatum festgelegt, und der letzte Schritt der Hashstone-Roadmap lautet: „Auf weitere Informationen / Konsens der Community warten“.
+
+## Was das für Einsteiger bedeutet
+
+Für deine Bitcoin ändert sich heute nichts. Keiner der Vorschläge ist aktiv, und keiner würde jemanden zwingen, Coins zu bewegen. Sollte einer davon schließlich angenommen werden, würde die Nutzung der neuen Schutzmechanismen bedeuten, Gelder auf eine neue bc1z-Adresse zu übertragen, und Wallet-Anbieter würden diese Arbeit wahrscheinlich weitgehend übernehmen. Debatten wie diese gehören ganz normal dazu, wie sich Bitcoin verändert: Entwickler veröffentlichen Vorschläge, diskutieren öffentlich, und Änderungen werden nur mit breiter Zustimmung übernommen. Wenn du Bitcoin auf einer Plattform wie [Coinbase](REF) kaufst oder hältst, musst du wegen dieser Vorschläge nichts tun. Dies ist keine Anlageberatung.
+
+!soft: Neu in Bitcoins Quanten-Debatte? Lies, [wie Entwickler den Waystone-Vorschlag vorstellten und Tripwire strichen](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <!-- i18n:assets -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#080e1d">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('plainbtc-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})()</script>
+  <link rel="stylesheet" href="/assets/styles.ad75349a4e.css">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <!-- /i18n:assets -->
+  <link rel="alternate" type="application/rss+xml" title="PlainBTC RSS (한국어)" href="/ko/feed.xml">
+  <title>Hashstone 대 Waystone: 비트코인의 양자 논쟁 | PlainBTC</title>
+  <meta name="description" content="비트코인 개발자 제임스 오베언은 2026년 12월 19일 양자 대비 업그레이드안 Waystone의 더 작은 대안으로 Hashstone을 제안했습니다. 이 제안은 새로운 bc1z 주소에서도 비트코인의 현재 secp256k1 키로 계속 서명할 수 있게 합니다. Waystone 저자들은 시스템 리스크를 경고했습니다.">
+  <link rel="canonical" href="https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://plainbtc.com/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="es" href="https://plainbtc.com/es/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="pt-BR" href="https://plainbtc.com/pt/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="fr" href="https://plainbtc.com/fr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="de" href="https://plainbtc.com/de/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="ru" href="https://plainbtc.com/ru/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="tr" href="https://plainbtc.com/tr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="id" href="https://plainbtc.com/id/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="ja" href="https://plainbtc.com/ja/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="ko" href="https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <link rel="alternate" hreflang="x-default" href="https://plainbtc.com/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- /i18n:hreflang -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="현재의 서명 방식을 유지하는 경쟁 양자 제안 &#x27;Hashstone&#x27;을 두고 비트코인 개발자들의 의견이 갈리다">
+  <meta property="og:description" content="Hashstone은 secp256k1 단독 사용을 유지하면서 P2MR 주소와 SHRINCS, P-521 서명을 추가합니다. Waystone은 모든 bc1z 주소에서 새로운 방식 중 하나를 요구합니다.">
+  <meta property="og:url" content="https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+  <meta property="og:site_name" content="PlainBTC">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-20">
+  <meta property="article:modified_time" content="2026-12-20">
+  <meta property="article:section" content="보안">
+  <meta property="og:image" content="https://plainbtc.com/assets/og/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="현재의 서명 방식을 유지하는 경쟁 양자 제안 &#x27;Hashstone&#x27;을 두고 비트코인 개발자들의 의견이 갈리다">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PlainBTCnews">
+  <meta name="twitter:image" content="https://plainbtc.com/assets/og/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026-v2.jpg">
+  <meta name="twitter:title" content="현재의 서명 방식을 유지하는 경쟁 양자 제안 &#x27;Hashstone&#x27;을 두고 비트코인 개발자들의 의견이 갈리다">
+  <meta name="twitter:description" content="Hashstone은 secp256k1 단독 사용을 유지하면서 P2MR 주소와 SHRINCS, P-521 서명을 추가합니다. Waystone은 모든 bc1z 주소에서 새로운 방식 중 하나를 요구합니다.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "현재의 서명 방식을 유지하는 경쟁 양자 제안 'Hashstone'을 두고 비트코인 개발자들의 의견이 갈리다",
+    "name": "Hashstone 대 Waystone: 비트코인의 양자 논쟁 | PlainBTC",
+    "description": "비트코인 개발자 제임스 오베언은 2026년 12월 19일 양자 대비 업그레이드안 Waystone의 더 작은 대안으로 Hashstone을 제안했습니다. 이 제안은 새로운 bc1z 주소에서도 비트코인의 현재 secp256k1 키로 계속 서명할 수 있게 합니다. Waystone 저자들은 시스템 리스크를 경고했습니다.",
+    "datePublished": "2026-12-20T12:00:00+00:00",
+    "dateModified": "2026-12-20T12:00:00+00:00",
+    "author": {
+      "@type": "Organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://plainbtc.com/#organization",
+      "name": "PlainBTC",
+      "url": "https://plainbtc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plainbtc.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://discord.gg/EcuGXPDr2d",
+        "https://www.facebook.com/groups/1688106109771364",
+        "https://x.com/PlainBTCnews"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026"
+    },
+    "url": "https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://plainbtc.com/assets/og/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026-v2.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "articleSection": "보안",
+    "isAccessibleForFree": true,
+    "inLanguage": "ko"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "홈",
+        "item": "https://plainbtc.com/ko/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "현재의 서명 방식을 유지하는 경쟁 양자 제안 'Hashstone'을 두고 비트코인 개발자들의 의견이 갈리다",
+        "item": "https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="메뉴">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <nav class="nav" aria-label="Primary">
+        <a href="/ko/#articles">기사</a>
+        <a href="/ko/#guides">가이드</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+      </nav>
+      <div class="header-tools">
+        <button class="search-toggle" type="button" aria-label="검색" title="검색 (/)" aria-haspopup="dialog" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <!-- i18n:langmenu -->
+      <details class="lang-menu"><summary aria-label="언어"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.800 3.9 9s-1.300 6.200-3.900 9c-2.600-2.800-3.900-5.800-3.900-9s1.300-6.200 3.900-9z"/></svg><span class="lang-name">한국어</span><span class="lang-code" aria-hidden="true">KO</span></summary><ul><li><a href="/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="en" hreflang="en">English</a></li><li><a href="/es/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="es" hreflang="es">Español</a></li><li><a href="/pt/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a></li><li><a href="/fr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="de" hreflang="de">Deutsch</a></li><li><a href="/ru/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="ru" hreflang="ru">Русский</a></li><li><a href="/tr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/id/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/ja/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="ko" hreflang="ko" aria-current="true">한국어</a></li></ul></details>
+      <!-- /i18n:langmenu -->
+        <button class="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" title="라이트/다크 테마 전환" hidden><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button>
+      </div>
+    </div>
+    <dialog class="search-dialog" aria-label="검색" data-index="/search-index/ko.json" data-empty="결과가 없습니다. BTC 같은 티커나 ETF 같은 단어로 검색해 보세요." data-coins="코인" data-articles="기사">
+      <form class="search-form" role="search" method="dialog">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="코인과 기사 검색: BTC, ETH, ETF…" aria-label="검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-close" type="button" aria-label="검색 닫기">Esc</button>
+      </form>
+      <div class="search-results" role="listbox" aria-label="검색"></div>
+    </dialog>
+  </header>
+
+  <main class="article-page" id="main" data-toc="이 페이지에서" data-nl="새 글을 이메일로 받아보세요" data-nl-cta="구독하기" data-close="닫기">
+    <article class="content">
+      <!-- i18n:arthead -->
+      <header class="article-head">
+        <!-- i18n:crumbs -->
+        <nav class="crumbs" aria-label="탐색 경로"><a href="/ko/">PlainBTC</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/ko/#articles">기사</a></nav>
+        <!-- /i18n:crumbs -->
+        <div class="badge">보안</div>
+        <h1>현재의 서명 방식을 유지하는 경쟁 양자 제안 'Hashstone'을 두고 비트코인 개발자들의 의견이 갈리다</h1>
+        <div class="meta">게시일 <time datetime="2026-12-20">2026년 12월 20일</time> · PlainBTC · 미국<span class="meta-read"> · 약 4분 소요</span></div>
+        <nav class="coin-chips" aria-label="시세"><a class="coin-chip" href="/ko/prices/bitcoin" data-chip="BTC"><img class="coin-logo" src="/assets/img/coins/btc.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span class="chip-text">오늘의 비트코인 시세</span><span class="chip-price num" data-chip-price></span><span class="chip-chg num" data-chip-chg></span><span class="chip-arrow" aria-hidden="true">→</span></a></nav>
+        <div class="share" role="group" aria-label="공유">
+          <span class="share-label">공유</span>
+          <a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Fbitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026%3Futm_source%3Dx%26utm_medium%3Dsocial&amp;text=%ED%98%84%EC%9E%AC%EC%9D%98%20%EC%84%9C%EB%AA%85%20%EB%B0%A9%EC%8B%9D%EC%9D%84%20%EC%9C%A0%EC%A7%80%ED%95%98%EB%8A%94%20%EA%B2%BD%EC%9F%81%20%EC%96%91%EC%9E%90%20%EC%A0%9C%EC%95%88%20%27Hashstone%27%EC%9D%84%20%EB%91%90%EA%B3%A0%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%93%A4%EC%9D%98%20%EC%9D%98%EA%B2%AC%EC%9D%B4%20%EA%B0%88%EB%A6%AC%EB%8B%A4" target="_blank" rel="noopener nofollow" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fplainbtc.com%2Fko%2Farticles%2Fbitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026%3Futm_source%3Dfacebook%26utm_medium%3Dsocial" target="_blank" rel="noopener nofollow" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+          <button class="share-btn share-copy" type="button" data-url="https://plainbtc.com/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" data-copied="링크를 복사했습니다" aria-label="링크 복사" title="링크 복사" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400l-1.200 1.200"/><path d="M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.200-1.200"/></svg></button>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+      <img class="og-hero" src="/assets/og/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026-v2.jpg" width="1200" height="630" alt="현재의 서명 방식을 유지하는 경쟁 양자 제안 &#x27;Hashstone&#x27;을 두고 비트코인 개발자들의 의견이 갈리다" loading="eager" fetchpriority="high" decoding="async">
+      <!-- /i18n:arthead -->
+
+      <p>비트코인 개발자들은 현재의 암호가 깨질 수 있는 미래에 네트워크를 대비시키기 위한 두 가지 경쟁 계획을 두고 논쟁하고 있습니다. 2026년 12월 19일 토요일, 개발자 <strong>제임스 오베언</strong>은 <strong>Hashstone</strong>을 공개했습니다. 이는 비트코인 보유자가 비트코인의 기존 서명 방식으로 거래에 계속 서명하면서 양자 컴퓨터에 견딜 수 있는 예비 수단을 추가할 수 있게 하는 제안입니다. 이는 다른 개발자 그룹이 새로운 주소 유형에서 그런 선택지를 허용하지 않는 수정안인 <a href="/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">Waystone</a>을 공개한 지 이틀 뒤에 나왔습니다.</p>
+      <p>"비트코인 사용자에게는 선택권이 있어야 한다"라고 오베언은 X에 썼다고 <a href="https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236" target="_blank" rel="noopener">The Block</a>이 전했습니다. 그는 Waystone이 "여전히 지나치게 제한적이고 지나치게 복잡하게 느껴진다"라고 말했습니다. 반면 Waystone 공동 저자인 피터 윌은 새로운 주소에서 보유자가 비트코인의 현재 암호에만 의존하도록 허용하는 것이 대규모로 일어날 경우 "시스템 리스크"가 될 수 있다고 경고했습니다.</p>
+
+      <div class="takeaways">
+        <h2>핵심 요약</h2>
+        <ul>
+          <li>2026년 12월 19일 공개된 Hashstone은 세 가지 변경을 제안합니다. P2MR 주소 유형(BIP 360), 해시 기반 SHRINCS 서명, 그리고 더 큰 곡선인 P-521 기반 서명입니다.</li>
+          <li>Waystone과 달리 Hashstone은 bc1z로 시작하는 새로운 P2MR 주소 안에서 비트코인의 현재 서명 방식인 secp256k1 키를 단독으로 사용하는 것을 허용합니다.</li>
+          <li>Waystone 저자인 피터 윌과 맷 코랄로는 주소 재사용과 공개 키 공유 때문에 양자 내성 예비 수단이 있더라도 많은 사용자가 위험에 노출될 것이라고 주장합니다.</li>
+          <li>두 제안 모두 활성화 날짜가 없습니다. Hashstone 저자들은 BIP 초안을 마무리하고 있으며 곧 Bitcoin Core, rbitcoin, Libbitcoin용 테스트 소프트웨어를 공개할 것이라고 말합니다.</li>
+          <li>비트코인 보유자에게 오늘은 달라지는 것이 없습니다. 두 계획 모두 제안 단계이며, 새로운 주소 유형으로의 이전은 선택 사항이 됩니다.</li>
+        </ul>
+      </div>
+
+      <h2>Hashstone이 추가하는 것</h2>
+      <p><a href="https://hashstone.org/" target="_blank" rel="noopener">Hashstone 웹사이트</a>는 이 계획을 "최소한의 위험으로 ECC 해킹으로부터 비트코인을 보호하기 위한 제안"이라고 설명합니다. ECC는 타원곡선 암호를 뜻하며, 비트코인의 현재 서명 뒤에 있는 수학입니다. 저자들은 "ECC가 깨졌다는 근거 있는 증거는 알지 못한다"면서도 "신중함과 계획은 여전히 합리적이다"라고 말합니다. 이번 논쟁은 이달 초 Anthropic과 OpenAI가 자사 연구진이 인터넷을 보호하는 암호 일부에서 약점을 발견했다고 밝힌 데 따른 것입니다. 다만 두 회사 모두 그 연구 결과가 비트코인에 해당하는지 밝히지 않았다고 The Block은 보도했습니다.</p>
+      <p>Hashstone은 세 가지 변경 사항을 제시하며 "그 밖의 큰 변경은 없을 것"이라고 밝힙니다.</p>
+      <ul>
+        <li><strong>Pay-to-Merkle-Root(P2MR)</strong>: BIP 360에 정의된 새로운 출력 유형으로, 지출 조건의 트리를 해시 뒤에 숨깁니다. 이 주소는 bc1z로 시작합니다.</li>
+        <li><strong>SHRINCS</strong>: 해시 함수를 기반으로 한 소형 서명 방식으로, 미래 양자 컴퓨터의 공격에 견디도록 설계되었습니다. 지난주 <a href="/ko/articles/bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026">BIP 363</a> 번호를 받았습니다.</li>
+        <li><strong>P-521(secp521r1)</strong>: AI를 활용한 암호 연구의 최근 발전에 대응해 선택된 더 큰 타원곡선입니다. P-521 자체는 양자 내성을 갖지 않습니다.</li>
+      </ul>
+      <p>웹사이트에 따르면 Hashstone은 이전 설계인 Hashcover에 "521r 곡선을 추가한 것"이며, 이 곡선은 "추가 ECC 옵션에 대한 커뮤니티의 상당한 요구 이후" 추가되었습니다. 사이트에는 오베언과 함께 Bull Bitcoin 및 지갑 제조사 Nunchuk과 관련된 개발자를 포함해 8명의 기여자가 더 올라 있습니다.</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026/diagram-hashstone-vs-waystone-p2mr-options-dec-2026.webp" width="1200" height="630" alt="새로운 P2MR(bc1z) 주소가 Hashstone과 Waystone에서 제공할 수 있는 지출 옵션을 나란히 비교한 도표. 둘 다 P-521, SHRINCS 및 조합을 허용한다. secp256k1 단독 옵션은 Hashstone만 허용한다." loading="lazy" decoding="async">
+        <figcaption>새로운 bc1z(P2MR) 주소에서 각 제안에 따라 사용할 수 있는 방식. 출처: hashstone.org, Bitcoin News, The Block(2026년 12월 19~20일).</figcaption>
+      </figure>
+
+      <h2>가장 큰 차이: secp256k1 단독 사용</h2>
+      <p>두 제안은 같은 구성 요소를 사용합니다. 쟁점은 새로운 bc1z 주소의 사용자가 비트코인이 오늘날 사용하는 곡선인 secp256k1에만 계속 의존해도 되는지입니다. Hashstone 사이트에 따르면 Waystone은 "모든 P2MR 키에 secp521r1, SHRINCS 또는 둘의 하이브리드를 포함하도록 요구"하며, 이는 새로운 출력 유형에서 secp256k1을 "사실상" 퇴출하는 것입니다. Hashstone은 새로운 방식과 함께 secp256k1만으로 지출하는 선택지를 허용합니다.</p>
+      <p>Hashstone 저자들은 경제적인 구성으로, secp256k1 단독 선택지와 P-521, SHRINCS 또는 둘 다를 사용하는 대체 선택지를 갖춘 P2MR 출력을 설명합니다. 사용자가 주소를 재사용하지 않는 한, 이를 통해 사람들은 효율적인 서명으로 "오늘날처럼 비트코인을 사용"할 수 있고 다른 시스템으로 넘어갈 예비 수단도 유지할 수 있다고 씁니다. 또한 secp256k1을 유지하면 기존 레이어2 네트워크와 지갑이 새로운 주소 유형으로 옮기기가 쉬워진다고 주장합니다.</p>
+      <p>일요일에 Nunchuk은 이런 지갑의 개념 증명을 공개했다고 The Block이 전했습니다. 여기에는 SHRINCS를 예비 수단으로 둔 저수수료 옵션과 매 거래마다 세 가지 서명을 모두 요구하는 옵션이 있었으며, 회사는 후자의 수수료가 약 10배 더 들 것으로 추정했습니다.</p>
+      <h2>Waystone 저자들이 반대하는 이유</h2>
+      <p>윌이 우려하는 것은 많은 사용자가 더 저렴한 secp256k1 옵션을 선택하고 주소를 계속 재사용해 공개 키가 노출되는 상황입니다. 이 경우 양자 내성 예비 수단이 있더라도 secp256k1을 깰 수 있는 누구든 코인을 가져갈 수 있습니다. "주소 재사용이 매우 널리 퍼져 있고 피할 수 없어 보이기 때문에, 이 관행이 단기나 중기에 크게 바뀔 것이라는 희망은 전혀 없다"라고 그는 The Block에 이메일로 말했습니다. "사용자는 자신의 코인에 대해서는 아주 합리적으로 이를 받아들일 수 있지만, 그것이 대규모로 일어나면 시스템 리스크가 생긴다."</p>
+      <p>또 다른 Waystone 공동 저자인 맷 코랄로는 보유자가 지출할 때까지 공개 키를 현실적으로 숨겨 둘 수 있는지 의문을 제기했습니다. 하드웨어 지갑은 연결된 컴퓨터와 공개 키 정보를 공유하며, 다중서명 지갑의 공동 서명자도 마찬가지라고 그는 지적했습니다. <a href="https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835" target="_blank" rel="noopener">Delving Bitcoin 토론 스레드</a>에서 코랄로는 Hashstone이 공개 키를 노출하지 않도록 비트코인 생태계가 다시 작성되기를 바라는 것만으로 비트코인을 "보호"할 수 있다는 "널리 퍼진 오류를 더욱 강화한다"라고 썼고, "비트코인 시스템의 미래를 위한 보안 모델로서 엉터리 해결책을 팔려는 명백한 의지가 매우 우려스럽다"라고 덧붙였습니다.</p>
+
+      <figure class="article-figure">
+        <img src="/assets/img/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026/quotes-hashstone-waystone-debate-dec-2026.webp" width="1200" height="630" alt="Hashstone 논쟁의 세 가지 발언을 담은 인용 카드. 제임스 오베언은 비트코인 사용자에게 선택권이 있어야 한다고 말하고, 피터 윌은 주소 재사용이 대규모로 일어나면 시스템 리스크가 생긴다고 경고하며, 맷 코랄로는 비트코인 시스템의 미래를 위한 보안 모델로서 엉터리 해결책이 팔리는 것이 우려스럽다고 말한다." loading="lazy" decoding="async">
+        <figcaption>bc1z 주소에서 secp256k1 단독 사용을 둘러싼 논쟁의 세 가지 목소리. 출처: The Block이 인용한 X의 제임스 오베언 발언, The Block이 인용한 피터 윌과 맷 코랄로 발언(2026년 12월 20일).</figcaption>
+      </figure>
+
+      <h2>지지자, 회의론자, 그리고 가능한 절충안</h2>
+      <p>Hashstone은 지지도 얻었습니다. 투자 전략가 린 알덴과 Swan Bitcoin 창립자 코리 클립스텐이 X에서 이를 지지했다고 The Block은 전했습니다. Bull Bitcoin CEO 프랜시스 풀리오는 토요일 Delving Bitcoin에 "이 제안을 있는 그대로 지지한다"라고 썼지만, 일요일에는 secp256k1이 "전혀 문제없다"라고 생각하기 때문에 Hashstone을 "가까운 시일 내에(또는 아예 영원히!)" 활성화해서는 안 된다고 생각한다고 말했습니다. Strategy 이사회 의장 마이클 세일러는 일요일에 두 제안 중 어느 것도 이름으로 언급하지 않은 채, 양자 내성 서명은 네트워크의 현재 암호를 퇴출하지 않고 자발적으로 도입해야 한다고 주장했습니다.</p>
+      <p>기다리자는 의견도 있었습니다. Delving Bitcoin 스레드에서 Specter1이라는 이름으로 글을 쓰는 참여자는 연구자들이 AI 연구소의 연구 결과를 살펴보는 동안 secp256k1 단독 사용을 1년간 P2MR에서 제외할 수 있는지 물었습니다. 많은 사용자가 이에 의존하게 된 뒤 제거하는 것보다 나중에 추가하는 것이 더 쉽기 때문입니다. 개발자 요나스 슈넬리는 비슷한 이유로 "당분간 단독 secp256k1을 bc1z에서 제외하는 쪽"에 기울어 있으며, 두 제안이 "이제 매우 가까워졌다"라고 썼습니다. "비교적 좁은 의견 차이로 멈춰서 아무것도 내놓지 못하는 것이 최악의 결과"라고 그는 썼다고 <a href="https://bitcoinnews.com/p/hashstone-soft-fork-waystone-secp256k1" target="_blank" rel="noopener">Bitcoin News</a>는 전했습니다.</p>
+      <h2>앞으로의 일정</h2>
+      <p>오베언은 Hashstone 그룹이 비트코인 개선 제안(BIP) 초안을 마무리하고 있으며 곧 Bitcoin Core와 다른 두 노드 구현을 위한 소프트웨어 테스트 버전을 공개할 것이라고 말했다고 The Block이 전했습니다. Waystone 저자들은 1월에 초안을 마칠 계획입니다. 두 그룹 모두 활성화 날짜를 정하지 않았으며, Hashstone 로드맵의 마지막 단계에는 "추가 정보와 커뮤니티 합의를 기다린다"라고 적혀 있습니다.</p>
+      <h2>초보자에게 주는 의미</h2>
+      <p>오늘 여러분의 비트코인에는 달라지는 것이 없습니다. 두 제안 모두 활성화되지 않았고, 어느 쪽도 누군가에게 코인을 옮기라고 강요하지 않습니다. 둘 중 하나가 결국 채택된다면 새로운 보호 기능을 사용하려면 자금을 새로운 bc1z 주소로 옮겨야 하며, 그 작업의 상당 부분은 지갑 제공업체가 처리할 가능성이 큽니다. 이런 논쟁은 비트코인이 변화하는 과정의 정상적인 일부입니다. 개발자들이 제안을 공개하고 공개적으로 토론하며, 변경은 폭넓은 합의가 있을 때만 채택됩니다. Coinbase 같은 플랫폼에서 비트코인을 사거나 보유하고 있다면 이러한 제안 때문에 무언가를 해야 할 일은 없습니다. 이는 금융 조언이 아닙니다.</p>
+
+      <p class="soft-guide">비트코인의 양자 논쟁이 처음이신가요? <a href="/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">개발자들이 Waystone 제안을 내놓고 Tripwire를 철회한 과정</a>을 읽어 보세요.</p>
+
+      <div class="cta">
+        <h2>초보자를 위한 가이드를 더 보시겠어요?</h2>
+        <p>이 페이지에서 뉴스레터를 구독하거나 아래 PlainBTC 커뮤니티에 참여해 보세요. 관련 기사는 그 아래에 있습니다.</p>
+      </div>
+
+      <div class="disclosure">
+        <strong>투자 조언이 아닙니다.</strong> 이 기사는 정보 제공과 교육만을 목적으로 합니다. 투자, 거래, 법률 또는 세무 조언이 아닙니다. 암호화폐는 변동성이 크며 원금을 잃을 수 있습니다. 직접 조사하시고, 금융 결정을 내리기 전에 필요하면 자격을 갖춘 전문가와 상담하세요.
+      </div>
+
+  <!-- i18n:bmc -->
+      <aside class="bmc-box" aria-label="PlainBTC 후원">
+        <p>도움이 되셨나요? PlainBTC는 유료 장벽과 과장 없이 운영되는 무료 독립 미디어입니다. 응원하고 싶으시다면 커피 한 잔을 사 주세요.</p>
+        <a class="bmc-button" href="https://buymeacoffee.com/LeonRedfield" target="_blank" rel="noopener">☕ 커피 사 주기</a>
+      </aside>
+  <!-- /i18n:bmc -->
+
+
+  <!-- i18n:community -->
+      <aside class="community-box" aria-label="커뮤니티 링크">
+        <h2>커뮤니티에 참여하세요</h2>
+        <p>뉴스, 초보 질문, 설문: Discord·Facebook·X에서 PlainBTC를 팔로우하세요.</p>
+        <div class="community-links"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+      </aside>
+  <!-- /i18n:community -->
+  <!-- i18n:newsletter -->
+      <aside class="newsletter-box" aria-labelledby="nl-title">
+        <h2 id="nl-title">새 글을 이메일로 받아보세요</h2>
+        <p>초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스를 글이 올라올 때마다 이메일로 보내드립니다. 스팸 없이, 언제든 구독 해지할 수 있습니다.</p>
+        <form class="newsletter-form" method="post" action="/api/subscribe" novalidate data-ok="거의 끝났습니다. 받은편지함에서 확인 링크를 눌러 주세요." data-invalid="올바른 이메일 주소를 입력해 주세요." data-rate="시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요." data-error="문제가 발생했습니다. 다시 시도해 주세요." data-sending="전송 중…">
+          <input type="hidden" name="lang" value="ko">
+          <input type="hidden" name="source" value="/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026">
+          <div class="nl-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="nl-label" for="nl-email">이메일 주소</label>
+          <div class="nl-row"><input id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="you@example.com">
+          <button type="submit">구독하기</button></div>
+        </form>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">이메일 주소는 PlainBTC 새 글 알림 발송에만 사용합니다. 확인 절차가 필요합니다. <a href="/ko/disclosure">개인정보 안내</a></p>
+      </aside>
+  <!-- /i18n:newsletter -->
+
+<aside class="related" aria-label="관련 기사">
+        <h2>관련 기사</h2>
+        <ul>
+          <li><a href="/ko/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026">비트코인 개발자들, Tripwire 차단 기능 뺀 양자 대비 업그레이드 제안 'Waystone' 공개</a></li>
+          <li><a href="/ko/articles/bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026">비트코인 양자 내성 서명 계획 SHRINCS, 정식 번호 'BIP 363' 받아</a></li>
+          <li><a href="/ko/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026">이더리움, 지갑이 자금을 옮기지 않고 기존 키를 폐기할 수 있도록 Hegota 업그레이드 2건 예정</a></li>
+          <li><a href="/ko/articles/bitcoin-security-consortium-blackrock-coinbase-fidelity-back-post-quantum-plan-dec-2026">블랙록·코인베이스·피델리티 참여 단체, 비트코인 양자내성 업그레이드에 자금 지원과 테스트 약속</a></li>
+        </ul>
+      </aside>
+
+      <section class="sources" aria-label="출처">
+        <h2>출처</h2>
+        <ol>
+          <li><a href="https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236" target="_blank" rel="noopener">The Block: Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'</a> (2026년 12월 20일)</li>
+          <li><a href="https://hashstone.org/" target="_blank" rel="noopener">Hashstone: safeguarding Bitcoin from an ECC break</a> (updated Dec 19, 2026)</li>
+          <li><a href="https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835" target="_blank" rel="noopener">Delving Bitcoin: Hashstone: Hashcover + P-521</a> (Dec 19 to 20, 2026)</li>
+          <li><a href="https://bitcoinnews.com/p/hashstone-soft-fork-waystone-secp256k1" target="_blank" rel="noopener">Bitcoin News: Hashstone Soft Fork Proposal Challenges Waystone Over Keeping secp256k1</a> (2026년 12월 20일)</li>
+          <li><a href="https://cryptobriefing.com/james-obeirne-hashstone-secp256k1-p2mr/" target="_blank" rel="noopener">Crypto Briefing: James O'Beirne's Hashstone proposal would keep secp256k1 keys in P2MR outputs</a> (2026년 12월 19일)</li>
+        </ol>
+        <p class="sources-note">출처 제목은 원문 언어로 표시됩니다.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20l14-11 13 24 12-30 14 26 11-19 13 15 12-22 13 25 12-17 13 13 12-9 12 8 13-5 12 3h958"/></svg>
+    <div class="wrap inner">
+      <div class="footer-brand">
+        <a class="logo" href="/ko/" aria-label="PlainBTC"><svg class="logo-mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 10l2.500-6 3 12 3-10 3 7 2.500-5 2.500 2H39"/></svg><span class="logo-word">Plain<span>BTC</span></span></a>
+        <p>© 2026 PlainBTC · 초보자를 위한 쉬운 말 비트코인·암호화폐 뉴스</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/ko/">홈</a>
+        <a href="/ko/prices/">시세</a>
+        <a href="/ko/portfolio/">포트폴리오</a>
+        <a href="/ko/about">소개</a>
+        <a href="/ko/disclosure">공시</a>
+        <a href="/ko/feed.xml">RSS</a>
+      </nav>
+    </div>
+  <!-- i18n:footersocial -->
+  <div class="wrap footer-social" aria-label="커뮤니티 링크"><a class="community-link" href="https://discord.gg/EcuGXPDr2d" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a><a class="community-link" href="https://www.facebook.com/groups/1688106109771364" target="_blank" rel="noopener" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14C17.174 2.097 15.943 2 14.643 2 11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg><span>Facebook</span></a><a class="community-link" href="https://x.com/PlainBTCnews" target="_blank" rel="noopener" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.251 5.632 5.913-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></div>
+  <!-- /i18n:footersocial -->
+  <!-- i18n:footerlangs -->
+  <div class="wrap footer-langs"><nav aria-label="Languages"><a href="/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="en" hreflang="en">English</a> <a href="/es/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="es" hreflang="es">Español</a> <a href="/pt/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="pt-BR" hreflang="pt-BR">Português (BR)</a> <a href="/fr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="fr" hreflang="fr">Français</a> <a href="/de/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="de" hreflang="de">Deutsch</a> <a href="/ru/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="ru" hreflang="ru">Русский</a> <a href="/tr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="tr" hreflang="tr">Türkçe</a> <a href="/id/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/ja/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="ja" hreflang="ja">日本語</a> <a href="/ko/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026" lang="ko" hreflang="ko">한국어</a></nav></div>
+  <!-- /i18n:footerlangs -->
+    <div class="wrap footer-base"><a class="back-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <script src="/assets/site.66e0d36553.js" defer></script>
+</body>
+</html>

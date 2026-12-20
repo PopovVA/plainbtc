@@ -5,8 +5,24 @@
     <link>https://plainbtc.com/</link>
     <description>Plain-English Bitcoin &amp; crypto news for beginners</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Senate confirms four SEC and CFTC commissioners in 50-47 vote, restoring bipartisan lineups</title>
+      <link>https://plainbtc.com/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Regulation</category>
+      <description>The U.S. Senate confirmed four new SEC and CFTC commissioners early on Dec. 20, 2026, voting 50-47 on a package of 103 nominations. Kristin Johnson and Steven Levine join the SEC, and Nathan Anonick and Matthew Rowland join the CFTC, giving each agency a Democratic member.</description>
+    </item>
+    <item>
+      <title>Bitcoin developers split over Hashstone, a rival quantum proposal that keeps today's signatures</title>
+      <link>https://plainbtc.com/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>James O'Beirne published Hashstone on Dec. 19, 2026, a smaller alternative to the Waystone quantum upgrade that would still allow standalone secp256k1 keys in new bc1z addresses. Waystone co-authors Pieter Wuille and Matt Corallo warn that relying on secp256k1 could leave users exposed. Neither proposal has an activation date.</description>
+    </item>
     <item>
       <title>Ethereum schedules two Hegota upgrades so wallets can retire old keys without moving funds</title>
       <link>https://plainbtc.com/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>

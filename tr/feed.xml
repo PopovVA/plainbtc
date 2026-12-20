@@ -5,8 +5,24 @@
     <link>https://plainbtc.com/tr/</link>
     <description>Yeni başlayanlar için sade bir dille Bitcoin ve kripto haberleri</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/tr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Senato, dört SEC ve CFTC komiserini 50'ye 47 oyla onayladı, iki partili yapı geri dönüyor</title>
+      <link>https://plainbtc.com/tr/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/tr/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Düzenleme</category>
+      <description>ABD Senatosu, 20 Aralık 2026'nın erken saatlerinde 103 adaylık bir paketi 50'ye 47 oyla kabul ederek dört yeni SEC ve CFTC komiserini onayladı. Kristin Johnson ve Steven Levine SEC'e, Nathan Anonick ve Matthew Rowland CFTC'ye katılıyor ve böylece her kurumda bir Demokrat üye oluyor.</description>
+    </item>
+    <item>
+      <title>Bitcoin geliştiricileri, bugünkü imzaları koruyan rakip kuantum önerisi Hashstone konusunda bölündü</title>
+      <link>https://plainbtc.com/tr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/tr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Güvenlik</category>
+      <description>James O'Beirne, 19 Aralık 2026'da Waystone kuantum güncellemesine daha küçük bir alternatif olan Hashstone'u yayımladı. Öneri, yeni bc1z adreslerinde tek başına secp256k1 anahtarlarına hâlâ izin verirdi. Waystone'un ortak yazarları Pieter Wuille ve Matt Corallo, secp256k1'e güvenmenin kullanıcıları açıkta bırakabileceği uyarısında bulunuyor. İki önerinin de etkinleştirme tarihi yok.</description>
+    </item>
     <item>
       <title>Ethereum, cüzdanların fonları taşımadan eski anahtarları emekliye ayırabilmesi için iki Hegota yükseltmesini planladı</title>
       <link>https://plainbtc.com/tr/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>

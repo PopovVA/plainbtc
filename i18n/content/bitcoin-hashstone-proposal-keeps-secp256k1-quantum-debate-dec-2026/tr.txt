@@ -1,0 +1,70 @@
+title: Bitcoin geliştiricileri, bugünkü imzaları koruyan rakip kuantum önerisi Hashstone konusunda bölündü
+page_title: Hashstone ve Waystone: Bitcoin'in kuantum tartışması
+description: Bitcoin geliştiricisi James O'Beirne, 19 Aralık 2026'da Waystone kuantum güncellemesine daha küçük bir alternatif olan Hashstone'u önerdi. Öneri, kullanıcıların yeni bc1z adreslerinde Bitcoin'in mevcut secp256k1 anahtarlarıyla imza atmaya devam etmesine izin verirdi. Waystone yazarları sistemik risk uyarısı yapıyor.
+og_description: Hashstone, tek başına secp256k1'i korurken P2MR adreslerini ve SHRINCS ile P-521 imzalarını eklerdi. Waystone ise her bc1z adresinde yeni şemalardan birini zorunlu kılardı.
+label: Güvenlik
+summary: James O'Beirne, 19 Aralık 2026'da Waystone kuantum güncellemesine daha küçük bir alternatif olan Hashstone'u yayımladı. Öneri, yeni bc1z adreslerinde tek başına secp256k1 anahtarlarına hâlâ izin verirdi. Waystone'un ortak yazarları Pieter Wuille ve Matt Corallo, secp256k1'e güvenmenin kullanıcıları açıkta bırakabileceği uyarısında bulunuyor. İki önerinin de etkinleştirme tarihi yok.
+===
+
+Bitcoin geliştiricileri, ağı mevcut kriptografisinin kırılabileceği bir geleceğe hazırlamak için iki rakip planı tartışıyor. 19 Aralık 2026 Cumartesi günü geliştirici <strong>James O'Beirne</strong>, bitcoin sahiplerinin işlemleri Bitcoin'in mevcut imza sistemiyle imzalamaya devam etmesine ve aynı zamanda kuantum bilgisayarlara dayanıklı bir yedek eklemesine olanak tanıyacak bir öneri olan <strong>Hashstone</strong>'u yayımladı. Öneri, başka bir geliştirici grubunun yeni adres türünde bu seçeneğe izin vermeyecek gözden geçirilmiş bir öneri olan [Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026)'u yayımlamasından iki gün sonra geldi.
+
+"Bitcoin kullanıcılarının seçme hakkı olmalı" diye yazdı O'Beirne X'te, [The Block](L1)'un aktardığına göre. Waystone'un "hâlâ hem fazla kısıtlayıcı hem de fazla karmaşık" geldiğini söyledi. Waystone'un ortak yazarı Pieter Wuille ise, sahiplerin yeni adreslerde yalnızca Bitcoin'in mevcut kriptografisine güvenmesine izin vermenin, bu durum büyük ölçekte yaşanırsa "sistemik bir risk" haline gelebileceği uyarısında bulundu.
+
+!takeaways
+- 19 Aralık 2026'da yayımlanan Hashstone üç değişiklik öneriyor: P2MR adres türü (BIP 360), hash tabanlı SHRINCS imzaları ve daha büyük P-521 eğrisi üzerindeki imzalar.
+- Waystone'dan farklı olarak Hashstone, bc1z ile başlayan yeni P2MR adresleri içinde Bitcoin'in mevcut imza sistemi olan tek başına secp256k1 anahtarlarına izin veriyor.
+- Waystone yazarları Pieter Wuille ve Matt Corallo, adres tekrar kullanımının ve paylaşılan açık anahtarların, kuantum dayanıklı bir yedek olsa bile birçok kullanıcıyı açıkta bırakacağını savunuyor.
+- İki önerinin de etkinleştirme tarihi yok. Hashstone yazarları, BIP taslaklarını tamamladıklarını ve yakında Bitcoin Core, rbitcoin ve Libbitcoin için test yazılımı yayımlayacaklarını söylüyor.
+- Bitcoin sahipleri için bugün hiçbir şey değişmiyor. İki plan da öneri aşamasında ve yeni bir adres türüne geçiş isteğe bağlı olurdu.
+
+## Hashstone neler eklerdi
+
+[Hashstone web sitesi](L2) planı "Bitcoin'i minimum riskle bir ECC kırılmasına karşı koruma önerisi" olarak tanımlıyor. ECC, eliptik eğri kriptografisi anlamına geliyor; yani Bitcoin'in mevcut imzalarının arkasındaki matematik. Yazarlar "bir ECC kırılmasına dair kanıtlanmış bir bilgimiz yok" diyor, ancak "tedbirli olmak ve planlama yapmak yine de mantıklı". Tartışma, Anthropic ve OpenAI'nin bu ayın başlarında araştırmacılarının interneti koruyan kriptografinin bir kısmında zayıflıklar bulduğunu açıklamasının ardından geldi; ancak iki şirket de bulgularının Bitcoin için geçerli olup olmadığını belirtmedi, diye bildirdi The Block.
+
+Hashstone üç değişiklik sıralıyor ve "başka büyük değişiklik olmayacağını" söylüyor:
+
+- <strong>Pay-to-Merkle-Root (P2MR)</strong>: BIP 360'ta tanımlanan, harcama koşullarından oluşan bir ağacı bir hash'in arkasına gizleyen yeni bir çıktı türü. Adresleri bc1z ile başlar.
+- <strong>SHRINCS</strong>: Gelecekteki kuantum bilgisayarların saldırılarına dayanacak şekilde tasarlanmış, hash fonksiyonlarına dayalı kompakt bir imza şeması. Geçen hafta [BIP 363](/articles/bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026) numarasını aldı.
+- <strong>P-521 (secp521r1)</strong>: Yapay zeka destekli kriptografi araştırmalarındaki son gelişmelere yanıt olarak seçilen daha büyük bir eliptik eğri. P-521'in kendisi kuantum dayanıklı değildir.
+
+Web sitesine göre Hashstone, "521r eğrisinin eklenmesiyle" daha önceki Hashcover tasarımıdır ve bu eğri "ek ECC seçenekleri için topluluktan gelen önemli talep sonrasında" eklenmiştir. Site, O'Beirne ile birlikte Bull Bitcoin ve cüzdan üreticisi Nunchuk ile bağlantılı geliştiriciler dahil sekiz katılımcıyı daha listeliyor.
+
+!figure:diagram
+
+## Tek büyük fark: tek başına secp256k1
+
+İki öneri aynı yapı taşlarını kullanıyor. Ayrılık, yeni bc1z adreslerinin kullanıcılarının Bitcoin'in bugün kullandığı eğri olan secp256k1'e hâlâ yalnızca güvenip güvenemeyeceği konusunda. Hashstone sitesine göre Waystone "her P2MR anahtarının secp521r1, SHRINCS veya ikisinin bir hibritini içermesini şart koşuyor" ve bu da yeni çıktı türlerinde secp256k1'i "fiilen" emekliye ayırıyor. Hashstone, yeni şemaların yanında yalnızca secp256k1 ile harcama seçeneğine izin veriyor.
+
+Hashstone yazarları ekonomik bir kurulum tarif ediyor: yalnızca secp256k1 seçeneği olan bir P2MR çıktısı ve P-521, SHRINCS veya her ikisini kullanan alternatif bir seçenek. Kullanıcı adresleri tekrar kullanmadığı sürece, bunun insanların verimli bir imzayla "bitcoin'i bugün olduğu gibi harcamasına" olanak tanıdığını ve diğer sistemlere geçiş seçeneklerini koruduğunu yazıyorlar. Ayrıca secp256k1'i korumanın, mevcut ikinci katman ağlarının ve cüzdanların yeni adres türüne geçmesini kolaylaştıracağını savunuyorlar.
+
+Pazar günü Nunchuk böyle bir cüzdanın kavram kanıtını gösterdi, diye bildirdi The Block. Bu örnekte SHRINCS yedeği olan düşük ücretli bir seçenek ve her işlemde üç imzanın tümünü gerektiren bir seçenek vardı; şirket, ikincisinin ücretlerde yaklaşık 10 kat daha pahalıya mal olacağını tahmin etti.
+
+## Waystone yazarları neden karşı çıkıyor
+
+Wuille'nin endişesi, birçok kullanıcının daha ucuz olan secp256k1 seçeneğini seçip adresleri tekrar kullanmaya devam etmesi; bu da açık anahtarlarını ortaya çıkarıyor. Bu durumda, kuantum dayanıklı bir yedek olsa bile secp256k1'i kırabilen herkes coinleri alabilir. "Adres tekrar kullanımı çok yaygın ve görünüşe göre kaçınılmaz olduğu için, bu uygulamanın kısa veya orta vadede önemli ölçüde değişeceğine dair hiç umudum yok" dedi The Block'a e-postayla. "Kullanıcılar kendi coinleri için bunu gayet makul bir şekilde kabul edebilir, ancak bunun büyük ölçekte olması sistemik bir risk yaratır."
+
+Waystone'un bir diğer ortak yazarı Matt Corallo, sahiplerin açık anahtarlarını harcama yapana kadar gerçekçi biçimde gizli tutup tutamayacağını sorguladı. Donanım cüzdanlarının açık anahtar bilgilerini bağlı oldukları bilgisayarlarla paylaştığını, çok imzalı cüzdanlardaki ortak imzacıların da aynı şeyi yaptığını belirtti. [Delving Bitcoin tartışma başlığında](L3) Corallo, Hashstone'un Bitcoin'in, ekosistemin açık anahtarları açığa çıkarmayacak şekilde yeniden yazılacağı umularak "korunabileceği" yönündeki "yaygın yanılgıyı pekiştirdiğini" yazdı ve ekledi: "Bitcoin sisteminin geleceği için güvenlik modeli olarak şarlatanlık satma konusundaki bariz isteklilik beni son derece endişelendiriyor."
+
+!figure:quotes
+
+!mid_cta
+
+## Destekçiler, şüpheciler ve olası bir orta yol
+
+Hashstone destek de buldu. Yatırım stratejisti Lyn Alden ve Swan Bitcoin kurucusu Cory Klippsten X'te öneriyi destekledi, diye bildirdi The Block. Bull Bitcoin CEO'su Francis Pouliot cumartesi günü Delving Bitcoin'de "Bu öneriyi olduğu gibi destekliyorum" diye yazdı, ancak pazar günü secp256k1'in "gayet iyi" olduğunu düşündüğü için Hashstone'un "yakın zamanda (hatta hiçbir zaman!)" etkinleştirilmemesi gerektiğine inandığını söyledi. Strategy yönetim kurulu başkanı Michael Saylor pazar günü, iki öneriden hiçbirini adıyla anmadan, kuantum sonrası imzaların ağın mevcut kriptografisini emekliye ayırmadan gönüllülük esasına göre getirilmesi gerektiğini savundu.
+
+Diğerleri beklemeyi önerdi. Delving Bitcoin başlığında Specter1 adıyla yazan bir katılımcı, araştırmacılar yapay zeka laboratuvarlarının bulgularını incelerken tek başına secp256k1'in bir yıllığına P2MR dışında bırakılıp bırakılamayacağını sordu; çünkü birçok kullanıcı ona bağımlı hale geldikten sonra kaldırmak, sonradan eklemekten daha zor olurdu. Geliştirici Jonas Schnelli, benzer nedenlerle "şimdilik tek başına secp256k1'i bc1z dışında bırakmaya" meyilli olduğunu ve iki önerinin "artık birbirine çok yakın" olduğunu yazdı. "En kötü sonuç, nispeten dar bir anlaşmazlık yüzünden tıkanıp hiçbir şey çıkarmamak" diye yazdı, [Bitcoin News](L4)'e göre.
+
+## Sırada ne var
+
+O'Beirne, Hashstone grubunun Bitcoin İyileştirme Önerileri (BIP) taslaklarını tamamladığını ve yakında Bitcoin Core ile diğer iki düğüm uygulaması için yazılımın test sürümlerini yayımlayacağını söyledi, diye bildirdi The Block. Waystone yazarları taslaklarını ocak ayında bitirmeyi planlıyor. İki grup da etkinleştirme tarihi belirlemedi ve Hashstone yol haritasının son adımında şu yazıyor: "Daha fazla bilgi / topluluk uzlaşısı bekle."
+
+## Yeni başlayanlar için ne anlama geliyor
+
+Bitcoinleriniz için bugün hiçbir şey değişmiyor. İki öneri de aktif değil ve hiçbiri kimseyi coinlerini taşımaya zorlamazdı. Biri sonunda kabul edilirse, yeni korumaları kullanmak fonları yeni bir bc1z adresine taşımak anlamına gelir ve bu işin büyük kısmını muhtemelen cüzdan üreticileri üstlenir. Bunun gibi tartışmalar, Bitcoin'in değişme biçiminin normal bir parçasıdır: geliştiriciler öneriler yayımlar, açıkça tartışır ve değişiklikler yalnızca geniş bir uzlaşıyla kabul edilir. Bitcoin'i [Coinbase](REF) gibi bir platformda alıyor veya tutuyorsanız, bu öneriler nedeniyle herhangi bir şey yapmanız gerekmez. Bu, finansal tavsiye değildir.
+
+!soft: Bitcoin'in kuantum tartışmasında yeni misiniz? [Geliştiricilerin Waystone önerisini nasıl sunduğunu ve Tripwire'ı nasıl kaldırdığını](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) okuyun.
+
+!end_cta
+
+!disclosure

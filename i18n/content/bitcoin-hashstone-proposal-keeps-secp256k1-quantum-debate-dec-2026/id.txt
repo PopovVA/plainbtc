@@ -1,0 +1,70 @@
+title: Pengembang Bitcoin terbelah soal Hashstone, proposal kuantum tandingan yang mempertahankan tanda tangan saat ini
+page_title: Hashstone vs Waystone: debat kuantum Bitcoin
+description: Pengembang Bitcoin James O'Beirne mengusulkan Hashstone pada 19 Desember 2026, alternatif yang lebih ringkas terhadap peningkatan kuantum Waystone yang tetap memungkinkan pengguna menandatangani dengan kunci secp256k1 Bitcoin saat ini di alamat bc1z baru. Para penulis Waystone memperingatkan risiko sistemik.
+og_description: Hashstone akan menambahkan alamat P2MR serta tanda tangan SHRINCS dan P-521 sambil tetap mengizinkan secp256k1 berdiri sendiri. Waystone akan mewajibkan salah satu skema baru di setiap alamat bc1z.
+label: Keamanan
+summary: James O'Beirne menerbitkan Hashstone pada 19 Desember 2026, alternatif yang lebih ringkas terhadap peningkatan kuantum Waystone yang tetap mengizinkan kunci secp256k1 berdiri sendiri di alamat bc1z baru. Rekan penulis Waystone, Pieter Wuille dan Matt Corallo, memperingatkan bahwa bergantung pada secp256k1 dapat membuat pengguna rentan. Kedua proposal belum memiliki tanggal aktivasi.
+===
+
+Para pengembang Bitcoin sedang memperdebatkan dua rencana yang bersaing untuk menyiapkan jaringan menghadapi masa depan ketika kriptografi yang digunakan saat ini mungkin bisa dibobol. Pada Sabtu, 19 Desember 2026, pengembang <strong>James O'Beirne</strong> menerbitkan <strong>Hashstone</strong>, sebuah proposal yang memungkinkan pemegang bitcoin tetap menandatangani transaksi dengan sistem tanda tangan Bitcoin saat ini sekaligus menambahkan cadangan yang tahan komputer kuantum. Proposal ini muncul dua hari setelah kelompok pengembang lain menerbitkan [Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026), proposal revisi yang tidak akan mengizinkan opsi tersebut pada jenis alamat baru.
+
+"Pengguna Bitcoin seharusnya punya pilihan," tulis O'Beirne di X, menurut [The Block](L1). Ia mengatakan Waystone "masih terasa terlalu membatasi dan terlalu rumit." Sementara itu, rekan penulis Waystone, Pieter Wuille, memperingatkan bahwa membiarkan pemegang hanya mengandalkan kriptografi Bitcoin saat ini di alamat baru dapat menjadi "risiko sistemik" jika terjadi dalam skala besar.
+
+!takeaways
+- Hashstone, yang diterbitkan pada 19 Desember 2026, mengusulkan tiga perubahan: jenis alamat P2MR (BIP 360), tanda tangan berbasis hash SHRINCS, dan tanda tangan pada kurva yang lebih besar, P-521.
+- Berbeda dari Waystone, Hashstone mengizinkan kunci secp256k1 berdiri sendiri, yaitu sistem tanda tangan Bitcoin saat ini, di dalam alamat P2MR baru yang diawali bc1z.
+- Penulis Waystone, Pieter Wuille dan Matt Corallo, berpendapat bahwa penggunaan ulang alamat dan kunci publik yang dibagikan akan membuat banyak pengguna rentan meskipun ada cadangan yang tahan kuantum.
+- Kedua proposal belum memiliki tanggal aktivasi. Para penulis Hashstone mengatakan mereka sedang menyelesaikan draf BIP dan akan segera merilis perangkat lunak uji untuk Bitcoin Core, rbitcoin, dan Libbitcoin.
+- Tidak ada yang berubah bagi pemegang bitcoin hari ini. Kedua rencana masih berupa proposal, dan perpindahan ke jenis alamat baru bersifat opsional.
+
+## Apa yang akan ditambahkan Hashstone
+
+[Situs Hashstone](L2) menggambarkan rencana ini sebagai "proposal untuk melindungi Bitcoin dari pembobolan ECC dengan risiko minimal." ECC adalah singkatan dari kriptografi kurva eliptik, matematika di balik tanda tangan Bitcoin saat ini. Para penulis mengatakan mereka "tidak mengetahui adanya bukti kuat tentang pembobolan ECC," tetapi "kehati-hatian dan perencanaan tetap masuk akal." Perdebatan ini menyusul pengungkapan Anthropic dan OpenAI awal bulan ini bahwa para peneliti mereka menemukan kelemahan pada sebagian kriptografi yang mengamankan internet, meskipun kedua perusahaan tidak menyebutkan apakah temuan mereka berlaku untuk Bitcoin, lapor The Block.
+
+Hashstone mencantumkan tiga perubahan dan menyatakan tidak akan ada "perubahan besar lainnya":
+
+- <strong>Pay-to-Merkle-Root (P2MR)</strong>, yang dijelaskan dalam BIP 360, jenis output baru yang menyembunyikan pohon kondisi pembelanjaan di balik sebuah hash. Alamatnya diawali bc1z.
+- <strong>SHRINCS</strong>, skema tanda tangan ringkas berbasis fungsi hash yang dirancang untuk menahan serangan komputer kuantum di masa depan. Skema ini mendapat nomor [BIP 363](/articles/bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026) pekan lalu.
+- <strong>P-521 (secp521r1)</strong>, kurva eliptik yang lebih besar yang dipilih sebagai tanggapan atas kemajuan terbaru dalam riset kriptografi berbantuan AI. P-521 sendiri tidak tahan kuantum.
+
+Menurut situsnya, Hashstone adalah desain sebelumnya bernama Hashcover "dengan penambahan kurva 521r," yang ditambahkan "setelah permintaan besar dari komunitas untuk opsi ECC tambahan." Situs tersebut mencantumkan O'Beirne dan delapan kontributor lainnya, termasuk pengembang yang terkait dengan Bull Bitcoin dan pembuat dompet Nunchuk.
+
+!figure:diagram
+
+## Satu perbedaan besar: secp256k1 berdiri sendiri
+
+Kedua proposal memakai komponen yang sama. Perbedaannya terletak pada apakah pengguna alamat bc1z baru masih boleh hanya mengandalkan secp256k1, kurva yang digunakan Bitcoin saat ini. Waystone "mewajibkan setiap kunci P2MR menyertakan secp521r1, SHRINCS, atau hibrida keduanya," kata situs Hashstone, yang "secara efektif" memensiunkan secp256k1 pada jenis output baru. Hashstone mengizinkan opsi pembelanjaan hanya dengan secp256k1 di samping skema-skema baru.
+
+Para penulis Hashstone menggambarkan pengaturan yang hemat: output P2MR dengan opsi khusus secp256k1 dan opsi alternatif yang memakai P-521, SHRINCS, atau keduanya. Selama pengguna tidak memakai ulang alamat, tulis mereka, cara ini memungkinkan orang "membelanjakan bitcoin seperti saat ini" dengan tanda tangan yang efisien, sambil tetap memiliki cadangan ke sistem lain. Mereka juga berpendapat bahwa mempertahankan secp256k1 akan memudahkan jaringan lapis dua dan dompet yang ada untuk beralih ke jenis alamat baru.
+
+Pada hari Minggu, Nunchuk memperlihatkan bukti konsep dompet semacam itu, lapor The Block. Contoh tersebut mencakup opsi berbiaya rendah dengan cadangan SHRINCS, serta opsi yang mewajibkan ketiga tanda tangan untuk setiap transaksi, yang menurut perusahaan itu akan memakan biaya sekitar 10 kali lebih mahal.
+
+## Mengapa penulis Waystone keberatan
+
+Kekhawatiran Wuille adalah banyak pengguna akan memilih opsi secp256k1 yang lebih murah dan terus memakai ulang alamat, sehingga kunci publik mereka terekspos. Dalam kasus itu, siapa pun yang mampu membobol secp256k1 dapat mengambil koin tersebut meskipun ada cadangan yang tahan kuantum. "Karena penggunaan ulang alamat begitu luas dan tampaknya tak terhindarkan, saya tidak berharap praktik ini berubah secara signifikan dalam jangka pendek hingga menengah," katanya kepada The Block melalui email. "Pengguna mungkin secara sangat wajar menerima hal itu untuk koin mereka sendiri, tetapi jika terjadi dalam skala besar, hal itu menciptakan risiko sistemik."
+
+Rekan penulis Waystone lainnya, Matt Corallo, mempertanyakan apakah pemegang benar-benar bisa merahasiakan kunci publik mereka sampai mereka membelanjakannya. Dompet perangkat keras membagikan informasi kunci publik kepada komputer yang terhubung dengannya, catatnya, begitu pula para penandatangan bersama pada dompet multisig. Di [utas diskusi Delving Bitcoin](L3), Corallo menulis bahwa Hashstone "memperkuat kekeliruan populer" bahwa Bitcoin dapat "dilindungi" hanya dengan berharap ekosistemnya ditulis ulang agar tidak mengekspos kunci publik, dan menambahkan: "Saya sangat khawatir dengan kesediaan yang tampak untuk menjual obat palsu sebagai model keamanan bagi masa depan sistem Bitcoin."
+
+!figure:quotes
+
+!mid_cta
+
+## Pendukung, skeptis, dan kemungkinan jalan tengah
+
+Hashstone juga mendapat dukungan. Ahli strategi investasi Lyn Alden dan pendiri Swan Bitcoin, Cory Klippsten, mendukungnya di X, lapor The Block. CEO Bull Bitcoin, Francis Pouliot, menulis "Saya mendukung proposal ini apa adanya" di Delving Bitcoin pada hari Sabtu, tetapi pada hari Minggu mengatakan ia tidak percaya Hashstone harus diaktifkan "dalam waktu dekat (atau bahkan kapan pun!)" karena ia menilai secp256k1 "baik-baik saja." Executive chairman Strategy, Michael Saylor, berpendapat pada hari Minggu bahwa tanda tangan pascakuantum sebaiknya diperkenalkan secara sukarela tanpa memensiunkan kriptografi jaringan saat ini, tanpa menyebut salah satu proposal.
+
+Yang lain menyarankan untuk menunggu. Di utas Delving Bitcoin, seorang peserta yang menulis dengan nama Specter1 bertanya apakah secp256k1 berdiri sendiri bisa dikeluarkan dari P2MR selama setahun sementara para peneliti mempelajari temuan laboratorium AI, karena menambahkannya nanti akan lebih mudah daripada menghapusnya setelah banyak pengguna bergantung padanya. Pengembang Jonas Schnelli menulis bahwa ia cenderung "untuk sementara mengeluarkan secp256k1 berdiri sendiri dari bc1z" dengan alasan serupa, dan bahwa kedua proposal "kini sangat berdekatan." "Hasil terburuk adalah macet karena perbedaan pendapat yang relatif kecil dan tidak menghasilkan apa pun," tulisnya, menurut [Bitcoin News](L4).
+
+## Apa selanjutnya
+
+O'Beirne mengatakan kelompok Hashstone sedang menyelesaikan draf Bitcoin Improvement Proposal (BIP) dan akan segera merilis versi uji perangkat lunak untuk Bitcoin Core dan dua implementasi node lainnya, lapor The Block. Para penulis Waystone berencana menyelesaikan draf mereka pada Januari. Kedua kelompok belum menetapkan tanggal aktivasi, dan langkah terakhir dalam peta jalan Hashstone berbunyi: "Menunggu informasi lebih lanjut / konsensus komunitas."
+
+## Apa artinya bagi pemula
+
+Tidak ada yang berubah untuk bitcoin Anda hari ini. Kedua proposal belum aktif, dan tidak satu pun akan memaksa siapa pun memindahkan koin. Jika salah satunya akhirnya diadopsi, menggunakan perlindungan baru berarti memindahkan dana ke alamat bc1z baru, dan pembuat dompet kemungkinan akan menangani sebagian besar pekerjaan itu. Perdebatan seperti ini adalah bagian normal dari cara Bitcoin berubah: pengembang menerbitkan proposal, berdebat secara terbuka, dan perubahan hanya diadopsi dengan kesepakatan luas. Jika Anda membeli atau menyimpan bitcoin di platform seperti [Coinbase](REF), Anda tidak perlu melakukan apa pun karena proposal ini. Ini bukan nasihat keuangan.
+
+!soft: Baru mengenal debat kuantum Bitcoin? Baca [bagaimana para pengembang mengajukan proposal Waystone dan menghapus Tripwire](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -5,8 +5,24 @@
     <link>https://plainbtc.com/ru/</link>
     <description>Новости о биткоине и криптовалютах простым языком для новичков</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/ru/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Сенат утвердил четырех комиссаров SEC и CFTC голосованием 50 против 47, вернув двухпартийный состав</title>
+      <link>https://plainbtc.com/ru/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ru/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Регулирование</category>
+      <description>Сенат США утвердил четырех новых комиссаров SEC и CFTC рано утром 20 декабря 2026 года, проголосовав 50 против 47 за пакет из 103 назначений. Кристин Джонсон и Стивен Левин присоединяются к SEC, а Натан Аноник и Мэтью Роулэнд к CFTC, благодаря чему в каждом ведомстве появится член от Демократической партии.</description>
+    </item>
+    <item>
+      <title>Разработчики биткоина разделились из-за Hashstone, конкурирующего квантового предложения, сохраняющего сегодняшние подписи</title>
+      <link>https://plainbtc.com/ru/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/ru/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Безопасность</category>
+      <description>Джеймс О'Бёрн опубликовал Hashstone 19 декабря 2026 года, более компактную альтернативу квантовому обновлению Waystone, которая по-прежнему допускала бы отдельные ключи secp256k1 в новых адресах bc1z. Соавторы Waystone Питер Вуйле и Мэтт Коралло предупреждают, что опора на secp256k1 может оставить пользователей уязвимыми. Ни у одного из предложений нет даты активации.</description>
+    </item>
     <item>
       <title>Ethereum запланировал два обновления Hegota, чтобы кошельки могли отказаться от старых ключей без перевода средств</title>
       <link>https://plainbtc.com/ru/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>

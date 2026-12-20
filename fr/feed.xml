@@ -5,8 +5,24 @@
     <link>https://plainbtc.com/fr/</link>
     <description>L’actualité du bitcoin et des cryptos en langage clair, pour les débutants</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Le Sénat confirme quatre commissaires de la SEC et de la CFTC par 50 voix contre 47, rétablissant des compositions bipartisanes</title>
+      <link>https://plainbtc.com/fr/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/fr/articles/senate-confirms-four-sec-cftc-commissioners-50-47-en-bloc-vote-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Réglementation</category>
+      <description>Le Sénat américain a confirmé quatre nouveaux commissaires de la SEC et de la CFTC au début du 20 décembre 2026, par 50 voix contre 47 sur un lot de 103 nominations. Kristin Johnson et Steven Levine rejoignent la SEC, et Nathan Anonick et Matthew Rowland la CFTC, ce qui donne à chaque agence un membre démocrate.</description>
+    </item>
+    <item>
+      <title>Les développeurs de Bitcoin divisés sur Hashstone, une proposition quantique rivale qui conserve les signatures actuelles</title>
+      <link>https://plainbtc.com/fr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/fr/articles/bitcoin-hashstone-proposal-keeps-secp256k1-quantum-debate-dec-2026</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Sécurité</category>
+      <description>James O'Beirne a publié Hashstone le 19 décembre 2026, une alternative plus légère à la mise à niveau quantique Waystone qui permettrait encore des clés secp256k1 autonomes dans les nouvelles adresses bc1z. Les coauteurs de Waystone, Pieter Wuille et Matt Corallo, avertissent que s'appuyer sur secp256k1 pourrait exposer les utilisateurs. Aucune des deux propositions n'a de date d'activation.</description>
+    </item>
     <item>
       <title>Ethereum programme deux évolutions de Hegota pour que les portefeuilles puissent retirer leurs anciennes clés sans déplacer de fonds</title>
       <link>https://plainbtc.com/fr/articles/ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026</link>
