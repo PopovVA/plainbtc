@@ -1,0 +1,28 @@
+{
+  "kind": "diagram",
+  "sources": [
+    {
+      "file": "Farside Investors US spot Bitcoin and Ether ETF flow tables",
+      "license": "Facts cited",
+      "url": "https://farside.co.uk/btc/",
+      "credit": "Farside Investors"
+    },
+    {
+      "file": "Kraken OHLC XBTUSD interval=60",
+      "license": "Kraken public API",
+      "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data",
+      "credit": "Kraken"
+    }
+  ],
+  "note": "Editorial ETF flow and market-data graphic by PlainBTC from cited sources; no logos or photos.",
+  "slug": "bitcoin-slips-below-46000-after-902-million-weekly-etf-outflows-dec-2026",
+  "generated": "2026-12-21T14:12Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

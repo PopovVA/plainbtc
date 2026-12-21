@@ -8061,7 +8061,137 @@ def thumb_cleanspark_btc_texas_dec18():
     ], "note": "Editorial treasury and Texas power capacity graphic by PlainBTC from cited company disclosures; no logos or photos."}
 
 
+
+def thumb_btc_below_46k_etf_outflows_dec21():
+    """Deep slate-teal editorial board: weekly US spot Bitcoin ETF outflows (-$902.4M),
+    5-day bar chart (Dec. 14-18, Farside Investors), BTC dipping below $46,000, and Ether ETFs +$47.7M."""
+    base = gradient_bg(top=(16, 25, 35), bottom=(10, 17, 26))
+    d = Draw(base)
+    coral = (248, 113, 113)
+    emerald = (52, 211, 153)
+    amber = (245, 158, 11)
+    ink = (248, 250, 252)
+    mute = (148, 163, 184)
+    card_bg = (24, 36, 51)
+    card_bd = (42, 62, 86)
+
+    d.rectangle([0, 0, 640, 6], fill=coral)
+    d.rounded_rectangle([24, 20, 186, 44], radius=12, fill=(56, 24, 28), outline=coral, width=1)
+    d.text((105, 32), "MARKETS · DEC 21, 2026", font=font(FONT_B, 9), fill=(252, 165, 165), anchor="mm")
+    d.text((200, 26), "US SPOT BITCOIN ETFs · WEEKLY FLOWS", font=font(FONT_B, 10), fill=amber)
+
+    # Left column: Big headline stat + 2 mini cards
+    d.text((24, 56), "-$902.4M", font=font(FONT_B, 42), fill=coral)
+    d.text((24, 108), "Weekly US spot BTC ETF outflow", font=font(FONT_B, 13), fill=ink)
+    d.text((24, 128), "BTC slips below $46,000 on Monday", font=font(FONT_R, 11), fill=mute)
+
+    d.rounded_rectangle([24, 156, 288, 224], radius=10, fill=card_bg, outline=card_bd, width=1)
+    d.text((38, 166), "TOP FUND REDEMPTIONS", font=font(FONT_B, 9), fill=mute)
+    d.text((38, 182), "IBIT -$433.2M  ·  FBTC -$394.7M", font=font(FONT_B, 12), fill=ink)
+    d.text((38, 202), "Nearly 92% of weekly net outflows", font=font(FONT_R, 10), fill=(252, 165, 165))
+
+    d.rounded_rectangle([24, 236, 288, 304], radius=10, fill=(14, 38, 34), outline=(30, 110, 88), width=1)
+    d.text((38, 246), "SPOT ETHER ETFs (DEC 14-18)", font=font(FONT_B, 9), fill=emerald)
+    d.text((38, 262), "+$47.7M net inflow", font=font(FONT_B, 14), fill=ink)
+    d.text((38, 282), "Ends an 11-week outflow streak", font=font(FONT_R, 10), fill=(167, 243, 208))
+
+    # Right column: 5-day ETF flow bar chart panel
+    d.rounded_rectangle([306, 56, 616, 304], radius=12, fill=card_bg, outline=card_bd, width=1)
+    d.text((322, 68), "DAILY NET FLOWS (DEC 14 TO DEC 18)", font=font(FONT_B, 9), fill=mute)
+
+    # Draw bars directly with Pillow for ultra-crisp scaling at both 1x and 1.875x
+    days = [("Mon", -293.2), ("Tue", -250.8), ("Wed", -281.6), ("Thu", -89.4), ("Fri", 12.6)]
+    zero_y = 114
+    d.line([(322, zero_y), (600, zero_y)], fill=(100, 116, 139), width=1)
+    scale = 152.0 / 300.0  # 300M -> 152px
+    for i, (day_lbl, val) in enumerate(days):
+        bx0 = 330 + i * 54
+        bx1 = bx0 + 36
+        if val < 0:
+            bh = max(4, round(abs(val) * scale))
+            d.rounded_rectangle([bx0, zero_y, bx1, zero_y + bh], radius=4, fill=(239, 68, 68))
+            d.text(((bx0 + bx1) // 2, zero_y + bh + 6), "-%.0f" % abs(val), font=font(FONT_B, 9), fill=(252, 165, 165), anchor="ma")
+        else:
+            bh = max(6, round(val * scale))
+            d.rounded_rectangle([bx0, zero_y - bh, bx1, zero_y], radius=4, fill=(16, 185, 129))
+            d.text(((bx0 + bx1) // 2, zero_y - bh - 12), "+%.1f" % val, font=font(FONT_B, 9), fill=(110, 231, 183), anchor="ma")
+        d.text(((bx0 + bx1) // 2, 282), day_lbl, font=font(FONT_B, 10), fill=ink, anchor="ma")
+
+    d.text((24, 326), "Sources: Farside Investors, Cointelegraph, Kraken BTC/USD (Dec. 21, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Farside Investors US spot Bitcoin and Ether ETF flow tables", "license": "Facts cited", "url": "https://farside.co.uk/btc/", "credit": "Farside Investors"},
+        {"file": "Kraken OHLC XBTUSD interval=60", "license": "Kraken public API", "url": "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data", "credit": "Kraken"},
+    ], "note": "Editorial ETF flow and market-data graphic by PlainBTC from cited sources; no logos or photos."}
+
+
+def thumb_strategy_1500_btc_strc_dec21():
+    """Crisp light corporate-filing financial board: Strategy SEC Form 8-K (Dec. 21, 2026),
+    showing $629.5M MSTR stock-sale proceeds split across $328.3M STRC buybacks, $232.9M USD Cash,
+    and $68.3M (1,500 BTC) purchase, plus 855,000 BTC treasury badge."""
+    base = gradient_bg(top=(243, 246, 251), bottom=(233, 238, 247))
+    d = Draw(base)
+    navy = (15, 23, 42)
+    slate = (71, 85, 105)
+    mute = (100, 116, 139)
+    orange = (247, 147, 26)
+    teal = (13, 148, 136)
+    blue = (59, 130, 246)
+    border = (203, 213, 225)
+
+    d.rectangle([0, 0, 640, 6], fill=orange)
+    d.rounded_rectangle([24, 18, 212, 42], radius=12, fill=(15, 23, 42))
+    d.text((118, 30), "SEC FORM 8-K · DEC 21, 2026", font=font(FONT_B, 9), fill=(253, 186, 116), anchor="mm")
+    d.text((226, 24), "STRATEGY INC. (MSTR) · WEEKLY CAPITAL ALLOCATION", font=font(FONT_B, 10), fill=slate)
+
+    d.text((24, 52), "$629.5M Raised via MSTR Sales", font=font(FONT_B, 28), fill=navy)
+    d.text((24, 86), "10.93M Class A shares sold Dec. 14 to Dec. 20: STRC buybacks took 52%", font=font(FONT_R, 11), fill=slate)
+
+    # Horizontal stacked allocation bar card
+    d.rounded_rectangle([24, 112, 616, 200], radius=12, fill=(255, 255, 255), outline=border, width=1)
+    bar_x0, bar_x1, bar_y0, bar_y1 = 40, 600, 128, 158
+    total_w = bar_x1 - bar_x0
+    w_strc = round(total_w * (328.3 / 629.5))
+    w_cash = round(total_w * (232.9 / 629.5))
+    w_btc = total_w - w_strc - w_cash
+    d.rectangle([bar_x0, bar_y0, bar_x0 + w_strc, bar_y1], fill=teal)
+    d.rectangle([bar_x0 + w_strc + 2, bar_y0, bar_x0 + w_strc + w_cash, bar_y1], fill=blue)
+    d.rectangle([bar_x0 + w_strc + w_cash + 2, bar_y0, bar_x1, bar_y1], fill=orange)
+
+    d.text((bar_x0 + w_strc // 2, 143), "STRC $328.3M (52%)", font=font(FONT_B, 10), fill=(255, 255, 255), anchor="mm")
+    d.text((bar_x0 + w_strc + w_cash // 2, 143), "Cash $232.9M (37%)", font=font(FONT_B, 10), fill=(255, 255, 255), anchor="mm")
+    d.text((bar_x0 + w_strc + w_cash + w_btc // 2, 143), "BTC", font=font(FONT_B, 10), fill=(255, 255, 255), anchor="mm")
+
+    # Legend row inside white card
+    d.rectangle([40, 172, 50, 182], fill=teal)
+    d.text((56, 171), "3.53M STRC repurchased", font=font(FONT_R, 10), fill=navy)
+    d.rectangle([232, 172, 242, 182], fill=blue)
+    d.text((248, 171), "$232.9M added to USD Cash", font=font(FONT_R, 10), fill=navy)
+    d.rectangle([442, 172, 452, 182], fill=orange)
+    d.text((458, 171), "1,500 BTC ($68.3M)", font=font(FONT_B, 10), fill=navy)
+
+    # Bottom 3 KPI tiles
+    kpis = [
+        ("TOTAL HOLDINGS", "855,000 BTC", "$64.42B cost ($75,340 avg)", orange),
+        ("WEEKLY BTC BUY", "1,500 BTC", "$45,551 avg (3x prior 500)", navy),
+        ("USD LIQUIDITY", "$4.74B", "$3.66B Reserve + $1.08B Cash", teal),
+    ]
+    for i, (lbl, val, sub, col) in enumerate(kpis):
+        x0 = 24 + i * 200
+        x1 = x0 + 190
+        d.rounded_rectangle([x0, 214, x1, 310], radius=12, fill=(255, 255, 255), outline=border, width=1)
+        d.text((x0 + 14, 224), lbl, font=font(FONT_B, 9), fill=mute)
+        d.text((x0 + 14, 244), val, font=font(FONT_B, 21), fill=col)
+        d.text((x0 + 14, 282), sub, font=font(FONT_R, 9), fill=slate)
+
+    d.text((24, 326), "Source: Strategy Inc. SEC Form 8-K filed Dec. 21, 2026 · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Strategy Inc. SEC Form 8-K (Dec. 21, 2026)", "license": "Facts cited", "url": "https://www.stocktitan.net/sec-filings/MSTR/8-k-strategy-inc-reports-material-event-fedf6d19a145.html", "credit": "Strategy Inc. / SEC EDGAR"},
+    ], "note": "Editorial capital-allocation and treasury graphic by PlainBTC from cited SEC Form 8-K filing; no logos or photos."}
+
+
 BUILDERS = {
+    "bitcoin-slips-below-46000-after-902-million-weekly-etf-outflows-dec-2026": thumb_btc_below_46k_etf_outflows_dec21,
+    "strategy-buys-1500-btc-328-million-strc-buyback-629-million-mstr-sales-dec-2026": thumb_strategy_1500_btc_strc_dec21,
     "bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026": thumb_boj_rate_hike_btc_dec18,
     "cleanspark-sells-7442-bitcoin-372-million-secures-585-mw-texas-ercot-data-centers-dec-2026": thumb_cleanspark_btc_texas_dec18,
     "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026": thumb_btc_rebound_etf_outflows_dec17,
