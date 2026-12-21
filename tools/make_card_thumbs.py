@@ -8189,9 +8189,127 @@ def thumb_strategy_1500_btc_strc_dec21():
     ], "note": "Editorial capital-allocation and treasury graphic by PlainBTC from cited SEC Form 8-K filing; no logos or photos."}
 
 
+
+def thumb_bitmine_5pct_eth_dec21():
+    """Deep indigo-violet Ethereum editorial board: Bitmine hits 5.00% of ETH supply
+    (6,115,953 ETH), ends 76-week buying streak, ~$11B paper loss vs $20B cost, 5.23M ETH staked."""
+    base = gradient_bg(top=(24, 19, 52), bottom=(12, 10, 30))
+    d = Draw(base)
+    violet = (139, 92, 246)
+    lavender = (165, 180, 252)
+    rose = (248, 113, 113)
+    emerald = (52, 211, 153)
+    ink = (248, 250, 252)
+    mute = (148, 163, 184)
+    card_bg = (34, 28, 70)
+    card_bd = (68, 56, 128)
+
+    d.rectangle([0, 0, 640, 6], fill=violet)
+    d.rounded_rectangle([24, 18, 188, 42], radius=12, fill=(49, 36, 98), outline=violet, width=1)
+    d.text((106, 30), "MARKETS · DEC 21, 2026", font=font(FONT_B, 9), fill=lavender, anchor="mm")
+    d.text((202, 24), "BITMINE (BMNR) · ETHEREUM TREASURY MILESTONE", font=font(FONT_B, 10), fill=lavender)
+
+    # Left column: 5.00% headline + 2 stat cards
+    d.text((24, 54), "5.00%", font=font(FONT_B, 46), fill=lavender)
+    d.text((196, 66), "of ETH", font=font(FONT_B, 18), fill=ink)
+    d.text((196, 88), "supply", font=font(FONT_R, 14), fill=mute)
+    d.text((24, 110), "6,115,953 ETH · 76-week buying streak ends", font=font(FONT_B, 12), fill=ink)
+
+    d.rounded_rectangle([24, 140, 314, 214], radius=10, fill=(48, 22, 34), outline=(127, 45, 58), width=1)
+    d.text((38, 150), "EST. UNREALIZED LOSS (DROPSTAB)", font=font(FONT_B, 9), fill=(252, 165, 165))
+    d.text((38, 166), "~$11B paper loss", font=font(FONT_B, 18), fill=rose)
+    d.text((38, 192), "$9.3B value vs ~$20B cost (no sales)", font=font(FONT_R, 10), fill=(254, 202, 202))
+
+    d.rounded_rectangle([24, 226, 314, 300], radius=10, fill=(14, 42, 40), outline=(28, 115, 92), width=1)
+    d.text((38, 236), "STAKED VIA MAVAN & PARTNERS", font=font(FONT_B, 9), fill=emerald)
+    d.text((38, 252), "5.23M ETH (85%)", font=font(FONT_B, 18), fill=ink)
+    d.text((38, 278), "$206M/yr now · up to $240M/yr full", font=font(FONT_R, 10), fill=(167, 243, 208))
+
+    # Right column: Final 3 weekly buys bar panel
+    d.rounded_rectangle([332, 56, 616, 300], radius=12, fill=card_bg, outline=card_bd, width=1)
+    d.text((348, 70), "FINAL 3 WEEKLY ETH BUYS", font=font(FONT_B, 10), fill=lavender)
+    d.text((348, 86), "Slowing into self-imposed 5% cap", font=font(FONT_R, 9), fill=mute)
+
+    bars = [("Dec 6", 8623, (129, 140, 248)), ("Dec 13", 7578, (139, 92, 246)), ("Dec 20", 6548, (192, 132, 252))]
+    by = 258
+    d.line([(348, by), (600, by)], fill=(99, 102, 241), width=1)
+    for i, (lbl, val, col) in enumerate(bars):
+        bx0 = 362 + i * 82
+        bx1 = bx0 + 50
+        bh = round((val / 9500.0) * 130)
+        d.rounded_rectangle([bx0, by - bh, bx1, by], radius=5, fill=col)
+        d.text(((bx0 + bx1) // 2, by - bh - 14), f"{val:,}", font=font(FONT_B, 10), fill=ink, anchor="ma")
+        d.text(((bx0 + bx1) // 2, by + 10), lbl, font=font(FONT_B, 10), fill=lavender if i == 2 else mute, anchor="ma")
+
+    d.text((24, 326), "Sources: Bitmine statement, CoinDesk/DropsTab, The Block (Dec. 21, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Bitmine Immersion Technologies Dec. 21, 2026 treasury update", "license": "Facts cited", "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310", "credit": "Bitmine / The Block"},
+        {"file": "DropsTab ETH cost-basis estimate via CoinDesk", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss", "credit": "CoinDesk / DropsTab"},
+    ], "note": "Editorial Ethereum treasury graphic by PlainBTC from cited disclosures; no logos or photos."}
+
+
+def thumb_coinbase_kakao_pay_krw_dec21():
+    """Warm cream, Kakao-gold, and Coinbase-cobalt editorial board: Kakao Pay (43M users)
+    and Coinbase/Base partner on a Korean won (KRW) stablecoin for 24/7 global settlement."""
+    base = gradient_bg(top=(254, 250, 238), bottom=(245, 239, 220))
+    d = Draw(base)
+    cblue = (0, 82, 255)
+    kgold = (217, 155, 0)
+    kbg = (254, 240, 138)
+    navy = (15, 23, 42)
+    slate = (71, 85, 105)
+    mute = (100, 116, 139)
+
+    d.rectangle([0, 0, 640, 7], fill=cblue)
+    d.rounded_rectangle([24, 18, 198, 42], radius=12, fill=navy)
+    d.text((111, 30), "ADOPTION · DEC 21, 2026", font=font(FONT_B, 9), fill=kbg, anchor="mm")
+    d.text((212, 24), "SOUTH KOREA · CROSS-BORDER STABLECOIN DEAL", font=font(FONT_B, 10), fill=cblue)
+
+    d.text((24, 52), "Coinbase + Kakao Pay", font=font(FONT_B, 30), fill=navy)
+    d.text((24, 88), "Exploring a Korean Won (KRW) stablecoin for 24/7 global payments", font=font(FONT_R, 12), fill=slate)
+
+    # Two-node bridge diagram
+    d.rounded_rectangle([24, 118, 268, 218], radius=12, fill=(255, 255, 255), outline=kgold, width=2)
+    d.rounded_rectangle([36, 128, 130, 148], radius=8, fill=kbg)
+    d.text((83, 138), "KAKAO PAY", font=font(FONT_B, 9), fill=navy, anchor="mm")
+    d.text((36, 156), "43M Users", font=font(FONT_B, 22), fill=navy)
+    d.text((36, 186), "Korea superapp payments", font=font(FONT_R, 10), fill=slate)
+
+    # Bridge arrow pill in center
+    d.line([(268, 168), (372, 168)], fill=cblue, width=3)
+    d.rounded_rectangle([286, 152, 354, 184], radius=14, fill=cblue)
+    d.text((320, 168), "KRW", font=font(FONT_B, 13), fill=(255, 255, 255), anchor="mm")
+
+    d.rounded_rectangle([372, 118, 616, 218], radius=12, fill=(239, 246, 255), outline=cblue, width=2)
+    d.rounded_rectangle([384, 128, 514, 148], radius=8, fill=cblue)
+    d.text((449, 138), "COINBASE · BASE", font=font(FONT_B, 9), fill=(255, 255, 255), anchor="mm")
+    d.text((384, 156), "24/7 Onchain", font=font(FONT_B, 22), fill=cblue)
+    d.text((384, 186), "Settles in seconds globally", font=font(FONT_R, 10), fill=slate)
+
+    # Bottom 3 status cards
+    tiles = [
+        ("ISSUER & LAUNCH", "Not Named Yet", "Pending Korea law"),
+        ("FSC DRAFT BILL", "Bank-Majority", "Fintech top single stake"),
+        ("2026 PARTNERS", "Circle · Netmarble", "KB Financial · Fireblocks"),
+    ]
+    for i, (k, v, sub) in enumerate(tiles):
+        x0 = 24 + i * 200
+        d.rounded_rectangle([x0, 234, x0 + 190, 306], radius=10, fill=(255, 255, 255), outline=(218, 212, 194), width=1)
+        d.text((x0 + 12, 244), k, font=font(FONT_B, 8), fill=mute)
+        d.text((x0 + 12, 260), v, font=font(FONT_B, 14), fill=navy)
+        d.text((x0 + 12, 282), sub, font=font(FONT_R, 10), fill=slate)
+
+    d.text((24, 326), "Sources: The Block, CoinMarketCap, CoinReporter (Dec. 21, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Kakao Pay & Coinbase Dec. 21, 2026 announcement via The Block", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255", "credit": "The Block"},
+        {"file": "CoinReporter Dec. 21, 2026 report on Kakao Pay 43M users", "license": "Facts cited", "url": "https://www.coinreporter.io/2026/12/kakao-pay-coinbase-won-backed-stablecoin-payments/", "credit": "CoinReporter"},
+    ], "note": "Editorial stablecoin partnership graphic by PlainBTC from cited sources; no logos or photos."}
+
 BUILDERS = {
     "bitcoin-slips-below-46000-after-902-million-weekly-etf-outflows-dec-2026": thumb_btc_below_46k_etf_outflows_dec21,
     "strategy-buys-1500-btc-328-million-strc-buyback-629-million-mstr-sales-dec-2026": thumb_strategy_1500_btc_strc_dec21,
+    "bitmine-reaches-5-percent-ethereum-supply-ends-buying-11b-paper-loss-dec-2026": thumb_bitmine_5pct_eth_dec21,
+    "coinbase-kakao-pay-partner-korean-won-stablecoin-dec-2026": thumb_coinbase_kakao_pay_krw_dec21,
     "bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026": thumb_boj_rate_hike_btc_dec18,
     "cleanspark-sells-7442-bitcoin-372-million-secures-585-mw-texas-ercot-data-centers-dec-2026": thumb_cleanspark_btc_texas_dec18,
     "bitcoin-rebounds-above-46400-500m-liquidations-etf-outflows-1-06b-dec-2026": thumb_btc_rebound_etf_outflows_dec17,
