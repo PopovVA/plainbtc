@@ -1,0 +1,44 @@
+title: Bitmine、BNY、Coinbase、Krakenら9社がEthereumポスト量子アライアンスを結成
+page_title: Bitmine、BNY、Coinbase、Krakenら9社がEthereumポスト量子アライアンスを結成
+description: Bitmine Immersion Technologiesは2026年12月22日、BNY、Coinbase、Kraken、BitGo、Anchorage Digital、Fireblocksらと9社構成のPost-Quantum Institutional Allianceを発表し、Ethereumバリデーターの耐量子鍵移行に向けた準備を開始した。
+og_description: Bitmineは2026年12月22日、BNY、Coinbase、Kraken、BitGo、Anchorage Digital、Fireblocksら9社でEthereumのポスト量子アライアンスを結成した。
+label: セキュリティ
+summary: Bitmine Immersion Technologiesは2026年12月22日、BNY、Coinbase、Kraken、BitGo、Anchorage Digital、Fireblocks、Ethlabs、Ethereum Institutionalと組み、機関向けEthereumバリデーターの耐量子鍵対応を進める連合を発表した。
+===
+
+Ethereumトレジャリー企業の<strong>Bitmine Immersion Technologies（NYSE: BMNR）</strong>は2026年12月22日（火）、<strong>BNY</strong>、[Coinbase](REF)、<strong>Kraken</strong>を含む大手カストディ・取引所・インフラ企業8社とともに、<strong>Post-Quantum Institutional Alliance</strong>を結成したと発表した。
+
+Bitmineの[PR Newswire発表](L1)によると、この9社連合は、機関投資家向けカストディ基盤が量子コンピューティングとAI主導の暗号解読攻撃の双方に耐性を持つ暗号鍵で新しいEthereumバリデーターを立ち上げ、既存バリデーターをアップグレードできるよう準備することを目的としている。Bitmine、BNY、Coinbase、Kraken（by Payward）に加え、創設メンバーには<strong>Anchorage Digital</strong>、<strong>BitGo</strong>、<strong>Fireblocks</strong>、<strong>Ethlabs</strong>、<strong>Ethereum Institutional</strong>が名を連ねる。
+
+!takeaways
+- Bitmine Immersion Technologiesは2026年12月22日、BNY、Coinbase、Kraken（by Payward）、Anchorage Digital、BitGo、Fireblocks、Ethlabs、Ethereum Institutionalとともに9社構成のPost-Quantum Institutional Allianceを立ち上げた。
+- 同連合は、機関カストディアンが新しいEthereumバリデーターを配備し、既存バリデーターを量子計算およびAI支援解読に耐える鍵へ移行する準備を支援する。
+- Bitmineの機関向けステーキング基盤MAVAN（Made in America VAlidator Network）がバリデーター対応を主導しており、Bitmineは全ETH供給量の5%を保有し、12月20日時点で5,227,037 ETHをステーキングしている。
+- Ethereumのロードマップは耐量子トランザクションの目標時期を2027年上半期とし、その後にバリデーターのアップグレードを続ける方針だが、確定した実装日はまだない。
+- Bitmineの発表には工程表、予算、バリデーター数の記載がなく、リスク開示では参加が法的拘束力を持たない可能性があり、メンバーは関与を変更または終了できると明記されている。
+
+!figure:card
+
+## 機関カストディアンが「Q-day」前に備える理由
+
+Ethereumは、デジタル署名で新しいブロックを承認する専用コンピューターであるバリデーターによってネットワークを保護している。研究者の間では長年、将来的に十分強力な量子コンピューターが登場すれば既存のブロックチェーン鍵を支える暗号技術が脅かされる可能性があると指摘されており、この節目はしばしば「Q-day」と呼ばれる。
+
+火曜日のプレスリリースでBitmineのトーマス・「トム」・リー執行会長は、Ethereumは「Q-dayよりずっと前に量子耐性を備える」と予想すると述べ、多くの機関が同連合のカストディアンを通じてETHを保有しているため慎重な移行を望んでいると説明した。[Unchained](L2)の報道によると、Bitmineの機関向けステーキング部門である<strong>MAVAN（Made in America VAlidator Network）</strong>がバリデーター準備を主導する。Bitmineは月曜日に<strong>ETH総供給量の5%</strong>（611.6万ETH）保有という目標に到達し、12月20日時点で<strong>5,227,037 ETHをステーキング</strong>していた。
+
+リー氏は月曜日、他の連合メンバーであるEthlabsとEthereum Institutionalについて、Bitmineが主導的な投資家および資金提供者であったことも明らかにした。今回の動きは、Ethereum Foundationの研究者ジャスティン・ドレイク氏が12月3日、大手カストディアンに対し「バンカーモード」を検討するよう警告してから数週間後のことだ。バンカーモードとは、支出するまで公開鍵をオンチェーンに露出させないよう、一度も送金履歴のない新しいアドレスへ資金を移す対策を指し、稼働中バリデーターのアップグレードとは別の措置である。
+
+!mid_cta
+
+## ロードマップ目標、留意点、一般保有者への影響
+
+同連合は機関向け暗号資産カストディの主要企業を結集したものの、[Unchained](L2)と[CoinMarketCap Academy](L3)は実務上の留意点も指摘している。新しいバリデーター鍵の採用はEthereumプロトコル自体の変更に依存する。現行のロードマップは耐量子トランザクションの目標を<strong>2027年上半期</strong>に置き、その後にバリデーターのアップグレードを続ける計画だが、開発者は最終的な有効化日程を確定していない。
+
+!figure:timeline
+
+12月22日のBitmineの発表にも、拘束力のあるスケジュール、予算、具体的なバリデーター数は含まれていない。付随するリスク開示には、連合への参加は「法的拘束力を持たない可能性がある」とし、参加企業は「関与を制限、変更、または終了できる」と記されている。規制下の取引所やETFを通じてETHを保有する一般投資家にとって今日変わることはなく、現時点でウォレット操作は不要だ。一方で、Ethereumのコア開発者がネットワーク更新を最終決定する前から、大手カストディアンが協調を始めたことを示す動きとなっている。
+
+!soft: 先日の記事「[Bitmineが612万ETHでEthereum供給量の5%に到達](/articles/bitmine-reaches-5-percent-ethereum-supply-ends-buying-11b-paper-loss-dec-2026)」もご覧ください。
+
+!end_cta
+
+!disclosure

@@ -8556,7 +8556,139 @@ def thumb_eth_vs_btc_etf_flows_dec22():
     ], "note": "Editorial ETF flow divergence graphic by PlainBTC from cited sources; no logos or photos."}
 
 
+
+
+def thumb_bitmine_post_quantum_alliance_dec22():
+    """Deep indigo, slate-violet, and electric-cyan cryptographic grid card:
+    Bitmine forms 9-member Post-Quantum Institutional Alliance with BNY, Coinbase, Kraken."""
+    base = gradient_bg(top=(16, 18, 40), bottom=(28, 22, 58))
+    d = Draw(base)
+    cyan = (56, 217, 245)
+    lavender = (176, 148, 255)
+    mint = (74, 222, 168)
+    white = (248, 250, 255)
+    muted = (178, 190, 218)
+    panel = (28, 32, 66)
+    border = (72, 84, 142)
+
+    d.rectangle([0, 0, 640, 6], fill=cyan)
+    d.rounded_rectangle([24, 18, 216, 42], radius=12, fill=(44, 52, 102), outline=cyan, width=1)
+    d.text((120, 30), "ETHEREUM · DEC 22, 2026", font=font(FONT_B, 9), fill=cyan, anchor="mm")
+    d.text((230, 24), "POST-QUANTUM INSTITUTIONAL ALLIANCE", font=font(FONT_B, 10), fill=lavender)
+
+    # Left column: Big stat + key context
+    d.text((24, 54), "9 Firms", font=font(FONT_B, 38), fill=white)
+    d.text((24, 100), "Quantum-safe Ethereum validators", font=font(FONT_B, 13), fill=cyan)
+    d.text((24, 119), "BNY, Coinbase, Kraken join Bitmine pact", font=font(FONT_R, 10), fill=muted)
+
+    d.rounded_rectangle([24, 144, 306, 216], radius=10, fill=panel, outline=border, width=1)
+    d.text((38, 154), "VALIDATOR READINESS LEAD", font=font(FONT_B, 9), fill=lavender)
+    d.text((38, 171), "MAVAN: 5.23M ETH staked", font=font(FONT_B, 14), fill=white)
+    d.text((38, 192), "Bitmine holds 5% of ETH supply (Dec. 20)", font=font(FONT_R, 10), fill=muted)
+
+    d.rounded_rectangle([24, 228, 306, 300], radius=10, fill=panel, outline=border, width=1)
+    d.text((38, 238), "ROADMAP TARGET & CAVEATS", font=font(FONT_B, 9), fill=mint)
+    d.text((38, 255), "H1 2027 quantum-safe txs goal", font=font(FONT_B, 13), fill=white)
+    d.text((38, 276), "No confirmed date, budget; non-binding", font=font(FONT_R, 10), fill=muted)
+
+    # Right column: 3x3 Alliance Member Matrix
+    d.rounded_rectangle([322, 56, 616, 300], radius=12, fill=(22, 26, 54), outline=(88, 102, 170), width=1)
+    d.text((338, 70), "FOUNDING ALLIANCE MEMBERS", font=font(FONT_B, 10), fill=cyan)
+    d.text((338, 86), "Custodians, exchanges & ETH infrastructure", font=font(FONT_R, 9), fill=muted)
+
+    members = [
+        ("Bitmine", "NYSE: BMNR"),
+        ("BNY", "Custody bank"),
+        ("Coinbase", "Exchange"),
+        ("Kraken", "By Payward"),
+        ("Anchorage", "Digital bank"),
+        ("BitGo", "Custodian"),
+        ("Fireblocks", "MPC / custody"),
+        ("Ethlabs", "ETH infra"),
+        ("ETH Inst.", "Institutional"),
+    ]
+    for idx, (m_name, m_role) in enumerate(members):
+        row = idx // 3
+        col = idx % 3
+        x0 = 336 + col * 90
+        y0 = 108 + row * 60
+        d.rounded_rectangle([x0, y0, x0 + 82, y0 + 50], radius=8, fill=(36, 42, 82), outline=(84, 98, 162), width=1)
+        d.text((x0 + 41, y0 + 18), m_name, font=font(FONT_B, 10), fill=white, anchor="mm")
+        d.text((x0 + 41, y0 + 35), m_role, font=font(FONT_R, 8), fill=cyan if idx < 4 else muted, anchor="mm")
+
+    d.text((24, 326), "Sources: Bitmine PR Newswire release, Unchained (Dec. 22, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=muted)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Bitmine PR Newswire Dec. 22, 2026 Post-Quantum Institutional Alliance announcement", "license": "Facts cited", "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-alliance-with-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-and-kraken-by-payward-to-secure-ethereums-future-302973278.html", "credit": "PR Newswire / Bitmine"},
+        {"file": "Unchained Dec. 22, 2026 report on Bitmine alliance", "license": "Facts cited", "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/", "credit": "Unchained"},
+    ], "note": "Editorial cryptographic alliance graphic by PlainBTC from cited sources; no logos or photos."}
+
+
+def thumb_galaxy_bitgo_100m_ruling_dec22():
+    """Warm sandstone, courtroom-gold, charcoal, and royal-burgundy legal verdict board:
+    Delaware Court of Chancery orders Galaxy Digital to pay BitGo $100M plus interest."""
+    base = gradient_bg(top=(247, 241, 230), bottom=(235, 226, 209))
+    d = Draw(base)
+    charcoal = (28, 30, 36)
+    burgundy = (138, 28, 52)
+    gold = (176, 126, 26)
+    forest = (22, 114, 78)
+    slate = (82, 86, 96)
+    white = (255, 255, 255)
+
+    d.rectangle([0, 0, 640, 6], fill=burgundy)
+    d.rounded_rectangle([24, 18, 228, 42], radius=12, fill=burgundy)
+    d.text((126, 30), "LEGAL RULING · DEC 22, 2026", font=font(FONT_B, 9), fill=white, anchor="mm")
+    d.text((242, 24), "DELAWARE COURT OF CHANCERY · 79-PAGE OPINION", font=font(FONT_B, 9), fill=gold)
+
+    # Top verdict banner
+    d.rounded_rectangle([24, 54, 616, 138], radius=12, fill=charcoal, outline=(74, 78, 90), width=1)
+    d.text((40, 74), "$100M + Interest", font=font(FONT_B, 27), fill=(246, 198, 96))
+    d.text((336, 68), "Galaxy ordered to pay BitGo", font=font(FONT_B, 14), fill=white)
+    d.text((336, 90), "Wrongful exit from $1.2B 2022 merger", font=font(FONT_R, 11), fill=(208, 212, 220))
+    d.text((336, 110), "Compounded quarterly since Aug. 12, 2022", font=font(FONT_R, 10), fill=(246, 198, 96))
+
+    # Bottom-left: Stock reaction & valuation impact
+    d.rounded_rectangle([24, 152, 310, 302], radius=11, fill=white, outline=(212, 200, 180), width=1)
+    d.text((40, 164), "MARKET & BALANCE SHEET IMPACT", font=font(FONT_B, 9), fill=burgundy)
+
+    d.rounded_rectangle([40, 186, 162, 240], radius=8, fill=(238, 249, 243), outline=(170, 220, 194), width=1)
+    d.text((50, 194), "BITGO STOCK", font=font(FONT_B, 8), fill=forest)
+    d.text((50, 209), "+7.2% pre", font=font(FONT_B, 16), fill=forest)
+    d.text((50, 227), "Mon close $3.48", font=font(FONT_R, 8), fill=slate)
+
+    d.rounded_rectangle([172, 186, 294, 240], radius=8, fill=(252, 240, 242), outline=(230, 180, 190), width=1)
+    d.text((182, 194), "GALAXY STOCK", font=font(FONT_B, 8), fill=burgundy)
+    d.text((182, 209), "-3.8% pre", font=font(FONT_B, 16), fill=burgundy)
+    d.text((182, 227), "Mon close $10.41", font=font(FONT_R, 8), fill=slate)
+
+    d.text((40, 254), "Award = ~24% of BitGo's $419M market cap", font=font(FONT_B, 10), fill=charcoal)
+    d.text((40, 274), "Court rejected BitGo's $176M synergy claim", font=font(FONT_R, 9), fill=slate)
+
+    # Bottom-right: Legal findings & timeline
+    d.rounded_rectangle([326, 152, 616, 302], radius=11, fill=white, outline=(212, 200, 180), width=1)
+    d.text((342, 164), "KEY COURT FINDINGS", font=font(FONT_B, 9), fill=gold)
+
+    items = [
+        ("SAB 121", "BitGo not required to apply it in Apr. 2022"),
+        ("SEC letter", "Galaxy hid Feb. 2022 letter & Terra subpoena"),
+        ("Appeal path", "Dismissed Jun. 2023; revived May 2024"),
+        ("Next step", "20 business days for orders; appeal planned"),
+    ]
+    for i, (k, v) in enumerate(items):
+        y0 = 186 + i * 27
+        d.text((340, y0), k + ":", font=font(FONT_B, 9), fill=charcoal)
+        d.text((408, y0), v, font=font(FONT_R, 8), fill=slate)
+
+    d.text((24, 326), "Sources: Delaware Court of Chancery opinion via Decrypt, Cointelegraph (Dec. 22, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Decrypt Dec. 22, 2026 report on Galaxy Digital $100M BitGo ruling", "license": "Facts cited", "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules", "credit": "Decrypt"},
+        {"file": "Cointelegraph Dec. 22, 2026 report on Delaware Court of Chancery opinion", "license": "Facts cited", "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger", "credit": "Cointelegraph"},
+    ], "note": "Editorial legal ruling graphic by PlainBTC from cited sources; no logos or photos."}
+
+
 BUILDERS = {
+    "bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026": thumb_bitmine_post_quantum_alliance_dec22,
+    "delaware-court-orders-galaxy-digital-pay-bitgo-100-million-failed-merger-dec-2026": thumb_galaxy_bitgo_100m_ruling_dec22,
     "korea-bitmax-plans-sell-all-551-btc-stock-jumps-30-percent-dec-2026": thumb_bitmax_btc_exit_dec22,
     "ether-etfs-119-million-inflow-streak-bitcoin-etfs-lose-216-million-dec-2026": thumb_eth_vs_btc_etf_flows_dec22,
     "congress-passes-death-bets-act-banning-prediction-market-wagers-deaths-wars-dec-2026": thumb_death_bets_act_dec21,
