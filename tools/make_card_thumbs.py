@@ -8305,7 +8305,131 @@ def thumb_coinbase_kakao_pay_krw_dec21():
         {"file": "CoinReporter Dec. 21, 2026 report on Kakao Pay 43M users", "license": "Facts cited", "url": "https://www.coinreporter.io/2026/12/kakao-pay-coinbase-won-backed-stablecoin-payments/", "credit": "CoinReporter"},
     ], "note": "Editorial stablecoin partnership graphic by PlainBTC from cited sources; no logos or photos."}
 
+
+
+def thumb_death_bets_act_dec21():
+    """Warm ivory/parchment and deep burgundy U.S. legislative board:
+    Congress passes DEATH BETS Act (S. 4035) banning CFTC prediction-market wagers
+    on deaths, assassinations, terrorism, wars, and U.S. military operations."""
+    base = gradient_bg(top=(250, 246, 238), bottom=(238, 231, 218))
+    d = Draw(base)
+    burgundy = (136, 28, 52)
+    navy = (22, 38, 72)
+    slate = (71, 85, 105)
+    ink = (18, 24, 38)
+    gold = (168, 122, 38)
+    card_bg = (255, 253, 249)
+    card_bd = (214, 204, 188)
+
+    d.rectangle([0, 0, 640, 6], fill=burgundy)
+    d.rounded_rectangle([24, 18, 204, 42], radius=12, fill=burgundy)
+    d.text((114, 30), "REGULATION · DEC 21, 2026", font=font(FONT_B, 9), fill=(255, 250, 245), anchor="mm")
+    d.text((218, 24), "U.S. CONGRESS · S. 4035 TO PRESIDENT'S DESK", font=font(FONT_B, 10), fill=navy)
+
+    # Left column: Big bill title & passage path
+    d.text((24, 56), "S. 4035", font=font(FONT_B, 34), fill=navy)
+    d.text((178, 58), "DEATH BETS Act", font=font(FONT_B, 16), fill=burgundy)
+    d.text((178, 80), "Passes Congress", font=font(FONT_B, 13), fill=ink)
+    d.text((24, 108), "First standalone federal prediction-market bill", font=font(FONT_B, 12), fill=ink)
+
+    # Legislative path cards
+    d.rounded_rectangle([24, 136, 316, 210], radius=10, fill=card_bg, outline=card_bd, width=1)
+    d.text((38, 146), "BIPARTISAN CONGRESSIONAL PATH", font=font(FONT_B, 9), fill=navy)
+    d.text((38, 164), "Senate: Unanimous (Nov. 19)", font=font(FONT_B, 12), fill=ink)
+    d.text((38, 184), "House: Voice vote (Dec. 21) -> President", font=font(FONT_R, 11), fill=slate)
+
+    d.rounded_rectangle([24, 222, 316, 298], radius=10, fill=(252, 242, 244), outline=(226, 174, 184), width=1)
+    d.text((38, 232), "AMENDS COMMODITY EXCHANGE ACT", font=font(FONT_B, 9), fill=burgundy)
+    d.text((38, 250), "Statutory ban replaces", font=font(FONT_B, 13), fill=ink)
+    d.text((38, 270), "CFTC public-interest discretion", font=font(FONT_R, 11), fill=burgundy)
+
+    # Right column: 5 banned contract categories
+    d.rounded_rectangle([336, 56, 616, 298], radius=12, fill=navy, outline=(45, 68, 112), width=1)
+    d.text((352, 70), "BANNED ON CFTC PLATFORMS", font=font(FONT_B, 10), fill=(251, 191, 36))
+    d.text((352, 86), "Explicitly prohibited event contracts", font=font(FONT_R, 9), fill=(191, 204, 224))
+
+    items = [
+        ("01", "Individual's death"),
+        ("02", "Assassination"),
+        ("03", "Terrorism"),
+        ("04", "War"),
+        ("05", "U.S. military operations"),
+    ]
+    for i, (num, label) in enumerate(items):
+        y0 = 110 + i * 35
+        d.rounded_rectangle([352, y0, 600, y0 + 28], radius=6, fill=(33, 53, 94), outline=(60, 86, 138), width=1)
+        d.rounded_rectangle([358, y0 + 4, 384, y0 + 24], radius=4, fill=burgundy)
+        d.text((371, y0 + 14), num, font=font(FONT_B, 9), fill=(255, 255, 255), anchor="mm")
+        d.text((394, y0 + 14), label, font=font(FONT_B, 11), fill=(248, 250, 252), anchor="lm")
+
+    d.text((24, 326), "Sources: Rep. Mike Levin release, AP/PBS NewsHour, NextPredict (Dec. 21, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Rep. Mike Levin Dec. 21, 2026 official press release on S. 4035", "license": "Facts cited", "url": "https://levin.house.gov/media/press-releases/rep-mike-levins-bipartisan-death-bets-act-heads-to-presidents-desk", "credit": "Office of Rep. Mike Levin"},
+        {"file": "Associated Press / PBS NewsHour Dec. 21, 2026 report", "license": "Facts cited", "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars", "credit": "AP / PBS NewsHour"},
+    ], "note": "Editorial legislative summary graphic by PlainBTC from cited congressional and news sources; no logos or photos."}
+
+
+def thumb_synfutures_exploit_dec21():
+    """Dark charcoal and crimson-amber DeFi security board:
+    SynFutures V3 on Base drained of ~$610,000 USDC (28% of TVL) via ~116.5M USDC flash loan
+    and 17 helper contracts."""
+    base = gradient_bg(top=(24, 20, 22), bottom=(12, 11, 14))
+    d = Draw(base)
+    crimson = (239, 68, 68)
+    amber = (245, 158, 11)
+    blue = (59, 130, 246)
+    ink = (248, 250, 252)
+    mute = (161, 161, 170)
+    card_bg = (34, 29, 32)
+    card_bd = (82, 46, 50)
+
+    d.rectangle([0, 0, 640, 6], fill=crimson)
+    d.rounded_rectangle([24, 18, 190, 42], radius=12, fill=(76, 22, 26), outline=crimson, width=1)
+    d.text((107, 30), "SECURITY · DEC 21, 2026", font=font(FONT_B, 9), fill=(254, 202, 202), anchor="mm")
+    d.text((204, 24), "SYNFUTURES V3 ON BASE · BLOCKAID ALERT", font=font(FONT_B, 10), fill=amber)
+
+    # Left column: Big loss figure + 2 metric cards
+    d.text((24, 54), "$610K", font=font(FONT_B, 40), fill=crimson)
+    d.text((196, 62), "USDC", font=font(FONT_B, 18), fill=ink)
+    d.text((196, 84), "drained", font=font(FONT_R, 14), fill=mute)
+    d.text((24, 110), "28% of pre-exploit TVL · 2 transactions", font=font(FONT_B, 12), fill=ink)
+
+    d.rounded_rectangle([24, 138, 314, 212], radius=10, fill=(46, 32, 16), outline=(146, 94, 20), width=1)
+    d.text((38, 148), "FLASH LOAN SIZE (BLOCKAID)", font=font(FONT_B, 9), fill=(253, 224, 71))
+    d.text((38, 165), "~116.5M USDC", font=font(FONT_B, 18), fill=amber)
+    d.text((38, 191), "Borrowed & repaid in one transaction", font=font(FONT_R, 10), fill=(254, 240, 138))
+
+    d.rounded_rectangle([24, 224, 314, 298], radius=10, fill=(22, 34, 54), outline=(59, 130, 246), width=1)
+    d.text((38, 234), "TARGET MARKET", font=font(FONT_B, 9), fill=(147, 197, 253))
+    d.text((38, 251), "BTC Perps on Base", font=font(FONT_B, 17), fill=ink)
+    d.text((38, 277), "Flagged at 17:08 UTC (12:08 PM ET)", font=font(FONT_R, 10), fill=(191, 219, 254))
+
+    # Right column: 17 helper contracts loop visual
+    d.rounded_rectangle([332, 56, 616, 298], radius=12, fill=card_bg, outline=card_bd, width=1)
+    d.text((348, 70), "HOW THE DRAIN WORKED", font=font(FONT_B, 10), fill=(254, 202, 202))
+    d.text((348, 86), "17 auxiliary contracts on SynFutures V3", font=font(FONT_R, 9), fill=mute)
+
+    steps = [
+        ("1. Flash Loan", "~116.5M USDC borrowed", amber),
+        ("2. Price Move", "Shifted V3 perp prices", crimson),
+        ("3. 17 Helpers", "25,000 in -> ~45,500 out", blue),
+        ("4. Drain", "~$610K USDC to 1 wallet", crimson),
+    ]
+    for i, (t1, t2, col) in enumerate(steps):
+        y0 = 110 + i * 44
+        d.rounded_rectangle([348, y0, 600, y0 + 36], radius=7, fill=(44, 37, 42), outline=col, width=1)
+        d.text((360, y0 + 10), t1, font=font(FONT_B, 10), fill=col)
+        d.text((360, y0 + 23), t2, font=font(FONT_B, 11), fill=ink)
+
+    d.text((24, 326), "Sources: Blockaid alert, TokenPost, The Defiant, EconoTimes (Dec. 21, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mute)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Blockaid Dec. 21, 2026 alert on SynFutures Base exploit", "license": "Facts cited", "url": "https://x.com/blockaid_/status/2135059557495832702", "credit": "Blockaid"},
+        {"file": "TokenPost Dec. 21, 2026 reports on $610,000 loss and 28% TVL", "license": "Facts cited", "url": "https://www.tokenpost.com/news/technology/79980", "credit": "TokenPost"},
+    ], "note": "Editorial DeFi security diagram by PlainBTC from cited security and news sources; no logos or photos."}
+
 BUILDERS = {
+    "congress-passes-death-bets-act-banning-prediction-market-wagers-deaths-wars-dec-2026": thumb_death_bets_act_dec21,
+    "synfutures-base-exploit-drains-610000-usdc-116-million-flash-loan-dec-2026": thumb_synfutures_exploit_dec21,
     "bitcoin-slips-below-46000-after-902-million-weekly-etf-outflows-dec-2026": thumb_btc_below_46k_etf_outflows_dec21,
     "strategy-buys-1500-btc-328-million-strc-buyback-629-million-mstr-sales-dec-2026": thumb_strategy_1500_btc_strc_dec21,
     "bitmine-reaches-5-percent-ethereum-supply-ends-buying-11b-paper-loss-dec-2026": thumb_bitmine_5pct_eth_dec21,
