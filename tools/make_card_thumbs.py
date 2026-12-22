@@ -8427,7 +8427,138 @@ def thumb_synfutures_exploit_dec21():
         {"file": "TokenPost Dec. 21, 2026 reports on $610,000 loss and 28% TVL", "license": "Facts cited", "url": "https://www.tokenpost.com/news/technology/79980", "credit": "TokenPost"},
     ], "note": "Editorial DeFi security diagram by PlainBTC from cited security and news sources; no logos or photos."}
 
+
+
+def thumb_bitmax_btc_exit_dec22():
+    """Crisp ivory, deep navy, and coral-orange corporate treasury unwind board:
+    Korea's Bitmax plans to sell all 551.5 BTC for ~25.77M USDT; stock jumps 29.98%."""
+    base = gradient_bg(top=(252, 249, 243), bottom=(242, 236, 224))
+    d = Draw(base)
+    navy = (18, 34, 62)
+    coral = (214, 76, 38)
+    teal = (14, 118, 90)
+    slate = (76, 90, 110)
+    ink = (18, 24, 34)
+    card_bg = (255, 255, 255)
+    card_bd = (216, 206, 190)
+
+    d.rectangle([0, 0, 640, 6], fill=coral)
+    d.rounded_rectangle([24, 18, 196, 42], radius=12, fill=navy)
+    d.text((110, 30), "MARKETS · DEC 22, 2026", font=font(FONT_B, 9), fill=(255, 255, 255), anchor="mm")
+    d.text((210, 24), "BITMAX (KOSDAQ) · CORPORATE TREASURY EXIT", font=font(FONT_B, 10), fill=coral)
+
+    # Left column: Stock surge & unwind headline
+    d.text((24, 56), "+29.98%", font=font(FONT_B, 40), fill=teal)
+    d.text((24, 104), "Bitmax hits 1,214 won daily limit", font=font(FONT_B, 13), fill=navy)
+    d.text((24, 124), "Stock rallies on BTC exit + 46B won deal", font=font(FONT_R, 11), fill=slate)
+
+    d.rounded_rectangle([24, 150, 326, 220], radius=10, fill=(255, 245, 241), outline=(238, 188, 172), width=1)
+    d.text((38, 160), "PLANNED TREASURY DISPOSAL", font=font(FONT_B, 9), fill=coral)
+    d.text((38, 178), "551.5 BTC -> ~25.77M USDT", font=font(FONT_B, 15), fill=ink)
+    d.text((38, 199), "Installments via exchange, Dec. 21 to Dec. 31", font=font(FONT_R, 10), fill=slate)
+
+    d.rounded_rectangle([24, 232, 326, 300], radius=10, fill=card_bg, outline=card_bd, width=1)
+    d.text((38, 242), "BALANCE SHEET CONTEXT", font=font(FONT_B, 9), fill=navy)
+    d.text((38, 260), "34.96B won (32.62% of 2025 assets)", font=font(FONT_B, 12), fill=ink)
+    d.text((38, 280), "Filing cites BTC -51.8% YTD; stabilizing finances", font=font(FONT_R, 10), fill=slate)
+
+    # Right column: Dark navy treasury exits comparison card
+    d.rounded_rectangle([344, 56, 616, 300], radius=12, fill=navy, outline=(46, 70, 112), width=1)
+    d.text((360, 72), "CORPORATE EXITS TO 0 BTC", font=font(FONT_B, 10), fill=(255, 164, 118))
+    d.text((360, 89), "Q4 2026 treasury unwinds (CoinDesk)", font=font(FONT_R, 9), fill=(190, 206, 228))
+
+    exits = [
+        ("GameStop", "4,722 BTC", "3,858 sold ($328.7M) + 864 options", 1.00, (96, 165, 250)),
+        ("Ionic Digital", "2,991 BTC", "Sold for $175M net; AI data centers", 0.63, (125, 211, 252)),
+        ("Bitmax (plan)", "551.5 BTC", "Dec. 21-31 sale -> ~25.77M USDT", 0.22, coral),
+    ]
+    for i, (co, amt, sub, frac, col) in enumerate(exits):
+        y0 = 114 + i * 60
+        d.text((360, y0), co, font=font(FONT_B, 11), fill=(248, 250, 252))
+        d.text((600, y0), amt, font=font(FONT_B, 11), fill=col, anchor="ra")
+        d.rounded_rectangle([360, y0 + 18, 600, y0 + 30], radius=5, fill=(33, 53, 88))
+        d.rounded_rectangle([360, y0 + 18, 360 + int(240 * frac), y0 + 30], radius=5, fill=col)
+        d.text((360, y0 + 35), sub, font=font(FONT_R, 9), fill=(186, 202, 222))
+
+    d.text((24, 326), "Source: Bitmax filing via CoinDesk, ChosunBiz (Dec. 22, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "CoinDesk Dec. 22, 2026 report on Bitmax 551.5 BTC sale", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc", "credit": "CoinDesk"},
+    ], "note": "Editorial corporate treasury unwind graphic by PlainBTC from cited sources; no logos or photos."}
+
+
+def thumb_eth_vs_btc_etf_flows_dec22():
+    """Clean light-sage, emerald-green, and crimson-rose diverging ETF flow chart:
+    US Spot Ether ETFs extend 3-day inflow streak to $118.9M as Bitcoin ETFs lose $216.7M."""
+    base = gradient_bg(top=(240, 248, 243), bottom=(226, 239, 231))
+    d = Draw(base)
+    emerald = (13, 122, 95)
+    dark_em = (10, 62, 48)
+    rose = (194, 38, 70)
+    slate = (68, 84, 96)
+    ink = (18, 26, 32)
+
+    d.rectangle([0, 0, 320, 6], fill=emerald)
+    d.rectangle([320, 0, 640, 6], fill=rose)
+
+    d.rounded_rectangle([24, 18, 198, 42], radius=12, fill=dark_em)
+    d.text((111, 30), "ETF FLOWS · DEC 21, 2026", font=font(FONT_B, 9), fill=(255, 255, 255), anchor="mm")
+    d.text((212, 24), "U.S. SPOT ETHER vs. BITCOIN ETFs (SOSOVALUE / FARSIDE)", font=font(FONT_B, 9), fill=slate)
+
+    # Left panel: Spot Ether ETFs (Emerald)
+    d.rounded_rectangle([24, 56, 310, 302], radius=12, fill=(255, 255, 255), outline=(156, 212, 188), width=1)
+    d.rounded_rectangle([24, 56, 310, 88], radius=12, fill=emerald)
+    d.rectangle([24, 74, 310, 88], fill=emerald)
+    d.text((40, 72), "SPOT ETHER ETFs", font=font(FONT_B, 11), fill=(255, 255, 255), anchor="lm")
+    d.text((294, 72), "3-DAY STREAK", font=font(FONT_B, 9), fill=(214, 248, 232), anchor="rm")
+
+    d.text((40, 102), "+$118.9M", font=font(FONT_B, 30), fill=emerald)
+    d.text((40, 138), "3-day net inflow streak (+$26.6M Mon)", font=font(FONT_B, 10), fill=ink)
+
+    d.rounded_rectangle([40, 162, 294, 200], radius=8, fill=(238, 249, 244), outline=(182, 226, 206), width=1)
+    d.text((52, 170), "Last week: +$47.8M", font=font(FONT_B, 10), fill=dark_em)
+    d.text((52, 184), "Ended 11-week outflow streak (-$3.4B)", font=font(FONT_R, 9), fill=slate)
+
+    d.text((40, 214), "Dec. MTD: -$181.2M  |  2026 YTD: -$1.7B", font=font(FONT_R, 9), fill=slate)
+    d.text((40, 232), "Net assets: $7.38B (down 58% from Sept.)", font=font(FONT_R, 9), fill=slate)
+    d.rounded_rectangle([40, 256, 294, 286], radius=8, fill=(244, 248, 246), outline=(204, 220, 212), width=1)
+    d.text((52, 271), "7-day ETH spot price: +7.0% (reclaimed #2)", font=font(FONT_B, 9), fill=emerald, anchor="lm")
+
+    # Right panel: Spot Bitcoin ETFs (Crimson-Rose)
+    d.rounded_rectangle([330, 56, 616, 302], radius=12, fill=(255, 255, 255), outline=(232, 176, 188), width=1)
+    d.rounded_rectangle([330, 56, 616, 88], radius=12, fill=rose)
+    d.rectangle([330, 74, 616, 88], fill=rose)
+    d.text((346, 72), "SPOT BITCOIN ETFs", font=font(FONT_B, 11), fill=(255, 255, 255), anchor="lm")
+    d.text((600, 72), "7 OF 8 DAYS RED", font=font(FONT_B, 9), fill=(255, 220, 228), anchor="rm")
+
+    d.text((346, 102), "-$216.7M", font=font(FONT_B, 30), fill=rose)
+    d.text((346, 138), "Monday net outflows (SoSoValue)", font=font(FONT_B, 10), fill=ink)
+
+    # Mini fund bars inside right card
+    bars = [
+        ("IBIT (BlackRock)", "-$102.0M", 1.00, rose),
+        ("FBTC (Fidelity)", "-$100.8M", 0.99, rose),
+        ("ARKB (ARK 21Sh.)", "-$23.5M", 0.23, rose),
+        ("BTC (Grayscale)", "+$8.7M", 0.10, emerald),
+    ]
+    for i, (fn, fv, frac, col) in enumerate(bars):
+        y0 = 162 + i * 26
+        d.text((346, y0 + 6), fn, font=font(FONT_R, 9), fill=ink, anchor="lm")
+        d.text((600, y0 + 6), fv, font=font(FONT_B, 9), fill=col, anchor="rm")
+        d.rounded_rectangle([346, y0 + 15, 600, y0 + 21], radius=3, fill=(242, 236, 238))
+        d.rounded_rectangle([346, y0 + 15, 346 + max(12, int(254 * frac)), y0 + 21], radius=3, fill=col)
+
+    d.text((346, 274), "Dec. MTD: -$1.9B  |  2026 YTD: ~-$7.8B", font=font(FONT_B, 9), fill=rose)
+
+    d.text((24, 326), "Sources: SoSoValue, Farside Investors via Cointelegraph & CoinPaper (Dec. 22, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Cointelegraph Dec. 22, 2026 report on Ether and Bitcoin ETF flows", "license": "Facts cited", "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows", "credit": "Cointelegraph"},
+        {"file": "CoinPaper Dec. 22, 2026 report on Farside Investors Bitcoin ETF fund flows", "license": "Facts cited", "url": "https://coinpaper.com/41033/bitcoin-et-fs-suffer-216-m-exodus-black-rock-and-fidelity-investors-pull-majority", "credit": "CoinPaper"},
+    ], "note": "Editorial ETF flow divergence graphic by PlainBTC from cited sources; no logos or photos."}
+
+
 BUILDERS = {
+    "korea-bitmax-plans-sell-all-551-btc-stock-jumps-30-percent-dec-2026": thumb_bitmax_btc_exit_dec22,
+    "ether-etfs-119-million-inflow-streak-bitcoin-etfs-lose-216-million-dec-2026": thumb_eth_vs_btc_etf_flows_dec22,
     "congress-passes-death-bets-act-banning-prediction-market-wagers-deaths-wars-dec-2026": thumb_death_bets_act_dec21,
     "synfutures-base-exploit-drains-610000-usdc-116-million-flash-loan-dec-2026": thumb_synfutures_exploit_dec21,
     "bitcoin-slips-below-46000-after-902-million-weekly-etf-outflows-dec-2026": thumb_btc_below_46k_etf_outflows_dec21,
