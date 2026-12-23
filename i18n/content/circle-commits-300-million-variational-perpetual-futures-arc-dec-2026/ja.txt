@@ -1,0 +1,46 @@
+title: CircleがHyperliquid対抗のVariationalに3億ドル拠出、OmniがArcブロックチェーンへ移行
+page_title: CircleがHyperliquid対抗のVariationalに3億ドル拠出、OmniがArcブロックチェーンへ移行
+description: USDC発行元のCircleは2026年12月22日、Variational Researchとの3億ドル規模の提携を発表。シリーズBへの1億ドル現金出資と機関向け取引基盤への2億ドル拠出を行い、OmniをArcへ移行させる。
+og_description: Circleは2026年12月22日、累計取引高5,500億ドル超の無期限先物プラットフォームOmniを自社チェーンArcへ移行させるためVariationalに3億ドルを拠出すると発表した。
+label: ビジネス
+summary: ステーブルコインUSDC発行元のCircle Internet Groupは火曜日、デリバティブ基盤Variational Researchに3億ドルを拠出する戦略提携を発表し、累計取引高5,500億ドル超のOmniを自社ブロックチェーンArcへ移行させる。
+===
+
+ステーブルコイン<strong>USDC</strong>を発行する<strong>Circle Internet Group（NYSE: CRCL）</strong>は2026年12月22日火曜日、<strong>Variational Research</strong>と<strong>3億ドル</strong>規模の戦略的提携を結んだと発表し、24時間稼働のオンチェーン・デリバティブ取引に大きく踏み込んだ。
+
+[CoinDesk](L1)および[The Block](L2)によると、合意に基づきVariationalの主力リテール取引プラットフォーム<strong>Omni</strong>はArbitrumから、Circleが今年初めに立ち上げた独自レイヤー1ブロックチェーン<strong>Arc</strong>へ移行する。Omniは2025年初頭の開始以来、累計<strong>5,500億ドル超</strong>の取引を処理しており、今後数週間で新規口座の決済がArcへ切り替わるにつれ、<strong>2億ドル超のUSDC</strong>預金と流動性が持ち込まれる見込みだ。
+
+!takeaways
+- CircleはVariational Researchに3億ドルを拠出：シリーズBへの1億ドル現金出資に加え、合弁会社Vela Cayman LLCを通じた機関投資家向け取引基盤の構築・運営に2億ドル（現金・自社株・併用）を拠出。
+- リテール向け取引所OmniがCircleのArcブロックチェーンへ移行し、2億ドル超のUSDC預金と流動性の流入が見込まれる。
+- Omniは2025年初頭から5,500億ドル超の取引高を処理しており、株式やコモディティなど伝統資産が過半を占める。
+- 分散型デリバティブ取引所は2026年に約7.3兆ドルの取引高を記録し、世界シェアは2025年の5%未満から13%へ拡大した（DeFiLlama）。
+- この提携によりCircleはUSDC準備金の金利収入に依存しない収益多角化を進める。
+
+!figure:card
+
+## 3億ドル提携の仕組みとVariationalの急成長
+
+[CoinDesk](L1)が引用した米SEC提出書類によれば、Circleの拠出は2つに分かれる。VariationalのシリーズBラウンドへの<strong>1億ドルの現金出資</strong>と、合弁会社<strong>Vela Cayman LLC</strong>を通じて機関投資家向けデリバティブ取引基盤を構築・運営する<strong>2億ドルのコミットメント</strong>だ。後者の2億ドルは現金、Circle自社株（CRCL）、またはその組み合わせで拠出できる。
+
+2021年に元Genesis Global Trading幹部2人が設立したケイマン諸島拠点のVariationalは、11月に<strong>評価額15億ドルで1.1億ドル</strong>を調達しており、DeFiLlamaの月間取引高で分散型デリバティブ取引所3位につける。Variationalの<strong>ルーカス・シュエルマン</strong>CEOはArcがUSDC決済のグローバル市場向けに設計されていると述べ、Circleの<strong>ジェレミー・アレール</strong>CEOはオンチェーン取引を「インターネット規模の金融にとって最も明確な実証の場の一つ」と評価した。
+
+初心者向けに整理すると、無期限先物（パーペチュアル先物）は満期日のないデリバティブ契約で、24時間いつでもレバレッジを使って価格変動を取引できる仕組みだ。現物のビットコインやUSDC購入は引き続き[Coinbase](REF)のような米規制取引所で行われる一方、無期限先物は暗号資産市場で最も成長の速い分野となっている。
+
+!mid_cta
+
+## CircleがUSDC準備金の金利依存から脱却を図る理由
+
+今回の提携は2026年の暗号資産金融における2つの大きな変化を映している。第一に、分散型取引所の2026年デリバティブ取引高は約<strong>7.3兆ドル</strong>に達し、世界の暗号資産デリバティブ市場に占める割合は2025年の<strong>5%未満</strong>から<strong>13%</strong>へ上昇した（DeFiLlama）。成長を牽引しているのは非暗号資産市場だ。Omniの取引高の半分以上を株式や商品が占め、競合の<strong>Hyperliquid</strong>でも11月下旬時点で株式・金・原油・未上場企業関連が建玉の<strong>40%</strong>を占めた。
+
+!figure:chart
+
+第二に、CircleはUSDCの裏付け資産である米国債などの金利収入だけに頼らず、取引インフラ自体から収益を得る道を広げたい考えだ。USDCはすでにHyperliquidの主要担保だが、5月にHyperliquid・Circle・Coinbaseが結んだ合意では、Hyperliquid側がプラットフォーム上のUSDC残高から生じる金利収入の大半を確保するなど、有力取引所の交渉力の強さが浮き彫りになった。
+
+伝統金融や米規制当局も同じ潮流を見据えている。米商品先物取引委員会（CFTC）は5月に米国初の規制下ビットコイン無期限先物を承認し、11月には個別株の無期限先物にも道を開いた（いずれも法的異議申し立てに直面している）。またニューヨーク証券取引所の親会社<strong>Intercontinental Exchange（ICE）</strong>も10月にHyperliquid最大手ビルダーのTrade[XYZ]へ出資した。OmniをArcに迎え入れVariationalへ直接出資することで、Circleは決済基盤と取引収益の双方を取り込む構えだ。
+
+!soft: あわせて[AnthropicによるClaudeの耐量子研究ノート公開でビットコインが4万8,000ドルを突破しZcashが25%超急騰した記事](/articles/bitcoin-jumps-above-48000-zcash-surges-anthropic-claude-quantum-notes-dec-2026)もご覧ください。
+
+!end_cta
+
+!disclosure

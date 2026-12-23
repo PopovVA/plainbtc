@@ -8686,7 +8686,128 @@ def thumb_galaxy_bitgo_100m_ruling_dec22():
     ], "note": "Editorial legal ruling graphic by PlainBTC from cited sources; no logos or photos."}
 
 
+
+def thumb_btc_48k_zcash_anthropic_dec22():
+    """Deep forest-emerald & amber-gold dual-sparkline breakout card:
+    Bitcoin clears $48K and Zcash surges over 25% after Anthropic Claude quantum notes."""
+    base = gradient_bg(top=(10, 26, 22), bottom=(16, 40, 34))
+    d = Draw(base)
+    emerald = (34, 211, 153)
+    amber = (251, 191, 36)
+    white = (246, 250, 249)
+    muted = (158, 186, 178)
+    panel = (16, 36, 31)
+    border = (42, 86, 74)
+
+    d.rectangle([0, 0, 640, 6], fill=emerald)
+    d.rounded_rectangle([24, 18, 226, 42], radius=12, fill=(20, 56, 46), outline=emerald, width=1)
+    d.text((125, 30), "MARKET RALLY · DEC 22, 2026", font=font(FONT_B, 9), fill=emerald, anchor="mm")
+    d.text((240, 24), "ANTHROPIC CLAUDE QUANTUM NOTES", font=font(FONT_B, 10), fill=amber)
+
+    # Left column: Big stats
+    d.text((24, 52), "$48,337", font=font(FONT_B, 36), fill=amber)
+    d.text((24, 96), "Bitcoin clears $48K (+6.2% spike)", font=font(FONT_B, 12), fill=white)
+    d.text((24, 114), "Zcash jumps 25%+ ($600 to $750-$843)", font=font(FONT_R, 10), fill=emerald)
+
+    d.rounded_rectangle([24, 138, 286, 212], radius=10, fill=panel, outline=border, width=1)
+    d.text((38, 148), "222 CLAUDE CRYPTO NOTES", font=font(FONT_B, 9), fill=emerald)
+    d.text((38, 165), "GitHub crypto-notes repo", font=font(FONT_B, 13), fill=white)
+    d.text((38, 186), "Reviews BTC Note 000011 & 12 ZEC ledgers", font=font(FONT_R, 10), fill=muted)
+
+    d.rounded_rectangle([24, 224, 286, 298], radius=10, fill=panel, outline=border, width=1)
+    d.text((38, 234), "IMPORTANT CAVEAT", font=font(FONT_B, 9), fill=amber)
+    d.text((38, 251), "Working ideas, not a live fix", font=font(FONT_B, 13), fill=white)
+    d.text((38, 272), "Devs already revised BTC draft on Dec. 17", font=font(FONT_R, 10), fill=muted)
+
+    # Right column: Real Kraken 15m dual % sparkline
+    d.rounded_rectangle([304, 54, 616, 298], radius=12, fill=(10, 22, 19), outline=(48, 96, 84), width=1)
+    d.text((320, 68), "KRAKEN 15M RALLY (19:00-23:45 UTC)", font=font(FONT_B, 9), fill=emerald)
+    d.text((320, 84), "Normalized % move from 19:00 UTC", font=font(FONT_R, 9), fill=muted)
+    btc_c = [45163.5,45227.6,45259.5,45388.6,45389.2,46537.3,46687.4,47005.4,47410.3,47743.9,47682.9,47978.9,48590.1,48555.7,48359.9,48696.1,48464.9,48168.5,47889.5,47988]
+    zec_c = [597.3,599.97,601.35,656.5,699.94,703.06,726.28,730.29,753.88,749,773.55,792.72,800.14,805.44,807.3,807,795.43,782.02,781.83,783.9]
+    btc_p = [((v - btc_c[0]) / btc_c[0]) * 100.0 for v in btc_c]
+    zec_p = [((v - zec_c[0]) / zec_c[0]) * 100.0 for v in zec_c]
+    gx0, gy0, gx1, gy1 = 324, 112, 600, 266
+    for yv in [0, 15, 30]:
+        yy = gy1 - ((yv + 2.0) / 40.0) * (gy1 - gy0)
+        d.line([(gx0, yy), (gx1, yy)], fill=(26, 54, 48), width=1)
+    def sx(i): return gx0 + (i / (len(btc_p) - 1)) * (gx1 - gx0)
+    def sy(v): return gy1 - ((v + 2.0) / 40.0) * (gy1 - gy0)
+    zpts = [(sx(i), sy(v)) for i, v in enumerate(zec_p)]
+    bpts = [(sx(i), sy(v)) for i, v in enumerate(btc_p)]
+    d.line(zpts, fill=emerald, width=3)
+    d.line(bpts, fill=amber, width=3)
+    d.text((gx1 - 4, zpts[-1][1] + 18), "ZEC +31%", font=font(FONT_B, 10), fill=emerald, anchor="rm")
+    d.text((gx1 - 4, bpts[-1][1] - 14), "BTC +6.3%", font=font(FONT_B, 10), fill=amber, anchor="rm")
+    d.text((320, 276), "19:00 UTC", font=font(FONT_R, 9), fill=muted)
+    d.text((600, 276), "23:45 UTC", font=font(FONT_R, 9), fill=muted, anchor="ra")
+
+    d.text((24, 326), "Sources: Kraken OHLC API, CoinDesk, The Block, Bitcoin Magazine (Dec. 22, 2026) · PlainBTC", font=font(FONT_R, 9), fill=muted)
+    return base, {"kind": "chart", "sources": [
+        {"file": "Kraken public OHLC API XXBTZUSD & XZECZUSD 15m Dec 22 2026", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC", "credit": "Kraken"},
+        {"file": "CoinDesk, The Block, Bitcoin Magazine Dec 22 2026 reports", "license": "Facts cited", "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades", "credit": "CoinDesk / The Block / Bitcoin Magazine"},
+    ], "note": "Editorial dual-sparkline breakout graphic from Kraken 15m data and cited reports."}
+
+
+def thumb_circle_300m_variational_arc_dec22():
+    """Crisp sky-white, Circle-blue, teal, and coral fintech blueprint card:
+    Circle commits $300M to Hyperliquid rival Variational as Omni moves to Arc."""
+    base = gradient_bg(top=(244, 249, 255), bottom=(226, 238, 252))
+    d = Draw(base)
+    navy = (16, 34, 62)
+    blue = (0, 114, 230)
+    teal = (14, 148, 136)
+    coral = (224, 90, 62)
+    slate = (78, 94, 118)
+    white = (255, 255, 255)
+
+    d.rectangle([0, 0, 640, 6], fill=blue)
+    d.rounded_rectangle([24, 18, 218, 42], radius=12, fill=(219, 235, 255), outline=blue, width=1)
+    d.text((121, 30), "BUSINESS · DEC 22, 2026", font=font(FONT_B, 9), fill=blue, anchor="mm")
+    d.text((232, 24), "CIRCLE (NYSE: CRCL) × VARIATIONAL", font=font(FONT_B, 10), fill=navy)
+
+    d.text((24, 52), "$300M Deal", font=font(FONT_B, 36), fill=blue)
+    d.text((24, 96), "Omni perp DEX migrates to Circle Arc", font=font(FONT_B, 13), fill=navy)
+    d.text((24, 115), "$100M Series B cash + $200M institutional JV", font=font(FONT_R, 10), fill=slate)
+
+    # Split bar
+    d.rounded_rectangle([24, 140, 316, 174], radius=8, fill=white, outline=(190, 208, 230), width=1)
+    d.rounded_rectangle([30, 146, 126, 168], radius=5, fill=blue)
+    d.text((78, 157), "$100M Ser. B", font=font(FONT_B, 9), fill=white, anchor="mm")
+    d.rounded_rectangle([132, 146, 310, 168], radius=5, fill=teal)
+    d.text((221, 157), "$200M Vela Cayman JV", font=font(FONT_B, 9), fill=white, anchor="mm")
+
+    d.rounded_rectangle([24, 186, 316, 298], radius=10, fill=white, outline=(190, 208, 230), width=1)
+    d.text((38, 198), "PERPETUALS BOOM (DEFILLAMA)", font=font(FONT_B, 9), fill=coral)
+    d.text((38, 216), "$7.3T DEX derivatives in 2026", font=font(FONT_B, 13), fill=navy)
+    d.text((38, 237), "DEX market share jumped from <5% to 13%", font=font(FONT_R, 10), fill=slate)
+    d.text((38, 256), "Stocks, gold & oil drive 24/7 on-chain volume", font=font(FONT_R, 10), fill=slate)
+    d.text((38, 275), "Diversifies Circle beyond USDC yield", font=font(FONT_B, 10), fill=teal)
+
+    # Right column: 3 stat cards
+    stats = [
+        ("$550B+", "Omni total volume", "Since 2025; >50% trad assets", blue),
+        ("$200M+", "USDC moving to Arc", "Expected deposits & liquidity", teal),
+        ("$1.5B", "Variational valuation", "#3 perp DEX · $110M Nov. raise", coral),
+    ]
+    for idx, (num, ttl, sub, col) in enumerate(stats):
+        y0 = 56 + idx * 84
+        d.rounded_rectangle([336, y0, 616, y0 + 74], radius=10, fill=white, outline=col, width=2)
+        d.rectangle([336, y0, 344, y0 + 74], fill=col)
+        d.text((354, y0 + 16), num, font=font(FONT_B, 20), fill=col)
+        d.text((456, y0 + 16), ttl, font=font(FONT_B, 11), fill=navy)
+        d.text((456, y0 + 36), sub, font=font(FONT_R, 9), fill=slate)
+
+    d.text((24, 326), "Sources: CoinDesk, The Block, SEC filing, DeFiLlama (Dec. 22, 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=slate)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "CoinDesk Dec 22 2026 Circle $300M Variational report", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal", "credit": "CoinDesk"},
+        {"file": "The Block Dec 22 2026 Circle Variational Arc report", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579", "credit": "The Block"},
+    ], "note": "Editorial fintech deal blueprint graphic by PlainBTC from cited sources."}
+
 BUILDERS = {
+    "bitcoin-jumps-above-48000-zcash-surges-anthropic-claude-quantum-notes-dec-2026": thumb_btc_48k_zcash_anthropic_dec22,
+    "circle-commits-300-million-variational-perpetual-futures-arc-dec-2026": thumb_circle_300m_variational_arc_dec22,
+
     "bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026": thumb_bitmine_post_quantum_alliance_dec22,
     "delaware-court-orders-galaxy-digital-pay-bitgo-100-million-failed-merger-dec-2026": thumb_galaxy_bitgo_100m_ruling_dec22,
     "korea-bitmax-plans-sell-all-551-btc-stock-jumps-30-percent-dec-2026": thumb_bitmax_btc_exit_dec22,

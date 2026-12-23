@@ -1,0 +1,28 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "file": "Kraken public OHLC API XXBTZUSD & XZECZUSD 15m Dec 22 2026",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC",
+      "credit": "Kraken"
+    },
+    {
+      "file": "CoinDesk, The Block, Bitcoin Magazine Dec 22 2026 reports",
+      "license": "Facts cited",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "credit": "CoinDesk / The Block / Bitcoin Magazine"
+    }
+  ],
+  "note": "Editorial dual-sparkline breakout graphic from Kraken 15m data and cited reports.",
+  "slug": "bitcoin-jumps-above-48000-zcash-surges-anthropic-claude-quantum-notes-dec-2026",
+  "generated": "2026-12-23T00:02Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

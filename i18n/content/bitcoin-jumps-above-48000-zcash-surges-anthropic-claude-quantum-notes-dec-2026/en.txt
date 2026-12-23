@@ -1,0 +1,46 @@
+title: Bitcoin jumps past $48,000 and Zcash surges over 25% after Anthropic publishes Claude quantum notes
+page_title: Bitcoin jumps past $48,000 and Zcash surges over 25% after Anthropic publishes Claude quantum notes
+description: Bitcoin climbed above $48,000 and Zcash jumped more than 25% on Dec. 22, 2026 after Anthropic published 222 Claude cryptography research notes reviewing Bitcoin and Zcash post-quantum designs.
+og_description: Bitcoin cleared $48,000 and Zcash jumped 25%+ on Dec. 22, 2026 after Anthropic posted 222 Claude cryptography notes on GitHub reviewing Bitcoin and Zcash quantum defenses.
+label: Market news
+summary: Bitcoin surged above $48,000 and Zcash jumped more than 25% on Tuesday after Anthropic published a GitHub repository of 222 Claude-authored cryptography research notes examining post-quantum upgrades for Bitcoin and Zcash.
+===
+
+<strong>Bitcoin</strong> surged past <strong>$48,000</strong> and privacy coin <strong>Zcash (ZEC)</strong> jumped more than <strong>25%</strong> late Tuesday, Dec. 22, 2026, after AI lab <strong>Anthropic</strong> published a GitHub repository of cryptography research notes credited to its model <strong>Claude</strong>.
+
+The afternoon rally broke a quiet trading session. According to [Bitcoin Magazine](L3), Bitcoin jumped from <strong>$45,502.09</strong> at 3:24 p.m. ET to <strong>$48,336.82</strong> at 5:05 p.m. ET on [Coinbase](REF), a <strong>6.2%</strong> climb to its highest level since Dec. 13, alongside a wave of short liquidations. [CoinDesk](L1) reported Bitcoin gained about 5% in two hours, while Kraken 15-minute market data showed BTC touching an intraday high of <strong>$49,500</strong> before settling near $48,000. Zcash moved even faster: [The Block](L2) reported ZEC spiked 25% from around <strong>$600 to $750</strong> shortly after the notes circulated, and Kraken data showed it later peaked at <strong>$843.21</strong> before easing toward $784.
+
+!takeaways
+- Anthropic published crypto-notes on GitHub at 1:49 p.m. ET on Dec. 22, 2026: 222 working research notes marked "By Claude" covering mathematics and cryptography.
+- Bitcoin climbed 6.2% from $45,502 to $48,337 on Coinbase (touching $49,500 on Kraken), while Zcash jumped 25% from $600 to $750 and peaked at $843.21 on Kraken.
+- Note 000011 reviews a Dec. 7 Bitcoin post-quantum proposal by Antoine Poinsot and nine collaborators, flagging a payment-channel freeze risk and a "Tripwire" loophole (developers already dropped the Tripwire on Dec. 17).
+- A separate entry called Zcash "perhaps the most sophisticated cryptography ever deployed" and tested 12 experimental post-quantum Zcash ledgers.
+- Anthropic did not link the release to prices and stressed the notes are "rough notes and working ideas," not a finished upgrade.
+
+!figure:chart
+
+## What Anthropic's Claude notes actually say about Bitcoin and Zcash
+
+Anthropic released the <strong>crypto-notes</strong> repository at <strong>1:49 p.m. ET</strong> on Tuesday with <strong>222 entries</strong> across mathematics and cryptography. [The Block](L2) noted that Bitcoin and Zcash were the only cryptocurrencies mentioned in the repository, and Anthropic framed the release as an invitation to researchers: "By sharing these unpolished working ideas, we hope to advance discussion of cryptography."
+
+For Bitcoin, <strong>Note 000011</strong> examines a Dec. 7 upgrade proposal by developer <strong>Antoine Poinsot</strong> and nine collaborators. That design would let Bitcoin transaction outputs carry both a standard everyday signature and a quantum-resistant backup key. Claude's review looked at how wallets and contracts would handle the transition and warned of two potential issues: disabling everyday signatures could let one participant freeze funds inside a payment channel, and wallets could opt out of a proposed "Tripwire" phase-out rule. The note also explored ways to reduce the extra block space that quantum-resistant signatures consume.
+
+For Zcash, traders seized on Claude's praise for the network's shielded privacy architecture, which lets anyone verify a transaction without learning the sender, recipient, or amount. Claude called it "perhaps the most sophisticated cryptography ever deployed" and built <strong>12 experimental versions</strong> of a Zcash ledger to test how privacy and scaling hold up under post-quantum schemes. Even there, the notes cautioned that trade-offs between privacy and security still need work.
+
+!mid_cta
+
+## Why quantum headlines have been moving crypto prices
+
+To beginners, a sudden 6% Bitcoin rally on an AI GitHub upload can look puzzling. The context goes back less than three weeks: earlier in December, Anthropic and OpenAI disclosed that researchers testing unreleased AI models had independently found weaknesses in some of the mathematics used to secure the internet. Both firms reported the findings to the U.S. government, said they posed no immediate threat to the public, and supported faster adoption of quantum-resistant security standards.
+
+!figure:card
+
+Those warnings weighed heavily on crypto sentiment throughout December, as investors worried that future quantum computers could threaten older Bitcoin keys before the network upgrades. On Monday, asset manager <strong>Bitwise</strong> noted that Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of 2027 had reached a record <strong>60%</strong>.
+
+Tuesday's bounce shows how sensitive the market is to any sign that practical post-quantum engineering is moving forward, even when the catalyst is only a preliminary research review. As [Bitcoin Magazine](L3) pointed out, Anthropic's notes do not deliver a finished Bitcoin upgrade, and Bitcoin developers had already revised the Dec. 7 design on <strong>Dec. 17</strong> to drop the Tripwire mechanism Claude analyzed.
+
+!soft: Also read our report on [Bitmine, BNY, Coinbase and Kraken forming a 9-member Ethereum post-quantum alliance](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026).
+
+!end_cta
+
+!disclosure

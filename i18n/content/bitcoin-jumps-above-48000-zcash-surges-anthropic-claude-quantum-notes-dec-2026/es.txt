@@ -1,0 +1,46 @@
+title: Bitcoin supera los 48.000 dólares y Zcash sube más de un 25% tras las notas cuánticas de Claude de Anthropic
+page_title: Bitcoin supera los 48.000 dólares y Zcash sube más de un 25% tras las notas cuánticas de Claude de Anthropic
+description: Bitcoin superó los 48.000 dólares y Zcash subió más de un 25% el 22 de diciembre de 2026 después de que Anthropic publicara 222 notas de investigación criptográfica de Claude sobre diseños poscuánticos de Bitcoin y Zcash.
+og_description: Bitcoin superó los 48.000 dólares y Zcash saltó más de un 25% el 22 de diciembre de 2026 tras publicar Anthropic 222 notas criptográficas de Claude en GitHub.
+label: Noticias de mercado
+summary: Bitcoin superó los 48.000 dólares y Zcash avanzó más de un 25% el martes después de que Anthropic publicara en GitHub 222 notas de investigación criptográfica firmadas por Claude sobre mejoras poscuánticas para Bitcoin y Zcash.
+===
+
+<strong>Bitcoin</strong> superó los <strong>48.000 dólares</strong> y la criptomoneda de privacidad <strong>Zcash (ZEC)</strong> subió más de un <strong>25%</strong> al final de la tarde del martes 22 de diciembre de 2026, después de que el laboratorio de inteligencia artificial <strong>Anthropic</strong> publicara en GitHub un repositorio con notas de investigación criptográfica atribuidas a su modelo <strong>Claude</strong>.
+
+El repunte vespertino rompió una sesión tranquila. Según [Bitcoin Magazine](L3), Bitcoin pasó de <strong>45.502,09 dólares</strong> a las 15:24 ET a <strong>48.336,82 dólares</strong> a las 17:05 ET en [Coinbase](REF), un avance del <strong>6,2%</strong> hasta su mayor nivel desde el 13 de diciembre, acompañado de liquidaciones de posiciones cortas. [CoinDesk](L1) señaló un alza cercana al 5% en dos horas, mientras que los datos de 15 minutos de Kraken mostraron un máximo intradía de <strong>49.500 dólares</strong> antes de estabilizarse cerca de los 48.000. Zcash se movió aún más rápido: [The Block](L2) informó que ZEC saltó un 25% de unos <strong>600 a 750 dólares</strong> poco después de difundirse las notas, y en Kraken llegó a marcar <strong>843,21 dólares</strong> antes de moderarse hacia los 784.
+
+!takeaways
+- Anthropic publicó crypto-notes en GitHub a las 13:49 ET del 22 de diciembre de 2026: 222 notas de trabajo firmadas "By Claude" sobre matemáticas y criptografía.
+- Bitcoin subió un 6,2% de 45.502 a 48.337 dólares en Coinbase (alcanzando 49.500 en Kraken), mientras Zcash saltó un 25% de 600 a 750 dólares y tocó 843,21 en Kraken.
+- La Nota 000011 analiza una propuesta poscuántica de Bitcoin del 7 de diciembre de Antoine Poinsot y nueve colaboradores, advirtiendo sobre un bloqueo en canales de pago y una laguna en la regla "Tripwire" (los desarrolladores ya eliminaron Tripwire el 17 de diciembre).
+- Otra entrada describió a Zcash como "quizá la criptografía más sofisticada jamás desplegada" y probó 12 libros experimentales poscuánticos de Zcash.
+- Anthropic no vinculó la publicación con los precios y subrayó que se trata de "notas preliminares e ideas de trabajo", no de una actualización terminada.
+
+!figure:chart
+
+## Qué dicen realmente las notas de Claude sobre Bitcoin y Zcash
+
+Anthropic publicó el repositorio <strong>crypto-notes</strong> a las <strong>13:49 ET</strong> del martes con <strong>222 entradas</strong> de matemáticas y criptografía. [The Block](L2) señaló que Bitcoin y Zcash fueron las únicas criptomonedas mencionadas, y Anthropic presentó el material como una invitación a investigadores: "Al compartir estas ideas de trabajo sin pulir, esperamos impulsar el debate sobre criptografía."
+
+En el caso de Bitcoin, la <strong>Nota 000011</strong> revisa una propuesta del 7 de diciembre del desarrollador <strong>Antoine Poinsot</strong> y nueve colaboradores. Ese diseño permitiría que las salidas de transacción incluyan una firma cotidiana y una clave de respaldo resistente a computación cuántica. La revisión de Claude analizó cómo responderían las carteras y contratos, y advirtió sobre dos posibles fallos: desactivar las firmas cotidianas podría permitir congelar fondos en un canal de pago, y las carteras podrían eludir la regla "Tripwire" pensada para retirar firmas vulnerables. También estudió formas de reducir el espacio en bloque que requieren las firmas poscuánticas.
+
+En Zcash, los operadores destacaron el elogio de Claude a la arquitectura privada de la red, que permite verificar pagos blindados sin revelar remitente, destinatario ni monto. Claude la calificó como "quizá la criptografía más sofisticada jamás desplegada" y construyó <strong>12 versiones experimentales</strong> de un libro de Zcash para evaluar cómo resisten la privacidad y la escalabilidad bajo esquemas poscuánticos, advirtiendo que aún existen compromisos pendientes entre privacidad y seguridad.
+
+!mid_cta
+
+## Por qué las noticias cuánticas mueven el precio de las criptomonedas
+
+Para quienes empiezan, un salto del 6% en Bitcoin por un repositorio de IA en GitHub puede resultar sorprendente. El trasfondo tiene menos de tres semanas: a principios de diciembre, Anthropic y OpenAI revelaron que modelos de IA no publicados habían hallado debilidades en parte de las matemáticas que protegen internet. Ambas compañías informaron al gobierno de Estados Unidos, aclararon que no existía una amenaza inmediata para el público y respaldaron acelerar los estándares poscuánticos.
+
+!figure:card
+
+Esas advertencias pesaron sobre el mercado durante diciembre ante el temor de que futuros ordenadores cuánticos pudieran amenazar claves antiguas de Bitcoin antes de una actualización de la red. El lunes, la gestora <strong>Bitwise</strong> indicó que las probabilidades en Polymarket de una mejora cuántica en Bitcoin antes de finales de 2027 alcanzaron un récord del <strong>60%</strong>.
+
+El rebote del martes refleja lo sensible que está el mercado ante cualquier señal de avance práctico en ingeniería poscuántica, incluso cuando el detonante es solo una revisión preliminar. Como recordó [Bitcoin Magazine](L3), las notas de Anthropic no entregan una mejora terminada, y los desarrolladores de Bitcoin ya habían revisado el diseño del 7 de diciembre el <strong>17 de diciembre</strong> para retirar el mecanismo Tripwire analizado por Claude.
+
+!soft: Lee también nuestro informe sobre [la alianza poscuántica de Ethereum formada por Bitmine, BNY, Coinbase y Kraken](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026).
+
+!end_cta
+
+!disclosure
