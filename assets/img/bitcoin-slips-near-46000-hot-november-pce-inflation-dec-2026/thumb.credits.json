@@ -1,0 +1,16 @@
+{
+  "kind": "market-chart",
+  "generated": "2026-12-23T18:59Z",
+  "sources": [
+    {
+      "name": "Kraken public OHLC API (BTC/USD)",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+    },
+    {
+      "name": "U.S. Bureau of Economic Analysis (BEA) Nov. 2026 PCE release",
+      "license": "U.S. Government public domain",
+      "url": "https://www.bea.gov/"
+    }
+  ]
+}
