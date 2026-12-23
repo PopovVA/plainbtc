@@ -1,0 +1,46 @@
+title: Les développeurs d'Ethereum choisissent PQ Orbit comme fonction phare de la mise à jour Izar pour protéger les validateurs des attaques quantiques
+page_title: Les développeurs d'Ethereum choisissent PQ Orbit pour la mise à jour post-quantique Izar
+description: Les développeurs principaux d'Ethereum ont choisi PQ Orbit, une proposition d'Ethlabs, comme fonction de consensus phare de la mise à jour Izar le 22 décembre 2026. Elle remplacerait les signatures BLS des validateurs par leanXMSS, résistant à l'informatique quantique, les plus grands validateurs votant à chaque époque.
+og_description: Les développeurs d'Ethereum ont sélectionné PQ Orbit pour la mise à jour Izar, qui remplace les signatures BLS des validateurs par des signatures leanXMSS fondées sur le hachage environ 23 fois plus grandes, tandis que les plus petits validateurs tournent dans une orbite échantillonnée.
+label: Sécurité
+summary: Les développeurs principaux d'Ethereum ont sélectionné PQ Orbit, une proposition d'Ethlabs, comme fonction de consensus phare de la prochaine mise à jour Izar, orientant les validateurs vers des signatures résistantes à l'informatique quantique, tandis que les petits stakers pourraient voir des récompenses plus irrégulières.
+===
+
+Les développeurs principaux d'<strong>Ethereum</strong> ont choisi <strong>PQ Orbit</strong> comme fonction phare de la couche de consensus de la prochaine mise à jour <strong>Izar</strong>, un changement destiné à protéger les validateurs du réseau contre de futurs ordinateurs quantiques. La décision a été prise lors de l'appel All Core Devs Consensus du mardi 22 décembre 2026, selon [Cointelegraph](L1).
+
+PQ Orbit a été développé par le groupe de recherche <strong>Ethlabs</strong>. Il remplacerait les signatures <strong>BLS</strong> actuelles des validateurs d'Ethereum par <strong>leanXMSS</strong>, un schéma de signature fondé sur le hachage conçu pour résister aux attaques quantiques. Le problème est la taille : les signatures leanXMSS sont environ <strong>23 fois</strong> plus grandes que les signatures BLS, si bien que le dispositif limite le nombre de validateurs qui votent sur l'état de la chaîne à chaque époque, a rapporté [Cointelegraph](L1).
+
+!takeaways
+- Les développeurs d'Ethereum ont sélectionné PQ Orbit comme fonction de consensus phare de la mise à jour Izar lors de l'appel All Core Devs Consensus de mardi.
+- PQ Orbit, conçu par Ethlabs, remplacerait les signatures BLS des validateurs par leanXMSS, un schéma fondé sur le hachage conçu pour résister aux ordinateurs quantiques.
+- Les signatures leanXMSS sont environ 23 fois plus grandes que les signatures BLS, si bien que les attestations seraient plafonnées à environ 8 192 validateurs par époque.
+- Les plus grands validateurs formeraient un noyau votant à chaque époque, tandis que les plus petits tourneraient dans un groupe échantillonné appelé orbite.
+- Aucune date de mainnet n'a été fixée pour Izar, et la répartition des places entre validateurs du noyau et de l'orbite reste provisoire.
+
+!figure:card
+
+## Comment le noyau et l'orbite se partageraient les votes
+
+Selon [Crypto Briefing](L2), les attestations seraient plafonnées à environ <strong>8 192 validateurs par époque</strong>. Ce groupe se divise en un <strong>noyau</strong> composé des plus grands détenteurs et un échantillon tournant appelé <strong>orbite</strong>. Une version de travail attribue 7 168 places aux validateurs du noyau et 1 024 aux validateurs de l'orbite, tandis que les projets de spécification utilisent 6 144 places pour le noyau et 2 048 pour l'orbite. Les paramètres restent provisoires.
+
+Seuls les votes du noyau compteraient pour la <strong>finalité</strong>, le moment où un bloc est considéré comme réglé et ne peut plus être annulé. Tous les validateurs pourraient toujours proposer des blocs, et le minimum de 32 ETH pour proposer des blocs reste inchangé. [CryptoSlate](L3) a expliqué début décembre que classer les places du noyau selon le stake permet au dispositif de placer davantage de stake derrière la finalité avec le même budget de signatures.
+
+!figure:seats
+
+## Ce que cela pourrait signifier pour les petits stakers
+
+Comme les plus petits validateurs n'émettraient pas d'attestation à chaque époque, des développeurs ont exprimé lors de l'appel la crainte que leurs récompenses de staking fluctuent davantage d'une période à l'autre. Ethlabs a indiqué que les validateurs gagneraient en moyenne les mêmes récompenses qu'aujourd'hui. [Crypto Briefing](L2) a rapporté que les validateurs de l'orbite recevraient des récompenses plus élevées lorsqu'ils sont sélectionnés, afin que leur revenu attendu reste à peu près aligné sur celui des plus grands opérateurs sur la durée.
+
+Personne ne s'est opposé lors de l'appel, et le président d'All Core Devs Consensus, <strong>Ben Edgington</strong>, a qualifié ce choix de « décision la plus facile qui soit », selon Crypto Briefing. PQ Orbit est présenté comme une étape intermédiaire pendant que les développeurs travaillent sur <strong>leanVM</strong>, un système destiné à regrouper de nombreuses signatures et à permettre une participation plus large des validateurs. Ethlabs a présenté la proposition le 10 décembre comme la « voie la plus rapide connue » pour sécuriser la couche de consensus d'Ethereum, avec le premier trimestre 2027 comme objectif, mais un développeur a mis en doute ce calendrier et suggéré plutôt un lancement sur le mainnet fin avril ou début mai. Izar doit suivre la mise à jour Hegotá, et aucune date de mainnet n'a été fixée.
+
+Pour les débutants, il s'agit de rouages internes du protocole, et non de quelque chose qui change la façon d'acheter ou de détenir de l'ETH aujourd'hui. Les personnes qui achètent de l'ether sur des plateformes comme [Coinbase](REF) n'auraient rien à faire pour une mise à jour de consensus de ce type, mais le débat montre à quel point les grands réseaux prennent au sérieux la question quantique à long terme.
+
+!mid_cta
+
+La décision intervient dans une période chargée pour la planification de la sécurité d'Ethereum. Mardi, la société de trésorerie Ethereum Bitmine a annoncé une Alliance institutionnelle post-quantique avec des dépositaires dont Coinbase, Kraken, BNY et BitGo, et le réseau Base de Coinbase a formé un groupe de travail post-quantique similaire avec 33 membres fondateurs la semaine dernière, a noté [Cointelegraph](L1).
+
+!soft: Lisez aussi notre article sur [Bitmine, BNY, Coinbase et Kraken qui forment une alliance post-quantique Ethereum](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026).
+
+!end_cta
+
+!disclosure

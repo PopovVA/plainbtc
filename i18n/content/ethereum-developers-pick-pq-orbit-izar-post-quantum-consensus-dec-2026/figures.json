@@ -1,0 +1,64 @@
+[
+  {
+    "id": "card",
+    "file": "card-ethereum-pq-orbit-izar-key-facts-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Fact card on Ethereum's PQ Orbit proposal for the Izar upgrade: leanXMSS signatures are about 23 times the size of BLS signatures, attestations are capped at about 8,192 validators per epoch, the core of largest validators votes every epoch and counts toward finality, smaller validators rotate through the orbit, and no mainnet date is set.",
+      "es": "Tarjeta con datos sobre la propuesta PQ Orbit de Ethereum para la actualización Izar: las firmas leanXMSS son unas 23 veces más grandes que las firmas BLS, las atestaciones se limitan a unos 8.192 validadores por época, el núcleo de los mayores validadores vota en cada época y cuenta para la finalidad, los validadores más pequeños rotan en la órbita y no hay fecha de mainnet fijada.",
+      "pt": "Cartão com dados sobre a proposta PQ Orbit do Ethereum para a atualização Izar: as assinaturas leanXMSS são cerca de 23 vezes maiores que as assinaturas BLS, as atestações são limitadas a cerca de 8.192 validadores por época, o núcleo dos maiores validadores vota em cada época e conta para a finalidade, validadores menores se revezam na órbita e nenhuma data de mainnet foi definida.",
+      "fr": "Fiche récapitulative de la proposition PQ Orbit d'Ethereum pour la mise à jour Izar : les signatures leanXMSS sont environ 23 fois plus grandes que les signatures BLS, les attestations sont plafonnées à environ 8 192 validateurs par époque, le noyau des plus grands validateurs vote à chaque époque et compte pour la finalité, les plus petits validateurs tournent dans l'orbite, et aucune date de mainnet n'est fixée.",
+      "de": "Datenkarte zum Ethereum-Vorschlag PQ Orbit für das Izar-Upgrade: leanXMSS-Signaturen sind etwa 23-mal größer als BLS-Signaturen, Attestierungen sind auf etwa 8.192 Validatoren pro Epoche begrenzt, der Kern der größten Validatoren stimmt in jeder Epoche ab und zählt für die Finalität, kleinere Validatoren rotieren im Orbit, und es ist kein Mainnet-Datum festgelegt.",
+      "ru": "Карточка с данными о предложении Ethereum PQ Orbit для обновления Izar: подписи leanXMSS примерно в 23 раза больше подписей BLS, число аттестаций ограничено примерно 8 192 валидаторами за эпоху, ядро крупнейших валидаторов голосует в каждой эпохе и учитывается для финализации, меньшие валидаторы чередуются в орбите, а дата запуска в основной сети не назначена.",
+      "tr": "Izar yükseltmesi için Ethereum'un PQ Orbit önerisine ilişkin bilgi kartı: leanXMSS imzaları BLS imzalarından yaklaşık 23 kat büyük, onaylar epoch başına yaklaşık 8.192 doğrulayıcıyla sınırlı, en büyük doğrulayıcılardan oluşan çekirdek her epoch'ta oy kullanıyor ve kesinleşme için sayılıyor, daha küçük doğrulayıcılar yörüngede dönüşümlü yer alıyor ve bir mainnet tarihi belirlenmedi.",
+      "id": "Kartu fakta tentang proposal PQ Orbit Ethereum untuk upgrade Izar: tanda tangan leanXMSS sekitar 23 kali lebih besar daripada tanda tangan BLS, atestasi dibatasi sekitar 8.192 validator per epoch, inti validator terbesar memberikan suara di setiap epoch dan dihitung untuk finalitas, validator yang lebih kecil bergiliran dalam orbit, dan belum ada tanggal mainnet yang ditetapkan.",
+      "ja": "Izarアップグレードに向けたイーサリアムのPQ Orbit提案に関するファクトカード：leanXMSS署名はBLS署名の約23倍の大きさ、アテステーションは1エポックあたり約8,192バリデーターに制限、最大規模のバリデーターからなるコアは毎エポック投票しファイナリティに数えられ、小規模なバリデーターはオービット内で持ち回り、メインネットの日程は未定。",
+      "ko": "Izar 업그레이드를 위한 이더리움의 PQ Orbit 제안에 관한 팩트 카드: leanXMSS 서명은 BLS 서명보다 약 23배 크고, 증명은 에포크당 약 8,192개 검증자로 제한되며, 가장 큰 검증자들로 구성된 코어는 매 에포크마다 투표하고 완결성에 반영되며, 작은 검증자는 오빗 안에서 순환하고, 메인넷 날짜는 정해지지 않았습니다."
+    },
+    "caption": {
+      "en": "Key facts about PQ Orbit, chosen as the headline consensus feature of Ethereum's Izar upgrade. Sources: Cointelegraph, Crypto Briefing, CryptoSlate (December 2026).",
+      "es": "Datos clave sobre PQ Orbit, elegida como función principal de consenso de la actualización Izar de Ethereum. Fuentes: Cointelegraph, Crypto Briefing, CryptoSlate (diciembre de 2026).",
+      "pt": "Principais fatos sobre o PQ Orbit, escolhido como recurso principal de consenso da atualização Izar do Ethereum. Fontes: Cointelegraph, Crypto Briefing, CryptoSlate (dezembro de 2026).",
+      "fr": "Faits clés sur PQ Orbit, choisi comme fonction de consensus phare de la mise à jour Izar d'Ethereum. Sources : Cointelegraph, Crypto Briefing, CryptoSlate (décembre 2026).",
+      "de": "Wichtige Fakten zu PQ Orbit, das als wichtigste Konsensfunktion des Izar-Upgrades von Ethereum gewählt wurde. Quellen: Cointelegraph, Crypto Briefing, CryptoSlate (Dezember 2026).",
+      "ru": "Ключевые факты о PQ Orbit, выбранном главной функцией консенсуса обновления Izar в Ethereum. Источники: Cointelegraph, Crypto Briefing, CryptoSlate (декабрь 2026 года).",
+      "tr": "Ethereum'un Izar yükseltmesinin ana konsensüs özelliği olarak seçilen PQ Orbit hakkında temel bilgiler. Kaynaklar: Cointelegraph, Crypto Briefing, CryptoSlate (Aralık 2026).",
+      "id": "Fakta utama tentang PQ Orbit, yang dipilih sebagai fitur konsensus utama upgrade Izar Ethereum. Sumber: Cointelegraph, Crypto Briefing, CryptoSlate (Desember 2026).",
+      "ja": "イーサリアムのIzarアップグレードの目玉となるコンセンサス機能に選ばれたPQ Orbitの主な事実。出典：Cointelegraph、Crypto Briefing、CryptoSlate（2026年12月）。",
+      "ko": "이더리움 Izar 업그레이드의 핵심 합의 기능으로 선택된 PQ Orbit의 주요 사실. 출처: Cointelegraph, Crypto Briefing, CryptoSlate (2026년 12월)."
+    }
+  },
+  {
+    "id": "seats",
+    "file": "chart-pq-orbit-core-orbit-seat-splits-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Diagram comparing two provisional PQ Orbit seat splits out of about 8,192 attesters per epoch: a working version with 7,168 core seats and 1,024 orbit seats, and draft EIP specifications with 6,144 core seats and 2,048 orbit seats. Each square represents 128 seats.",
+      "es": "Diagrama que compara dos repartos provisionales de plazas de PQ Orbit de unos 8.192 validadores que atestiguan por época: una versión de trabajo con 7.168 plazas del núcleo y 1.024 de la órbita, y borradores de especificación EIP con 6.144 plazas del núcleo y 2.048 de la órbita. Cada cuadrado representa 128 plazas.",
+      "pt": "Diagrama que compara duas divisões provisórias de vagas do PQ Orbit de cerca de 8.192 validadores por época: uma versão de trabalho com 7.168 vagas do núcleo e 1.024 da órbita, e rascunhos de especificação EIP com 6.144 vagas do núcleo e 2.048 da órbita. Cada quadrado representa 128 vagas.",
+      "fr": "Schéma comparant deux répartitions provisoires des places de PQ Orbit sur environ 8 192 validateurs attestant par époque : une version de travail avec 7 168 places pour le noyau et 1 024 pour l'orbite, et des projets de spécification EIP avec 6 144 places pour le noyau et 2 048 pour l'orbite. Chaque carré représente 128 places.",
+      "de": "Diagramm, das zwei vorläufige Sitzverteilungen von PQ Orbit bei etwa 8.192 attestierenden Validatoren pro Epoche vergleicht: eine Arbeitsversion mit 7.168 Kern-Sitzen und 1.024 Orbit-Sitzen sowie EIP-Spezifikationsentwürfe mit 6.144 Kern-Sitzen und 2.048 Orbit-Sitzen. Jedes Quadrat steht für 128 Sitze.",
+      "ru": "Диаграмма, сравнивающая два предварительных варианта распределения мест в PQ Orbit из примерно 8 192 валидаторов, аттестующих за эпоху: рабочий вариант с 7 168 местами ядра и 1 024 местами орбиты и черновики спецификаций EIP с 6 144 местами ядра и 2 048 местами орбиты. Каждый квадрат обозначает 128 мест.",
+      "tr": "Epoch başına onay veren yaklaşık 8.192 doğrulayıcı üzerinden PQ Orbit için iki geçici koltuk dağılımını karşılaştıran diyagram: 7.168 çekirdek ve 1.024 yörünge koltuğu olan bir çalışma sürümü ile 6.144 çekirdek ve 2.048 yörünge koltuğu olan taslak EIP spesifikasyonları. Her kare 128 koltuğu temsil eder.",
+      "id": "Diagram yang membandingkan dua pembagian kursi sementara PQ Orbit dari sekitar 8.192 validator yang melakukan atestasi per epoch: versi kerja dengan 7.168 kursi inti dan 1.024 kursi orbit, serta draf spesifikasi EIP dengan 6.144 kursi inti dan 2.048 kursi orbit. Setiap kotak mewakili 128 kursi.",
+      "ja": "1エポックあたり約8,192バリデーターがアテステーションを行う前提で、PQ Orbitの暫定的な議席配分2案を比較した図：コア7,168議席とオービット1,024議席の作業版、コア6,144議席とオービット2,048議席のEIP仕様草案。四角1つが128議席を表す。",
+      "ko": "에포크당 약 8,192개 검증자가 증명하는 것을 기준으로 PQ Orbit의 잠정적인 좌석 배분 두 가지를 비교한 도표: 코어 7,168석과 오빗 1,024석의 작업 버전, 코어 6,144석과 오빗 2,048석의 EIP 명세 초안. 사각형 하나는 128석을 나타냅니다."
+    },
+    "caption": {
+      "en": "Two provisional splits between core and orbit validator seats under PQ Orbit. Each square represents 128 seats. Source: Crypto Briefing (Dec. 23, 2026).",
+      "es": "Dos repartos provisionales entre plazas de validadores del núcleo y de la órbita en PQ Orbit. Cada cuadrado representa 128 plazas. Fuente: Crypto Briefing (23 de diciembre de 2026).",
+      "pt": "Duas divisões provisórias entre vagas de validadores do núcleo e da órbita no PQ Orbit. Cada quadrado representa 128 vagas. Fonte: Crypto Briefing (23 de dezembro de 2026).",
+      "fr": "Deux répartitions provisoires entre les places de validateurs du noyau et de l'orbite dans PQ Orbit. Chaque carré représente 128 places. Source : Crypto Briefing (23 décembre 2026).",
+      "de": "Zwei vorläufige Verteilungen zwischen Kern- und Orbit-Validator-Sitzen bei PQ Orbit. Jedes Quadrat steht für 128 Sitze. Quelle: Crypto Briefing (23. Dezember 2026).",
+      "ru": "Два предварительных варианта распределения мест валидаторов между ядром и орбитой в PQ Orbit. Каждый квадрат обозначает 128 мест. Источник: Crypto Briefing (23 декабря 2026 года).",
+      "tr": "PQ Orbit kapsamında çekirdek ve yörünge doğrulayıcı koltukları arasında iki geçici dağılım. Her kare 128 koltuğu temsil eder. Kaynak: Crypto Briefing (23 Aralık 2026).",
+      "id": "Dua pembagian sementara antara kursi validator inti dan orbit dalam PQ Orbit. Setiap kotak mewakili 128 kursi. Sumber: Crypto Briefing (23 Desember 2026).",
+      "ja": "PQ Orbitにおけるコアとオービットのバリデーター議席の暫定的な配分2案。四角1つが128議席を表す。出典：Crypto Briefing（2026年12月23日）。",
+      "ko": "PQ Orbit에서 코어와 오빗 검증자 좌석 사이의 잠정적인 배분 두 가지. 사각형 하나는 128석을 나타냅니다. 출처: Crypto Briefing (2026년 12월 23일)."
+    }
+  }
+]

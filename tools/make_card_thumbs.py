@@ -8804,7 +8804,119 @@ def thumb_circle_300m_variational_arc_dec22():
         {"file": "The Block Dec 22 2026 Circle Variational Arc report", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579", "credit": "The Block"},
     ], "note": "Editorial fintech deal blueprint graphic by PlainBTC from cited sources."}
 
+def thumb_paribu_hot_wallet_dec23():
+    """Warm cream and burgundy incident board with a 12-minute clock motif:
+    Paribu says hackers stole about $13.6M from hot wallets in 12 minutes."""
+    base = gradient_bg(top=(253, 247, 240), bottom=(244, 231, 222))
+    d = Draw(base)
+    ink = (38, 26, 30); mut = (112, 92, 96); burg = (150, 28, 52); red = (206, 52, 64)
+    green = (22, 130, 92); amber = (196, 126, 20); white = (255, 252, 249)
+    d.rectangle([0, 0, 640, 6], fill=burg)
+    d.rounded_rectangle([24, 18, 236, 42], radius=12, fill=(250, 232, 226), outline=burg, width=1)
+    d.text((130, 30), "EXCHANGE SECURITY · DEC 23, 2026", font=font(FONT_B, 9), fill=burg, anchor="mm")
+    d.text((250, 24), "PARIBU HOT WALLETS · TURKEY", font=font(FONT_B, 10), fill=ink)
+
+    d.text((24, 52), "~$13.6M", font=font(FONT_B, 40), fill=red)
+    d.text((24, 102), "Stolen from Paribu hot wallets", font=font(FONT_B, 13), fill=ink)
+    d.text((24, 121), "39 unauthorized transactions · CEO Yasin Oral", font=font(FONT_R, 10), fill=mut)
+
+    rows = [
+        ("~$9.9M", "Still unmoved in 17 Ethereum wallets", amber),
+        ("Full cover", "Paribu says it will cover all losses", green),
+        ("Dec 23", "Withdrawals reopening: BTC, APT, SUI first", burg),
+    ]
+    for i, (a, b, col) in enumerate(rows):
+        y = 146 + i * 52
+        d.rounded_rectangle([24, y, 330, y + 44], radius=8, fill=white, outline=(226, 208, 200), width=1)
+        d.rectangle([24, y + 8, 29, y + 36], fill=col)
+        d.text((38, y + 22), a, font=font(FONT_B, 14), fill=col, anchor="lm")
+        d.text((124, y + 22), b, font=font(FONT_R, 10), fill=ink, anchor="lm")
+
+    # Clock motif: 12 minutes
+    cx, cy, r = 480, 172, 104
+    d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], fill=white, outline=(226, 208, 200), width=1)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=burg, width=3)
+    import math
+    for k in range(60):
+        ang = math.radians(k * 6 - 90)
+        r1 = r - (12 if k % 5 == 0 else 7)
+        d.line([(cx + r1 * math.cos(ang), cy + r1 * math.sin(ang)), (cx + (r - 3) * math.cos(ang), cy + (r - 3) * math.sin(ang))], fill=burg if k <= 12 else (214, 192, 184), width=2 if k % 5 == 0 else 1)
+    # highlighted wedge from 12 to 12 minutes (72 degrees)
+    d.pieslice([cx - r + 14, cy - r + 14, cx + r - 14, cy + r - 14], start=-90, end=-18, fill=(250, 214, 208))
+    d.line([(cx, cy), (cx, cy - r + 20)], fill=ink, width=4)
+    a2 = math.radians(-18)
+    d.line([(cx, cy), (cx + (r - 24) * math.cos(a2), cy + (r - 24) * math.sin(a2))], fill=red, width=4)
+    d.ellipse([cx - 6, cy - 6, cx + 6, cy + 6], fill=burg)
+    d.rounded_rectangle([cx - 62, cy + 30, cx + 62, cy + 62], radius=8, fill=burg)
+    d.text((cx, cy + 46), "12 MINUTES", font=font(FONT_B, 14), fill=white, anchor="mm")
+    d.text((cx, 300), "Then the security system blocked further requests", font=font(FONT_R, 9), fill=mut, anchor="mm")
+
+    d.text((24, 326), "Sources: Paribu statements via Cointelegraph, crypto.ro, Stalkchain (Dec. 22 to 23, 2026) · PlainBTC", font=font(FONT_R, 9), fill=mut)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Cointelegraph Dec 23 2026 Paribu $13.6M report", "license": "Facts cited", "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals", "credit": "Cointelegraph"},
+        {"file": "crypto.ro Dec 23 2026 Paribu report", "license": "Facts cited", "url": "https://crypto.ro/en/news/paribu-hackers-stole-13-6m-hot-wallets-12-minutes/", "credit": "crypto.ro"},
+    ], "note": "Editorial incident board with clock motif by PlainBTC from cited sources."}
+
+
+def thumb_pq_orbit_izar_dec23():
+    """Pale lavender orbital diagram: Ethereum developers pick PQ Orbit for the Izar upgrade."""
+    import math
+    base = gradient_bg(top=(246, 244, 255), bottom=(229, 225, 250))
+    d = Draw(base)
+    ink = (30, 27, 75); mut = (100, 98, 140); vio = (109, 70, 220); teal = (13, 148, 136); orng = (234, 120, 40)
+    white = (255, 255, 255)
+    d.rectangle([0, 0, 640, 6], fill=vio)
+    d.rounded_rectangle([24, 18, 214, 42], radius=12, fill=(232, 226, 255), outline=vio, width=1)
+    d.text((119, 30), "ETHEREUM · DEC 22, 2026 CALL", font=font(FONT_B, 9), fill=vio, anchor="mm")
+    d.text((228, 24), "IZAR UPGRADE · CONSENSUS LAYER", font=font(FONT_B, 10), fill=ink)
+
+    d.text((24, 52), "PQ Orbit", font=font(FONT_B, 38), fill=vio)
+    d.text((24, 100), "Chosen as Izar headline feature", font=font(FONT_B, 13), fill=ink)
+    d.text((24, 119), "BLS validator signatures to leanXMSS", font=font(FONT_R, 10), fill=mut)
+
+    # signature size bars
+    d.rounded_rectangle([24, 142, 330, 214], radius=8, fill=white, outline=(214, 208, 244), width=1)
+    d.text((36, 150), "SIGNATURE SIZE", font=font(FONT_B, 8), fill=vio)
+    d.text((36, 166), "BLS", font=font(FONT_B, 10), fill=ink)
+    d.rounded_rectangle([70, 165, 80, 177], radius=2, fill=teal)
+    d.text((86, 171), "1x", font=font(FONT_B, 9), fill=teal, anchor="lm")
+    d.text((36, 190), "leanXMSS", font=font(FONT_B, 10), fill=ink)
+    d.rounded_rectangle([92, 189, 92 + 10 * 17, 201], radius=2, fill=vio)
+    d.text((92 + 10 * 17 + 6, 195), "about 23x", font=font(FONT_B, 9), fill=vio, anchor="lm")
+
+    d.rounded_rectangle([24, 224, 330, 306], radius=8, fill=white, outline=(214, 208, 244), width=1)
+    d.text((36, 232), "WHO VOTES", font=font(FONT_B, 8), fill=vio)
+    d.text((36, 248), "About 8,192 attesters per epoch (cap)", font=font(FONT_B, 11), fill=ink)
+    d.text((36, 266), "Core: largest validators, every epoch", font=font(FONT_R, 10), fill=vio)
+    d.text((36, 284), "Orbit: smaller validators rotate in", font=font(FONT_R, 10), fill=orng)
+
+    # orbital diagram
+    cx, cy = 482, 176
+    d.ellipse([cx - 128, cy - 128, cx + 128, cy + 128], outline=(196, 186, 240), width=1)
+    d.ellipse([cx - 92, cy - 92, cx + 92, cy + 92], outline=orng, width=2)
+    d.ellipse([cx - 50, cy - 50, cx + 50, cy + 50], fill=(232, 226, 255), outline=vio, width=2)
+    d.text((cx, cy - 8), "CORE", font=font(FONT_B, 12), fill=vio, anchor="mm")
+    d.text((cx, cy + 9), "finality votes", font=font(FONT_R, 8), fill=ink, anchor="mm")
+    for k in range(14):
+        ang = math.radians(k * (360 / 14) - 90)
+        x = cx + 128 * math.cos(ang); y = cy + 128 * math.sin(ang)
+        d.ellipse([x - 4, y - 4, x + 4, y + 4], fill=(206, 200, 236))
+    for k in range(9):
+        ang = math.radians(k * 40 - 70)
+        x = cx + 92 * math.cos(ang); y = cy + 92 * math.sin(ang)
+        d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=orng if k % 2 == 0 else (248, 190, 140), outline=white, width=1)
+    d.text((cx, 318), "Orbit ring: rotating sample of smaller validators", font=font(FONT_R, 8), fill=mut, anchor="mm")
+
+    d.text((24, 330), "Sources: Cointelegraph, Crypto Briefing, CryptoSlate (December 2026) · Graphic by PlainBTC", font=font(FONT_R, 9), fill=mut)
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Cointelegraph Dec 23 2026 PQ Orbit report", "license": "Facts cited", "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade", "credit": "Cointelegraph"},
+        {"file": "Crypto Briefing Dec 23 2026 PQ Orbit report", "license": "Facts cited", "url": "https://cryptobriefing.com/ethereum-pq-orbit-izar-upgrade/", "credit": "Crypto Briefing"},
+    ], "note": "Editorial orbital diagram by PlainBTC from cited sources."}
+
+
 BUILDERS = {
+    "paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026": thumb_paribu_hot_wallet_dec23,
+    "ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026": thumb_pq_orbit_izar_dec23,
     "bitcoin-jumps-above-48000-zcash-surges-anthropic-claude-quantum-notes-dec-2026": thumb_btc_48k_zcash_anthropic_dec22,
     "circle-commits-300-million-variational-perpetual-futures-arc-dec-2026": thumb_circle_300m_variational_arc_dec22,
 

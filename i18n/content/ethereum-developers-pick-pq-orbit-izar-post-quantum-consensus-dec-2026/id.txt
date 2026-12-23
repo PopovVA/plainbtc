@@ -1,0 +1,46 @@
+title: Pengembang Ethereum memilih PQ Orbit sebagai fitur utama upgrade Izar untuk melindungi validator dari serangan kuantum
+page_title: Pengembang Ethereum memilih PQ Orbit untuk upgrade pascakuantum Izar
+description: Pengembang inti Ethereum memilih PQ Orbit, sebuah proposal dari Ethlabs, sebagai fitur konsensus utama upgrade Izar pada 22 Desember 2026. Proposal ini akan mengganti tanda tangan validator BLS dengan leanXMSS yang tahan kuantum, dengan validator yang lebih besar memberikan suara di setiap epoch.
+og_description: Pengembang Ethereum memilih PQ Orbit untuk upgrade Izar, mengganti tanda tangan validator BLS dengan tanda tangan leanXMSS berbasis hash yang sekitar 23 kali lebih besar, sementara validator yang lebih kecil bergiliran dalam orbit yang diambil sebagai sampel.
+label: Keamanan
+summary: Pengembang inti Ethereum memilih PQ Orbit, sebuah proposal dari Ethlabs, sebagai fitur konsensus utama upgrade Izar yang akan datang, membawa validator menuju tanda tangan tahan kuantum sementara staker kecil mungkin melihat imbalan yang lebih naik turun.
+===
+
+Pengembang inti <strong>Ethereum</strong> telah memilih <strong>PQ Orbit</strong> sebagai fitur utama lapisan konsensus dari upgrade <strong>Izar</strong> yang akan datang, sebuah perubahan yang dimaksudkan untuk melindungi validator jaringan dari komputer kuantum di masa depan. Keputusan itu diambil dalam panggilan All Core Devs Consensus pada Selasa, 22 Desember 2026, menurut [Cointelegraph](L1).
+
+PQ Orbit dikembangkan oleh kelompok riset <strong>Ethlabs</strong>. Proposal ini akan mengganti tanda tangan validator <strong>BLS</strong> Ethereum saat ini dengan <strong>leanXMSS</strong>, skema tanda tangan berbasis hash yang dirancang untuk tahan terhadap serangan kuantum. Kendalanya adalah ukuran: tanda tangan leanXMSS sekitar <strong>23 kali</strong> lebih besar daripada tanda tangan BLS, sehingga desain ini membatasi berapa banyak validator yang memberikan suara tentang status rantai di setiap epoch, lapor [Cointelegraph](L1).
+
+!takeaways
+- Pengembang Ethereum memilih PQ Orbit sebagai fitur konsensus utama upgrade Izar dalam panggilan All Core Devs Consensus pada hari Selasa.
+- PQ Orbit dari Ethlabs akan mengganti tanda tangan validator BLS dengan leanXMSS, skema berbasis hash yang dibuat untuk tahan terhadap komputer kuantum.
+- Tanda tangan leanXMSS sekitar 23 kali lebih besar daripada tanda tangan BLS, sehingga atestasi akan dibatasi sekitar 8.192 validator per epoch.
+- Validator terbesar akan membentuk inti yang memberikan suara di setiap epoch, sementara validator yang lebih kecil bergiliran dalam kelompok sampel yang disebut orbit.
+- Belum ada tanggal mainnet yang ditetapkan untuk Izar, dan pembagian kursi antara validator inti dan orbit masih bersifat sementara.
+
+!figure:card
+
+## Bagaimana inti dan orbit akan membagi suara
+
+Menurut [Crypto Briefing](L2), atestasi akan dibatasi sekitar <strong>8.192 validator per epoch</strong>. Kelompok itu terbagi menjadi <strong>inti</strong> yang terdiri dari pemegang stake terbesar dan sampel bergilir yang disebut <strong>orbit</strong>. Satu versi kerja memberikan 7.168 kursi kepada validator inti dan 1.024 kepada validator orbit, sementara draf spesifikasi menggunakan 6.144 kursi inti dan 2.048 kursi orbit. Parameternya masih bersifat sementara.
+
+Hanya suara inti yang akan dihitung untuk <strong>finalitas</strong>, yaitu titik ketika sebuah blok dianggap selesai dan tidak dapat dibatalkan. Setiap validator tetap dapat mengusulkan blok, dan minimum 32 ETH untuk mengusulkan blok tetap sama. [CryptoSlate](L3) menjelaskan pada awal Desember bahwa mengurutkan kursi inti berdasarkan stake memungkinkan desain ini menempatkan lebih banyak stake di balik finalitas dengan anggaran tanda tangan yang sama.
+
+!figure:seats
+
+## Apa artinya bagi staker kecil
+
+Karena validator yang lebih kecil tidak akan melakukan atestasi di setiap epoch, para pengembang menyampaikan kekhawatiran dalam panggilan tersebut bahwa imbalan staking mereka bisa lebih berfluktuasi dari satu periode ke periode berikutnya. Ethlabs mengatakan validator akan memperoleh imbalan rata-rata yang sama seperti saat ini. [Crypto Briefing](L2) melaporkan bahwa validator orbit akan memperoleh imbalan lebih tinggi saat terpilih, sehingga pendapatan yang diharapkan tetap kira-kira setara dengan operator yang lebih besar dari waktu ke waktu.
+
+Tidak ada yang keberatan dalam panggilan tersebut, dan ketua All Core Devs Consensus <strong>Ben Edgington</strong> menggambarkan pilihan itu sebagai "keputusan termudah yang pernah ada", menurut Crypto Briefing. PQ Orbit digambarkan sebagai langkah sementara sementara para pengembang mengerjakan <strong>leanVM</strong>, sistem yang dimaksudkan untuk menggabungkan banyak tanda tangan dan memungkinkan partisipasi validator yang lebih luas. Ethlabs mempresentasikan proposal itu pada 10 Desember sebagai "jalur tercepat yang diketahui" untuk mengamankan lapisan konsensus Ethereum, dengan target kuartal pertama 2027, tetapi seorang pengembang mempertanyakan waktu tersebut dan menyarankan peluncuran mainnet pada akhir April atau awal Mei. Izar dijadwalkan menyusul upgrade Hegotá, dan belum ada tanggal mainnet yang ditetapkan.
+
+Bagi pemula, ini adalah urusan internal protokol, bukan sesuatu yang mengubah cara Anda membeli atau menyimpan ETH saat ini. Orang yang membeli ether di bursa seperti [Coinbase](REF) tidak perlu melakukan apa pun untuk upgrade konsensus seperti ini, tetapi perdebatan ini menunjukkan betapa seriusnya jaringan besar menanggapi pertanyaan kuantum jangka panjang.
+
+!mid_cta
+
+Keputusan ini datang di tengah masa sibuk perencanaan keamanan Ethereum. Pada hari Selasa, perusahaan treasury Ethereum Bitmine mengumumkan Aliansi Institusional Pascakuantum bersama kustodian termasuk Coinbase, Kraken, BNY, dan BitGo, dan jaringan Base milik Coinbase membentuk kelompok kerja pascakuantum serupa dengan 33 anggota pendiri minggu lalu, catat [Cointelegraph](L1).
+
+!soft: Baca juga liputan kami tentang [Bitmine, BNY, Coinbase, dan Kraken yang membentuk aliansi pascakuantum Ethereum](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026).
+
+!end_cta
+
+!disclosure

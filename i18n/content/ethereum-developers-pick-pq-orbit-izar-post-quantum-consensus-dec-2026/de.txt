@@ -1,0 +1,46 @@
+title: Ethereum-Entwickler wählen PQ Orbit als Hauptfunktion des Izar-Upgrades, um Validatoren vor Quantenangriffen zu schützen
+page_title: Ethereum-Entwickler wählen PQ Orbit für das Post-Quanten-Upgrade Izar
+description: Die Core-Entwickler von Ethereum wählten am 22. Dezember 2026 PQ Orbit, einen Vorschlag von Ethlabs, als wichtigste Konsensfunktion des Izar-Upgrades. Es würde BLS-Validator-Signaturen durch quantenresistentes leanXMSS ersetzen, wobei größere Validatoren in jeder Epoche abstimmen.
+og_description: Ethereum-Entwickler wählten PQ Orbit für das Izar-Upgrade, das BLS-Validator-Signaturen durch hashbasierte leanXMSS-Signaturen ersetzt, die etwa 23-mal größer sind, während kleinere Validatoren in einer Stichproben-Orbit rotieren.
+label: Sicherheit
+summary: Die Core-Entwickler von Ethereum wählten PQ Orbit, einen Vorschlag von Ethlabs, als wichtigste Konsensfunktion des kommenden Izar-Upgrades und bringen Validatoren damit in Richtung quantenresistenter Signaturen, während kleinere Staker schwankendere Belohnungen sehen könnten.
+===
+
+Die Core-Entwickler von <strong>Ethereum</strong> haben <strong>PQ Orbit</strong> als wichtigste Funktion der Konsensschicht des kommenden <strong>Izar</strong>-Upgrades gewählt, eine Änderung, die die Validatoren des Netzwerks vor künftigen Quantencomputern schützen soll. Die Entscheidung fiel während des All Core Devs Consensus Calls am Dienstag, dem 22. Dezember 2026, berichtet [Cointelegraph](L1).
+
+PQ Orbit wurde von der Forschungsgruppe <strong>Ethlabs</strong> entwickelt. Es würde die aktuellen <strong>BLS</strong>-Validator-Signaturen von Ethereum durch <strong>leanXMSS</strong> ersetzen, ein hashbasiertes Signaturverfahren, das Quantenangriffen standhalten soll. Der Haken ist die Größe: leanXMSS-Signaturen sind etwa <strong>23-mal</strong> größer als BLS-Signaturen, deshalb begrenzt das Design, wie viele Validatoren in jeder Epoche über den Zustand der Chain abstimmen, berichtete [Cointelegraph](L1).
+
+!takeaways
+- Ethereum-Entwickler wählten PQ Orbit beim All Core Devs Consensus Call am Dienstag als wichtigste Konsensfunktion des Izar-Upgrades.
+- PQ Orbit von Ethlabs würde BLS-Validator-Signaturen durch leanXMSS ersetzen, ein hashbasiertes Verfahren, das Quantencomputern standhalten soll.
+- LeanXMSS-Signaturen sind etwa 23-mal so groß wie BLS-Signaturen, daher würden Attestierungen auf etwa 8.192 Validatoren pro Epoche begrenzt.
+- Die größten Validatoren würden einen Kern bilden, der in jeder Epoche abstimmt, während kleinere Validatoren durch eine Stichprobengruppe namens Orbit rotieren.
+- Für Izar wurde kein Mainnet-Datum festgelegt, und die Sitzverteilung zwischen Kern- und Orbit-Validatoren ist noch vorläufig.
+
+!figure:card
+
+## Wie sich Kern und Orbit die Stimmen teilen würden
+
+Laut [Crypto Briefing](L2) würden Attestierungen auf etwa <strong>8.192 Validatoren pro Epoche</strong> begrenzt. Diese Gruppe teilt sich in einen <strong>Kern</strong> der größten Stakeholder und eine rotierende Stichprobe namens <strong>Orbit</strong>. Eine Arbeitsversion gibt 7.168 Sitze an Kern-Validatoren und 1.024 an Orbit-Validatoren, während Spezifikationsentwürfe 6.144 Kern-Sitze und 2.048 Orbit-Sitze verwenden. Die Parameter bleiben vorläufig.
+
+Nur Stimmen des Kerns würden für die <strong>Finalität</strong> zählen, den Punkt, an dem ein Block als abgeschlossen gilt und nicht mehr rückgängig gemacht werden kann. Jeder Validator könnte weiterhin Blöcke vorschlagen, und das Minimum von 32 ETH für Blockvorschläge bleibt gleich. [CryptoSlate](L3) erklärte Anfang Dezember, dass die Sortierung der Kern-Sitze nach Stake es dem Design ermöglicht, mit demselben Signaturbudget mehr Stake hinter die Finalität zu stellen.
+
+!figure:seats
+
+## Was es für kleinere Staker bedeuten könnte
+
+Da kleinere Validatoren nicht in jeder Epoche attestieren würden, äußerten Entwickler im Call die Sorge, dass ihre Staking-Belohnungen von einem Zeitraum zum nächsten stärker schwanken könnten. Ethlabs sagte, Validatoren würden im Durchschnitt dieselben Belohnungen wie heute erhalten. [Crypto Briefing](L2) berichtete, dass Orbit-Validatoren bei Auswahl höhere Belohnungen erhalten würden, damit ihr erwartetes Einkommen über die Zeit ungefähr dem größerer Betreiber entspricht.
+
+Niemand im Call widersprach, und der Vorsitzende von All Core Devs Consensus, <strong>Ben Edgington</strong>, beschrieb die Wahl laut Crypto Briefing als die „einfachste Entscheidung überhaupt“. PQ Orbit wird als Zwischenschritt beschrieben, während Entwickler an <strong>leanVM</strong> arbeiten, einem System, das viele Signaturen bündeln und eine breitere Validator-Teilnahme ermöglichen soll. Ethlabs stellte den Vorschlag am 10. Dezember als den „schnellsten bekannten Weg“ vor, die Konsensschicht von Ethereum abzusichern, mit dem ersten Quartal 2027 als Ziel, doch ein Entwickler stellte diesen Zeitplan infrage und schlug stattdessen einen Mainnet-Start Ende April oder Anfang Mai vor. Izar soll auf das Hegotá-Upgrade folgen, und ein Mainnet-Datum wurde nicht festgelegt.
+
+Für Einsteiger ist das Protokolltechnik und nichts, was heute ändert, wie man ETH kauft oder hält. Wer Ether auf Börsen wie [Coinbase](REF) kauft, müsste für ein solches Konsens-Upgrade nichts tun, doch die Debatte zeigt, wie ernst große Netzwerke die langfristige Quantenfrage nehmen.
+
+!mid_cta
+
+Die Entscheidung fällt in eine geschäftige Phase der Sicherheitsplanung von Ethereum. Am Dienstag kündigte die Ethereum-Treasury-Firma Bitmine eine Post-Quantum Institutional Alliance mit Verwahrern wie Coinbase, Kraken, BNY und BitGo an, und Coinbases Netzwerk Base bildete vergangene Woche eine ähnliche Post-Quanten-Arbeitsgruppe mit 33 Gründungsmitgliedern, merkte [Cointelegraph](L1) an.
+
+!soft: Lesen Sie auch unseren Bericht darüber, wie [Bitmine, BNY, Coinbase und Kraken eine Ethereum-Post-Quanten-Allianz bilden](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026).
+
+!end_cta
+
+!disclosure

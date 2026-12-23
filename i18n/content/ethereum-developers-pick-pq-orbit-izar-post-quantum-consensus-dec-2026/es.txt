@@ -1,0 +1,46 @@
+title: Los desarrolladores de Ethereum eligen PQ Orbit como función principal de la actualización Izar para proteger a los validadores de ataques cuánticos
+page_title: Los desarrolladores de Ethereum eligen PQ Orbit para la actualización poscuántica Izar
+description: Los desarrolladores principales de Ethereum eligieron PQ Orbit, una propuesta de Ethlabs, como función principal de consenso de la actualización Izar el 22 de diciembre de 2026. Sustituiría las firmas BLS de los validadores por leanXMSS resistente a la computación cuántica, con los validadores más grandes votando en cada época.
+og_description: Los desarrolladores de Ethereum seleccionaron PQ Orbit para la actualización Izar, que sustituye las firmas BLS de los validadores por firmas leanXMSS basadas en hash unas 23 veces más grandes, mientras los validadores más pequeños rotan en una órbita muestreada.
+label: Seguridad
+summary: Los desarrolladores principales de Ethereum seleccionaron PQ Orbit, una propuesta de Ethlabs, como función principal de consenso de la próxima actualización Izar, llevando a los validadores hacia firmas resistentes a la computación cuántica mientras los pequeños stakers podrían ver recompensas más irregulares.
+===
+
+Los desarrolladores principales de <strong>Ethereum</strong> han elegido <strong>PQ Orbit</strong> como la función principal de la capa de consenso de la próxima actualización <strong>Izar</strong>, un cambio pensado para proteger a los validadores de la red frente a futuros ordenadores cuánticos. La decisión se tomó durante la llamada All Core Devs Consensus del martes 22 de diciembre de 2026, según [Cointelegraph](L1).
+
+PQ Orbit fue desarrollado por el grupo de investigación <strong>Ethlabs</strong>. Sustituiría las actuales firmas <strong>BLS</strong> de los validadores de Ethereum por <strong>leanXMSS</strong>, un esquema de firma basado en hash diseñado para resistir ataques cuánticos. El inconveniente es el tamaño: las firmas leanXMSS son unas <strong>23 veces</strong> más grandes que las firmas BLS, por lo que el diseño limita cuántos validadores votan sobre el estado de la cadena en cada época, informó [Cointelegraph](L1).
+
+!takeaways
+- Los desarrolladores de Ethereum seleccionaron PQ Orbit como función principal de consenso de la actualización Izar durante la llamada All Core Devs Consensus del martes.
+- PQ Orbit, de Ethlabs, sustituiría las firmas BLS de los validadores por leanXMSS, un esquema basado en hash creado para resistir ordenadores cuánticos.
+- Las firmas leanXMSS son unas 23 veces más grandes que las firmas BLS, por lo que las atestaciones se limitarían a unos 8.192 validadores por época.
+- Los validadores más grandes formarían un núcleo que vota en cada época, mientras los más pequeños rotan en un grupo muestreado llamado órbita.
+- No se ha fijado fecha de mainnet para Izar, y el reparto de plazas entre validadores del núcleo y de la órbita sigue siendo provisional.
+
+!figure:card
+
+## Cómo se repartirían los votos entre el núcleo y la órbita
+
+Según [Crypto Briefing](L2), las atestaciones se limitarían a unos <strong>8.192 validadores por época</strong>. Ese grupo se divide en un <strong>núcleo</strong> formado por los mayores participantes y una muestra rotatoria llamada <strong>órbita</strong>. Una versión de trabajo asigna 7.168 plazas a validadores del núcleo y 1.024 a validadores de la órbita, mientras que los borradores de especificación usan 6.144 plazas del núcleo y 2.048 de la órbita. Los parámetros siguen siendo provisionales.
+
+Solo los votos del núcleo contarían para la <strong>finalidad</strong>, el punto en el que un bloque se considera asentado y no puede revertirse. Todos los validadores podrían seguir proponiendo bloques, y el mínimo de 32 ETH para proponer bloques se mantiene igual. [CryptoSlate](L3) explicó a principios de diciembre que ordenar las plazas del núcleo por stake permite al diseño poner más stake detrás de la finalidad con el mismo presupuesto de firmas.
+
+!figure:seats
+
+## Qué podría significar para los pequeños stakers
+
+Como los validadores más pequeños no harían atestaciones en cada época, los desarrolladores plantearon en la llamada la preocupación de que sus recompensas de staking pudieran fluctuar más de un periodo a otro. Ethlabs dijo que los validadores ganarían en promedio las mismas recompensas que hoy. [Crypto Briefing](L2) informó de que los validadores de la órbita ganarían recompensas más altas cuando fueran seleccionados, de modo que sus ingresos esperados se mantengan aproximadamente en línea con los de los operadores más grandes a lo largo del tiempo.
+
+Nadie en la llamada se opuso, y el presidente de All Core Devs Consensus, <strong>Ben Edgington</strong>, describió la elección como la "decisión más fácil de la historia", según Crypto Briefing. PQ Orbit se describe como un paso intermedio mientras los desarrolladores trabajan en <strong>leanVM</strong>, un sistema pensado para agrupar muchas firmas y permitir una participación más amplia de validadores. Ethlabs presentó la propuesta el 10 de diciembre como el "camino más rápido conocido" para proteger la capa de consenso de Ethereum, con el primer trimestre de 2027 como objetivo, pero un desarrollador cuestionó ese plazo y sugirió en su lugar un lanzamiento en mainnet a finales de abril o principios de mayo. Izar está programada para seguir a la actualización Hegotá, y no se ha fijado fecha de mainnet.
+
+Para principiantes, esto es fontanería del protocolo y no algo que cambie cómo compras o guardas ETH hoy. Quienes compran ether en exchanges como [Coinbase](REF) no tendrían que hacer nada ante una actualización de consenso como esta, pero el debate muestra con qué seriedad las grandes redes se están tomando la cuestión cuántica a largo plazo.
+
+!mid_cta
+
+La decisión llega en un momento intenso para la planificación de seguridad de Ethereum. El martes, la empresa de tesorería de Ethereum Bitmine anunció una Alianza Institucional Poscuántica con custodios como Coinbase, Kraken, BNY y BitGo, y la red Base de Coinbase formó un grupo de trabajo poscuántico similar con 33 miembros fundadores la semana pasada, señaló [Cointelegraph](L1).
+
+!soft: Lee también nuestra cobertura de [Bitmine, BNY, Coinbase y Kraken formando una alianza poscuántica de Ethereum](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026).
+
+!end_cta
+
+!disclosure

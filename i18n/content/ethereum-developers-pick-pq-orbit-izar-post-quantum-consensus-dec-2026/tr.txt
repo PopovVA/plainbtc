@@ -1,0 +1,46 @@
+title: Ethereum geliştiricileri, doğrulayıcıları kuantum saldırılarından korumak için Izar yükseltmesinin ana özelliği olarak PQ Orbit'i seçti
+page_title: Ethereum geliştiricileri Izar kuantum sonrası yükseltmesi için PQ Orbit'i seçti
+description: Ethereum çekirdek geliştiricileri, 22 Aralık 2026'da Ethlabs'ın bir önerisi olan PQ Orbit'i Izar yükseltmesinin ana konsensüs özelliği olarak seçti. Bu, BLS doğrulayıcı imzalarını kuantum dirençli leanXMSS ile değiştirecek ve daha büyük doğrulayıcılar her epoch'ta oy kullanacak.
+og_description: Ethereum geliştiricileri Izar yükseltmesi için PQ Orbit'i seçti; BLS doğrulayıcı imzaları yaklaşık 23 kat daha büyük, hash tabanlı leanXMSS imzalarıyla değiştirilirken daha küçük doğrulayıcılar örneklenen bir yörüngede dönüşümlü yer alacak.
+label: Güvenlik
+summary: Ethereum çekirdek geliştiricileri, Ethlabs'ın bir önerisi olan PQ Orbit'i yaklaşan Izar yükseltmesinin ana konsensüs özelliği olarak seçti; bu, doğrulayıcıları kuantum dirençli imzalara taşırken küçük staker'lar daha dalgalı ödüller görebilir.
+===
+
+<strong>Ethereum</strong> çekirdek geliştiricileri, ağın doğrulayıcılarını gelecekteki kuantum bilgisayarlara karşı korumayı amaçlayan bir değişiklik olan <strong>PQ Orbit</strong>'i, yaklaşan <strong>Izar</strong> yükseltmesinin konsensüs katmanındaki ana özellik olarak seçti. [Cointelegraph](L1)'e göre karar, 22 Aralık 2026 Salı günkü All Core Devs Consensus görüşmesinde alındı.
+
+PQ Orbit, <strong>Ethlabs</strong> araştırma grubu tarafından geliştirildi. Ethereum'un mevcut <strong>BLS</strong> doğrulayıcı imzalarını, kuantum saldırılarına direnmek için tasarlanmış hash tabanlı bir imza şeması olan <strong>leanXMSS</strong> ile değiştirecek. Sorun boyut: leanXMSS imzaları BLS imzalarından yaklaşık <strong>23 kat</strong> daha büyük, bu yüzden tasarım her epoch'ta zincirin durumu hakkında oy kullanan doğrulayıcı sayısını sınırlıyor, diye aktardı [Cointelegraph](L1).
+
+!takeaways
+- Ethereum geliştiricileri, salı günkü All Core Devs Consensus görüşmesinde PQ Orbit'i Izar yükseltmesinin ana konsensüs özelliği olarak seçti.
+- Ethlabs'ın PQ Orbit'i, BLS doğrulayıcı imzalarını kuantum bilgisayarlara direnmek için tasarlanmış hash tabanlı bir şema olan leanXMSS ile değiştirecek.
+- LeanXMSS imzaları BLS imzalarının yaklaşık 23 katı büyüklüğünde, bu yüzden onaylar epoch başına yaklaşık 8.192 doğrulayıcıyla sınırlanacak.
+- En büyük doğrulayıcılar her epoch'ta oy kullanan bir çekirdek oluşturacak, daha küçük doğrulayıcılar ise yörünge adı verilen örneklenmiş bir grupta dönüşümlü yer alacak.
+- Izar için bir mainnet tarihi belirlenmedi ve çekirdek ile yörünge doğrulayıcıları arasındaki koltuk dağılımı hâlâ geçici.
+
+!figure:card
+
+## Çekirdek ve yörünge oyları nasıl paylaşacak
+
+[Crypto Briefing](L2)'e göre onaylar epoch başına yaklaşık <strong>8.192 doğrulayıcıyla</strong> sınırlanacak. Bu grup, en büyük paydaşlardan oluşan bir <strong>çekirdek</strong> ile <strong>yörünge</strong> adı verilen dönüşümlü bir örnekleme ayrılıyor. Bir çalışma sürümü çekirdek doğrulayıcılara 7.168, yörünge doğrulayıcılarına 1.024 koltuk veriyor; taslak spesifikasyonlar ise 6.144 çekirdek ve 2.048 yörünge koltuğu kullanıyor. Parametreler geçici olmaya devam ediyor.
+
+Yalnızca çekirdek oyları <strong>kesinleşme</strong> için sayılacak; yani bir bloğun sonuçlanmış sayıldığı ve geri alınamayacağı nokta. Her doğrulayıcı yine blok önerebilecek ve blok önerileri için 32 ETH alt sınırı aynı kalıyor. [CryptoSlate](L3), aralık başında çekirdek koltuklarını stake'e göre sıralamanın, tasarımın aynı imza bütçesiyle kesinleşmenin arkasına daha fazla stake koymasını sağladığını açıkladı.
+
+!figure:seats
+
+## Küçük staker'lar için ne anlama gelebilir
+
+Daha küçük doğrulayıcılar her epoch'ta onay vermeyeceği için geliştiriciler görüşmede, staking ödüllerinin bir dönemden diğerine daha fazla dalgalanabileceği yönünde endişelerini dile getirdi. Ethlabs, doğrulayıcıların ortalama olarak bugünküyle aynı ödülleri kazanacağını söyledi. [Crypto Briefing](L2), yörünge doğrulayıcılarının seçildiklerinde daha yüksek ödül kazanacağını, böylece beklenen gelirlerinin zaman içinde büyük operatörlerle kabaca aynı düzeyde kalacağını bildirdi.
+
+Görüşmede kimse itiraz etmedi ve All Core Devs Consensus başkanı <strong>Ben Edgington</strong>, Crypto Briefing'e göre bu seçimi "şimdiye kadarki en kolay karar" olarak nitelendirdi. PQ Orbit, geliştiriciler birçok imzayı bir araya getirmeyi ve daha geniş doğrulayıcı katılımını sağlamayı amaçlayan bir sistem olan <strong>leanVM</strong> üzerinde çalışırken bir ara adım olarak tanımlanıyor. Ethlabs öneriyi 10 Aralık'ta Ethereum'un konsensüs katmanını güvenceye almanın "bilinen en hızlı yolu" olarak sundu ve 2027'nin ilk çeyreğini hedefledi, ancak bir geliştirici bu zamanlamayı sorguladı ve bunun yerine nisan sonu ya da mayıs başında bir mainnet lansmanı önerdi. Izar'ın Hegotá yükseltmesini takip etmesi planlanıyor ve bir mainnet tarihi belirlenmedi.
+
+Yeni başlayanlar için bu, bugün ETH alma veya tutma şeklinizi değiştiren bir şey değil, protokolün iç işleyişiyle ilgili bir konu. [Coinbase](REF) gibi borsalardan ether alan kişilerin böyle bir konsensüs yükseltmesi için bir şey yapması gerekmeyecek, ancak bu tartışma büyük ağların uzun vadeli kuantum sorusunu ne kadar ciddiye aldığını gösteriyor.
+
+!mid_cta
+
+Karar, Ethereum güvenlik planlaması açısından yoğun bir döneme denk geliyor. Salı günü Ethereum hazine şirketi Bitmine, Coinbase, Kraken, BNY ve BitGo gibi saklayıcılarla bir Kuantum Sonrası Kurumsal İttifak duyurdu ve Coinbase'in Base ağı geçen hafta 33 kurucu üyeyle benzer bir kuantum sonrası çalışma grubu oluşturdu, diye belirtti [Cointelegraph](L1).
+
+!soft: Ayrıca [Bitmine, BNY, Coinbase ve Kraken'in Ethereum kuantum sonrası ittifakı kurması](/articles/bitmine-bny-coinbase-kraken-form-ethereum-post-quantum-alliance-dec-2026) hakkındaki haberimizi okuyun.
+
+!end_cta
+
+!disclosure
