@@ -1,0 +1,51 @@
+title: La police de Singapour et Tether récupèrent 3,84 millions de dollars en USDT volés en six heures
+page_title: Police de Singapour et Tether récupèrent 3,84 M$ en USDT en 6 heures
+description: La police de Singapour et Tether ont récupéré 3 837 149 USDT (environ 3,84 millions de dollars, soit 96 % d'un vol de 4 millions) en six heures, alors que Tether indique avoir gelé plus de 3,7 milliards de dollars d'actifs illicites en 2026.
+og_description: Le Cyber Command de la police de Singapour et Tether ont récupéré 3 837 149 USDT (~3,84 M$, ~96 % des pertes) en six heures après un vol crypto de 4 M$.
+label: Sécurité
+summary: La police de Singapour a annoncé le 24 décembre 2026 que son Cyber Command a collaboré avec l'émetteur de stablecoin Tether pour récupérer 3 837 149 USDT (environ 3,84 millions de dollars) dans les six heures suivant le signalement d'un vol, protégeant près de 96 % des 4 millions dérobés.
+===
+
+La police de Singapour (SPF) a annoncé le jeudi 24 décembre 2026 que les enquêteurs de son Cyber Command ont collaboré avec l'émetteur de stablecoin Tether pour récupérer <strong>3 837 149 USDT</strong>, d'une valeur d'environ <strong>3,84 millions de dollars</strong>, dans les six heures ayant suivi le signalement d'un vol.
+
+Dans un [communiqué officiel](L1) publié à 9 h 45 heure de Singapour, la police a indiqué que cette intervention rapide a permis de sauvegarder environ <strong>96 %</strong> des pertes déclarées par la victime et d'empêcher toute nouvelle dispersion des fonds. [Tether](L2) a confirmé l'opération conjointe dans un communiqué distinct, et le dossier a également été relayé par [Cointelegraph](L3) et [CryptoGazette](L4).
+
+!takeaways
+- Le Cyber Command de la police de Singapour et Tether ont récupéré 3 837 149 USDT (~3,84 millions de dollars), soit environ 96 % d'un vol estimé à 4 millions.
+- La récupération s'est déroulée dans les six heures suivant le signalement du 25 novembre 2026 concernant un accès non autorisé à un système de gestion crypto.
+- Les enquêteurs ont retracé les actifs volés à travers plusieurs portefeuilles et réseaux avant de constater leur conversion en USDT dans une seule adresse.
+- Tether indique avoir gelé plus de 3,7 milliards de dollars d'actifs illicites sur la seule année 2026 et plus de 7,4 milliards au total avec plus de 380 agences partenaires.
+
+## Comment le traçage et le gel ont abouti en six heures
+
+Selon la [police de Singapour](L1), l'affaire a débuté le 25 novembre 2026 lorsque les autorités ont reçu un signalement faisant état d'un accès non autorisé à un système de gestion de cryptomonnaies, entraînant le transfert frauduleux d'environ <strong>4 millions de dollars</strong> d'actifs numériques depuis les portefeuilles de la victime. La police n'a précisé ni l'identité de la victime ni d'éventuelles arrestations.
+
+Les agents du Cyber Command ont immédiatement retracé les mouvements de fonds sur plusieurs portefeuilles et blockchains. Ils ont établi que les cryptomonnaies volées avaient été converties en <strong>USDT</strong>, le stablecoin indexé sur le dollar émis par Tether, puis regroupées dans un seul portefeuille.
+
+Cette consolidation a offert un levier direct aux enquêteurs. Contrairement au Bitcoin, USDT est émis par un acteur centralisé capable de geler des jetons détenus sur une adresse liée à une infraction avérée et de faciliter leur restitution par réémission. En coordination avec Tether, la police a récupéré 3 837 149 USDT en six heures.
+
+!figure:timeline_recovery
+
+## Plus de 3,7 milliards de dollars gelés par Tether en 2026
+
+Dans son [communiqué du 24 décembre](L2), le PDG de Tether, Paolo Ardoino, a souligné l'efficacité combinée de la transparence des blockchains et de l'intervention de l'émetteur. « Dans ce cas précis, en six heures, notre collaboration avec la police de Singapour a permis de récupérer presque l'intégralité des fonds volés », a déclaré Paolo Ardoino. « La transparence des blockchains publiques, associée à la capacité de Tether d'intervenir rapidement, offre aux forces de l'ordre un outil puissant pour poursuivre les actifs volés et protéger les victimes. »
+
+Tether a également communiqué des chiffres plus larges sur sa coopération judiciaire. L'entreprise indique avoir gelé <strong>plus de 3,7 milliards de dollars</strong> d'actifs illicites en 2026, après un bilan du 14 décembre cité par [Cointelegraph](L3) faisant état de plus de 3 800 portefeuilles bloqués sur 12 mois. Au total, Tether a gelé <strong>plus de 7,4 milliards de dollars</strong> d'USDT liés principalement aux fraudes, vols et piratages, dont environ <strong>1,7 milliard</strong> restitué aux propriétaires légitimes et aux autorités.
+
+L'entreprise précise avoir coopéré avec plus de <strong>380 agences chargées de l'application de la loi</strong> dans <strong>76 pays</strong>, en appui à plus de 3 360 enquêtes, dont plus de 1 830 avec les autorités américaines.
+
+!mid_cta
+
+!figure:card_tether_stats
+
+## Quels enseignements pour les débutants
+
+Les récupérations quasi intégrales en quelques heures restent rares dans les vols de cryptomonnaies. Ici, deux éléments ont été déterminants : la rapidité du signalement par la victime et le regroupement des fonds dans un stablecoin centralisé sur une seule adresse.
+
+La police de Singapour recommande à toute personne suspectant une compromission de son portefeuille de porter plainte immédiatement et de conserver les identifiants de transaction et journaux numériques. Pour les débutants, la prévention demeure la meilleure protection : activer l'authentification à deux facteurs par application ou clé matérielle, conserver ses phrases de récupération hors ligne et privilégier des plateformes réglementées reconnues comme [Coinbase](REF).
+
+!soft: Lisez aussi notre récent article sécurité sur [la plateforme turque Paribu qui a repris les retraits après un vol de 13,6 millions de dollars](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026).
+
+!end_cta
+
+!disclosure

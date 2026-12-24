@@ -1,0 +1,51 @@
+title: La policía de Singapur y Tether recuperan 3,84 millones de dólares en USDT robados en seis horas
+page_title: Policía de Singapur y Tether recuperan 3,84M $ en USDT robados en 6 horas
+description: La Policía de Singapur y Tether recuperaron 3.837.149 USDT (unos 3,84 millones de dólares, el 96% de un robo de 4 millones) en seis horas tras la denuncia, mientras Tether informó haber congelado más de 3.700 millones en activos ilícitos en 2026.
+og_description: El Comando Cibernético de la Policía de Singapur y Tether recuperaron 3.837.149 USDT (~3,84M $, el 96% de las pérdidas) en seis horas tras un robo cripto de 4M $.
+label: Seguridad
+summary: La Policía de Singapur anunció el 24 de diciembre de 2026 que su Comando Cibernético colaboró con Tether para recuperar 3.837.149 USDT (unos 3,84 millones de dólares) en seis horas tras recibir una denuncia de robo, protegiendo cerca del 96% de los 4 millones sustraídos.
+===
+
+La Fuerza de Policía de Singapur (SPF) anunció el jueves 24 de diciembre de 2026 que agentes de su Comando Cibernético colaboraron con el emisor de stablecoins Tether para recuperar <strong>3.837.149 USDT</strong>, valorados en aproximadamente <strong>3,84 millones de dólares</strong>, en un plazo de seis horas desde que recibieron la denuncia del robo.
+
+En un [comunicado oficial](L1) publicado a las 9:45 hora de Singapur, la policía señaló que la rápida intervención salvaguardó alrededor del <strong>96%</strong> de las pérdidas denunciadas por la víctima e impidió que los fondos robados siguieran dispersándose. [Tether](L2) confirmó la operación conjunta en una nota separada, y medios como [Cointelegraph](L3) y [CryptoGazette](L4) también recogieron el caso.
+
+!takeaways
+- El Comando Cibernético de la Policía de Singapur y Tether recuperaron 3.837.149 USDT (~3,84 millones de dólares), cerca del 96% de un robo estimado en 4 millones.
+- La recuperación se completó en seis horas tras la denuncia del 25 de noviembre de 2026 por acceso no autorizado a un sistema de gestión de criptomonedas.
+- La policía rastreó los activos robados por múltiples billeteras y redes hasta descubrir que habían sido convertidos a USDT y agrupados en una sola dirección.
+- Tether informó haber congelado más de 3.700 millones de dólares en activos ilícitos solo en 2026 y más de 7.400 millones en total junto a más de 380 agencias policiales.
+
+## Cómo funcionó el rastreo y congelamiento en seis horas
+
+Según la [Policía de Singapur](L1), la investigación comenzó el 25 de noviembre de 2026 tras recibirse una denuncia de que alguien había accedido sin autorización a un sistema de gestión de criptomonedas y transferido unos <strong>4 millones de dólares</strong> en activos digitales desde las billeteras de la víctima. Las autoridades no revelaron la identidad de la víctima ni si hay personas detenidas.
+
+Los agentes del Comando Cibernético rastrearon de inmediato los movimientos a través de varias billeteras y redes blockchain. La investigación reveló que el atacante había convertido los activos robados a <strong>USDT</strong>, la stablecoin vinculada al dólar emitida por Tether, y los había consolidado en una única billetera.
+
+Esa concentración permitió una respuesta rápida. A diferencia de Bitcoin, que funciona sin un administrador central, USDT es emitido por una empresa que puede congelar tokens vinculados a delitos verificados y facilitar su devolución mediante reemisión. En coordinación directa con Tether, la policía recuperó 3.837.149 USDT en seis horas desde el reporte inicial.
+
+!figure:timeline_recovery
+
+## Tether supera los 3.700 millones de dólares congelados en 2026
+
+En su [comunicado del 24 de diciembre](L2), el director ejecutivo de Tether, Paolo Ardoino, destacó la combinación entre transparencia en cadena e intervención rápida. "En este caso, en seis horas, nuestra colaboración con la Policía de Singapur ayudó a recuperar casi la totalidad de los fondos robados", señaló Ardoino. "La transparencia de las blockchains públicas, combinada con la capacidad de Tether para intervenir con rapidez, brinda a las fuerzas del orden una herramienta poderosa para perseguir activos robados y proteger a las víctimas".
+
+Tether también compartió cifras de su labor global contra delitos financieros. La compañía afirmó haber congelado <strong>más de 3.700 millones de dólares</strong> en activos ilícitos solo durante 2026, tras un balance del 14 de diciembre citado por [Cointelegraph](L3) que registró más de 3.800 billeteras bloqueadas en los últimos 12 meses. En términos acumulados, Tether suma <strong>más de 7.400 millones de dólares</strong> en USDT congelados por fraudes, robos y ataques a plataformas, con aproximadamente <strong>1.700 millones</strong> devueltos a sus propietarios legítimos y autoridades.
+
+En total, Tether indicó haber colaborado con más de <strong>380 agencias policiales</strong> en <strong>76 países</strong>, apoyando más de 3.360 investigaciones, incluidas más de 1.830 con autoridades estadounidenses.
+
+!mid_cta
+
+!figure:card_tether_stats
+
+## Qué deben aprender los principiantes de este caso
+
+Las recuperaciones casi completas en cuestión de horas siguen siendo poco frecuentes en robos de criptomonedas, especialmente cuando los atacantes dividen los fondos rápidamente. Aquí influyeron dos factores clave: la víctima denunció el incidente sin demora y el atacante concentró el saldo en una stablecoin centralizada dentro de una sola dirección.
+
+La Policía de Singapur recomendó a cualquiera que sospeche que su billetera fue vulnerada presentar una denuncia de inmediato y conservar registros de transacciones, direcciones y pruebas digitales. Para los usuarios principiantes, la mejor protección sigue siendo la prevención: usar autenticación de dos factores con aplicación o llave de seguridad, guardar frases de recuperación sin conexión y comenzar en plataformas reguladas consolidadas como [Coinbase](REF).
+
+!soft: Lee también nuestro informe reciente de seguridad sobre [la plataforma turca Paribu tras el robo de 13,6 millones de dólares en su billetera caliente](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026).
+
+!end_cta
+
+!disclosure

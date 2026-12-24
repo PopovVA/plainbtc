@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart_etf_issuers",
+    "file": "chart-btc-etf-issuer-flows-dec-23-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Horizontal bar chart of Dec 23, 2026 US spot Bitcoin and Ether ETF flows by fund: BlackRock IBIT +$58.7M, Grayscale Mini BTC +$5.2M, Fidelity FBTC +$5.1M, Bitwise BITB +$3.3M, Invesco BTCO -$4.7M, ARK ARKB -$8.6M, Grayscale GBTC -$39.2M, and US spot Ether ETFs -$13.7M.",
+      "es": "Gráfico de barras horizontales de los flujos de ETF spot de Bitcoin y Ether en EE. UU. el 23 de diciembre de 2026: BlackRock IBIT +58,7 millones, Grayscale Mini BTC +5,2 millones, Fidelity FBTC +5,1 millones, Bitwise BITB +3,3 millones, Invesco BTCO -4,7 millones, ARK ARKB -8,6 millones, Grayscale GBTC -39,2 millones y ETF spot de Ether -13,7 millones de dólares.",
+      "pt": "Gráfico de barras horizontais dos fluxos dos ETFs spot de Bitcoin e Ether nos EUA em 23 de dezembro de 2026: BlackRock IBIT +US$ 58,7M, Grayscale Mini BTC +US$ 5,2M, Fidelity FBTC +US$ 5,1M, Bitwise BITB +US$ 3,3M, Invesco BTCO -US$ 4,7M, ARK ARKB -US$ 8,6M, Grayscale GBTC -US$ 39,2M e ETFs spot de Ether -US$ 13,7M.",
+      "fr": "Graphique en barres horizontales des flux des ETF spot Bitcoin et Ether américains le 23 décembre 2026 : BlackRock IBIT +58,7 M$, Grayscale Mini BTC +5,2 M$, Fidelity FBTC +5,1 M$, Bitwise BITB +3,3 M$, Invesco BTCO -4,7 M$, ARK ARKB -8,6 M$, Grayscale GBTC -39,2 M$ et ETF spot Ether -13,7 M$.",
+      "de": "Horizontales Balkendiagramm der US-Spot-Bitcoin- und Ether-ETF-Zuflüsse und Abflüsse am 23. Dezember 2026: BlackRock IBIT +58,7 Mio., Grayscale Mini BTC +5,2 Mio., Fidelity FBTC +5,1 Mio., Bitwise BITB +3,3 Mio., Invesco BTCO -4,7 Mio., ARK ARKB -8,6 Mio., Grayscale GBTC -39,2 Mio. und US-Spot-Ether-ETFs -13,7 Mio. Dollar.",
+      "ru": "Горизонтальная столбчатая диаграмма потоков спотовых ETF на биткоин и эфир в США за 23 декабря 2026 года: BlackRock IBIT +58,7 млн, Grayscale Mini BTC +5,2 млн, Fidelity FBTC +5,1 млн, Bitwise BITB +3,3 млн, Invesco BTCO -4,7 млн, ARK ARKB -8,6 млн, Grayscale GBTC -39,2 млн и спотовые ETF на эфир -13,7 млн долларов.",
+      "tr": "23 Aralık 2026 ABD spot Bitcoin ve Ether ETF fon akışları yatay çubuk grafiği: BlackRock IBIT +58,7M$, Grayscale Mini BTC +5,2M$, Fidelity FBTC +5,1M$, Bitwise BITB +3,3M$, Invesco BTCO -4,7M$, ARK ARKB -8,6M$, Grayscale GBTC -39,2M$ ve ABD spot Ether ETF'leri -13,7M$.",
+      "id": "Grafik batang horizontal arus ETF spot Bitcoin dan Ether AS pada 23 Desember 2026: BlackRock IBIT +$58,7 juta, Grayscale Mini BTC +$5,2 juta, Fidelity FBTC +$5,1 juta, Bitwise BITB +$3,3 juta, Invesco BTCO -$4,7 juta, ARK ARKB -$8,6 juta, Grayscale GBTC -$39,2 juta, dan ETF spot Ether -$13,7 juta.",
+      "ja": "2026年12月23日の米国現物ビットコイン・イーサETFのファンド別資金フロー横棒グラフ。BlackRock IBIT +5,870万ドル、Grayscale Mini +520万ドル、Fidelity FBTC +510万ドル、Bitwise BITB +330万ドル、Invesco BTCO -470万ドル、ARK ARKB -860万ドル、Grayscale GBTC -3,920万ドル、米国現物イーサETF -1,370万ドル。",
+      "ko": "2026년 12월 23일 미국 현물 비트코인 및 이더 ETF 펀드별 자금 흐름 가로 막대 차트: 블랙록 IBIT +5,870만 달러, 그레이스케일 미니 +520만 달러, 피델리티 FBTC +510만 달러, 비트와이즈 BITB +330만 달러, 인베스코 BTCO -470만 달러, ARK ARKB -860만 달러, 그레이스케일 GBTC -3,920만 달러, 미국 현물 이더 ETF -1,370만 달러."
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Farside Investors and The Block (Dec 23, 2026 US spot ETF flows; five Bitcoin ETFs reported $0 net flow)",
+      "es": "Gráfico: PlainBTC, datos: Farside Investors y The Block (flujos del 23 de dic. de 2026; cinco ETF de Bitcoin registraron 0 dólares netos)",
+      "pt": "Gráfico: PlainBTC, dados: Farside Investors e The Block (fluxos de 23 de dez. de 2026; cinco ETFs de Bitcoin registraram fluxo zero)",
+      "fr": "Graphique : PlainBTC, données : Farside Investors et The Block (flux du 23 déc. 2026 ; cinq ETF Bitcoin ont affiché un flux nul)",
+      "de": "Grafik: PlainBTC, Daten: Farside Investors und The Block (Zuflüsse vom 23. Dez. 2026; fünf Bitcoin-ETFs meldeten 0 Dollar Nettofluss)",
+      "ru": "График: PlainBTC, данные: Farside Investors и The Block (потоки за 23 декабря 2026 года; пять биткоин-ETF показали нулевой итог)",
+      "tr": "Grafik: PlainBTC, veriler: Farside Investors ve The Block (23 Aralık 2026 ABD spot ETF akışları; beş Bitcoin ETF'si 0 dolar net akış bildirdi)",
+      "id": "Grafik: PlainBTC, data: Farside Investors dan The Block (arus ETF spot AS 23 Des 2026; lima ETF Bitcoin mencatat arus bersih $0)",
+      "ja": "チャート：PlainBTC、データ：Farside InvestorsおよびThe Block（2026年12月23日の米国現物ETFフロー、5つのビットコインETFは純額ゼロ）",
+      "ko": "차트: PlainBTC, 데이터: Farside Investors 및 The Block (2026년 12월 23일 미국 현물 ETF 자금 흐름, 비트코인 ETF 5종은 순유출입 0달러)"
+    }
+  },
+  {
+    "id": "card_etf_summary",
+    "file": "card-btc-etf-reversal-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "card",
+    "alt": {
+      "en": "PlainBTC fact card summarizing Dec 23, 2026 US spot Bitcoin ETF flows: +$19.8M net inflow ending a two-day -$293.9M streak, BlackRock IBIT +$58.7M, other 11 funds -$38.9M led by GBTC -$39.2M, and -$274.1M week-to-date net flow.",
+      "es": "Tarjeta de datos de PlainBTC sobre los flujos de ETF spot de Bitcoin el 23 de diciembre de 2026: +19,8 millones netos tras dos días de salidas por 293,9 millones, BlackRock IBIT +58,7 millones, otros 11 fondos -38,9 millones y saldo semanal de -274,1 millones de dólares.",
+      "pt": "Cartão de dados PlainBTC resumindo os fluxos dos ETFs spot de Bitcoin em 23 de dezembro de 2026: entrada líquida de +US$ 19,8M encerrando dois dias de saídas de US$ 293,9M, BlackRock IBIT +US$ 58,7M, outros 11 fundos -US$ 38,9M e saldo semanal de -US$ 274,1M.",
+      "fr": "Fiche factuelle PlainBTC résumant les flux des ETF spot Bitcoin le 23 décembre 2026 : +19,8 M$ net mettant fin à deux jours de sorties de 293,9 M$, BlackRock IBIT +58,7 M$, autres 11 fonds -38,9 M$ et cumul hebdomadaire de -274,1 M$.",
+      "de": "PlainBTC-Faktenkarte zu den US-Spot-Bitcoin-ETF-Flüssen am 23. Dezember 2026: +19,8 Mio. Nettozufluss nach zwei Abflusstagen (-293,9 Mio.), BlackRock IBIT +58,7 Mio., übrige 11 Fonds -38,9 Mio. und Wochensaldo -274,1 Mio. Dollar.",
+      "ru": "Карточка фактов PlainBTC по потокам спотовых биткоин-ETF США за 23 декабря 2026 года: чистый приток +19,8 млн долларов после двух дней оттока на 293,9 млн, BlackRock IBIT +58,7 млн, остальные 11 фондов -38,9 млн и итог недели -274,1 млн долларов.",
+      "tr": "23 Aralık 2026 ABD spot Bitcoin ETF akışlarını özetleyen PlainBTC bilgi kartı: iki günlük -293,9M$ serisini bitiren +19,8M$ net giriş, BlackRock IBIT +58,7M$, diğer 11 fon -38,9M$ ve haftalık toplam -274,1M$.",
+      "id": "Kartu fakta PlainBTC yang merangkum arus ETF spot Bitcoin AS 23 Desember 2026: arus masuk bersih +$19,8 juta mengakhiri dua hari arus keluar -$293,9 juta, BlackRock IBIT +$58,7 juta, 11 dana lain -$38,9 juta, dan total mingguan -$274,1 juta.",
+      "ja": "2026年12月23日の米国現物ビットコインETFフローをまとめたPlainBTCファクトカード：2日間の2億9,390万ドル流出を止める+1,980万ドルの純流入、IBIT +5,870万ドル、他11ファンド -3,890万ドル、週間純額 -2億7,410万ドル。",
+      "ko": "2026년 12월 23일 미국 현물 비트코인 ETF 자금 흐름을 요약한 PlainBTC 팩트 카드: 2거래일 2억 9,390만 달러 유출을 끊은 순유입 +1,980만 달러, 블랙록 IBIT +5,870만 달러, 나머지 11개 펀드 -3,890만 달러, 주간 누적 -2억 7,410만 달러."
+    },
+    "caption": {
+      "en": "Graphic: PlainBTC, data: Farside Investors, Crypto.news, AltcoinBuzz, and Crypto Briefing (Dec 24, 2026)",
+      "es": "Gráfico: PlainBTC, datos: Farside Investors, Crypto.news, AltcoinBuzz y Crypto Briefing (24 de diciembre de 2026)",
+      "pt": "Gráfico: PlainBTC, dados: Farside Investors, Crypto.news, AltcoinBuzz e Crypto Briefing (24 de dezembro de 2026)",
+      "fr": "Graphique : PlainBTC, données : Farside Investors, Crypto.news, AltcoinBuzz et Crypto Briefing (24 décembre 2026)",
+      "de": "Grafik: PlainBTC, Daten: Farside Investors, Crypto.news, AltcoinBuzz und Crypto Briefing (24. Dezember 2026)",
+      "ru": "Графика: PlainBTC, данные: Farside Investors, Crypto.news, AltcoinBuzz и Crypto Briefing (24 декабря 2026 года)",
+      "tr": "Grafik: PlainBTC, veriler: Farside Investors, Crypto.news, AltcoinBuzz ve Crypto Briefing (24 Aralık 2026)",
+      "id": "Grafik: PlainBTC, data: Farside Investors, Crypto.news, AltcoinBuzz, dan Crypto Briefing (24 Desember 2026)",
+      "ja": "グラフィック：PlainBTC、データ：Farside Investors、Crypto.news、AltcoinBuzz、Crypto Briefing（2026年12月24日）",
+      "ko": "그래픽: PlainBTC, 데이터: Farside Investors, Crypto.news, AltcoinBuzz, Crypto Briefing (2026년 12월 24일)"
+    }
+  }
+]

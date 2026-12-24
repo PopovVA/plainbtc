@@ -8914,7 +8914,101 @@ def thumb_pq_orbit_izar_dec23():
     ], "note": "Editorial orbital diagram by PlainBTC from cited sources."}
 
 
+
+def thumb_us_spot_btc_etfs_ibit_dec24():
+    """Deep institutional slate-navy card: US spot Bitcoin ETFs +$19.8M net inflow led by BlackRock IBIT +$58.7M."""
+    base = gradient_bg(top=(11, 25, 44), bottom=(17, 34, 64))
+    d = Draw(base)
+    white = (255, 255, 255); ice = (191, 207, 226); green = (16, 185, 129); red = (244, 63, 94)
+    amber = (245, 158, 11); panel = (248, 250, 252); navy = (15, 23, 42); slate = (71, 85, 105)
+    d.rectangle([0, 0, 640, 6], fill=green)
+    d.rounded_rectangle([24, 18, 212, 40], radius=11, fill=(16, 56, 62), outline=green, width=1)
+    d.text((118, 29), "US SPOT BITCOIN ETFs · DEC 23", font=font(FONT_B, 8), fill=green, anchor="mm")
+    d.rounded_rectangle([506, 18, 616, 40], radius=11, fill=(30, 41, 59), outline=(71, 85, 105), width=1)
+    d.text((561, 29), "DEC 24, 2026", font=font(FONT_B, 8), fill=white, anchor="mm")
+    d.text((24, 52), "Bitcoin ETFs Return", font=font(FONT_B, 22), fill=white)
+    d.text((24, 78), "to Net Inflows", font=font(FONT_B, 22), fill=green)
+    d.text((24, 114), "DEC 23 NET FLOW (12 FUNDS)", font=font(FONT_B, 8), fill=ice)
+    d.text((24, 126), "+$19.8M", font=font(FONT_B, 34), fill=green)
+    d.text((24, 166), "Ends 2-day -$294M outflow streak", font=font(FONT_R, 9), fill=ice)
+    d.rounded_rectangle([24, 190, 256, 240], radius=8, fill=(22, 43, 77), outline=(46, 75, 120), width=1)
+    d.rectangle([32, 198, 36, 232], fill=green)
+    d.text((44, 197), "BLACKROCK IBIT", font=font(FONT_B, 8), fill=ice)
+    d.text((44, 211), "+$58.7M (biggest since Dec 9)", font=font(FONT_B, 11), fill=white)
+    d.rounded_rectangle([24, 248, 256, 296], radius=8, fill=(22, 43, 77), outline=(46, 75, 120), width=1)
+    d.rectangle([32, 256, 36, 288], fill=red)
+    d.text((44, 255), "GRAYSCALE GBTC", font=font(FONT_B, 8), fill=ice)
+    d.text((44, 269), "-$39.2M (other 11 funds -$38.9M)", font=font(FONT_B, 10), fill=white)
+    d.rounded_rectangle([24, 304, 256, 336], radius=8, fill=(36, 32, 20), outline=amber, width=1)
+    d.text((36, 320), "US Spot Ether ETFs: -$13.7M", font=font(FONT_B, 10), fill=amber, anchor="lm")
+    d.rounded_rectangle([274, 54, 616, 336], radius=10, fill=panel, outline=(203, 213, 225), width=1)
+    d.text((288, 66), "DEC 23 FLOWS BY ISSUER ($M)", font=font(FONT_B, 9), fill=navy)
+    zero_x = 456; scale = 2.05
+    d.line([(zero_x, 86), (zero_x, 316)], fill=navy, width=1)
+    rows = [("IBIT", 58.7, green), ("Mini BTC", 5.2, green), ("FBTC", 5.1, green), ("BITB", 3.3, green), ("BTCO", -4.7, red), ("ARKB", -8.6, red), ("GBTC", -39.2, red), ("ETH ETFs", -13.7, amber)]
+    for i, (lbl, val, col) in enumerate(rows):
+        cy = 100 + i * 28
+        if i == 7:
+            d.line([(288, cy - 13), (602, cy - 13)], fill=(203, 213, 225), width=1)
+            cy += 2
+        d.text((288, cy), lbl, font=font(FONT_B if i in (0, 6, 7) else FONT_R, 9), fill=navy, anchor="lm")
+        bw = max(4, int(abs(val) * scale))
+        if val >= 0:
+            d.rounded_rectangle([zero_x, cy - 7, zero_x + bw, cy + 7], radius=3, fill=col)
+            d.text((zero_x + bw + 5, cy), "+%.1f" % val, font=font(FONT_B, 8), fill=col, anchor="lm")
+        else:
+            d.rounded_rectangle([zero_x - bw, cy - 7, zero_x, cy + 7], radius=3, fill=col)
+            d.text((zero_x - bw - 5, cy), "%.1f" % val, font=font(FONT_B, 8), fill=col, anchor="rm")
+    d.text((288, 323), "Sources: Farside Investors, The Block", font=font(FONT_R, 8), fill=slate)
+    return base, {"sources": [
+        {"file": "AltcoinBuzz Dec 24 2026 ETF flows report", "license": "Facts cited", "url": "https://www.altcoinbuzz.io/bitcoin-etf-inflows-blackrock-ibit", "credit": "AltcoinBuzz / Farside Investors"},
+        {"file": "Crypto.news Dec 24 2026 ETF flows report", "license": "Facts cited", "url": "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/", "credit": "Crypto.news / Farside Investors"},
+    ], "note": "Editorial ETF flow card by PlainBTC from cited Farside Investors and The Block data."}
+
+def thumb_spf_tether_recovery_dec24():
+    """Bright mint-teal security card: Singapore Police Force & Tether recover $3.84M in stolen USDT in 6 hours."""
+    base = gradient_bg(top=(236, 250, 246), bottom=(212, 240, 232))
+    d = Draw(base)
+    ink = (15, 23, 42); slate = (71, 85, 105); teal = (13, 148, 136); teal_dk = (15, 118, 110)
+    red = (220, 38, 38); white = (255, 255, 255); bd = (153, 222, 212)
+    d.rectangle([0, 0, 640, 6], fill=teal)
+    d.rounded_rectangle([24, 18, 252, 40], radius=11, fill=(204, 242, 235), outline=teal, width=1)
+    d.text((138, 29), "SINGAPORE POLICE · TETHER", font=font(FONT_B, 8), fill=teal_dk, anchor="mm")
+    d.rounded_rectangle([488, 18, 616, 40], radius=11, fill=(254, 226, 226), outline=red, width=1)
+    d.text((552, 29), "6-HOUR RECOVERY", font=font(FONT_B, 8), fill=red, anchor="mm")
+    d.text((24, 50), "$3.84M in Stolen USDT Recovered", font=font(FONT_B, 24), fill=ink)
+    d.text((24, 80), "Singapore Cyber Command & Tether safeguard ~96% of $4M theft", font=font(FONT_R, 11), fill=slate)
+    metrics = [
+        (24, 104, 212, 182, "RECOVERED", "$3.84M", "3,837,149 USDT", teal),
+        (224, 104, 416, 182, "RESPONSE TIME", "6 Hours", "From Nov 25 report", red),
+        (428, 104, 616, 182, "TETHER 2026 FROZEN", "$3.7B+", "Illicit assets frozen", teal_dk),
+    ]
+    for x0, y0, x1, y1, k, v, sub, col in metrics:
+        d.rounded_rectangle([x0, y0, x1, y1], radius=9, fill=white, outline=bd, width=1)
+        d.rectangle([x0, y0, x1, y0 + 5], fill=col)
+        d.text((x0 + 12, y0 + 12), k, font=font(FONT_B, 8), fill=slate)
+        d.text((x0 + 12, y0 + 26), v, font=font(FONT_B, 24), fill=col)
+        d.text((x0 + 12, y0 + 58), sub, font=font(FONT_R, 9), fill=ink)
+    d.rounded_rectangle([24, 196, 616, 326], radius=10, fill=white, outline=bd, width=1)
+    d.text((38, 206), "RECOVERY SEQUENCE", font=font(FONT_B, 8), fill=teal_dk)
+    d.line([(86, 242), (554, 242)], fill=teal, width=3)
+    steps = [("1", "Report", "~$4M stolen", red), ("2", "Trace", "Cross-chain", teal_dk), ("3", "Locate", "1 USDT wallet", teal_dk), ("4", "Freeze", "96% saved", teal)]
+    for i, (num, title, sub, col) in enumerate(steps):
+        cx = 92 + i * 152
+        d.ellipse([cx - 14, 228, cx + 14, 256], fill=col, outline=white, width=2)
+        d.text((cx, 242), num, font=font(FONT_B, 11), fill=white, anchor="mm")
+        d.text((cx, 272), title, font=font(FONT_B, 12), fill=ink, anchor="mm")
+        d.text((cx, 290), sub, font=font(FONT_R, 9), fill=slate, anchor="mm")
+    d.text((24, 333), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 333), "Sources: Singapore Police Force, Tether (Dec 24, 2026)", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"file": "Singapore Police Force Dec 24 2026 release", "license": "Facts cited", "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_police_recover_more_than_usd_3.8_million_in_stolen_cryptocurrency_within_six_hours_through_close_collaboration_with_industry_partner_tether", "credit": "Singapore Police Force"},
+        {"file": "Tether Dec 24 2026 press release", "license": "Facts cited", "url": "https://tether.io/news/tether-assists-singapore-police-force-in-recovering-3-84-million-in-stolen-cryptocurrency-within-six-hours/", "credit": "Tether"},
+    ], "note": "Editorial security timeline card by PlainBTC from cited SPF and Tether statements."}
+
 BUILDERS = {
+    "us-spot-bitcoin-etfs-return-to-inflows-blackrock-ibit-dec-2026": thumb_us_spot_btc_etfs_ibit_dec24,
+    "singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026": thumb_spf_tether_recovery_dec24,
     "paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026": thumb_paribu_hot_wallet_dec23,
     "ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026": thumb_pq_orbit_izar_dec23,
     "bitcoin-jumps-above-48000-zcash-surges-anthropic-claude-quantum-notes-dec-2026": thumb_btc_48k_zcash_anthropic_dec22,
