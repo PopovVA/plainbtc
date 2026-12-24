@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart_btc",
+    "file": "chart-btc-7d-rebound-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "7-day Bitcoin price chart on Kraken from Dec 16 to Dec 24, 2026 showing a low near $43,737 and a Christmas Eve rebound to $48,381.",
+      "es": "Gráfico de 7 días del precio de Bitcoin en Kraken del 16 al 24 de diciembre de 2026, con un mínimo cerca de 43.737 dólares y un rebote en Nochebuena hasta 48.381 dólares.",
+      "pt": "Gráfico de 7 dias do preço do Bitcoin na Kraken de 16 a 24 de dezembro de 2026, mostrando mínima perto de US$ 43.737 e recuperação na véspera de Natal para US$ 48.381.",
+      "fr": "Graphique sur 7 jours du cours du Bitcoin sur Kraken du 16 au 24 décembre 2026 montrant un point bas près de 43 737 dollars et un rebond la veille de Noël à 48 381 dollars.",
+      "de": "7-Tage-Bitcoin-Kurschart auf Kraken vom 16. bis 24. Dezember 2026 mit einem Tief nahe 43.737 Dollar und einer Erholung an Heiligabend auf 48.381 Dollar.",
+      "ru": "Семидневный график цены биткоина на Kraken с 16 по 24 декабря 2026 года: минимум около 43 737 долларов и отскок в канун Рождества до 48 381 доллара.",
+      "tr": "16-24 Aralık 2026 arasında Kraken üzerindeki 7 günlük Bitcoin fiyat grafiği, 43.737 dolar civarındaki dibi ve 48.381 dolara yükselişi gösteriyor.",
+      "id": "Grafik harga Bitcoin 7 hari di Kraken dari 16 hingga 24 Desember 2026 yang menunjukkan titik terendah sekitar 43.737 dolar dan pemulihan malam Natal ke 48.381 dolar.",
+      "ja": "2026年12月16日から24日までのKrakenにおけるビットコイン7日間価格チャート。43,737ドル付近の安値からクリスマスイブに48,381ドルへ反発。",
+      "ko": "2026년 12월 16일부터 24일까지 크라켄 비트코인 7일 가격 차트. 43,737달러 부근 저점에서 크리스마스이브에 48,381달러로 반등."
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Kraken Public OHLC API (4-hour BTC/USD candles, Dec 16 to Dec 24, 2026 UTC)",
+      "es": "Gráfico: PlainBTC, datos: API pública OHLC de Kraken (velas de 4 horas BTC/USD, 16 al 24 de dic. de 2026 UTC)",
+      "pt": "Gráfico: PlainBTC, dados: API pública OHLC da Kraken (candles de 4 horas BTC/USD, 16 a 24 de dez. de 2026 UTC)",
+      "fr": "Graphique : PlainBTC, données : API publique OHLC de Kraken (bougies 4h BTC/USD, 16 au 24 déc. 2026 UTC)",
+      "de": "Grafik: PlainBTC, Daten: Kraken Public OHLC API (4-Stunden-Kerzen BTC/USD, 16. bis 24. Dez. 2026 UTC)",
+      "ru": "График: PlainBTC, данные: Kraken Public OHLC API (4-часовые свечи BTC/USD, 16–24 дек. 2026 UTC)",
+      "tr": "Grafik: PlainBTC, veri: Kraken Public OHLC API (4 saatlik BTC/USD mumları, 16-24 Ara 2026 UTC)",
+      "id": "Grafik: PlainBTC, data: Kraken Public OHLC API (candle 4 jam BTC/USD, 16 hingga 24 Des 2026 UTC)",
+      "ja": "チャート: PlainBTC、データ: Kraken Public OHLC API（BTC/USD 4時間足、2026年12月16日〜24日 UTC）",
+      "ko": "차트: PlainBTC, 데이터: Kraken Public OHLC API (BTC/USD 4시간봉, 2026년 12월 16일~24일 UTC)"
+    }
+  },
+  {
+    "id": "chart_etf",
+    "file": "chart-etf-flows-dec-23-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Bar chart of U.S. spot Bitcoin and Ether ETF net flows on Dec 23, 2026: IBIT +$58.7M, BTC +$5.2M, FBTC +$5.1M, BITB +$3.3M, BTCO -$4.7M, TBIT -$8.6M, ETHA -$13.7M, and GBTC -$39.2M.",
+      "es": "Gráfico de barras de los flujos netos de ETF spot de Bitcoin y Ether en EE. UU. el 23 de dic. de 2026: IBIT +58,7M, BTC +5,2M, FBTC +5,1M, BITB +3,3M, BTCO -4,7M, TBIT -8,6M, ETHA -13,7M y GBTC -39,2M de dólares.",
+      "pt": "Gráfico de barras dos fluxos líquidos dos ETFs spot de Bitcoin e Ether nos EUA em 23 de dez. de 2026: IBIT +US$ 58,7M, BTC +US$ 5,2M, FBTC +US$ 5,1M, BITB +US$ 3,3M, BTCO -US$ 4,7M, TBIT -US$ 8,6M, ETHA -US$ 13,7M e GBTC -US$ 39,2M.",
+      "fr": "Graphique en barres des flux nets des ETF spot Bitcoin et Ether aux États-Unis le 23 déc. 2026 : IBIT +58,7 M$, BTC +5,2 M$, FBTC +5,1 M$, BITB +3,3 M$, BTCO -4,7 M$, TBIT -8,6 M$, ETHA -13,7 M$ et GBTC -39,2 M$.",
+      "de": "Balkendiagramm der Nettoflüsse der US-Spot-Bitcoin- und Ether-ETFs am 23. Dez. 2026: IBIT +58,7 Mio. $, BTC +5,2 Mio. $, FBTC +5,1 Mio. $, BITB +3,3 Mio. $, BTCO -4,7 Mio. $, TBIT -8,6 Mio. $, ETHA -13,7 Mio. $ und GBTC -39,2 Mio. $.",
+      "ru": "Столбчатая диаграмма чистых потоков спотовых ETF на биткоин и эфир в США за 23 дек. 2026 года: IBIT +58,7 млн, BTC +5,2 млн, FBTC +5,1 млн, BITB +3,3 млн, BTCO -4,7 млн, TBIT -8,6 млн, ETHA -13,7 млн и GBTC -39,2 млн долларов.",
+      "tr": "23 Aralık 2026 ABD spot Bitcoin ve Ether ETF net akışları çubuk grafiği: IBIT +58,7M, BTC +5,2M, FBTC +5,1M, BITB +3,3M, BTCO -4,7M, TBIT -8,6M, ETHA -13,7M ve GBTC -39,2M dolar.",
+      "id": "Grafik batang arus bersih ETF spot Bitcoin dan Ether AS pada 23 Des 2026: IBIT +$58,7 jt, BTC +$5,2 jt, FBTC +$5,1 jt, BITB +$3,3 jt, BTCO -$4,7 jt, TBIT -$8,6 jt, ETHA -$13,7 jt, dan GBTC -$39,2 jt.",
+      "ja": "2026年12月23日の米国現物ビットコイン・イーサETF純流出入の棒グラフ：IBIT +5,870万ドル、BTC +520万ドル、FBTC +510万ドル、BITB +330万ドル、BTCO -470万ドル、TBIT -860万ドル、ETHA -1,370万ドル、GBTC -3,920万ドル。",
+      "ko": "2026년 12월 23일 미국 현물 비트코인·이더 ETF 순유출입 막대 차트: IBIT +5,870만 달러, BTC +520만 달러, FBTC +510만 달러, BITB +330만 달러, BTCO -470만 달러, TBIT -860만 달러, ETHA -1,370만 달러, GBTC -3,920만 달러."
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Spectre ETF Flows and DefiLlama (Dec 23, 2026 trading session)",
+      "es": "Gráfico: PlainBTC, datos: Spectre ETF Flows y DefiLlama (sesión del 23 de diciembre de 2026)",
+      "pt": "Gráfico: PlainBTC, dados: Spectre ETF Flows e DefiLlama (pregão de 23 de dezembro de 2026)",
+      "fr": "Graphique : PlainBTC, données : Spectre ETF Flows et DefiLlama (séance du 23 décembre 2026)",
+      "de": "Grafik: PlainBTC, Daten: Spectre ETF Flows und DefiLlama (Handelstag 23. Dezember 2026)",
+      "ru": "График: PlainBTC, данные: Spectre ETF Flows и DefiLlama (торговая сессия 23 декабря 2026 года)",
+      "tr": "Grafik: PlainBTC, veri: Spectre ETF Flows ve DefiLlama (23 Aralık 2026 işlem günü)",
+      "id": "Grafik: PlainBTC, data: Spectre ETF Flows dan DefiLlama (sesi perdagangan 23 Desember 2026)",
+      "ja": "チャート: PlainBTC、データ: Spectre ETF Flows・DefiLlama（2026年12月23日取引セッション）",
+      "ko": "차트: PlainBTC, 데이터: Spectre ETF Flows 및 DefiLlama (2026년 12월 23일 거래일)"
+    }
+  }
+]
