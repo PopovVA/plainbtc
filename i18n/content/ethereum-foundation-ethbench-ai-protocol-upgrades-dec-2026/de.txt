@@ -1,0 +1,50 @@
+title: Ethereum Foundation startet EthBench und testet 17 KI-Modelle an künftigen Protokoll-Upgrades
+page_title: Ethereum Foundation startet KI-Benchmark EthBench für Protokoll-Code
+description: Die Ethereum Foundation hat EthBench veröffentlicht und 17 KI-Modelle an 195 unveröffentlichten Upgrade-Aufgaben auf fünf Clients getestet; GPT-6.3 Astra führt mit 68,5 Punkten vor Claude Fable 5.2 mit 67,1.
+og_description: EthBench prüfte 17 KI-Modelle anhand von 195 neuen Ethereum-Aufgaben und 51.612 geheimen Tests: 95 % Erfolg bei kleinen Aufgaben, aber nur 22 % bei großen.
+label: Technologie
+summary: Die Ethereum Foundation hat am 23. Dezember 2026 EthBench veröffentlicht, einen öffentlichen Benchmark für 17 KI-Programmiermodelle mit 195 unveröffentlichten Client-Aufgaben und 51.612 privaten Prüfungen; kleine Aufgaben gelangen zu 95 %, große nur zu 22 %.
+===
+
+Die <strong>Ethereum Foundation</strong> hat <strong>EthBench</strong> vorgestellt, einen neuen öffentlichen Forschungs-Benchmark, der misst, wie zuverlässig KI-Programmieragenten komplexe Protokolländerungen in der Kernsoftware von Ethereum umsetzen können.
+
+Wie am Mittwoch, dem 23. Dezember 2026, in einem [Blogbeitrag der Ethereum Foundation](L1) von EF-x-AI-Forscher Giulio Rebuffo bekanntgegeben und von [Unchained](L2) sowie [The Block](L3) aufgegriffen wurde, prüft die erste Ausgabe <strong>17 weit verbreitete KI-Modelle</strong> an <strong>195 eigenen Protokollspezifikationen</strong> auf fünf großen Ethereum-Clients. Die ersten Ergebnisse zeigen eine deutliche Lücke zwischen Routineänderungen und großer Protokollentwicklung: Bei <strong>kleinen Aufgaben lag die Erfolgsquote bei 95 %</strong>, bei <strong>großen Aufgaben jedoch nur bei 22 %</strong>.
+
+!takeaways
+- EthBench testet 17 KI-Modelle auf fünf Ethereum-Clients: Geth, Reth und Nethermind (Ausführung) sowie Prysm und Lighthouse (Konsens).
+- Das Paket umfasst 195 unveröffentlichte „BenchFork“-Aufgaben (75 klein, 75 mittel, 45 groß), geprüft gegen 51.612 private, verborgene Tests.
+- Über alle von sämtlichen 17 Modellen versuchten Läufe lösten die Agenten laut Auswertung von Unchained 95 % der kleinen, aber nur 22 % der großen Aufgaben.
+- OpenAIs GPT-6.3 Astra führte den Gesamtindex mit 68,5 von 100 Punkten knapp vor Anthropics Claude Fable 5.2 (67,1), während Claude Fable 5.2 bei den 63 gemeinsamen großen Aufgaben mit 40 zu 35 vorn lag.
+- Die Stiftung will EthBench künftig auf formale Verifikation, Protokollsicherheit und Post-Quanten-Kryptografie ausweiten.
+
+!figure:chart
+
+## Warum unveröffentlichte Aufgaben statt alter Ethereum-Upgrades genutzt werden
+
+Herkömmliche Programmier-Benchmarks lassen KI-Modelle oft frühere Software-Patches nachbauen. Die Ethereum Foundation betonte, dass Tests auf Basis früherer Ethereum Improvement Proposals (EIPs) oder bereits veröffentlichter Pull Requests „vor allem Erinnerungsvermögen messen“, weil diese Inhalte bereits in öffentlichen Trainingsdaten stecken.
+
+Um echtes Ingenieurverständnis statt Auswendiglernen zu prüfen, definiert jede EthBench-Aufgabe ein eigenes <strong>BenchFork</strong>-Upgrade nach den aktuellen Basis-Forks, das synthetische Änderungen mit noch nicht ausgelieferten Roadmap-Vorschlägen kombiniert. Die Clients starten von festgepinnten Commits mit vorbereiteten Fork-Gerüsten, damit sich die Agenten auf die eigentliche Protokolllogik konzentrieren.
+
+Aufgabenbeschreibungen und Client-Gerüste sind auf ethbench.ai öffentlich einsehbar, doch alle <strong>51.612 Prüfungen bleiben privat</strong>, damit niemand Modelle gezielt auf die Lösungen trainieren kann. Sie umfassen Zustandsübergänge, Hive-Testvektoren, Engine-API-Kopplung, RPC-Verhalten, differenzielles Fuzzing, Leistung sowie Multi-Node-Angriffsszenarien.
+
+!mid_cta
+
+## Wie die führenden KI-Modelle im ersten Durchlauf abschnitten
+
+EthBench setzt eine strikte Alles-oder-nichts-Hürde: Eine Aufgabe gilt nur als gelöst, wenn der Code kompiliert, die eigenen Client-Tests besteht und sämtliche verborgenen Prüfungen aller beteiligten Komponenten erfüllt. Im zentralen Index zählen mittlere Aufgaben einfach (1x), große doppelt (2x) und kleine gar nicht (sie dienen der statistischen Schwierigkeitskalibrierung). Alle Modelle liefen auf mittlerer Anstrengungsstufe ohne Hinweise.
+
+Laut der Unchained-Momentaufnahme vom 23. Dezember um 9:40 Uhr ET erreichte OpenAIs <strong>GPT-6.3 Astra</strong> mit <strong>68,5 von 100 Punkten</strong> den höchsten Gesamtscore, dicht gefolgt von Anthropics <strong>Claude Fable 5.2</strong> mit <strong>67,1</strong>. Bei den 63 gemeinsamen großen Aufgaben drehte sich die Reihenfolge um: Claude Fable 5.2 löste <strong>40 von 63</strong>, während GPT-6.3 Astra <strong>35 von 63</strong> schaffte.
+
+!figure:diagram
+
+## Was das für Ethereum-Anleger und Einsteiger bedeutet
+
+Ethereum wird von mehreren unabhängigen Client-Teams gepflegt, damit ein Fehler in einem einzelnen Programm nicht das gesamte Netzwerk stoppt. Die Stiftung setzt KI bereits zur Fehlersuche ein und berichtete in diesem Jahr, dass KI-Agenten einen echten Validator-Bug aufspürten, während menschliche Entwickler Fehlalarme aussortierten.
+
+Die ersten EthBench-Zahlen liefern eine nüchterne Einordnung für ETH-Halter: KI-Assistenten sind bei kleinen, klar abgegrenzten Client-Aufgaben bereits äußerst stark, aber große Netzwerk-Upgrades bleiben klar auf menschliche Protokollforscher und gründliche Multi-Client-Tests angewiesen. Für Einsteiger, die Ether kaufen oder halten möchten, ohne die Client-Technik im Detail zu verfolgen, übernehmen regulierte Plattformen wie [Coinbase](REF) Netzwerk-Upgrades automatisch im Hintergrund.
+
+!soft: Lesen Sie auch unseren Bericht darüber, [wie Ethereum-Entwickler PQ Orbit für das Post-Quanten-Upgrade Izar ausgewählt haben](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,50 @@
+title: Ethereum Foundation, 17 yapay zeka modelini protokol güncellemelerinde sınayan EthBench'i başlattı
+page_title: Ethereum Foundation, yapay zeka kod testi EthBench'i yayımladı
+description: Ethereum Foundation, 17 yapay zeka modelini beş istemcide 195 yayımlanmamış protokol göreviyle test eden EthBench'i duyurdu; GPT-6.3 Astra 68,5 puanla ilk sırada, Claude Fable 5.2 ise 67,1 puanla ikinci oldu.
+og_description: EthBench, 17 yapay zeka modelini 195 yeni Ethereum görevi ve 51.612 gizli testle ölçtü: küçük görevlerde başarı yüzde 95, büyük görevlerde ise yalnızca yüzde 22 oldu.
+label: Teknoloji
+summary: Ethereum Foundation 23 Aralık 2026'da EthBench'i yayımladı; beş Ethereum istemcisinde 195 yayımlanmamış görev ve 51.612 gizli kontrolle ölçülen 17 yapay zeka modeli küçük görevlerin yüzde 95'ini, büyüklerin ise yüzde 22'sini çözebildi.
+===
+
+<strong>Ethereum Foundation</strong>, yapay zeka kodlama ajanlarının Ethereum ağını çalıştıran temel yazılımdaki karmaşık güncellemeleri güvenle uygulayıp uygulayamayacağını ölçmek için <strong>EthBench</strong> adlı yeni bir açık araştırma kıyaslaması başlattı.
+
+23 Aralık 2026 Çarşamba günü EF x AI araştırmacısı Giulio Rebuffo tarafından [Ethereum Foundation blogunda](L1) duyurulan ve [Unchained](L2) ile [The Block](L3) tarafından aktarılan ilk sürüm, <strong>17 yaygın yapay zeka modelini</strong> beş büyük Ethereum istemcisi genelinde <strong>195 özel protokol şartnamesi</strong> üzerinde test ediyor. İlk sonuçlar basit değişiklikler ile tam ölçekli protokol mühendisliği arasında keskin bir fark gösterdi: modeller <strong>küçük görevlerin yüzde 95'ini</strong> çözerken, <strong>büyük görevlerin yalnızca yüzde 22'sini</strong> tamamlayabildi.
+
+!takeaways
+- EthBench, 17 yapay zeka modelini beş Ethereum istemcisinde sınıyor: Geth, Reth ve Nethermind (yürütme) ile Prysm ve Lighthouse (konsensüs).
+- Paket, 51.612 özel gizli kontrolle doğrulanan 195 yayımlanmamış "BenchFork" görevi (75 küçük, 75 orta, 45 büyük) içeriyor.
+- Unchained'in sayımına göre 17 modelin tamamının denediği testlerde yapay zeka ajanları küçük görevlerin yüzde 95'ini, büyük görevlerin ise yüzde 22'sini çözdü.
+- OpenAI'ın GPT-6.3 Astra modeli genel endekste 100 üzerinden 68,5 puanla Anthropic'in Claude Fable 5.2 (67,1) modelinin az farkla önünde yer aldı; ancak 63 ortak büyük görevde Claude Fable 5.2 (40'a 35) öne geçti.
+- Vakıf, EthBench'i biçimsel doğrulama, protokol güvenliği ve kuantum sonrası kriptografi alanlarına genişletmeyi planlıyor.
+
+!figure:chart
+
+## Vakıf neden geçmiş güncellemeler yerine yayımlanmamış testler hazırladı
+
+Geleneksel kodlama kıyaslamaları genellikle yapay zeka modellerinden eski yazılım yamalarını yeniden yazmasını ister. Ethereum Foundation, geçmiş Ethereum İyileştirme Önerileri (EIP) veya daha önce yayımlanan kod değişiklikleri üzerinde test yapmanın "çoğunlukla ezberi ölçtüğünü", çünkü bu güncellemelerin halihazırda eğitim verilerinde yer aldığını vurguladı.
+
+Ezber yerine gerçek mühendislik becerisini ölçmek için her EthBench görevi, mevcut çatallanmalardan sonra devreye giren özel bir <strong>BenchFork</strong> güncellemesi tanımlıyor ve yapay değişikliklerle henüz yayımlanmamış yol haritası önerilerini bir araya getiriyor. İstemci depoları hazır temel iskeletle başladığı için ajanlar doğrudan protokol mantığına odaklanıyor.
+
+Görev metinleri ve istemci şablonları ethbench.ai adresinde halka açık olsa da vakıf, modellerin cevap anahtarıyla eğitilmesini önlemek amacıyla <strong>51.612 doğrulama testinin tamamını gizli</strong> tutuyor. Bu kontroller durum geçişleri, Hive test vektörleri, Engine API eşleştirmesi, RPC davranışı, diferansiyel fuzzing, performans ve çok düğümlü saldırı senaryolarını kapsıyor.
+
+!mid_cta
+
+## İlk sürümde önde gelen modeller nasıl performans gösterdi
+
+EthBench katı bir hep ya da hiç kuralı uyguluyor: bir görevin başarılı sayılması için kodun derlenmesi, istemcinin kendi testlerini geçmesi ve ilgili tüm bileşenlerdeki her gizli kontrolü aşması gerekiyor. Ana endekste orta görevler 1x, büyük görevler 2x ağırlık taşırken küçük görevlerin ağırlığı sıfır (istatistiksel zorluk kalibrasyonu için kullanılıyor). Tüm modeller orta efor düzeyinde ve ipucu olmadan çalıştırıldı.
+
+Unchained'in 23 Aralık 09:40 ET tarihli liderlik tablosu görüntüsüne göre OpenAI'ın <strong>GPT-6.3 Astra</strong> modeli <strong>100 üzerinden 68,5 puanla</strong> ilk sırada yer alırken, Anthropic'in <strong>Claude Fable 5.2</strong> modeli <strong>67,1 puanla</strong> yakından takip etti. Buna karşın 63 ortak büyük görevde sıralama tersine döndü: Claude Fable 5.2 <strong>40 görev</strong> çözerken GPT-6.3 Astra <strong>35 görevde</strong> kaldı.
+
+!figure:diagram
+
+## Ethereum sahipleri ve yeni başlayanlar için ne anlama geliyor
+
+Ethereum, tek bir yazılımdaki hatanın tüm ağı durdurmaması için birden fazla bağımsız istemci ekibi tarafından geliştiriliyor. Vakıf halihazırda hata avında yapay zeka araçlarından yararlanıyor ve bu yıl içinde yapay zeka ajanlarının gerçek bir doğrulayıcı hatasını bulmaya yardım ettiğini, insan mühendislerin ise yanlış alarmları elediğini açıklamıştı.
+
+EthBench'in ilk verileri ETH yatırımcıları için dengeli bir tablo çiziyor: yapay zeka kodlama araçları küçük ve net görevlerde oldukça başarılı olsa da büyük ağ yükseltmeleri hala büyük ölçüde insan protokol araştırmacılarına ve çok istemcili testlere bağlı. Teknik istemci süreçlerini takip etmeden Ether edinmek isteyen yeni kullanıcılar için [Coinbase](REF) gibi düzenlenmiş platformlar ağ güncellemelerini arka planda otomatik olarak yönetiyor.
+
+!soft: Ayrıca [Ethereum geliştiricilerinin Izar kuantum sonrası konsensüs güncellemesi için PQ Orbit'i seçmesine dair haberimizi](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) okuyabilirsiniz.
+
+!end_cta
+
+!disclosure

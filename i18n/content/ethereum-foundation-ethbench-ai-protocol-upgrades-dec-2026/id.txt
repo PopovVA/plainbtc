@@ -1,0 +1,50 @@
+title: Ethereum Foundation luncurkan EthBench untuk menguji 17 model AI pada pembaruan protokol inti
+page_title: Ethereum Foundation luncurkan EthBench untuk uji AI pada kode Ethereum
+description: Ethereum Foundation merilis EthBench yang menguji 17 model AI pada 195 tugas pembaruan protokol yang belum dipublikasikan di lima klien, dengan GPT-6.3 Astra meraih skor 68,5 dan Claude Fable 5.2 di posisi 67,1.
+og_description: EthBench menguji 17 model AI pada 195 tugas khusus Ethereum dan 51.612 pemeriksaan tersembunyi: agen menyelesaikan 95% tugas kecil tetapi hanya 22% tugas besar.
+label: Teknologi
+summary: Ethereum Foundation merilis EthBench pada 23 Desember 2026, tolok ukur publik yang menguji 17 model pemrograman AI pada 195 tugas pembaruan klien Ethereum dengan 51.612 pemeriksaan privat, menunjukkan tingkat keberhasilan 95% pada tugas kecil dan 22% pada tugas besar.
+===
+
+<strong>Ethereum Foundation</strong> resmi meluncurkan <strong>EthBench</strong>, tolok ukur riset publik baru yang dirancang untuk mengukur sejauh mana agen pemrograman kecerdasan buatan mampu menerapkan pembaruan rumit pada perangkat lunak inti yang menjalankan Ethereum.
+
+Diumumkan pada Rabu, 23 Desember 2026 dalam [tulisan blog Ethereum Foundation](L1) oleh peneliti EF x AI Giulio Rebuffo serta diberitakan oleh [Unchained](L2) dan [The Block](L3), rilis perdana ini mengevaluasi <strong>17 model AI populer</strong> pada <strong>195 spesifikasi protokol khusus</strong> di lima klien utama Ethereum. Angka awal menunjukkan jurang tajam antara perubahan rutin dan rekayasa protokol berskala besar: model menyelesaikan <strong>95% tugas kecil</strong>, tetapi hanya <strong>22% tugas besar</strong>.
+
+!takeaways
+- EthBench menilai 17 model AI di lima klien Ethereum: Geth, Reth, dan Nethermind (eksekusi), serta Prysm dan Lighthouse (konsensus).
+- Pengujian memuat 195 tugas "BenchFork" yang belum pernah dirilis (75 kecil, 75 sedang, 45 besar) dengan 51.612 pemeriksaan tersembunyi privat.
+- Pada uji yang dicoba seluruh 17 model, agen AI menuntaskan 95% tugas kecil dibandingkan hanya 22% tugas besar menurut hitungan Unchained.
+- GPT-6.3 Astra milik OpenAI memimpin indeks keseluruhan dengan skor 68,5 dari 100 di atas Claude Fable 5.2 milik Anthropic sebesar 67,1, tetapi Claude Fable 5.2 unggul pada 63 uji besar bersama (40 berbanding 35).
+- Yayasan berencana memperluas EthBench ke verifikasi formal, keamanan protokol, dan kriptografi pasca-kuantum.
+
+!figure:chart
+
+## Alasan yayasan menyusun uji baru alih-alih memakai pembaruan lama
+
+Tolok ukur pemrograman konvensional sering meminta model AI menulis ulang tambalan perangkat lunak terdahulu. Ethereum Foundation menegaskan bahwa menguji model pada Ethereum Improvement Proposals (EIP) lama atau perubahan klien yang sudah dipublikasikan "sebagian besar hanya mengukur daya ingat", sebab materi tersebut sudah masuk dalam data pelatihan publik.
+
+Untuk menguji kemampuan rekayasa sejati, setiap tugas EthBench menetapkan pembaruan khusus <strong>BenchFork</strong> yang aktif setelah fork dasar saat ini, memadukan perubahan sintetis dan proposal peta jalan yang belum dirilis. Repositori klien dimulai dari titik commit tetap dengan kerangka fork awal yang sudah terpasang sehingga agen fokus pada logika protokol.
+
+Pernyataan tugas dan kerangka klien terbuka di ethbench.ai, namun yayasan menyimpan seluruh <strong>51.612 pengujian verifikasi secara privat</strong> agar pengembang model tidak dapat melatih sistemnya menggunakan kunci jawaban. Pemeriksaan tersembunyi tersebut mencakup transisi status, vektor Hive, pasangan Engine API antara eksekusi dan konsensus, perilaku RPC, differential fuzzing, kinerja, serta skenario multi-node adversarial.
+
+!mid_cta
+
+## Perolehan skor model AI teratas pada rilis perdana
+
+EthBench menerapkan standar kelulusan mutlak: sebuah tugas hanya dianggap selesai apabila kode berhasil dikompilasi, lolos pengujian bawaan klien, dan memenuhi setiap pemeriksaan tersembunyi di seluruh komponen terkait. Dalam Indeks utama EthBench, tugas sedang berbobot 1x, tugas besar 2x, sedangkan tugas kecil berbobot nol dan dipakai untuk kalibrasi statistik tingkat kesulitan. Seluruh model dijalankan pada tingkat upaya sedang tanpa petunjuk.
+
+Berdasarkan cuplikan papan peringkat Unchained pada 23 Desember pukul 09.40 ET, <strong>GPT-6.3 Astra</strong> dari OpenAI meraih skor indeks tertinggi sebesar <strong>68,5 dari 100</strong>, disusul tipis oleh <strong>Claude Fable 5.2</strong> dari Anthropic dengan <strong>67,1</strong>. Namun pada 63 uji besar bersama, posisi keduanya berbalik: Claude Fable 5.2 menyelesaikan <strong>40 dari 63</strong>, sedangkan GPT-6.3 Astra menyelesaikan <strong>35 dari 63</strong>.
+
+!figure:diagram
+
+## Artinya bagi pemegang ETH dan investor pemula
+
+Ethereum dijaga oleh beberapa tim klien independen agar bug pada satu perangkat lunak tidak menghentikan seluruh jaringan. Yayasan sendiri sudah memanfaatkan alat AI untuk berburu bug dan tahun ini mengungkapkan bahwa agen AI membantu menemukan celah validator nyata sementara insinyur manusia menyaring peringatan palsu.
+
+Angka awal EthBench memberi gambaran realistis bagi pemilik ETH: asisten kode AI sudah sangat andal untuk tugas kecil yang terdefinisi jelas, tetapi pembaruan jaringan besar masih sangat bergantung pada peneliti protokol manusia dan pengujian lintas klien yang ketat. Bagi pemula yang ingin memiliki Ether tanpa mengikuti detail teknis klien, bursa teregulasi seperti [Coinbase](REF) menangani pembaruan jaringan secara otomatis di balik layar.
+
+!soft: Baca juga laporan kami tentang [pengembang Ethereum yang memilih PQ Orbit untuk pembaruan konsensus pasca-kuantum Izar](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart",
+    "file": "chart-ethbench-ai-model-scores-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Bar chart of initial EthBench results on Dec. 23, 2026: across all 17 models, AI agents solved 95% of Small tasks versus 22% of Large tasks; GPT-6.3 Astra led the Overall Index at 68.5 out of 100 ahead of Claude Fable 5.2 at 67.1, while Claude Fable 5.2 solved 40 of 63 shared Large runs compared with 35 of 63 for GPT-6.3 Astra.",
+      "es": "Gráfico de barras con los primeros resultados de EthBench del 23 de diciembre de 2026: entre los 17 modelos evaluados, los agentes de IA resolvieron el 95% de las tareas pequeñas frente al 22% de las grandes; GPT-6.3 Astra lideró el índice general con 68,5 sobre 100 frente a 67,1 de Claude Fable 5.2, mientras que Claude Fable 5.2 resolvió 40 de 63 pruebas grandes compartidas frente a 35 de 63 de GPT-6.3 Astra.",
+      "pt": "Gráfico de barras com os primeiros resultados do EthBench em 23 de dezembro de 2026: entre os 17 modelos testados, agentes de IA resolveram 95% das tarefas pequenas contra 22% das grandes; GPT-6.3 Astra liderou o índice geral com 68,5 de 100 à frente de Claude Fable 5.2 com 67,1, enquanto Claude Fable 5.2 venceu nas 63 rodadas grandes compartilhadas com 40 contra 35.",
+      "fr": "Graphique des premiers résultats d'EthBench au 23 décembre 2026 : sur les 17 modèles testés, les agents d'IA ont réussi 95 % des petites tâches contre 22 % des grandes ; GPT-6.3 Astra domine l'indice global à 68,5 sur 100 devant Claude Fable 5.2 à 67,1, mais Claude Fable 5.2 réussit 40 des 63 grandes tâches partagées contre 35 pour GPT-6.3 Astra.",
+      "de": "Balkendiagramm der ersten EthBench-Ergebnisse vom 23. Dezember 2026: Über alle 17 Modelle lösten KI-Agenten 95 % der kleinen Aufgaben, aber nur 22 % der großen; GPT-6.3 Astra führt den Gesamtindex mit 68,5 von 100 Punkten vor Claude Fable 5.2 mit 67,1, während Claude Fable 5.2 bei den 63 gemeinsamen großen Aufgaben mit 40 zu 35 vorn lag.",
+      "ru": "Столбчатая диаграмма первых результатов EthBench от 23 декабря 2026 года: среди 17 моделей ИИ-агенты решили 95% малых задач против 22% крупных; в общем индексе лидирует GPT-6.3 Astra с 68,5 из 100 против 67,1 у Claude Fable 5.2, но в 63 общих крупных прогонах Claude Fable 5.2 решил 40 задач против 35 у GPT-6.3 Astra.",
+      "tr": "23 Aralık 2026 tarihli ilk EthBench sonuçlarının sütun grafiği: 17 model genelinde yapay zeka ajanları küçük görevlerin yüzde 95'ini çözerken büyük görevlerin yalnızca yüzde 22'sini çözebildi; genel endekste GPT-6.3 Astra 68,5 puanla Claude Fable 5.2'nin (67,1) önünde yer aldı, ancak 63 ortak büyük görevde Claude Fable 5.2 40'a 35 üstünlük sağladı.",
+      "id": "Grafik batang hasil awal EthBench pada 23 Desember 2026: dari 17 model, agen AI menyelesaikan 95% tugas kecil dibandingkan 22% tugas besar; GPT-6.3 Astra memimpin indeks keseluruhan dengan skor 68,5 dari 100 di atas Claude Fable 5.2 sebesar 67,1, sementara pada 63 uji besar bersama Claude Fable 5.2 menyelesaikan 40 dibandingkan 35 untuk GPT-6.3 Astra.",
+      "ja": "2026年12月23日公表のEthBench初期結果の棒グラフ：全17モデルで小規模タスクの正答率は95%に対し大規模タスクは22%。総合指数はGPT-6.3 Astraが100点満点中68.5点でClaude Fable 5.2の67.1点を上回った一方、共通大規模タスク63件ではClaude Fable 5.2が40件、GPT-6.3 Astraが35件を解決した。",
+      "ko": "2026년 12월 23일 공개된 EthBench 초기 결과 막대 그래프: 17개 모델 전체에서 소규모 과제 해결률은 95%였으나 대규모 과제는 22%에 그쳤다. 종합 지수는 GPT-6.3 Astra가 100점 만점에 68.5점으로 Claude Fable 5.2(67.1점)를 앞섰고, 공통 대규모 과제 63건에서는 Claude Fable 5.2가 40건으로 GPT-6.3 Astra(35건)보다 많았다."
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Ethereum Foundation (ethbench.ai) and Unchained leaderboard snapshot (Dec. 23, 2026, 9:40 a.m. ET)",
+      "es": "Gráfico: PlainBTC, datos: Ethereum Foundation (ethbench.ai) y recuento de Unchained (23 dic. 2026, 9:40 a.m. ET)",
+      "pt": "Gráfico: PlainBTC, dados: Ethereum Foundation (ethbench.ai) e levantamento da Unchained (23 dez. 2026, 9h40 ET)",
+      "fr": "Graphique : PlainBTC, données : Ethereum Foundation (ethbench.ai) et relevé d'Unchained (23 déc. 2026, 9h40 ET)",
+      "de": "Diagramm: PlainBTC, Daten: Ethereum Foundation (ethbench.ai) und Unchained-Auswertung (23. Dez. 2026, 9:40 Uhr ET)",
+      "ru": "График: PlainBTC, данные: Ethereum Foundation (ethbench.ai) и срез лидерборда Unchained (23 дек. 2026, 9:40 ET)",
+      "tr": "Grafik: PlainBTC, veriler: Ethereum Foundation (ethbench.ai) ve Unchained liderlik tablosu özeti (23 Ara 2026, 09:40 ET)",
+      "id": "Grafik: PlainBTC, data: Ethereum Foundation (ethbench.ai) dan cuplikan papan peringkat Unchained (23 Des 2026, 09.40 ET)",
+      "ja": "グラフ：PlainBTC、データ：Ethereum Foundation（ethbench.ai）およびUnchained集計（2026年12月23日 午前9時40分ET）",
+      "ko": "차트: PlainBTC, 자료: Ethereum Foundation(ethbench.ai) 및 Unchained 리더보드 집계(2026년 12월 23일 오전 9시 40분 ET)"
+    }
+  },
+  {
+    "id": "diagram",
+    "file": "diagram-ethbench-architecture-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Architecture diagram of EthBench: 195 custom unpublished protocol specifications (75 Small, 75 Medium weighted 1x, 45 Large weighted 2x), tested across 5 Ethereum clients (Geth, Reth, Nethermind for execution; Prysm and Lighthouse for consensus), verified by 51,612 private hidden checks.",
+      "es": "Diagrama de arquitectura de EthBench: 195 especificaciones personalizadas no publicadas (75 pequeñas, 75 medianas con peso 1x y 45 grandes con peso 2x), probadas en cinco clientes de Ethereum (Geth, Reth, Nethermind, Prysm y Lighthouse) y verificadas mediante 51.612 comprobaciones privadas ocultas.",
+      "pt": "Diagrama de arquitetura do EthBench: 195 especificações personalizadas inéditas (75 pequenas, 75 médias com peso 1x e 45 grandes com peso 2x), testadas em cinco clientes Ethereum (Geth, Reth, Nethermind, Prysm e Lighthouse) e validadas por 51.612 verificações privadas ocultas.",
+      "fr": "Schéma d'architecture d'EthBench : 195 spécifications protocolaires inédites (75 petites, 75 moyennes pondérées 1x et 45 grandes pondérées 2x), testées sur cinq clients Ethereum (Geth, Reth, Nethermind, Prysm et Lighthouse) et validées par 51 612 contrôles privés cachés.",
+      "de": "Architekturdiagramm von EthBench: 195 unveröffentlichte Protokollspezifikationen (75 kleine, 75 mittlere mit Faktor 1x und 45 große mit Faktor 2x), getestet auf fünf Ethereum-Clients (Geth, Reth, Nethermind, Prysm und Lighthouse) und geprüft durch 51.612 private Tests.",
+      "ru": "Схема архитектуры EthBench: 195 неопубликованных спецификаций протокола (75 малых, 75 средних с весом 1x и 45 крупных с весом 2x), тестирование на пяти клиентах Ethereum (Geth, Reth, Nethermind, Prysm и Lighthouse) и проверка с помощью 51 612 закрытых скрытых тестов.",
+      "tr": "EthBench mimari şeması: 195 yayımlanmamış özel protokol şartnamesi (75 küçük, 1x ağırlıklı 75 orta, 2x ağırlıklı 45 büyük), beş Ethereum istemcisinde test (Geth, Reth, Nethermind, Prysm ve Lighthouse) ve 51.612 gizli özel doğrulama kontrolü.",
+      "id": "Diagram arsitektur EthBench: 195 spesifikasi protokol khusus yang belum diterbitkan (75 kecil, 75 sedang berbobot 1x, 45 besar berbobot 2x), diuji pada lima klien Ethereum (Geth, Reth, Nethermind, Prysm, dan Lighthouse), lalu diverifikasi dengan 51.612 pemeriksaan tersembunyi.",
+      "ja": "EthBenchの構成図：未公開の独自仕様195件（小75件、中75件・重み1倍、大45件・重み2倍）をEthereumの5クライアント（Geth、Reth、Nethermind、Prysm、Lighthouse）で実装し、非公開の51,612項目で検証する仕組み。",
+      "ko": "EthBench 구조도: 비공개 맞춤 프로토콜 사양 195개(소형 75개, 중형 75개 가중치 1배, 대형 45개 가중치 2배)를 이더리움 5개 클라이언트(Geth, Reth, Nethermind, Prysm, Lighthouse)에서 구현해 비공개 검증 항목 51,612개로 평가하는 방식."
+    },
+    "caption": {
+      "en": "Diagram: PlainBTC, source: Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, Dec. 23, 2026)",
+      "es": "Diagrama: PlainBTC, fuente: Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, 23 dic. 2026)",
+      "pt": "Diagrama: PlainBTC, fonte: Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, 23 dez. 2026)",
+      "fr": "Schéma : PlainBTC, source : Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, 23 déc. 2026)",
+      "de": "Diagramm: PlainBTC, Quelle: Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, 23. Dez. 2026)",
+      "ru": "Схема: PlainBTC, источник: Ethereum Foundation Blog (Джулио Ребуффо, EF x AI, 23 дек. 2026)",
+      "tr": "Şema: PlainBTC, kaynak: Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, 23 Ara 2026)",
+      "id": "Diagram: PlainBTC, sumber: Ethereum Foundation Blog (Giulio Rebuffo, EF x AI, 23 Des 2026)",
+      "ja": "図解：PlainBTC、出典：Ethereum Foundation Blog（Giulio Rebuffo, EF x AI, 2026年12月23日）",
+      "ko": "도표: PlainBTC, 출처: Ethereum Foundation Blog(Giulio Rebuffo, EF x AI, 2026년 12월 23일)"
+    }
+  }
+]

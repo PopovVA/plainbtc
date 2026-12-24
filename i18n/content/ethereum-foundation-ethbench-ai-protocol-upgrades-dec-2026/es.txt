@@ -1,0 +1,50 @@
+title: La Ethereum Foundation lanza EthBench para evaluar a 17 modelos de IA en actualizaciones del protocolo
+page_title: La Ethereum Foundation lanza el benchmark de IA EthBench para Ethereum
+description: La Ethereum Foundation publicó EthBench, una prueba que evalúa a 17 modelos de IA en 195 tareas inéditas de actualización en cinco clientes, con GPT-6.3 Astra en 68,5 puntos y Claude Fable 5.2 en 67,1.
+og_description: EthBench evaluó a 17 modelos de IA en 195 tareas inéditas de Ethereum y 51.612 pruebas ocultas: resolvieron el 95% de las tareas pequeñas pero solo el 22% de las grandes.
+label: Tecnología
+summary: La Ethereum Foundation lanzó EthBench el 23 de diciembre de 2026, un benchmark público que evalúa a 17 modelos de programación de IA en 195 tareas inéditas sobre cinco clientes con 51.612 comprobaciones privadas, mostrando 95% de éxito en tareas pequeñas y 22% en grandes.
+===
+
+La <strong>Ethereum Foundation</strong> presentó <strong>EthBench</strong>, un nuevo benchmark público de investigación diseñado para medir si los agentes de programación basados en inteligencia artificial pueden implementar de forma segura actualizaciones complejas en el software que hace funcionar a Ethereum.
+
+Anunciada el miércoles 23 de diciembre de 2026 en una [entrada oficial del blog de la Ethereum Foundation](L1) firmada por Giulio Rebuffo (EF x AI) y cubierta por [Unchained](L2) y [The Block](L3), esta primera versión evalúa a <strong>17 modelos de IA muy utilizados</strong> en <strong>195 especificaciones personalizadas del protocolo</strong> repartidas en cinco clientes principales de Ethereum. Las primeras cifras muestran una marcada diferencia entre cambios rutinarios e ingeniería de protocolo avanzada: los modelos resolvieron el <strong>95% de las tareas pequeñas</strong>, pero apenas el <strong>22% de las tareas grandes</strong>.
+
+!takeaways
+- EthBench evalúa a 17 modelos de IA en cinco clientes de Ethereum: Geth, Reth y Nethermind (ejecución), junto con Prysm y Lighthouse (consenso).
+- El conjunto incluye 195 tareas inéditas llamadas "BenchFork" (75 pequeñas, 75 medianas y 45 grandes) validadas mediante 51.612 comprobaciones privadas ocultas.
+- En las pruebas intentadas por los 17 modelos, los agentes resolvieron el 95% de las tareas pequeñas frente al 22% de las grandes, según el recuento de Unchained.
+- GPT-6.3 Astra de OpenAI lideró el índice general con 68,5 sobre 100, seguido muy de cerca por Claude Fable 5.2 de Anthropic con 67,1, aunque Claude Fable 5.2 superó en las 63 tareas grandes compartidas (40 frente a 35).
+- La fundación planea ampliar EthBench hacia la verificación formal, la seguridad de protocolos y la criptografía poscuántica.
+
+!figure:chart
+
+## Por qué la fundación creó pruebas inéditas en lugar de usar mejoras pasadas
+
+Muchos benchmarks tradicionales piden a los modelos de IA reproducir parches históricos de software. La Ethereum Foundation explicó que evaluar modelos con Propuestas de Mejora de Ethereum (EIP) anteriores o cambios ya publicados "mide sobre todo memoria", porque esas actualizaciones ya forman parte de los datos públicos de entrenamiento.
+
+Para evaluar capacidad real de ingeniería y no memorización, cada tarea de EthBench describe una actualización personalizada <strong>BenchFork</strong> que se activa después de las bifurcaciones actuales, combinando cambios sintéticos con propuestas de la hoja de ruta aún no lanzadas. Los repositorios de cada cliente parten de versiones fijadas con la estructura base ya preparada para que el agente se concentre en la lógica del protocolo.
+
+Aunque los enunciados de las tareas y las plantillas son públicos en ethbench.ai, la fundación mantiene en privado las <strong>51.612 pruebas de verificación</strong> para impedir que los desarrolladores entrenen sus modelos con las respuestas. Estas comprobaciones cubren transiciones de estado, vectores Hive, emparejamiento de Engine API entre ejecución y consenso, comportamiento RPC, fuzzing diferencial, rendimiento y escenarios adversos con múltiples nodos.
+
+!mid_cta
+
+## Cómo puntuaron los principales modelos en el primer lanzamiento
+
+EthBench aplica un criterio estricto de todo o nada: una tarea solo cuenta como resuelta si el código compila, supera la batería de pruebas del propio cliente y pasa todas las comprobaciones ocultas en cada componente involucrado. En el índice principal de EthBench, las tareas medianas valen 1x, las grandes valen 2x y las pequeñas tienen peso cero (sirven para calibrar la dificultad estadística). Todos los modelos se ejecutaron a esfuerzo medio y sin pistas.
+
+Según el registro de Unchained del 23 de diciembre a las 9:40 a.m. ET, <strong>GPT-6.3 Astra</strong> de OpenAI ocupó el primer puesto del índice general con <strong>68,5 sobre 100</strong>, muy cerca de <strong>Claude Fable 5.2</strong> de Anthropic con <strong>67,1</strong>. Sin embargo, en las 63 pruebas grandes compartidas se invirtió el orden: Claude Fable 5.2 resolvió <strong>40 de 63</strong>, frente a <strong>35 de 63</strong> de GPT-6.3 Astra.
+
+!figure:diagram
+
+## Qué implica esto para inversores y principiantes en Ethereum
+
+Ethereum depende de varios equipos independientes de clientes para que un fallo en un solo software no detenga toda la red. La fundación ya utiliza herramientas de IA para buscar errores y este año reveló que agentes de IA ayudaron a detectar un fallo real en validadores mientras ingenieros humanos filtraban falsos positivos.
+
+Los primeros resultados de EthBench dejan una conclusión práctica para quienes poseen ETH: los asistentes de IA ya son muy sólidos en tareas pequeñas y acotadas, pero las grandes actualizaciones del protocolo siguen dependiendo de investigadores humanos y pruebas exhaustivas en múltiples clientes. Para los usuarios principiantes que buscan exponerse a Ether sin seguir la ingeniería de bajo nivel, plataformas reguladas como [Coinbase](REF) gestionan las actualizaciones de red automáticamente.
+
+!soft: Lea también nuestro informe sobre [la elección de PQ Orbit por los desarrolladores de Ethereum para la actualización poscuántica Izar](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026).
+
+!end_cta
+
+!disclosure
