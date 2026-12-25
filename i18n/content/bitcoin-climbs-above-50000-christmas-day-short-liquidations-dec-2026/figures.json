@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart_btc_50k",
+    "file": "chart-btc-hourly-christmas-day-50k-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Line chart of Kraken BTC/USD hourly closing prices from Dec 23 to Dec 25, 2026, showing Bitcoin crossing the $50,000 level on Christmas Day, reaching a day high of $50,937 in the 10:00 UTC hour, and easing to about $49,771 in the 14:00 UTC hour.",
+      "es": "Gráfico de líneas de los precios de cierre por hora de BTC/USD en Kraken del 23 al 25 de diciembre de 2026, que muestra cómo Bitcoin cruzó el nivel de 50.000 dólares el día de Navidad, alcanzó un máximo diario de 50.937 dólares en la hora de las 10:00 UTC y retrocedió a unos 49.771 dólares en la hora de las 14:00 UTC.",
+      "pt": "Gráfico de linhas dos preços de fechamento por hora de BTC/USD na Kraken de 23 a 25 de dezembro de 2026, mostrando o Bitcoin cruzando o nível de US$ 50.000 no dia de Natal, atingindo a máxima do dia de US$ 50.937 na hora das 10:00 UTC e recuando para cerca de US$ 49.771 na hora das 14:00 UTC.",
+      "fr": "Graphique en ligne des cours de clôture horaires BTC/USD sur Kraken du 23 au 25 décembre 2026, montrant le bitcoin franchissant le niveau de 50 000 dollars le jour de Noël, atteignant un plus haut du jour de 50 937 dollars pendant l'heure de 10 h 00 UTC et revenant vers 49 771 dollars pendant l'heure de 14 h 00 UTC.",
+      "de": "Liniendiagramm der stündlichen BTC/USD-Schlusskurse auf Kraken vom 23. bis 25. Dezember 2026: Bitcoin überschreitet am ersten Weihnachtsfeiertag die Marke von 50.000 US-Dollar, erreicht in der Stunde ab 10:00 UTC ein Tageshoch von 50.937 US-Dollar und gibt in der Stunde ab 14:00 UTC auf etwa 49.771 US-Dollar nach.",
+      "ru": "Линейный график почасовых цен закрытия BTC/USD на Kraken с 23 по 25 декабря 2026 года: в Рождество биткоин преодолел уровень 50 000 долларов, достиг дневного максимума 50 937 долларов в час с 10:00 UTC и откатился примерно до 49 771 доллара в час с 14:00 UTC.",
+      "tr": "23-25 Aralık 2026 arasında Kraken BTC/USD saatlik kapanış fiyatlarını gösteren çizgi grafik: Bitcoin Noel Günü 50.000 dolar seviyesini aştı, 10:00 UTC saatinde 50.937 dolarla günün zirvesini gördü ve 14:00 UTC saatinde yaklaşık 49.771 dolara geriledi.",
+      "id": "Grafik garis harga penutupan per jam BTC/USD di Kraken dari 23 hingga 25 Desember 2026, memperlihatkan Bitcoin menembus level 50.000 dolar pada Hari Natal, mencapai tertinggi harian 50.937 dolar pada jam 10:00 UTC, lalu turun ke sekitar 49.771 dolar pada jam 14:00 UTC.",
+      "ja": "2026年12月23日から25日までのKrakenにおけるBTC/USDの1時間足終値の折れ線グラフ。クリスマス当日にビットコインが5万ドルの水準を上抜け、10:00 UTCの時間帯に日中高値5万937ドルを付け、14:00 UTCの時間帯には約4万9,771ドルまで下げた様子を示す。",
+      "ko": "2026년 12월 23일부터 25일까지 Kraken의 BTC/USD 시간별 종가를 보여주는 선 그래프. 크리스마스 당일 비트코인이 5만 달러 선을 넘어 10:00 UTC 시간대에 일일 고점 5만 937달러를 기록한 뒤 14:00 UTC 시간대에 약 4만 9,771달러로 내려온 모습."
+    },
+    "caption": {
+      "en": "Chart: PlainBTC, data: Kraken public market data, BTC/USD hourly prices (retrieved Dec 25, 2026)",
+      "es": "Gráfico: PlainBTC, datos: datos públicos de mercado de Kraken, precios por hora de BTC/USD (consultados el 25 de diciembre de 2026)",
+      "pt": "Gráfico: PlainBTC, dados: dados públicos de mercado da Kraken, preços por hora de BTC/USD (consultados em 25 de dezembro de 2026)",
+      "fr": "Graphique : PlainBTC, données : données de marché publiques de Kraken, cours horaires BTC/USD (consultés le 25 décembre 2026)",
+      "de": "Diagramm: PlainBTC, Daten: öffentliche Marktdaten von Kraken, BTC/USD-Stundenkurse (abgerufen am 25. Dezember 2026)",
+      "ru": "График: PlainBTC, данные: открытые рыночные данные Kraken, почасовые цены BTC/USD (получены 25 декабря 2026 года)",
+      "tr": "Grafik: PlainBTC, veriler: Kraken halka açık piyasa verileri, BTC/USD saatlik fiyatları (25 Aralık 2026'da alındı)",
+      "id": "Grafik: PlainBTC, data: data pasar publik Kraken, harga per jam BTC/USD (diambil 25 Desember 2026)",
+      "ja": "チャート：PlainBTC、データ：Kraken公開市場データ、BTC/USDの1時間足（2026年12月25日取得）",
+      "ko": "차트: PlainBTC, 데이터: Kraken 공개 시장 데이터, BTC/USD 시간별 가격 (2026년 12월 25일 조회)"
+    }
+  },
+  {
+    "id": "card_liquidations",
+    "file": "card-christmas-short-liquidations-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "card",
+    "alt": {
+      "en": "Fact card: $462.29 million in crypto liquidations over 24 hours affected 68,539 traders, with shorts at $342.82 million (74.2%) and longs at $119.47 million; Bitcoin liquidations $251.08 million (80.8% shorts), largest single liquidation a $32.13 million BTC-USD short on Hyperliquid closed at $50,206, Ethereum liquidations $99.09 million, and a Kraken BTC/USD day high of $50,937.",
+      "es": "Tarjeta de datos: 462,29 millones de dólares en liquidaciones cripto en 24 horas afectaron a 68.539 traders, con 342,82 millones en cortos (74,2%) y 119,47 millones en largos; liquidaciones de Bitcoin por 251,08 millones (80,8% cortos), la mayor liquidación individual fue un corto de BTC-USD de 32,13 millones en Hyperliquid cerrado a 50.206 dólares, liquidaciones de Ethereum por 99,09 millones y un máximo diario de BTC/USD en Kraken de 50.937 dólares.",
+      "pt": "Cartão de dados: US$ 462,29 milhões em liquidações cripto em 24 horas afetaram 68.539 traders, com US$ 342,82 milhões em posições vendidas (74,2%) e US$ 119,47 milhões em compradas; liquidações de Bitcoin de US$ 251,08 milhões (80,8% vendidas), a maior liquidação individual foi uma posição vendida de BTC-USD de US$ 32,13 milhões na Hyperliquid fechada a US$ 50.206, liquidações de Ethereum de US$ 99,09 milhões e máxima do dia de BTC/USD na Kraken de US$ 50.937.",
+      "fr": "Carte de données : 462,29 millions de dollars de liquidations crypto en 24 heures ont touché 68 539 traders, dont 342,82 millions de positions vendeuses (74,2 %) et 119,47 millions de positions acheteuses ; liquidations sur le bitcoin de 251,08 millions (80,8 % vendeuses), plus grosse liquidation individuelle : une position vendeuse BTC-USD de 32,13 millions sur Hyperliquid fermée à 50 206 dollars, liquidations sur l'ether de 99,09 millions et plus haut du jour BTC/USD sur Kraken de 50 937 dollars.",
+      "de": "Faktenkarte: 462,29 Millionen US-Dollar an Krypto-Liquidationen in 24 Stunden betrafen 68.539 Trader, davon 342,82 Millionen Short-Positionen (74,2 %) und 119,47 Millionen Long-Positionen; Bitcoin-Liquidationen von 251,08 Millionen (80,8 % Shorts), größte Einzelliquidation war ein BTC-USD-Short über 32,13 Millionen auf Hyperliquid, geschlossen bei 50.206 US-Dollar, Ethereum-Liquidationen von 99,09 Millionen und ein BTC/USD-Tageshoch auf Kraken von 50.937 US-Dollar.",
+      "ru": "Карточка фактов: ликвидации криптопозиций на 462,29 млн долларов за 24 часа затронули 68 539 трейдеров, из них 342,82 млн пришлось на короткие позиции (74,2 %) и 119,47 млн на длинные; ликвидации по биткоину составили 251,08 млн (80,8 % короткие), крупнейшей отдельной ликвидацией стал шорт BTC-USD на 32,13 млн на Hyperliquid, закрытый по 50 206 долларов, ликвидации по эфиру составили 99,09 млн, а дневной максимум BTC/USD на Kraken достиг 50 937 долларов.",
+      "tr": "Bilgi kartı: 24 saatte 462,29 milyon dolarlık kripto likidasyonu 68.539 yatırımcıyı etkiledi; bunun 342,82 milyon doları short (yüzde 74,2), 119,47 milyon doları long pozisyonlardı. Bitcoin likidasyonları 251,08 milyon dolar (yüzde 80,8 short), en büyük tek likidasyon Hyperliquid'de 50.206 dolardan kapanan 32,13 milyon dolarlık BTC-USD short pozisyonuydu, Ethereum likidasyonları 99,09 milyon dolar ve Kraken BTC/USD günün zirvesi 50.937 dolardı.",
+      "id": "Kartu fakta: likuidasi kripto senilai 462,29 juta dolar dalam 24 jam mengenai 68.539 trader, dengan posisi short 342,82 juta dolar (74,2%) dan long 119,47 juta dolar; likuidasi Bitcoin 251,08 juta dolar (80,8% short), likuidasi tunggal terbesar adalah posisi short BTC-USD senilai 32,13 juta dolar di Hyperliquid yang ditutup di 50.206 dolar, likuidasi Ethereum 99,09 juta dolar, dan tertinggi harian BTC/USD di Kraken 50.937 dolar.",
+      "ja": "ファクトカード：24時間で4億6,229万ドルの暗号資産の強制決済が発生し、6万8,539人のトレーダーが影響を受けた。ショートが3億4,282万ドル（74.2%）、ロングが1億1,947万ドル。ビットコインの強制決済は2億5,108万ドル（80.8%がショート）、最大の単一強制決済はHyperliquidで5万206ドルで決済された3,213万ドルのBTC-USDショート。イーサリアムの強制決済は9,909万ドル、KrakenのBTC/USD日中高値は5万937ドル。",
+      "ko": "팩트 카드: 24시간 동안 4억 6,229만 달러의 암호화폐 청산이 발생해 6만 8,539명의 트레이더가 영향을 받았으며, 숏이 3억 4,282만 달러(74.2%), 롱이 1억 1,947만 달러였다. 비트코인 청산은 2억 5,108만 달러(80.8%가 숏), 최대 단일 청산은 Hyperliquid에서 5만 206달러에 종료된 3,213만 달러 규모의 BTC-USD 숏이었다. 이더리움 청산은 9,909만 달러, Kraken BTC/USD 일일 고점은 5만 937달러."
+    },
+    "caption": {
+      "en": "Graphic: PlainBTC, data: CoinGlass via The Crypto Times; Kraken public market data (Dec 25, 2026)",
+      "es": "Gráfico: PlainBTC, datos: CoinGlass vía The Crypto Times; datos públicos de mercado de Kraken (25 de diciembre de 2026)",
+      "pt": "Gráfico: PlainBTC, dados: CoinGlass via The Crypto Times; dados públicos de mercado da Kraken (25 de dezembro de 2026)",
+      "fr": "Graphique : PlainBTC, données : CoinGlass via The Crypto Times ; données de marché publiques de Kraken (25 décembre 2026)",
+      "de": "Grafik: PlainBTC, Daten: CoinGlass via The Crypto Times; öffentliche Marktdaten von Kraken (25. Dezember 2026)",
+      "ru": "Графика: PlainBTC, данные: CoinGlass через The Crypto Times; открытые рыночные данные Kraken (25 декабря 2026 года)",
+      "tr": "Grafik: PlainBTC, veriler: The Crypto Times aracılığıyla CoinGlass; Kraken halka açık piyasa verileri (25 Aralık 2026)",
+      "id": "Grafik: PlainBTC, data: CoinGlass via The Crypto Times; data pasar publik Kraken (25 Desember 2026)",
+      "ja": "グラフィック：PlainBTC、データ：The Crypto Times経由のCoinGlass、Kraken公開市場データ（2026年12月25日）",
+      "ko": "그래픽: PlainBTC, 데이터: The Crypto Times가 인용한 CoinGlass, Kraken 공개 시장 데이터 (2026년 12월 25일)"
+    }
+  }
+]

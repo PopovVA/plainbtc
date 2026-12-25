@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "file": "Kraken public OHLC BTC/USD hourly",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60",
+      "credit": "Kraken"
+    },
+    {
+      "file": "The Crypto Times Dec 25 2026 BTC $50K report",
+      "license": "Facts cited",
+      "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/",
+      "credit": "The Crypto Times / CoinGlass"
+    }
+  ],
+  "note": "Editorial Christmas Day price card by PlainBTC from Kraken hourly data and cited liquidation figures.",
+  "slug": "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026",
+  "generated": "2026-12-25T14:09Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

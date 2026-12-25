@@ -9102,7 +9102,109 @@ def thumb_scotus_prediction_markets_dec24():
         {"file": "BitcoinChaser Dec 24 2026 SCOTUS conference report", "license": "Facts cited", "url": "https://bitcoinchaser.com/supreme-court-jan-8-prediction-market-cases-kalshi-crypto-com/", "credit": "BitcoinChaser"},
     ], "note": "Editorial docket comparison card by PlainBTC from cited U.S. Supreme Court filings."}
 
+def thumb_btc_50k_christmas_day_dec25():
+    """Warm cranberry and cream Christmas card: Bitcoin tops $50,000 on Dec 25, Kraken high $50,937, shorts 74.2% of liquidations."""
+    base = gradient_bg(top=(127, 29, 29), bottom=(69, 10, 10))
+    d = Draw(base)
+    cream = (255, 251, 235); gold = (252, 211, 77); white = (255, 255, 255); soft = (254, 226, 226)
+    green = (22, 101, 52); ink = (69, 10, 10)
+    d.rectangle([0, 0, 640, 6], fill=gold)
+    d.rounded_rectangle([24, 18, 214, 40], radius=11, fill=(153, 27, 27), outline=gold, width=1)
+    d.text((119, 29), "CHRISTMAS DAY MARKET  ·  DEC 25", font=font(FONT_B, 8), fill=gold, anchor="mm")
+    d.text((24, 50), "Bitcoin tops", font=font(FONT_B, 24), fill=white)
+    d.text((24, 78), "$50,000 again", font=font(FONT_B, 24), fill=gold)
+    d.text((24, 106), "First time since Dec 10", font=font(FONT_R, 11), fill=soft)
+    d.rounded_rectangle([24, 122, 262, 214], radius=10, fill=cream)
+    d.text((38, 132), "KRAKEN BTC/USD DAY HIGH", font=font(FONT_B, 8), fill=green)
+    d.text((38, 146), "$50,937", font=font(FONT_B, 36), fill=ink)
+    d.text((38, 192), "10:00 UTC hour, then eased to ~$49,770", font=font(FONT_R, 8), fill=(120, 53, 15))
+    d.rounded_rectangle([24, 226, 262, 322], radius=10, fill=(153, 27, 27), outline=(185, 28, 28), width=1)
+    d.text((38, 236), "24H CRYPTO LIQUIDATIONS (COINGLASS)", font=font(FONT_B, 8), fill=gold)
+    d.text((38, 250), "$462.29M", font=font(FONT_B, 24), fill=white)
+    d.text((38, 284), "Shorts $342.82M  ·  74.2% of total", font=font(FONT_B, 10), fill=soft)
+    d.text((38, 302), "Largest: $32.13M BTC short on Hyperliquid", font=font(FONT_R, 8), fill=soft)
+    # mini chart panel from frozen Kraken hourly closes
+    d.rounded_rectangle([282, 50, 616, 322], radius=10, fill=cream)
+    d.text((296, 60), "KRAKEN BTC/USD, HOURLY CLOSES (UTC)", font=font(FONT_B, 8), fill=ink)
+    rows = json.loads((ROOT / "tools/data/kraken-XBTUSD-1h-dec23-25-2026.json").read_text())["result"]["XXBTZUSD"]
+    start = datetime(2026, 12, 24, 0, tzinfo=timezone.utc).timestamp()
+    pts = [(x[0], float(x[4])) for x in rows if x[0] >= start]
+    x0, x1, y0, y1 = 300, 602, 92, 292
+    lo, hi = 47500, 51200
+    def X(t): return x0 + (t - pts[0][0]) / (pts[-1][0] - pts[0][0]) * (x1 - x0)
+    def Y(v): return y1 - (v - lo) / (hi - lo) * (y1 - y0)
+    ylev = Y(50000)
+    xx = x0
+    while xx < x1:
+        d.line([(xx, ylev), (min(xx + 6, x1), ylev)], fill=green, width=1)
+        xx += 11
+    d.text((x1, ylev - 9), "$50,000", font=font(FONT_B, 8), fill=green, anchor="ra")
+    line = [(X(t), Y(v)) for t, v in pts]
+    d.line(line, fill=(194, 65, 12), width=2)
+    hx = X(datetime(2026, 12, 25, 10, 30, tzinfo=timezone.utc).timestamp()); hy = Y(50937.2)
+    d.ellipse([hx - 4, hy - 4, hx + 4, hy + 4], fill=green)
+    d.text((hx - 8, hy - 8), "$50,937", font=font(FONT_B, 9), fill=green, anchor="rb")
+    d.text((x0, 300), "Dec 24", font=font(FONT_R, 8), fill=(120, 53, 15))
+    d.text((x1, 300), "Dec 25", font=font(FONT_R, 8), fill=(120, 53, 15), anchor="ra")
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=soft)
+    d.text((616, 334), "Sources: Kraken, CoinGlass via The Crypto Times, CoinDesk (Dec 25, 2026)", font=font(FONT_R, 8), fill=soft, anchor="ra")
+    return base, {"sources": [
+        {"file": "Kraken public OHLC BTC/USD hourly", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60", "credit": "Kraken"},
+        {"file": "The Crypto Times Dec 25 2026 BTC $50K report", "license": "Facts cited", "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/", "credit": "The Crypto Times / CoinGlass"},
+    ], "note": "Editorial Christmas Day price card by PlainBTC from Kraken hourly data and cited liquidation figures."}
+
+
+def thumb_btc_etf_christmas_eve_dec25():
+    """Light mint and pine card: US spot Bitcoin ETFs +$281.7M on Christmas Eve, week flips to +$7.6M."""
+    base = gradient_bg(top=(236, 253, 245), bottom=(209, 250, 229))
+    d = Draw(base)
+    pine = (6, 78, 59); green = (21, 128, 61); red = (185, 28, 28); ink = (15, 23, 42); slate = (71, 85, 105)
+    white = (255, 255, 255); bd = (167, 243, 208)
+    d.rectangle([0, 0, 640, 6], fill=pine)
+    d.rounded_rectangle([24, 18, 226, 40], radius=11, fill=pine)
+    d.text((125, 29), "US SPOT BITCOIN ETFs  ·  DEC 24", font=font(FONT_B, 8), fill=white, anchor="mm")
+    d.text((24, 52), "Christmas Eve inflow:", font=font(FONT_B, 20), fill=pine)
+    d.text((24, 78), "+$281.7M", font=font(FONT_B, 40), fill=green)
+    d.text((24, 128), "Largest daily inflow since Dec 8", font=font(FONT_R, 10), fill=slate)
+    rows = [("Fidelity FBTC", "+$140.8M"), ("BlackRock IBIT", "+$135.7M"), ("Bitwise BITB", "+$5.2M")]
+    for i, (n, v) in enumerate(rows):
+        y = 152 + i * 40
+        d.rounded_rectangle([24, y, 262, y + 32], radius=7, fill=white, outline=bd, width=1)
+        d.text((36, y + 16), n, font=font(FONT_B, 10), fill=ink, anchor="lm")
+        d.text((250, y + 16), v, font=font(FONT_B, 12), fill=green, anchor="rm")
+    d.rounded_rectangle([24, 276, 262, 322], radius=7, fill=(255, 255, 255), outline=(199, 210, 254), width=1)
+    d.text((36, 288), "ETHER ETFs: +$36.4M on Dec 24", font=font(FONT_B, 9), fill=(67, 56, 202))
+    d.text((36, 304), "Week: +$16.8M, ahead of Bitcoin funds", font=font(FONT_R, 9), fill=ink)
+    # weekly bars
+    d.rounded_rectangle([282, 50, 616, 322], radius=10, fill=white, outline=bd, width=1)
+    d.text((296, 60), "DAILY NET FLOWS, CHRISTMAS WEEK ($M)", font=font(FONT_B, 8), fill=pine)
+    zero = 222; scale = 0.36
+    d.line([(296, zero), (602, zero)], fill=(148, 163, 184), width=1)
+    bars = [("Mon 21", -216.6), ("Tue 22", -77.3), ("Wed 23", 19.8), ("Thu 24", 281.7)]
+    for i, (lbl, v) in enumerate(bars):
+        cx = 330 + i * 72
+        h = abs(v) * scale
+        col = green if v > 0 else red
+        if v >= 0:
+            d.rectangle([cx - 22, zero - h, cx + 22, zero], fill=col)
+            d.text((cx, zero - h - 10), "+%.1f" % v, font=font(FONT_B, 9), fill=col, anchor="mm")
+        else:
+            d.rectangle([cx - 22, zero, cx + 22, zero + h], fill=col)
+            d.text((cx, zero + h - 11), "%.1f" % v, font=font(FONT_B, 9), fill=white, anchor="mm")
+        d.text((cx, 306), lbl, font=font(FONT_R, 8), fill=slate, anchor="mm")
+    d.rounded_rectangle([470, 76, 604, 104], radius=6, fill=(236, 253, 245), outline=green, width=1)
+    d.text((537, 90), "Week total: +$7.6M", font=font(FONT_B, 9), fill=green, anchor="mm")
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 334), "Sources: Farside Investors via NewsBTC, Crypto Breaking News (Dec 25, 2026)", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"file": "NewsBTC Dec 25 2026 Christmas Eve ETF flows", "license": "Facts cited", "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/", "credit": "NewsBTC / Farside Investors"},
+        {"file": "Crypto Breaking News Dec 25 2026 ETF flows", "license": "Facts cited", "url": "https://www.cryptobreaking.com/bitcoin-etfs-reverse-weekly-outflows/", "credit": "Crypto Breaking News / Farside Investors"},
+    ], "note": "Editorial ETF flow card by PlainBTC from cited Farside Investors data."}
+
+
 BUILDERS = {
+    "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
+    "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
     "us-judge-denies-circle-motion-to-dismiss-drift-hack-usdc-lawsuit-dec-2026": thumb_circle_drift_lawsuit_dec24,
     "supreme-court-jan-8-conference-kalshi-cryptocom-robinhood-prediction-markets-dec-2026": thumb_scotus_prediction_markets_dec24,
 
