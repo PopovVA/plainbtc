@@ -1,0 +1,57 @@
+title: Deribit settles roughly $11 billion in Christmas Day Bitcoin and Ether options at $49,697
+page_title: Deribit settles $11B Christmas Bitcoin options at $49,697
+description: Deribit's Dec. 25, 2026 year-end options expiry settled Bitcoin at $49,697.15 and Ether at $1,572.20, wiping out high-strike bullish calls from $50,000 to $120,000 as roughly $10.83B to $11.06B in contracts expired.
+og_description: Deribit settled roughly $10.83B to $11.06B in Bitcoin and Ether options on Christmas Day, with Bitcoin fixing at $49,697.15, about 17% below its $60,000 max pain level.
+label: Markets
+summary: Deribit settled its final quarterly and year-end options expiry of 2026 at 08:00 UTC on Christmas Day, Dec. 25, with roughly $10.83 billion to $11.06 billion in Bitcoin and Ether contracts rolling off. Bitcoin's official delivery price came in at $49,697.15, about 17% below the $60,000 max-pain level, leaving every call from $50,000 upward worthless.
+===
+
+Roughly <strong>$10.83 billion to $11.06 billion</strong> in Bitcoin and Ether options expired on Deribit at 08:00 UTC on Friday, Dec. 25, 2026, closing out the exchange's largest year-end derivatives settlement with Bitcoin fixing at <strong>$49,697.15</strong>.
+
+According to post-settlement reports from [FinanceFeeds](L1), [CryptoBriefing](L2) and [CryptoDailyWire](L3), the Christmas Day fixing landed more than $10,000 below the <strong>$60,000</strong> "max pain" level that traders had watched all week. That gap left a huge stack of bullish call bets placed earlier in 2026 out of the money while rewarding bearish put holders.
+
+!takeaways
+- Deribit's official Dec. 25, 2026 08:00 UTC delivery prices were $49,697.15 for Bitcoin and $1,572.20 for Ether.
+- Roughly 195,000 BTC ($9.49B to $9.69B notional) and 869,000 ETH ($1.34B to $1.37B notional) expired on Deribit, representing about 39% to 44% of open interest; counting OKX and Binance brought the broader total near $12 billion.
+- Every Bitcoin call struck at $50,000 and above expired worthless, including major bullish blocks at $60,000, $80,000, $90,000, $100,000 and $120,000.
+- Bitcoin's put/call ratio sat near 0.58 to 0.59, and Ether's at 0.41, showing bullish positioning built earlier in the year that fourth-quarter selling invalidated.
+
+## How the Christmas Day settlement played out
+
+Deribit does not settle options on a single trade. Instead, its delivery price is the 30-minute average of the exchange's index between 07:30 and 08:00 UTC. For Bitcoin, that average came out to <strong>$49,697.15</strong>; for Ether, it was <strong>$1,572.20</strong>.
+
+Price action right around the fix was choppy. Bitcoin briefly climbed above $50,000 before settlement, hitting $50,261.71 at 07:51 UTC on Binance, before slipping back below $50,000 into the 08:00 UTC cutoff. Later in the morning, Deribit's perpetual contract reached $50,706.50 around 10:30 UTC before easing back near $49,690 by 13:10 UTC.
+
+Because Deribit options are cash-settled, the expiry itself did not move actual Bitcoin between wallets. Even so, clearing nearly 40% of the exchange's options open interest removes hedges and dealer positioning that had accumulated for months.
+
+!figure:chart_deribit_settlement_vs_strikes
+
+## Why almost all bullish calls expired worthless
+
+An options contract gives the buyer the right, not the obligation, to profit if an asset finishes above a set strike price (for a call) or below it (for a put). On Bitcoin, calls outnumbered puts by roughly <strong>123,109 contracts to 72,748</strong>, a put/call ratio of about <strong>0.58 to 0.59</strong>.
+
+With Bitcoin fixing at $49,697.15, every call option struck at <strong>$50,000 or higher</strong> finished out of the money. That included the largest open-interest cluster at $80,000 as well as heavy bullish blocks at $60,000, $90,000, $100,000 and $120,000.
+
+Ahead of the expiry, Deribit Chief Commercial Officer Jean-David Péquignot noted that "large legacy bullish structures built during Q2-Q3 sit far out-of-the-money from $60K all the way to $120K, and are almost entirely slated to expire worthless."
+
+Put buyers sitting above the settlement price were on the winning side. FinanceFeeds calculated that a $55,000 put settled roughly $5,300 in the money per Bitcoin, and a $60,000 put about $10,300. Lower protective puts at $45,000, $40,000 and $35,000 expired worthless because Bitcoin finished above them. Deribit does not publish an official total payout figure.
+
+!mid_cta
+
+!figure:card_deribit_christmas_expiry_facts
+
+## What "max pain" means, and why it is not a price target
+
+Beginners often hear traders talk about "max pain" as if it pulls Bitcoin's price like a magnet. Max pain is simply the strike price at which option buyers as a group would lose the most money at expiry. It is a snapshot of open bets, not a forecast.
+
+This expiry proved that point clearly: Bitcoin's $60,000 max-pain level sat <strong>20.7% above</strong> the actual $49,697.15 settlement price, and Ether's max pain of $1,750 to $1,770 also finished well above its $1,572.20 delivery price.
+
+## What everyday Bitcoin buyers should take away
+
+Large quarterly options expiries can create sharp intraday swings around 08:00 UTC as professional desks unwind hedges, but they do not change Bitcoin's long-term fundamentals. For beginners who want straightforward exposure without leverage or expiry dates, buying spot Bitcoin on a regulated US exchange such as [Coinbase](REF) avoids the time decay and sudden losses that wiped out high-strike call buyers this quarter.
+
+!soft: Also read our earlier Christmas Day report on [Bitcoin climbing above $50,000 amid short liquidations](/articles/bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026) and [spot Bitcoin ETFs drawing $281.7 million on Christmas Eve](/articles/us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026).
+
+!end_cta
+
+!disclosure

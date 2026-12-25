@@ -1,0 +1,64 @@
+[
+  {
+    "id": "chart_deribit_settlement_vs_strikes",
+    "file": "chart-deribit-btc-options-settlement-vs-strikes-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "chart",
+    "alt": {
+      "en": "Horizontal comparison chart of Deribit's Dec 25, 2026 Bitcoin options settlement price of $49,697.15 against major strike levels: $50,000 (first worthless call strike), $60,000 (max pain, 20.7% above settlement), $80,000 (largest open interest strike), $100,000 and $120,000 legacy Q2-Q3 call blocks.",
+      "es": "Gráfico comparativo horizontal del precio de liquidación de las opciones de Bitcoin en Deribit el 25 de diciembre de 2026 ($49.697,15) frente a los principales precios de ejercicio: $50.000, $60.000 (max pain, 20,7% por encima), $80.000 (mayor interés abierto), $100.000 y $120.000.",
+      "pt": "Gráfico comparativo horizontal do preço de liquidação das opções de Bitcoin na Deribit em 25 de dezembro de 2026 (US$ 49.697,15) em relação aos principais strikes: US$ 50.000, US$ 60.000 (max pain, 20,7% acima), US$ 80.000 (maior interesse em aberto), US$ 100.000 e US$ 120.000.",
+      "fr": "Graphique comparatif horizontal du prix de règlement des options Bitcoin sur Deribit le 25 décembre 2026 (49 697,15 $) face aux principaux prix d'exercice : 50 000 $, 60 000 $ (max pain, 20,7 % au-dessus), 80 000 $ (plus grand intérêt ouvert), 100 000 $ et 120 000 $.",
+      "de": "Horizontales Vergleichsdiagramm des Deribit-Abrechnungspreises für Bitcoin-Optionen am 25. Dezember 2026 (49.697,15 US-Dollar) im Vergleich zu wichtigen Basispreisen: 50.000, 60.000 (Max Pain, 20,7 % darüber), 80.000 (größtes Open Interest), 100.000 und 120.000 US-Dollar.",
+      "ru": "Горизонтальная сравнительная диаграмма расчетной цены биткоин-опционов Deribit 25 декабря 2026 года ($49 697,15) с ключевыми страйками: $50 000, $60 000 (уровень max pain, на 20,7% выше), $80 000 (крупнейший открытый интерес), $100 000 и $120 000.",
+      "tr": "25 Aralık 2026 tarihli Deribit Bitcoin opsiyon uzlaşma fiyatı (49.697,15 dolar) ile başlıca kullanım fiyatlarının yatay karşılaştırması: 50.000 dolar, 60.000 dolar (max pain, yüzde 20,7 yukarıda), 80.000 dolar (en yüksek açık pozisyon), 100.000 ve 120.000 dolar.",
+      "id": "Grafik perbandingan horizontal harga penyelesaian opsi Bitcoin Deribit pada 25 Desember 2026 ($49.697,15) terhadap level strike utama: $50.000, $60.000 (max pain, 20,7% di atas penyelesaian), $80.000 (minat terbuka terbesar), $100.000, dan $120.000.",
+      "ja": "2026年12月25日のDeribitビットコインオプション決済価格49,697.15ドルと主要権利行使価格（50,000ドル、マックスペイン60,000ドル、最大建玉80,000ドル、100,000ドル、120,000ドル）を比較した横棒グラフ。",
+      "ko": "2026년 12월 25일 데리비트(Deribit) 비트코인 옵션 결제 가격 49,697.15달러와 주요 행사가(50,000달러, 맥스페인 60,000달러, 최대 미결제약정 80,000달러, 100,000달러, 120,000달러)를 비교한 가로 막대 그래프."
+    },
+    "caption": {
+      "en": "Deribit's Dec 25, 2026 08:00 UTC Bitcoin delivery price ($49,697.15) sat more than $10,000 below the $60,000 max-pain level, leaving every call from $50,000 upward out of the money. Sources: Deribit API via FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "es": "El precio de liquidación de Bitcoin en Deribit el 25 de diciembre de 2026 a las 08:00 UTC ($49.697,15) quedó más de $10.000 por debajo del nivel max pain de $60.000, dejando sin valor todas las opciones call desde $50.000 en adelante. Fuentes: Deribit vía FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "pt": "O preço de entrega do Bitcoin na Deribit em 25 de dezembro de 2026 às 08:00 UTC (US$ 49.697,15) ficou mais de US$ 10.000 abaixo do max pain de US$ 60.000, deixando sem valor todas as calls a partir de US$ 50.000. Fontes: Deribit via FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "fr": "Le prix de règlement du Bitcoin sur Deribit le 25 décembre 2026 à 08:00 UTC (49 697,15 $) s'est établi plus de 10 000 $ sous le niveau max pain de 60 000 $, rendant sans valeur tous les calls à partir de 50 000 $. Sources : Deribit via FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "de": "Der Bitcoin-Abrechnungspreis auf Deribit am 25. Dezember 2026 um 08:00 UTC (49.697,15 US-Dollar) lag über 10.000 US-Dollar unter dem Max-Pain-Niveau von 60.000 US-Dollar, sodass alle Calls ab 50.000 US-Dollar wertlos verfielen. Quellen: Deribit über FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "ru": "Расчетная цена биткоина на Deribit 25 декабря 2026 года в 08:00 UTC ($49 697,15) оказалась более чем на $10 000 ниже уровня max pain ($60 000), из-за чего все колл-опционы от $50 000 и выше истекли без выплаты. Источники: Deribit через FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "tr": "Deribit'in 25 Aralık 2026 08:00 UTC Bitcoin teslimat fiyatı (49.697,15 dolar), 60.000 dolarlık max pain seviyesinin 10.000 dolardan fazla altında kaldı ve 50.000 dolar ve üzeri tüm alım opsiyonları değersiz kapandı. Kaynaklar: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "id": "Harga penyelesaian Bitcoin Deribit pada 25 Desember 2026 pukul 08:00 UTC ($49.697,15) berada lebih dari $10.000 di bawah level max pain $60.000, membuat seluruh opsi call mulai $50.000 ke atas kedaluwarsa tanpa nilai. Sumber: Deribit via FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "ja": "2026年12月25日08:00 UTCのDeribitビットコイン決済価格（49,697.15ドル）は60,000ドルのマックスペインを1万ドル以上下回り、50,000ドル以上のコールは全て無価値となった。出典: Deribit（FinanceFeeds、CryptoBriefing、CryptoDailyWire経由）。",
+      "ko": "2026년 12월 25일 08:00 UTC 데리비트 비트코인 결제 가격(49,697.15달러)은 60,000달러 맥스페인보다 1만 달러 이상 낮아 50,000달러 이상 콜옵션이 모두 가치 없이 만료됐다. 출처: Deribit(FinanceFeeds, CryptoBriefing, CryptoDailyWire 인용)."
+    }
+  },
+  {
+    "id": "card_deribit_christmas_expiry_facts",
+    "file": "card-deribit-christmas-options-expiry-facts-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "card",
+    "alt": {
+      "en": "Fact card summarizing Deribit's Dec 25, 2026 08:00 UTC year-end options expiry: Bitcoin settled at $49,697.15 (~195,000 BTC, $9.49B-$9.69B notional, put/call 0.58-0.59, max pain $60,000); Ether settled at $1,572.20 (~869,000 ETH, $1.34B-$1.37B notional, put/call 0.41, max pain $1,750-$1,770); combined $10.83B-$11.06B, cash-settled.",
+      "es": "Tarjeta resumen del vencimiento anual de opciones de Deribit el 25 de diciembre de 2026 a las 08:00 UTC: Bitcoin liquidó en $49.697,15 (~195.000 BTC, $9.490M-$9.690M, ratio put/call 0,58-0,59, max pain $60.000); Ether liquidó en $1.572,20 (~869.000 ETH, $1.340M-$1.370M, put/call 0,41, max pain $1.750-$1.770); total combinado $10.830M-$11.060M, liquidación en efectivo.",
+      "pt": "Cartão resumo do vencimento anual de opções da Deribit em 25 de dezembro de 2026 às 08:00 UTC: Bitcoin liquidado a US$ 49.697,15 (~195.000 BTC, US$ 9,49 bi a US$ 9,69 bi, put/call 0,58-0,59, max pain US$ 60.000); Ether a US$ 1.572,20 (~869.000 ETH, US$ 1,34 bi a US$ 1,37 bi, put/call 0,41, max pain US$ 1.750-1.770); total de US$ 10,83 bi a US$ 11,06 bi, liquidação financeira.",
+      "fr": "Fiche récapitulative de l'échéance annuelle des options sur Deribit le 25 décembre 2026 à 08:00 UTC : Bitcoin réglé à 49 697,15 $ (~195 000 BTC, 9,49 à 9,69 Md$, ratio put/call 0,58-0,59, max pain 60 000 $) ; Ether réglé à 1 572,20 $ (~869 000 ETH, 1,34 à 1,37 Md$, put/call 0,41, max pain 1 750-1 770 $) ; total combiné 10,83 à 11,06 Md$, règlement en espèces.",
+      "de": "Faktenkarte zum Deribit-Jahresendverfall am 25. Dezember 2026 um 08:00 UTC: Bitcoin-Abrechnung bei 49.697,15 US-Dollar (~195.000 BTC, 9,49-9,69 Mrd. US-Dollar, Put/Call 0,58-0,59, Max Pain 60.000); Ether bei 1.572,20 US-Dollar (~869.000 ETH, 1,34-1,37 Mrd. US-Dollar, Put/Call 0,41, Max Pain 1.750-1.770); gesamt 10,83-11,06 Mrd. US-Dollar, Barausgleich.",
+      "ru": "Карточка фактов по годовой экспирации опционов Deribit 25 декабря 2026 года в 08:00 UTC: расчет по биткоину $49 697,15 (~195 000 BTC, $9,49-9,69 млрд, put/call 0,58-0,59, max pain $60 000); по эфиру $1 572,20 (~869 000 ETH, $1,34-1,37 млрд, put/call 0,41, max pain $1 750-1 770); суммарно $10,83-11,06 млрд, расчет в денежной форме.",
+      "tr": "25 Aralık 2026 08:00 UTC Deribit yıl sonu opsiyon vadesi özet kartı: Bitcoin 49.697,15 dolardan uzlaştı (~195.000 BTC, 9,49-9,69 milyar dolar, put/call 0,58-0,59, max pain 60.000 dolar); Ether 1.572,20 dolardan uzlaştı (~869.000 ETH, 1,34-1,37 milyar dolar, put/call 0,41, max pain 1.750-1.770 dolar); toplam 10,83-11,06 milyar dolar, nakit uzlaşma.",
+      "id": "Kartu fakta kedaluwarsa opsi akhir tahun Deribit 25 Desember 2026 pukul 08:00 UTC: Bitcoin selesai di $49.697,15 (~195.000 BTC, $9,49-$9,69 miliar, put/call 0,58-0,59, max pain $60.000); Ether selesai di $1.572,20 (~869.000 ETH, $1,34-$1,37 miliar, put/call 0,41, max pain $1.750-$1.770); gabungan $10,83-$11,06 miliar, penyelesaian tunai.",
+      "ja": "2026年12月25日08:00 UTCのDeribit年末オプション満期の要約カード。BTC決済49,697.15ドル（約19.5万BTC、94.9億〜96.9億ドル、プット/コール比0.58〜0.59、マックスペイン60,000ドル）、ETH決済1,572.20ドル（約86.9万ETH、13.4億〜13.7億ドル、プット/コール比0.41、マックスペイン1,750〜1,770ドル）、合計108.3億〜110.6億ドル、現金決済。",
+      "ko": "2026년 12월 25일 08:00 UTC 데리비트 연말 옵션 만기 요약 카드. 비트코인 결제 49,697.15달러(약 19.5만 BTC, 94.9억~96.9억 달러, 풋/콜 비율 0.58~0.59, 맥스페인 60,000달러), 이더 결제 1,572.20달러(약 86.9만 ETH, 13.4억~13.7억 달러, 풋/콜 비율 0.41, 맥스페인 1,750~1,770달러), 합계 108.3억~110.6억 달러, 현금 결제."
+    },
+    "caption": {
+      "en": "Key numbers from Deribit's final quarterly options expiry of 2026. Notional totals vary slightly by snapshot timing. Sources: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "es": "Cifras clave del último vencimiento trimestral de opciones de Deribit en 2026. Los totales nocionales varían ligeramente según la hora del corte. Fuentes: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "pt": "Principais números do último vencimento trimestral de opções da Deribit em 2026. Os totais nocionais variam ligeiramente conforme o horário do levantamento. Fontes: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "fr": "Chiffres clés de la dernière échéance trimestrielle des options sur Deribit en 2026. Les montants notionnels varient légèrement selon l'heure du relevé. Sources : FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "de": "Eckdaten zum letzten Quartalsverfall von Deribit im Jahr 2026. Die Nominalwerte schwanken je nach Erfassungszeitpunkt leicht. Quellen: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "ru": "Ключевые показатели финальной квартальной экспирации опционов на Deribit в 2026 году. Номинальные суммы незначительно различаются в зависимости от времени снимка. Источники: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "tr": "Deribit'in 2026 yılındaki son çeyreklik opsiyon vadesinden temel rakamlar. Nominal toplamlar anlık görüntü saatine göre küçük farklılıklar gösterir. Kaynaklar: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "id": "Angka utama kedaluwarsa opsi kuartalan terakhir Deribit tahun 2026. Nilai nosional sedikit berbeda tergantung waktu pencatatan. Sumber: FinanceFeeds, CryptoBriefing, CryptoDailyWire.",
+      "ja": "Deribitの2026年最終四半期オプション満期の主要数値。想定元本は集計時点により若干異なる。出典: FinanceFeeds、CryptoBriefing、CryptoDailyWire。",
+      "ko": "데리비트의 2026년 마지막 분기 옵션 만기 주요 수치. 명목 금액은 집계 시점에 따라 소폭 달라질 수 있다. 출처: FinanceFeeds, CryptoBriefing, CryptoDailyWire."
+    }
+  }
+]

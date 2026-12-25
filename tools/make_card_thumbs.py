@@ -9202,6 +9202,126 @@ def thumb_btc_etf_christmas_eve_dec25():
     ], "note": "Editorial ETF flow card by PlainBTC from cited Farside Investors data."}
 
 
+
+def thumb_coinbase_christmas_bug_dec25():
+    """Warm ivory and crimson security card: Coinbase Christmas Day deposit-processing bug exploit."""
+    base = gradient_bg(top=(255, 247, 245), bottom=(254, 232, 228))
+    d = Draw(base)
+    crimson = (153, 27, 27); rose = (190, 18, 60); ink = (17, 24, 39); slate = (75, 85, 99)
+    white = (255, 255, 255); bd = (252, 165, 165); green = (21, 128, 61); navy = (30, 58, 138)
+    d.rectangle([0, 0, 640, 7], fill=crimson)
+    d.rounded_rectangle([24, 18, 252, 40], radius=11, fill=crimson)
+    d.text((138, 29), "SECURITY ALERT  ·  DEC 25, 2026", font=font(FONT_B, 8), fill=white, anchor="mm")
+    d.text((24, 52), "Coinbase deposit bug", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 78), "Corporate cash taken", font=font(FONT_B, 22), fill=crimson)
+    d.text((24, 108), "Patched Friday morning; user accounts unaffected", font=font(FONT_R, 10), fill=slate)
+
+    # Left panel: Coinbase confirmed
+    d.rounded_rectangle([24, 132, 310, 320], radius=10, fill=white, outline=(229, 231, 235), width=1)
+    d.rounded_rectangle([36, 144, 194, 164], radius=6, fill=(220, 252, 231))
+    d.text((115, 154), "COINBASE CONFIRMED", font=font(FONT_B, 8), fill=green, anchor="mm")
+    left_rows = [
+        ("Cause", "Deposit-processing bug"),
+        ("Status", "Patched Dec 25 AM"),
+        ("Customer funds", "Safe & unaffected"),
+        ("System access", "None detected"),
+        ("Loss figure", "Undisclosed"),
+    ]
+    for i, (k, v) in enumerate(left_rows):
+        y = 176 + i * 27
+        d.text((38, y), k, font=font(FONT_R, 9), fill=slate)
+        d.text((296, y), v, font=font(FONT_B, 9), fill=green if i in (1, 2) else ink, anchor="ra")
+        if i < len(left_rows) - 1:
+            d.line([(38, y + 18), (296, y + 18)], fill=(243, 244, 246), width=1)
+
+    # Right panel: Onchain trackers
+    d.rounded_rectangle([326, 52, 616, 320], radius=10, fill=white, outline=bd, width=1)
+    d.rounded_rectangle([340, 66, 560, 86], radius=6, fill=(254, 226, 226))
+    d.text((450, 76), "ONCHAIN TRACKERS (UNCONFIRMED)", font=font(FONT_B, 8), fill=crimson, anchor="mm")
+    d.text((340, 98), "MLM estimate", font=font(FONT_R, 9), fill=slate)
+    d.text((340, 112), "$80M", font=font(FONT_B, 30), fill=crimson)
+    d.text((478, 98), "Lookonchain", font=font(FONT_R, 9), fill=slate)
+    d.text((478, 112), "$86M", font=font(FONT_B, 30), fill=rose)
+
+    d.line([(340, 156), (602, 156)], fill=(243, 244, 246), width=1)
+    d.text((340, 166), "REPORTED SWAP BREAKDOWN (MLM)", font=font(FONT_B, 8), fill=navy)
+    # Two horizontal bars
+    d.text((340, 186), "38,000 ETH", font=font(FONT_B, 10), fill=ink)
+    d.text((602, 186), "~$61.0M", font=font(FONT_B, 10), fill=navy, anchor="ra")
+    d.rounded_rectangle([340, 202, 602, 220], radius=5, fill=(241, 245, 249))
+    d.rounded_rectangle([340, 202, 535, 220], radius=5, fill=navy)
+
+    d.text((340, 232), "DAI stablecoin", font=font(FONT_B, 10), fill=ink)
+    d.text((602, 232), "$18.7M", font=font(FONT_B, 10), fill=crimson, anchor="ra")
+    d.rounded_rectangle([340, 248, 602, 266], radius=5, fill=(241, 245, 249))
+    d.rounded_rectangle([340, 248, 408, 266], radius=5, fill=crimson)
+
+    d.text((340, 280), "Withdrawn mostly in USDC + cbBTC.", font=font(FONT_R, 9), fill=slate)
+    d.text((340, 296), "Coinbase did not confirm analyst totals.", font=font(FONT_R, 9), fill=slate)
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 334), "Sources: Coinbase X, CoinDesk, Cointelegraph (Dec 25, 2026)", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"file": "CoinDesk Dec 25 2026 Coinbase exploit report", "license": "Facts cited", "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million", "credit": "CoinDesk"},
+        {"file": "Cointelegraph Dec 25 2026 Coinbase exploit report", "license": "Facts cited", "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe", "credit": "Cointelegraph"},
+    ], "note": "Editorial security card by PlainBTC contrasting Coinbase official statements with third-party analyst estimates."}
+
+
+def thumb_deribit_christmas_options_dec25():
+    """Warm parchment, deep indigo and amber card: Deribit ~$11B Christmas options expiry settles BTC at $49,697."""
+    base = gradient_bg(top=(254, 249, 238), bottom=(245, 235, 214))
+    d = Draw(base)
+    indigo = (30, 27, 75); amber = (180, 83, 9); gold = (217, 119, 6); ink = (17, 24, 39)
+    slate = (71, 85, 105); white = (255, 255, 255); bd = (226, 210, 178); red = (185, 28, 28)
+    d.rectangle([0, 0, 640, 7], fill=indigo)
+    d.rounded_rectangle([24, 18, 274, 40], radius=11, fill=indigo)
+    d.text((149, 29), "DERIBIT OPTIONS EXPIRY  ·  DEC 25", font=font(FONT_B, 8), fill=(254, 243, 199), anchor="mm")
+    d.text((24, 52), "BTC settles at", font=font(FONT_B, 18), fill=indigo)
+    d.text((24, 74), "$49,697", font=font(FONT_B, 38), fill=amber)
+    d.text((24, 120), "Official 08:00 UTC Deribit delivery price", font=font(FONT_R, 9), fill=slate)
+
+    # Left stat boxes
+    stats = [
+        ("COMBINED EXPIRY", "$10.83B-$11.06B", "195K BTC + 869K ETH"),
+        ("MAX PAIN GAP", "-17.2% below $60K", "Calls $50K+ worthless"),
+        ("ETH DELIVERY", "$1,572.20", "Put/call: BTC 0.58 · ETH 0.41"),
+    ]
+    for i, (lbl, big, sub) in enumerate(stats):
+        y = 142 + i * 58
+        d.rounded_rectangle([24, y, 270, y + 50], radius=8, fill=white, outline=bd, width=1)
+        d.text((36, y + 7), lbl, font=font(FONT_B, 7), fill=slate)
+        d.text((36, y + 18), big, font=font(FONT_B, 13), fill=indigo if i != 1 else red)
+        d.text((36, y + 36), sub, font=font(FONT_R, 8), fill=slate)
+
+    # Right panel: Settlement vs major strikes bar chart
+    d.rounded_rectangle([288, 52, 616, 316], radius=10, fill=white, outline=bd, width=1)
+    d.text((304, 64), "SETTLEMENT VS. MAJOR BTC CALL STRIKES", font=font(FONT_B, 8), fill=indigo)
+    bars = [
+        ("Settlement", 49.7, "$49,697", gold),
+        ("First OTM call", 50.0, "$50,000", slate),
+        ("Max pain", 60.0, "$60,000", red),
+        ("Top call OI", 80.0, "$80,000", indigo),
+        ("Q2-Q3 block", 100.0, "$100,000", (100, 116, 139)),
+        ("Top legacy", 120.0, "$120,000", (148, 163, 184)),
+    ]
+    max_v = 120.0
+    x0 = 390; max_w = 160
+    for i, (lbl, val, vtxt, col) in enumerate(bars):
+        y = 92 + i * 34
+        bw = int((val / max_v) * max_w)
+        d.text((382, y + 10), lbl, font=font(FONT_B if i in (0, 2) else FONT_R, 9), fill=ink, anchor="rm")
+        d.rounded_rectangle([x0, y + 2, x0 + bw, y + 20], radius=4, fill=col)
+        d.text((x0 + bw + 6, y + 11), vtxt, font=font(FONT_B, 9), fill=col, anchor="lm")
+
+    d.text((304, 296), "Cash-settled · No spot BTC moved between wallets", font=font(FONT_R, 8), fill=slate)
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 334), "Sources: Deribit via FinanceFeeds, CryptoBriefing (Dec 25, 2026)", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"file": "FinanceFeeds Dec 25 2026 Deribit settlement report", "license": "Facts cited", "url": "https://financefeeds.com/bitcoin-christmas-options-expiry-settlement/", "credit": "FinanceFeeds / Deribit"},
+        {"file": "CryptoBriefing Dec 25 2026 options expiry report", "license": "Facts cited", "url": "https://cryptobriefing.com/bitcoin-ethereum-options-10-83-billion-expiry/", "credit": "CryptoBriefing"},
+    ], "note": "Editorial derivatives settlement card by PlainBTC from published Deribit Dec 25, 2026 delivery prices."}
+
+
 BUILDERS = {
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
@@ -9427,6 +9547,8 @@ BUILDERS = {
     "luxor-commander-hack-bitcoin-miners-hashrate-ocean-nov-2026": thumb_luxor_hashrate_hijack,
     "germany-customs-crypto-seizure-100000-euros-bundestag-nov-2026": thumb_germany_customs_crypto,
     "strategy-buys-485-bitcoin-strive-251-nov-2026": thumb_strategy_485_btc,
+    "coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026": thumb_coinbase_christmas_bug_dec25,
+    "deribit-christmas-day-bitcoin-options-expiry-settles-49697-dec-2026": thumb_deribit_christmas_options_dec25,
     "crypto-fear-greed-index-10-extreme-fear-nov-2026": thumb_fear_greed_10,
 }
 

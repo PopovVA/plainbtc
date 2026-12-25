@@ -1,0 +1,57 @@
+title: Deribit règle près de 11 milliards de dollars d'options Bitcoin et Ether à Noël à 49 697 dollars
+page_title: Deribit règle 11 Md$ d'options Bitcoin à 49 697 $
+description: L'échéance annuelle de Deribit du 25 décembre 2026 a réglé le Bitcoin à 49 697,15 $ et l'Ether à 1 572,20 $, rendant sans valeur les calls de 50 000 $ à 120 000 $ sur 10,83 à 11,06 Md$ de contrats.
+og_description: Deribit a réglé entre 10,83 et 11,06 milliards de dollars d'options Bitcoin et Ether le jour de Noël, avec un fixing Bitcoin à 49 697,15 $, environ 17 % sous le niveau max pain de 60 000 $.
+label: Marchés
+summary: Deribit a réglé sa dernière échéance trimestrielle et annuelle d'options de 2026 à 08:00 UTC le jour de Noël, le 25 décembre, avec entre 10,83 et 11,06 milliards de dollars de contrats Bitcoin et Ether. Le prix officiel de règlement du Bitcoin s'est établi à 49 697,15 $, soit environ 17 % sous le max pain de 60 000 $, laissant sans valeur tous les calls à partir de 50 000 $.
+===
+
+Entre <strong>10,83 et 11,06 milliards de dollars</strong> d'options Bitcoin et Ether sont arrivés à échéance sur Deribit à 08:00 UTC vendredi 25 décembre 2026, concluant le plus gros règlement dérivé de fin d'année de la plateforme avec un fixing Bitcoin à <strong>49 697,15 dollars</strong>.
+
+Selon les comptes rendus publiés après règlement par [FinanceFeeds](L1), [CryptoBriefing](L2) et [CryptoDailyWire](L3), le prix de Noël s'est établi plus de 10 000 dollars sous le seuil "max pain" de <strong>60 000 dollars</strong> surveillé toute la semaine. Cet écart a laissé hors de la monnaie une masse de paris haussiers construits plus tôt en 2026 tout en récompensant les détenteurs de puts.
+
+!takeaways
+- Les prix officiels de règlement Deribit le 25 décembre 2026 à 08:00 UTC ont été de 49 697,15 $ pour le Bitcoin et 1 572,20 $ pour l'Ether.
+- Environ 195 000 BTC (9,49 à 9,69 Md$) et 869 000 ETH (1,34 à 1,37 Md$) ont expiré sur Deribit, soit 39 % à 44 % de l'intérêt ouvert ; en incluant OKX et Binance, le total avoisinait 12 milliards de dollars.
+- Chaque call Bitcoin au prix d'exercice de 50 000 $ et plus a expiré sans valeur, y compris les gros blocs à 60 000 $, 80 000 $, 90 000 $, 100 000 $ et 120 000 $.
+- Le ratio put/call du Bitcoin se situait autour de 0,58 à 0,59 et celui de l'Ether à 0,41, reflétant un positionnement haussier hérité du milieu d'année.
+
+## Comment s'est déroulé le règlement de Noël
+
+Deribit ne règle pas ses options sur une transaction unique. Son prix de livraison correspond à la moyenne sur 30 minutes de son indice entre 07:30 et 08:00 UTC, soit <strong>49 697,15 dollars</strong> pour le Bitcoin et <strong>1 572,20 dollars</strong> pour l'Ether.
+
+Les cours ont été nerveux autour de l'échéance. Le Bitcoin a brièvement franchi 50 000 dollars avant le fixing, atteignant 50 261,71 dollars à 07:51 UTC sur Binance, avant de repasser sous 50 000 dollars à 08:00 UTC. Plus tard dans la matinée, le contrat perpétuel Deribit a touché 50 706,50 dollars vers 10:30 UTC avant de revenir près de 49 690 dollars à 13:10 UTC.
+
+Les options Deribit étant réglées en espèces, l'échéance n'a déplacé aucun bitcoin entre portefeuilles. Toutefois, l'effacement de près de 40 % de l'intérêt ouvert lève des couvertures accumulées depuis des mois.
+
+!figure:chart_deribit_settlement_vs_strikes
+
+## Pourquoi presque tous les calls haussiers ont expiré sans valeur
+
+Un contrat d'option donne le droit, sans obligation, de profiter d'un cours supérieur à un strike (call) ou inférieur (put). Sur le Bitcoin, les calls dépassaient les puts d'environ <strong>123 109 contrats contre 72 748</strong>, soit un ratio put/call de <strong>0,58 à 0,59</strong>.
+
+Avec un règlement à 49 697,15 dollars, tous les calls à <strong>50 000 dollars et plus</strong> ont terminé hors de la monnaie, dont le plus gros bloc d'intérêt ouvert à 80 000 dollars ainsi que les niveaux de 60 000, 90 000, 100 000 et 120 000 dollars.
+
+Avant l'échéance, le directeur commercial de Deribit, Jean-David Péquignot, avait prévenu que "de grandes structures haussières construites aux 2e et 3e trimestres se trouvent loin hors de la monnaie de 60 000 à 120 000 dollars et sont presque entièrement vouées à expirer sans valeur".
+
+Les acheteurs de puts situés au-dessus du fixing ont en revanche gagné. FinanceFeeds a calculé qu'un put à 55 000 dollars s'est réglé environ 5 300 dollars dans la monnaie par Bitcoin et un put à 60 000 dollars environ 10 300 dollars. Les puts de protection plus bas à 45 000, 40 000 et 35 000 dollars ont expiré sans valeur. Deribit ne publie pas de montant officiel total des versements.
+
+!mid_cta
+
+!figure:card_deribit_christmas_expiry_facts
+
+## Ce que signifie "max pain" et pourquoi ce n'est pas un objectif
+
+Les débutants entendent souvent parler du "max pain" comme d'un aimant pour le prix. Il s'agit simplement du strike auquel l'ensemble des acheteurs d'options perdent le plus à l'échéance : c'est une photo des positions ouvertes, pas une prévision.
+
+Cette échéance l'a illustré : le max pain de 60 000 dollars sur le Bitcoin se trouvait <strong>20,7 % au-dessus</strong> du règlement réel de 49 697,15 dollars, et celui de l'Ether (1 750 à 1 770 dollars) bien au-dessus de son règlement à 1 572,20 dollars.
+
+## Ce qu'il faut retenir pour les acheteurs particuliers
+
+Les grandes échéances trimestrielles peuvent provoquer des mouvements brusques autour de 08:00 UTC lorsque les desks dénouent leurs couvertures, mais elles ne changent pas les fondamentaux du Bitcoin. Pour les débutants qui veulent une exposition simple sans effet de levier ni date d'expiration, acheter du Bitcoin au comptant sur une plateforme réglementée comme [Coinbase](REF) évite l'érosion temporelle qui a effacé les calls élevés ce trimestre.
+
+!soft: Lisez aussi nos articles de Noël sur [le Bitcoin au-dessus de 50 000 dollars avec des liquidations de shorts](/articles/bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026) et [les 281,7 millions de dollars d'entrées dans les ETF Bitcoin spot la veille de Noël](/articles/us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026).
+
+!end_cta
+
+!disclosure
