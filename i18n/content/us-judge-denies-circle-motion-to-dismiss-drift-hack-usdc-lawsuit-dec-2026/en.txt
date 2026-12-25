@@ -1,0 +1,55 @@
+title: US judge denies Circle bid to dismiss Drift hack lawsuit over $230M in stolen USDC
+page_title: US judge keeps Drift hack lawsuit against Circle alive over $230M USDC
+description: US District Judge William G. Young denied Circle's motion to dismiss a proposed class action from Drift Protocol hack victims over $230M+ in bridged USDC and certified three questions to Massachusetts' highest court.
+og_description: Federal judge denies Circle's motion to dismiss Drift Protocol users' lawsuit over $230M+ in stolen USDC bridged via CCTP and asks Massachusetts' top court three legal questions.
+label: Regulation
+summary: A federal judge in Boston refused to dismiss a proposed class action against USDC issuer Circle brought by victims of the April 2026 Drift Protocol hack, certifying three state-law questions to the Massachusetts Supreme Judicial Court on whether stablecoin issuers can owe a duty to freeze stolen funds.
+===
+
+A U.S. federal judge in Boston has kept alive a proposed class action against USDC issuer Circle, ruling that victims of the April 1, 2026 Drift Protocol exploit can press forward with claims over more than <strong>$230 million</strong> in stolen stablecoins moved across blockchains.
+
+In a Dec. 21 order reported on Thursday, Dec. 24 by [CryptoSlate](L1) and [CoinMarketCap](L2), U.S. District Judge William G. Young confirmed his earlier decision to deny Circle's motion to dismiss. At the same time, he certified three foundational state-law questions to the Massachusetts Supreme Judicial Court, asking the state's highest bench to clarify whether crypto firms can face liability when stolen assets pass through their infrastructure without being frozen.
+
+!takeaways
+- U.S. District Judge William G. Young denied Circle's motion to dismiss a proposed class action filed by users of hacked Solana exchange Drift Protocol.
+- Plaintiffs allege attackers drained more than $285 million from Drift on April 1 and bridged over $230 million in stolen USDC from Solana to Ethereum using Circle's Cross-Chain Transfer Protocol (CCTP) across 100+ transactions over about eight hours.
+- Young certified three state-law questions to the Massachusetts Supreme Judicial Court, including whether a crypto firm owes third parties a duty of care when moving stolen assets across chains.
+- The ruling does not find Circle liable; Young set a July 2027 trial-ready schedule while waiting for the state high court's answers.
+
+## How Drift users say the $230 million bridge transfer worked
+
+According to the complaint summarized by [CryptoSlate](L1) and [CoinMarketCap](L2), hackers drained more than <strong>$285 million</strong> in digital assets from Solana-based exchange Drift Protocol on April 1, 2026. The plaintiffs allege the attackers then used Circle's Cross-Chain Transfer Protocol (CCTP) to move more than <strong>$230 million</strong> in USDC from Solana to Ethereum across more than 100 transactions over roughly eight hours.
+
+Because CCTP burns USDC on the source blockchain and mints fresh USDC on the destination chain, the complaint argues that Circle's confirmation was required to complete each cross-chain transfer. Plaintiffs contend that Circle knew about the exploit as it unfolded and could have limited losses by freezing the USDC through the token's smart contract or blocking the attackers' addresses from using CCTP.
+
+To support that claim, the users pointed to an earlier incident on March 23, when Circle froze USDC across <strong>16 wallets</strong> in connection with a separate civil lawsuit. Circle, led by CEO Jeremy Allaire, has maintained that its policy is to restrict services only in response to court orders, according to the ruling. Circle's non-EEA USDC terms reserve the right to block transfers to and from certain on-chain addresses under its blocklisting policy and describe freezes for certain addresses held in Circle custody.
+
+!figure:diagram_drift_cctp
+
+## Three questions for Massachusetts' highest court
+
+Judge Young had signaled at an Oct. 29 hearing that he intended to deny Circle's dismissal request. In his Dec. 21 written order, he took the provisional view that "Circle has voluntarily placed itself in the center of the USDC transfer universe" and could owe a duty of care to people affected by its cross-chain transfer service. He distinguished an earlier New York court decision that found Circle owed no duty in a case involving a single wallet, saying the facts in Drift were different.
+
+Still, Young stopped short of entering final judgment and certified three questions to the Massachusetts Supreme Judicial Court:
+
+1. Whether Massachusetts common law, meaning law developed through court rulings, applies to cryptocurrency transactions at all.
+2. Whether a crypto company can be held liable for knowingly and substantially assisting a customer in taking another person's property.
+3. Whether a crypto firm owes outsiders a duty of care when it transfers stolen assets between blockchains without freezing them.
+
+At the motion-to-dismiss stage, federal courts must treat a complaint's well-pleaded factual allegations as true and draw reasonable inferences in the plaintiffs' favor. Liability, damages, and class certification remain undecided, and Circle can contest the claims as the case proceeds toward a July 2027 trial-ready target. CoinMarketCap also noted that Velocity, the platform that replaced Drift, announced it will shut down at the end of December, and that in a separate dispute decided Dec. 7, a U.S. appeals court sided with Circle over $1 million in USDC sent to a mistyped address.
+
+!mid_cta
+
+!figure:card_mass_sjc_questions
+
+## What this means for US crypto beginners
+
+For everyday US users holding stablecoins, the case highlights an important distinction between technical capability and legal obligation. Centralized stablecoins like USDC and USDT include smart-contract controls that issuers can use to freeze addresses, as seen in recent law enforcement recoveries, yet U.S. courts are still deciding when an issuer is legally required to step in during a DeFi hack.
+
+Beginners should never assume a stablecoin issuer will automatically reverse or freeze stolen funds after an exploit or user error. Keeping core holdings on established, regulated US platforms such as [Coinbase](REF), enabling strong two-factor authentication, and treating irreversible blockchain transfers with caution remain the most reliable ways to protect your balance.
+
+!soft: For a contrasting example of how centralized stablecoin freezes work with law enforcement, read our report on [Singapore police and Tether recovering $3.84 million in stolen USDT within six hours](/articles/singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026).
+
+!end_cta
+
+!disclosure

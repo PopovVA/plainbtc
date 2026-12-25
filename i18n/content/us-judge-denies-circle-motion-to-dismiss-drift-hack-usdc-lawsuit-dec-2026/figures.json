@@ -1,0 +1,64 @@
+[
+  {
+    "id": "diagram_drift_cctp",
+    "file": "diagram-drift-cctp-usdc-flow-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "diagram",
+    "alt": {
+      "en": "Four-step diagram of the alleged April 1, 2026 Drift Protocol hack transfer path: over $285M drained on Solana, over $230M in USDC burned via Circle CCTP across 100+ transactions over about 8 hours, Circle attestation, and USDC minted on Ethereum.",
+      "es": "Diagrama en cuatro pasos del presunto recorrido del hackeo de Drift Protocol del 1 de abril de 2026: más de 285 millones de dólares drenados en Solana, más de 230 millones en USDC enviados por Circle CCTP en más de 100 transacciones durante unas 8 horas y acuñados en Ethereum.",
+      "pt": "Diagrama em quatro etapas do suposto trajeto do ataque à Drift Protocol em 1 de abril de 2026: mais de US$ 285 milhões drenados na Solana, mais de US$ 230 milhões em USDC transferidos via Circle CCTP em mais de 100 transações em cerca de 8 horas e emitidos na Ethereum.",
+      "fr": "Schéma en quatre étapes du parcours présumé du piratage de Drift Protocol du 1er avril 2026 : plus de 285 M$ drainés sur Solana, plus de 230 M$ en USDC transférés via Circle CCTP en plus de 100 transactions sur environ 8 heures puis émis sur Ethereum.",
+      "de": "Vierstufiges Diagramm zum mutmaßlichen Transferweg nach dem Drift-Protocol-Hack vom 1. April 2026: über 285 Mio. Dollar auf Solana entwendet, über 230 Mio. Dollar in USDC über Circle CCTP in über 100 Transaktionen binnen rund 8 Stunden auf Ethereum übertragen.",
+      "ru": "Четырехэтапная схема предполагаемого вывода средств после взлома Drift Protocol 1 апреля 2026 года: более 285 млн долларов выведено из Solana, более 230 млн USDC переведено через Circle CCTP более чем за 100 транзакций примерно за 8 часов и выпущено в Ethereum.",
+      "tr": "1 Nisan 2026 Drift Protocol saldırısının iddia edilen dört adımlı aktarım yolu: Solana'da 285 milyon dolardan fazla varlık çekildi, 230 milyon dolardan fazla USDC yaklaşık 8 saatte 100'den fazla işlemle Circle CCTP üzerinden Ethereum'a aktarıldı.",
+      "id": "Diagram empat langkah jalur transfer dugaan peretasan Drift Protocol 1 April 2026: lebih dari $285 juta dikuras di Solana, lebih dari $230 juta USDC dikirim lewat Circle CCTP dalam 100+ transaksi selama sekitar 8 jam, lalu dicetak di Ethereum.",
+      "ja": "2026年4月1日のDrift Protocolハッキングにおける資金移動の4段階図。Solanaから2億8,500万ドル超が流出し、2億3,000万ドル超のUSDCが約8時間・100件超の取引でCircle CCTP経由でEthereumへ移動。",
+      "ko": "2026년 4월 1일 드리프트 프로토콜 해킹 자금 이동 4단계 도표: 솔라나에서 2억 8,500만 달러 이상 유출, 2억 3,000만 달러 이상 USDC가 약 8시간 동안 100건 넘는 거래로 서클 CCTP를 거쳐 이더리움으로 이동."
+    },
+    "caption": {
+      "en": "Diagram: PlainBTC, based on court ruling reports from CryptoSlate and CoinMarketCap (Dec 24, 2026)",
+      "es": "Diagrama: PlainBTC, basado en informes judiciales de CryptoSlate y CoinMarketCap (24 dic 2026)",
+      "pt": "Diagrama: PlainBTC, com base em relatos judiciais da CryptoSlate e CoinMarketCap (24 dez 2026)",
+      "fr": "Schéma : PlainBTC, d'après les comptes rendus judiciaires de CryptoSlate et CoinMarketCap (24 déc 2026)",
+      "de": "Diagramm: PlainBTC, nach Gerichtsberichten von CryptoSlate und CoinMarketCap (24. Dez. 2026)",
+      "ru": "Схема: PlainBTC, по данным судебных отчетов CryptoSlate и CoinMarketCap (24 дек 2026)",
+      "tr": "Şema: PlainBTC, CryptoSlate ve CoinMarketCap mahkeme haberlerine dayanarak (24 Ara 2026)",
+      "id": "Diagram: PlainBTC, berdasarkan laporan putusan pengadilan dari CryptoSlate dan CoinMarketCap (24 Des 2026)",
+      "ja": "図：PlainBTC（CryptoSlateおよびCoinMarketCapの2026年12月24日付報道に基づく）",
+      "ko": "도표: PlainBTC (2026년 12월 24일 CryptoSlate 및 CoinMarketCap 법원 보도 기반)"
+    }
+  },
+  {
+    "id": "card_mass_sjc_questions",
+    "file": "card-circle-massachusetts-sjc-questions-dec-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "kind": "card",
+    "alt": {
+      "en": "Fact card summarizing the three state-law questions Judge William G. Young certified to the Massachusetts Supreme Judicial Court: whether Massachusetts common law applies to crypto, liability for aiding a theft, and whether a stablecoin issuer owes a duty of care when bridging stolen funds.",
+      "es": "Tarjeta informativa con las tres preguntas de derecho estatal que el juez William G. Young remitió a la Corte Suprema Judicial de Massachusetts sobre la aplicación del derecho común a cripto, responsabilidad por asistir un robo y deber de diligencia al transferir fondos robados.",
+      "pt": "Cartão informativo resumindo as três questões de direito estadual enviadas pelo juiz William G. Young à Suprema Corte Judicial de Massachusetts sobre direito comum em cripto, responsabilidade por auxílio a furto e dever de cuidado em transferências entre blockchains.",
+      "fr": "Fiche résumant les trois questions de droit de l'État transmises par le juge William G. Young à la Cour suprême judiciaire du Massachusetts : application de la common law aux cryptos, responsabilité pour assistance au vol et devoir de diligence lors du transfert de fonds volés.",
+      "de": "Faktenkarte zu den drei landesrechtlichen Fragen von Richter William G. Young an den Massachusetts Supreme Judicial Court: Anwendung des Common Law auf Krypto, Haftung für Beihilfe und Sorgfaltspflicht beim Brücken gestohlener Gelder.",
+      "ru": "Информационная карточка с тремя вопросами права штата, которые судья Уильям Г. Янг направил в Верховный суд Массачусетса: применимость общего права к криптовалютам, ответственность за содействие краже и обязанность проявлять осмотрительность при переводе похищенных средств.",
+      "tr": "Yargıç William G. Young'ın Massachusetts Yüksek Mahkemesi'ne yönelttiği üç eyalet hukuku sorusunu özetleyen bilgi kartı: ortak hukukun kriptoya uygulanması, hırsızlığa yardım sorumluluğu ve çalıntı fon köprülemede özen yükümlülüğü.",
+      "id": "Kartu fakta yang merangkum tiga pertanyaan hukum negara bagian dari Hakim William G. Young kepada Mahkamah Agung Yudisial Massachusetts mengenai penerapan hukum umum pada kripto, tanggung jawab membantu pencurian, dan kewajiban kehati-hatian saat memindahkan dana curian.",
+      "ja": "ウィリアム・G・ヤング連邦地裁判事がマサチューセッツ州最高司法裁判所に付託した3つの州法上の質問をまとめたファクトカード。",
+      "ko": "윌리엄 G. 영 연방판사가 매사추세츠 대법원에 질의한 3가지 주법 쟁점(암호화폐에 대한 보통법 적용, 절도 방조 책임, 도난 자금 브리지 시 주의 의무)을 정리한 팩트 카드."
+    },
+    "caption": {
+      "en": "Fact card: PlainBTC, data: U.S. District Court for the District of Massachusetts ruling (Dec 21, 2026) via CoinMarketCap and CryptoSlate",
+      "es": "Tarjeta: PlainBTC, datos: fallo del Tribunal de Distrito de EE. UU. en Massachusetts (21 dic 2026) vía CoinMarketCap y CryptoSlate",
+      "pt": "Cartão: PlainBTC, dados: decisão do Tribunal Distrital dos EUA em Massachusetts (21 dez 2026) via CoinMarketCap e CryptoSlate",
+      "fr": "Fiche : PlainBTC, données : décision du tribunal fédéral du Massachusetts (21 déc 2026) via CoinMarketCap et CryptoSlate",
+      "de": "Faktenkarte: PlainBTC, Daten: Beschluss des U.S. District Court Massachusetts (21. Dez. 2026) laut CoinMarketCap und CryptoSlate",
+      "ru": "Карточка: PlainBTC, данные: решение Окружного суда США в Массачусетсе (21 дек 2026) по сообщениям CoinMarketCap и CryptoSlate",
+      "tr": "Bilgi kartı: PlainBTC, veriler: ABD Massachusetts Bölge Mahkemesi kararı (21 Ara 2026), CoinMarketCap ve CryptoSlate",
+      "id": "Kartu fakta: PlainBTC, data: putusan Pengadilan Distrik AS Massachusetts (21 Des 2026) melalui CoinMarketCap dan CryptoSlate",
+      "ja": "ファクトカード：PlainBTC（2026年12月21日付マサチューセッツ連邦地裁判断、CoinMarketCap・CryptoSlate報道より）",
+      "ko": "팩트 카드: PlainBTC (2026년 12월 21일 매사추세츠 연방지법 결정, CoinMarketCap·CryptoSlate 보도 기반)"
+    }
+  }
+]

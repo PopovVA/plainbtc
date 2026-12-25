@@ -1,0 +1,55 @@
+title: Un juge américain refuse de classer la plainte contre Circle portant sur plus de 230 M$ d'USDC volés sur Drift
+page_title: Un juge américain maintient la plainte contre Circle pour 230 M$ d'USDC
+description: Le juge fédéral William G. Young a rejeté la demande de classement de Circle dans le recours collectif des victimes du piratage de Drift Protocol et a soumis trois questions à la Cour suprême judiciaire du Massachusetts.
+og_description: Un juge fédéral maintient l'action des utilisateurs de Drift Protocol contre Circle pour plus de 230 M$ d'USDC transférés via CCTP et saisit la plus haute cour du Massachusetts.
+label: Réglementation
+summary: Un juge fédéral de Boston a refusé de rejeter un projet de recours collectif visant l'émetteur d'USDC Circle après le piratage de Drift Protocol en avril 2026, tout en soumettant trois questions de droit à la Cour suprême judiciaire du Massachusetts.
+===
+
+Un juge fédéral américain à Boston a maintenu en vie un projet de recours collectif contre Circle, émetteur du stablecoin USDC, estimant que les victimes du piratage de Drift Protocol du 1er avril 2026 peuvent poursuivre leurs réclamations concernant plus de <strong>230 millions de dollars</strong> de stablecoins volés transférés entre blockchains.
+
+Dans une ordonnance du 21 décembre rapportée jeudi 24 décembre par [CryptoSlate](L1) et [CoinMarketCap](L2), le juge de district William G. Young a confirmé son refus de rejeter la plainte. Il a simultanément transmis trois questions clés de droit de l'État à la Cour suprême judiciaire du Massachusetts afin de déterminer si les sociétés crypto peuvent engager leur responsabilité lorsque des actifs volés transitent par leur infrastructure sans être gelés.
+
+!takeaways
+- Le juge fédéral William G. Young a rejeté la requête de Circle visant à faire annuler le recours collectif intenté par des utilisateurs de la plateforme Solana Drift Protocol.
+- Les plaignants affirment que les pirates ont dérobé plus de 285 millions de dollars sur Drift le 1er avril et transféré plus de 230 millions d'USDC de Solana vers Ethereum via le protocole CCTP de Circle en plus de 100 transactions sur environ huit heures.
+- Le juge a soumis trois questions à la Cour suprême judiciaire du Massachusetts, dont l'existence d'un devoir de diligence envers des tiers lors du transfert d'actifs volés.
+- La décision ne juge pas Circle responsable ; un calendrier de préparation au procès est fixé à juillet 2027 en attendant les réponses de la cour de l'État.
+
+## Comment les utilisateurs décrivent le transfert de 230 millions de dollars
+
+Selon la plainte résumée par [CryptoSlate](L1) et [CoinMarketCap](L2), des pirates ont siphonné plus de <strong>285 millions de dollars</strong> d'actifs numériques sur Drift Protocol le 1er avril 2026. Les plaignants soutiennent que les attaquants ont utilisé le Cross-Chain Transfer Protocol (CCTP) de Circle pour déplacer plus de <strong>230 millions de dollars</strong> d'USDC de Solana vers Ethereum au fil de plus de 100 transactions en huit heures environ.
+
+Comme CCTP détruit les USDC sur la chaîne d'origine pour en émettre sur la chaîne de destination, la plainte estime que la confirmation de Circle était indispensable à chaque transfert. Les victimes affirment que l'entreprise avait connaissance du vol et aurait pu limiter les pertes en gelant les fonds via le contrat intelligent ou en bloquant les adresses des pirates.
+
+À l'appui de leur démarche, les utilisateurs ont cité un précédent du 23 mars au cours duquel Circle avait gelé des USDC dans <strong>16 portefeuilles</strong> dans le cadre d'une autre procédure civile. Circle, dirigée par son PDG Jeremy Allaire, affirme n'appliquer des restrictions que sur décision judiciaire. Les conditions USDC hors Espace économique européen réservent toutefois le droit de bloquer certains transferts et prévoient des gels pour certaines adresses en garde chez Circle.
+
+!figure:diagram_drift_cctp
+
+## Trois questions posées à la plus haute cour du Massachusetts
+
+Le juge Young avait déjà laissé entendre lors d'une audience le 29 octobre qu'il rejetterait la demande de classement. Dans sa décision écrite du 21 décembre, il a exprimé l'avis provisoire selon lequel Circle s'est volontairement placée au centre de l'univers des transferts USDC et pourrait devoir un devoir de diligence aux personnes affectées par son pont inter-chaînes. Il a distingué un précédent new-yorkais concernant un seul portefeuille, jugeant les faits différents.
+
+Young a néanmoins différé tout jugement définitif et posé trois questions à la Cour suprême judiciaire du Massachusetts :
+
+1. Si la common law du Massachusetts, issue de la jurisprudence, s'applique aux transactions en cryptomonnaies.
+2. Si une entreprise crypto peut être tenue responsable pour avoir aidé sciemment et substantiellement un client à s'emparer des biens d'autrui.
+3. Si une société crypto a un devoir de diligence envers des tiers lorsqu'elle transfère des actifs volés entre blockchains sans les geler.
+
+À ce stade de la procédure, le tribunal doit considérer les faits allégués comme exacts. La responsabilité, les dommages et la certification du recours collectif restent ouverts, et Circle pourra contester le dossier en vue d'une mise en état pour procès d'ici juillet 2027. CoinMarketCap rappelle aussi que Velocity, la plateforme qui a succédé à Drift, ferme fin décembre, et qu'une cour d'appel fédérale a donné raison à Circle le 7 décembre dans un autre litige sur 1 million de dollars d'USDC envoyés à une mauvaise adresse.
+
+!mid_cta
+
+!figure:card_mass_sjc_questions
+
+## Ce que cela implique pour les débutants en crypto
+
+Pour les détenteurs particuliers de stablecoins, cette affaire souligne l'écart entre capacité technique et obligation légale. Les stablecoins centralisés comme l'USDC et l'USDT disposent de mécanismes de gel dans leurs contrats intelligents, parfois utilisés avec la police, mais les tribunaux cherchent encore à définir quand un émetteur doit intervenir face à un piratage DeFi.
+
+Les débutants ne doivent jamais compter sur un gel automatique après un vol ou une erreur d'envoi. Conserver l'essentiel de ses avoirs sur des plateformes régulées établies comme [Coinbase](REF), activer une authentification à deux facteurs robuste et vérifier chaque transaction irréversible demeurent les meilleures protections.
+
+!soft: Pour comparer avec une intervention conjointe avec la police, consultez notre article sur [la police de Singapour et Tether récupérant 3,84 millions de dollars d'USDT volés en six heures](/articles/singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026).
+
+!end_cta
+
+!disclosure

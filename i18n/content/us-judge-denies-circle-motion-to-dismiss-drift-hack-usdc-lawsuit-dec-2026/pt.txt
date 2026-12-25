@@ -1,0 +1,55 @@
+title: Juiz dos EUA rejeita arquivar processo contra a Circle por mais de US$ 230 milhões em USDC roubados da Drift
+page_title: Juiz dos EUA mantém ação contra a Circle por US$ 230M em USDC da Drift
+description: O juiz federal William G. Young negou o pedido da Circle para arquivar uma ação coletiva de vítimas do hack da Drift Protocol envolvendo mais de US$ 230 milhões em USDC e enviou três questões à Suprema Corte de Massachusetts.
+og_description: Juiz federal mantém ação de usuários da Drift Protocol contra a Circle por mais de US$ 230M em USDC transferidos via CCTP e consulta a Suprema Corte de Massachusetts.
+label: Regulação
+summary: Um juiz federal em Boston recusou o pedido da emissora de USDC Circle para encerrar uma ação coletiva ligada ao hack da Drift Protocol de abril de 2026 e submeteu três questões legais à Suprema Corte Judicial de Massachusetts.
+===
+
+Um juiz federal dos Estados Unidos em Boston manteve em andamento uma proposta de ação coletiva contra a Circle, emissora da stablecoin USDC, decidindo que vítimas do ataque à Drift Protocol ocorrido em 1 de abril de 2026 podem prosseguir com acusações sobre mais de <strong>US$ 230 milhões</strong> em ativos roubados movimentados entre blockchains.
+
+Em decisão de 21 de dezembro noticiada nesta quinta-feira, 24 de dezembro, pela [CryptoSlate](L1) e pela [CoinMarketCap](L2), o juiz distrital William G. Young confirmou a recusa ao pedido de arquivamento da Circle. Ao mesmo tempo, enviou três questões centrais de direito estadual à Suprema Corte Judicial de Massachusetts para esclarecer se empresas cripto podem responder legalmente quando fundos roubados atravessam sua infraestrutura sem bloqueio.
+
+!takeaways
+- O juiz federal William G. Young negou a moção da Circle para arquivar uma ação coletiva movida por usuários da corretora Drift Protocol, na rede Solana.
+- Os autores alegam que invasores drenaram mais de US$ 285 milhões da Drift em 1 de abril e transferiram mais de US$ 230 milhões em USDC da Solana para a Ethereum pelo protocolo CCTP da Circle em mais de 100 transações durante cerca de oito horas.
+- Young submeteu três perguntas de direito estadual à Suprema Corte Judicial de Massachusetts, incluindo se há dever de cuidado perante terceiros ao transferir ativos roubados entre redes.
+- A decisão não condena a Circle; o juiz definiu preparação para julgamento até julho de 2027 enquanto aguarda o parecer da corte estadual.
+
+## Como os usuários descrevem a ponte de US$ 230 milhões
+
+De acordo com a ação resumida pela [CryptoSlate](L1) e pela [CoinMarketCap](L2), invasores drenaram mais de <strong>US$ 285 milhões</strong> em ativos digitais da Drift Protocol em 1 de abril de 2026. Os autores afirmam que os atacantes usaram o Cross-Chain Transfer Protocol (CCTP) da Circle para mover mais de <strong>US$ 230 milhões</strong> em USDC da Solana para a Ethereum em mais de 100 operações ao longo de aproximadamente oito horas.
+
+Como o CCTP queima USDC na blockchain de origem e emite novos tokens na rede de destino, o processo argumenta que a confirmação da Circle era necessária para concluir cada transferência. Os demandantes sustentam que a empresa sabia do ataque em andamento e poderia ter limitado os prejuízos congelando o USDC pelo contrato inteligente ou bloqueando os endereços dos invasores.
+
+Para reforçar o argumento, os usuários citaram um caso anterior em 23 de março, quando a Circle congelou USDC em <strong>16 carteiras</strong> em outro processo civil. A Circle, liderada pelo CEO Jeremy Allaire, afirma que sua política é restringir serviços apenas mediante ordens judiciais. Os termos do USDC fora do Espaço Econômico Europeu reservam o direito de bloquear transferências em endereços listados e preveem congelamentos em determinadas situações de custódia.
+
+!figure:diagram_drift_cctp
+
+## Três perguntas à mais alta corte de Massachusetts
+
+O juiz Young já havia indicado em audiência em 29 de outubro que rejeitaria o arquivamento. Na decisão escrita de 21 de dezembro, adotou a visão provisória de que a Circle se colocou voluntariamente no centro do universo de transferências de USDC e pode dever cuidado a afetados por seu serviço entre redes. Ele diferenciou um precedente de Nova York envolvendo uma única carteira, apontando que os fatos do caso Drift são distintos.
+
+Ainda assim, Young não proferiu sentença final e enviou três questões à Suprema Corte Judicial de Massachusetts:
+
+1. Se o direito comum de Massachusetts, formado por precedentes judiciais, se aplica a transações com criptomoedas.
+2. Se uma empresa cripto pode ser responsabilizada por ajudar de forma consciente e substancial um cliente a apropriar-se de bens de terceiros.
+3. Se uma firma cripto tem dever de cuidado com terceiros ao movimentar ativos roubados entre blockchains sem congelá-los.
+
+Nessa etapa inicial, tribunais federais tratam os fatos alegados na petição como verdadeiros. Responsabilidade, indenizações e certificação da ação coletiva continuam em aberto, e a Circle poderá contestar as alegações até o prazo de preparação para julgamento em julho de 2027. A CoinMarketCap também registrou que a Velocity, plataforma que substituiu a Drift, anunciou encerramento no fim de dezembro, e que em 7 de dezembro um tribunal federal de apelações decidiu a favor da Circle em outra disputa sobre US$ 1 milhão em USDC enviado a um endereço digitado incorretamente.
+
+!mid_cta
+
+!figure:card_mass_sjc_questions
+
+## O que isso significa para iniciantes em cripto
+
+Para usuários comuns de stablecoins, o processo destaca a diferença entre capacidade técnica e dever legal. Stablecoins centralizadas como USDC e USDT possuem controles de contrato inteligente que permitem congelar endereços, como visto em operações policiais recentes, mas a Justiça ainda define quando há obrigação legal de agir em um ataque DeFi.
+
+Iniciantes jamais devem presumir que um emissor congelará ou devolverá fundos após um ataque ou erro de envio. Manter saldos principais em plataformas reguladas consolidadas como a [Coinbase](REF), ativar autenticação em dois fatores e revisar cada transação irreversível continuam sendo as práticas mais seguras.
+
+!soft: Para comparar com um caso em que autoridades atuaram em conjunto com um emissor, leia nossa reportagem sobre [a Polícia de Singapura e a Tether recuperando US$ 3,84 milhões em USDT roubados em seis horas](/articles/singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026).
+
+!end_cta
+
+!disclosure

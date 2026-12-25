@@ -1,0 +1,55 @@
+title: ABD yargıcı Circle'ın 230 milyon dolarlık Drift saldırısı USDC davasını düşürme talebini reddetti
+page_title: ABD yargıcı Circle'a karşı 230M$ Drift saldırısı davasını sürdürdü
+description: ABD Bölge Yargıcı William G. Young, Drift Protocol saldırısı mağdurlarının 230 milyon dolardan fazla USDC için Circle'a açtığı toplu davanın reddi talebini geri çevirdi ve Massachusetts yüksek mahkemesine üç soru yöneltti.
+og_description: Federal yargıç, Drift Protocol kullanıcılarının 230 milyon dolardan fazla çalıntı USDC için Circle'a açtığı davayı düşürmedi ve Massachusetts yüksek mahkemesinden görüş istedi.
+label: Düzenleme
+summary: Boston'daki bir federal yargıç, Nisan 2026 Drift Protocol saldırısı mağdurlarının USDC ihraççısı Circle'a karşı açtığı toplu davanın reddi talebini geri çevirdi ve Massachusetts Yüksek Mahkemesi'ne üç temel hukuk sorusu yöneltti.
+===
+
+Boston'daki bir ABD federal yargıcı, USDC ihraççısı Circle'a karşı açılan toplu dava başvurusunu canlı tutarak 1 Nisan 2026 tarihli Drift Protocol saldırısının mağdurlarının blokzincirler arasında taşınan <strong>230 milyon dolardan fazla</strong> çalıntı stablecoin üzerindeki iddialarını sürdürebileceğine hükmetti.
+
+24 Aralık Perşembe günü [CryptoSlate](L1) ve [CoinMarketCap](L2) tarafından aktarılan 21 Aralık tarihli kararda ABD Bölge Yargıcı William G. Young, Circle'ın davayı düşürme talebini reddettiğini teyit etti. Yargıç aynı zamanda kripto şirketlerinin çalıntı varlıklar altyapılarından dondurulmadan geçtiğinde sorumlu tutulup tutulamayacağını netleştirmek için Massachusetts Yüksek Mahkemesi'ne üç eyalet hukuku sorusu yöneltti.
+
+!takeaways
+- ABD Bölge Yargıcı William G. Young, saldırıya uğrayan Solana borsası Drift Protocol kullanıcılarının Circle'a açtığı toplu davanın düşürülmesi talebini reddetti.
+- Davacılar, saldırganların 1 Nisan'da Drift'ten 285 milyon dolardan fazla varlık çektiğini ve 230 milyon dolardan fazla USDC'yi yaklaşık sekiz saatte 100'den fazla işlemle Circle'ın CCTP köprüsü üzerinden Solana'dan Ethereum'a aktardığını öne sürüyor.
+- Young, Massachusetts Yüksek Mahkemesi'ne çalıntı varlıkları zincirler arasında aktarırken üçüncü kişilere karşı özen yükümlülüğü bulunup bulunmadığı dahil üç hukuk sorusu sordu.
+- Karar Circle'ı kusurlu bulmuyor; yargıç eyalet yüksek mahkemesinin yanıtlarını beklerken Temmuz 2027 için duruşmaya hazırlık takvimi belirledi.
+
+## Davacılara göre 230 milyon dolarlık köprü transferi nasıl gerçekleşti
+
+[CryptoSlate](L1) ve [CoinMarketCap](L2) tarafından özetlenen dava dilekçesine göre bilgisayar korsanları 1 Nisan 2026'da Solana tabanlı Drift Protocol borsasından <strong>285 milyon dolardan fazla</strong> dijital varlık çaldı. Davacılar, saldırganların ardından Circle'ın Cross-Chain Transfer Protocol (CCTP) köprüsünü kullanarak yaklaşık sekiz saat içinde 100'den fazla işlemle <strong>230 milyon dolardan fazla</strong> USDC'yi Solana'dan Ethereum'a taşıdığını iddia ediyor.
+
+CCTP kaynak zincirde USDC yakıp hedef zincirde yeni USDC ürettiği için dilekçede her transferin tamamlanmasında Circle'ın onayının gerektiği savunuluyor. Mağdurlar, Circle'ın saldırıdan haberdar olduğunu ve token akıllı sözleşmesi üzerinden varlıkları dondurarak ya da saldırgan adreslerini engelleyerek kayıpları azaltabileceğini öne sürüyor.
+
+Kullanıcılar buna kanıt olarak Circle'ın 23 Mart'ta ayrı bir hukuk davası kapsamında <strong>16 cüzdandaki</strong> USDC'yi dondurmasını gösterdi. CEO Jeremy Allaire liderliğindeki Circle ise politikasının yalnızca mahkeme kararlarıyla kısıtlama uygulamak olduğunu savunuyor. Circle'ın Avrupa Ekonomik Alanı dışındaki USDC şartları, belirli adreslere yönelik transferleri engelleme ve bazı saklama hesaplarını dondurma hakkını saklı tutuyor.
+
+!figure:diagram_drift_cctp
+
+## Massachusetts yüksek mahkemesine yöneltilen üç soru
+
+Yargıç Young, 29 Ekim'deki duruşmada Circle'ın red talebini geri çevireceğinin işaretini vermişti. 21 Aralık tarihli yazılı kararında, Circle'ın kendisini gönüllü olarak USDC transfer ekosisteminin merkezine yerleştirdiğini ve zincirler arası hizmetinden etkilenenlere karşı özen yükümlülüğü doğabileceğini geçici görüş olarak belirtti. Tek bir cüzdanı ilgilendiren daha önceki bir New York mahkemesi kararının ise olgusal olarak farklı olduğunu kaydetti.
+
+Bununla birlikte nihai hüküm vermeyen Young, Massachusetts Yüksek Mahkemesi'ne şu üç soruyu yöneltti:
+
+1. Mahkeme içtihatlarına dayanan Massachusetts ortak hukukunun kripto para işlemlerine uygulanıp uygulanamayacağı.
+2. Bir kripto şirketinin, bir müşterisinin başkasına ait mülkü almasına bilerek ve önemli ölçüde yardım etmekten sorumlu tutulup tutulamayacağı.
+3. Bir kripto firmasının çalıntı varlıkları dondurmadan blokzincirler arasında aktarırken üçüncü kişilere karşı özen yükümlülüğü taşıyıp taşımadığı.
+
+Davanın reddi aşamasında federal mahkemeler davacıların iddialarını doğru kabul etmek zorundadır. Sorumluluk, tazminat ve toplu dava onayı henüz karara bağlanmadı ve Circle Temmuz 2027 takvimine kadar iddialara itiraz edebilecek. CoinMarketCap ayrıca Drift'in yerini alan Velocity platformunun aralık sonunda kapanacağını ve 7 Aralık'ta bir ABD temyiz mahkemesinin yanlış adrese gönderilen 1 milyon dolarlık USDC uyuşmazlığında Circle lehine karar verdiğini aktardı.
+
+!mid_cta
+
+!figure:card_mass_sjc_questions
+
+## Kriptoya yeni başlayanlar için bunun anlamı nedir
+
+Günlük stablecoin kullanıcıları için bu dava teknik imkan ile hukuki zorunluluk arasındaki ayrımı gösteriyor. USDC ve USDT gibi merkezi stablecoinler ihraççıların adres dondurmasına izin veren akıllı sözleşme kontrollerine sahip olsa da, ABD mahkemeleri bir DeFi saldırısında müdahale yükümlülüğünün sınırlarını yeni belirliyor.
+
+Yeni başlayanlar bir saldırı veya hata sonrasında ihraççının fonları otomatik olarak donduracağını asla varsaymamalıdır. Ana bakiyeleri [Coinbase](REF) gibi köklü ve düzenlenmiş platformlarda tutmak, güçlü iki faktörlü doğrulama kullanmak ve geri alınamaz blokzincir transferlerini dikkatle kontrol etmek en güvenli yaklaşımdır.
+
+!soft: Kolluk kuvvetleriyle hızlı dondurma iş birliğine karşılaştırmalı bir örnek için [Singapur Polisi ve Tether'in çalınan 3,84 milyon dolarlık USDT'yi altı saatte kurtarması](/articles/singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026) haberimizi okuyabilirsiniz.
+
+!end_cta
+
+!disclosure

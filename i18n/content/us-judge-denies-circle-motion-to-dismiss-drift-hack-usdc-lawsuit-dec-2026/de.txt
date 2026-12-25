@@ -1,0 +1,55 @@
+title: US-Richter weist Circles Antrag auf Abweisung der Drift-Hack-Klage über 230 Mio. Dollar in USDC ab
+page_title: US-Richter lässt Drift-Hack-Klage gegen Circle über 230 Mio. $ USDC zu
+description: US-Bezirksrichter William G. Young lehnte Circles Antrag auf Abweisung einer Sammelklage von Drift-Protocol-Opfern über mehr als 230 Mio. Dollar in USDC ab und legte dem obersten Gericht in Massachusetts drei Rechtsfragen vor.
+og_description: US-Bundesrichter lehnt Circles Abweisungsantrag in der Drift-Hack-Klage über 230 Mio. $ USDC ab und fragt das oberste Gericht in Massachusetts nach der Haftung.
+label: Regulierung
+summary: Ein US-Bundesrichter in Boston hat es abgelehnt, eine Sammelklage von Opfern des Drift-Protocol-Hacks gegen den USDC-Emittenten Circle abzuweisen, und dem obersten Gerichtshof von Massachusetts drei Grundsatzfragen vorgelegt.
+===
+
+Ein US-Bundesrichter in Boston hat eine geplante Sammelklage gegen den USDC-Emittenten Circle zugelassen und entschieden, dass Opfer des Hacks auf Drift Protocol vom 1. April 2026 ihre Ansprüche wegen mehr als <strong>230 Millionen Dollar</strong> an gestohlenen Stablecoins weiterverfolgen dürfen.
+
+In einem am 21. Dezember ergangenen und am Donnerstag, den 24. Dezember, von [CryptoSlate](L1) und [CoinMarketCap](L2) berichteten Beschluss bestätigte US-Bezirksrichter William G. Young die Ablehnung von Circles Abweisungsantrag. Zugleich legte er dem Massachusetts Supreme Judicial Court drei zentrale Fragen zum Landesrecht vor, um zu klären, ob Kryptofirmen haften können, wenn gestohlene Mittel ohne Einfrieren über ihre Infrastruktur bewegt werden.
+
+!takeaways
+- US-Bezirksrichter William G. Young lehnte Circles Antrag ab, die Sammelklage von Nutzern der Solana-Börse Drift Protocol abzuweisen.
+- Die Kläger werfen vor, Angreifer hätten am 1. April über 285 Millionen Dollar von Drift entwendet und über 230 Millionen Dollar in USDC in mehr als 100 Transaktionen binnen rund acht Stunden über Circles CCTP-Brücke von Solana nach Ethereum verschoben.
+- Young legte dem obersten Gericht in Massachusetts drei Rechtsfragen vor, darunter die Frage nach einer Sorgfaltspflicht gegenüber Dritten beim Transfer gestohlener Vermögenswerte.
+- Der Beschluss stellt keine Haftung von Circle fest; ein Zeitplan für die Prozessbereitschaft bis Juli 2027 steht, während das Gericht auf die Antworten aus Massachusetts wartet.
+
+## Wie die gestohlenen 230 Millionen Dollar laut Klage bewegt wurden
+
+Laut der von [CryptoSlate](L1) und [CoinMarketCap](L2) zusammengefassten Klage entwendeten Angreifer am 1. April 2026 mehr als <strong>285 Millionen Dollar</strong> von Drift Protocol auf Solana. Anschließend sollen die Täter über Circles Cross-Chain Transfer Protocol (CCTP) mehr als <strong>230 Millionen Dollar</strong> in USDC in über 100 Transaktionen innerhalb von etwa acht Stunden von Solana nach Ethereum übertragen haben.
+
+Da CCTP USDC auf der Ausgangs-Blockchain verbrennt und auf der Zielkette neu ausgibt, argumentieren die Kläger, dass Circles Bestätigung für jeden Transfer erforderlich war. Sie behaupten, Circle habe vom Angriff gewusst und Schäden begrenzen können, indem das Unternehmen die USDC per Smart Contract eingefroren oder die Täteradressen blockiert hätte.
+
+Zur Stützung verwiesen die Nutzer auf den 23. März, als Circle im Zusammenhang mit einem anderen Zivilverfahren USDC in <strong>16 Wallets</strong> eingefroren hatte. Circle unter CEO Jeremy Allaire erklärt laut Beschluss, Dienste grundsätzlich nur auf gerichtliche Anordnung einzuschränken. Die USDC-Bedingungen außerhalb des Europäischen Wirtschaftsraums behalten Circle jedoch das Recht vor, Transfers bestimmter Adressen zu blockieren oder Bestände unter bestimmten Umständen einzufrieren.
+
+!figure:diagram_drift_cctp
+
+## Drei Fragen an das oberste Gericht von Massachusetts
+
+Richter Young hatte bereits bei einer Anhörung am 29. Oktober signalisiert, den Abweisungsantrag abzulehnen. In seiner schriftlichen Entscheidung vom 21. Dezember vertrat er vorläufig die Ansicht, Circle habe sich freiwillig ins Zentrum des USDC-Transferuniversums gestellt und könnte Nutzern seines kettenübergreifenden Dienstes gegenüber eine Sorgfaltspflicht haben. Ein früheres New Yorker Urteil zu einer einzelnen Wallet grenzte er als sachlich anders gelagert ab.
+
+Ein endgültiges Urteil traf Young jedoch nicht und legte dem Massachusetts Supreme Judicial Court drei Fragen vor:
+
+1. Ob das richterrechtliche Common Law von Massachusetts überhaupt auf Kryptotransaktionen anwendbar ist.
+2. Ob ein Kryptounternehmen haftbar gemacht werden kann, wenn es einem Kunden wissentlich und wesentlich dabei hilft, fremdes Eigentum zu entwenden.
+3. Ob eine Kryptofirma Dritten gegenüber eine Sorgfaltspflicht hat, wenn sie gestohlene Vermögenswerte zwischen Blockchains bewegt, ohne sie einzufrieren.
+
+In diesem frühen Verfahrensstadium müssen Bundesgerichte schlüssig vorgetragene Tatsachen der Klage als wahr unterstellen. Haftung, Schadensersatz und Zulassung als Sammelklage sind weiter offen, und Circle kann die Vorwürfe auf dem Weg zum anvisierten Verhandlungsbeginn im Juli 2027 anfechten. CoinMarketCap verwies zudem darauf, dass Velocity, die Nachfolgeplattform von Drift, Ende Dezember schließt, und ein US-Berufungsgericht am 7. Dezember in einem anderen Fall über 1 Million Dollar an falsch überwiesenen USDC zugunsten von Circle entschied.
+
+!mid_cta
+
+!figure:card_mass_sjc_questions
+
+## Was Einsteiger aus dem Verfahren mitnehmen sollten
+
+Für Privatanleger verdeutlicht der Fall den Unterschied zwischen technischer Möglichkeit und rechtlicher Pflicht. Zentralisierte Stablecoins wie USDC und USDT verfügen über Smart-Contract-Funktionen zum Einfrieren von Adressen, wie jüngste Polizeierfolge zeigen, doch US-Gerichte klären erst noch, wann ein Emittent bei einem DeFi-Hack eingreifen muss.
+
+Einsteiger sollten sich nach einem Hack oder Tippfehler niemals auf ein automatisches Einfrieren verlassen. Kernbestände auf regulierten, etablierten Plattformen wie [Coinbase](REF) zu halten, starke Zwei-Faktor-Authentifizierung zu nutzen und jede unumkehrbare Blockchain-Überweisung genau zu prüfen, bleibt der zuverlässigste Schutz.
+
+!soft: Einen Gegenfall zur schnellen Zusammenarbeit mit Behörden zeigt unser Bericht darüber, [wie die Polizei in Singapur und Tether 3,84 Millionen Dollar in gestohlenen USDT binnen sechs Stunden sicherten](/articles/singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026).
+
+!end_cta
+
+!disclosure

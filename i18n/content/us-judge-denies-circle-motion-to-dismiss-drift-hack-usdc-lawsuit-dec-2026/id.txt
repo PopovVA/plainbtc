@@ -1,0 +1,55 @@
+title: Hakim AS tolak permintaan Circle gugurkan gugatan peretasan Drift atas $230 juta USDC curian
+page_title: Hakim AS lanjutkan gugatan peretasan Drift terhadap Circle soal $230 juta USDC
+description: Hakim Distrik AS William G. Young menolak mosi Circle untuk menggugurkan gugatan class action korban peretasan Drift Protocol atas lebih dari $230 juta USDC dan mengajukan tiga pertanyaan hukum ke pengadilan tertinggi Massachusetts.
+og_description: Hakim federal menolak menggugurkan gugatan pengguna Drift Protocol terhadap Circle atas $230 juta+ USDC curian yang dipindahkan lewat CCTP dan meminta pandangan pengadilan tertinggi Massachusetts.
+label: Regulasi
+summary: Seorang hakim federal di Boston menolak menghentikan gugatan class action terhadap penerbit USDC Circle dari para korban peretasan Drift Protocol April 2026, serta meneruskan tiga pertanyaan hukum negara bagian ke Mahkamah Agung Yudisial Massachusetts.
+===
+
+Seorang hakim federal Amerika Serikat di Boston mempertahankan kelanjutan rencana gugatan class action terhadap penerbit USDC, Circle, dengan memutuskan bahwa para korban peretasan Drift Protocol pada 1 April 2026 dapat melanjutkan tuntutan atas lebih dari <strong>$230 juta</strong> stablecoin curian yang dipindahkan lintas blockchain.
+
+Dalam putusan tertanggal 21 Desember yang dilaporkan pada Kamis, 24 Desember oleh [CryptoSlate](L1) dan [CoinMarketCap](L2), Hakim Distrik AS William G. Young menegaskan penolakannya terhadap mosi Circle untuk menggugurkan perkara. Pada saat yang sama, ia mengajukan tiga pertanyaan hukum negara bagian yang mendasar kepada Mahkamah Agung Yudisial Massachusetts untuk memperjelas apakah perusahaan kripto dapat dimintai pertanggungjawaban jika aset curian melewati infrastrukturnya tanpa dibekukan.
+
+!takeaways
+- Hakim Distrik AS William G. Young menolak mosi Circle untuk menggugurkan gugatan class action dari pengguna bursa Solana, Drift Protocol.
+- Penggugat menuduh peretas menguras lebih dari $285 juta dari Drift pada 1 April dan memindahkan lebih dari $230 juta USDC dari Solana ke Ethereum melalui protokol CCTP milik Circle dalam lebih dari 100 transaksi selama sekitar delapan jam.
+- Young mengajukan tiga pertanyaan hukum ke Mahkamah Agung Yudisial Massachusetts, termasuk apakah perusahaan kripto memiliki kewajiban kehati-hatian terhadap pihak ketiga saat memindahkan aset curian lintas jaringan.
+- Putusan ini belum menyatakan Circle bersalah; hakim menetapkan target siap sidang pada Juli 2027 sambil menunggu jawaban pengadilan tertinggi negara bagian.
+
+## Bagaimana penggugat menggambarkan transfer jembatan $230 juta
+
+Menurut gugatan yang dirangkum [CryptoSlate](L1) dan [CoinMarketCap](L2), peretas menguras aset digital senilai lebih dari <strong>$285 juta</strong> dari Drift Protocol pada 1 April 2026. Para penggugat mendalilkan bahwa pelaku kemudian memakai Cross-Chain Transfer Protocol (CCTP) milik Circle untuk memindahkan lebih dari <strong>$230 juta</strong> USDC dari Solana ke Ethereum dalam lebih dari 100 transaksi selama sekitar delapan jam.
+
+Karena CCTP membakar USDC di blockchain asal dan mencetak USDC baru di jaringan tujuan, gugatan berargumen bahwa konfirmasi Circle dibutuhkan untuk menuntaskan setiap transfer. Para korban menilai Circle mengetahui peretasan tersebut dan sebenarnya bisa membatasi kerugian dengan membekukan USDC melalui smart contract atau memblokir alamat pelaku.
+
+Untuk mendukung klaim itu, penggugat menyinggung kejadian pada 23 Maret ketika Circle membekukan USDC di <strong>16 dompet</strong> terkait gugatan perdata terpisah. Circle, yang dipimpin CEO Jeremy Allaire, menyatakan kebijakannya hanya membatasi layanan berdasarkan perintah pengadilan. Namun syarat USDC di luar Wilayah Ekonomi Eropa tetap mencantumkan hak memblokir transfer alamat tertentu serta pembekuan pada sebagian akun kustodian Circle.
+
+!figure:diagram_drift_cctp
+
+## Tiga pertanyaan bagi pengadilan tertinggi Massachusetts
+
+Hakim Young sebelumnya telah memberi sinyal pada sidang 29 Oktober bahwa ia akan menolak permintaan pembatalan gugatan dari Circle. Dalam putusan tertulis 21 Desember, ia menyampaikan pandangan sementara bahwa Circle secara sukarela menempatkan dirinya di pusat ekosistem transfer USDC dan berpotensi memikul kewajiban kehati-hatian terhadap pihak yang terdampak layanan lintas jaringannya. Ia membedakan perkara ini dari putusan pengadilan New York sebelumnya yang hanya menyangkut satu dompet.
+
+Meski begitu, Young belum menjatuhkan putusan akhir dan meneruskan tiga pertanyaan ke Mahkamah Agung Yudisial Massachusetts:
+
+1. Apakah hukum umum (common law) Massachusetts dapat diterapkan sama sekali pada transaksi mata uang kripto.
+2. Apakah perusahaan kripto dapat dimintai pertanggungjawaban karena secara sadar dan substansial membantu pelanggan mengambil aset milik orang lain.
+3. Apakah perusahaan kripto memiliki kewajiban kehati-hatian terhadap pihak luar ketika memindahkan aset curian antar-blockchain tanpa membekukannya.
+
+Pada tahap mosi pembatalan, pengadilan federal wajib menganggap fakta gugatan yang disusun dengan baik sebagai benar. Soal tanggung jawab, ganti rugi, dan sertifikasi class action masih belum diputuskan, dan Circle tetap dapat membantah seluruh klaim menuju jadwal siap sidang Juli 2027. CoinMarketCap juga mencatat bahwa Velocity, platform pengganti Drift, akan tutup pada akhir Desember, serta pada 7 Desember pengadilan banding AS memenangkan Circle dalam sengketa terpisah atas $1 juta USDC yang salah alamat.
+
+!mid_cta
+
+!figure:card_mass_sjc_questions
+
+## Artinya bagi pemula kripto
+
+Bagi pengguna harian stablecoin, perkara ini menyoroti perbedaan antara kemampuan teknis dan kewajiban hukum. Stablecoin terpusat seperti USDC dan USDT memang memiliki kontrol smart contract untuk membekukan alamat seperti dalam operasi kepolisian baru-baru ini, tetapi pengadilan AS masih merumuskan kapan penerbit wajib bertindak saat terjadi peretasan DeFi.
+
+Pemula tidak boleh berasumsi bahwa penerbit stablecoin akan otomatis membekukan atau mengembalikan dana setelah peretasan atau kesalahan kirim. Menyimpan dana utama di platform teregulasi yang mapan seperti [Coinbase](REF), mengaktifkan autentikasi dua faktor, serta memeriksa ulang setiap transfer yang tidak dapat dibatalkan tetap menjadi langkah perlindungan terbaik.
+
+!soft: Sebagai perbandingan bagaimana pembekuan stablecoin bekerja bersama aparat hukum, baca laporan kami tentang [Polisi Singapura dan Tether yang memulihkan $3,84 juta USDT curian dalam enam jam](/articles/singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026).
+
+!end_cta
+
+!disclosure

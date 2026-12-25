@@ -9006,7 +9006,106 @@ def thumb_spf_tether_recovery_dec24():
         {"file": "Tether Dec 24 2026 press release", "license": "Facts cited", "url": "https://tether.io/news/tether-assists-singapore-police-force-in-recovering-3-84-million-in-stolen-cryptocurrency-within-six-hours/", "credit": "Tether"},
     ], "note": "Editorial security timeline card by PlainBTC from cited SPF and Tether statements."}
 
+
+def thumb_circle_drift_lawsuit_dec24():
+    """Warm parchment & deep burgundy courtroom card: US judge refuses to dismiss Drift hack lawsuit against Circle."""
+    base = gradient_bg(top=(250, 245, 235), bottom=(238, 229, 210))
+    d = Draw(base)
+    ink = (28, 25, 23); slate = (87, 83, 78); burg = (139, 30, 36); burg_dk = (105, 20, 26)
+    gold = (161, 98, 7); white = (255, 253, 249); bd = (214, 198, 174)
+    d.rectangle([0, 0, 640, 7], fill=burg)
+    d.rounded_rectangle([24, 18, 258, 40], radius=11, fill=(246, 230, 230), outline=burg, width=1)
+    d.text((141, 29), "U.S. DISTRICT COURT · BOSTON", font=font(FONT_B, 8), fill=burg_dk, anchor="mm")
+    d.rounded_rectangle([462, 18, 616, 40], radius=11, fill=(254, 243, 199), outline=gold, width=1)
+    d.text((539, 29), "USDC FREEZE LAWSUIT", font=font(FONT_B, 8), fill=gold, anchor="mm")
+    d.text((24, 50), "Circle Must Face Drift Hack Suit", font=font(FONT_B, 24), fill=ink)
+    d.text((24, 80), "Judge William G. Young certifies 3 state-law questions to Mass. top court", font=font(FONT_R, 11), fill=slate)
+    metrics = [
+        (24, 104, 212, 186, "DRIFT HACK TOTAL", "$285M+", "Drained April 1, 2026", burg),
+        (224, 104, 416, 186, "USDC BRIDGED (CCTP)", "$230M+", "100+ txs in ~8 hours", burg_dk),
+        (428, 104, 616, 186, "MASS. HIGH COURT", "3 Questions", "Trial ready by Jul 2027", gold),
+    ]
+    for x0, y0, x1, y1, k, v, sub, col in metrics:
+        d.rounded_rectangle([x0, y0, x1, y1], radius=9, fill=white, outline=bd, width=1)
+        d.rectangle([x0, y0, x1, y0 + 5], fill=col)
+        d.text((x0 + 12, y0 + 12), k, font=font(FONT_B, 8), fill=slate)
+        d.text((x0 + 12, y0 + 27), v, font=font(FONT_B, 23), fill=col)
+        d.text((x0 + 12, y0 + 60), sub, font=font(FONT_R, 9), fill=ink)
+    d.rounded_rectangle([24, 198, 616, 324], radius=10, fill=white, outline=bd, width=1)
+    d.text((38, 208), "ALLEGED BRIDGE PATH & LEGAL TEST", font=font(FONT_B, 8), fill=burg_dk)
+    boxes = [
+        (38, 228, 168, 308, "Solana", "Drift Protocol\n$285M+ drained", (246, 230, 230), burg),
+        (190, 228, 330, 308, "Circle CCTP", "$230M+ USDC\n100+ txs / ~8h", (254, 243, 199), gold),
+        (352, 228, 466, 308, "Ethereum", "Minted on\ndestination chain", (241, 245, 249), slate),
+        (488, 228, 602, 308, "Mass. SJC", "Duty of care?\n3 legal Qs", (246, 230, 230), burg_dk),
+    ]
+    for i, (x0, y0, x1, y1, title, sub, bgc, col) in enumerate(boxes):
+        d.rounded_rectangle([x0, y0, x1, y1], radius=8, fill=bgc, outline=col, width=1)
+        d.text(((x0 + x1) / 2, y0 + 18), title, font=font(FONT_B, 11), fill=col, anchor="mm")
+        lines = sub.split("\n")
+        d.text(((x0 + x1) / 2, y0 + 44), lines[0], font=font(FONT_R, 9), fill=ink, anchor="mm")
+        d.text(((x0 + x1) / 2, y0 + 60), lines[1], font=font(FONT_R, 9), fill=slate, anchor="mm")
+        if i < len(boxes) - 1:
+            ax = x1 + 4
+            bx = boxes[i + 1][0] - 4
+            ay = (y0 + y1) / 2
+            d.line([(ax, ay), (bx, ay)], fill=burg, width=2)
+            d.polygon([(bx, ay), (bx - 5, ay - 4), (bx - 5, ay + 4)], fill=burg)
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 334), "Sources: U.S. District Court (D. Mass.), CryptoSlate, CoinMarketCap", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"file": "CryptoSlate Dec 24 2026 report on Circle Drift lawsuit", "license": "Facts cited", "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/", "credit": "CryptoSlate"},
+        {"file": "CoinMarketCap Dec 24 2026 report on Judge William Young ruling", "license": "Facts cited", "url": "https://coinmarketcap.com/academy/article/circle-drift-hack-lawsuit-motion-to-dismiss-denied", "credit": "CoinMarketCap"},
+    ], "note": "Editorial courtroom summary card by PlainBTC from cited U.S. District Court ruling reports."}
+
+def thumb_scotus_prediction_markets_dec24():
+    """Charcoal & burnished gold Supreme Court card: SCOTUS Jan 8 conference on Kalshi, Crypto.com, Robinhood."""
+    base = gradient_bg(top=(24, 24, 27), bottom=(39, 39, 42))
+    d = Draw(base)
+    gold = (245, 158, 11); gold_dk = (180, 83, 9); white = (248, 250, 252)
+    muted = (161, 161, 170); card_bg = (34, 34, 40); bd = (82, 82, 91)
+    green = (52, 211, 153); red = (248, 113, 113)
+    d.rectangle([0, 0, 640, 7], fill=gold)
+    d.rounded_rectangle([24, 18, 258, 40], radius=11, fill=(54, 40, 14), outline=gold, width=1)
+    d.text((141, 29), "U.S. SUPREME COURT · DOCKET", font=font(FONT_B, 8), fill=gold, anchor="mm")
+    d.rounded_rectangle([466, 18, 616, 40], radius=11, fill=(39, 39, 46), outline=bd, width=1)
+    d.text((541, 29), "JAN. 8, 2027 CONFERENCE", font=font(FONT_B, 8), fill=white, anchor="mm")
+    d.text((24, 50), "SCOTUS Weighs Prediction Markets", font=font(FONT_B, 24), fill=white)
+    d.text((24, 80), "Three petitions test federal CFTC authority vs. state gambling laws", font=font(FONT_R, 11), fill=muted)
+    dockets = [
+        (24, 106, 210, 244, "NO. 26-299", "NJ vs. Kalshi", "3rd Circuit (Apr 6)", "Federal law prevailed", "39 states + DC, 145 tribes", green),
+        (222, 106, 418, 244, "NO. 26-338", "Robinhood vs. NV", "9th Circuit (Aug 28)", "State law prevailed", "Appealing Nevada ruling", red),
+        (430, 106, 616, 244, "NO. 26-344", "Crypto.com vs. NV", "9th Circuit (Aug 28)", "State law prevailed", "34 states + DC as amici", red),
+    ]
+    for x0, y0, x1, y1, num, title, circ, res, note, col in dockets:
+        d.rounded_rectangle([x0, y0, x1, y1], radius=9, fill=card_bg, outline=bd, width=1)
+        d.rectangle([x0, y0, x1, y0 + 5], fill=col)
+        d.text((x0 + 12, y0 + 14), num, font=font(FONT_B, 9), fill=gold)
+        d.text((x0 + 12, y0 + 32), title, font=font(FONT_B, 14), fill=white)
+        d.text((x0 + 12, y0 + 56), circ, font=font(FONT_R, 9), fill=muted)
+        d.rounded_rectangle([x0 + 10, y0 + 76, x1 - 10, y0 + 100], radius=5, fill=(24, 24, 27), outline=col, width=1)
+        d.text(((x0 + x1) / 2, y0 + 88), res, font=font(FONT_B, 9), fill=col, anchor="mm")
+        d.text((x0 + 12, y0 + 114), note, font=font(FONT_R, 8), fill=muted)
+    d.rounded_rectangle([24, 256, 616, 322], radius=9, fill=(44, 35, 18), outline=gold_dk, width=1)
+    stats = [
+        (120, "$120B+", "Kalshi monthly vol. (NV brief)"),
+        (320, ">85%", "Share tied to sports"),
+        (518, "33 of 39", "Courts sided with states"),
+    ]
+    for cx, big, lbl in stats:
+        d.text((cx, 277), big, font=font(FONT_B, 19), fill=gold, anchor="mm")
+        d.text((cx, 304), lbl, font=font(FONT_R, 9), fill=white, anchor="mm")
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=muted)
+    d.text((616, 334), "Sources: U.S. Supreme Court dockets, RG.org, BitcoinChaser (Dec 2026)", font=font(FONT_R, 8), fill=muted, anchor="ra")
+    return base, {"sources": [
+        {"file": "RG.org Dec 22-23 2026 SCOTUS docket coverage", "license": "Facts cited", "url": "https://rg.org/news/prediction-markets/supreme-court-jan-8-conference-kalshi-crypto-com-prediction-markets-le", "credit": "RG.org"},
+        {"file": "BitcoinChaser Dec 24 2026 SCOTUS conference report", "license": "Facts cited", "url": "https://bitcoinchaser.com/supreme-court-jan-8-prediction-market-cases-kalshi-crypto-com/", "credit": "BitcoinChaser"},
+    ], "note": "Editorial docket comparison card by PlainBTC from cited U.S. Supreme Court filings."}
+
 BUILDERS = {
+    "us-judge-denies-circle-motion-to-dismiss-drift-hack-usdc-lawsuit-dec-2026": thumb_circle_drift_lawsuit_dec24,
+    "supreme-court-jan-8-conference-kalshi-cryptocom-robinhood-prediction-markets-dec-2026": thumb_scotus_prediction_markets_dec24,
+
     "us-spot-bitcoin-etfs-return-to-inflows-blackrock-ibit-dec-2026": thumb_us_spot_btc_etfs_ibit_dec24,
     "singapore-police-tether-recover-3-84-million-stolen-usdt-six-hours-dec-2026": thumb_spf_tether_recovery_dec24,
     "paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026": thumb_paribu_hot_wallet_dec23,
