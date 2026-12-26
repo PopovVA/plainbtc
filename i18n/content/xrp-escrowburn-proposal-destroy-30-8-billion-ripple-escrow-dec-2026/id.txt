@@ -1,0 +1,65 @@
+title: Proposal komunitas XRP EscrowBurn berupaya menghancurkan 30,8 miliar XRP di escrow Ripple
+page_title: Proposal EscrowBurn menyasar 30,8 miliar XRP di escrow Ripple
+description: Proposal komunitas bernama EscrowBurn akan menghancurkan 30,8 miliar XRP yang disimpan di escrow Ripple, senilai sekitar 25,3 miliar dolar AS, alih-alih melepaskannya. Proposal ini membutuhkan dukungan lebih dari 80% validator selama dua minggu dan tidak bisa aktif sebelum pembukaan kunci Ripple pada 1 Januari 2027.
+og_description: Proposal komunitas bernama EscrowBurn akan menghancurkan 30,8 miliar XRP di escrow Ripple alih-alih melepaskannya. Proposal ini belum masuk pemungutan suara formal.
+label: Pasar
+summary: Seorang pengembang yang memakai nama XRP-Member menerbitkan EscrowBurn pada 24 Desember 2026, sebuah proposal yang akan menghancurkan 30,8 miliar XRP yang disimpan di escrow Ripple, senilai sekitar 25,3 miliar dolar AS, alih-alih mengembalikannya ke Ripple. Amandemen ini membutuhkan lebih dari 80% validator tepercaya selama dua minggu dan belum masuk pemungutan suara formal.
+===
+
+Seorang pengembang yang memakai nama XRP-Member telah menerbitkan proposal yang akan secara permanen menghancurkan <strong>30,8 miliar XRP</strong> yang disimpan di escrow Ripple, senilai sekitar <strong>25,3 miliar dolar AS</strong>, alih-alih mengembalikan token tersebut ke perusahaan.
+
+Proposal bernama EscrowBurn itu diposting pada Kamis, 24 Desember 2026, sebagai [diskusi di repositori XRPL-Standards di GitHub](L1) dan diberitakan oleh [CryptoSlate](L2) pada 25 Desember. Proposal ini mengubah perdebatan komunitas yang sudah berlangsung lama, yang dikenal di X sebagai #BurnTheEscrow, menjadi amandemen formal yang bisa disetujui atau ditolak oleh validator XRP Ledger.
+
+!takeaways
+- EscrowBurn akan membuat penyelesaian escrow milik salah satu dari 20 akun escrow Ripple yang terdaftar menghancurkan XRP di dalamnya, alih-alih membayarkannya.
+- Escrow yang disasar menyimpan 30,8 miliar XRP dalam 97 kontrak, sekitar 30,8% dari seluruh XRP yang ada, dengan pelepasan terjadwal hingga Juli 2029.
+- Amandemen membutuhkan dukungan lebih dari 80% validator tepercaya selama dua minggu berturut-turut, sehingga proposal ini tidak bisa berlaku sebelum pembukaan kunci 1 miliar XRP milik Ripple pada 1 Januari 2027.
+- Kodenya ditulis dan pertama kali ditinjau dengan model AI, dan belum ada insinyur protokol yang meninjaunya saat diajukan; penulisnya tidak membuat klaim apa pun tentang harga XRP.
+
+## Cara kerja escrow Ripple
+
+Pada Desember 2017, Ripple menempatkan <strong>55 miliar XRP</strong> ke dalam escrow agar pasokan XRP lebih mudah diprediksi. Skema ini menyediakan hingga 1 miliar XRP setiap bulan, dan token yang tidak digunakan Ripple biasanya dikunci lagi dalam escrow baru di ujung antrean.
+
+Sembilan tahun kemudian, sekitar <strong>30,8 miliar XRP</strong> masih terkunci dalam <strong>97 kontrak</strong>, dengan jadwal saat ini hingga Juli 2029. Setelah sebuah escrow terbuka, Ripple yang memutuskan apakah token itu dijual, dibelanjakan, atau dikunci lagi. CryptoSlate mencatat bahwa analisis terbaru menemukan Ripple melepaskan bersih 3,6 miliar XRP dari escrow pada 2026, setelah membuka 12 miliar dan mengembalikan 8,4 miliar ke kontrak baru, meskipun angka escrow saja tidak menunjukkan berapa banyak XRP yang dijual Ripple.
+
+## Apa yang akan diubah EscrowBurn
+
+Amandemen ini hanya akan berlaku untuk escrow XRP milik <strong>20 akun</strong> yang dipublikasikan Ripple sebagai dompet escrow-nya. Jika validator mengaktifkannya, transaksi EscrowFinish pada salah satu escrow tersebut akan menghancurkan XRP, sehingga mengurangi total pasokan di ledger, alih-alih mengirimkannya ke tujuan. Pembatalan escrow tersebut akan ditolak.
+
+Menurut proposal, akun mana pun yang memiliki dana bisa menyelesaikan escrow semacam itu setelah aktivasi, bahkan sebelum tanggal pelepasan terjadwal, kecuali escrow tersebut memiliki syarat tambahan yang masih harus dipenuhi. Semua escrow lain akan berfungsi persis seperti hari ini, dan sekadar mengaktifkan amandemen tidak akan menghancurkan token apa pun dengan sendirinya.
+
+Karena XRP di escrow sudah berada di luar peredaran, menghancurkannya tidak akan mengurangi jumlah XRP yang saat ini diperdagangkan dalam besaran yang sama. Penulis menyatakan dalam proposal bahwa proposal itu "tidak membuat klaim apa pun tentang harga XRP".
+
+!figure:chart_xrp_price_december_2026
+
+## Pembukaan kunci Januari datang lebih dulu
+
+Waktunya penting. Tiga escrow dengan total <strong>1 miliar XRP</strong> dapat diselesaikan pada <strong>1 Januari 2027</strong>: satu sebesar 500 juta XRP serta dua lainnya sebesar 300 juta dan 200 juta XRP. EscrowBurn tidak bisa aktif sebelum itu, karena sebuah amandemen harus mempertahankan dukungan lebih dari 80% validator tepercaya selama dua minggu berturut-turut, dan proposal ini belum masuk pemungutan suara formal.
+
+Escrow Januari mana pun yang diselesaikan dengan aturan saat ini akan berada di luar jangkauan perubahan tersebut. Escrow yang sudah bisa diselesaikan tetapi belum diselesaikan, atau escrow baru yang dibuat kemudian oleh salah satu akun terdaftar, masih bisa terdampak jika amandemen itu suatu saat diaktifkan.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Hambatan dan pertanyaan tata kelola
+
+XRP-Member menerbitkan implementasi referensi beserta hasil pengujian dari beberapa lingkungan, termasuk jaringan privat berisi 35 validator. Penulis mengungkapkan bahwa model AI menulis implementasi, pengujian, dan dokumentasinya, dan tinjauan awal juga dilakukan oleh model AI. Belum ada insinyur protokol yang meninjau kode tersebut saat diajukan.
+
+Penulis juga meminta komunitas memverifikasi daftar 20 akun, dengan peringatan bahwa alamat yang salah bisa menghancurkan XRP milik pihak lain secara permanen.
+
+Perdebatan yang lebih besar menyangkut tata kelola. Pada Desember 2020, David Schwartz, saat itu chief technology officer Ripple, mengatakan secara terbuka bahwa validator bisa mengadopsi amandemen semacam ini dan Ripple tidak bisa mencegahnya. Ia menggambarkan apa yang diizinkan aturan, bukan mendukung gagasan tersebut. Kini validator harus menimbang apakah menghilangkan ketidakpastian tentang pasokan di masa depan sepadan dengan menciptakan preseden penghancuran aset milik pemegang tertentu melalui pemungutan suara.
+
+## Artinya bagi pemula
+
+Bagi orang yang baru mengenal kripto, poin utamanya adalah EscrowBurn hanya sebuah proposal. Belum ada yang dibakar, dan tidak ada yang berubah kecuali validator menyetujuinya. XRP diperdagangkan di sekitar <strong>0,807 dolar AS</strong> di Kraken pada pagi 26 Desember 2026 (UTC), dan proposal seperti ini bisa menggerakkan sentimen tanpa mengubah aturan dasarnya.
+
+- Anggap judul berita tentang pembakaran token sebagai proposal sampai jaringan benar-benar mengaktifkannya.
+- Ingat bahwa token yang terkunci di escrow tidak sama dengan token yang beredar.
+- Jika Anda baru mulai dan ingin membeli kripto di platform teregulasi di AS, [Coinbase](REF) adalah salah satu pilihan terbesar yang tercatat di bursa; selalu periksa biaya dan ketentuan terbaru sebelum bertransaksi.
+
+!soft: Baca juga laporan kami tentang [perhitungan 2026 bagi perusahaan publik dengan kas kripto](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) dan panduan pemula kami tentang [dompet kripto kustodian versus kustodi mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

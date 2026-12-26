@@ -1,0 +1,65 @@
+title: La propuesta comunitaria EscrowBurn busca destruir 30.800 millones de XRP de los depósitos en garantía de Ripple
+page_title: La propuesta EscrowBurn apunta a 30.800 millones de XRP
+description: Una propuesta comunitaria llamada EscrowBurn destruiría 30.800 millones de XRP guardados en los depósitos en garantía (escrow) de Ripple, unos 25.300 millones de dólares, en lugar de liberarlos. Necesita más del 80% de apoyo de los validadores durante dos semanas y no puede activarse antes del desbloqueo de Ripple del 1 de enero de 2027.
+og_description: Una propuesta comunitaria llamada EscrowBurn destruiría 30.800 millones de XRP de los depósitos en garantía de Ripple en lugar de liberarlos. Aún no ha entrado en votación formal.
+label: Mercados
+summary: Un desarrollador que usa el nombre XRP-Member publicó EscrowBurn el 24 de diciembre de 2026, una propuesta que destruiría los 30.800 millones de XRP guardados en los depósitos en garantía de Ripple, unos 25.300 millones de dólares, en lugar de devolverlos a Ripple. La enmienda necesita más del 80% de los validadores de confianza durante dos semanas y aún no ha entrado en votación formal.
+===
+
+Un desarrollador que usa el nombre XRP-Member ha publicado una propuesta que destruiría de forma permanente los <strong>30.800 millones de XRP</strong> guardados en los depósitos en garantía (escrow) de Ripple, valorados en aproximadamente <strong>25.300 millones de dólares</strong>, en lugar de devolver esos tokens a la empresa.
+
+La propuesta, llamada EscrowBurn, se publicó el jueves 24 de diciembre de 2026 como una [discusión en el repositorio XRPL-Standards de GitHub](L1) y fue recogida por [CryptoSlate](L2) el 25 de diciembre. Convierte un largo debate de la comunidad, conocido en X como #BurnTheEscrow, en una enmienda formal que los validadores del XRP Ledger podrían aprobar o rechazar.
+
+!takeaways
+- EscrowBurn haría que finalizar un depósito en garantía propiedad de una de las 20 cuentas de escrow de Ripple incluidas en la lista destruyera los XRP que contiene, en lugar de pagarlos.
+- Los depósitos afectados guardan 30.800 millones de XRP en 97 contratos, cerca del 30,8% de todos los XRP existentes, con liberaciones programadas hasta julio de 2029.
+- Las enmiendas necesitan más del 80% de apoyo de los validadores de confianza durante dos semanas consecutivas, por lo que la propuesta no puede entrar en vigor antes del desbloqueo de 1.000 millones de XRP de Ripple del 1 de enero de 2027.
+- El código fue escrito y revisado por primera vez con modelos de IA, y ningún ingeniero de protocolo lo había revisado al presentarlo; el autor no hace ninguna afirmación sobre el precio de XRP.
+
+## Cómo funciona el depósito en garantía de Ripple
+
+En diciembre de 2017, Ripple colocó <strong>55.000 millones de XRP</strong> en depósitos en garantía para hacer más predecible la oferta de XRP. El sistema pone a disposición hasta 1.000 millones de XRP cada mes, y los tokens que Ripple no usa suelen volver a bloquearse en nuevos depósitos al final de la cola.
+
+Nueve años después, unos <strong>30.800 millones de XRP</strong> siguen bloqueados en <strong>97 contratos</strong>, y el calendario actual llega hasta julio de 2029. Cuando un depósito se desbloquea, Ripple decide si vende, gasta o vuelve a bloquear los tokens. CryptoSlate señaló que un análisis reciente encontró que Ripple liberó un neto de 3.600 millones de XRP de sus depósitos en 2026, tras desbloquear 12.000 millones y devolver 8.400 millones a nuevos contratos, aunque las cifras de escrow por sí solas no muestran cuántos XRP vendió Ripple.
+
+## Qué cambiaría EscrowBurn
+
+La enmienda solo se aplicaría a los depósitos en garantía de XRP propiedad de <strong>20 cuentas</strong> que Ripple publica como sus carteras de escrow. Si los validadores la activaran, una transacción EscrowFinish sobre uno de esos depósitos destruiría los XRP, reduciendo la oferta total del libro mayor, en lugar de entregarlos al destinatario. La cancelación de esos depósitos sería rechazada.
+
+Según la propuesta, cualquier cuenta con fondos podría finalizar un depósito de ese tipo tras la activación, incluso antes de su fecha de liberación programada, salvo que el depósito tenga condiciones adicionales que aún deban cumplirse. Todos los demás depósitos funcionarían exactamente igual que hoy, y la mera activación de la enmienda no destruiría ningún token por sí sola.
+
+Como los XRP en garantía ya están fuera de circulación, destruirlos no reduciría en la misma cantidad los XRP que se negocian actualmente. El autor afirma en la propuesta que esta "no hace ninguna afirmación sobre el precio de XRP".
+
+!figure:chart_xrp_price_december_2026
+
+## Primero llega el desbloqueo de enero
+
+El momento importa. Tres depósitos que suman <strong>1.000 millones de XRP</strong> podrán completarse el <strong>1 de enero de 2027</strong>: uno de 500 millones de XRP y otros dos de 300 millones y 200 millones de XRP. EscrowBurn no puede activarse antes, porque una enmienda debe mantener más del 80% de apoyo de los validadores de confianza durante dos semanas consecutivas, y esta propuesta aún no ha entrado en votación formal.
+
+Cualquier depósito de enero que se complete con las reglas actuales quedaría fuera del alcance del cambio. Un depósito que ya pueda completarse pero aún no se haya completado, o un nuevo depósito creado más adelante por una de las cuentas de la lista, todavía podría verse afectado si la enmienda llegara a activarse.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Obstáculos y la cuestión de la gobernanza
+
+XRP-Member publicó una implementación de referencia con resultados de pruebas en varios entornos, incluida una red privada de 35 validadores. El autor reveló que modelos de IA escribieron la implementación, las pruebas y la documentación, y que las primeras revisiones también las hicieron modelos de IA. Ningún ingeniero de protocolo había revisado el código cuando se presentó.
+
+El autor también pidió a la comunidad que verificara la lista de 20 cuentas, advirtiendo que una dirección incorrecta podría destruir de forma irreversible los XRP de otra parte.
+
+El debate de fondo es sobre gobernanza. En diciembre de 2020, David Schwartz, entonces director de tecnología de Ripple, dijo públicamente que los validadores podrían adoptar una enmienda de este tipo y que Ripple no podría impedirlo. Describía lo que permiten las reglas, no respaldaba la idea. Ahora los validadores tendrían que sopesar si eliminar la incertidumbre sobre la oferta futura justifica sentar un precedente de destruir mediante votación los activos de un titular concreto.
+
+## Qué significa esto para principiantes
+
+Para alguien nuevo en las criptomonedas, lo clave es que EscrowBurn es solo una propuesta. No se ha quemado nada, y nada cambia a menos que los validadores la aprueben. XRP cotizaba a unos <strong>0,807 dólares</strong> en Kraken la mañana del 26 de diciembre de 2026 (UTC), y propuestas como esta pueden mover el sentimiento sin cambiar las reglas de fondo.
+
+- Considera los titulares sobre quemas de tokens como propuestas hasta que la red las active de verdad.
+- Recuerda que los tokens bloqueados en garantía no son lo mismo que los tokens en circulación.
+- Si estás empezando y quieres comprar criptomonedas en una plataforma regulada de EE. UU., [Coinbase](REF) es una de las mayores opciones que cotizan en bolsa; revisa siempre las comisiones y condiciones actuales antes de operar.
+
+!soft: Lee también nuestro reportaje sobre [el ajuste de cuentas de 2026 para las empresas cotizadas con tesorería cripto](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) y nuestra guía para principiantes sobre [monederos cripto custodiados frente a autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

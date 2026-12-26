@@ -1,0 +1,65 @@
+title: Proposta comunitária EscrowBurn busca destruir 30,8 bilhões de XRP nos escrows da Ripple
+page_title: Proposta EscrowBurn mira 30,8 bi de XRP nos escrows da Ripple
+description: Uma proposta comunitária chamada EscrowBurn destruiria 30,8 bilhões de XRP guardados nos escrows da Ripple, cerca de US$ 25,3 bilhões, em vez de liberá-los. Ela precisa de mais de 80% de apoio dos validadores por duas semanas e não pode ser ativada antes do desbloqueio da Ripple em 1º de janeiro de 2027.
+og_description: Uma proposta comunitária chamada EscrowBurn destruiria 30,8 bilhões de XRP nos escrows da Ripple em vez de liberá-los. Ela ainda não entrou em votação formal.
+label: Mercados
+summary: Um desenvolvedor que usa o nome XRP-Member publicou a EscrowBurn em 24 de dezembro de 2026, uma proposta que destruiria os 30,8 bilhões de XRP guardados nos escrows da Ripple, cerca de US$ 25,3 bilhões, em vez de devolvê-los à Ripple. A emenda precisa de mais de 80% dos validadores confiáveis por duas semanas e ainda não entrou em votação formal.
+===
+
+Um desenvolvedor que usa o nome XRP-Member publicou uma proposta que destruiria permanentemente os <strong>30,8 bilhões de XRP</strong> guardados nos escrows da Ripple, avaliados em aproximadamente <strong>US$ 25,3 bilhões</strong>, em vez de devolver esses tokens à empresa.
+
+A proposta, chamada EscrowBurn, foi publicada na quinta-feira, 24 de dezembro de 2026, como uma [discussão no repositório XRPL-Standards do GitHub](L1) e noticiada pela [CryptoSlate](L2) em 25 de dezembro. Ela transforma um longo debate da comunidade, conhecido no X como #BurnTheEscrow, em uma emenda formal que os validadores do XRP Ledger poderiam aprovar ou rejeitar.
+
+!takeaways
+- A EscrowBurn faria com que finalizar um escrow pertencente a uma das 20 contas de escrow da Ripple listadas destruísse os XRP guardados nele, em vez de pagá-los.
+- Os escrows visados guardam 30,8 bilhões de XRP em 97 contratos, cerca de 30,8% de todos os XRP existentes, com liberações programadas até julho de 2029.
+- Emendas precisam de mais de 80% de apoio dos validadores confiáveis por duas semanas consecutivas, então a proposta não pode entrar em vigor antes do desbloqueio de 1 bilhão de XRP da Ripple em 1º de janeiro de 2027.
+- O código foi escrito e revisado pela primeira vez com modelos de IA, e nenhum engenheiro de protocolo o havia revisado quando foi apresentado; o autor não faz nenhuma afirmação sobre o preço do XRP.
+
+## Como funciona o escrow da Ripple
+
+Em dezembro de 2017, a Ripple colocou <strong>55 bilhões de XRP</strong> em escrow para tornar a oferta de XRP mais previsível. O sistema disponibiliza até 1 bilhão de XRP por mês, e os tokens que a Ripple não usa costumam ser bloqueados de novo em novos escrows no fim da fila.
+
+Nove anos depois, cerca de <strong>30,8 bilhões de XRP</strong> continuam bloqueados em <strong>97 contratos</strong>, com o cronograma atual indo até julho de 2029. Quando um escrow é desbloqueado, a Ripple decide se vende, gasta ou bloqueia de novo os tokens. A CryptoSlate observou que uma análise recente constatou que a Ripple liberou um valor líquido de 3,6 bilhões de XRP do escrow em 2026, depois de desbloquear 12 bilhões e devolver 8,4 bilhões a novos contratos, embora os números de escrow sozinhos não mostrem quanto XRP a Ripple vendeu.
+
+## O que a EscrowBurn mudaria
+
+A emenda se aplicaria apenas a escrows de XRP pertencentes a <strong>20 contas</strong> que a Ripple publica como suas carteiras de escrow. Se os validadores a ativassem, uma transação EscrowFinish em um desses escrows destruiria os XRP, reduzindo a oferta total do ledger, em vez de entregá-los ao destinatário. O cancelamento desses escrows seria recusado.
+
+Pela proposta, qualquer conta com fundos poderia finalizar esse tipo de escrow após a ativação, mesmo antes da data de liberação programada, a menos que o escrow tenha condições extras que ainda precisem ser cumpridas. Todos os outros escrows funcionariam exatamente como hoje, e a simples ativação da emenda não destruiria nenhum token por si só.
+
+Como os XRP em escrow já estão fora de circulação, destruí-los não reduziria na mesma quantidade os XRP negociados hoje. O autor afirma na proposta que ela "não faz nenhuma afirmação sobre o preço do XRP".
+
+!figure:chart_xrp_price_december_2026
+
+## O desbloqueio de janeiro vem primeiro
+
+O momento importa. Três escrows que somam <strong>1 bilhão de XRP</strong> poderão ser concluídos em <strong>1º de janeiro de 2027</strong>: um de 500 milhões de XRP e outros dois de 300 milhões e 200 milhões de XRP. A EscrowBurn não pode ser ativada antes disso, porque uma emenda precisa manter mais de 80% de apoio dos validadores confiáveis por duas semanas consecutivas, e esta proposta ainda não entrou em votação formal.
+
+Qualquer escrow de janeiro concluído pelas regras atuais ficaria fora do alcance da mudança. Um escrow que já pode ser concluído, mas ainda não foi, ou um novo escrow criado depois por uma das contas listadas, ainda poderia ser afetado se a emenda algum dia fosse ativada.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Obstáculos e a questão da governança
+
+O XRP-Member publicou uma implementação de referência com resultados de testes em vários ambientes, incluindo uma rede privada de 35 validadores. O autor revelou que modelos de IA escreveram a implementação, os testes e a documentação, e que as primeiras revisões também foram feitas por modelos de IA. Nenhum engenheiro de protocolo havia revisado o código quando ele foi apresentado.
+
+O autor também pediu à comunidade que verificasse a lista de 20 contas, alertando que um endereço errado poderia destruir de forma irreversível os XRP de outra parte.
+
+O debate maior é sobre governança. Em dezembro de 2020, David Schwartz, então diretor de tecnologia da Ripple, disse publicamente que os validadores poderiam adotar uma emenda desse tipo e que a Ripple não poderia impedir. Ele estava descrevendo o que as regras permitem, não apoiando a ideia. Os validadores agora teriam que avaliar se eliminar a incerteza sobre a oferta futura justifica criar um precedente de destruir por votação os ativos de um detentor específico.
+
+## O que isso significa para iniciantes
+
+Para quem é novo em cripto, o ponto principal é que a EscrowBurn é apenas uma proposta. Nada foi queimado, e nada muda a menos que os validadores a aprovem. O XRP era negociado a cerca de <strong>US$ 0,807</strong> na Kraken na manhã de 26 de dezembro de 2026 (UTC), e propostas como essa podem mexer com o sentimento sem mudar as regras de fundo.
+
+- Trate manchetes sobre queima de tokens como propostas até que a rede realmente as ative.
+- Lembre que tokens bloqueados em escrow não são o mesmo que tokens em circulação.
+- Se você está começando e quer comprar cripto em uma plataforma regulada nos EUA, a [Coinbase](REF) é uma das maiores opções listadas em bolsa; sempre confira as taxas e condições atuais antes de negociar.
+
+!soft: Leia também nossa reportagem sobre [o acerto de contas de 2026 para empresas de capital aberto com tesouraria cripto](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) e nosso guia para iniciantes sobre [carteiras cripto custodiadas versus autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -9438,6 +9438,93 @@ def thumb_deribit_christmas_options_dec25():
     ], "note": "Editorial derivatives settlement card by PlainBTC from published Deribit Dec 25, 2026 delivery prices."}
 
 
+def thumb_xrp_escrowburn_dec26():
+    """Deep violet and mint escrow card: XRP community EscrowBurn proposal targeting 30.8B XRP."""
+    base = gradient_bg(top=(46, 16, 101), bottom=(76, 29, 149))
+    d = Draw(base)
+    white = (255, 255, 255); lav = (221, 214, 254); mint = (94, 234, 212); amber = (253, 224, 71)
+    panel = (91, 33, 182); bd = (167, 139, 250)
+    d.rectangle([0, 0, 640, 7], fill=mint)
+    d.rounded_rectangle([24, 18, 300, 40], radius=11, fill=mint)
+    d.text((162, 29), "XRP LEDGER PROPOSAL  ·  DEC 24, 2026", font=font(FONT_B, 8), fill=(46, 16, 101), anchor="mm")
+    d.text((24, 50), "EscrowBurn targets", font=font(FONT_B, 22), fill=white)
+    d.text((24, 76), "30.8B XRP in escrow", font=font(FONT_B, 22), fill=mint)
+    d.text((24, 106), "Proposal only: validators have not started voting", font=font(FONT_R, 10), fill=lav)
+
+    # Left: escrow vault block
+    d.rounded_rectangle([24, 130, 318, 318], radius=10, fill=white)
+    d.text((40, 142), "XRP IN RIPPLE'S ESCROWS", font=font(FONT_B, 9), fill=(91, 33, 182))
+    d.text((40, 158), "30.8 billion", font=font(FONT_B, 32), fill=(46, 16, 101))
+    d.text((40, 200), "about $25.3 billion", font=font(FONT_B, 13), fill=(15, 118, 110))
+    rows = [("Escrow contracts", "97"), ("Share of all XRP", "30.8%"), ("Schedule runs to", "July 2029")]
+    for i, (k, v) in enumerate(rows):
+        y = 230 + i * 28
+        d.text((40, y), k, font=font(FONT_R, 10), fill=(75, 85, 99))
+        d.text((302, y), v, font=font(FONT_B, 11), fill=(46, 16, 101), anchor="ra")
+        if i < 2: d.line([(40, y + 20), (302, y + 20)], fill=(229, 231, 235), width=1)
+
+    # Right: two outcome boxes
+    d.rounded_rectangle([334, 130, 616, 218], radius=10, fill=panel, outline=bd, width=1)
+    d.text((350, 140), "TODAY'S RULES", font=font(FONT_B, 9), fill=mint)
+    d.text((350, 156), "Escrow unlocks, XRP", font=font(FONT_B, 13), fill=white)
+    d.text((350, 174), "returns to Ripple", font=font(FONT_B, 13), fill=white)
+    d.text((350, 196), "Up to 1B XRP each month", font=font(FONT_R, 9), fill=lav)
+
+    d.rounded_rectangle([334, 230, 616, 318], radius=10, fill=panel, outline=amber, width=1)
+    d.text((350, 240), "IF ESCROWBURN IS ENABLED", font=font(FONT_B, 9), fill=amber)
+    d.text((350, 256), "Finishing a listed escrow", font=font(FONT_B, 13), fill=white)
+    d.text((350, 274), "destroys the XRP", font=font(FONT_B, 13), fill=white)
+    d.text((350, 296), "Needs over 80% of validators for 2 weeks", font=font(FONT_R, 9), fill=lav)
+
+    d.text((24, 332), "PLAINBTC.COM", font=font(FONT_B, 8), fill=lav)
+    d.text((616, 332), "Sources: XRPL-Standards proposal #817, CryptoSlate", font=font(FONT_R, 8), fill=lav, anchor="ra")
+    return base, {"sources": [
+        {"title": "XRPL-Standards GitHub discussion #817: EscrowBurn", "license": "public proposal", "url": "https://github.com/XRPLF/XRPL-Standards/discussions/817"},
+        {"title": "CryptoSlate Dec 25 2026 XRP escrow proposal report", "license": "Facts cited", "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"},
+    ], "note": "Editorial escrow proposal card by PlainBTC from the EscrowBurn proposal and CryptoSlate."}
+
+
+def thumb_bybit_freeze_dec26():
+    """Light mint and deep teal freeze card: Bybit freezes 604,095 USDC linked to the Coinbase exploit."""
+    base = gradient_bg(top=(240, 253, 250), bottom=(204, 251, 241))
+    d = Draw(base)
+    teal = (15, 118, 110); deep = (19, 78, 74); ink = (17, 24, 39); slate = (71, 85, 105)
+    white = (255, 255, 255); bd = (153, 246, 228); red = (185, 28, 28)
+    d.rectangle([0, 0, 640, 7], fill=teal)
+    d.rounded_rectangle([24, 18, 292, 40], radius=11, fill=deep)
+    d.text((158, 29), "EXPLOIT FOLLOW-UP  ·  DEC 26, 2026", font=font(FONT_B, 8), fill=(204, 251, 241), anchor="mm")
+    d.text((24, 50), "Bybit freezes 604,095", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 76), "USDC tied to Coinbase", font=font(FONT_B, 22), fill=teal)
+    d.text((24, 106), "Traced by on-chain investigator Darcy to six deposit addresses", font=font(FONT_R, 10), fill=slate)
+
+    # horizontal bars by network
+    d.rounded_rectangle([24, 128, 420, 318], radius=10, fill=white, outline=bd, width=1)
+    d.text((38, 138), "FROZEN USDC BY NETWORK", font=font(FONT_B, 9), fill=teal)
+    bars = [("Ethereum", 401992.28, "401,992"), ("Base", 154016.69, "154,017"), ("Arbitrum", 42956.70, "42,957"), ("ETH + Optimism", 5129.21, "5,129")]
+    for i, (lbl, v, txt) in enumerate(bars):
+        y = 162 + i * 37
+        d.text((38, y + 8), lbl, font=font(FONT_B, 9), fill=ink, anchor="lm")
+        bw = max(4, int(v / 401992.28 * 190))
+        d.rounded_rectangle([128, y, 128 + bw, y + 17], radius=4, fill=teal if i == 0 else (45, 212, 191))
+        d.text((128 + bw + 6, y + 8), txt, font=font(FONT_B, 9), fill=deep, anchor="lm")
+    d.text((38, 302), "17 transactions, per Darcy via Blockonomi", font=font(FONT_R, 8), fill=slate)
+
+    # right stat tiles
+    tiles = [("SIX", "Bybit deposit addresses"), ("< 1%", "of estimated $80M-$86M"), ("SAFE", "Coinbase: customer funds")]
+    for i, (big, sub) in enumerate(tiles):
+        y = 128 + i * 65
+        d.rounded_rectangle([434, y, 616, y + 57], radius=10, fill=deep)
+        d.text((448, y + 8), big, font=font(FONT_B, 18), fill=(94, 234, 212) if i != 1 else (253, 224, 71))
+        d.text((448, y + 36), sub, font=font(FONT_R, 9), fill=(204, 251, 241))
+
+    d.text((24, 332), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 332), "Sources: Darcy via Crypto Briefing, CoinGape, Blockonomi", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"title": "Crypto Briefing Dec 26 2026 Bybit freeze report", "license": "Facts cited", "url": "https://cryptobriefing.com/bybit-freezes-usdc-coinbase-exploit/"},
+        {"title": "Blockonomi Dec 26 2026 Bybit freeze report", "license": "Facts cited", "url": "https://blockonomi.com/bybit-freezes-604k-in-usdc-linked-to-85-6m-coinbase-exploit/"},
+    ], "note": "Editorial freeze card by PlainBTC from investigator Darcy's figures as reported Dec 26, 2026."}
+
+
 BUILDERS = {
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
@@ -9668,6 +9755,8 @@ BUILDERS = {
     "lido-operator-launchnodes-exits-ethereum-validators-security-breach-dec-2026": thumb_lido_launchnodes_exit_dec25,
     "public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026": thumb_crypto_dats_reckoning_dec25,
     "crypto-fear-greed-index-10-extreme-fear-nov-2026": thumb_fear_greed_10,
+    "xrp-escrowburn-proposal-destroy-30-8-billion-ripple-escrow-dec-2026": thumb_xrp_escrowburn_dec26,
+    "bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026": thumb_bybit_freeze_dec26,
 }
 
 def first_figure_source(slug: str) -> Path | None:

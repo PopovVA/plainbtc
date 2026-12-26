@@ -1,0 +1,65 @@
+title: XRP community proposal EscrowBurn seeks to destroy 30.8 billion XRP in Ripple's escrows
+page_title: XRP EscrowBurn proposal targets 30.8B XRP in Ripple escrows
+description: A community proposal called EscrowBurn would destroy 30.8 billion XRP held in Ripple's escrows, worth about $25.3 billion, instead of releasing it. It needs more than 80% validator support for two weeks and cannot activate before Ripple's Jan. 1, 2027 unlock.
+og_description: A community proposal called EscrowBurn would destroy 30.8 billion XRP in Ripple's escrows instead of releasing it. It has not entered formal voting.
+label: Markets
+summary: A developer using the name XRP-Member published EscrowBurn on Dec. 24, 2026, a proposal that would destroy the 30.8 billion XRP held in Ripple's escrows, worth about $25.3 billion, instead of releasing it back to Ripple. The amendment needs more than 80% of trusted validators for two weeks and has not entered formal voting.
+===
+
+A developer using the name XRP-Member has published a proposal that would permanently destroy the <strong>30.8 billion XRP</strong> held in Ripple's escrows, worth approximately <strong>$25.3 billion</strong>, instead of releasing those tokens back to the company.
+
+The proposal, called EscrowBurn, was posted on Thursday, Dec. 24, 2026 as a [discussion on the XRPL-Standards GitHub repository](L1) and reported by [CryptoSlate](L2) on Dec. 25. It turns a long-running community debate, known on X as #BurnTheEscrow, into a formal amendment that XRP Ledger validators could approve or reject.
+
+!takeaways
+- EscrowBurn would make finishing an escrow owned by one of 20 listed Ripple escrow accounts destroy the XRP inside it instead of paying it out.
+- The targeted escrows hold 30.8 billion XRP across 97 contracts, about 30.8% of all XRP in existence, with scheduled releases running to July 2029.
+- Amendments need more than 80% support from trusted validators for two consecutive weeks, so the proposal cannot take effect before Ripple's Jan. 1, 2027 unlock of 1 billion XRP.
+- The code was written and first reviewed with AI models, and no protocol engineer had reviewed it at submission; the author makes no claim about XRP's price.
+
+## How Ripple's escrow works
+
+In December 2017, Ripple placed <strong>55 billion XRP</strong> into escrow to make the supply of XRP more predictable. The setup makes up to 1 billion XRP available each month, and tokens that Ripple does not use are typically locked again in new escrows at the end of the queue.
+
+Nine years later, about <strong>30.8 billion XRP</strong> remains locked across <strong>97 contracts</strong>, with the current schedule running through July 2029. Once an escrow unlocks, Ripple decides whether to sell, spend or re-lock the tokens. CryptoSlate noted that a recent analysis found Ripple released a net 3.6 billion XRP from escrow in 2026, after unlocking 12 billion and returning 8.4 billion to new contracts, though escrow figures alone do not show how much XRP Ripple sold.
+
+## What EscrowBurn would change
+
+The amendment would apply only to XRP escrows owned by <strong>20 accounts</strong> that Ripple publishes as its escrow wallets. If validators enabled it, an EscrowFinish transaction on one of those escrows would destroy the XRP, reducing the ledger's total supply, rather than delivering it to the destination. Cancellation of those escrows would be refused.
+
+Under the proposal, any funded account could finish such an escrow after activation, even before its scheduled release date, unless the escrow carries extra conditions that still have to be met. Every other escrow would behave exactly as it does today, and simply activating the amendment would not destroy any tokens by itself.
+
+Because escrowed XRP is already outside circulation, destroying it would not shrink the amount of XRP currently trading by the same amount. The author states in the proposal that it "makes no claim about the price of XRP."
+
+!figure:chart_xrp_price_december_2026
+
+## The January unlock comes first
+
+The timing matters. Three escrows holding a combined <strong>1 billion XRP</strong> become eligible for completion on <strong>Jan. 1, 2027</strong>: one of 500 million XRP and two of 300 million and 200 million XRP. EscrowBurn cannot activate before then, because an amendment must hold more than 80% support from trusted validators for two consecutive weeks, and this proposal has not yet entered formal voting.
+
+Any January escrow that is finished under today's rules would be out of reach of the change. An escrow that is eligible but not yet finished, or a new escrow created later by one of the listed accounts, could still be affected if the amendment were ever enabled.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Hurdles and the governance question
+
+XRP-Member published a reference implementation with test results from several setups, including a private network of 35 validators. The author disclosed that AI models wrote the implementation, tests and documentation, and that the initial reviews were also done by AI models. No protocol engineer had reviewed the code when it was submitted.
+
+The author also asked the community to verify the list of 20 accounts, warning that a wrong address could irreversibly destroy another party's XRP.
+
+The bigger debate is about governance. In December 2020, David Schwartz, then Ripple's chief technology officer, said publicly that validators could adopt an amendment of this kind and that Ripple could not prevent it. He was describing what the rules allow, not endorsing the idea. Validators would now have to weigh whether removing uncertainty about future supply justifies setting a precedent for destroying a named holder's assets by vote.
+
+## What this means for beginners
+
+For someone new to crypto, the key point is that EscrowBurn is only a proposal. Nothing has been burned, and nothing changes unless validators vote it in. XRP traded at about <strong>$0.807</strong> on Kraken on the morning of Dec. 26, 2026 (UTC), and proposals like this one can move sentiment without changing the underlying rules.
+
+- Treat headlines about token burns as proposals until the network actually activates them.
+- Remember that tokens locked in escrow are not the same as tokens in circulation.
+- If you are starting out and want to buy crypto on a regulated US platform, [Coinbase](REF) is one of the largest publicly traded options; always check current fees and terms before you trade.
+
+!soft: Also read our report on [the 2026 reckoning for public crypto treasury companies](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) and our beginner guide to [custodial versus self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

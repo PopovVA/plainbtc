@@ -1,0 +1,65 @@
+title: La proposition communautaire EscrowBurn veut détruire 30,8 milliards de XRP placés sous séquestre par Ripple
+page_title: La proposition EscrowBurn vise 30,8 milliards de XRP
+description: Une proposition communautaire appelée EscrowBurn détruirait 30,8 milliards de XRP placés sous séquestre (escrow) par Ripple, soit environ 25,3 milliards de dollars, au lieu de les libérer. Elle exige plus de 80 % de soutien des validateurs pendant deux semaines et ne peut pas être activée avant le déblocage de Ripple du 1er janvier 2027.
+og_description: Une proposition communautaire appelée EscrowBurn détruirait 30,8 milliards de XRP sous séquestre chez Ripple au lieu de les libérer. Elle n'est pas encore entrée en vote formel.
+label: Marchés
+summary: Un développeur utilisant le nom XRP-Member a publié EscrowBurn le 24 décembre 2026, une proposition qui détruirait les 30,8 milliards de XRP placés sous séquestre par Ripple, soit environ 25,3 milliards de dollars, au lieu de les rendre à Ripple. L'amendement exige plus de 80 % des validateurs de confiance pendant deux semaines et n'est pas encore entré en vote formel.
+===
+
+Un développeur utilisant le nom XRP-Member a publié une proposition qui détruirait définitivement les <strong>30,8 milliards de XRP</strong> placés sous séquestre (escrow) par Ripple, d'une valeur d'environ <strong>25,3 milliards de dollars</strong>, au lieu de rendre ces jetons à l'entreprise.
+
+La proposition, appelée EscrowBurn, a été publiée le jeudi 24 décembre 2026 sous forme de [discussion sur le dépôt GitHub XRPL-Standards](L1) et relayée par [CryptoSlate](L2) le 25 décembre. Elle transforme un long débat communautaire, connu sur X sous le nom de #BurnTheEscrow, en un amendement formel que les validateurs du XRP Ledger pourraient approuver ou rejeter.
+
+!takeaways
+- EscrowBurn ferait en sorte que la finalisation d'un séquestre appartenant à l'un des 20 comptes de séquestre de Ripple listés détruise les XRP qu'il contient au lieu de les verser.
+- Les séquestres visés contiennent 30,8 milliards de XRP répartis dans 97 contrats, soit environ 30,8 % de tous les XRP existants, avec des libérations prévues jusqu'en juillet 2029.
+- Les amendements exigent plus de 80 % de soutien des validateurs de confiance pendant deux semaines consécutives, donc la proposition ne peut pas entrer en vigueur avant le déblocage de 1 milliard de XRP de Ripple le 1er janvier 2027.
+- Le code a été écrit et relu une première fois avec des modèles d'IA, et aucun ingénieur de protocole ne l'avait examiné lors de sa soumission ; l'auteur ne fait aucune prédiction sur le prix du XRP.
+
+## Comment fonctionne le séquestre de Ripple
+
+En décembre 2017, Ripple a placé <strong>55 milliards de XRP</strong> sous séquestre afin de rendre l'offre de XRP plus prévisible. Le dispositif rend disponibles jusqu'à 1 milliard de XRP chaque mois, et les jetons que Ripple n'utilise pas sont généralement bloqués à nouveau dans de nouveaux séquestres en fin de file.
+
+Neuf ans plus tard, environ <strong>30,8 milliards de XRP</strong> restent bloqués dans <strong>97 contrats</strong>, le calendrier actuel courant jusqu'en juillet 2029. Une fois un séquestre débloqué, Ripple décide de vendre, de dépenser ou de bloquer à nouveau les jetons. CryptoSlate note qu'une analyse récente a montré que Ripple a libéré un montant net de 3,6 milliards de XRP de ses séquestres en 2026, après en avoir débloqué 12 milliards et renvoyé 8,4 milliards vers de nouveaux contrats, même si les chiffres des séquestres ne montrent pas à eux seuls combien de XRP Ripple a vendus.
+
+## Ce que changerait EscrowBurn
+
+L'amendement ne s'appliquerait qu'aux séquestres de XRP appartenant à <strong>20 comptes</strong> que Ripple publie comme ses portefeuilles de séquestre. Si les validateurs l'activaient, une transaction EscrowFinish sur l'un de ces séquestres détruirait les XRP, réduisant l'offre totale du registre, au lieu de les remettre au destinataire. L'annulation de ces séquestres serait refusée.
+
+Selon la proposition, tout compte approvisionné pourrait finaliser un tel séquestre après l'activation, même avant sa date de libération prévue, sauf si le séquestre comporte des conditions supplémentaires encore à remplir. Tous les autres séquestres fonctionneraient exactement comme aujourd'hui, et la simple activation de l'amendement ne détruirait aucun jeton à elle seule.
+
+Comme les XRP sous séquestre sont déjà hors circulation, les détruire ne réduirait pas d'autant la quantité de XRP actuellement échangés. L'auteur précise dans la proposition qu'elle « ne fait aucune prédiction sur le prix du XRP ».
+
+!figure:chart_xrp_price_december_2026
+
+## Le déblocage de janvier arrive d'abord
+
+Le calendrier compte. Trois séquestres totalisant <strong>1 milliard de XRP</strong> pourront être finalisés le <strong>1er janvier 2027</strong> : un de 500 millions de XRP et deux autres de 300 millions et 200 millions de XRP. EscrowBurn ne peut pas être activée avant, car un amendement doit conserver plus de 80 % de soutien des validateurs de confiance pendant deux semaines consécutives, et cette proposition n'est pas encore entrée en vote formel.
+
+Tout séquestre de janvier finalisé selon les règles actuelles échapperait au changement. Un séquestre devenu disponible mais pas encore finalisé, ou un nouveau séquestre créé plus tard par l'un des comptes listés, pourrait encore être concerné si l'amendement était un jour activé.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Obstacles et question de gouvernance
+
+XRP-Member a publié une implémentation de référence avec des résultats de tests dans plusieurs configurations, dont un réseau privé de 35 validateurs. L'auteur a indiqué que des modèles d'IA ont écrit l'implémentation, les tests et la documentation, et que les premières relectures ont aussi été faites par des modèles d'IA. Aucun ingénieur de protocole n'avait examiné le code au moment de sa soumission.
+
+L'auteur a également demandé à la communauté de vérifier la liste des 20 comptes, en avertissant qu'une adresse erronée pourrait détruire de façon irréversible les XRP d'une autre partie.
+
+Le débat de fond porte sur la gouvernance. En décembre 2020, David Schwartz, alors directeur technique de Ripple, a déclaré publiquement que les validateurs pourraient adopter un amendement de ce type et que Ripple ne pourrait pas l'empêcher. Il décrivait ce que les règles permettent, sans soutenir l'idée. Les validateurs devraient désormais peser si la levée de l'incertitude sur l'offre future justifie de créer un précédent consistant à détruire par vote les actifs d'un détenteur désigné.
+
+## Ce que cela signifie pour les débutants
+
+Pour une personne qui débute dans la crypto, le point essentiel est qu'EscrowBurn n'est qu'une proposition. Rien n'a été brûlé, et rien ne change tant que les validateurs ne l'ont pas adoptée. Le XRP s'échangeait autour de <strong>0,807 dollar</strong> sur Kraken le matin du 26 décembre 2026 (UTC), et des propositions comme celle-ci peuvent influencer le sentiment sans modifier les règles de fond.
+
+- Considérez les titres sur les destructions de jetons comme des propositions tant que le réseau ne les a pas réellement activées.
+- Rappelez-vous que les jetons bloqués sous séquestre ne sont pas la même chose que les jetons en circulation.
+- Si vous débutez et souhaitez acheter des cryptos sur une plateforme américaine régulée, [Coinbase](REF) est l'une des plus grandes options cotées en bourse ; vérifiez toujours les frais et conditions en vigueur avant de trader.
+
+!soft: Lisez aussi notre article sur [l'heure des comptes en 2026 pour les sociétés cotées détenant des cryptos en trésorerie](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) et notre guide débutant sur [les portefeuilles crypto avec ou sans conservation par un tiers](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

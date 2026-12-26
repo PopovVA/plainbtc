@@ -1,0 +1,65 @@
+title: Community-Vorschlag EscrowBurn will 30,8 Milliarden XRP in Ripples Treuhandkonten vernichten
+page_title: EscrowBurn-Vorschlag zielt auf 30,8 Mrd. XRP in Ripple-Treuhandkonten
+description: Ein Community-Vorschlag namens EscrowBurn würde 30,8 Milliarden XRP in Ripples Treuhandkonten (Escrows) im Wert von etwa 25,3 Milliarden Dollar vernichten, statt sie freizugeben. Er braucht mehr als 80 % Zustimmung der Validatoren über zwei Wochen und kann nicht vor Ripples Freigabe am 1. Januar 2027 aktiviert werden.
+og_description: Ein Community-Vorschlag namens EscrowBurn würde 30,8 Milliarden XRP in Ripples Treuhandkonten vernichten, statt sie freizugeben. Er ist noch nicht in die formelle Abstimmung gegangen.
+label: Märkte
+summary: Ein Entwickler unter dem Namen XRP-Member hat am 24. Dezember 2026 EscrowBurn veröffentlicht, einen Vorschlag, der die 30,8 Milliarden XRP in Ripples Treuhandkonten im Wert von etwa 25,3 Milliarden Dollar vernichten würde, statt sie an Ripple zurückzugeben. Die Änderung braucht mehr als 80 % der vertrauenswürdigen Validatoren über zwei Wochen und ist noch nicht in die formelle Abstimmung gegangen.
+===
+
+Ein Entwickler unter dem Namen XRP-Member hat einen Vorschlag veröffentlicht, der die <strong>30,8 Milliarden XRP</strong> in Ripples Treuhandkonten (Escrows) im Wert von etwa <strong>25,3 Milliarden Dollar</strong> dauerhaft vernichten würde, statt diese Token an das Unternehmen zurückzugeben.
+
+Der Vorschlag namens EscrowBurn wurde am Donnerstag, dem 24. Dezember 2026, als [Diskussion im GitHub-Repository XRPL-Standards](L1) veröffentlicht und am 25. Dezember von [CryptoSlate](L2) aufgegriffen. Er macht aus einer langjährigen Community-Debatte, die auf X als #BurnTheEscrow bekannt ist, eine formelle Änderung, die die Validatoren des XRP Ledger annehmen oder ablehnen könnten.
+
+!takeaways
+- EscrowBurn würde dafür sorgen, dass das Abschließen eines Treuhandkontos, das einem der 20 gelisteten Ripple-Escrow-Konten gehört, die darin enthaltenen XRP vernichtet, statt sie auszuzahlen.
+- Die betroffenen Treuhandkonten enthalten 30,8 Milliarden XRP in 97 Verträgen, etwa 30,8 % aller existierenden XRP, mit geplanten Freigaben bis Juli 2029.
+- Änderungen brauchen mehr als 80 % Zustimmung der vertrauenswürdigen Validatoren über zwei aufeinanderfolgende Wochen, daher kann der Vorschlag nicht vor Ripples Freigabe von 1 Milliarde XRP am 1. Januar 2027 in Kraft treten.
+- Der Code wurde mit KI-Modellen geschrieben und zuerst geprüft, und bei der Einreichung hatte ihn noch kein Protokollingenieur geprüft; der Autor trifft keine Aussage über den XRP-Preis.
+
+## Wie Ripples Treuhandsystem funktioniert
+
+Im Dezember 2017 legte Ripple <strong>55 Milliarden XRP</strong> in Treuhandkonten, um das Angebot an XRP berechenbarer zu machen. Das System stellt jeden Monat bis zu 1 Milliarde XRP bereit, und Token, die Ripple nicht nutzt, werden in der Regel am Ende der Warteschlange in neuen Treuhandkonten wieder gesperrt.
+
+Neun Jahre später sind noch etwa <strong>30,8 Milliarden XRP</strong> in <strong>97 Verträgen</strong> gesperrt, und der aktuelle Zeitplan reicht bis Juli 2029. Sobald ein Treuhandkonto freigegeben wird, entscheidet Ripple, ob die Token verkauft, ausgegeben oder erneut gesperrt werden. CryptoSlate wies darauf hin, dass eine aktuelle Analyse ergab, dass Ripple 2026 netto 3,6 Milliarden XRP aus Treuhandkonten freigesetzt hat, nachdem 12 Milliarden freigegeben und 8,4 Milliarden in neue Verträge zurückgelegt wurden, wobei die Escrow-Zahlen allein nicht zeigen, wie viele XRP Ripple verkauft hat.
+
+## Was EscrowBurn ändern würde
+
+Die Änderung würde nur für XRP-Treuhandkonten gelten, die <strong>20 Konten</strong> gehören, welche Ripple als seine Escrow-Wallets veröffentlicht. Wenn die Validatoren sie aktivierten, würde eine EscrowFinish-Transaktion auf eines dieser Treuhandkonten die XRP vernichten und damit das Gesamtangebot im Ledger verringern, statt sie an den Empfänger zu liefern. Das Stornieren dieser Treuhandkonten würde abgelehnt.
+
+Nach dem Vorschlag könnte jedes finanzierte Konto ein solches Treuhandkonto nach der Aktivierung abschließen, sogar vor dem geplanten Freigabedatum, sofern das Treuhandkonto keine zusätzlichen Bedingungen enthält, die noch erfüllt werden müssen. Alle anderen Treuhandkonten würden sich genau wie heute verhalten, und die bloße Aktivierung der Änderung würde für sich genommen keine Token vernichten.
+
+Da XRP in Treuhandkonten bereits nicht im Umlauf sind, würde ihre Vernichtung die Menge der derzeit gehandelten XRP nicht im gleichen Umfang verringern. Der Autor schreibt im Vorschlag, dass dieser „keine Aussage über den Preis von XRP trifft“.
+
+!figure:chart_xrp_price_december_2026
+
+## Die Freigabe im Januar kommt zuerst
+
+Das Timing ist wichtig. Drei Treuhandkonten mit zusammen <strong>1 Milliarde XRP</strong> können am <strong>1. Januar 2027</strong> abgeschlossen werden: eines mit 500 Millionen XRP sowie zwei mit 300 Millionen und 200 Millionen XRP. EscrowBurn kann vorher nicht aktiviert werden, weil eine Änderung mehr als 80 % Zustimmung der vertrauenswürdigen Validatoren über zwei aufeinanderfolgende Wochen halten muss und dieser Vorschlag noch nicht in die formelle Abstimmung gegangen ist.
+
+Jedes Januar-Treuhandkonto, das nach den heutigen Regeln abgeschlossen wird, wäre von der Änderung nicht mehr betroffen. Ein Treuhandkonto, das bereits abgeschlossen werden kann, aber noch nicht abgeschlossen ist, oder ein neues Treuhandkonto, das später von einem der gelisteten Konten angelegt wird, könnte noch betroffen sein, falls die Änderung jemals aktiviert würde.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Hürden und die Governance-Frage
+
+XRP-Member veröffentlichte eine Referenzimplementierung mit Testergebnissen aus mehreren Umgebungen, darunter ein privates Netzwerk mit 35 Validatoren. Der Autor legte offen, dass KI-Modelle die Implementierung, die Tests und die Dokumentation geschrieben haben und dass auch die ersten Prüfungen von KI-Modellen stammten. Bei der Einreichung hatte noch kein Protokollingenieur den Code geprüft.
+
+Der Autor bat die Community außerdem, die Liste der 20 Konten zu überprüfen, und warnte, dass eine falsche Adresse die XRP einer anderen Partei unwiderruflich vernichten könnte.
+
+Die größere Debatte dreht sich um Governance. Im Dezember 2020 sagte David Schwartz, damals Technikchef von Ripple, öffentlich, dass die Validatoren eine solche Änderung annehmen könnten und Ripple das nicht verhindern könne. Er beschrieb, was die Regeln erlauben, und befürwortete die Idee nicht. Die Validatoren müssten nun abwägen, ob das Beseitigen der Unsicherheit über das künftige Angebot es rechtfertigt, einen Präzedenzfall zu schaffen, bei dem per Abstimmung die Vermögenswerte eines benannten Inhabers vernichtet werden.
+
+## Was das für Einsteiger bedeutet
+
+Für Neueinsteiger im Kryptobereich ist der wichtigste Punkt, dass EscrowBurn nur ein Vorschlag ist. Es wurde nichts vernichtet, und nichts ändert sich, solange die Validatoren ihn nicht annehmen. XRP wurde am Morgen des 26. Dezember 2026 (UTC) auf Kraken bei etwa <strong>0,807 Dollar</strong> gehandelt, und Vorschläge wie dieser können die Stimmung bewegen, ohne die zugrunde liegenden Regeln zu ändern.
+
+- Behandeln Sie Schlagzeilen über Token-Vernichtungen als Vorschläge, bis das Netzwerk sie tatsächlich aktiviert.
+- Denken Sie daran, dass in Treuhandkonten gesperrte Token nicht dasselbe sind wie Token im Umlauf.
+- Wenn Sie gerade anfangen und Krypto auf einer regulierten US-Plattform kaufen möchten, ist [Coinbase](REF) eine der größten börsennotierten Optionen; prüfen Sie vor dem Handel immer die aktuellen Gebühren und Bedingungen.
+
+!soft: Lesen Sie auch unseren Bericht über [die Abrechnung 2026 für börsennotierte Unternehmen mit Krypto-Beständen](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) und unseren Einsteigerleitfaden zu [verwahrten Krypto-Wallets und Selbstverwahrung](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

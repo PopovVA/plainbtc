@@ -1,0 +1,65 @@
+title: XRP topluluğunun EscrowBurn önerisi, Ripple'ın emanet hesaplarındaki 30,8 milyar XRP'yi yok etmeyi hedefliyor
+page_title: EscrowBurn önerisi Ripple emanetlerindeki 30,8 milyar XRP'yi hedefliyor
+description: EscrowBurn adlı bir topluluk önerisi, Ripple'ın emanet (escrow) hesaplarında tutulan ve yaklaşık 25,3 milyar dolar değerindeki 30,8 milyar XRP'yi serbest bırakmak yerine yok edecek. Öneri, iki hafta boyunca doğrulayıcıların %80'inden fazlasının desteğini gerektiriyor ve Ripple'ın 1 Ocak 2027 kilit açılışından önce etkinleşemiyor.
+og_description: EscrowBurn adlı bir topluluk önerisi, Ripple'ın emanet hesaplarındaki 30,8 milyar XRP'yi serbest bırakmak yerine yok edecek. Öneri henüz resmi oylamaya girmedi.
+label: Piyasalar
+summary: XRP-Member adını kullanan bir geliştirici, 24 Aralık 2026'da EscrowBurn'ü yayımladı. Öneri, Ripple'ın emanet hesaplarında tutulan ve yaklaşık 25,3 milyar dolar değerindeki 30,8 milyar XRP'yi Ripple'a geri vermek yerine yok edecek. Değişiklik, iki hafta boyunca güvenilir doğrulayıcıların %80'inden fazlasını gerektiriyor ve henüz resmi oylamaya girmedi.
+===
+
+XRP-Member adını kullanan bir geliştirici, Ripple'ın emanet (escrow) hesaplarında tutulan ve yaklaşık <strong>25,3 milyar dolar</strong> değerindeki <strong>30,8 milyar XRP'yi</strong> şirkete geri vermek yerine kalıcı olarak yok edecek bir öneri yayımladı.
+
+EscrowBurn adlı öneri, 24 Aralık 2026 Perşembe günü [GitHub'daki XRPL-Standards deposunda bir tartışma](L1) olarak yayımlandı ve 25 Aralık'ta [CryptoSlate](L2) tarafından haberleştirildi. Öneri, X'te #BurnTheEscrow olarak bilinen uzun süreli topluluk tartışmasını, XRP Ledger doğrulayıcılarının onaylayabileceği veya reddedebileceği resmi bir değişikliğe dönüştürüyor.
+
+!takeaways
+- EscrowBurn, listelenen 20 Ripple emanet hesabından birine ait bir emanetin tamamlanması durumunda içindeki XRP'nin ödenmek yerine yok edilmesini sağlayacak.
+- Hedeflenen emanetler 97 sözleşmede 30,8 milyar XRP tutuyor; bu, var olan tüm XRP'nin yaklaşık %30,8'i ve planlanan serbest bırakmalar Temmuz 2029'a kadar uzanıyor.
+- Değişiklikler, art arda iki hafta boyunca güvenilir doğrulayıcıların %80'inden fazlasının desteğini gerektiriyor, bu yüzden öneri Ripple'ın 1 Ocak 2027'deki 1 milyar XRP kilit açılışından önce yürürlüğe giremiyor.
+- Kod yapay zeka modelleriyle yazıldı ve ilk olarak onlar tarafından incelendi; sunulduğunda hiçbir protokol mühendisi kodu incelememişti; yazar XRP fiyatı hakkında bir iddiada bulunmuyor.
+
+## Ripple'ın emanet sistemi nasıl çalışıyor
+
+Aralık 2017'de Ripple, XRP arzını daha öngörülebilir kılmak için <strong>55 milyar XRP'yi</strong> emanet hesaplarına koydu. Bu düzenek her ay 1 milyar XRP'ye kadarını kullanılabilir hale getiriyor ve Ripple'ın kullanmadığı tokenlar genellikle sıranın sonunda yeni emanetlerde yeniden kilitleniyor.
+
+Dokuz yıl sonra yaklaşık <strong>30,8 milyar XRP</strong>, <strong>97 sözleşmede</strong> kilitli durumda ve mevcut takvim Temmuz 2029'a kadar uzanıyor. Bir emanetin kilidi açıldığında tokenları satmak, harcamak ya da yeniden kilitlemek Ripple'ın kararı. CryptoSlate, yakın tarihli bir analize göre Ripple'ın 2026'da emanetten net 3,6 milyar XRP çıkardığını, 12 milyarın kilidini açıp 8,4 milyarı yeni sözleşmelere geri koyduğunu belirtti; ancak emanet rakamları tek başına Ripple'ın ne kadar XRP sattığını göstermiyor.
+
+## EscrowBurn neyi değiştirecek
+
+Değişiklik yalnızca Ripple'ın emanet cüzdanları olarak yayımladığı <strong>20 hesaba</strong> ait XRP emanetleri için geçerli olacak. Doğrulayıcılar bunu etkinleştirirse, bu emanetlerden birine yapılan bir EscrowFinish işlemi XRP'yi alıcıya teslim etmek yerine yok edecek ve defterdeki toplam arzı azaltacak. Bu emanetlerin iptali reddedilecek.
+
+Öneriye göre, etkinleştirmeden sonra bakiyesi olan herhangi bir hesap, planlanan serbest bırakma tarihinden önce bile böyle bir emaneti tamamlayabilecek; ancak emanette hâlâ yerine getirilmesi gereken ek koşullar varsa bu geçerli olmayacak. Diğer tüm emanetler bugünkü gibi çalışmaya devam edecek ve değişikliğin yalnızca etkinleştirilmesi tek başına hiçbir tokenı yok etmeyecek.
+
+Emanetteki XRP zaten dolaşımda olmadığı için, bunların yok edilmesi şu anda işlem gören XRP miktarını aynı ölçüde azaltmayacak. Yazar öneride, önerinin "XRP'nin fiyatı hakkında bir iddiada bulunmadığını" belirtiyor.
+
+!figure:chart_xrp_price_december_2026
+
+## Önce ocak kilit açılışı geliyor
+
+Zamanlama önemli. Toplam <strong>1 milyar XRP</strong> tutan üç emanet <strong>1 Ocak 2027</strong>'de tamamlanabilir hale gelecek: biri 500 milyon XRP, diğer ikisi 300 milyon ve 200 milyon XRP. EscrowBurn bundan önce etkinleşemez, çünkü bir değişikliğin art arda iki hafta boyunca güvenilir doğrulayıcıların %80'inden fazlasının desteğini koruması gerekiyor ve bu öneri henüz resmi oylamaya girmedi.
+
+Bugünkü kurallarla tamamlanan herhangi bir ocak emaneti değişikliğin kapsamı dışında kalacak. Tamamlanabilir hale gelmiş ama henüz tamamlanmamış bir emanet ya da listelenen hesaplardan birinin daha sonra oluşturacağı yeni bir emanet, değişiklik bir gün etkinleştirilirse yine etkilenebilir.
+
+!mid_cta
+
+!figure:card_xrp_escrowburn_facts
+
+## Engeller ve yönetişim sorusu
+
+XRP-Member, 35 doğrulayıcıdan oluşan özel bir ağ dahil olmak üzere çeşitli ortamlardaki test sonuçlarıyla birlikte bir referans uygulaması yayımladı. Yazar, uygulamayı, testleri ve belgeleri yapay zeka modellerinin yazdığını ve ilk incelemelerin de yapay zeka modelleri tarafından yapıldığını açıkladı. Öneri sunulduğunda kodu hiçbir protokol mühendisi incelememişti.
+
+Yazar ayrıca topluluktan 20 hesabın listesini doğrulamasını istedi ve yanlış bir adresin başka bir tarafın XRP'sini geri döndürülemez şekilde yok edebileceği uyarısında bulundu.
+
+Daha büyük tartışma yönetişimle ilgili. Aralık 2020'de Ripple'ın o dönemki teknoloji direktörü David Schwartz, doğrulayıcıların bu tür bir değişikliği kabul edebileceğini ve Ripple'ın bunu engelleyemeyeceğini kamuoyu önünde söylemişti. Kuralların neye izin verdiğini anlatıyordu, fikri desteklemiyordu. Doğrulayıcıların şimdi, gelecekteki arzla ilgili belirsizliği ortadan kaldırmanın, adı belli bir sahibin varlıklarını oylamayla yok etme yönünde bir emsal oluşturmayı haklı çıkarıp çıkarmayacağını tartması gerekecek.
+
+## Bu yeni başlayanlar için ne anlama geliyor
+
+Kriptoya yeni başlayan biri için en önemli nokta, EscrowBurn'ün yalnızca bir öneri olması. Hiçbir şey yakılmadı ve doğrulayıcılar kabul etmedikçe hiçbir şey değişmiyor. XRP, 26 Aralık 2026 sabahı (UTC) Kraken'de yaklaşık <strong>0,807 dolardan</strong> işlem görüyordu ve bunun gibi öneriler temel kuralları değiştirmeden piyasa havasını etkileyebilir.
+
+- Token yakımıyla ilgili başlıkları, ağ bunları gerçekten etkinleştirene kadar öneri olarak değerlendirin.
+- Emanette kilitli tokenların dolaşımdaki tokenlarla aynı şey olmadığını unutmayın.
+- Yeni başlıyorsanız ve ABD'de düzenlemeye tabi bir platformda kripto almak istiyorsanız, [Coinbase](REF) borsaya kote en büyük seçeneklerden biri; işlem yapmadan önce güncel ücretleri ve koşulları mutlaka kontrol edin.
+
+!soft: Ayrıca [halka açık kripto hazine şirketleri için 2026 hesaplaşması](/articles/public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026) haberimizi ve [saklamalı kripto cüzdanları ile kişisel saklama](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) hakkındaki başlangıç rehberimizi okuyun.
+
+!end_cta
+
+!disclosure
