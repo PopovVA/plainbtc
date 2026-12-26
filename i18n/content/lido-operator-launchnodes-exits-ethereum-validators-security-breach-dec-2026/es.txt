@@ -1,0 +1,61 @@
+title: El operador de Lido Launchnodes retira sus validadores de Ethereum tras una brecha de seguridad
+page_title: Launchnodes retira validadores de Lido tras brecha de seguridad
+description: El operador de nodos Launchnodes está retirando todos sus validadores en Lido tras un compromiso de infraestructura. Lido prevé una migración de unos 20 días y afirma que los titulares de stETH no deben hacer nada, mientras BlockPinned estima 1.164 validadores y 185.305 ETH inactivos desde el 23 de diciembre.
+og_description: Launchnodes está retirando todos los validadores de Ethereum que opera para Lido tras una brecha de seguridad. Lido estima una migración de 20 días y dice que no hay indicios de compromiso de claves.
+label: Seguridad
+summary: El operador de staking de Ethereum Launchnodes inició una salida ordenada de todos los validadores que gestiona para Lido Finance tras un compromiso de infraestructura. Lido informó el 25 de diciembre de 2026 que la migración tomará alrededor de 20 días y que los titulares de stETH no deben realizar ninguna acción, mientras BlockPinned estimó que 1.164 validadores con 185.305 ETH quedaron inactivos dos días antes.
+===
+
+El proveedor de infraestructura de Ethereum Launchnodes comenzó a retirar todos los validadores que opera para Lido Finance tras una brecha de seguridad, en una migración preventiva que Lido estima tomará aproximadamente <strong>20 días</strong>.
+
+El aviso, publicado el viernes 25 de diciembre de 2026 en el [foro de gobernanza de Lido](L1) y recogido por [Cointelegraph](L2) y [Crypto Briefing](L3), subrayó que no existen indicios de acceso a las claves de los validadores ni de un mayor riesgo de slashing, y señaló que los titulares de stETH no necesitan realizar ninguna acción.
+
+!takeaways
+- Lido Finance y Launchnodes iniciaron la salida preventiva de todos los validadores de Ethereum operados por Launchnodes tras un compromiso de infraestructura.
+- La mayor parte del Ether retirado pasará a otros operadores del Módulo Curado V2 de Lido mediante la función de consolidación de Ethereum, con un plazo estimado de 20 días.
+- Lido indicó que no hay señales de acceso a las claves de los validadores ni de mayor riesgo de slashing, y afirmó que los titulares de stETH no deben hacer nada.
+- El analista en cadena BlockPinned estimó que 1.164 validadores con 185.305 ETH (unos 289 millones de dólares) dejaron de atestiguar el 23 de diciembre, acumulando unos 48 ETH en penalizaciones y recompensas perdidas hasta el viernes; Lido no ha confirmado esas cifras.
+
+## Lo que confirmó Lido Finance
+
+En un aviso de seguridad publicado en X a las 14:44 UTC y en el foro de gobernanza de Lido a las 14:47 UTC el día de Navidad, los colaboradores de Lido explicaron que Launchnodes y los miembros del Comité del Módulo Curado iniciaron una salida ordenada de todos los validadores de Ethereum operados por Launchnodes en el protocolo.
+
+En lugar de devolver todo el Ether a saldos inactivos, el equipo utiliza la funcionalidad de consolidación de validadores de Ethereum para migrar la mayor parte del capital directamente a otros operadores de nodos en el Módulo Curado V2 de Lido. Se espera que la parte restante regrese al protocolo gradualmente mediante el ciclo habitual de retiros.
+
+Lido estimó que el ciclo completo de consolidación tomará aproximadamente <strong>20 días</strong> debido a una amplia cola de solicitudes de consolidación en la red Ethereum. El protocolo no reveló cómo se produjo el compromiso de infraestructura ni cuál fue su alcance técnico.
+
+!figure:card_lido_launchnodes_breach_facts
+
+## Lo que muestra el análisis en cadena de BlockPinned
+
+Dos horas después del comunicado de Lido, el analista independiente BlockPinned publicó en el foro de gobernanza una revisión en cadena de las claves de validadores de Launchnodes en los contratos del Módulo Curado.
+
+Según BlockPinned, <strong>1.164 validadores de Launchnodes</strong> (registrados bajo el operador 30 en CMv1 y el operador 27 en CMv2), que concentran <strong>185.305 ETH</strong> valorados en unos <strong>289 millones de dólares</strong>, dejaron de emitir atestaciones entre las 01:14 y las 01:20 UTC del miércoles 23 de diciembre, dos días antes del anuncio público de Lido. Otros 56 validadores bajo el operador 28 continuaron operando con normalidad.
+
+BlockPinned calculó que las recompensas perdidas y las penalizaciones por inactividad alcanzaron al menos <strong>48 ETH</strong> hasta las 16:16 UTC del viernes 25 de diciembre, y proyectó que la cifra aumentará en unos <strong>19 ETH por día</strong> mientras los validadores permanezcan fuera de línea. El cálculo no incluye propuestas de bloques perdidas. Lido no ha confirmado los recuentos ni las estimaciones de pérdidas de BlockPinned.
+
+!mid_cta
+
+!figure:chart_lido_launchnodes_timeline_impact
+
+## Cómo afecta esto a los titulares de stETH
+
+Para quienes recién empiezan, Lido es uno de los mayores protocolos de staking líquido de Ethereum. Los usuarios depositan Ether en un fondo común, reciben un token negociable llamado <strong>stETH</strong> y comparten tanto las recompensas de staking como las pequeñas penalizaciones por inactividad generadas entre decenas de operadores independientes.
+
+Debido a que el fondo reparte el capital entre numerosos operadores, una interrupción temporal en un proveedor no elimina los saldos de los usuarios, aunque las atestaciones perdidas pueden reducir levemente el rendimiento compartido hasta que concluya la migración. El riesgo más grave en el staking de Ethereum es el <strong>slashing</strong>, una sanción por comportamiento malicioso o contradictorio que puede destruir ETH en staking. Lido afirmó expresamente que no ve señales de mayor riesgo de slashing en este episodio.
+
+Launchnodes ya reembolsó a Lido por recompensas perdidas tras un fallo en un centro de datos el 14 de febrero de 2026 que afectó a <strong>5.572 validadores</strong>. BlockPinned preguntó en el foro si Launchnodes también compensará las pérdidas de diciembre, una cuestión que sigue sin respuesta.
+
+## Qué deben tener en cuenta los principiantes
+
+Incluso cuando un protocolo de staking líquido absorbe con orden la salida de un operador, estos incidentes muestran la diferencia entre mantener criptomonedas al contado y hacer staking mediante infraestructura de terceros:
+
+- Ignora mensajes o correos no solicitados que afirmen que debes "migrar" o "reclamar" tus stETH; Lido confirmó que los titulares no deben firmar ninguna transacción.
+- Ten presente que el staking añade riesgos de contratos inteligentes y de inactividad de operadores por encima de la volatilidad habitual del mercado.
+- Si estás comenzando y solo quieres comprar y guardar Bitcoin o Ether en una plataforma regulada antes de explorar el staking DeFi, [Coinbase](REF) es una de las mayores opciones cotizadas en bolsa, y conviene proteger siempre tu cuenta con autenticación en dos pasos.
+
+!soft: Lee también nuestro reporte sobre [el fallo de procesamiento de depósitos en Coinbase en Navidad](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026) y nuestra guía sobre [billeteras con custodia frente a autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

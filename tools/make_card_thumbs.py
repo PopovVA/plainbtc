@@ -9203,6 +9203,122 @@ def thumb_btc_etf_christmas_eve_dec25():
 
 
 
+
+def thumb_lido_launchnodes_exit_dec25():
+    """Cool slate-teal & indigo validator migration schematic: Lido Launchnodes precautionary exit."""
+    base = gradient_bg(top=(240, 249, 255), bottom=(224, 242, 254))
+    d = Draw(base)
+    teal = (15, 118, 110); indigo = (49, 46, 129); ink = (15, 23, 42); slate = (71, 85, 105)
+    white = (255, 255, 255); bd = (186, 230, 253); amber = (180, 83, 9); green = (21, 128, 61)
+    d.rectangle([0, 0, 640, 7], fill=teal)
+    d.rounded_rectangle([24, 18, 280, 40], radius=11, fill=indigo)
+    d.text((152, 29), "ETHEREUM STAKING  ·  DEC 25, 2026", font=font(FONT_B, 8), fill=white, anchor="mm")
+    d.text((24, 50), "Launchnodes exits Lido", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 76), "validators after breach", font=font(FONT_B, 22), fill=teal)
+    d.text((24, 106), "Orderly migration to Curated Module V2; no action for stETH holders", font=font(FONT_R, 10), fill=slate)
+
+    # Schematic flow bar (3 nodes connected by arrows)
+    d.rounded_rectangle([24, 128, 616, 204], radius=10, fill=white, outline=bd, width=1)
+    # Node 1
+    d.rounded_rectangle([38, 140, 198, 192], radius=8, fill=(254, 243, 199), outline=(252, 211, 77), width=1)
+    d.text((118, 156), "LAUNCHNODES", font=font(FONT_B, 9), fill=amber, anchor="mm")
+    d.text((118, 175), "Offline since Dec 23*", font=font(FONT_R, 9), fill=ink, anchor="mm")
+    # Arrow 1
+    d.line([(204, 166), (234, 166)], fill=teal, width=2)
+    d.polygon([(234, 161), (242, 166), (234, 171)], fill=teal)
+    # Node 2
+    d.rounded_rectangle([248, 140, 396, 192], radius=8, fill=(224, 231, 255), outline=(165, 180, 252), width=1)
+    d.text((322, 156), "CONSOLIDATION", font=font(FONT_B, 9), fill=indigo, anchor="mm")
+    d.text((322, 175), "~20-day ETH queue", font=font(FONT_R, 9), fill=ink, anchor="mm")
+    # Arrow 2
+    d.line([(402, 166), (432, 166)], fill=teal, width=2)
+    d.polygon([(432, 161), (440, 166), (432, 171)], fill=teal)
+    # Node 3
+    d.rounded_rectangle([446, 140, 602, 192], radius=8, fill=(209, 250, 229), outline=(110, 231, 183), width=1)
+    d.text((524, 156), "LIDO CMv2 POOL", font=font(FONT_B, 9), fill=green, anchor="mm")
+    d.text((524, 175), "Other node operators", font=font(FONT_R, 9), fill=ink, anchor="mm")
+
+    # Bottom 3 metric tiles
+    tiles = [
+        ("1,164", "Offline validators*", "CMv1 #30 & CMv2 #27", indigo),
+        ("185,305 ETH", "~$289M staked*", "~48 ETH missed by Dec 25*", teal),
+        ("No key leak", "Lido statement", "No elevated slashing risk", green),
+    ]
+    for i, (big, sub, note, col) in enumerate(tiles):
+        x0 = 24 + i * 202
+        x1 = x0 + 188
+        d.rounded_rectangle([x0, 218, x1, 318], radius=10, fill=white, outline=bd, width=1)
+        d.rectangle([x0, 218, x1, 224], fill=col)
+        d.text((x0 + 14, 234), big, font=font(FONT_B, 21), fill=col)
+        d.text((x0 + 14, 266), sub, font=font(FONT_B, 10), fill=ink)
+        d.text((x0 + 14, 286), note, font=font(FONT_R, 9), fill=slate)
+
+    d.text((24, 326), "*BlockPinned onchain estimates on Lido forum; not confirmed by Lido.", font=font(FONT_R, 8), fill=slate)
+    return base, {"sources": [
+        {"title": "Lido Governance Forum security disclosure", "license": "public disclosure"},
+        {"title": "BlockPinned onchain analysis via Lido forum & Cointelegraph", "license": "cited data"},
+    ], "note": "Editorial validator-migration card by PlainBTC from Lido Finance and BlockPinned data."}
+
+
+def thumb_crypto_dats_reckoning_dec25():
+    """Warm charcoal-espresso & amber-gold financial ledger card: 2026 crypto treasury mNAV & holdings."""
+    base = gradient_bg(top=(28, 25, 23), bottom=(41, 37, 36))
+    d = Draw(base)
+    gold = (245, 158, 11); amber = (217, 119, 6); cream = (250, 245, 238); muted = (168, 162, 158)
+    panel = (52, 47, 44); bd = (87, 83, 78); red = (248, 113, 113); green = (74, 222, 128)
+    d.rectangle([0, 0, 640, 7], fill=gold)
+    d.rounded_rectangle([24, 18, 284, 40], radius=11, fill=amber)
+    d.text((154, 29), "CORPORATE TREASURIES  ·  2026", font=font(FONT_B, 8), fill=(28, 25, 23), anchor="mm")
+    d.text((24, 50), "Crypto treasury stocks", font=font(FONT_B, 22), fill=cream)
+    d.text((24, 76), "trade below asset value", font=font(FONT_B, 22), fill=gold)
+    d.text((24, 106), "Mid-December 2026 mNAV ratios vs. 1.0x parity (The Block)", font=font(FONT_R, 10), fill=muted)
+
+    # Left panel: mNAV bar chart
+    d.rounded_rectangle([24, 126, 396, 322], radius=10, fill=panel, outline=bd, width=1)
+    d.text((38, 138), "MARKET CAP TO CRYPTO HOLDINGS (mNAV)", font=font(FONT_B, 8), fill=gold)
+    bars = [
+        ("Twenty One (XXI)", 1.27, green),
+        ("Bitmine (BMNR)", 0.78, gold),
+        ("Strategy (MSTR)", 0.61, amber),
+        ("Metaplanet", 0.54, red),
+        ("Strive", 0.44, red),
+    ]
+    bar_x0 = 166; bar_max_w = 175; max_val = 1.40
+    # 1.0x parity dashed line
+    px = int(bar_x0 + (1.0 / max_val) * bar_max_w)
+    for yy in range(158, 304, 8):
+        d.line([(px, yy), (px, min(yy + 4, 304))], fill=(214, 211, 209), width=1)
+    d.text((px, 308), "1.0x parity", font=font(FONT_R, 8), fill=muted, anchor="mm")
+
+    for i, (name, val, col) in enumerate(bars):
+        y = 162 + i * 28
+        d.text((38, y + 3), name, font=font(FONT_R, 10), fill=cream)
+        d.rounded_rectangle([bar_x0, y, bar_x0 + bar_max_w, y + 16], radius=4, fill=(36, 33, 31))
+        bw = max(12, int((val / max_val) * bar_max_w))
+        d.rounded_rectangle([bar_x0, y, bar_x0 + bw, y + 16], radius=4, fill=col)
+        d.text((384, y + 2), f"{val:.2f}x", font=font(FONT_B, 10), fill=col, anchor="ra")
+
+    # Right panel: Public holdings summary
+    d.rounded_rectangle([412, 126, 616, 322], radius=10, fill=panel, outline=bd, width=1)
+    d.text((426, 138), "PUBLIC HOLDINGS (MID-DEC)", font=font(FONT_B, 8), fill=gold)
+    holdings = [
+        ("1.24M BTC", "~$55.7B across public firms", gold),
+        ("7.92M ETH", "$11.5B across 29 entities", (129, 140, 248)),
+        ("19.59M SOL", "7 firms, all below 1.0x mNAV", (45, 212, 191)),
+    ]
+    for i, (big, desc, col) in enumerate(holdings):
+        y = 162 + i * 52
+        d.text((426, y), big, font=font(FONT_B, 18), fill=col)
+        d.text((426, y + 24), desc, font=font(FONT_R, 9), fill=muted)
+        if i < 2:
+            d.line([(426, y + 43), (602, y + 43)], fill=(68, 64, 60), width=1)
+
+    d.text((24, 328), "Source: The Block Crypto DATs report & Bitcoin Treasuries (Dec 25, 2026).", font=font(FONT_R, 8), fill=muted)
+    return base, {"sources": [
+        {"title": "The Block Crypto DATs 2026 report & Bitcoin Treasuries", "license": "cited data"},
+    ], "note": "Editorial corporate crypto treasury card by PlainBTC from cited The Block data."}
+
+
 def thumb_coinbase_christmas_bug_dec25():
     """Warm ivory and crimson security card: Coinbase Christmas Day deposit-processing bug exploit."""
     base = gradient_bg(top=(255, 247, 245), bottom=(254, 232, 228))
@@ -9549,6 +9665,8 @@ BUILDERS = {
     "strategy-buys-485-bitcoin-strive-251-nov-2026": thumb_strategy_485_btc,
     "coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026": thumb_coinbase_christmas_bug_dec25,
     "deribit-christmas-day-bitcoin-options-expiry-settles-49697-dec-2026": thumb_deribit_christmas_options_dec25,
+    "lido-operator-launchnodes-exits-ethereum-validators-security-breach-dec-2026": thumb_lido_launchnodes_exit_dec25,
+    "public-crypto-treasury-companies-2026-reckoning-below-asset-value-dec-2026": thumb_crypto_dats_reckoning_dec25,
     "crypto-fear-greed-index-10-extreme-fear-nov-2026": thumb_fear_greed_10,
 }
 

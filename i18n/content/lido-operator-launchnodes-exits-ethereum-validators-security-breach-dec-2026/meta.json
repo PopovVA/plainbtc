@@ -1,0 +1,31 @@
+{
+ "slug": "lido-operator-launchnodes-exits-ethereum-validators-security-breach-dec-2026",
+ "date": "2026-12-25",
+ "readtime": 4,
+ "related": [
+  "coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026",
+  "ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026",
+  "paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026",
+  "what-is-a-crypto-wallet-custodial-vs-self-custody"
+ ],
+ "sources": [
+  {
+   "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
+   "title": "Lido Governance Forum: [Security Disclosure] Launchnodes Precautionary Exits (including BlockPinned onchain analysis)",
+   "date": "Dec 25, 2026"
+  },
+  {
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+   "title": "Cointelegraph: Lido operator Launchnodes to exit Ethereum validators after security breach",
+   "date": "Dec 25, 2026"
+  },
+  {
+   "url": "https://cryptobriefing.com/launchnodes-exits-ethereum-validators-lido/",
+   "title": "Crypto Briefing: Launchnodes exits Lido's Ethereum validator set as a precaution after infrastructure compromise",
+   "date": "Dec 25, 2026"
+  }
+ ],
+ "disclosure_variant": "std",
+ "primary_partner": "coinbase",
+ "secondary_partner": "none"
+}

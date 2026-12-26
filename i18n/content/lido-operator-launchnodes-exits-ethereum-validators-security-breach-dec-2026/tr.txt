@@ -1,0 +1,61 @@
+title: Lido operatörü Launchnodes güvenlik ihlali sonrası Ethereum doğrulayıcılarından çıkıyor
+page_title: Launchnodes güvenlik ihlali sonrası Lido doğrulayıcılarından çıkıyor
+description: Ethereum düğüm operatörü Launchnodes, altyapı ihlali sonrasında tüm Lido doğrulayıcılarından çıkıyor. Lido yaklaşık 20 günlük bir geçiş bekliyor ve stETH sahiplerinin işlem yapmasına gerek olmadığını söylüyor; BlockPinned ise 23 Aralık'tan bu yana 1.164 doğrulayıcı ve 185.305 ETH'nin çevrimdışı olduğunu tahmin ediyor.
+og_description: Launchnodes, güvenlik ihlali sonrası Lido için işlettiği tüm Ethereum doğrulayıcılarından çıkıyor. Lido 20 günlük bir geçiş öngörüyor ve anahtar erişimi belirtisi olmadığını belirtiyor.
+label: Güvenlik
+summary: Ethereum staking operatörü Launchnodes, bir altyapı ihlalinin ardından Lido Finance için çalıştırdığı tüm doğrulayıcılardan düzenli çıkış başlattı. Lido, 25 Aralık 2026'da geçişin yaklaşık 20 gün süreceğini ve stETH sahiplerinin herhangi bir işlem yapmasına gerek olmadığını açıklarken, BlockPinned 185.305 ETH tutan 1.164 doğrulayıcının iki gün önce çevrimdışı olduğunu tahmin etti.
+===
+
+Ethereum altyapı sağlayıcısı Launchnodes, bir güvenlik ihlalinin ardından Lido Finance için işlettiği tüm doğrulayıcılardan çıkmaya başladı. Lido, bu önleyici geçiş sürecinin yaklaşık <strong>20 gün</strong> sürmesini bekliyor.
+
+25 Aralık 2026 Cuma günü [Lido yönetişim forumunda](L1) yayımlanan ve [Cointelegraph](L2) ile [Crypto Briefing](L3) tarafından aktarılan açıklamada, doğrulayıcı anahtarlarına erişildiğine veya slashing riskinin arttığına dair bir belirti bulunmadığı vurgulandı ve stETH sahiplerinin hiçbir işlem yapmasına gerek olmadığı belirtildi.
+
+!takeaways
+- Lido Finance ve Launchnodes, altyapı ihlalinin ardından Launchnodes tarafından işletilen tüm Ethereum doğrulayıcılarından önleyici çıkış başlattı.
+- Çıkarılan Ether'in büyük bölümü Ethereum'un konsolidasyon özelliğiyle Lido Curated Module V2'deki diğer operatörlere aktarılacak; sürecin yaklaşık 20 gün sürmesi bekleniyor.
+- Lido, doğrulayıcı anahtarlarına erişim veya artan slashing riski belirtisi olmadığını ve stETH sahiplerinin işlem yapmasına gerek bulunmadığını bildirdi.
+- Zincir üstü analist BlockPinned, 185.305 ETH (yaklaşık 289 milyon dolar) tutan 1.164 doğrulayıcının 23 Aralık'ta onay vermeyi durdurduğunu ve Cuma öğleden sonra itibarıyla yaklaşık 48 ETH kayıp oluştuğunu tahmin etti; Lido bu rakamları doğrulamadı.
+
+## Lido Finance neyi doğruladı?
+
+Noel günü 14:44 UTC'de X üzerinden ve 14:47 UTC'de Lido yönetişim forumunda paylaşılan güvenlik bildiriminde, Launchnodes ile Curated Module Komitesi üyelerinin protokoldeki tüm Launchnodes Ethereum doğrulayıcıları için düzenli çıkış başlattığı duyuruldu.
+
+Ekip, tüm Ether'i atıl bakiyelere çekmek yerine Ethereum'un doğrulayıcı konsolidasyon işlevini kullanarak payın büyük kısmını doğrudan Curated Module V2 içindeki diğer düğüm operatörlerine taşıyor. Kalan kısmın ise standart çekim döngüsüyle protokole kademeli olarak dönmesi bekleniyor.
+
+Lido, Ethereum ağındaki uzun konsolidasyon kuyruğu nedeniyle tam geçişin yaklaşık <strong>20 gün</strong> süreceğini öngördü. Protokol, altyapı ihlalinin niteliğini veya kapsamını açıklamadı.
+
+!figure:card_lido_launchnodes_breach_facts
+
+## BlockPinned'in zincir üstü analizi ne gösteriyor?
+
+Lido'nun duyurusundan iki saat sonra bağımsız analist BlockPinned, Curated Module sözleşmelerindeki Launchnodes doğrulayıcı anahtarlarını inceleyen bir analiz paylaştı.
+
+BlockPinned'e göre, CMv1'de 30 numaralı ve CMv2'de 27 numaralı operatör altında yer alan, toplam <strong>185.305 ETH</strong> (yaklaşık <strong>289 milyon dolar</strong>) tutan <strong>1.164 Launchnodes doğrulayıcısı</strong>, Lido'nun kamuoyu açıklamasından iki gün önce, 23 Aralık Çarşamba günü 01:14 ile 01:20 UTC arasında onay göndermeyi durdurdu. 28 numaralı operatör altındaki 56 doğrulayıcı ise normal şekilde çalışmayı sürdürdü.
+
+BlockPinned, kaçırılan ödüller ve çevrimdışı kalma cezalarının 25 Aralık Cuma 16:16 UTC itibarıyla en az <strong>48 ETH</strong> seviyesine ulaştığını ve doğrulayıcılar kapalı kaldıkça kaybın günde yaklaşık <strong>19 ETH</strong> artacağını öngördü. Tahmin kaçırılan blok önerilerini içermiyor. Lido, BlockPinned'in sayılarını doğrulamadı.
+
+!mid_cta
+
+!figure:chart_lido_launchnodes_timeline_impact
+
+## Bu durum stETH sahiplerini nasıl etkiler?
+
+Yeni başlayanlar için Lido, Ethereum'un en büyük likit staking protokollerinden biridir. Kullanıcılar Ether'lerini ortak bir havuza yatırır, karşılığında alınıp satılabilen <strong>stETH</strong> token'ı alır ve onlarca bağımsız operatörün ürettiği ödüller ile küçük kesinti cezalarını paylaşır.
+
+Varlıklar birçok operatöre dağıtıldığı için tek bir sağlayıcıdaki geçici kesinti kullanıcı bakiyelerini silmez; ancak kaçırılan onaylar, geçiş tamamlanana kadar stETH sahiplerinin paylaştığı getiriyi hafifçe düşürebilir. Ethereum staking'indeki en ciddi risk, hatalı veya kötü niyetli doğrulayıcı davranışı nedeniyle stake edilen ETH'nin silinmesine yol açabilen <strong>slashing</strong> cezasıdır. Lido bu olayda artan bir slashing riski görülmediğini açıkça belirtti.
+
+Launchnodes, 14 Şubat 2026'da <strong>5.572 doğrulayıcıyı</strong> etkileyen veri merkezi kesintisinin ardından Lido'ya kaybedilen ödülleri telafi etmişti. Şirketin Aralık ayındaki kayıpları karşılayıp karşılamayacağı ise henüz net değil.
+
+## Yeni başlayanların aklında tutması gerekenler
+
+Likit staking protokolleri bir operatörün çıkışını düzenli biçimde yönetebilse de, bu tür olaylar spot kripto tutmak ile üçüncü taraf altyapısı üzerinden staking yapmak arasındaki farkı gösterir:
+
+- stETH'lerinizi "taşımanız" veya "talep etmeniz" gerektiğini söyleyen istenmeyen mesajlara itibar etmeyin; Lido hiçbir işlem imzalanmasına gerek olmadığını doğruladı.
+- Staking'in normal piyasa riskine ek olarak akıllı sözleşme ve operatör kesintisi riskleri taşıdığını unutmayın.
+- Yeni başlıyorsanız ve DeFi staking'e geçmeden önce yalnızca düzenlenmiş bir platformda Bitcoin veya Ether alıp tutmak istiyorsanız, [Coinbase](REF) halka açık en büyük seçeneklerden biridir ve güçlü iki faktörlü doğrulama hesabınızı korumaya yardımcı olur.
+
+!soft: Ayrıca [Coinbase'in Noel Günü yatırma hatası haberimizi](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026) ve [saklama cüzdanları ile öz saklama rehberimizi](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) okuyabilirsiniz.
+
+!end_cta
+
+!disclosure

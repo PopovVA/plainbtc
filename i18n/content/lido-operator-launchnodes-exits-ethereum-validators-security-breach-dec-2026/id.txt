@@ -1,0 +1,61 @@
+title: Operator Lido Launchnodes keluar dari validator Ethereum setelah pelanggaran keamanan
+page_title: Launchnodes keluar dari validator Lido setelah pelanggaran keamanan
+description: Operator node Ethereum Launchnodes mengeluarkan seluruh validator Lido miliknya setelah kompromi infrastruktur. Lido memperkirakan migrasi sekitar 20 hari dan menyatakan pemegang stETH tidak perlu bertindak, sementara BlockPinned memperkirakan 1.164 validator dengan 185.305 ETH offline sejak 23 Desember.
+og_description: Launchnodes keluar dari seluruh validator Ethereum yang dioperasikannya untuk Lido setelah pelanggaran keamanan. Lido memperkirakan migrasi 20 hari dan tidak melihat tanda kebocoran kunci.
+label: Keamanan
+summary: Operator staking Ethereum Launchnodes memulai proses keluar secara tertib untuk seluruh validator yang dijalankan bagi Lido Finance setelah kompromi infrastruktur. Lido menyatakan pada 25 Desember 2026 bahwa migrasi akan memakan waktu sekitar 20 hari dan pemegang stETH tidak perlu melakukan tindakan apa pun, sementara BlockPinned memperkirakan 1.164 validator yang menampung 185.305 ETH telah offline dua hari sebelumnya.
+===
+
+Penyedia infrastruktur Ethereum Launchnodes mulai mengeluarkan seluruh validator yang dioperasikannya untuk Lido Finance menyusul pelanggaran keamanan, dalam proses migrasi pencegahan yang diperkirakan Lido memakan waktu sekitar <strong>20 hari</strong>.
+
+Pengumuman yang dipublikasikan pada Jumat, 25 Desember 2026 di [forum tata kelola Lido](L1) dan dilaporkan oleh [Cointelegraph](L2) serta [Crypto Briefing](L3) itu menegaskan tidak ada indikasi kunci validator diakses atau risiko slashing meningkat, sekaligus memastikan pemegang stETH tidak perlu mengambil tindakan apa pun.
+
+!takeaways
+- Lido Finance dan Launchnodes memulai proses keluar pencegahan atas seluruh validator Ethereum yang dioperasikan Launchnodes setelah kompromi infrastruktur.
+- Sebagian besar Ether yang keluar akan dipindahkan ke operator node lain di Curated Module V2 milik Lido melalui fitur konsolidasi Ethereum selama sekitar 20 hari.
+- Lido melaporkan tidak ada tanda akses kunci validator maupun peningkatan risiko slashing, serta menyatakan pemegang stETH tidak perlu bertindak.
+- Analis onchain BlockPinned memperkirakan 1.164 validator dengan 185.305 ETH (sekitar 289 juta dolar AS) berhenti melakukan atestasi pada 23 Desember, dengan penalti dan imbalan terlewat sekitar 48 ETH per Jumat sore; Lido belum mengonfirmasi angka tersebut.
+
+## Apa yang dikonfirmasi Lido Finance
+
+Dalam pemberitahuan keamanan di X pukul 14:44 UTC dan di forum tata kelola Lido pukul 14:47 UTC pada Hari Natal, kontributor Lido menjelaskan bahwa Launchnodes bersama anggota Komite Curated Module telah memulai keluarnya seluruh validator Ethereum Launchnodes secara tertib.
+
+Alih-alih menarik seluruh Ether menjadi saldo menganggur, tim memanfaatkan fitur konsolidasi validator Ethereum untuk memindahkan sebagian besar dana langsung ke operator node lain di Curated Module V2. Sisanya diperkirakan kembali ke protokol secara bertahap melalui siklus penarikan normal.
+
+Lido memperkirakan seluruh siklus konsolidasi akan berlangsung sekitar <strong>20 hari</strong> karena panjangnya antrean permintaan konsolidasi di jaringan Ethereum. Protokol tidak merinci sifat maupun skala kompromi infrastruktur tersebut.
+
+!figure:card_lido_launchnodes_breach_facts
+
+## Temuan analisis onchain BlockPinned
+
+Dua jam setelah pemberitahuan Lido, analis onchain independen BlockPinned memublikasikan pemeriksaan di forum tata kelola terhadap kunci validator Launchnodes pada kontrak Curated Module.
+
+Menurut BlockPinned, <strong>1.164 validator Launchnodes</strong> (operator 30 di CMv1 dan operator 27 di CMv2) yang menyimpan total <strong>185.305 ETH</strong> senilai sekitar <strong>289 juta dolar AS</strong> berhenti melakukan atestasi antara pukul 01:14 dan 01:20 UTC pada Rabu, 23 Desember, dua hari sebelum pengumuman resmi Lido. Sebanyak 56 validator lain di bawah operator 28 tetap beroperasi normal.
+
+BlockPinned memperkirakan imbalan atestasi yang hilang dan penalti ketidakaktifan telah mencapai setidaknya <strong>48 ETH</strong> pada Jumat, 25 Desember pukul 16:16 UTC, dengan proyeksi bertambah sekitar <strong>19 ETH per hari</strong> selama validator tetap offline. Perkiraan ini belum mencakup proposal blok yang terlewat. Lido belum mengonfirmasi data dari BlockPinned.
+
+!mid_cta
+
+!figure:chart_lido_launchnodes_timeline_impact
+
+## Dampaknya bagi pemegang stETH
+
+Bagi pemula, Lido adalah salah satu protokol liquid staking terbesar di Ethereum. Pengguna menyetor Ether ke dalam pool bersama, menerima token <strong>stETH</strong> yang dapat diperdagangkan, dan berbagi imbalan staking maupun penalti gangguan kecil dari puluhan operator node independen.
+
+Karena dana tersebar di banyak operator, gangguan sementara pada satu penyedia tidak menghapus saldo pengguna, meski atestasi yang terlewat dapat sedikit menekan imbal hasil bersama hingga migrasi selesai. Risiko yang jauh lebih berat dalam staking Ethereum adalah <strong>slashing</strong>, yakni penalti akibat perilaku validator yang berbahaya atau bertentangan yang dapat mengurangi ETH yang di-stake. Lido menegaskan tidak ada indikasi peningkatan risiko slashing dalam kasus ini.
+
+Launchnodes sebelumnya telah mengganti imbalan staking Lido yang hilang setelah gangguan pusat data pada 14 Februari 2026 yang memengaruhi <strong>5.572 validator</strong>. Belum jelas apakah perusahaan itu juga akan mengganti kerugian dari insiden Desember ini.
+
+## Hal penting bagi pemula kripto
+
+Meskipun protokol liquid staking mampu menangani keluarnya operator secara tertib, kejadian operasional seperti ini menegaskan perbedaan antara menyimpan kripto spot secara langsung dan melakukan staking lewat infrastruktur pihak ketiga:
+
+- Abaikan pesan atau email mencurigakan yang meminta Anda "memigrasikan" atau "mengklaim" stETH; Lido memastikan pemegang tidak perlu menandatangani transaksi apa pun.
+- Pahami bahwa staking menambahkan risiko kontrak pintar dan gangguan operator di atas risiko volatilitas pasar.
+- Jika Anda baru memulai dan hanya ingin membeli serta menyimpan Bitcoin atau Ether di platform teregulasi sebelum mencoba DeFi, [Coinbase](REF) merupakan salah satu pilihan publik terbesar, dan mengaktifkan autentikasi dua faktor akan membantu melindungi akun Anda.
+
+!soft: Baca juga laporan kami tentang [eksploitasi bug pemrosesan deposit Coinbase pada Hari Natal](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026) dan panduan pemula mengenai [dompet kustodian versus kustodi mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

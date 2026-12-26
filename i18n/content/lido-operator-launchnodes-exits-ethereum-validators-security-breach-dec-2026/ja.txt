@@ -1,0 +1,61 @@
+title: Lido運営者のLaunchnodes、セキュリティ侵害を受けEthereumバリデータから全撤退
+page_title: Launchnodes、セキュリティ侵害でLidoのETHバリデータから撤退
+description: Ethereumノード運営者のLaunchnodesがインフラ侵害を受け、Lido向け全バリデータの退出を開始しました。Lidoは移行に約20日を見込み、stETH保有者の対応は不要としています。BlockPinnedは12月23日から1,164バリデータ・185,305 ETHが停止していると推定しています。
+og_description: Launchnodesがセキュリティ侵害を受けLido向けEthereumバリデータから全撤退を開始。Lidoは約20日の移行期間を見込み、鍵流出の兆候はないとしています。
+label: セキュリティ
+summary: Ethereumのステーキング運営者Launchnodesは、インフラ侵害の調査を受けてLido Finance向けに運用する全バリデータの段階的な退出を開始しました。Lidoは2026年12月25日、移行には約20日かかりstETH保有者の操作は不要と発表した一方、オンチェーン分析家のBlockPinnedは185,305 ETHを保有する1,164バリデータが2日前から停止していると推定しました。
+===
+
+Ethereumインフラ提供者のLaunchnodesは、セキュリティ侵害を受けてLido Finance向けに運用するすべてのバリデータの退出を開始しました。Lidoはこの予防的な移行に約<strong>20日間</strong>かかると見込んでいます。
+
+2026年12月25日（金）に[Lidoガバナンスフォーラム](L1)で公表され、[Cointelegraph](L2)や[Crypto Briefing](L3)が報じた内容によると、バリデータ鍵へのアクセスやスラッシングリスク上昇の兆候は確認されておらず、stETH保有者が取るべき対応はありません。
+
+!takeaways
+- Lido FinanceとLaunchnodesは、インフラ侵害を受けLaunchnodes運用の全Ethereumバリデータの予防的退出を開始しました。
+- 退出するEtherの大半はEthereumのコンソリデーション機能を通じてLidoのCurated Module V2の他運営者へ移行され、約20日間を見込んでいます。
+- Lidoは鍵流出やスラッシングリスク上昇の兆候はないとし、stETH保有者の対応は不要と説明しました。
+- オンチェーン分析家BlockPinnedは、185,305 ETH（約2億8,900万ドル相当）を保有する1,164バリデータが12月23日に認証を停止し、25日午後時点で約48 ETHのペナルティ・機会損失が生じたと推定していますが、Lidoはこれらの数値を確認していません。
+
+## Lido Financeの公式発表
+
+クリスマス当日の14:44 UTCにXで、14:47 UTCにLidoガバナンスフォーラムで公表されたセキュリティ通知で、LidoのコントリビューターはLaunchnodesおよびCurated Module委員会が全バリデータの段階的退出を開始したと明らかにしました。
+
+すべてのEtherを未運用残高に戻すのではなく、Ethereumのバリデータ統合（コンソリデーション）機能を用いて、大部分のステークをCurated Module V2の他ノード運営者へ直接移行します。残りの一部は通常の引き出しサイクルを経て段階的にプロトコルへ戻る見通しです。
+
+Lidoは、Ethereumネットワーク上で統合リクエストの待機列が延びているため、完了までに約<strong>20日間</strong>かかると見積もっています。侵害の具体的な手口や範囲は公表されていません。
+
+!figure:card_lido_launchnodes_breach_facts
+
+## BlockPinnedによるオンチェーン分析
+
+Lidoの発表から2時間後、独立系オンチェーン分析家のBlockPinnedはガバナンスフォーラム上で、Curated Moduleコントラクトに登録されたLaunchnodesのバリデータ鍵の調査結果を公表しました。
+
+BlockPinnedによると、CMv1のオペレーター30およびCMv2のオペレーター27に属する<strong>1,164のLaunchnodesバリデータ</strong>（合計<strong>185,305 ETH</strong>、約<strong>2億8,900万ドル</strong>相当）は、Lidoの公表より2日前の12月23日（水）01:14から01:20 UTCの間に認証（アテステーション）を停止しました。一方、オペレーター28に属する56バリデータは正常に稼働を続けています。
+
+BlockPinnedは、停止に伴う報酬の取りこぼしとペナルティが12月25日（金）16:16 UTC時点で少なくとも<strong>48 ETH</strong>に達し、停止が続く限り1日あたり約<strong>19 ETH</strong>ずつ増えると試算しました。この推定には見逃されたブロック提案は含まれていません。LidoはBlockPinnedのバリデータ数や損失試算を公式には確認していません。
+
+!mid_cta
+
+!figure:chart_lido_launchnodes_timeline_impact
+
+## stETH保有者への影響
+
+初心者向けに説明すると、LidoはEthereum最大級のリキッドステーキングプロトコルです。利用者は共通プールにEtherを預けて取引可能なトークン<strong>stETH</strong>を受け取り、数十社の独立系ノード運営者が生み出す報酬と軽微な停止ペナルティを全体で分け合います。
+
+資金が多数の運営者に分散されているため、1社の一時的な停止で利用者の残高が失われることはありませんが、移行が完了するまで全体の利回りがわずかに低下する可能性があります。Ethereumステーキングで最も深刻なリスクは、不正や矛盾した動作によってステーク済みETHが削減される<strong>スラッシング</strong>ですが、Lidoは今回の件でスラッシングリスクの上昇は見られないと明言しています。
+
+Launchnodesは2026年2月14日に<strong>5,572バリデータ</strong>へ影響したデータセンター障害の際、失われた報酬をLidoへ補填しました。今回の12月の損失を補填するかどうかはまだ明らかになっていません。
+
+## 初心者が押さえておくべきポイント
+
+リキッドステーキングが運営者の撤退を円滑に吸収できる場合でも、こうした運用トラブルは現物保有と第三者インフラ経由のステーキングの違いを示しています。
+
+- stETHの「移行」や「請求」が必要だと主張する不審なメールやメッセージは無視してください。Lidoは保有者がトランザクションに署名する必要はないと確認しています。
+- ステーキングには通常の価格変動リスクに加え、スマートコントラクトや運営者停止のリスクが伴う点を理解しておきましょう。
+- これから始める段階で、DeFiステーキングの前にまずは規制されたプラットフォームでBitcoinやEtherを購入・保有したい場合、[Coinbase](REF)は最大級の上場選択肢の一つであり、強固な二要素認証の設定が口座保護に役立ちます。
+
+!soft: あわせて[クリスマス当日のCoinbase入金処理バグに関する記事](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026)や、[カストディ型ウォレットと自己管理型ウォレットの初心者ガイド](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody)もご覧ください。
+
+!end_cta
+
+!disclosure
