@@ -1,0 +1,57 @@
+title: Les données onchain estiment le piratage de Noël de Coinbase à ~86 M$, au-dessus du résultat d'exploitation du T3
+page_title: Piratage de Coinbase : ~86 M$, plus que le résultat d'exploitation du T3
+description: Les analyses onchain de The Block et Bitquery retracent entre 86,4 M$ et 87,5 M$ dérobés à Coinbase le jour de Noël via 43 à 44 portefeuilles, dépassant son résultat d'exploitation du T3 de 61,7 M$. Coinbase assure que les fonds clients sont intacts.
+og_description: Les analystes onchain estiment entre 86,4 M$ et 87,5 M$ les pertes du piratage de Noël de Coinbase, soit plus que son résultat d'exploitation du T3 (61,7 M$).
+label: Sécurité
+summary: Des analyses onchain indépendantes de The Block et Bitquery estiment que la faille de dépôt exploitée sur Coinbase le jour de Noël a coûté entre 86,4 et 87,5 millions de dollars via 43 à 44 portefeuilles, dépassant le résultat d'exploitation du troisième trimestre (61,7 millions). Coinbase affirme que les fonds des clients n'ont pas été touchés.
+===
+
+De nouvelles enquêtes onchain estiment que des attaquants ont soutiré environ <strong>86 à 87,5 millions de dollars</strong> à Coinbase lors de l'exploitation d'un bug de traitement des dépôts le jour de Noël, une somme supérieure à l'ensemble du résultat d'exploitation du troisième trimestre de la plateforme, établi à <strong>61,7 millions de dollars</strong>, selon des rapports publiés samedi 26 décembre 2026 par [The Block](L1) et la société d'analyse [Bitquery](L2).
+
+Le directeur de la sécurité de Coinbase, Jeff Lunglhofer, avait auparavant qualifié le vol de « petite partie de notre trésorerie d'entreprise » et affirmé que les soldes des clients n'avaient pas été touchés. Un porte-parole de Coinbase a refusé de confirmer un montant précis à [The Block](L1).
+
+!takeaways
+- The Block a retracé 43 portefeuilles ayant retiré environ 81,4 millions de dollars en USDC et 5 millions en cbBTC sur Ethereum, Base, Arbitrum et Optimism (environ 86,4 millions au total).
+- Bitquery a identifié de son côté 44 portefeuilles ayant prélevé 87,5 millions le jour de Noël, dont 85,6 millions (98 %) en 34 minutes.
+- La perte estimée dépasse le résultat d'exploitation de 61,7 millions de Coinbase au dernier trimestre ; la société affiche une perte nette de 34,9 millions sur les neuf premiers mois de 2026.
+- Les enquêteurs ont relevé des répétitions les 20 décembre (150 000 $) et 23 décembre (400 000 $) à l'aide d'un script automatisé de retrait de 99 %, tandis que Coinbase répète que les fonds des clients sont épargnés.
+
+## Comparaison avec les résultats récents de Coinbase
+
+Dans son dernier rapport financier trimestriel cité par [The Block](L1), Coinbase a dégagé <strong>61,7 millions de dollars</strong> de résultat d'exploitation. Bien que l'entreprise ait publié un bénéfice net de 719 millions sur ce trimestre, 715 millions provenaient de plus-values sur ses investissements crypto, et son résultat net sur les neuf premiers mois de 2026 reste une perte de 34,9 millions.
+
+Les marchés boursiers américains étant fermés pour Noël, les traders ont d'abord réagi sur les dérivés crypto. Le contrat perpétuel de Hyperliquid indexé sur l'action Coinbase (COIN) a reculé d'environ <strong>5 %</strong> après la confirmation du vol, contre environ 2 % pour le Bitcoin, tandis que son volume de vendredi a été multiplié par 12 pour atteindre 30 millions de dollars, selon [The Block](L1).
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 minutes, quatre blockchains et répétitions présumées
+
+[Bitquery](L2) a constaté que 98 % du butin de Noël (85,6 millions de dollars) a quitté Coinbase en seulement <strong>34 minutes</strong>, soit en moyenne un gros retrait toutes les 11 secondes, dont 10,3 millions sur Base, Arbitrum et Optimism en plus d'Ethereum.
+
+Les attaquants semblent s'être préparés de longue date. L'enquêteur onchain r00k a repéré deux portefeuilles impliqués ensuite dans l'attaque qui ont retiré environ <strong>150 000 $ le 20 décembre</strong> et <strong>400 000 $ le 23 décembre</strong> via un script automatisé retirant systématiquement 99 % du solde à chaque nouveau crédit de 380 000 à 400 000 $, puis 99 % du reliquat. Par ailleurs, l'analyste Delta Team a observé que 32 des 35 portefeuilles suivis avaient reçu de petits retraits de Coinbase dès le 13 août (à partir de 2,176 USDC).
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Où se trouvent les fonds volés aujourd'hui
+
+D'après [The Block](L1) et [Bitquery](L2), les attaquants ont converti la majeure partie des USDC et cbBTC volés via le protocole décentralisé CoW Protocol en Ether et en stablecoin DAI. Au 26 décembre à 12:04 UTC, [Bitquery](L2) indiquait que 44 portefeuilles de destination détenaient <strong>43 435 ETH</strong> et <strong>18,7 millions de DAI</strong> sans aucun transfert sortant, permettant aux plateformes de surveiller ces adresses.
+
+Parallèlement, Darcy Niu, vice-président de la société de sécurité Salus, a annoncé samedi matin que Bybit avait gelé environ 604 095 USDC liés aux portefeuilles de l'attaquant, mais [Bitquery](L2) précise que ces fonds avaient été sortis avant Noël et s'ajoutent aux 87,5 millions dérobés le 25 décembre.
+
+!soft: Consultez nos articles précédents sur [le gel de 604 095 USDC par Bybit lié au piratage de Coinbase](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) et [la communication initiale de Coinbase à Noël](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026).
+
+## Contexte 2026 et bons réflexes pour les débutants
+
+Chainalysis a indiqué vendredi que l'incident Coinbase porte le total des cryptomonnaies volées aux plateformes et services en 2026 à près de <strong>9 milliards de dollars</strong>, plus du triple du total de 2025, après le vol d'environ 6,3 milliards sur Binance deux mois plus tôt.
+
+Pour les particuliers, la distinction entre trésorerie d'entreprise et dépôts clients est essentielle, Coinbase assurant que les comptes utilisateurs n'ont pas été affectés et que la faille est corrigée. Ces événements rappellent toutefois des mesures simples :
+
+- Activez une authentification à deux facteurs par application ou clé matérielle sur chaque compte d'échange plutôt que par SMS.
+- Ignorez les e-mails, SMS ou appels non sollicités vous demandant de déplacer vos fonds ou de vérifier votre portefeuille à la suite du piratage de Coinbase.
+- Si vous comparez des plateformes régulées pour acheter du Bitcoin, [Coinbase](REF) reste une bourse américaine cotée, et les débutants gagnent à vérifier ses paramètres de sécurité et à envisager l'auto-conservation pour le long terme.
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,57 @@
+title: Datos onchain sitúan el hackeo navideño de Coinbase cerca de $86M, por encima del ingreso operativo del T3
+page_title: El hackeo de Coinbase alcanza ~$86M, más que el ingreso operativo del T3
+description: Análisis onchain de The Block y Bitquery rastrean entre 86,4 y 87,5 millones de dólares extraídos de Coinbase en Navidad en 43 a 44 billeteras, superando los 61,7 millones de ingreso operativo del T3. Coinbase afirma que los fondos de clientes no se vieron afectados.
+og_description: Rastreadores onchain cifran entre 86,4 y 87,5 millones de dólares el robo navideño en Coinbase, más que su ingreso operativo del T3 de 61,7 millones.
+label: Seguridad
+summary: Revisiones onchain independientes de The Block y Bitquery estiman que el fallo de depósitos explotado en Coinbase en Navidad costó entre 86,4 y 87,5 millones de dólares en 43 a 44 billeteras, superando el ingreso operativo del tercer trimestre de 61,7 millones. Coinbase asegura que los fondos de los clientes están intactos.
+===
+
+Nuevas investigaciones onchain estiman que los atacantes extrajeron entre <strong>86 y 87,5 millones de dólares</strong> de Coinbase durante la explotación de un error de procesamiento de depósitos el día de Navidad, una cifra superior a todo el ingreso operativo del tercer trimestre de la plataforma, de <strong>61,7 millones de dólares</strong>, según informes publicados el sábado 26 de diciembre de 2026 por [The Block](L1) y la firma de análisis [Bitquery](L2).
+
+El director de seguridad de Coinbase, Jeff Lunglhofer, había descrito anteriormente el robo como "una pequeña parte de nuestro efectivo corporativo" y afirmó que los saldos de los clientes no se vieron afectados. Un portavoz de Coinbase declinó confirmar una cifra exacta a [The Block](L1).
+
+!takeaways
+- The Block rastreó 43 billeteras que retiraron unos 81,4 millones de dólares en USDC y 5 millones en cbBTC a través de Ethereum, Base, Arbitrum y Optimism (unos 86,4 millones en total).
+- Bitquery rastreó de forma independiente 44 billeteras que sacaron 87,5 millones el día de Navidad, con 85,6 millones (98%) saliendo en 34 minutos.
+- La pérdida estimada supera los 61,7 millones de ingreso operativo de Coinbase en su último informe trimestral; la firma registró una pérdida neta de 34,9 millones en los primeros nueve meses de 2026.
+- Los investigadores hallaron indicios de ensayos el 20 de diciembre (150.000 dólares) y el 23 de diciembre (400.000 dólares) con un script automatizado del 99%, mientras Coinbase reitera que los fondos de clientes no se vieron afectados.
+
+## Cómo se compara el robo con los resultados recientes de Coinbase
+
+En su último informe financiero trimestral citado por [The Block](L1), Coinbase registró <strong>61,7 millones de dólares</strong> en ingresos operativos. Aunque la empresa reportó 719 millones en beneficio neto en ese trimestre, 715 millones procedieron de ganancias en sus inversiones en criptoactivos, y su resultado neto en los primeros nueve meses de 2026 fue una pérdida de 34,9 millones.
+
+Como las bolsas estadounidenses estaban cerradas por Navidad, los operadores reaccionaron primero en derivados cripto. El contrato perpetuo de Hyperliquid que sigue la acción de Coinbase (COIN) cayó alrededor de un <strong>5%</strong> tras confirmarse el ataque, frente a una baja cercana al 2% en Bitcoin, mientras el volumen del viernes se multiplicó por 12 hasta 30 millones de dólares, informó [The Block](L1).
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 minutos, cuatro cadenas y posibles ensayos previos
+
+[Bitquery](L2) determinó que el 98% del botín navideño (85,6 millones de dólares) salió de Coinbase en solo <strong>34 minutos</strong>, con un retiro grande cada 11 segundos en promedio, incluidos 10,3 millones en Base, Arbitrum y Optimism además de Ethereum.
+
+Los atacantes parecen haberse preparado con meses de antelación. El investigador onchain r00k detectó dos billeteras que luego participaron en el ataque retirando unos <strong>150.000 dólares el 20 de diciembre</strong> y <strong>400.000 dólares el 23 de diciembre</strong> mediante un script automatizado que retiraba repetidamente el 99% del saldo cada vez que aparecían nuevos créditos de 380.000 a 400.000 dólares, y luego vaciaba el 99% del resto. Por separado, el analista Delta Team halló que 32 de 35 billeteras rastreadas habían recibido pequeños retiros de Coinbase desde el 13 de agosto (empezando con 2,176 USDC).
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Dónde están los fondos robados ahora
+
+Según [The Block](L1) y [Bitquery](L2), los atacantes intercambiaron la mayor parte del USDC y cbBTC robados mediante el protocolo descentralizado CoW Protocol por Ether y la stablecoin DAI. A las 12:04 UTC del 26 de diciembre, [Bitquery](L2) informó que 44 billeteras de destino retenían <strong>43.435 ETH</strong> y <strong>18,7 millones de DAI</strong> sin transferencias salientes, lo que facilita su vigilancia por parte de los exchanges.
+
+Por aparte, Darcy Niu, vicepresidente de la firma de seguridad Salus, informó la madrugada del sábado que Bybit congeló unos 604.095 USDC ligados a billeteras del atacante, aunque [Bitquery](L2) señaló que esos fondos salieron antes de Navidad y no forman parte de los 87,5 millones sustraídos el 25 de diciembre.
+
+!soft: Lea nuestro informe anterior sobre [Bybit congelando 604.095 USDC vinculados al ataque a Coinbase](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) y [el anuncio inicial de Coinbase en Navidad](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026).
+
+## Contexto de 2026 y qué deben recordar los principiantes
+
+Chainalysis indicó el viernes que el incidente de Coinbase eleva el total de criptomonedas robadas a exchanges y servicios en 2026 a casi <strong>9.000 millones de dólares</strong>, más del triple que en 2025, tras el robo de unos 6.300 millones en Binance dos meses antes.
+
+Para los usuarios comunes, importa distinguir entre efectivo corporativo y depósitos de clientes, ya que Coinbase afirma que los saldos de los usuarios no se vieron afectados y que el error ya fue corregido. Aun así, estos episodios recuerdan buenas prácticas básicas:
+
+- Active la autenticación en dos pasos mediante aplicación o llave física en cada cuenta de exchange en lugar de depender de SMS.
+- Ignore correos, mensajes o llamadas no solicitadas que pidan mover fondos o verificar su billetera por el hackeo de Coinbase.
+- Si está comparando plataformas reguladas para comprar Bitcoin, [Coinbase](REF) sigue siendo un exchange estadounidense que cotiza en bolsa, y conviene revisar sus ajustes de seguridad y valorar la autocustodia para ahorros a largo plazo.
+
+!end_cta
+
+!disclosure

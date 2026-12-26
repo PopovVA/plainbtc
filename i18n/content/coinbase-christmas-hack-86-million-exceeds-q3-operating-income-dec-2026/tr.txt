@@ -1,0 +1,57 @@
+title: Zincir üstü veriler Coinbase Noel Günü saldırısını 86 milyon dolara yaklaştırıyor, 3. çeyrek faaliyet kârını aşıyor
+page_title: Coinbase Noel saldırısı ~86 milyon dolara ulaştı, 3. çeyrek faaliyet kârını geçti
+description: The Block ve Bitquery'nin zincir üstü analizleri, Noel Günü 43 ila 44 cüzdana Coinbase'den 86,4 ile 87,5 milyon dolar arasında fon çekildiğini gösteriyor; bu tutar 61,7 milyon dolarlık 3. çeyrek faaliyet kârını aşıyor. Coinbase müşteri fonlarının etkilenmediğini söylüyor.
+og_description: Zincir üstü izleyiciler Coinbase Noel Günü açığında 86,4-87,5 milyon dolar kayıp hesapladı; bu tutar 61,7 milyon dolarlık 3. çeyrek faaliyet kârından yüksek.
+label: Güvenlik
+summary: The Block ve Bitquery'nin bağımsız zincir üstü incelemeleri, Noel Günü Coinbase'deki yatırma açığının 43 ila 44 cüzdan üzerinden 86,4 milyon ile 87,5 milyon dolar arasında kayba yol açtığını tahmin ediyor; bu rakam borsanın 61,7 milyon dolarlık üçüncü çeyrek faaliyet kârını aşıyor. Coinbase müşteri fonlarının etkilenmediğini belirtiyor.
+===
+
+Yeni zincir üstü araştırmalar, saldırganların Noel Günü yatırma işlemi açığını kullanarak Coinbase'den yaklaşık <strong>86 milyon ila 87,5 milyon dolar</strong> çektiğini tahmin ediyor. Bu tutar, borsanın üçüncü çeyrekteki toplam <strong>61,7 milyon dolarlık</strong> faaliyet kârından daha yüksek; bulgular 26 Aralık 2026 Cumartesi günü [The Block](L1) ve blokzincir analiz şirketi [Bitquery](L2) tarafından yayımlandı.
+
+Coinbase Baş Güvenlik Sorumlusu Jeff Lunglhofer, daha önce hırsızlığı "kurumsal nakdimizin küçük bir kısmı" olarak tanımlamış ve müşteri bakiyelerinin etkilenmediğini söylemişti. Bir Coinbase sözcüsü [The Block](L1)'a kesin dolar tutarını doğrulamaktan kaçındı.
+
+!takeaways
+- The Block, Ethereum, Base, Arbitrum ve Optimism üzerinden yaklaşık 81,4 milyon dolarlık USDC ve 5 milyon dolarlık cbBTC çeken 43 cüzdanı izledi (toplam yaklaşık 86,4 milyon dolar).
+- Bitquery bağımsız olarak Noel Günü 87,5 milyon dolar çeken 44 cüzdan tespit etti; bunun 85,6 milyon doları (%98) 34 dakika içinde çıktı.
+- Tahmini kayıp, Coinbase'in son çeyrek raporundaki 61,7 milyon dolarlık faaliyet kârını aşıyor; şirket 2026'nın ilk dokuz ayında 34,9 milyon dolar net zarar açıkladı.
+- Araştırmacılar 20 Aralık (150.000 dolar) ve 23 Aralık'ta (400.000 dolar) otomatik %99 çekim betiğiyle yapılan provalara işaret eden izler bulurken Coinbase müşteri fonlarının güvende olduğunu yineliyor.
+
+## Hırsızlık Coinbase'in son finansal sonuçlarıyla nasıl karşılaştırılıyor
+
+[The Block](L1) tarafından aktarılan son çeyrek finansal raporunda Coinbase <strong>61,7 milyon dolar</strong> faaliyet kârı açıkladı. Şirket o çeyrekte 719 milyon dolar net kâr bildirse de bunun 715 milyon doları kripto yatırımlarındaki değer artışından geldi ve 2026'nın ilk dokuz ayındaki net sonuç 34,9 milyon dolar zarar oldu.
+
+Noel nedeniyle ABD borsaları kapalı olduğundan yatırımcılar ilk tepkiyi kripto türevlerinde verdi. Coinbase hissesini (COIN) izleyen Hyperliquid sürekli vadeli sözleşmesi, saldırının doğrulanmasının ardından Bitcoin'deki yaklaşık %2'lik düşüşe kıyasla yaklaşık <strong>%5</strong> geriledi; Cuma günü sözleşmedeki işlem hacmi 12 kat artarak 30 milyon dolara çıktı, diye bildirdi [The Block](L1).
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 dakika, dört blokzincir ve olası provalar
+
+[Bitquery](L2), Noel Günü çekilen tutarın %98'inin (85,6 milyon dolar) Coinbase'den yalnızca <strong>34 dakikada</strong> çıktığını, ortalama her 11 saniyede bir büyük çekim yapıldığını ve Ethereum'un yanı sıra Base, Arbitrum ile Optimism üzerinden 10,3 milyon dolar aktarıldığını saptadı.
+
+Saldırganların önceden hazırlık yaptığı görülüyor. Zincir üstü araştırmacı r00k, sonradan saldırıya katılan iki cüzdanın <strong>20 Aralık'ta 150.000 dolar</strong> ve <strong>23 Aralık'ta 400.000 dolar</strong> çektiğini belirledi; bu çekimlerde 380.000 ila 400.000 dolarlık yeni bakiyeler oluştuğunda hesabın %99'unu otomatik çeken ve kalanı da %99'luk adımlarla boşaltan bir betik kullanıldı. Ayrıca Delta Team, izlenen 35 cüzdandan 32'sinin 13 Ağustos'tan itibaren (2,176 USDC ile başlayarak) Coinbase'den küçük çekimler aldığını tespit etti.
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Çalınan fonlar şimdi nerede
+
+[The Block](L1) ve [Bitquery](L2)'ye göre saldırganlar çalınan USDC ve cbBTC'nin büyük kısmını merkeziyetsiz işlem protokolü CoW Protocol üzerinden Ether ve DAI sabit coinine çevirdi. 26 Aralık 12:04 UTC itibarıyla [Bitquery](L2), 44 hedef cüzdanda <strong>43.435 ETH</strong> ve <strong>18,7 milyon DAI</strong> bulunduğunu ve hiç çıkış transferi yapılmadığını bildirdi; bu da borsaların adresleri izlemesini kolaylaştırıyor.
+
+Öte yandan güvenlik şirketi Salus Başkan Yardımcısı Darcy Niu, Cumartesi sabahı erken saatlerde Bybit'in saldırgan cüzdanlarıyla bağlantılı yaklaşık 604.095 USDC'yi dondurduğunu açıkladı; ancak [Bitquery](L2) bu fonların Noel'den önce çıktığını ve 87,5 milyon dolarlık Noel Günü çekiminden ayrı olduğunu belirtti.
+
+!soft: [Bybit'in Coinbase saldırısıyla bağlantılı 604.095 USDC'yi dondurmasına](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) ve [Coinbase'in ilk Noel Günü açıklamasına](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026) dair önceki haberlerimizi okuyabilirsiniz.
+
+## 2026 bağlamı ve yeni başlayanların dikkat etmesi gerekenler
+
+Chainalysis Cuma günü, iki ay önceki yaklaşık 6,3 milyar dolarlık Binance saldırısının ardından Coinbase olayının 2026'da borsalardan ve hizmetlerden çalınan toplam kriptoyu yaklaşık <strong>9 milyar dolara</strong>, yani 2025 toplamının üç katından fazlasına taşıdığını bildirdi.
+
+Sıradan kullanıcılar için kurumsal nakit ile müşteri mevduatı arasındaki fark önemlidir, çünkü Coinbase kullanıcı bakiyelerinin etkilenmediğini ve yatırma açığının kapatıldığını söylüyor. Yine de büyük borsa olayları temel güvenlik alışkanlıklarını hatırlatır:
+
+- Her borsa hesabında SMS kodları yerine uygulama tabanlı veya donanım tabanlı iki faktörlü kimlik doğrulamayı açın.
+- Coinbase saldırısı nedeniyle fonlarınızı taşımanızı veya cüzdanınızı doğrulamanızı isteyen beklenmedik e-posta, mesaj ve aramaları dikkate almayın.
+- Bitcoin almak için düzenlenmiş platformları karşılaştırıyorsanız [Coinbase](REF) halka açık bir ABD borsası olmaya devam ediyor; yeni başlayanlar güvenlik ayarlarını gözden geçirmeli ve uzun vadeli birikimler için kendi saklama çözümlerini değerlendirmelidir.
+
+!end_cta
+
+!disclosure

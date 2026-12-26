@@ -9525,6 +9525,124 @@ def thumb_bybit_freeze_dec26():
     ], "note": "Editorial freeze card by PlainBTC from investigator Darcy's figures as reported Dec 26, 2026."}
 
 
+
+def thumb_coinbase_86m_hack_dec26():
+    """Warm cream editorial ledger & crimson/navy card: Coinbase Christmas Day hack (~$86M) exceeds $61.7M Q3 operating income."""
+    base = gradient_bg(top=(253, 248, 243), bottom=(245, 235, 224))
+    d = Draw(base)
+    crimson = (153, 27, 27); navy = (30, 58, 138); ink = (17, 24, 39); slate = (71, 85, 105)
+    white = (255, 255, 255); bd = (214, 211, 209); amber = (180, 83, 9)
+    d.rectangle([0, 0, 640, 7], fill=crimson)
+    d.rounded_rectangle([24, 18, 294, 40], radius=11, fill=crimson)
+    d.text((159, 29), "ONCHAIN ANALYSIS  ·  DEC 26, 2026", font=font(FONT_B, 8), fill=white, anchor="mm")
+    d.text((24, 50), "Coinbase hack hits ~$86M,", font=font(FONT_B, 22), fill=ink)
+    d.text((24, 76), "exceeding Q3 operating income", font=font(FONT_B, 20), fill=crimson)
+    d.text((24, 104), "Onchain trackers trace 43-44 wallets; Coinbase says customer funds are safe", font=font(FONT_R, 10), fill=slate)
+
+    # Left comparison card
+    d.rounded_rectangle([24, 128, 376, 318], radius=10, fill=white, outline=bd, width=1)
+    d.text((38, 138), "ESTIMATED LOSS VS. Q3 OPERATING INCOME", font=font(FONT_B, 9), fill=navy)
+    rows = [
+        ("Bitquery (44 wallets)", 87.5, "$87.5M", crimson),
+        ("The Block (43 wallets)", 86.4, "$86.4M", (185, 28, 28)),
+        ("Q3 operating income", 61.7, "$61.7M", navy),
+    ]
+    for i, (lbl, val, txt, col) in enumerate(rows):
+        y = 164 + i * 44
+        d.text((38, y), lbl, font=font(FONT_B, 9), fill=ink)
+        bw = int(val / 87.5 * 240)
+        d.rounded_rectangle([38, y + 16, 38 + bw, y + 32], radius=4, fill=col)
+        d.text((38 + bw + 8, y + 24), txt, font=font(FONT_B, 10), fill=col, anchor="lm")
+    d.text((38, 300), "The Block: $81.4M USDC + $5M cbBTC across 4 chains", font=font(FONT_R, 8), fill=slate)
+
+    # Right stat tiles
+    tiles = [
+        ("34 MIN", "for $85.6M (98%) to leave", crimson, (254, 226, 226)),
+        ("-5%", "Hyperliquid COIN perp drop", navy, (219, 234, 254)),
+        ("0 OUT", "43,435 ETH + 18.7M DAI idle", (15, 118, 110), (204, 251, 241)),
+    ]
+    for i, (big, sub, bg, fg) in enumerate(tiles):
+        y = 128 + i * 65
+        d.rounded_rectangle([392, y, 616, y + 57], radius=10, fill=bg)
+        d.text((408, y + 8), big, font=font(FONT_B, 18), fill=white)
+        d.text((408, y + 36), sub, font=font(FONT_R, 9), fill=fg)
+
+    d.text((24, 332), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 332), "Sources: The Block, Bitquery, Coinbase Q3 report", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"title": "The Block Dec 26 2026 Coinbase $86M hack report", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"},
+        {"title": "Bitquery Dec 26 2026 Coinbase onchain investigation", "license": "Facts cited", "url": "https://bitquery.io/investigations/coinbase-hack"},
+    ], "note": "Editorial financial-ledger card by PlainBTC from The Block, Bitquery and Coinbase Q3 figures."}
+
+
+def thumb_btc_below_49k_dec26():
+    """Dark charcoal and amber-orange chart card: Bitcoin slips below $49K as Christmas rally fades, Extreme Fear at 15."""
+    base = gradient_bg(top=(24, 24, 27), bottom=(39, 39, 42))
+    d = Draw(base)
+    amber = (245, 158, 11); white = (250, 250, 250); muted = (161, 161, 170)
+    red = (239, 68, 68); green = (74, 222, 128); card = (32, 32, 36); bd = (63, 63, 70)
+    d.rectangle([0, 0, 640, 7], fill=amber)
+    d.rounded_rectangle([24, 18, 254, 40], radius=11, fill=amber)
+    d.text((139, 29), "BITCOIN MARKET  ·  DEC 26, 2026", font=font(FONT_B, 8), fill=(24, 24, 27), anchor="mm")
+    d.text((24, 50), "Bitcoin slips below", font=font(FONT_B, 22), fill=white)
+    d.text((24, 76), "$49,000 Saturday", font=font(FONT_B, 22), fill=amber)
+    d.text((24, 105), "Christmas rally fades in thin trading", font=font(FONT_R, 10), fill=muted)
+
+    # Left tiles
+    d.rounded_rectangle([24, 128, 246, 214], radius=10, fill=card, outline=red, width=1)
+    d.text((38, 138), "DEC 26 LOW (KRAKEN)", font=font(FONT_B, 8), fill=(248, 113, 113))
+    d.text((38, 152), "$48,628", font=font(FONT_B, 30), fill=white)
+    d.text((38, 192), "Down from $51,340 Dec 25 high", font=font(FONT_R, 9), fill=muted)
+
+    d.rounded_rectangle([24, 226, 130, 318], radius=10, fill=(127, 29, 29))
+    d.text((36, 236), "FEAR & GREED", font=font(FONT_B, 8), fill=(254, 202, 202))
+    d.text((36, 252), "15", font=font(FONT_B, 34), fill=white)
+    d.text((36, 296), "Extreme Fear", font=font(FONT_R, 9), fill=(254, 226, 226))
+
+    d.rounded_rectangle([140, 226, 246, 318], radius=10, fill=card, outline=bd, width=1)
+    d.text((152, 236), "LONGS LIQ.", font=font(FONT_B, 8), fill=amber)
+    d.text((152, 256), "$44.6M", font=font(FONT_B, 20), fill=white)
+    d.text((152, 286), "of $51.3M BTC", font=font(FONT_R, 8), fill=muted)
+    d.text((152, 299), "00:00-10:10 UTC", font=font(FONT_R, 8), fill=muted)
+
+    # Right live Kraken chart panel
+    d.rounded_rectangle([262, 50, 616, 318], radius=10, fill=card, outline=bd, width=1)
+    d.text((276, 62), "KRAKEN BTC/USD 1H CLOSES (DEC 24-26 UTC)", font=font(FONT_B, 8), fill=muted)
+    rows = json.loads((ROOT / "tools/data/kraken-XBTUSD-1h-dec24-26-2026.json").read_text())["candles"]
+    pts = [(int(r[0]), float(r[4]), float(r[2]), float(r[3])) for r in rows]
+    x0, x1, y0, y1 = 278, 600, 92, 288
+    lo_p, hi_p = 46500.0, 51800.0
+    t0, t1 = pts[0][0], pts[-1][0]
+    def X(t): return x0 + (t - t0) / (t1 - t0) * (x1 - x0)
+    def Y(v): return y1 - (v - lo_p) / (hi_p - lo_p) * (y1 - y0)
+    for lvl, col, lbl in [(50000, green, "$50K"), (49000, red, "$49K")]:
+        yl = Y(lvl)
+        xx = x0
+        while xx < x1:
+            d.line([(xx, yl), (min(xx + 6, x1), yl)], fill=col, width=1)
+            xx += 11
+        d.text((x1, yl - 9), lbl, font=font(FONT_B, 8), fill=col, anchor="ra")
+    d.line([(X(t), Y(cl)) for t, cl, h, l in pts], fill=amber, width=2)
+    hi_r = max(pts, key=lambda r: r[2])
+    hx, hy = X(hi_r[0]), Y(hi_r[2])
+    d.ellipse([hx - 4, hy - 4, hx + 4, hy + 4], fill=green)
+    d.text((hx - 6, hy - 4), "$51,340", font=font(FONT_B, 8), fill=green, anchor="rb")
+    dec26_ts = int(datetime(2026, 12, 26, 0, 0, tzinfo=timezone.utc).timestamp())
+    lo_r = min([r for r in pts if r[0] >= dec26_ts], key=lambda r: r[3])
+    lx, ly = X(lo_r[0]), Y(lo_r[3])
+    d.ellipse([lx - 4, ly - 4, lx + 4, ly + 4], fill=red)
+    d.text((lx, ly + 10), "$48,628", font=font(FONT_B, 8), fill=(248, 113, 113), anchor="mt")
+    d.text((x0, 298), "Dec 24", font=font(FONT_R, 8), fill=muted)
+    d.text((x1, 298), "Dec 26", font=font(FONT_R, 8), fill=muted, anchor="ra")
+
+    d.text((24, 332), "PLAINBTC.COM", font=font(FONT_B, 8), fill=muted)
+    d.text((616, 332), "Sources: Kraken, Alternative.me, Blockmetric", font=font(FONT_R, 8), fill=muted, anchor="ra")
+    return base, {"sources": [
+        {"title": "Kraken public XBTUSD 1h OHLC", "license": "Public market data", "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"},
+        {"title": "Alternative.me Crypto Fear & Greed Index", "license": "Public API", "url": "https://api.alternative.me/fng/"},
+    ], "note": "Editorial Bitcoin pullback chart card by PlainBTC from Kraken 1h data, Alternative.me and Blockmetric."}
+
+
 BUILDERS = {
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
@@ -9757,6 +9875,8 @@ BUILDERS = {
     "crypto-fear-greed-index-10-extreme-fear-nov-2026": thumb_fear_greed_10,
     "xrp-escrowburn-proposal-destroy-30-8-billion-ripple-escrow-dec-2026": thumb_xrp_escrowburn_dec26,
     "bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026": thumb_bybit_freeze_dec26,
+    "coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026": thumb_coinbase_86m_hack_dec26,
+    "bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026": thumb_btc_below_49k_dec26,
 }
 
 def first_figure_source(slug: str) -> Path | None:

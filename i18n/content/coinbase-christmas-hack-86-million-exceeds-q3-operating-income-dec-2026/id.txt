@@ -1,0 +1,57 @@
+title: Data onchain taksir peretasan Natal Coinbase dekat $86 juta, melampaui laba operasional Q3
+page_title: Peretasan Natal Coinbase capai ~$86 juta, lampaui laba operasional Q3
+description: Analisis onchain The Block dan Bitquery melacak $86,4 juta hingga $87,5 juta yang dikuras dari Coinbase pada Hari Natal melalui 43 hingga 44 dompet, melampaui laba operasional Q3 sebesar $61,7 juta. Coinbase menyatakan dana nasabah tidak terdampak.
+og_description: Pelacak onchain memperkirakan $86,4 juta hingga $87,5 juta raib dalam eksploitasi Natal Coinbase, lebih besar dari laba operasional Q3 sebesar $61,7 juta.
+label: Keamanan
+summary: Tinjauan onchain independen oleh The Block dan Bitquery memperkirakan eksploitasi bug setoran Hari Natal di Coinbase menghabiskan $86,4 juta hingga $87,5 juta melalui 43 hingga 44 dompet, melampaui laba operasional kuartal ketiga sebesar $61,7 juta. Coinbase menegaskan dana pelanggan aman.
+===
+
+Investigasi onchain terbaru memperkirakan para penyerang menguras sekitar <strong>$86 juta hingga $87,5 juta</strong> dari Coinbase saat mengeksploitasi bug pemrosesan setoran pada Hari Natal, jumlah yang lebih besar dari seluruh laba operasional bursa tersebut pada kuartal ketiga sebesar <strong>$61,7 juta</strong>, menurut laporan yang terbit Sabtu, 26 Desember 2026 oleh [The Block](L1) dan firma analitik blockchain [Bitquery](L2).
+
+Chief Security Officer Coinbase Jeff Lunglhofer sebelumnya menyebut pencurian itu sebagai "sebagian kecil kas perusahaan kami" dan menyatakan saldo pelanggan tidak tersentuh. Juru bicara Coinbase menolak mengonfirmasi angka dolar pastinya kepada [The Block](L1).
+
+!takeaways
+- The Block melacak 43 dompet yang menarik sekitar $81,4 juta dalam USDC dan $5 juta dalam cbBTC di Ethereum, Base, Arbitrum, dan Optimism (total sekitar $86,4 juta).
+- Bitquery secara terpisah melacak 44 dompet yang mengambil $87,5 juta pada Hari Natal, dengan $85,6 juta (98%) keluar dalam 34 menit.
+- Estimasi kerugian melampaui laba operasional Coinbase sebesar $61,7 juta pada laporan kuartal terakhir; perusahaan mencatat rugi bersih $34,9 juta selama sembilan bulan pertama 2026.
+- Peneliti menemukan indikasi gladi resik pada 20 Desember ($150.000) dan 23 Desember ($400.000) dengan skrip penarikan otomatis 99%, sementara Coinbase menegaskan dana pelanggan tidak terdampak.
+
+## Perbandingan kerugian dengan kinerja keuangan terbaru Coinbase
+
+Dalam laporan keuangan kuartalan terakhir yang dikutip [The Block](L1), Coinbase mencatat laba operasional sebesar <strong>$61,7 juta</strong>. Meskipun perusahaan melaporkan laba bersih $719 juta pada kuartal tersebut, $715 juta di antaranya berasal dari keuntungan investasi kripto, dan hasil bersih sembilan bulan pertama 2026 adalah kerugian $34,9 juta.
+
+Karena pasar saham AS tutup saat Natal, trader bereaksi lebih dulu di derivatif kripto. Kontrak perpetual Hyperliquid yang melacak saham Coinbase (COIN) turun sekitar <strong>5%</strong> setelah perusahaan mengonfirmasi eksploitasi, dibandingkan penurunan Bitcoin sekitar 2%, sementara volume perdagangan Jumat melonjak 12 kali lipat menjadi $30 juta, lapor [The Block](L1).
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 menit, empat blockchain, dan dugaan gladi resik
+
+[Bitquery](L2) menemukan bahwa 98% hasil rampasan Hari Natal ($85,6 juta) keluar dari Coinbase hanya dalam <strong>34 menit</strong>, rata-rata satu penarikan besar setiap 11 detik, termasuk $10,3 juta melalui Base, Arbitrum, dan Optimism selain Ethereum.
+
+Penyerang tampaknya telah bersiap jauh hari. Peneliti onchain r00k mengidentifikasi dua dompet yang kemudian terlibat dalam serangan sempat menarik sekitar <strong>$150.000 pada 20 Desember</strong> dan <strong>$400.000 pada 23 Desember</strong> menggunakan skrip otomatis yang berulang kali menarik 99% saldo setiap kali kredit baru $380.000 hingga $400.000 muncul, lalu menguras 99% sisanya. Secara terpisah, analis Delta Team menemukan 32 dari 35 dompet terlacak pernah menerima penarikan kecil dari Coinbase sejak 13 Agustus (dimulai dari 2,176 USDC).
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Di mana dana curian berada sekarang
+
+Menurut [The Block](L1) dan [Bitquery](L2), pelaku menukar sebagian besar USDC dan cbBTC curian melalui protokol perdagangan terdesentralisasi CoW Protocol menjadi Ether dan stablecoin DAI. Per pukul 12:04 UTC tanggal 26 Desember, [Bitquery](L2) melaporkan 44 dompet tujuan menyimpan <strong>43.435 ETH</strong> dan <strong>18,7 juta DAI</strong> tanpa transfer keluar sama sekali, sehingga memudahkan bursa memantau alamat tersebut.
+
+Secara terpisah, VP firma keamanan Salus Darcy Niu melaporkan Sabtu dini hari bahwa Bybit membekukan sekitar 604.095 USDC yang terkait dengan dompet penyerang, meski [Bitquery](L2) mencatat dana itu keluar sebelum Natal dan terpisah dari pengurasan $87,5 juta pada 25 Desember.
+
+!soft: Baca laporan kami sebelumnya tentang [Bybit membekukan 604.095 USDC terkait eksploitasi Coinbase](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) dan [pengumuman awal Coinbase pada Hari Natal](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026).
+
+## Konteks 2026 dan hal penting bagi pemula
+
+Chainalysis menyatakan pada Jumat bahwa insiden Coinbase mendorong total kripto yang dicuri dari bursa dan layanan sepanjang 2026 mendekati <strong>$9 miliar</strong>, lebih dari tiga kali lipat total 2025, menyusul pencurian sekitar $6,3 miliar di Binance dua bulan sebelumnya.
+
+Bagi pengguna sehari-hari, perbedaan antara kas perusahaan dan dana nasabah sangat penting karena Coinbase menyatakan saldo pengguna tidak terdampak dan bug setoran sudah ditambal. Meski begitu, insiden besar seperti ini menjadi pengingat kebiasaan aman:
+
+- Aktifkan autentikasi dua faktor berbasis aplikasi atau perangkat keras di setiap akun bursa, bukan sekadar kode SMS.
+- Abaikan email, pesan, atau panggilan tak dikenal yang meminta Anda memindahkan dana atau memverifikasi dompet karena peretasan Coinbase.
+- Jika Anda membandingkan platform teregulasi untuk membeli Bitcoin, [Coinbase](REF) tetap merupakan bursa AS yang tercatat di pasar saham, dan pemula sebaiknya meninjau pengaturan keamanan serta mempertimbangkan penyimpanan mandiri untuk tabungan jangka panjang.
+
+!end_cta
+
+!disclosure

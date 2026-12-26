@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "title": "Kraken public XBTUSD 1h OHLC",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+    },
+    {
+      "title": "Alternative.me Crypto Fear & Greed Index",
+      "license": "Public API",
+      "url": "https://api.alternative.me/fng/"
+    }
+  ],
+  "note": "Editorial Bitcoin pullback chart card by PlainBTC from Kraken 1h data, Alternative.me and Blockmetric.",
+  "slug": "bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026",
+  "generated": "2026-12-26T19:07Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

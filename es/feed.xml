@@ -5,7 +5,7 @@
     <link>https://plainbtc.com/es/</link>
     <description>Noticias de Bitcoin y criptomonedas en lenguaje sencillo para principiantes</description>
     <language>es</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://plainbtc.com/es/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Bybit congela unos 604.095 USDC vinculados al exploit de Coinbase del día de Navidad</title>
@@ -2038,6 +2038,22 @@
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Mercados</category>
       <description>Deribit liquidó su último vencimiento trimestral y anual de opciones de 2026 a las 08:00 UTC del día de Navidad, 25 de diciembre, con entre 10.830 y 11.060 millones de dólares en contratos de Bitcoin y Ether. El precio oficial de entrega de Bitcoin fue de $49.697,15, un 17% por debajo del nivel max pain de $60.000, dejando sin valor todas las call desde $50.000 en adelante.</description>
+    </item>
+    <item>
+      <title>Bitcoin cae por debajo de $49.000 al enfriarse el repunte navideño y el Miedo Extremo sigue en 15</title>
+      <link>https://plainbtc.com/es/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/es/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Mercados</category>
+      <description>Bitcoin cedió parte de su subida navideña el sábado 26 de diciembre de 2026, bajando hasta 48.628 dólares en Kraken (48.620 en Coinbase) antes de estabilizarse cerca de 49.500. Los largos apalancados asumieron 44,6 millones de 51,3 millones en liquidaciones matutinas mientras el Índice de Miedo y Codicia siguió en 15.</description>
+    </item>
+    <item>
+      <title>Datos onchain sitúan el hackeo navideño de Coinbase cerca de $86M, por encima del ingreso operativo del T3</title>
+      <link>https://plainbtc.com/es/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026</link>
+      <guid isPermaLink="true">https://plainbtc.com/es/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Seguridad</category>
+      <description>Revisiones onchain independientes de The Block y Bitquery estiman que el fallo de depósitos explotado en Coinbase en Navidad costó entre 86,4 y 87,5 millones de dólares en 43 a 44 billeteras, superando el ingreso operativo del tercer trimestre de 61,7 millones. Coinbase asegura que los fondos de los clientes están intactos.</description>
     </item>
   </channel>
 </rss>

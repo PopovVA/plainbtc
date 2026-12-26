@@ -1,0 +1,57 @@
+title: Onchain data puts Coinbase Christmas Day hack near $86M, exceeding Q3 operating income
+page_title: Coinbase Christmas hack hits ~$86M, above Q3 operating income
+description: Onchain analyses by The Block and Bitquery trace $86.4M to $87.5M drained from Coinbase on Christmas Day across 43 to 44 wallets, exceeding its $61.7M Q3 operating income. Coinbase says customer funds were unaffected.
+og_description: Onchain trackers trace $86.4M to $87.5M taken in Coinbase's Christmas Day deposit bug exploit, more than its $61.7M Q3 operating income.
+label: Security
+summary: Independent onchain reviews by The Block and Bitquery estimate the Christmas Day deposit bug exploit at Coinbase cost between $86.4 million and $87.5 million across 43 to 44 wallets, exceeding the exchange's $61.7 million third-quarter operating income. Coinbase says customer funds were unaffected.
+===
+
+New onchain investigations estimate that attackers drained roughly <strong>$86 million to $87.5 million</strong> from Coinbase during the Christmas Day deposit-processing exploit, a sum larger than the exchange's entire third-quarter operating income of <strong>$61.7 million</strong>, according to reports published on Saturday, Dec. 26, 2026 by [The Block](L1) and blockchain analytics firm [Bitquery](L2).
+
+Coinbase Chief Security Officer Jeff Lunglhofer had previously described the theft as "a small amount of our corporate cash" and said customer balances were untouched. A Coinbase spokesperson declined to confirm an exact dollar figure to [The Block](L1).
+
+!takeaways
+- The Block traced 43 wallets that withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism (about $86.4 million total).
+- Bitquery independently traced 44 wallets taking $87.5 million on Christmas Day, with $85.6 million (98%) leaving within 34 minutes.
+- The estimated loss exceeds Coinbase's $61.7 million operating income in its latest quarterly filing; Coinbase posted a $34.9 million net loss over the first nine months of 2026.
+- Investigators found evidence of Dec. 20 ($150,000) and Dec. 23 ($400,000) rehearsals using an automated 99% withdrawal script, while Coinbase reiterates customer funds were unaffected.
+
+## How the theft compares to Coinbase's recent earnings
+
+In its latest quarterly financial report cited by [The Block](L1), Coinbase recorded <strong>$61.7 million</strong> in operating income. Although the company reported $719 million in net income for that quarter, $715 million of that came from gains on its crypto holdings, and its net result for the first nine months of 2026 was a loss of $34.9 million.
+
+Because U.S. stock markets were closed for Christmas, traders reacted first in crypto derivatives. Hyperliquid's perpetual contract tracking Coinbase stock (COIN) fell about <strong>5%</strong> after the company confirmed the exploit, compared with a roughly 2% decline in Bitcoin, while Friday trading volume in that contract surged 12-fold to $30 million, [The Block](L1) reported.
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 minutes, four blockchains, and suspected rehearsals
+
+[Bitquery](L2) found that 98% of the Christmas Day haul ($85.6 million) exited Coinbase in just <strong>34 minutes</strong>, averaging one large withdrawal every 11 seconds, including $10.3 million across Base, Arbitrum and Optimism alongside Ethereum.
+
+The attackers appear to have prepared well in advance. Onchain investigator r00k identified two wallets that later joined the attack withdrawing about <strong>$150,000 on Dec. 20</strong> and <strong>$400,000 on Dec. 23</strong> using an automated script that repeatedly withdrew 99% of an account's balance whenever new credits of $380,000 to $400,000 appeared, then drained 99% of the remainder in follow-up steps. Separately, analyst Delta Team found that 32 of 35 traced wallets had received small Coinbase withdrawals going back to Aug. 13 (starting with 2.176 USDC).
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Where the stolen funds sit now
+
+According to [The Block](L1) and [Bitquery](L2), the attackers swapped most of the stolen USDC and cbBTC through decentralized trading protocol CoW Protocol into Ether and the stablecoin DAI. As of 12:04 UTC on Dec. 26, [Bitquery](L2) reported that 44 destination wallets held <strong>43,435 ETH</strong> and <strong>18.7 million DAI</strong> with zero outgoing transfers, making the addresses easy for exchanges and compliance teams to monitor.
+
+Separately, security firm Salus VP Darcy Niu reported early Saturday that Bybit froze about 604,095 USDC linked to attacker wallets, though [Bitquery](L2) noted those funds had left before Christmas and are separate from the $87.5 million Christmas Day drain.
+
+!soft: Read our earlier report on [Bybit freezing 604,095 USDC linked to the Coinbase exploit](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) and [Coinbase's initial Christmas Day disclosure](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026).
+
+## Wider 2026 context and what beginners should keep in mind
+
+Chainalysis said on Friday that the Coinbase incident pushes total crypto stolen from exchanges and services in 2026 to nearly <strong>$9 billion</strong>, more than triple the 2025 total, following the roughly $6.3 billion Binance theft two months earlier.
+
+For everyday U.S. crypto users, the distinction between corporate cash and customer deposits matters, because Coinbase says user balances were not impacted and the deposit bug is now patched. Still, large exchange incidents are a practical reminder to keep good habits:
+
+- Turn on app-based or hardware two-factor authentication on every exchange account rather than relying on SMS codes.
+- Ignore unsolicited emails, texts or calls claiming you must move funds or verify your wallet because of the Coinbase hack.
+- If you are comparing regulated U.S. platforms to buy Bitcoin, [Coinbase](REF) remains a publicly traded U.S. exchange, and beginners should review its security settings and consider self-custody for long-term savings.
+
+!end_cta
+
+!disclosure

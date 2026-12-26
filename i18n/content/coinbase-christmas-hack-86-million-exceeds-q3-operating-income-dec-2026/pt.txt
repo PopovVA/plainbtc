@@ -1,0 +1,57 @@
+title: Dados onchain estimam ataque de Natal à Coinbase perto de US$ 86M, acima do lucro operacional do 3º tri
+page_title: Ataque à Coinbase chega a ~US$ 86M, acima do lucro operacional do 3º tri
+description: Análises onchain da The Block e da Bitquery rastreiam de US$ 86,4 milhões a US$ 87,5 milhões drenados da Coinbase no Natal em 43 a 44 carteiras, superando o lucro operacional de US$ 61,7 milhões no 3º tri. A Coinbase diz que fundos de clientes não foram afetados.
+og_description: Rastreadores onchain apontam perda de US$ 86,4M a US$ 87,5M no ataque de Natal à Coinbase, superando o lucro operacional de US$ 61,7M do 3º trimestre.
+label: Segurança
+summary: Revisões onchain independentes da The Block e da Bitquery estimam que a falha de depósitos explorada na Coinbase no Natal custou entre US$ 86,4 milhões e US$ 87,5 milhões em 43 a 44 carteiras, acima do lucro operacional de US$ 61,7 milhões no 3º trimestre. A Coinbase afirma que fundos de clientes não foram afetados.
+===
+
+Novas investigações onchain estimam que invasores drenaram cerca de <strong>US$ 86 milhões a US$ 87,5 milhões</strong> da Coinbase durante a exploração de uma falha no processamento de depósitos no dia de Natal, valor superior a todo o lucro operacional da corretora no terceiro trimestre, de <strong>US$ 61,7 milhões</strong>, segundo relatórios publicados neste sábado, 26 de dezembro de 2026, por [The Block](L1) e pela empresa de análise [Bitquery](L2).
+
+O diretor de segurança da Coinbase, Jeff Lunglhofer, havia descrito antes o roubo como "uma pequena quantia de nosso caixa corporativo" e afirmou que os saldos dos clientes não foram afetados. Um porta-voz da Coinbase recusou confirmar o valor exato à [The Block](L1).
+
+!takeaways
+- A The Block rastreou 43 carteiras que sacaram cerca de US$ 81,4 milhões em USDC e US$ 5 milhões em cbBTC nas redes Ethereum, Base, Arbitrum e Optimism (cerca de US$ 86,4 milhões no total).
+- A Bitquery rastreou de forma independente 44 carteiras que retiraram US$ 87,5 milhões no Natal, com US$ 85,6 milhões (98%) saindo em 34 minutos.
+- A perda estimada supera o lucro operacional de US$ 61,7 milhões da Coinbase no último balanço trimestral; a empresa registrou prejuízo líquido de US$ 34,9 milhões nos primeiros nove meses de 2026.
+- Investigadores encontraram sinais de ensaios em 20 de dezembro (US$ 150.000) e 23 de dezembro (US$ 400.000) com um script automatizado de 99%, enquanto a Coinbase reitera que os fundos dos clientes estão intactos.
+
+## Como o roubo se compara aos resultados recentes da Coinbase
+
+Em seu último relatório financeiro trimestral citado pela [The Block](L1), a Coinbase registrou <strong>US$ 61,7 milhões</strong> em lucro operacional. Embora a companhia tenha reportado lucro líquido de US$ 719 milhões no trimestre, US$ 715 milhões vieram de ganhos em suas participações em cripto, e o resultado líquido nos primeiros nove meses de 2026 foi um prejuízo de US$ 34,9 milhões.
+
+Com as bolsas dos EUA fechadas no Natal, os traders reagiram primeiro nos derivativos cripto. O contrato perpétuo da Hyperliquid que acompanha as ações da Coinbase (COIN) caiu cerca de <strong>5%</strong> após a confirmação do ataque, contra uma queda de cerca de 2% do Bitcoin, enquanto o volume na sexta-feira saltou 12 vezes para US$ 30 milhões, informou a [The Block](L1).
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 minutos, quatro blockchains e possíveis ensaios
+
+A [Bitquery](L2) constatou que 98% do valor levado no Natal (US$ 85,6 milhões) saiu da Coinbase em apenas <strong>34 minutos</strong>, uma média de um grande saque a cada 11 segundos, incluindo US$ 10,3 milhões em Base, Arbitrum e Optimism além do Ethereum.
+
+Os invasores parecem ter se preparado com antecedência. O investigador onchain r00k identificou duas carteiras usadas depois no ataque sacando cerca de <strong>US$ 150.000 em 20 de dezembro</strong> e <strong>US$ 400.000 em 23 de dezembro</strong> por meio de um script automatizado que retirava repetidamente 99% do saldo assim que novos créditos de US$ 380.000 a US$ 400.000 surgiam, drenando depois 99% do restante. Separadamente, o analista Delta Team verificou que 32 de 35 carteiras rastreadas receberam pequenos saques da Coinbase desde 13 de agosto (começando com 2,176 USDC).
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Onde estão os fundos roubados agora
+
+Segundo [The Block](L1) e [Bitquery](L2), os invasores trocaram a maior parte do USDC e do cbBTC roubados pelo protocolo descentralizado CoW Protocol por Ether e pela stablecoin DAI. Às 12:04 UTC de 26 de dezembro, a [Bitquery](L2) informou que 44 carteiras de destino mantinham <strong>43.435 ETH</strong> e <strong>18,7 milhões de DAI</strong> sem nenhuma transferência de saída, o que facilita o monitoramento por corretoras.
+
+Em paralelo, Darcy Niu, vice-presidente da firma de segurança Salus, relatou na manhã de sábado que a Bybit congelou cerca de 604.095 USDC ligados a carteiras do invasor, embora a [Bitquery](L2) tenha observado que esses fundos saíram antes do Natal e são separados dos US$ 87,5 milhões do dia 25.
+
+!soft: Leia nossa cobertura anterior sobre [a Bybit congelando 604.095 USDC ligados ao ataque à Coinbase](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) e [o comunicado inicial da Coinbase no Natal](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026).
+
+## Contexto de 2026 e o que iniciantes devem lembrar
+
+A Chainalysis disse na sexta-feira que o incidente da Coinbase eleva o total de criptomoedas roubadas de corretoras e serviços em 2026 para quase <strong>US$ 9 bilhões</strong>, mais que o triplo de 2025, após o roubo de cerca de US$ 6,3 bilhões na Binance dois meses antes.
+
+Para usuários comuns, a diferença entre caixa corporativo e depósitos de clientes é importante, pois a Coinbase afirma que os saldos de usuários não foram atingidos e que a falha foi corrigida. Ainda assim, grandes incidentes reforçam hábitos essenciais:
+
+- Ative a autenticação em dois fatores por aplicativo ou chave física em todas as contas de corretora, em vez de depender de SMS.
+- Ignore e-mails, mensagens ou ligações não solicitadas pedindo para mover fundos ou verificar sua carteira por causa do ataque à Coinbase.
+- Se você estiver comparando plataformas reguladas para comprar Bitcoin, a [Coinbase](REF) continua sendo uma corretora americana de capital aberto, e iniciantes devem revisar suas configurações de segurança e considerar autocustódia para reservas de longo prazo.
+
+!end_cta
+
+!disclosure

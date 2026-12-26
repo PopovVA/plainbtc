@@ -1,0 +1,57 @@
+title: Onchain-Daten beziffern Coinbase-Weihnachtshack auf rund 86 Mio. USD, mehr als das operative Q3-Ergebnis
+page_title: Coinbase-Hack erreicht ~86 Mio. USD, über Q3-Betriebsergebnis
+description: Onchain-Analysen von The Block und Bitquery verfolgen 86,4 bis 87,5 Mio. USD, die am 25. Dezember über 43 bis 44 Wallets bei Coinbase abgezogen wurden, mehr als das operative Q3-Ergebnis von 61,7 Mio. USD. Kundengelder seien nicht betroffen.
+og_description: Onchain-Tracker beziffern den Weihnachts-Hack bei Coinbase auf 86,4 bis 87,5 Mio. USD, mehr als das operative Q3-Ergebnis von 61,7 Mio. USD.
+label: Sicherheit
+summary: Unabhängige Onchain-Analysen von The Block und Bitquery schätzen den Schaden durch den Einzahlungsfehler bei Coinbase am 25. Dezember auf 86,4 bis 87,5 Millionen US-Dollar über 43 bis 44 Wallets, mehr als das operative Q3-Ergebnis von 61,7 Millionen. Laut Coinbase blieben Kundengelder unangetastet.
+===
+
+Neue Onchain-Untersuchungen schätzen, dass Angreifer bei der Ausnutzung eines Einzahlungsfehlers am ersten Weihnachtsfeiertag rund <strong>86 bis 87,5 Millionen US-Dollar</strong> von Coinbase abgezogen haben. Das übersteigt das gesamte operative Ergebnis der Börse im dritten Quartal von <strong>61,7 Millionen US-Dollar</strong>, wie [The Block](L1) und das Analysehaus [Bitquery](L2) am Samstag, den 26. Dezember 2026 berichteten.
+
+Coinbase-Sicherheitschef Jeff Lunglhofer hatte den Vorfall zuvor als „einen kleinen Betrag unserer eigenen Unternehmensmittel“ beschrieben und betont, dass Kundenguthaben nicht betroffen seien. Ein Unternehmenssprecher wollte gegenüber [The Block](L1) keine genaue Schadenssumme bestätigen.
+
+!takeaways
+- The Block verfolgte 43 Wallets, die rund 81,4 Millionen USD in USDC und 5 Millionen USD in cbBTC über Ethereum, Base, Arbitrum und Optimism abzogen (zusammen etwa 86,4 Millionen USD).
+- Bitquery identifizierte unabhängig 44 Wallets mit 87,5 Millionen USD am 25. Dezember, wovon 85,6 Millionen USD (98 %) innerhalb von 34 Minuten abflossen.
+- Der geschätzte Verlust liegt über Coinbases operativem Q3-Gewinn von 61,7 Millionen USD; in den ersten neun Monaten 2026 verzeichnete das Unternehmen einen Nettoverlust von 34,9 Millionen USD.
+- Ermittler fanden Hinweise auf Probeläufe am 20. Dezember (150.000 USD) und 23. Dezember (400.000 USD) mit einem automatisierten 99-%-Skript; Coinbase bekräftigt, dass Kundengelder sicher sind.
+
+## Wie der Schaden im Vergleich zu Coinbases Zahlen einzuordnen ist
+
+Laut dem von [The Block](L1) zitierten jüngsten Quartalsbericht erzielte Coinbase ein operatives Ergebnis von <strong>61,7 Millionen US-Dollar</strong>. Der ausgewiesene Nettogewinn von 719 Millionen US-Dollar enthielt zwar einen Bewertungsgewinn von 715 Millionen US-Dollar auf Krypto-Bestände, doch für die ersten neun Monate 2026 stand unterm Strich ein Nettoverlust von 34,9 Millionen US-Dollar.
+
+Da die US-Aktienmärkte über Weihnachten geschlossen waren, reagierten Händler zuerst am Krypto-Derivatemarkt. Der Perpetual-Kontrakt auf die Coinbase-Aktie (COIN) bei Hyperliquid fiel nach der Bestätigung des Hacks um rund <strong>5 %</strong>, verglichen mit etwa 2 % bei Bitcoin, während sich das Handelsvolumen am Freitag auf 30 Millionen US-Dollar verzwölffachte, berichtete [The Block](L1).
+
+!figure:chart_coinbase_hack_vs_q3_operating_income
+
+## 34 Minuten, vier Blockchains und mutmaßliche Probeläufe
+
+[Bitquery](L2) ermittelte, dass 98 % der Beute (85,6 Millionen US-Dollar) Coinbase in nur <strong>34 Minuten</strong> verließen, im Schnitt eine große Auszahlung alle 11 Sekunden, darunter 10,3 Millionen US-Dollar über Base, Arbitrum und Optimism neben Ethereum.
+
+Die Täter bereiteten den Angriff offenbar lange vor. Der Onchain-Ermittler r00k entdeckte zwei später beteiligte Wallets, die bereits am <strong>20. Dezember rund 150.000 USD</strong> und am <strong>23. Dezember 400.000 USD</strong> abzogen. Dabei nutzte ein automatisiertes Skript eine 99-%-Formel, die bei jeder neuen Gutschrift von 380.000 bis 400.000 USD sofort 99 % des Kontostands abhob und anschließend 99 % des Restbetrags. Unabhängig davon stellte Delta Team fest, dass 32 von 35 untersuchten Wallets bereits seit dem 13. August kleine Auszahlungen von Coinbase erhielten (beginnend mit 2,176 USDC).
+
+!figure:fact_coinbase_hack_timeline_rehearsals
+
+!mid_cta
+
+## Wo die gestohlenen Gelder derzeit liegen
+
+Laut [The Block](L1) und [Bitquery](L2) tauschten die Angreifer den Großteil der entwendeten USDC und cbBTC über das dezentrale Protokoll CoW Protocol in Ether und den Stablecoin DAI. Mit Stand 26. Dezember um 12:04 UTC hielten laut [Bitquery](L2) 44 Ziel-Wallets <strong>43.435 ETH</strong> und <strong>18,7 Millionen DAI</strong> ohne weitere Abgänge, sodass Börsen die Adressen leicht überwachen können.
+
+Zuvor hatte Darcy Niu, Vizepräsident der Sicherheitsfirma Salus, am frühen Samstag gemeldet, dass Bybit rund 604.095 USDC mit Bezug zu Angreifer-Wallets eingefroren habe. [Bitquery](L2) merkte jedoch an, dass dieser Betrag bereits vor Weihnachten abfloss und nicht Teil der 87,5 Millionen USD vom 25. Dezember ist.
+
+!soft: Lesen Sie auch unseren früheren Bericht über [das Einfrieren von 604.095 USDC bei Bybit im Zusammenhang mit dem Coinbase-Hack](/articles/bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026) und [Coinbases erste Mitteilung am 25. Dezember](/articles/coinbase-christmas-day-deposit-bug-exploit-corporate-cash-dec-2026).
+
+## Einordnung für 2026 und was Einsteiger beachten sollten
+
+Chainalysis erklärte am Freitag, dass der Coinbase-Vorfall die 2026 von Börsen und Diensten gestohlene Krypto-Summe auf fast <strong>9 Milliarden US-Dollar</strong> treibt, mehr als das Dreifache des Vorjahres, nachdem zwei Monate zuvor rund 6,3 Milliarden US-Dollar bei Binance entwendet worden waren.
+
+Für Privatanleger ist die Trennung zwischen Unternehmensmitteln und Kundeneinlagen wichtig, da laut Coinbase keine Nutzerkonten betroffen waren und der Fehler behoben ist. Dennoch erinnern solche Vorfälle an bewährte Grundregeln:
+
+- Aktivieren Sie eine App- oder Hardware-Zwei-Faktor-Authentifizierung auf jedem Börsenkonto statt SMS-Codes.
+- Ignorieren Sie unaufgeforderte E-Mails, Nachrichten oder Anrufe, die Sie wegen des Coinbase-Hacks zum Überweisen von Geldern auffordern.
+- Wer regulierte Handelsplätze für Bitcoin vergleicht, findet mit [Coinbase](REF) weiterhin eine börsennotierte US-Plattform; Einsteiger sollten die Sicherheitseinstellungen prüfen und für langfristige Bestände Selbstverwahrung erwägen.
+
+!end_cta
+
+!disclosure
