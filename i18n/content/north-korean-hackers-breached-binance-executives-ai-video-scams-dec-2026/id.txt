@@ -1,0 +1,64 @@
+title: Peretas Korea Utara membobol komputer eksekutif Binance menggunakan AI sebelum peretasan terpisah senilai $6,3 miliar
+page_title: Peretas Korea Utara membobol komputer eksekutif Binance menggunakan AI
+description: WSJ melaporkan peretas Korea Utara menyusupi komputer sedikitnya 5 karyawan Binance, termasuk 2 eksekutif, dan menggunakan chatbot AI untuk membuat profil lebih dari 1.400 korban dalam penipuan penyamaran lewat panggilan video.
+og_description: Menurut WSJ, peretas Korea Utara membobol komputer sedikitnya 5 karyawan Binance, termasuk 2 eksekutif, dan memakai AI untuk membuat profil lebih dari 1.400 korban.
+label: Keamanan
+summary: Peretas Korea Utara menyusupi komputer sedikitnya lima karyawan Binance, termasuk dua eksekutif, dalam serangan yang sebelumnya tidak diungkap dan dimulai hampir setahun lalu, lapor The Wall Street Journal. Para peretas menggunakan chatbot AI untuk menyusun profil psikologis lebih dari 1.400 korban dan menyamar sebagai mereka dalam panggilan video.
+===
+
+Peretas Korea Utara menyusupi komputer sedikitnya <strong>lima karyawan Binance, termasuk dua eksekutif</strong>, dalam serangkaian serangan yang sebelumnya tidak diungkap dan dimulai hampir setahun lalu, lapor The Wall Street Journal, seperti diberitakan [The Block](L1) pada Sabtu, 26 Desember 2026.
+
+Salah satu komputer yang disusupi menyimpan kunci ke platform yang digunakan Binance untuk mengelola kripto bagi klien institusinya, menurut Journal. Para peretas juga mengakses "dokumen perusahaan yang sensitif, komunikasi pribadi, catatan keuangan, paspor, dokumen perceraian, dan kata sandi" dari mesin-mesin tersebut, berdasarkan analisis Journal terhadap catatan yang bocor yang dikutip [The Block](L1).
+
+!takeaways
+- Peretas Korea Utara menyusupi komputer sedikitnya 5 karyawan Binance, termasuk 2 eksekutif, dalam serangan yang dimulai hampir setahun lalu (WSJ).
+- Salah satu komputer yang disusupi menyimpan kunci ke platform yang digunakan Binance untuk mengelola kripto bagi klien institusi; Binance mengatakan tidak menemukan bukti bahwa aset klien terancam atau dana hilang.
+- WSJ meninjau riwayat penelusuran para peretas selama setahun dan file yang dicuri dari lebih dari 1.400 korban; Gemini dikunjungi pada 121 hari terpisah, ChatGPT 107, Claude 49, dan Grok 39.
+- Kelompok Korea Utara yang terpisah, TraderTraitor, mencuri sekitar $6,3 miliar dari Binance pada 29 Oktober 2026; tidak ada bukti bahwa pembobolan sebelumnya memfasilitasi pencurian itu.
+
+## Apa kata Binance, dan apa bedanya dengan pencurian $6,3 miliar
+
+Juru bicara Binance mengatakan kepada Journal bahwa bursa tersebut telah menangani serangan itu "pada saat kejadian" dan tidak menemukan "bukti bahwa aset klien institusi terancam" atau bahwa Binance, karyawannya, atau penggunanya kehilangan dana.
+
+Kelompok peretas Korea Utara yang berbeda, yang dikenal sebagai TraderTraitor, mencuri sekitar <strong>$6,3 miliar</strong> dari Binance pada 29 Oktober 2026, peretasan kripto terbesar yang pernah tercatat. Tidak ada bukti bahwa serangan sebelumnya memfasilitasi pencurian Oktober itu, menurut Journal, meskipun laporan tersebut mengutip pejabat FBI yang mengatakan dalam pengarahan pada November bahwa ada kemungkinan kelompok-kelompok itu saling berbagi informasi.
+
+## Bagaimana para peretas menggunakan chatbot AI
+
+Journal memperoleh riwayat penelusuran para peretas selama setahun, termasuk judul dan, dalam beberapa kasus, isi ratusan percakapan dengan chatbot AI, bersama file yang dicuri dari lebih dari <strong>1.400 korban</strong>. Karyawan penerbit USDT, Tether, juga dilaporkan termasuk di antara para korban, meskipun seorang juru bicara mengatakan kepada Journal bahwa sistem, akun pelanggan, dan dana Tether tidak disusupi.
+
+Journal menghitung riwayat web para peretas dan menemukan bahwa, selain Google Search, mereka mengunjungi Gemini milik Google lebih sering daripada situs lain, dengan mengaksesnya pada <strong>121 hari terpisah</strong> sepanjang tahun. Mereka mengunjungi ChatGPT pada 107 hari, Claude pada 49 hari, dan Grok pada 39 hari.
+
+!figure:chart_ai_chatbot_days_visited
+
+Salah satu kegunaan AI bagi para peretas adalah menyusun "profil psikologis" korban mereka untuk menentukan siapa di antara mereka yang akan ditiru dalam panggilan video dengan kenalan mereka, menurut perusahaan keamanan siber Symantec, yang juga meninjau data tersebut. Para peretas memutar rekaman korban sebelumnya dalam panggilan, lalu mengelabui korban baru agar mengunduh malware dengan dalih memperbaiki masalah audio panggilan.
+
+## FaceStealer: skema yang menurut Departemen Kehakiman meraup lebih dari $400 juta
+
+Departemen Kehakiman AS mengumumkan pada 12 November 2026 bahwa pihaknya telah menyita infrastruktur cloud yang digunakan dalam skema tersebut, yang dijuluki <strong>FaceStealer</strong> oleh FBI. Lembaga itu mengatakan skema tersebut menghasilkan lebih dari <strong>$400 juta</strong> dalam bentuk kripto bagi para peretas dalam 18 bulan.
+
+Server yang ditinjau Journal baru berhenti beroperasi sebulan kemudian, pada 12 Desember 2026. Para peretas menambahkan lebih dari 50 korban baru hanya dalam minggu terakhir itu, menurut Journal.
+
+!figure:fact_binance_breaches_facestealer_timeline
+
+!mid_cta
+
+## Apa arti penyamaran lewat panggilan video bagi pengguna kripto sehari-hari
+
+Rekayasa sosial terjadi ketika penjahat memanipulasi orang agar melakukan sesuatu yang tidak aman, seperti membuka file atau memasang perangkat lunak, alih-alih membobol sistem secara langsung. Dalam skema ini, para penyerang berpura-pura menjadi seseorang yang mungkin dikenal atau dipercaya target, muncul dalam panggilan video, dan menggunakan masalah teknis palsu (koneksi audio yang rusak) sebagai alasan agar korban mengunduh malware.
+
+Detail yang penting bagi pemula adalah bahwa orang di layar bisa terlihat dan terdengar familier karena para penyerang menggunakan rekaman dan profil korban sebelumnya. Wajah atau suara yang familier dalam panggilan bukan bukti identitas, terutama ketika panggilan berakhir dengan permintaan untuk memasang sesuatu.
+
+Beberapa kebiasaan praktis dapat mengurangi risiko:
+
+- Jangan pernah memasang perangkat lunak, ekstensi browser, atau "perbaikan audio" dari tautan yang dibagikan saat panggilan, email, atau obrolan, meskipun orang tersebut tampak seperti rekan kerja, teman, atau petugas dukungan.
+- Verifikasi permintaan tak terduga melalui saluran lain yang sudah Anda percayai, misalnya dengan menelepon balik orang tersebut di nomor yang dikenal.
+- Gunakan kunci keamanan perangkat keras atau aplikasi autentikator untuk autentikasi dua faktor di akun bursa dan email, bukan kode SMS.
+- Selalu perbarui perangkat dan browser, dan simpan tabungan jangka panjang di dompet yang kuncinya Anda kendalikan jika Anda memahami penyimpanan mandiri, dengan mengingat bahwa penyimpanan mandiri menempatkan tanggung jawab cadangan dan keamanan pada Anda.
+
+Jika Anda membandingkan platform AS yang teregulasi, [Coinbase](REF) adalah bursa AS yang tercatat di bursa saham, dan pemula sebaiknya meninjau pengaturan keamanannya serta perlindungan penarikan sebelum menyimpan saldo besar di sana.
+
+!soft: Bacaan terkait: [apa itu dompet kustodian dan penyimpanan mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) dan [bagaimana Binance menyampaikan perintah pembekuan atas alamat yang terkait dengan peretasan $6,3 miliar](/articles/binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026).
+
+!end_cta
+
+!disclosure

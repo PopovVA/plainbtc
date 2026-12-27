@@ -1,0 +1,64 @@
+title: Hackers norcoreanos vulneraron las computadoras de ejecutivos de Binance usando IA antes de un robo aparte de $6.300 millones
+page_title: Hackers norcoreanos vulneraron computadoras de ejecutivos de Binance con IA
+description: El WSJ informa que hackers norcoreanos comprometieron las computadoras de al menos 5 empleados de Binance, incluidos 2 ejecutivos, y usaron chatbots de IA para perfilar a más de 1.400 víctimas en estafas de suplantación por videollamada.
+og_description: Según el WSJ, hackers norcoreanos vulneraron las computadoras de al menos 5 empleados de Binance, incluidos 2 ejecutivos, y usaron IA para perfilar a más de 1.400 víctimas.
+label: Seguridad
+summary: Hackers norcoreanos comprometieron las computadoras de al menos cinco empleados de Binance, incluidos dos ejecutivos, en ataques no revelados hasta ahora que se remontan a casi un año, informó The Wall Street Journal. Los hackers usaron chatbots de IA para elaborar perfiles psicológicos de más de 1.400 víctimas y suplantarlas en videollamadas.
+===
+
+Hackers norcoreanos comprometieron las computadoras de al menos <strong>cinco empleados de Binance, incluidos dos ejecutivos</strong>, en una serie de ataques no revelados hasta ahora que se remontan a casi un año, informó The Wall Street Journal, según publicó [The Block](L1) el sábado 26 de diciembre de 2026.
+
+Una de las computadoras comprometidas contenía claves de la plataforma que Binance usa para gestionar criptoactivos de sus clientes institucionales, según el Journal. Los hackers también accedieron a "documentos corporativos sensibles, comunicaciones privadas, registros financieros, pasaportes, papeles de divorcio y contraseñas" de esos equipos, de acuerdo con el análisis de registros filtrados que hizo el Journal y que cita [The Block](L1).
+
+!takeaways
+- Hackers norcoreanos comprometieron las computadoras de al menos 5 empleados de Binance, incluidos 2 ejecutivos, en ataques que se remontan a casi un año (WSJ).
+- Una computadora comprometida contenía claves de la plataforma que Binance usa para gestionar criptoactivos de clientes institucionales; Binance dice que no encontró pruebas de que los activos de clientes estuvieran en riesgo ni de que se perdieran fondos.
+- El WSJ revisó un año del historial de navegación de los hackers y archivos robados a más de 1.400 víctimas; Gemini se visitó en 121 días distintos, ChatGPT en 107, Claude en 49 y Grok en 39.
+- Un grupo norcoreano distinto, TraderTraitor, robó unos 6.300 millones de dólares de Binance el 29 de octubre de 2026; no hay pruebas de que las intrusiones anteriores facilitaran ese robo.
+
+## Qué dijo Binance y en qué se diferencia del robo de 6.300 millones de dólares
+
+Un portavoz de Binance dijo al Journal que la plataforma había abordado los ataques "en su momento" y que no encontró "pruebas de que los activos de clientes institucionales estuvieran en riesgo" ni de que Binance, sus empleados o sus usuarios hubieran perdido fondos.
+
+Otro grupo de hackers norcoreanos, conocido como TraderTraitor, robó unos <strong>6.300 millones de dólares</strong> de Binance el 29 de octubre de 2026, en el mayor hackeo cripto registrado. No hay pruebas de que los ataques anteriores facilitaran el robo de octubre, según el Journal, aunque el reportaje citó a un funcionario del FBI que dijo en una sesión informativa de noviembre que es posible que los grupos compartieran información entre sí.
+
+## Cómo usaron los hackers los chatbots de IA
+
+El Journal obtuvo un año del historial de navegación de los hackers, incluidos los títulos y, en algunos casos, el contenido de cientos de conversaciones con chatbots de IA, junto con archivos robados a más de <strong>1.400 víctimas</strong>. Según se informó, empleados del emisor de USDT, Tether, también estaban entre las víctimas, aunque un portavoz dijo al Journal que los sistemas, las cuentas de clientes y los fondos de Tether no habían sido comprometidos.
+
+El Journal contabilizó los historiales web de los hackers y descubrió que, aparte de Google Search, visitaban Gemini de Google más que cualquier otro sitio, accediendo a él en <strong>121 días distintos</strong> durante el año. Visitaron ChatGPT en 107 días, Claude en 49 y Grok en 39.
+
+!figure:chart_ai_chatbot_days_visited
+
+Uno de los usos que los hackers dieron a la IA fue elaborar "perfiles psicológicos" de sus víctimas para decidir a cuáles suplantar en videollamadas con sus contactos, según la firma de ciberseguridad Symantec, que también revisó los datos. Los hackers reproducían en la llamada una grabación de una víctima anterior y luego engañaban a la nueva víctima para que descargara malware con el pretexto de solucionar un problema con el audio de la llamada.
+
+## FaceStealer: un esquema que, según el Departamento de Justicia, rindió más de 400 millones de dólares
+
+El Departamento de Justicia de EE. UU. anunció el 12 de noviembre de 2026 que había incautado infraestructura en la nube usada en el esquema, al que el FBI llamó <strong>FaceStealer</strong>. La agencia dijo que el esquema había reportado a los hackers más de <strong>400 millones de dólares</strong> en criptoactivos en 18 meses.
+
+El servidor que revisó el Journal no se desconectó hasta un mes después, el 12 de diciembre de 2026. Los hackers sumaron más de 50 nuevas víctimas solo en esa última semana, según el Journal.
+
+!figure:fact_binance_breaches_facestealer_timeline
+
+!mid_cta
+
+## Qué significa la suplantación por videollamada para los usuarios comunes de cripto
+
+La ingeniería social ocurre cuando los delincuentes manipulan a las personas para que hagan algo inseguro, como abrir un archivo o instalar un programa, en lugar de irrumpir directamente en un sistema. En este esquema, los atacantes se hacían pasar por alguien que el objetivo podía conocer o en quien podía confiar, aparecían en una videollamada y usaban un falso problema técnico (una conexión de audio defectuosa) como excusa para que la víctima descargara malware.
+
+El detalle que importa a los principiantes es que la persona en pantalla puede parecer y sonar familiar porque los atacantes usaban grabaciones y perfiles de víctimas anteriores. Una cara o una voz conocida en una llamada no prueba la identidad, sobre todo cuando la llamada termina con una petición de instalar algo.
+
+Algunos hábitos prácticos pueden reducir el riesgo:
+
+- Nunca instales programas, extensiones del navegador ni "soluciones de audio" desde un enlace compartido durante una llamada, un correo o un chat, aunque la persona parezca un colega, un amigo o un agente de soporte.
+- Verifica las peticiones inesperadas por un canal distinto en el que ya confíes, por ejemplo devolviendo la llamada a un número conocido.
+- Usa una llave de seguridad física o una aplicación de autenticación para la verificación en dos pasos en cuentas de exchanges y de correo, en lugar de códigos por SMS.
+- Mantén actualizados los dispositivos y navegadores, y guarda los ahorros a largo plazo en una billetera cuyas claves controles si entiendes la autocustodia, recordando que la autocustodia pone en tus manos la responsabilidad de las copias de seguridad y la seguridad.
+
+Si estás comparando plataformas reguladas de EE. UU., [Coinbase](REF) es un exchange estadounidense que cotiza en bolsa, y los principiantes deberían revisar su configuración de seguridad y sus protecciones de retiro antes de mantener allí saldos grandes.
+
+!soft: Lecturas relacionadas: [qué son las billeteras con custodia y de autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) y [cómo Binance notificó una orden de congelación sobre direcciones vinculadas a su hackeo de 6.300 millones de dólares](/articles/binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026).
+
+!end_cta
+
+!disclosure

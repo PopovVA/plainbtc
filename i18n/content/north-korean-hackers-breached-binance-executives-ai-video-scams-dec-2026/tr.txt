@@ -1,0 +1,64 @@
+title: Kuzey Koreli hackerlar, ayrı 6,3 milyar dolarlık soygundan önce yapay zeka kullanarak Binance yöneticilerinin bilgisayarlarına sızdı
+page_title: Kuzey Koreli hackerlar yapay zeka kullanarak Binance yöneticilerinin bilgisayarlarına sızdı
+description: WSJ'ye göre Kuzey Koreli hackerlar, 2 yönetici dahil en az 5 Binance çalışanının bilgisayarlarını ele geçirdi ve görüntülü aramada kimliğe bürünme dolandırıcılıkları için 1.400'den fazla kurbanın profilini çıkarmak amacıyla yapay zeka sohbet botları kullandı.
+og_description: WSJ'ye göre Kuzey Koreli hackerlar, 2 yönetici dahil en az 5 Binance çalışanının bilgisayarına sızdı ve 1.400'den fazla kurbanın profilini çıkarmak için yapay zeka kullandı.
+label: Güvenlik
+summary: Kuzey Koreli hackerlar, yaklaşık bir yıl öncesine uzanan ve daha önce açıklanmamış saldırılarda, 2 yönetici dahil en az beş Binance çalışanının bilgisayarlarını ele geçirdi, The Wall Street Journal bildirdi. Hackerlar, 1.400'den fazla kurbanın psikolojik profillerini çıkarmak ve görüntülü aramalarda onların kimliğine bürünmek için yapay zeka sohbet botları kullandı.
+===
+
+Kuzey Koreli hackerlar, yaklaşık bir yıl öncesine uzanan ve daha önce açıklanmamış bir dizi saldırıda, <strong>2 yönetici dahil en az beş Binance çalışanının</strong> bilgisayarlarını ele geçirdi, The Wall Street Journal bildirdi; [The Block](L1) bunu 26 Aralık 2026 Cumartesi günü aktardı.
+
+Ele geçirilen bilgisayarlardan birinde, Binance'in kurumsal müşterileri için kripto varlıkları yönetmekte kullandığı platformun anahtarları bulunuyordu, diye yazdı Journal. Hackerlar ayrıca bu makinelerden "hassas şirket belgeleri, özel yazışmalar, finansal kayıtlar, pasaportlar, boşanma belgeleri ve parolalar" elde etti; bu, Journal'ın sızdırılan kayıtlar üzerinde yaptığı ve [The Block](L1) tarafından aktarılan analize dayanıyor.
+
+!takeaways
+- Kuzey Koreli hackerlar, yaklaşık bir yıl öncesine uzanan saldırılarda 2 yönetici dahil en az 5 Binance çalışanının bilgisayarlarını ele geçirdi (WSJ).
+- Ele geçirilen bir bilgisayarda Binance'in kurumsal müşteriler için kripto varlıkları yönetmekte kullandığı platformun anahtarları vardı; Binance, müşteri varlıklarının riske girdiğine veya fon kaybı yaşandığına dair kanıt bulmadığını söylüyor.
+- WSJ, hackerların bir yıllık tarama geçmişini ve 1.400'den fazla kurbandan çalınan dosyaları inceledi; Gemini 121 ayrı günde, ChatGPT 107, Claude 49 ve Grok 39 günde ziyaret edildi.
+- Ayrı bir Kuzey Koreli grup olan TraderTraitor, 29 Ekim 2026'da Binance'ten yaklaşık 6,3 milyar dolar çaldı; önceki ihlallerin bu hırsızlığı kolaylaştırdığına dair kanıt yok.
+
+## Binance ne dedi ve bu, 6,3 milyar dolarlık soygundan nasıl ayrılıyor
+
+Bir Binance sözcüsü Journal'a, borsanın saldırıları "o dönemde" ele aldığını ve "kurumsal müşteri varlıklarının riske atıldığına" ya da Binance'in, çalışanlarının veya kullanıcılarının fon kaybettiğine dair "kanıt bulmadığını" söyledi.
+
+TraderTraitor olarak bilinen farklı bir Kuzey Koreli hacker grubu, 29 Ekim 2026'da Binance'ten yaklaşık <strong>6,3 milyar dolar</strong> çaldı; bu, kayıtlara geçen en büyük kripto soygunu. Journal'a göre önceki saldırıların ekim ayındaki hırsızlığı kolaylaştırdığına dair kanıt yok, ancak haber, kasım ayındaki bir bilgilendirmede grupların birbirleriyle bilgi paylaşmış olmasının mümkün olduğunu söyleyen bir FBI yetkilisinden alıntı yaptı.
+
+## Hackerlar yapay zeka sohbet botlarını nasıl kullandı
+
+Journal, hackerların bir yıllık tarama geçmişini, yapay zeka sohbet botlarıyla yapılan yüzlerce konuşmanın başlıklarını ve bazı durumlarda içeriklerini, ayrıca <strong>1.400'den fazla kurbandan</strong> çalınan dosyaları elde etti. USDT ihraççısı Tether'in çalışanlarının da kurbanlar arasında olduğu bildirildi, ancak bir sözcü Journal'a Tether'in sistemlerinin, müşteri hesaplarının ve fonlarının ele geçirilmediğini söyledi.
+
+Journal, hackerların web geçmişlerini saydı ve Google Search dışında, Google'ın Gemini'sini diğer tüm sitelerden daha sık ziyaret ettiklerini, yıl boyunca <strong>121 ayrı günde</strong> eriştiklerini buldu. ChatGPT'yi 107 gün, Claude'u 49 gün ve Grok'u 39 gün ziyaret ettiler.
+
+!figure:chart_ai_chatbot_days_visited
+
+Hackerların yapay zeka için bulduğu kullanımlardan biri, kurbanlarının bağlantılarıyla yapılan görüntülü aramalarda hangilerinin kimliğine bürüneceklerini belirlemek için onların "psikolojik profillerini" çıkarmaktı; verileri ayrıca inceleyen siber güvenlik firması Symantec böyle belirtti. Hackerlar aramada önceki bir kurbanın kaydını oynatıyor, ardından yeni kurbanı aramadaki ses sorununu giderme bahanesiyle zararlı yazılım indirmeye kandırıyordu.
+
+## FaceStealer: Adalet Bakanlığı'na göre 400 milyon dolardan fazla kazandıran düzen
+
+ABD Adalet Bakanlığı, 12 Kasım 2026'da FBI'ın <strong>FaceStealer</strong> adını verdiği düzende kullanılan bulut altyapısına el koyduğunu duyurdu. Bakanlık, düzenin 18 ayda hackerlara kriptoda <strong>400 milyon dolardan</strong> fazla kazandırdığını söyledi.
+
+Journal'ın incelediği sunucu ancak bir ay sonra, 12 Aralık 2026'da çevrimdışı oldu. Journal'a göre hackerlar yalnızca bu son haftada 50'den fazla yeni kurban ekledi.
+
+!figure:fact_binance_breaches_facestealer_timeline
+
+!mid_cta
+
+## Görüntülü aramada kimliğe bürünmek sıradan kripto kullanıcıları için ne anlama geliyor
+
+Sosyal mühendislik, suçluların bir sisteme doğrudan sızmak yerine insanları bir dosyayı açmak veya yazılım kurmak gibi güvenli olmayan bir şey yapmaya yönlendirmesidir. Bu düzende saldırganlar, hedefin tanıyabileceği veya güvenebileceği biri gibi davranıyor, görüntülü aramada görünüyor ve kurbanın zararlı yazılım indirmesi için sahte bir teknik sorunu (bozuk bir ses bağlantısını) bahane olarak kullanıyordu.
+
+Yeni başlayanlar için önemli ayrıntı şu: Ekrandaki kişi tanıdık görünebilir ve sesi tanıdık gelebilir, çünkü saldırganlar önceki kurbanların kayıtlarını ve profillerini kullanıyordu. Bir aramadaki tanıdık yüz veya ses, özellikle arama bir şey kurma isteğiyle bitiyorsa, kimliğin kanıtı değildir.
+
+Birkaç pratik alışkanlık riski azaltabilir:
+
+- Aramada, e-postada veya sohbette paylaşılan bir bağlantıdan asla yazılım, tarayıcı uzantısı veya "ses düzeltmesi" kurmayın; kişi iş arkadaşı, arkadaş veya destek görevlisi gibi görünse bile.
+- Beklenmedik istekleri, kişiyi bilinen bir numaradan geri aramak gibi zaten güvendiğiniz ayrı bir kanaldan doğrulayın.
+- Borsa ve e-posta hesaplarında iki faktörlü kimlik doğrulama için SMS kodları yerine donanım güvenlik anahtarı veya kimlik doğrulama uygulaması kullanın.
+- Cihazları ve tarayıcıları güncel tutun; kendi saklamanızı anlıyorsanız uzun vadeli birikimlerinizi anahtarlarını kontrol ettiğiniz bir cüzdanda tutun, ancak kendi saklamanın yedekleme ve güvenlik sorumluluğunu size yüklediğini unutmayın.
+
+Düzenlemeye tabi ABD platformlarını karşılaştırıyorsanız, [Coinbase](REF) halka açık bir ABD borsasıdır ve yeni başlayanlar orada büyük bakiyeler tutmadan önce güvenlik ayarlarını ve çekim korumalarını gözden geçirmelidir.
+
+!soft: İlgili okumalar: [saklamalı ve kendi saklamalı cüzdanların ne olduğu](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) ve [Binance'in 6,3 milyar dolarlık soygunla bağlantılı adreslere dondurma emrini nasıl tebliğ ettiği](/articles/binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026).
+
+!end_cta
+
+!disclosure

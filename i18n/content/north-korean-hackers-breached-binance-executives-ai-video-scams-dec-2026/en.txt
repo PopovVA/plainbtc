@@ -1,0 +1,64 @@
+title: North Korean hackers breached Binance executives' computers using AI before separate $6.3B hack
+page_title: North Korean hackers breached Binance executives' computers using AI
+description: WSJ reports North Korean hackers compromised computers of at least 5 Binance employees, including 2 executives, and used AI chatbots to profile more than 1,400 victims for video-call impersonation scams.
+og_description: WSJ says North Korean hackers breached at least 5 Binance staff computers, including 2 executives, and used AI to profile 1,400+ victims.
+label: Security
+summary: North Korean hackers compromised the computers of at least five Binance employees, including two executives, in previously undisclosed hacks dating back nearly a year, The Wall Street Journal reported. The hackers used AI chatbots to build psychological profiles of more than 1,400 victims and impersonate them on video calls.
+===
+
+North Korean hackers compromised the computers of at least <strong>five Binance employees, including two executives</strong>, in a series of previously undisclosed hacks dating back nearly a year, The Wall Street Journal reported, according to [The Block](L1) on Saturday, Dec. 26, 2026.
+
+One of the compromised computers held keys to the platform Binance uses to manage crypto for its institutional clients, the Journal reported. The hackers also accessed "sensitive corporate documents, private communications, financial records, passports, divorce papers and passwords" from the machines, according to the Journal's analysis of leaked records cited by [The Block](L1).
+
+!takeaways
+- North Korean hackers compromised computers of at least 5 Binance employees, including 2 executives, in hacks dating back nearly a year (WSJ).
+- One compromised computer held keys to the platform Binance uses to manage crypto for institutional clients; Binance says it found no evidence that client assets were at risk or that funds were lost.
+- WSJ reviewed a year of the hackers' browsing history and files stolen from more than 1,400 victims; Gemini was visited on 121 separate days, ChatGPT on 107, Claude on 49 and Grok on 39.
+- A separate North Korean group, TraderTraitor, stole about $6.3 billion from Binance on Oct. 29, 2026; there is no evidence the earlier breaches facilitated that theft.
+
+## What Binance said, and how this differs from the $6.3 billion theft
+
+A Binance spokesperson told the Journal the exchange had addressed the hacks "at the time" and found "no evidence that institutional client assets were put at risk" or that Binance, its employees or its users lost funds.
+
+A different group of North Korean hackers, known as TraderTraitor, stole about <strong>$6.3 billion</strong> from Binance on Oct. 29, 2026, in the largest crypto hack on record. There is no evidence the earlier hacks facilitated the October theft, according to the Journal, though the report quoted an FBI official who said in a November briefing that it is possible the groups shared information with one another.
+
+## How the hackers used AI chatbots
+
+The Journal obtained a year's worth of the hackers' browsing history, including the titles and, in some cases, the contents of hundreds of conversations with AI chatbots, along with files stolen from more than <strong>1,400 victims</strong>. Employees of USDT issuer Tether were also reportedly among the victims, though a spokesperson told the Journal that Tether's systems, customer accounts and funds had not been compromised.
+
+The Journal tallied the hackers' web histories and found that, apart from Google Search, they visited Google's Gemini more often than any other site, accessing it on <strong>121 separate days</strong> over the year. They visited ChatGPT on 107 days, Claude on 49 and Grok on 39.
+
+!figure:chart_ai_chatbot_days_visited
+
+One use the hackers found for AI was to draw up "psychological profiles" of their victims to determine which of them to impersonate on video calls with their contacts, according to cybersecurity firm Symantec, which also reviewed the data. The hackers would play a recording of a previous victim on the call, then trick the new victim into downloading malware under the guise of fixing an issue with the call's audio.
+
+## FaceStealer: a scheme the DOJ says netted over $400 million
+
+The U.S. Justice Department announced on Nov. 12, 2026 that it had seized cloud infrastructure used in the scheme, which the FBI dubbed <strong>FaceStealer</strong>. The agency said the scheme had netted the hackers more than <strong>$400 million</strong> in crypto in 18 months.
+
+The server the Journal reviewed did not go offline until a month later, on Dec. 12, 2026. The hackers added more than 50 new victims in that last week alone, according to the Journal.
+
+!figure:fact_binance_breaches_facestealer_timeline
+
+!mid_cta
+
+## What video-call impersonation means for everyday crypto users
+
+Social engineering is when criminals manipulate people into doing something unsafe, such as opening a file or installing software, instead of breaking into a system directly. In this scheme, the attackers posed as someone the target might know or trust, appeared on a video call, and used a fake technical problem (a broken audio connection) as the excuse to get the victim to download malware.
+
+The detail that matters for beginners is that the person on screen may look and sound familiar because the attackers used recordings and profiles of earlier victims. A familiar face or voice on a call is not proof of identity, especially when the call ends with a request to install something.
+
+A few practical habits can reduce the risk:
+
+- Never install software, browser extensions or "audio fixes" from a link shared during a call, email or chat, even if the person seems to be a colleague, friend or support agent.
+- Verify unexpected requests through a separate channel you already trust, such as calling the person back on a known number.
+- Use a hardware security key or an authenticator app for two-factor authentication on exchange and email accounts rather than SMS codes.
+- Keep devices and browsers updated, and keep long-term savings in a wallet whose keys you control if you understand self-custody, while remembering that self-custody puts responsibility for backups and security on you.
+
+If you are comparing regulated U.S. platforms, [Coinbase](REF) is a publicly traded U.S. exchange, and beginners should review its security settings and withdrawal protections before keeping large balances there.
+
+!soft: Related reading: [what custodial and self-custody wallets are](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) and [how Binance served a freezing order on addresses tied to its $6.3 billion hack](/articles/binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026).
+
+!end_cta
+
+!disclosure

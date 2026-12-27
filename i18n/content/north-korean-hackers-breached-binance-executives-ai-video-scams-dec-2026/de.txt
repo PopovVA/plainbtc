@@ -1,0 +1,64 @@
+title: Nordkoreanische Hacker drangen mit KI in Computer von Binance-Führungskräften ein, vor einem separaten Raub von 6,3 Mrd. USD
+page_title: Nordkoreanische Hacker drangen mit KI in Computer von Binance-Führungskräften ein
+description: Laut WSJ kompromittierten nordkoreanische Hacker die Computer von mindestens 5 Binance-Mitarbeitern, darunter 2 Führungskräfte, und nutzten KI-Chatbots, um Profile von mehr als 1.400 Opfern für Betrug per Identitätsvortäuschung in Videoanrufen zu erstellen.
+og_description: Laut WSJ drangen nordkoreanische Hacker in Computer von mindestens 5 Binance-Mitarbeitern ein, darunter 2 Führungskräfte, und nutzten KI, um Profile von über 1.400 Opfern zu erstellen.
+label: Sicherheit
+summary: Nordkoreanische Hacker kompromittierten die Computer von mindestens fünf Binance-Mitarbeitern, darunter zwei Führungskräfte, bei bislang nicht öffentlich bekannten Angriffen, die fast ein Jahr zurückreichen, berichtete das Wall Street Journal. Die Hacker nutzten KI-Chatbots, um psychologische Profile von mehr als 1.400 Opfern zu erstellen und sich in Videoanrufen als diese auszugeben.
+===
+
+Nordkoreanische Hacker kompromittierten die Computer von mindestens <strong>fünf Binance-Mitarbeitern, darunter zwei Führungskräfte</strong>, bei einer Reihe bislang nicht öffentlich bekannter Angriffe, die fast ein Jahr zurückreichen, berichtete das Wall Street Journal, wie [The Block](L1) am Samstag, dem 26. Dezember 2026, meldete.
+
+Einer der kompromittierten Computer enthielt Schlüssel zu der Plattform, mit der Binance Kryptowerte für seine institutionellen Kunden verwaltet, so das Journal. Die Hacker griffen außerdem auf „sensible Unternehmensdokumente, private Kommunikation, Finanzunterlagen, Reisepässe, Scheidungspapiere und Passwörter“ auf den Geräten zu, laut der Analyse geleakter Unterlagen durch das Journal, die [The Block](L1) zitiert.
+
+!takeaways
+- Nordkoreanische Hacker kompromittierten Computer von mindestens 5 Binance-Mitarbeitern, darunter 2 Führungskräfte, bei Angriffen, die fast ein Jahr zurückreichen (WSJ).
+- Ein kompromittierter Computer enthielt Schlüssel zu der Plattform, mit der Binance Kryptowerte für institutionelle Kunden verwaltet; Binance sagt, es habe keine Hinweise gefunden, dass Kundenvermögen gefährdet war oder Gelder verloren gingen.
+- Das WSJ wertete ein Jahr Browserverlauf der Hacker und von mehr als 1.400 Opfern gestohlene Dateien aus; Gemini wurde an 121 einzelnen Tagen besucht, ChatGPT an 107, Claude an 49 und Grok an 39.
+- Eine separate nordkoreanische Gruppe, TraderTraitor, stahl am 29. Oktober 2026 rund 6,3 Mrd. USD von Binance; es gibt keine Hinweise, dass die früheren Einbrüche diesen Diebstahl ermöglichten.
+
+## Was Binance sagte und wie sich dies vom Raub über 6,3 Mrd. USD unterscheidet
+
+Ein Binance-Sprecher sagte dem Journal, die Börse habe die Angriffe „damals“ bearbeitet und „keine Hinweise darauf gefunden, dass Vermögen institutioneller Kunden gefährdet war“ oder dass Binance, seine Mitarbeiter oder seine Nutzer Gelder verloren hätten.
+
+Eine andere Gruppe nordkoreanischer Hacker, bekannt als TraderTraitor, stahl am 29. Oktober 2026 rund <strong>6,3 Mrd. USD</strong> von Binance, der größte Krypto-Hack aller Zeiten. Es gibt keine Hinweise darauf, dass die früheren Angriffe den Diebstahl im Oktober ermöglichten, so das Journal, doch der Bericht zitierte einen FBI-Beamten, der bei einer Informationsveranstaltung im November sagte, es sei möglich, dass die Gruppen Informationen miteinander geteilt hätten.
+
+## Wie die Hacker KI-Chatbots nutzten
+
+Das Journal erhielt den Browserverlauf der Hacker über ein Jahr, einschließlich der Titel und in einigen Fällen der Inhalte von Hunderten Gesprächen mit KI-Chatbots, sowie Dateien, die von mehr als <strong>1.400 Opfern</strong> gestohlen wurden. Auch Mitarbeiter des USDT-Emittenten Tether sollen zu den Opfern gehört haben, doch ein Sprecher sagte dem Journal, dass Tethers Systeme, Kundenkonten und Gelder nicht kompromittiert worden seien.
+
+Das Journal wertete die Webverläufe der Hacker aus und stellte fest, dass sie abgesehen von der Google-Suche Googles Gemini häufiger besuchten als jede andere Seite, und zwar an <strong>121 einzelnen Tagen</strong> im Laufe des Jahres. ChatGPT besuchten sie an 107 Tagen, Claude an 49 und Grok an 39.
+
+!figure:chart_ai_chatbot_days_visited
+
+Eine Nutzung, die die Hacker für KI fanden, bestand darin, „psychologische Profile“ ihrer Opfer zu erstellen, um zu entscheiden, als welche von ihnen sie sich in Videoanrufen bei deren Kontakten ausgeben sollten, so das Cybersicherheitsunternehmen Symantec, das die Daten ebenfalls auswertete. Die Hacker spielten im Anruf eine Aufnahme eines früheren Opfers ab und brachten das neue Opfer dann unter dem Vorwand, ein Problem mit dem Ton des Anrufs zu beheben, dazu, Schadsoftware herunterzuladen.
+
+## FaceStealer: ein Schema, das laut Justizministerium über 400 Mio. USD einbrachte
+
+Das US-Justizministerium gab am 12. November 2026 bekannt, Cloud-Infrastruktur beschlagnahmt zu haben, die für das Schema genutzt wurde, das das FBI <strong>FaceStealer</strong> nannte. Die Behörde sagte, das Schema habe den Hackern in 18 Monaten mehr als <strong>400 Mio. USD</strong> in Kryptowerten eingebracht.
+
+Der Server, den das Journal untersuchte, ging erst einen Monat später, am 12. Dezember 2026, offline. Allein in dieser letzten Woche fügten die Hacker mehr als 50 neue Opfer hinzu, so das Journal.
+
+!figure:fact_binance_breaches_facestealer_timeline
+
+!mid_cta
+
+## Was Identitätsvortäuschung per Videoanruf für normale Krypto-Nutzer bedeutet
+
+Social Engineering liegt vor, wenn Kriminelle Menschen dazu bringen, etwas Unsicheres zu tun, etwa eine Datei zu öffnen oder Software zu installieren, statt direkt in ein System einzudringen. Bei diesem Schema gaben sich die Angreifer als jemand aus, den das Ziel kennen oder dem es vertrauen könnte, erschienen in einem Videoanruf und nutzten ein vorgetäuschtes technisches Problem (eine gestörte Tonverbindung) als Vorwand, damit das Opfer Schadsoftware herunterlud.
+
+Für Einsteiger ist wichtig: Die Person auf dem Bildschirm kann vertraut aussehen und klingen, weil die Angreifer Aufnahmen und Profile früherer Opfer verwendeten. Ein vertrautes Gesicht oder eine vertraute Stimme in einem Anruf ist kein Identitätsnachweis, besonders wenn der Anruf mit der Aufforderung endet, etwas zu installieren.
+
+Ein paar praktische Gewohnheiten können das Risiko senken:
+
+- Installieren Sie niemals Software, Browser-Erweiterungen oder „Audio-Fixes“ über einen Link, der während eines Anrufs, per E-Mail oder im Chat geteilt wird, selbst wenn die Person ein Kollege, Freund oder Support-Mitarbeiter zu sein scheint.
+- Prüfen Sie unerwartete Aufforderungen über einen anderen Kanal, dem Sie bereits vertrauen, etwa indem Sie die Person unter einer bekannten Nummer zurückrufen.
+- Nutzen Sie für die Zwei-Faktor-Authentifizierung bei Börsen- und E-Mail-Konten einen Hardware-Sicherheitsschlüssel oder eine Authenticator-App statt SMS-Codes.
+- Halten Sie Geräte und Browser aktuell und bewahren Sie langfristige Ersparnisse in einer Wallet auf, deren Schlüssel Sie selbst kontrollieren, wenn Sie sich mit Selbstverwahrung auskennen, und bedenken Sie, dass die Selbstverwahrung die Verantwortung für Backups und Sicherheit auf Sie überträgt.
+
+Wenn Sie regulierte US-Plattformen vergleichen, ist [Coinbase](REF) eine börsennotierte US-Börse, und Einsteiger sollten deren Sicherheitseinstellungen und Schutzmaßnahmen bei Auszahlungen prüfen, bevor sie dort größere Beträge halten.
+
+!soft: Weiterlesen: [was verwahrte Wallets und Selbstverwahrung sind](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) und [wie Binance eine Einfrieranordnung zu Adressen zustellte, die mit dem Hack über 6,3 Mrd. USD verbunden sind](/articles/binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026).
+
+!end_cta
+
+!disclosure

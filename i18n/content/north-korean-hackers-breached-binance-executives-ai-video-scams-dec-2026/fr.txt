@@ -1,0 +1,64 @@
+title: Des pirates nord-coréens ont piraté les ordinateurs de dirigeants de Binance grâce à l'IA avant un vol distinct de 6,3 milliards de dollars
+page_title: Des pirates nord-coréens ont piraté les ordinateurs de dirigeants de Binance grâce à l'IA
+description: Selon le WSJ, des pirates nord-coréens ont compromis les ordinateurs d'au moins 5 employés de Binance, dont 2 dirigeants, et ont utilisé des chatbots d'IA pour profiler plus de 1 400 victimes dans des arnaques par usurpation en appel vidéo.
+og_description: Selon le WSJ, des pirates nord-coréens ont compromis les ordinateurs d'au moins 5 employés de Binance, dont 2 dirigeants, et ont utilisé l'IA pour profiler plus de 1 400 victimes.
+label: Sécurité
+summary: Des pirates nord-coréens ont compromis les ordinateurs d'au moins cinq employés de Binance, dont deux dirigeants, lors de piratages jusqu'ici non divulgués remontant à près d'un an, a rapporté le Wall Street Journal. Les pirates ont utilisé des chatbots d'IA pour établir des profils psychologiques de plus de 1 400 victimes et se faire passer pour elles lors d'appels vidéo.
+===
+
+Des pirates nord-coréens ont compromis les ordinateurs d'au moins <strong>cinq employés de Binance, dont deux dirigeants</strong>, lors d'une série de piratages jusqu'ici non divulgués remontant à près d'un an, a rapporté le Wall Street Journal, selon [The Block](L1) le samedi 26 décembre 2026.
+
+L'un des ordinateurs compromis contenait des clés de la plateforme que Binance utilise pour gérer les cryptomonnaies de ses clients institutionnels, selon le Journal. Les pirates ont aussi accédé à des « documents d'entreprise sensibles, des communications privées, des documents financiers, des passeports, des documents de divorce et des mots de passe » présents sur ces machines, d'après l'analyse de documents divulgués réalisée par le Journal et citée par [The Block](L1).
+
+!takeaways
+- Des pirates nord-coréens ont compromis les ordinateurs d'au moins 5 employés de Binance, dont 2 dirigeants, lors de piratages remontant à près d'un an (WSJ).
+- Un ordinateur compromis contenait des clés de la plateforme que Binance utilise pour gérer les cryptomonnaies de clients institutionnels ; Binance affirme n'avoir trouvé aucune preuve que les actifs de clients aient été menacés ni que des fonds aient été perdus.
+- Le WSJ a examiné un an d'historique de navigation des pirates et des fichiers volés à plus de 1 400 victimes ; Gemini a été consulté 121 jours distincts, ChatGPT 107, Claude 49 et Grok 39.
+- Un groupe nord-coréen distinct, TraderTraitor, a volé environ 6,3 milliards de dollars à Binance le 29 octobre 2026 ; rien n'indique que les intrusions antérieures aient facilité ce vol.
+
+## Ce qu'a dit Binance, et en quoi cela diffère du vol de 6,3 milliards de dollars
+
+Un porte-parole de Binance a déclaré au Journal que la plateforme avait traité ces piratages « à l'époque » et n'avait trouvé « aucune preuve que les actifs de clients institutionnels aient été mis en danger », ni que Binance, ses employés ou ses utilisateurs aient perdu des fonds.
+
+Un autre groupe de pirates nord-coréens, connu sous le nom de TraderTraitor, a volé environ <strong>6,3 milliards de dollars</strong> à Binance le 29 octobre 2026, dans le plus grand piratage crypto jamais enregistré. Rien n'indique que les piratages antérieurs aient facilité le vol d'octobre, selon le Journal, même si l'article cite un responsable du FBI qui a déclaré lors d'un point presse en novembre qu'il était possible que les groupes aient partagé des informations entre eux.
+
+## Comment les pirates ont utilisé les chatbots d'IA
+
+Le Journal a obtenu un an d'historique de navigation des pirates, y compris les titres et, dans certains cas, le contenu de centaines de conversations avec des chatbots d'IA, ainsi que des fichiers volés à plus de <strong>1 400 victimes</strong>. Des employés de Tether, l'émetteur de l'USDT, figureraient aussi parmi les victimes, mais un porte-parole a déclaré au Journal que les systèmes, les comptes clients et les fonds de Tether n'avaient pas été compromis.
+
+Le Journal a comptabilisé les historiques web des pirates et a constaté qu'en dehors de Google Search, ils consultaient Gemini, de Google, plus souvent que tout autre site, y accédant <strong>121 jours distincts</strong> au cours de l'année. Ils ont consulté ChatGPT 107 jours, Claude 49 jours et Grok 39 jours.
+
+!figure:chart_ai_chatbot_days_visited
+
+L'un des usages que les pirates ont trouvés à l'IA consistait à établir des « profils psychologiques » de leurs victimes afin de déterminer lesquelles usurper lors d'appels vidéo avec leurs contacts, selon l'entreprise de cybersécurité Symantec, qui a également examiné les données. Les pirates diffusaient pendant l'appel un enregistrement d'une victime précédente, puis incitaient la nouvelle victime à télécharger un logiciel malveillant sous prétexte de résoudre un problème audio de l'appel.
+
+## FaceStealer : un système qui, selon le département de la Justice, a rapporté plus de 400 millions de dollars
+
+Le département de la Justice des États-Unis a annoncé le 12 novembre 2026 avoir saisi l'infrastructure cloud utilisée dans ce système, baptisé <strong>FaceStealer</strong> par le FBI. L'agence a indiqué que ce système avait rapporté aux pirates plus de <strong>400 millions de dollars</strong> en cryptomonnaies en 18 mois.
+
+Le serveur examiné par le Journal n'a été mis hors ligne qu'un mois plus tard, le 12 décembre 2026. Les pirates ont ajouté plus de 50 nouvelles victimes rien que pendant cette dernière semaine, selon le Journal.
+
+!figure:fact_binance_breaches_facestealer_timeline
+
+!mid_cta
+
+## Ce que l'usurpation en appel vidéo signifie pour les utilisateurs ordinaires de crypto
+
+L'ingénierie sociale consiste, pour des criminels, à manipuler des personnes afin qu'elles fassent quelque chose de dangereux, comme ouvrir un fichier ou installer un logiciel, au lieu de pénétrer directement dans un système. Dans ce système, les attaquants se faisaient passer pour une personne que la cible pouvait connaître ou en qui elle pouvait avoir confiance, apparaissaient en appel vidéo et utilisaient un faux problème technique (une connexion audio défaillante) comme prétexte pour faire télécharger un logiciel malveillant à la victime.
+
+Le détail important pour les débutants est que la personne à l'écran peut sembler familière, par son visage et sa voix, parce que les attaquants utilisaient des enregistrements et des profils de victimes précédentes. Un visage ou une voix familière lors d'un appel ne prouve pas l'identité, surtout lorsque l'appel se termine par une demande d'installation.
+
+Quelques habitudes pratiques peuvent réduire le risque :
+
+- N'installez jamais de logiciel, d'extension de navigateur ou de « correctif audio » à partir d'un lien partagé pendant un appel, un e-mail ou une discussion, même si la personne semble être un collègue, un ami ou un agent du support.
+- Vérifiez les demandes inattendues par un autre canal auquel vous faites déjà confiance, par exemple en rappelant la personne à un numéro connu.
+- Utilisez une clé de sécurité matérielle ou une application d'authentification pour la double authentification sur les comptes d'exchange et de messagerie, plutôt que des codes par SMS.
+- Gardez vos appareils et navigateurs à jour, et conservez votre épargne de long terme dans un portefeuille dont vous contrôlez les clés si vous maîtrisez l'auto-conservation, en gardant à l'esprit que celle-ci vous rend responsable des sauvegardes et de la sécurité.
+
+Si vous comparez des plateformes américaines réglementées, [Coinbase](REF) est un exchange américain coté en Bourse, et les débutants devraient vérifier ses paramètres de sécurité et ses protections de retrait avant d'y conserver des soldes importants.
+
+!soft: À lire aussi : [ce que sont les portefeuilles avec conservation et en auto-conservation](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) et [comment Binance a signifié une ordonnance de gel visant des adresses liées à son piratage de 6,3 milliards de dollars](/articles/binance-serves-hack-freezing-order-on-chain-23444-bitcoin-addresses-dec-2026).
+
+!end_cta
+
+!disclosure

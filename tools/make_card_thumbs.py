@@ -9643,6 +9643,124 @@ def thumb_btc_below_49k_dec26():
     ], "note": "Editorial Bitcoin pullback chart card by PlainBTC from Kraken 1h data, Alternative.me and Blockmetric."}
 
 
+
+def thumb_nk_binance_ai_dec26():
+    """Deep midnight-teal & slate cybersecurity telemetry card: AI chatbot days visited by North Korean hackers (WSJ)."""
+    base = gradient_bg(top=(6, 38, 46), bottom=(15, 23, 32))
+    d = Draw(base)
+    teal = (45, 212, 191); mint = (94, 234, 212); slate = (148, 163, 184); white = (241, 245, 249)
+    panel = (10, 30, 38); line = (30, 64, 72); amber = (251, 191, 36)
+    # telemetry grid
+    for x in range(0, 641, 32):
+        d.line([(x, 0), (x, 360)], fill=(9, 44, 52), width=1)
+    for y in range(0, 361, 32):
+        d.line([(0, y), (640, y)], fill=(9, 44, 52), width=1)
+    d.rectangle([0, 0, 640, 6], fill=teal)
+    d.rounded_rectangle([24, 18, 250, 40], radius=11, outline=teal, width=1)
+    d.ellipse([34, 25, 42, 33], fill=teal)
+    d.text((50, 29), "CYBERSECURITY  ·  DEC 26, 2026", font=font(FONT_B, 8), fill=mint, anchor="lm")
+    d.text((24, 52), "AI chatbot use by North Korean hackers", font=font(FONT_B, 19), fill=white)
+    d.text((24, 80), "Separate days visited over one year, per WSJ browsing-history review", font=font(FONT_R, 10), fill=slate)
+
+    # Left: horizontal bars
+    d.rounded_rectangle([24, 104, 420, 318], radius=10, fill=panel, outline=line, width=1)
+    d.text((38, 114), "AI CHATBOT  ·  DAYS VISITED", font=font(FONT_B, 8), fill=teal)
+    rows = [("Google Gemini", 121, teal), ("ChatGPT", 107, (20, 184, 166)), ("Claude", 49, (13, 148, 136)), ("Grok", 39, (71, 110, 120))]
+    x0, maxw = 128, 220
+    for i, (name, val, col) in enumerate(rows):
+        y = 140 + i * 42
+        d.text((38, y + 11), name, font=font(FONT_B, 10), fill=white, anchor="lm")
+        d.rounded_rectangle([x0, y, x0 + maxw, y + 22], radius=4, fill=(16, 44, 52))
+        bw = int(val / 121 * maxw)
+        d.rounded_rectangle([x0, y, x0 + bw, y + 22], radius=4, fill=col)
+        d.text((x0 + bw + 8, y + 11), str(val), font=font(FONT_B, 12), fill=mint if i == 0 else white, anchor="lm")
+    d.text((38, 304), "Gemini was their most visited site after Google Search", font=font(FONT_R, 8), fill=slate)
+
+    # Right: telemetry tiles
+    tiles = [("1,400+", "victims' stolen files reviewed", teal),
+             ("5+", "Binance staff compromised, incl. 2 executives", amber),
+             (">$400M", "crypto netted in 18 months (DOJ)", (248, 113, 113))]
+    for i, (big, sub, col) in enumerate(tiles):
+        y = 104 + i * 73
+        d.rounded_rectangle([434, y, 616, y + 65], radius=10, fill=panel, outline=line, width=1)
+        d.rectangle([434, y + 12, 438, y + 53], fill=col)
+        d.text((450, y + 8), big, font=font(FONT_B, 24), fill=col)
+        words = sub.split(" ")
+        l1, l2 = "", ""
+        for w in words:
+            if d.textlength((l1 + " " + w).strip(), font=font(FONT_R, 8)) < 150 and not l2:
+                l1 = (l1 + " " + w).strip()
+            else:
+                l2 = (l2 + " " + w).strip()
+        d.text((450, y + 38), l1, font=font(FONT_R, 8), fill=slate)
+        if l2:
+            d.text((450, y + 49), l2, font=font(FONT_R, 8), fill=slate)
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 334), "Sources: WSJ via The Block, Symantec, U.S. DOJ", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"title": "The Block Dec 26 2026: North Korean hackers breached Binance executives' computers (WSJ)", "license": "Facts cited", "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"},
+    ], "note": "Editorial midnight-teal cybersecurity telemetry card by PlainBTC from WSJ figures reported by The Block."}
+
+
+def thumb_uae_wlf_exit_dec26():
+    """Clean light-ivory, navy & gold institutional governance diagram: UAE-backed firm exits 49% stakes in World Liberty Financial and proposed bank."""
+    base = gradient_bg(top=(252, 250, 244), bottom=(244, 239, 226))
+    d = Draw(base)
+    navy = (23, 37, 84); gold = (184, 142, 47); goldl = (212, 175, 85); ink = (30, 41, 59)
+    slate = (100, 116, 139); white = (255, 255, 255); bd = (222, 212, 188)
+    d.rectangle([0, 0, 640, 6], fill=navy)
+    d.rectangle([0, 6, 640, 9], fill=gold)
+    d.rounded_rectangle([24, 20, 236, 42], radius=11, fill=navy)
+    d.text((130, 31), "GOVERNANCE  ·  DEC 2026", font=font(FONT_B, 8), fill=(250, 240, 210), anchor="mm")
+    d.text((24, 52), "UAE-backed firm exits 49% stakes", font=font(FONT_B, 20), fill=navy)
+    d.text((24, 80), "World Liberty Financial and its proposed national trust bank", font=font(FONT_R, 10), fill=slate)
+
+    # Flow: left node -> arrow -> right node
+    d.rounded_rectangle([24, 108, 214, 226], radius=10, fill=navy)
+    d.text((38, 118), "ARYAM INVESTMENT 1", font=font(FONT_B, 8), fill=goldl)
+    d.text((38, 134), "49%", font=font(FONT_B, 40), fill=white)
+    d.text((38, 184), "stake bought for $500M", font=font(FONT_R, 9), fill=(226, 232, 240))
+    d.text((38, 198), "Jan 2025, 4 days before", font=font(FONT_R, 9), fill=(226, 232, 240))
+    d.text((38, 210), "Trump's second inauguration", font=font(FONT_R, 9), fill=(226, 232, 240))
+
+    d.line([(220, 166), (262, 166)], fill=gold, width=3)
+    d.polygon([(262, 158), (274, 166), (262, 174)], fill=gold)
+    d.text((247, 146), "donated", font=font(FONT_B, 8), fill=gold, anchor="mm")
+
+    d.rounded_rectangle([280, 108, 616, 226], radius=10, fill=white, outline=gold, width=2)
+    d.text((294, 118), "U.S. HEALTH AND EDUCATION TRUST", font=font(FONT_B, 9), fill=gold)
+    d.text((294, 134), "Overseen by former Sen. Tom Harkin (unpaid)", font=font(FONT_R, 9), fill=ink)
+    bens = ["Beacon College (FL)", "Buck Institute (CA)", "Drake University (IA)", "USS Iowa museum, L.A."]
+    for i, b in enumerate(bens):
+        cx = 294 + (i % 2) * 160
+        cy = 156 + (i // 2) * 32
+        d.rounded_rectangle([cx, cy, cx + 150, cy + 26], radius=6, fill=(250, 245, 230), outline=bd, width=1)
+        d.ellipse([cx + 8, cy + 10, cx + 14, cy + 16], fill=gold)
+        d.text((cx + 20, cy + 13), b, font=font(FONT_B, 8), fill=navy, anchor="lm")
+
+    # Bottom strip: bank exit + OCC
+    d.rounded_rectangle([24, 240, 314, 318], radius=10, fill=white, outline=bd, width=1)
+    d.text((38, 250), "PROPOSED BANK PARENT", font=font(FONT_B, 8), fill=gold)
+    d.text((38, 264), "49% stake also exited", font=font(FONT_B, 15), fill=navy)
+    d.text((38, 288), "\"The UAE investors are fully exited,", font=font(FONT_R, 9), fill=slate)
+    d.text((38, 300), "bank included\" (CNBC source)", font=font(FONT_R, 9), fill=slate)
+
+    d.rounded_rectangle([326, 240, 616, 318], radius=10, fill=white, outline=bd, width=1)
+    d.text((340, 250), "WORLD LIBERTY TRUST COMPANY", font=font(FONT_B, 8), fill=gold)
+    d.text((340, 264), "OCC conditional approval", font=font(FONT_B, 15), fill=navy)
+    d.text((340, 288), "August 2026, for the trust company", font=font(FONT_R, 9), fill=slate)
+    d.text((340, 300), "planned to issue and redeem USD1", font=font(FONT_R, 9), fill=slate)
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=slate)
+    d.text((616, 334), "Sources: WSJ via The Block, CNBC, Decrypt", font=font(FONT_R, 8), fill=slate, anchor="ra")
+    return base, {"sources": [
+        {"title": "The Block Dec 26 2026: UAE-backed firm gives up 49% stakes in World Liberty Financial and proposed bank", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"},
+        {"title": "CNBC Dec 24 2026: UAE investors give up 49% stake in proposed crypto bank", "license": "Facts cited", "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"},
+    ], "note": "Editorial ivory, navy and gold governance diagram by PlainBTC from WSJ, CNBC and Decrypt reporting."}
+
+
+
 BUILDERS = {
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
@@ -9877,6 +9995,8 @@ BUILDERS = {
     "bybit-freezes-604095-usdc-linked-coinbase-christmas-exploit-dec-2026": thumb_bybit_freeze_dec26,
     "coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026": thumb_coinbase_86m_hack_dec26,
     "bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026": thumb_btc_below_49k_dec26,
+    "north-korean-hackers-breached-binance-executives-ai-video-scams-dec-2026": thumb_nk_binance_ai_dec26,
+    "uae-firm-exits-49-percent-world-liberty-financial-proposed-bank-dec-2026": thumb_uae_wlf_exit_dec26,
 }
 
 def first_figure_source(slug: str) -> Path | None:
