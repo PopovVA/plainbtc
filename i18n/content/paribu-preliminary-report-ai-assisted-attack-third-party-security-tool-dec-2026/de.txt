@@ -1,0 +1,65 @@
+title: Paribu sagt, KI-gestützte Angreifer nutzten eine Lücke in einem Sicherheitswerkzeug eines Drittanbieters und ein GitHub-Cookie, um 13,58 Millionen Dollar zu stehlen
+page_title: Paribu-Bericht führt Diebstahl von 13,58 Millionen Dollar aus Hot Wallet auf Lücke in Sicherheitswerkzeug eines Drittanbieters zurück
+description: Der vorläufige Bericht von Paribu besagt, dass der Angriff vom 22. Dezember, bei dem 13,58 Millionen Dollar aus der Hot Wallet abflossen, mit einer SQL-Injection-Lücke in einem Sicherheitsprodukt eines Drittanbieters und einem gestohlenen GitHub-Sitzungscookie begann und wahrscheinlich fortgeschrittene KI einbezog.
+og_description: Der vorläufige Bericht von Paribu führt den Diebstahl von 13,58 Millionen Dollar aus der Hot Wallet auf eine Lücke in einem Sicherheitswerkzeug eines Drittanbieters und ein GitHub-Cookie zurück und verweist auf fortgeschrittene KI.
+label: Sicherheit
+summary: Der vorläufige Bericht von Paribu besagt, dass der Angriff vom 22. Dezember, bei dem etwa 13,58 Millionen Dollar aus der Hot Wallet abflossen, mit einer SQL-Injection-Lücke in einem Sicherheitsprodukt eines Drittanbieters und einem gestohlenen GitHub-Sitzungscookie eines Mitarbeiters begann. Die Börse sagt, Geschwindigkeit und Präzision des Angriffs deuteten auf den Einsatz fortgeschrittener KI hin.
+===
+
+Die türkische Kryptobörse Paribu sagt, der Angriff vom 22. Dezember 2026, bei dem etwa <strong>13,58 Millionen Dollar</strong> aus ihrer Hot Wallet abflossen, habe mit einer Lücke in einem Sicherheitsprodukt eines Drittanbieters begonnen und sei wahrscheinlich mit fortgeschrittener künstlicher Intelligenz durchgeführt worden. Die Börse veröffentlichte am Abend des Samstags, 26. Dezember, einen [vorläufigen technischen Bericht](L1), und Gründer und CEO Yasin Oral teilte ihn auf X.
+
+Der Bericht beschreibt eine mehrstufige Kette, die von einer SQL-Injection-Lücke im externen Sicherheitsprodukt bis zu gestohlenen Deployment-Schlüsseln und der Live-Umgebung reichte. Paribu sagt, der Zugang zu Kundenkonten sei nicht kompromittiert worden und der Verlust sei in der Hot Wallet entstanden, die für tägliche Auszahlungen genutzt wird.
+
+!takeaways
+- Der vorläufige Bericht von Paribu führt den Angriff vom 22. Dezember auf eine SQL-Injection-Lücke in einem Sicherheitsprodukt eines Drittanbieters zurück, gefolgt vom Diebstahl des GitHub-Sitzungscookies eines Mitarbeiters.
+- Der Angreifer sendete zwischen 22:24 und 22:36 Uhr Ortszeit 39 unautorisierte Auszahlungen im Wert von etwa 13,58 Millionen Dollar aus der Hot Wallet; weitere 214 Auszahlungsdatensätze wurden nie signiert.
+- Paribu sagt, Geschwindigkeit und Präzision des Angriffs deuteten auf den Einsatz fortgeschrittener KI hin, und von der Erkennung der Anomalie bis zur vollständigen Eindämmung seien etwa 37 Minuten vergangen.
+- Der Großteil der gestohlenen Vermögenswerte wurde in ETH umgewandelt und liegt in 17 Wallets mit etwa 6.718 ETH, die sich seit 00:38 Uhr am 23. Dezember nicht bewegt haben; Paribu sagt, mehr als 50 % der Lücke bereits aus Unternehmensmitteln ersetzt zu haben.
+
+## Wie der Angreifer hineinkam
+
+Laut Bericht begann der Angreifer damit, die Systeme von Paribu von außen zu scannen, und identifizierte mit KI-Unterstützung anhand von außen sichtbarer technischer Spuren ein Sicherheitsprodukt eines Drittanbieters. Nachdem er untersucht hatte, wie das Produkt funktionierte, fand der Angreifer darin eine SQL-Injection-Schwachstelle und nutzte sie für den ersten Zugang.
+
+Dieses Produkt protokollierte Webanfragen, die sein Filter abfing, und eines dieser Protokolle enthielt ein GitHub-Sitzungscookie eines Mitarbeiterkontos. Der Angreifer zog das Cookie aus den Protokollen und nutzte es, um einige Code-Repositories von Paribu zu erreichen.
+
+Paribu verlangt GPG-Signaturen für Codeänderungen. GitHub signiert jedoch Änderungen, die über seine Weboberfläche eingereicht werden, in eigenem Namen. Der Angreifer reichte Änderungen über diese Oberfläche ein, umging damit die Signaturpflicht, ohne eine Warnung auszulösen, und gelangte an Deployment-Zugangsschlüssel. Mit diesen Schlüsseln führte der Angreifer eigenen Code in der Live-Umgebung so aus, dass bestehende Alarme umgangen wurden, berichtete [ShiftDelete.Net](L2) auf Grundlage der Erkenntnisse.
+
+!figure:diagram_paribu_attack_chain
+
+## 39 Auszahlungen in 12 Minuten, und 214, die nie hinausgingen
+
+Einmal drinnen, nutzte der Angreifer Dienste in der Live-Umgebung, um unautorisierte Auszahlungsdatensätze zu erstellen. Zwischen 22:24 und 22:36 Uhr Ortszeit am 22. Dezember wurden 39 davon zu Krypto-Überweisungen aus der Hot Wallet, insgesamt etwa 13,58 Millionen Dollar. Weitere 214 Datensätze wurden nicht signiert: Paribu sagt, Alarme von Paribu Custody hätten den Angriff aufgedeckt, und die Regel-Engine des Verwahrsystems habe weitere unautorisierte Überweisungsanfragen blockiert.
+
+Paribu sagt, auf die Infrastruktur des Verwahranbieters sei nicht zugegriffen worden und es seien keine Blockchain-Signaturschlüssel gestohlen worden. Die Zeit von der Erkennung der Anomalie bis zur vollständigen Eindämmung beziffert das Unternehmen auf etwa 37 Minuten, so [PANews](L3) und [Crypto Briefing](L4). Einzahlungen waren etwa 5 Stunden geschlossen, und Auszahlungen blieben bei den ersten Assets etwa 14,5 Stunden geschlossen.
+
+## Warum Paribu auf KI verweist
+
+Paribu sagt, der Angreifer habe Aufklärung, Erstzugang, Analyse der Codebasis und die Erstellung unautorisierter Auszahlungsdatensätze mit einer Geschwindigkeit und Präzision abgeschlossen, die von Hand schwer zu erreichen sei. Der Bericht sagt, die Spuren gäben begründeten Anlass zu der Vermutung, dass unzensierte Sprachmodelle oder ein KI-basiertes Angriffs- oder Sicherheitswerkzeug eingesetzt wurden. Das ist Paribus eigene Einschätzung, kein unabhängiger forensischer Befund.
+
+Oral schrieb, Aufgaben, die früher Monate voller Versuche, Fehler und Analysen dauerten, dauerten jetzt Minuten. Der Bericht sagt außerdem, dass Angriffe auf das Unternehmen seit September an Zahl und Komplexität zugenommen hätten, während Paribu zu einem neuen Cloud-Anbieter wechselte. Das Volumen von Protokollen und Alarmen stieg weit über das normale Maß, und das Unternehmen sagt, die daraus entstandene Alarmmüdigkeit habe es erschwert, kritische Warnungen rechtzeitig zu erkennen.
+
+!figure:fact_paribu_report_key_numbers
+
+!mid_cta
+
+## Wo das Geld ist und was Paribu unternimmt
+
+Der Großteil der gestohlenen Vermögenswerte wurde in ETH umgewandelt und in 17 Wallets gesammelt, die etwa <strong>6.718 ETH</strong> enthalten und sich seit 00:38 Uhr am 23. Dezember nicht bewegt haben, heißt es im Bericht. Die Adressen wurden Blockchain-Analysefirmen gemeldet. Paribu sagt, die Lücke aus Unternehmensvermögen zu decken und bereits mehr als 50 % davon ersetzt zu haben, und dass der Verlust nicht auf Kundensalden umgelegt wurde.
+
+Eine staatsanwaltschaftliche Ermittlung läuft gemeinsam mit der Polizei, und Paribu sagt, Aufsichtsbehörden wie die türkische Kapitalmarktaufsicht, die Finanzermittlungsstelle MASAK und die Direktion für Cybersicherheit informiert zu haben. Das Unternehmen sagt, es werde rechtliche Schritte, einschließlich Schadenersatz, gegen verantwortlich gemachte Dritte einleiten. Seit der Nacht des 22. Dezember hat es alle im Unternehmen verwendeten Zugangsschlüssel und Passwörter erneuert.
+
+## Was Einsteiger daraus mitnehmen können
+
+Der Bericht erinnert daran, dass eine Börse von vielen externen Bausteinen abhängt, etwa Sicherheitsprodukten, Code-Hosting und Cloud-Anbietern, und dass eine Schwachstelle in einem davon zum Weg in die übrigen werden kann.
+
+- Aktivieren Sie die Zwei-Faktor-Authentifizierung mit einer Authenticator-App oder einem Hardware-Sicherheitsschlüssel, und verwenden Sie für jede Börse und jedes E-Mail-Konto ein eigenes Passwort.
+- Seien Sie vorsichtig mit Browser-Sitzungen: Ein gestohlenes Sitzungscookie kann es jemandem ermöglichen, in Ihrem Namen zu handeln, ohne Ihr Passwort zu kennen. Melden Sie sich auf gemeinsam genutzten Geräten von sensiblen Konten ab.
+- Begegnen Sie unerwarteten Nachrichten über Hacks, Erstattungen oder „Wiederherstellungsangebote“ mit Misstrauen, denn öffentliche Vorfälle ziehen Folgebetrug an.
+
+Wenn Sie regulierte US-Plattformen vergleichen, ist [Coinbase](REF) eine börsennotierte US-Börse, und Einsteiger sollten deren Sicherheitseinstellungen und Auszahlungsschutz prüfen, bevor sie dort größere Guthaben halten.
+
+!soft: Weiterlesen: [unser früherer Bericht über den Diebstahl aus Paribus Hot Wallet und die Wiederaufnahme der Auszahlungen](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026) und [was Custodial- und Self-Custody-Wallets sind](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

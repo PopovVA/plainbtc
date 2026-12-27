@@ -1,0 +1,59 @@
+title: La dificultad de minado de Bitcoin cae un 5,94% en su segundo recorte seguido y se encamina a su primera caída anual desde 2010
+page_title: La dificultad de minado de Bitcoin cae un 5,94% por segundo recorte seguido
+description: La dificultad de minado de Bitcoin cayó un 5,94%, hasta 126,67 billones, el 27 de diciembre de 2026, su segundo recorte seguido, y queda un 14,6% por debajo del inicio de 2026, camino de su primera caída anual desde 2010.
+og_description: La dificultad cayó un 5,94%, hasta 126,67 billones, el 27 de diciembre, su segundo recorte seguido, y está un 14,6% por debajo del inicio de 2026.
+label: Mercados
+summary: La dificultad de minado de Bitcoin cayó un 5,94%, hasta unos 126,67 billones, en el bloque 981.792 del 27 de diciembre de 2026, su segundo recorte seguido tras una caída del 7,18% el 12 de diciembre. La dificultad está ahora un 14,6% por debajo de su nivel al inicio de 2026, lo que convertiría a este en el primer año natural desde 2010 que termina con una dificultad menor.
+===
+
+La dificultad de minado de Bitcoin cayó un <strong>5,94%</strong> el domingo 27 de diciembre de 2026, el segundo recorte consecutivo. El ajuste entró en vigor en el bloque 981.792 a las 05:08 UTC (23:08 CT del sábado 26 de diciembre) y redujo la dificultad de unos <strong>134,68 billones a 126,67 billones</strong>, según datos de [mempool.space](L1).
+
+La caída deja la dificultad un <strong>14,6% por debajo de donde estaba al inicio de 2026</strong>. Como el próximo ajuste no llegará hasta alrededor del 10 de enero de 2027, el nivel actual es el que se mantendrá al cierre del año. Según el mismo historial de mempool.space, eso convertiría a 2026 en el primer año natural desde 2010 que termina con una dificultad menor que la que tenía al empezar.
+
+!takeaways
+- La dificultad cayó un 5,94% en el bloque 981.792 del 27 de diciembre de 2026, de unos 134,68 billones a 126,67 billones.
+- Es el segundo recorte seguido: la dificultad bajó un 7,18% el 12 de diciembre, después de una subida del 7,61% el 27 de noviembre.
+- La dificultad está un 14,6% por debajo de su nivel al inicio de 2026 (148,26 billones) y un 12,7% por debajo del máximo local de 145,09 billones del 27 de noviembre.
+- El próximo ajuste llegará en el bloque 983.808, alrededor del 10 de enero de 2027, por lo que 2026 se perfila como el primer año natural desde 2010 que termina con una dificultad menor que la inicial.
+
+## Qué es un ajuste de dificultad
+
+La dificultad mide lo difícil que es para los mineros encontrar el siguiente bloque de Bitcoin. La red busca producir un bloque cada 10 minutos aproximadamente. Cada 2.016 bloques, unas dos semanas, comprueba cuánto tardó realmente ese tramo y ajusta la dificultad. Si los bloques llegaron con más de 10 minutos de separación, la dificultad baja. Si llegaron más rápido, sube.
+
+El tramo que terminó el 27 de diciembre duró unos 14 días y 22 horas, con bloques que llegaron cada 10 minutos y 39 segundos de media, según las marcas de tiempo de mempool.space. Unos bloques más lentos suelen significar que había menos potencia de cálculo, o hashrate, apuntando a la red, que es lo que ocurre cuando los mineros apagan máquinas.
+
+!figure:chart_difficulty_2026
+
+## Dos recortes en diciembre tras una subida en noviembre
+
+La dificultad subió un 7,61% el 27 de noviembre, hasta unos 145,09 billones. Después cayó un 7,18% el 12 de diciembre y un 5,94% el 27 de diciembre. En conjunto, los dos recortes de diciembre han reducido la dificultad un <strong>12,7%</strong> respecto al nivel del 27 de noviembre, señaló [CryptoPotato](L2). El mismo medio cifró en un 14,6% la caída desde el máximo del 29 de octubre, de unos 148,36 billones.
+
+En todo 2026, los datos de mempool.space muestran 26 ajustes: 14 recortes y 12 subidas. Doce de ellos movieron la dificultad un 5% o más en cualquier dirección, entre ellos una caída del 11,16% el 7 de febrero, un salto del 14,73% el 19 de febrero y una caída del 10,09% el 14 de junio.
+
+Para los mineros que siguen en funcionamiento, una dificultad menor es un alivio parcial. La misma máquina espera encontrar más bloques cuando la red es más fácil. En comparación con el ajuste anterior, una cantidad dada de potencia de cálculo espera ahora alrededor de un 6,3% más de recompensas por bloque al día, porque la producción esperada aumenta en proporción a la dificultad anterior dividida por la nueva. [NewsBTC](L3) estimó que un petahash por segundo obtiene unos 0,000496 BTC al día del subsidio de 3,125 BTC por bloque con la nueva dificultad, frente a 0,000467 BTC antes, sin contar las comisiones.
+
+## Una primera caída anual desde 2010
+
+La dificultad ha terminado cada año natural de 2011 a 2025 por encima de donde empezó, según el historial de ajustes de mempool.space. En 2025 subió alrededor de un 35%, de 109,78 billones a 148,26 billones. Crypto Briefing informó el 27 de diciembre de que la dificultad [se encamina a cerrar 2026 más baja por primera vez desde 2010](L4), citando al analista Maartunn.
+
+!figure:fact_difficulty_annual_change
+
+El nivel actual no es el más bajo del año. La dificultad bajó hasta unos 125,81 billones en el ajuste del 23 de agosto, ligeramente por debajo de los 126,67 billones de hoy.
+
+!mid_cta
+
+## Qué significa esto para principiantes
+
+Un recorte de dificultad no cambia cuántos bitcoins existen ni cómo funciona el límite de 21 millones. El subsidio por bloque sigue en 3,125 BTC hasta el próximo halving. Lo que cambia es cómo se reparte esa recompensa: menos máquinas compitiendo significa que cada máquina que sigue funcionando puede esperar una parte algo mayor.
+
+Para quien simplemente tiene bitcoin, la dificultad es sobre todo una señal de salud. Una dificultad a la baja muestra que algunos mineros han dejado de considerar rentable seguir operando, a menudo porque el precio del bitcoin es bajo en relación con sus costes de electricidad y equipos. Una dificultad al alza muestra lo contrario. No dice nada seguro sobre hacia dónde irá el precio después.
+
+El próximo ajuste, en el bloque 983.808, se estima para alrededor del 10 de enero de 2027. Los primeros bloques tras el recorte del domingo son solo una muestra pequeña, así que es pronto para decir en qué dirección irá ese ajuste.
+
+Si eres nuevo en bitcoin y buscas una plataforma regulada en EE. UU., [Coinbase](REF) es un exchange estadounidense que cotiza en bolsa donde los principiantes pueden comprar, vender y guardar bitcoin. Compara comisiones y opciones de seguridad antes de empezar.
+
+!soft: Lecturas relacionadas: [cómo los ingresos de los mineros por unidad de potencia de cálculo cayeron por debajo de 2 centavos por terahash](/articles/bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026) y [por qué bitcoin bajó de 49.000 dólares al enfriarse el repunte navideño](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026).
+
+!end_cta
+
+!disclosure

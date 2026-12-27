@@ -1,0 +1,65 @@
+title: Paribu, yapay zeka destekli saldırganların 13,58 milyon dolar çalmak için üçüncü taraf bir güvenlik aracındaki açığı ve bir GitHub çerezini kullandığını söylüyor
+page_title: Paribu raporu 13,58 milyon dolarlık sıcak cüzdan hırsızlığını üçüncü taraf güvenlik aracındaki açığa bağlıyor
+description: Paribu'nun ön raporu, sıcak cüzdanından 13,58 milyon doların çıktığı 22 Aralık saldırısının üçüncü taraf bir güvenlik ürünündeki SQL injection açığı ve çalınan bir GitHub oturum çereziyle başladığını ve muhtemelen ileri düzey yapay zeka içerdiğini söylüyor.
+og_description: Paribu'nun ön raporu, 13,58 milyon dolarlık sıcak cüzdan hırsızlığını üçüncü taraf bir güvenlik aracındaki açığa ve bir GitHub çerezine bağlıyor ve ileri düzey yapay zekaya işaret ediyor.
+label: Güvenlik
+summary: Paribu'nun ön raporu, sıcak cüzdanından yaklaşık 13,58 milyon doların çıktığı 22 Aralık saldırısının üçüncü taraf bir güvenlik ürünündeki SQL injection açığı ve bir çalışandan çalınan GitHub oturum çereziyle başladığını söylüyor. Borsa, saldırının hızının ve isabetinin ileri düzey yapay zeka kullanımına işaret ettiğini belirtiyor.
+===
+
+Türkiye merkezli kripto para borsası Paribu, sıcak cüzdanından yaklaşık <strong>13,58 milyon dolar</strong> değerinde varlığın çıktığı 22 Aralık 2026 saldırısının üçüncü taraf bir güvenlik ürünündeki açıkla başladığını ve muhtemelen ileri düzey yapay zeka ile gerçekleştirildiğini söylüyor. Borsa, 26 Aralık Cumartesi akşamı bir [teknik ön bulgu raporu](L1) yayımladı ve kurucu ve CEO Yasin Oral raporu X'te paylaştı.
+
+Rapor, dışarıdaki güvenlik ürünündeki bir SQL injection açığından çalınan deploy anahtarlarına ve canlı ortama uzanan çok aşamalı bir zinciri anlatıyor. Paribu, müşteri hesap erişimlerinin ele geçirilmediğini ve kaybın günlük çekimler için kullanılan sıcak cüzdanda oluştuğunu söylüyor.
+
+!takeaways
+- Paribu'nun ön raporu, 22 Aralık saldırısını üçüncü taraf bir güvenlik ürünündeki SQL injection açığına ve ardından bir çalışanın GitHub oturum çerezinin çalınmasına bağlıyor.
+- Saldırgan, yerel saatle 22:24 ile 22:36 arasında sıcak cüzdandan yaklaşık 13,58 milyon dolar değerinde 39 yetkisiz çekim gönderdi; diğer 214 çekim kaydı hiç imzalanmadı.
+- Paribu, saldırının hızının ve isabetinin ileri düzey yapay zeka kullanımına işaret ettiğini ve anomalinin fark edilmesinden tam kontrol altına alınmasına kadar yaklaşık 37 dakika geçtiğini söylüyor.
+- Çalınan varlıkların büyük bölümü ETH'ye çevrildi ve yaklaşık 6.718 ETH tutan 17 cüzdanda, 23 Aralık 00:38'den bu yana hareketsiz duruyor; Paribu, açığın %50'den fazlasını şirket fonlarından yerine koyduğunu söylüyor.
+
+## Saldırgan içeri nasıl girdi
+
+Rapora göre saldırgan, Paribu'nun sistemlerini dışarıdan tarayarak başladı ve yapay zeka desteğiyle, dışarıdan görülebilen teknik izlerden üçüncü taraf bir güvenlik ürününü tespit etti. Ürünün nasıl çalıştığını inceledikten sonra saldırgan üründe bir SQL injection açığı buldu ve bunu ilk erişim için kullandı.
+
+Bu ürün, filtresine takılan web isteklerini kaydediyordu ve bu kayıtlardan biri, bir çalışan hesabına ait GitHub oturum çerezi içeriyordu. Saldırgan çerezi kayıtlardan ayıkladı ve Paribu'nun bazı kod depolarına ulaşmak için kullandı.
+
+Paribu, kod değişikliklerinde GPG imzası zorunlu tutuyor. Ancak GitHub, web arayüzü üzerinden gönderilen değişiklikleri kendi adına imzalıyor. Saldırgan değişikliklerini bu arayüzden gönderdi, böylece herhangi bir uyarı üretmeden imza zorunluluğunu aştı ve deploy erişim anahtarlarına ulaştı. Bu anahtarlarla saldırgan, mevcut alarmlara takılmayacak şekilde canlı ortamda kendi kodunu çalıştırdı, [ShiftDelete.Net](L2) bulgulara dayanarak bildirdi.
+
+!figure:diagram_paribu_attack_chain
+
+## 12 dakikada 39 çekim ve hiç çıkmayan 214 kayıt
+
+İçeri girdikten sonra saldırgan, canlı ortamdaki servisleri kullanarak yetkisiz çekim kayıtları oluşturdu. 22 Aralık'ta yerel saatle 22:24 ile 22:36 arasında bunların 39'u sıcak cüzdandan kripto transferine dönüştü ve toplam yaklaşık 13,58 milyon dolar etti. Diğer 214 kayıt imzalanmadı: Paribu, Paribu Custody'nin ürettiği alarmların saldırıyı ortaya çıkardığını ve saklama sisteminin politika motorunun sonraki yetkisiz transfer taleplerini engellediğini söylüyor.
+
+Paribu, saklama sağlayıcısının altyapısına erişilmediğini ve blokzincir imza anahtarlarının çalınmadığını söylüyor. Anomalinin fark edilmesinden tam kontrol altına alınmasına kadar geçen süreyi yaklaşık 37 dakika olarak veriyor, [PANews](L3) ve [Crypto Briefing](L4) aktarıyor. Yatırmalar yaklaşık 5 saat kapalı kaldı, çekimler ise ilk varlıklarda yaklaşık 14,5 saat kapalı kaldı.
+
+## Paribu neden yapay zekaya işaret ediyor
+
+Paribu, saldırganın keşif, ilk erişim, kod tabanının çözümlenmesi ve yetkisiz çekim kayıtlarının oluşturulması adımlarını insan eliyle ulaşılması güç bir hız ve isabetle tamamladığını söylüyor. Rapor, izlerin sansürsüz dil modellerinin ya da yapay zeka tabanlı bir saldırı veya güvenlik aracının kullanıldığına dair makul şüphe oluşturduğunu belirtiyor. Bu, Paribu'nun kendi değerlendirmesi, bağımsız bir adli inceleme bulgusu değil.
+
+Oral, eskiden aylarca süren deneme, yanılma ve analizlerin artık dakikalar aldığını yazdı. Rapor ayrıca, Paribu yeni bir bulut sağlayıcısına geçerken eylül ayından bu yana şirkete yönelik saldırıların sayısı ve karmaşıklığının arttığını söylüyor. Log ve uyarı hacmi olağan seviyelerin çok üzerine çıktı ve şirket, bunun yol açtığı alarm yorgunluğunun kritik uyarıların zamanında fark edilmesini güçleştirdiğini belirtiyor.
+
+!figure:fact_paribu_report_key_numbers
+
+!mid_cta
+
+## Para nerede ve Paribu ne yapıyor
+
+Çalınan varlıkların büyük bölümü ETH'ye çevrilerek 17 cüzdanda toplandı; bu cüzdanlar yaklaşık <strong>6.718 ETH</strong> tutuyor ve 23 Aralık 00:38'den bu yana hareket etmedi, diyor rapor. Adresler zincir analiz şirketlerine bildirildi. Paribu, açığı şirket varlıklarından karşıladığını ve %50'den fazlasını zaten yerine koyduğunu, kaybın müşteri bakiyelerine yansıtılmadığını söylüyor.
+
+Savcılık soruşturması emniyetle birlikte sürüyor ve Paribu, Sermaye Piyasası Kurulu, mali suçları araştırma birimi MASAK ve Siber Güvenlik Başkanlığı dahil düzenleyici kurumlara bildirim yaptığını söylüyor. Şirket, sorumluluğu tespit edilen üçüncü taraflara karşı tazminat dahil hukuki yollara başvuracağını belirtiyor. 22 Aralık gecesinden bu yana şirket genelinde kullanılan tüm erişim anahtarları ve şifreler yenilendi.
+
+## Yeni başlayanlar bundan ne çıkarabilir
+
+Rapor, bir borsanın güvenlik ürünleri, kod barındırma ve bulut sağlayıcıları gibi birçok dış bileşene bağlı olduğunu ve bunlardan birindeki zayıf noktanın diğerlerine giden bir yol haline gelebileceğini hatırlatıyor.
+
+- Kimlik doğrulama uygulaması veya donanım güvenlik anahtarıyla iki faktörlü kimlik doğrulamayı açın ve her borsa ile e-posta hesabı için benzersiz bir şifre kullanın.
+- Tarayıcı oturumlarına dikkat edin: çalınan bir oturum çerezi, birinin şifrenizi bilmeden sizin adınıza işlem yapmasına izin verebilir. Paylaşılan cihazlarda hassas hesaplardan çıkış yapın.
+- Hackleme, iade veya "kurtarma" teklifleriyle ilgili beklenmedik mesajlara şüpheyle yaklaşın, çünkü kamuya açık olaylar sonraki dolandırıcılıkları çeker.
+
+ABD'de düzenlemeye tabi platformları karşılaştırıyorsanız, [Coinbase](REF) halka açık bir ABD borsasıdır ve yeni başlayanlar orada büyük bakiyeler tutmadan önce güvenlik ayarlarını ve çekim korumalarını incelemelidir.
+
+!soft: İlgili okumalar: [Paribu sıcak cüzdan hırsızlığı ve çekimlerin yeniden başlaması hakkındaki önceki haberimiz](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026) ve [saklamalı ve kişisel saklamalı cüzdanların ne olduğu](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

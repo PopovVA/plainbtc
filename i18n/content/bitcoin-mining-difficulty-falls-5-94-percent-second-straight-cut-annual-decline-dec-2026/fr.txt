@@ -1,0 +1,59 @@
+title: La difficulté de minage du Bitcoin baisse de 5,94 % lors d'une deuxième baisse consécutive, en route vers un premier recul annuel depuis 2010
+page_title: La difficulté de minage du Bitcoin baisse de 5,94 % pour la deuxième fois de suite
+description: La difficulté de minage du Bitcoin a baissé de 5,94 %, à 126,67 billions, le 27 décembre 2026, sa deuxième baisse consécutive, ce qui la place 14,6 % sous son niveau de début 2026 et en route vers un premier recul annuel depuis 2010.
+og_description: La difficulté a baissé de 5,94 %, à 126,67 billions, le 27 décembre, sa deuxième baisse consécutive, et se situe 14,6 % sous son niveau de début 2026.
+label: Marchés
+summary: La difficulté de minage du Bitcoin a baissé de 5,94 %, à environ 126,67 billions, au bloc 981 792 le 27 décembre 2026, sa deuxième baisse consécutive après un recul de 7,18 % le 12 décembre. La difficulté est désormais environ 14,6 % sous son niveau de début 2026, ce qui ferait de cette année la première année civile depuis 2010 à se terminer avec une difficulté plus basse.
+===
+
+La difficulté de minage du Bitcoin a baissé de <strong>5,94 %</strong> le dimanche 27 décembre 2026, une deuxième baisse consécutive. L'ajustement est entré en vigueur au bloc 981 792 à 05:08 UTC (23:08 CT le samedi 26 décembre) et a fait passer la difficulté d'environ <strong>134,68 billions à 126,67 billions</strong>, selon les données de [mempool.space](L1).
+
+Cette baisse place la difficulté environ <strong>14,6 % sous son niveau de début 2026</strong>. Comme le prochain ajustement n'est pas attendu avant le 10 janvier 2027 environ, le niveau actuel est celui qui sera en vigueur à la fin de l'année. D'après le même historique de mempool.space, 2026 serait ainsi la première année civile depuis 2010 à se terminer avec une difficulté plus basse qu'à son début.
+
+!takeaways
+- La difficulté a baissé de 5,94 % au bloc 981 792 le 27 décembre 2026, d'environ 134,68 billions à 126,67 billions.
+- C'est la deuxième baisse consécutive : la difficulté avait reculé de 7,18 % le 12 décembre, après une hausse de 7,61 % le 27 novembre.
+- La difficulté est environ 14,6 % sous son niveau de début 2026 (148,26 billions) et environ 12,7 % sous le pic local de 145,09 billions du 27 novembre.
+- Le prochain ajustement est prévu au bloc 983 808, vers le 10 janvier 2027, donc 2026 devrait être la première année civile depuis 2010 à se terminer avec une difficulté plus basse qu'au départ.
+
+## Qu'est-ce qu'un ajustement de difficulté
+
+La difficulté mesure à quel point il est difficile pour les mineurs de trouver le bloc Bitcoin suivant. Le réseau vise un bloc toutes les 10 minutes environ. Tous les 2 016 blocs, soit à peu près deux semaines, il vérifie combien de temps cette période a réellement pris et ajuste la difficulté. Si les blocs sont arrivés à plus de 10 minutes d'intervalle, la difficulté baisse. S'ils sont arrivés plus vite, elle augmente.
+
+La période qui s'est terminée le 27 décembre a duré environ 14 jours et 22 heures, avec des blocs arrivant toutes les 10 minutes et 39 secondes en moyenne, selon les horodatages de mempool.space. Des blocs plus lents signifient généralement que moins de puissance de calcul, ou hashrate, était dirigée vers le réseau, ce qui se produit quand des mineurs éteignent des machines.
+
+!figure:chart_difficulty_2026
+
+## Deux baisses en décembre après une hausse en novembre
+
+La difficulté a augmenté de 7,61 % le 27 novembre, à environ 145,09 billions. Elle a ensuite baissé de 7,18 % le 12 décembre et de 5,94 % le 27 décembre. Ensemble, les deux baisses de décembre ont fait reculer la difficulté d'environ <strong>12,7 %</strong> par rapport au niveau du 27 novembre, a noté [CryptoPotato](L2). Le même média a chiffré à 14,6 % la baisse depuis le pic du 29 octobre, d'environ 148,36 billions.
+
+Sur l'ensemble de 2026, les données de mempool.space montrent 26 ajustements : 14 baisses et 12 hausses. Douze d'entre eux ont fait bouger la difficulté de 5 % ou plus dans un sens ou dans l'autre, dont une baisse de 11,16 % le 7 février, un bond de 14,73 % le 19 février et une baisse de 10,09 % le 14 juin.
+
+Pour les mineurs encore en activité, une difficulté plus basse est un soulagement partiel. Une même machine peut espérer trouver plus de blocs quand le réseau est plus facile. Par rapport au réglage précédent, une quantité donnée de puissance de calcul peut désormais espérer environ 6,3 % de récompenses de bloc en plus par jour, car la production attendue augmente proportionnellement à l'ancienne difficulté divisée par la nouvelle. [NewsBTC](L3) a estimé qu'un pétahash par seconde rapporte environ 0,000496 BTC par jour grâce à la subvention de 3,125 BTC par bloc avec la nouvelle difficulté, contre 0,000467 BTC auparavant, hors frais.
+
+## Un premier recul annuel depuis 2010
+
+La difficulté a terminé chaque année civile de 2011 à 2025 au-dessus de son niveau de départ, selon l'historique des ajustements de mempool.space. En 2025, elle a progressé d'environ 35 %, de 109,78 billions à 148,26 billions. Crypto Briefing a rapporté le 27 décembre que la difficulté est [en passe de finir 2026 plus bas pour la première fois depuis 2010](L4), citant l'analyste Maartunn.
+
+!figure:fact_difficulty_annual_change
+
+Le niveau actuel n'est pas le plus bas de l'année. La difficulté est descendue à environ 125,81 billions lors de l'ajustement du 23 août, légèrement sous les 126,67 billions d'aujourd'hui.
+
+!mid_cta
+
+## Ce que cela signifie pour les débutants
+
+Une baisse de difficulté ne change ni le nombre de bitcoins existants ni le fonctionnement du plafond de 21 millions. La subvention par bloc reste de 3,125 BTC jusqu'au prochain halving. Ce qui change, c'est la répartition de cette récompense : moins de machines en concurrence signifie que chaque machine qui continue de tourner peut espérer une part un peu plus grande.
+
+Pour quelqu'un qui détient simplement du bitcoin, la difficulté est surtout un indicateur de santé. Une difficulté en baisse montre que certains mineurs ne trouvent plus rentable de continuer, souvent parce que le prix du bitcoin est bas par rapport à leurs coûts d'électricité et d'équipement. Une difficulté en hausse montre l'inverse. Elle ne dit rien de certain sur la direction future du prix.
+
+Le prochain ajustement, au bloc 983 808, est estimé vers le 10 janvier 2027. Les premiers blocs après la baisse de dimanche ne constituent qu'un petit échantillon, il est donc trop tôt pour dire dans quel sens ira cet ajustement.
+
+Si vous débutez avec le bitcoin et cherchez une plateforme réglementée aux États-Unis, [Coinbase](REF) est une plateforme d'échange américaine cotée en bourse où les débutants peuvent acheter, vendre et conserver du bitcoin. Comparez les frais et les paramètres de sécurité avant de commencer.
+
+!soft: À lire aussi : [comment les revenus des mineurs par unité de puissance de calcul sont passés sous 2 centimes par térahash](/articles/bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026) et [pourquoi le bitcoin est passé sous 49 000 dollars alors que le rebond de Noël s'essoufflait](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026).
+
+!end_cta
+
+!disclosure

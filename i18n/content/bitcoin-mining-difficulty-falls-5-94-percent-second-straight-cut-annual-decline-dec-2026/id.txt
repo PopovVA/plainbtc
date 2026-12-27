@@ -1,0 +1,59 @@
+title: Tingkat kesulitan penambangan Bitcoin turun 5,94% untuk kedua kalinya berturut-turut, menuju penurunan tahunan pertama sejak 2010
+page_title: Tingkat kesulitan penambangan Bitcoin turun 5,94% untuk kedua kalinya berturut-turut
+description: Tingkat kesulitan penambangan Bitcoin turun 5,94% menjadi 126,67 triliun pada 27 Desember 2026, penurunan kedua berturut-turut, sehingga berada 14,6% di bawah awal 2026 dan menuju penurunan tahunan pertama sejak 2010.
+og_description: Tingkat kesulitan turun 5,94% menjadi 126,67 triliun pada 27 Desember, penurunan kedua berturut-turut, dan berada 14,6% di bawah awal 2026.
+label: Pasar
+summary: Tingkat kesulitan penambangan Bitcoin turun 5,94% menjadi sekitar 126,67 triliun pada blok 981.792 tanggal 27 Desember 2026, penurunan kedua berturut-turut setelah turun 7,18% pada 12 Desember. Tingkat kesulitan kini sekitar 14,6% di bawah level awal 2026, yang akan menjadikan tahun ini tahun kalender pertama sejak 2010 yang berakhir dengan tingkat kesulitan lebih rendah.
+===
+
+Tingkat kesulitan penambangan Bitcoin turun <strong>5,94%</strong> pada Minggu, 27 Desember 2026, penurunan kedua berturut-turut. Penyesuaian berlaku pada blok 981.792 pukul 05:08 UTC (23:08 CT pada Sabtu, 26 Desember) dan menurunkan tingkat kesulitan dari sekitar <strong>134,68 triliun menjadi 126,67 triliun</strong>, menurut data [mempool.space](L1).
+
+Penurunan ini membuat tingkat kesulitan sekitar <strong>14,6% di bawah posisinya pada awal 2026</strong>. Karena penyesuaian berikutnya baru diperkirakan sekitar 10 Januari 2027, level saat ini adalah level yang akan berlaku pada akhir tahun. Berdasarkan riwayat mempool.space yang sama, hal itu akan menjadikan 2026 tahun kalender pertama sejak 2010 yang berakhir dengan tingkat kesulitan lebih rendah daripada saat dimulai.
+
+!takeaways
+- Tingkat kesulitan turun 5,94% pada blok 981.792 tanggal 27 Desember 2026, dari sekitar 134,68 triliun menjadi 126,67 triliun.
+- Ini penurunan kedua berturut-turut: tingkat kesulitan turun 7,18% pada 12 Desember, setelah naik 7,61% pada 27 November.
+- Tingkat kesulitan sekitar 14,6% di bawah level awal 2026 (148,26 triliun) dan sekitar 12,7% di bawah puncak lokal 145,09 triliun pada 27 November.
+- Penyesuaian berikutnya jatuh pada blok 983.808, sekitar 10 Januari 2027, sehingga 2026 berpotensi menjadi tahun kalender pertama sejak 2010 yang berakhir dengan tingkat kesulitan lebih rendah daripada awal tahun.
+
+## Apa itu penyesuaian tingkat kesulitan
+
+Tingkat kesulitan mengukur seberapa sulit bagi penambang untuk menemukan blok Bitcoin berikutnya. Jaringan menargetkan satu blok kira-kira setiap 10 menit. Setiap 2.016 blok, atau sekitar dua minggu, jaringan memeriksa berapa lama periode itu sebenarnya berlangsung dan menyesuaikan tingkat kesulitan. Jika blok datang dengan jarak lebih dari 10 menit, tingkat kesulitan turun. Jika lebih cepat, tingkat kesulitan naik.
+
+Periode yang berakhir pada 27 Desember berlangsung sekitar 14 hari 22 jam, dengan blok datang rata-rata sekitar setiap 10 menit 39 detik, menurut stempel waktu mempool.space. Blok yang lebih lambat biasanya berarti lebih sedikit daya komputasi, atau hashrate, yang diarahkan ke jaringan, yang terjadi ketika penambang mematikan mesin.
+
+!figure:chart_difficulty_2026
+
+## Dua penurunan pada Desember setelah kenaikan pada November
+
+Tingkat kesulitan naik 7,61% pada 27 November, menjadi sekitar 145,09 triliun. Kemudian turun 7,18% pada 12 Desember dan 5,94% pada 27 Desember. Bersama-sama, dua penurunan pada Desember telah menurunkan tingkat kesulitan sekitar <strong>12,7%</strong> dari level 27 November, catat [CryptoPotato](L2). Media yang sama menghitung penurunan dari puncak 29 Oktober sekitar 148,36 triliun sebesar 14,6%.
+
+Sepanjang 2026, data mempool.space menunjukkan 26 penyesuaian: 14 penurunan dan 12 kenaikan. Dua belas di antaranya mengubah tingkat kesulitan sebesar 5% atau lebih ke salah satu arah, termasuk penurunan 11,16% pada 7 Februari, lonjakan 14,73% pada 19 Februari, dan penurunan 10,09% pada 14 Juni.
+
+Bagi penambang yang masih beroperasi, tingkat kesulitan yang lebih rendah adalah kelegaan sebagian. Mesin yang sama dapat berharap menemukan lebih banyak blok ketika jaringan lebih mudah. Dibandingkan dengan pengaturan sebelumnya, sejumlah daya komputasi tertentu kini dapat mengharapkan sekitar 6,3% lebih banyak imbalan blok per hari, karena hasil yang diharapkan meningkat sebanding dengan tingkat kesulitan lama dibagi tingkat kesulitan baru. [NewsBTC](L3) memperkirakan satu petahash per detik menghasilkan sekitar 0,000496 BTC per hari dari subsidi blok 3,125 BTC pada tingkat kesulitan baru, dibandingkan 0,000467 BTC sebelumnya, tidak termasuk biaya.
+
+## Penurunan tahunan pertama sejak 2010
+
+Tingkat kesulitan mengakhiri setiap tahun kalender dari 2011 hingga 2025 lebih tinggi daripada saat dimulai, menurut riwayat penyesuaian mempool.space. Pada 2025, tingkat kesulitan naik sekitar 35%, dari 109,78 triliun menjadi 148,26 triliun. Crypto Briefing melaporkan pada 27 Desember bahwa tingkat kesulitan [bersiap menutup 2026 lebih rendah untuk pertama kalinya sejak 2010](L4), mengutip analis Maartunn.
+
+!figure:fact_difficulty_annual_change
+
+Level saat ini bukan yang terendah tahun ini. Tingkat kesulitan sempat turun ke sekitar 125,81 triliun pada penyesuaian 23 Agustus, sedikit di bawah 126,67 triliun saat ini.
+
+!mid_cta
+
+## Apa artinya ini bagi pemula
+
+Penurunan tingkat kesulitan tidak mengubah jumlah bitcoin yang ada atau cara kerja batas 21 juta. Subsidi blok tetap 3,125 BTC hingga halving berikutnya. Yang berubah adalah cara imbalan itu dibagi: lebih sedikit mesin yang bersaing berarti setiap mesin yang tetap berjalan dapat mengharapkan bagian yang sedikit lebih besar.
+
+Bagi orang yang sekadar menyimpan bitcoin, tingkat kesulitan terutama merupakan sinyal kesehatan jaringan. Tingkat kesulitan yang turun menunjukkan bahwa sebagian penambang tidak lagi menganggap melanjutkan operasi itu menguntungkan, sering kali karena harga bitcoin rendah dibandingkan biaya listrik dan peralatan mereka. Tingkat kesulitan yang naik menunjukkan sebaliknya. Hal ini tidak mengatakan apa pun secara pasti tentang ke mana harga akan bergerak selanjutnya.
+
+Penyesuaian berikutnya, pada blok 983.808, diperkirakan sekitar 10 Januari 2027. Blok-blok awal setelah penurunan hari Minggu hanya sampel kecil, jadi masih terlalu dini untuk mengatakan ke arah mana penyesuaian itu akan bergerak.
+
+Jika Anda baru mengenal bitcoin dan mencari platform teregulasi di AS, [Coinbase](REF) adalah bursa AS yang tercatat di bursa saham tempat pemula dapat membeli, menjual, dan menyimpan bitcoin. Bandingkan biaya dan pengaturan keamanan sebelum memulai.
+
+!soft: Bacaan terkait: [bagaimana pendapatan penambang per unit daya komputasi turun di bawah 2 sen per terahash](/articles/bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026) dan [mengapa bitcoin turun di bawah $49.000 saat reli Natal mereda](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026).
+
+!end_cta
+
+!disclosure

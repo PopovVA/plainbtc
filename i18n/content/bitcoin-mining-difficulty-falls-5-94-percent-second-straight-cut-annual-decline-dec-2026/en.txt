@@ -1,0 +1,59 @@
+title: Bitcoin mining difficulty falls 5.94% in second straight cut, on track for first annual decline since 2010
+page_title: Bitcoin mining difficulty falls 5.94% in second straight cut
+description: Bitcoin mining difficulty fell 5.94% to 126.67 trillion on Dec. 27, 2026, its second straight cut, leaving it 14.6% below the start of 2026 and on track for a first annual decline since 2010.
+og_description: Difficulty fell 5.94% to 126.67 trillion on Dec. 27, the second straight cut, and is 14.6% below the start of 2026.
+label: Markets
+summary: Bitcoin mining difficulty fell 5.94% to about 126.67 trillion at block 981,792 on Dec. 27, 2026, its second straight cut after a 7.18% drop on Dec. 12. Difficulty is now about 14.6% below its level at the start of 2026, which would make this the first calendar year since 2010 to end with lower difficulty.
+===
+
+Bitcoin's mining difficulty fell <strong>5.94%</strong> on Sunday, Dec. 27, 2026, the second cut in a row. The adjustment took effect at block 981,792 at 05:08 UTC (11:08 p.m. CT on Saturday, Dec. 26), and it lowered difficulty from about <strong>134.68 trillion to 126.67 trillion</strong>, according to data from [mempool.space](L1).
+
+The drop leaves difficulty about <strong>14.6% below where it stood at the start of 2026</strong>. Because the next adjustment is not due until around Jan. 10, 2027, the current level is the one that will stand at the end of the year. Based on the same mempool.space history, that would make 2026 the first calendar year since 2010 to end with difficulty lower than it began.
+
+!takeaways
+- Difficulty fell 5.94% at block 981,792 on Dec. 27, 2026, from about 134.68 trillion to 126.67 trillion.
+- It is the second straight cut: difficulty dropped 7.18% on Dec. 12, after a 7.61% increase on Nov. 27.
+- Difficulty is about 14.6% below its level at the start of 2026 (148.26 trillion) and about 12.7% below the Nov. 27 local peak of 145.09 trillion.
+- The next adjustment is due at block 983,808, around Jan. 10, 2027, so 2026 is set to be the first calendar year since 2010 to end with lower difficulty than it started with.
+
+## What a difficulty adjustment is
+
+Difficulty is a measure of how hard it is for miners to find the next Bitcoin block. The network aims for one block about every 10 minutes. Every 2,016 blocks, roughly two weeks, it checks how long that stretch actually took and adjusts the difficulty. If blocks came slower than 10 minutes apart, difficulty goes down. If they came faster, it goes up.
+
+The stretch that ended on Dec. 27 took about 14 days and 22 hours, with blocks arriving about every 10 minutes and 39 seconds on average, according to the mempool.space timestamps. Slower blocks usually mean less computing power, or hashrate, was pointed at the network, which is what happens when miners switch machines off.
+
+!figure:chart_difficulty_2026
+
+## Two December cuts after a November rise
+
+Difficulty rose 7.61% on Nov. 27, to about 145.09 trillion. It then fell 7.18% on Dec. 12 and 5.94% on Dec. 27. Together, the two December cuts have pulled difficulty down about <strong>12.7%</strong> from the Nov. 27 level, [CryptoPotato](L2) noted. The same outlet put the decline from the Oct. 29 peak of about 148.36 trillion at 14.6%.
+
+Across 2026, mempool.space data shows 26 adjustments: 14 cuts and 12 increases. Twelve of them moved difficulty by 5% or more in either direction, including an 11.16% drop on Feb. 7, a 14.73% jump on Feb. 19 and a 10.09% drop on June 14.
+
+For the miners still running, lower difficulty is a partial relief. The same machine expects to find more blocks when the network is easier. Compared with the previous setting, a given amount of computing power now expects about 6.3% more block rewards per day, because expected output rises in proportion to the old difficulty divided by the new one. [NewsBTC](L3) estimated that one petahash per second earns about 0.000496 BTC a day from the 3.125 BTC block subsidy at the new difficulty, against 0.000467 BTC before, excluding fees.
+
+## A first annual decline since 2010
+
+Difficulty has ended every calendar year from 2011 through 2025 higher than it started, according to the mempool.space adjustment history. In 2025 it rose about 35%, from 109.78 trillion to 148.26 trillion. Crypto Briefing reported on Dec. 27 that difficulty is [set to end 2026 lower for the first time since 2010](L4), citing analyst Maartunn.
+
+!figure:fact_difficulty_annual_change
+
+The current level is not the lowest of the year. Difficulty dipped to about 125.81 trillion at the Aug. 23 adjustment, slightly below today's 126.67 trillion.
+
+!mid_cta
+
+## What this means for beginners
+
+A difficulty cut does not change how many bitcoin exist or how the 21 million cap works. The block subsidy stays at 3.125 BTC until the next halving. What changes is how that reward is shared: fewer competing machines means each machine that keeps running can expect a slightly larger slice.
+
+For someone who simply holds bitcoin, difficulty is mainly a health signal. A falling difficulty shows that some miners have found it unprofitable to keep running, often because the bitcoin price is low relative to their electricity and equipment costs. A rising difficulty shows the opposite. It says nothing certain about where the price goes next.
+
+The next adjustment, at block 983,808, is estimated for around Jan. 10, 2027. Early blocks after Sunday's cut are only a small sample, so it is too soon to say which way that adjustment will go.
+
+If you are new to bitcoin and want a regulated U.S. platform, [Coinbase](REF) is a publicly traded U.S. exchange where beginners can buy, sell and hold bitcoin. Compare fees and security settings before you start.
+
+!soft: Related reading: [how miner revenue per unit of computing power fell below 2 cents per terahash](/articles/bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026) and [why bitcoin slipped below $49,000 as the Christmas rally faded](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026).
+
+!end_cta
+
+!disclosure

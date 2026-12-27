@@ -1,0 +1,65 @@
+title: Paribu diz que atacantes assistidos por IA usaram falha em ferramenta de segurança de terceiros e cookie do GitHub para roubar US$ 13,58 milhões
+page_title: Relatório da Paribu liga roubo de US$ 13,58 milhões da hot wallet a falha em ferramenta de segurança de terceiros
+description: O relatório preliminar da Paribu diz que o ataque de 22 de dezembro que levou US$ 13,58 milhões de sua hot wallet começou com uma falha de injeção de SQL em um produto de segurança de terceiros e um cookie de sessão do GitHub roubado, e provavelmente envolveu IA avançada.
+og_description: O relatório preliminar da Paribu liga o roubo de US$ 13,58 milhões de sua hot wallet a uma falha em ferramenta de segurança de terceiros e a um cookie do GitHub, e aponta para IA avançada.
+label: Segurança
+summary: O relatório preliminar da Paribu diz que o ataque de 22 de dezembro que levou cerca de US$ 13,58 milhões de sua hot wallet começou com uma falha de injeção de SQL em um produto de segurança de terceiros e um cookie de sessão do GitHub roubado de um funcionário. A exchange diz que a velocidade e a precisão do ataque indicam uso de IA avançada.
+===
+
+A exchange turca de criptomoedas Paribu diz que o ataque de 22 de dezembro de 2026 que levou cerca de <strong>US$ 13,58 milhões</strong> de sua hot wallet começou com uma falha em um produto de segurança de terceiros e provavelmente foi realizado com inteligência artificial avançada. A exchange publicou um [relatório técnico preliminar](L1) na noite de sábado, 26 de dezembro, e o fundador e CEO Yasin Oral o compartilhou no X.
+
+O relatório descreve uma cadeia de várias etapas que foi de uma falha de injeção de SQL no produto de segurança externo até chaves de implantação roubadas e o ambiente de produção. A Paribu diz que o acesso às contas dos clientes não foi comprometido e que a perda ocorreu na hot wallet usada para saques diários.
+
+!takeaways
+- O relatório preliminar da Paribu atribui o ataque de 22 de dezembro a uma falha de injeção de SQL em um produto de segurança de terceiros, seguida do roubo do cookie de sessão do GitHub de um funcionário.
+- O atacante enviou 39 saques não autorizados de cerca de US$ 13,58 milhões da hot wallet entre 22:24 e 22:36 no horário local; outros 214 registros de saque nunca foram assinados.
+- A Paribu diz que a velocidade e a precisão do ataque indicam uso de IA avançada, e que levou cerca de 37 minutos da detecção da anomalia até a contenção total.
+- A maior parte dos ativos roubados foi convertida em ETH e está em 17 carteiras com cerca de 6.718 ETH, sem movimentação desde 00:38 de 23 de dezembro; a Paribu diz que já repôs mais de 50% do rombo com recursos da empresa.
+
+## Como o atacante entrou
+
+Segundo o relatório, o atacante começou escaneando os sistemas da Paribu de fora e, com ajuda de IA, identificou um produto de segurança de terceiros a partir de rastros técnicos visíveis externamente. Depois de estudar como o produto funcionava, o atacante encontrou nele uma vulnerabilidade de injeção de SQL e a usou para o acesso inicial.
+
+Esse produto registrava as requisições web capturadas por seu filtro, e um desses registros continha um cookie de sessão do GitHub pertencente à conta de um funcionário. O atacante retirou o cookie dos registros e o usou para chegar a alguns dos repositórios de código da Paribu.
+
+A Paribu exige assinaturas GPG nas alterações de código. O GitHub, porém, assina em seu próprio nome as alterações enviadas pela sua interface web. O atacante enviou alterações por essa interface, o que contornou a exigência de assinatura sem gerar um alerta, e chegou a chaves de acesso de implantação. Com essas chaves, o atacante executou seu próprio código no ambiente de produção de um modo que evitou os alertas existentes, informou o [ShiftDelete.Net](L2) com base nas conclusões.
+
+!figure:diagram_paribu_attack_chain
+
+## 39 saques em 12 minutos, e 214 que nunca saíram
+
+Uma vez dentro, o atacante usou serviços do ambiente de produção para criar registros de saque não autorizados. Entre 22:24 e 22:36 no horário local de 22 de dezembro, 39 deles se tornaram transferências de cripto da hot wallet, somando cerca de US$ 13,58 milhões. Outros 214 registros não foram assinados: a Paribu diz que alertas da Paribu Custody revelaram o ataque, e o mecanismo de políticas do sistema de custódia bloqueou novos pedidos de transferência não autorizados.
+
+A Paribu diz que a infraestrutura do provedor de custódia não foi acessada e que nenhuma chave de assinatura de blockchain foi roubada. Ela estima em cerca de 37 minutos o tempo da detecção da anomalia até a contenção total, segundo [PANews](L3) e [Crypto Briefing](L4). Os depósitos ficaram fechados por cerca de 5 horas, e os saques permaneceram fechados por cerca de 14,5 horas nos primeiros ativos.
+
+## Por que a Paribu aponta para a IA
+
+A Paribu diz que o atacante concluiu o reconhecimento, o acesso inicial, a análise do código e a criação de registros de saque não autorizados com uma velocidade e precisão difíceis de alcançar manualmente. O relatório diz que os rastros dão motivos razoáveis para suspeitar que foram usados modelos de linguagem sem censura, ou uma ferramenta de ataque ou de segurança baseada em IA. Essa é a avaliação da própria Paribu, não uma conclusão forense independente.
+
+Oral escreveu que tarefas que antes levavam meses de tentativa, erro e análise agora levam minutos. O relatório também diz que os ataques contra a empresa aumentaram em número e complexidade desde setembro, enquanto a Paribu migrava para um novo provedor de nuvem. O volume de logs e alertas subiu muito acima do normal, e a empresa diz que a fadiga de alertas resultante dificultou identificar a tempo os avisos críticos.
+
+!figure:fact_paribu_report_key_numbers
+
+!mid_cta
+
+## Onde está o dinheiro e o que a Paribu está fazendo
+
+A maior parte dos ativos roubados foi convertida em ETH e reunida em 17 carteiras, que guardam cerca de <strong>6.718 ETH</strong> e não se movem desde 00:38 de 23 de dezembro, diz o relatório. Os endereços foram informados a empresas de análise de blockchain. A Paribu diz que está cobrindo o rombo com ativos da empresa e já repôs mais de 50% dele, e que a perda não foi repassada aos saldos dos clientes.
+
+Uma investigação do Ministério Público está em andamento com a polícia, e a Paribu diz que notificou reguladores como a Comissão de Valores Mobiliários da Turquia, a unidade de crimes financeiros MASAK e a Diretoria de Segurança Cibernética. A empresa diz que tomará medidas legais, incluindo indenização, contra terceiros considerados responsáveis. Desde a noite de 22 de dezembro, renovou todas as chaves de acesso e senhas usadas na empresa.
+
+## O que iniciantes podem aprender
+
+O relatório lembra que uma exchange depende de muitas peças externas, como produtos de segurança, hospedagem de código e provedores de nuvem, e que um ponto fraco em uma delas pode se tornar um caminho para as demais.
+
+- Ative a autenticação de dois fatores com um aplicativo autenticador ou uma chave de segurança física, e use uma senha única para cada exchange e conta de e-mail.
+- Tenha cuidado com sessões do navegador: um cookie de sessão roubado pode permitir que alguém aja como você sem saber sua senha. Saia de contas sensíveis em dispositivos compartilhados.
+- Desconfie de mensagens inesperadas sobre hacks, reembolsos ou ofertas de "recuperação", porque incidentes públicos atraem golpes posteriores.
+
+Se você está comparando plataformas reguladas nos EUA, a [Coinbase](REF) é uma exchange americana de capital aberto, e iniciantes devem revisar suas configurações de segurança e proteções de saque antes de manter grandes saldos lá.
+
+!soft: Leitura relacionada: [nosso relato anterior sobre o roubo da hot wallet da Paribu e a retomada dos saques](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026) e [o que são carteiras custodiais e de autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

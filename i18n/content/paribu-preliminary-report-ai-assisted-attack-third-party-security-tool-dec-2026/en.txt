@@ -1,0 +1,65 @@
+title: Paribu says AI-assisted attackers used a third-party security tool flaw and a GitHub cookie to steal $13.58 million
+page_title: Paribu report traces $13.58M hot wallet theft to third-party security tool flaw
+description: Paribu's preliminary report says the Dec. 22 attack that took $13.58 million from its hot wallet began with a SQL injection flaw in a third-party security product and a stolen GitHub session cookie, and likely involved advanced AI.
+og_description: Paribu's preliminary report traces its $13.58M hot wallet theft to a third-party security tool flaw and a GitHub cookie, and points to advanced AI.
+label: Security
+summary: Paribu's preliminary report says the Dec. 22 attack that took about $13.58 million from its hot wallet began with a SQL injection flaw in a third-party security product and a stolen employee GitHub session cookie. The exchange says the speed and accuracy of the attack indicate advanced AI use.
+===
+
+Turkish crypto exchange Paribu says the Dec. 22, 2026 attack that took about <strong>$13.58 million</strong> from its hot wallet began with a flaw in a third-party security product and was likely carried out with advanced artificial intelligence. The exchange published a [preliminary technical report](L1) on the evening of Saturday, Dec. 26, and founder and CEO Yasin Oral shared it on X.
+
+The report describes a multi-step chain that ran from a SQL injection flaw in the outside security product to stolen deployment keys and the live environment. Paribu says customer account access was not compromised and that the loss came from the hot wallet used for daily withdrawals.
+
+!takeaways
+- Paribu's preliminary report traces the Dec. 22 attack to a SQL injection flaw in a third-party security product, followed by theft of an employee's GitHub session cookie.
+- The attacker sent 39 unauthorized withdrawals worth about $13.58 million from the hot wallet between 22:24 and 22:36 local time; another 214 withdrawal records were never signed.
+- Paribu says the speed and accuracy of the attack indicate advanced AI use, and that it took about 37 minutes from detecting the anomaly to full containment.
+- Most of the stolen assets were converted to ETH and sit in 17 wallets holding about 6,718 ETH, unmoved since 00:38 on Dec. 23; Paribu says it has replaced more than 50% of the shortfall from company funds.
+
+## How the attacker got in
+
+According to the report, the attacker started by scanning Paribu's systems from the outside and, with AI assistance, identified a third-party security product from technical traces visible externally. After studying how the product worked, the attacker found a SQL injection vulnerability in it and used that for initial access.
+
+That product logged web requests caught by its filter, and one of those logs contained a GitHub session cookie belonging to an employee account. The attacker pulled the cookie from the logs and used it to reach some of Paribu's code repositories.
+
+Paribu requires GPG signatures on code changes. GitHub, however, signs changes submitted through its web interface on its own behalf. The attacker submitted changes through that interface, which got around the signing requirement without triggering a warning, and reached deployment access keys. With those keys, the attacker ran its own code in the live environment in a way that avoided existing alerts, [ShiftDelete.Net](L2) reported from the findings.
+
+!figure:diagram_paribu_attack_chain
+
+## 39 withdrawals in 12 minutes, and 214 that never went out
+
+Once inside, the attacker used services in the live environment to create unauthorized withdrawal records. Between 22:24 and 22:36 local time on Dec. 22, 39 of them became crypto transfers from the hot wallet, totaling about $13.58 million. Another 214 records were not signed: Paribu says alerts from Paribu Custody exposed the attack, and the custody system's policy engine blocked further unauthorized transfer requests.
+
+Paribu says the custody provider's infrastructure was not accessed and no blockchain signing keys were stolen. It puts the time from detecting the anomaly to full containment at about 37 minutes, according to [PANews](L3) and [Crypto Briefing](L4). Deposits were closed for about 5 hours, and withdrawals stayed closed for about 14.5 hours on the first assets.
+
+## Why Paribu points to AI
+
+Paribu says the attacker completed reconnaissance, initial access, analysis of the codebase and the creation of unauthorized withdrawal records with a speed and accuracy that would be hard to reach by hand. The report says the traces give reasonable grounds to suspect that uncensored language models, or an AI-based attack or security tool, were used. That is Paribu's own assessment, not an independent forensic finding.
+
+Oral wrote that tasks that used to take months of trial and error and analysis now take minutes. The report also says attacks on the company have grown in number and complexity since September, while Paribu was moving to a new cloud provider. Log and alert volumes rose far above normal, and the company says the resulting alert fatigue made it harder to spot critical warnings in time.
+
+!figure:fact_paribu_report_key_numbers
+
+!mid_cta
+
+## Where the money is, and what Paribu is doing
+
+Most of the stolen assets were converted to ETH and collected in 17 wallets, which hold about <strong>6,718 ETH</strong> and have not moved since 00:38 on Dec. 23, the report says. The addresses were reported to blockchain analytics firms. Paribu says it is covering the shortfall from company assets and has already replaced more than 50% of it, and that the loss was not passed on to customer balances.
+
+A prosecutor's investigation is underway with the police, and Paribu says it notified regulators including Turkey's Capital Markets Board, the financial crimes unit MASAK and the Cyber Security Directorate. The company says it will pursue legal action, including compensation, against third parties found responsible. Since the night of Dec. 22 it has renewed all access keys and passwords used across the company.
+
+## What beginners can take from this
+
+The report is a reminder that an exchange depends on many outside pieces, such as security products, code hosting and cloud providers, and that a weak spot in one of them can become a path into the rest.
+
+- Turn on two-factor authentication with an authenticator app or a hardware security key, and use a unique password for every exchange and email account.
+- Be careful with browser sessions: a stolen session cookie can let someone act as you without knowing your password. Sign out of sensitive accounts on shared devices.
+- Treat unexpected messages about hacks, refunds or "recovery" offers with suspicion, because public incidents attract follow-up scams.
+
+If you are comparing regulated U.S. platforms, [Coinbase](REF) is a publicly traded U.S. exchange, and beginners should review its security settings and withdrawal protections before keeping large balances there.
+
+!soft: Related reading: [our earlier report on the Paribu hot wallet theft and the restart of withdrawals](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026) and [what custodial and self-custody wallets are](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

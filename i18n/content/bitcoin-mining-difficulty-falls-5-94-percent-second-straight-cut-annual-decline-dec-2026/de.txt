@@ -1,0 +1,59 @@
+title: Bitcoin-Mining-Difficulty fällt um 5,94 % im zweiten Rückgang in Folge und steuert auf ersten Jahresrückgang seit 2010 zu
+page_title: Bitcoin-Mining-Difficulty fällt um 5,94 % im zweiten Rückgang in Folge
+description: Die Bitcoin-Mining-Difficulty fiel am 27. Dezember 2026 um 5,94 % auf 126,67 Billionen, der zweite Rückgang in Folge. Sie liegt damit 14,6 % unter dem Jahresbeginn 2026 und steuert auf den ersten Jahresrückgang seit 2010 zu.
+og_description: Die Difficulty fiel am 27. Dezember um 5,94 % auf 126,67 Billionen, der zweite Rückgang in Folge, und liegt 14,6 % unter dem Jahresbeginn 2026.
+label: Märkte
+summary: Die Bitcoin-Mining-Difficulty fiel am 27. Dezember 2026 bei Block 981.792 um 5,94 % auf etwa 126,67 Billionen, der zweite Rückgang in Folge nach einem Minus von 7,18 % am 12. Dezember. Die Difficulty liegt nun etwa 14,6 % unter ihrem Stand zu Beginn des Jahres 2026, womit dieses Jahr das erste Kalenderjahr seit 2010 wäre, das mit einer niedrigeren Difficulty endet.
+===
+
+Die Mining-Difficulty von Bitcoin fiel am Sonntag, den 27. Dezember 2026, um <strong>5,94 %</strong>, der zweite Rückgang in Folge. Die Anpassung trat bei Block 981.792 um 05:08 UTC (23:08 CT am Samstag, 26. Dezember) in Kraft und senkte die Difficulty von etwa <strong>134,68 Billionen auf 126,67 Billionen</strong>, so Daten von [mempool.space](L1).
+
+Damit liegt die Difficulty etwa <strong>14,6 % unter ihrem Stand zu Beginn des Jahres 2026</strong>. Da die nächste Anpassung erst um den 10. Januar 2027 erwartet wird, ist der aktuelle Wert derjenige, der zum Jahresende gilt. Nach derselben Historie von mempool.space wäre 2026 damit das erste Kalenderjahr seit 2010, das mit einer niedrigeren Difficulty endet, als es begonnen hat.
+
+!takeaways
+- Die Difficulty fiel am 27. Dezember 2026 bei Block 981.792 um 5,94 %, von etwa 134,68 Billionen auf 126,67 Billionen.
+- Es ist der zweite Rückgang in Folge: Am 12. Dezember sank die Difficulty um 7,18 %, nach einem Anstieg um 7,61 % am 27. November.
+- Die Difficulty liegt etwa 14,6 % unter ihrem Stand zu Beginn des Jahres 2026 (148,26 Billionen) und etwa 12,7 % unter dem lokalen Hoch von 145,09 Billionen vom 27. November.
+- Die nächste Anpassung ist bei Block 983.808 um den 10. Januar 2027 fällig, sodass 2026 das erste Kalenderjahr seit 2010 werden dürfte, das mit einer niedrigeren Difficulty endet als zu Jahresbeginn.
+
+## Was eine Difficulty-Anpassung ist
+
+Die Difficulty misst, wie schwer es für Miner ist, den nächsten Bitcoin-Block zu finden. Das Netzwerk strebt etwa alle 10 Minuten einen Block an. Alle 2.016 Blöcke, also ungefähr alle zwei Wochen, prüft es, wie lange dieser Abschnitt tatsächlich gedauert hat, und passt die Difficulty an. Kamen die Blöcke im Abstand von mehr als 10 Minuten, sinkt die Difficulty. Kamen sie schneller, steigt sie.
+
+Der Abschnitt, der am 27. Dezember endete, dauerte etwa 14 Tage und 22 Stunden, wobei die Blöcke im Schnitt etwa alle 10 Minuten und 39 Sekunden kamen, so die Zeitstempel von mempool.space. Langsamere Blöcke bedeuten meist, dass weniger Rechenleistung, also Hashrate, auf das Netzwerk gerichtet war, was passiert, wenn Miner Maschinen abschalten.
+
+!figure:chart_difficulty_2026
+
+## Zwei Rückgänge im Dezember nach einem Anstieg im November
+
+Die Difficulty stieg am 27. November um 7,61 % auf etwa 145,09 Billionen. Danach fiel sie am 12. Dezember um 7,18 % und am 27. Dezember um 5,94 %. Zusammen haben die beiden Dezember-Rückgänge die Difficulty um etwa <strong>12,7 %</strong> gegenüber dem Stand vom 27. November gesenkt, stellte [CryptoPotato](L2) fest. Dasselbe Medium bezifferte den Rückgang seit dem Hoch vom 29. Oktober von etwa 148,36 Billionen auf 14,6 %.
+
+Über das gesamte Jahr 2026 zeigen die Daten von mempool.space 26 Anpassungen: 14 Senkungen und 12 Erhöhungen. Zwölf davon bewegten die Difficulty um 5 % oder mehr in die eine oder andere Richtung, darunter ein Rückgang um 11,16 % am 7. Februar, ein Sprung um 14,73 % am 19. Februar und ein Rückgang um 10,09 % am 14. Juni.
+
+Für die Miner, die weiterlaufen, ist eine niedrigere Difficulty eine teilweise Entlastung. Dieselbe Maschine kann mit mehr Blöcken rechnen, wenn das Netzwerk leichter ist. Im Vergleich zur vorherigen Einstellung kann eine bestimmte Menge Rechenleistung nun mit etwa 6,3 % mehr Blockbelohnungen pro Tag rechnen, weil die erwartete Ausbeute proportional zur alten Difficulty geteilt durch die neue steigt. [NewsBTC](L3) schätzte, dass ein Petahash pro Sekunde bei der neuen Difficulty etwa 0,000496 BTC pro Tag aus der Blocksubvention von 3,125 BTC erhält, gegenüber 0,000467 BTC zuvor, ohne Gebühren.
+
+## Ein erster Jahresrückgang seit 2010
+
+Die Difficulty hat jedes Kalenderjahr von 2011 bis 2025 höher beendet, als sie begonnen hat, so die Anpassungshistorie von mempool.space. Im Jahr 2025 stieg sie um etwa 35 %, von 109,78 Billionen auf 148,26 Billionen. Crypto Briefing berichtete am 27. Dezember, dass die Difficulty [2026 erstmals seit 2010 niedriger beenden dürfte](L4), und zitierte den Analysten Maartunn.
+
+!figure:fact_difficulty_annual_change
+
+Der aktuelle Stand ist nicht der niedrigste des Jahres. Bei der Anpassung am 23. August sank die Difficulty auf etwa 125,81 Billionen, etwas unter den heutigen 126,67 Billionen.
+
+!mid_cta
+
+## Was das für Einsteiger bedeutet
+
+Eine Senkung der Difficulty ändert weder, wie viele Bitcoin es gibt, noch wie die Obergrenze von 21 Millionen funktioniert. Die Blocksubvention bleibt bis zum nächsten Halving bei 3,125 BTC. Was sich ändert, ist die Verteilung dieser Belohnung: Weniger konkurrierende Maschinen bedeuten, dass jede Maschine, die weiterläuft, mit einem etwas größeren Anteil rechnen kann.
+
+Für jemanden, der einfach Bitcoin hält, ist die Difficulty vor allem ein Gesundheitssignal. Eine sinkende Difficulty zeigt, dass einige Miner den Weiterbetrieb nicht mehr für rentabel halten, oft weil der Bitcoin-Preis im Verhältnis zu ihren Strom- und Gerätekosten niedrig ist. Eine steigende Difficulty zeigt das Gegenteil. Sie sagt nichts Sicheres darüber, wohin sich der Preis als Nächstes bewegt.
+
+Die nächste Anpassung, bei Block 983.808, wird für etwa den 10. Januar 2027 geschätzt. Die ersten Blöcke nach dem Rückgang vom Sonntag sind nur eine kleine Stichprobe, daher ist es zu früh, um zu sagen, in welche Richtung diese Anpassung gehen wird.
+
+Wenn Sie neu bei Bitcoin sind und eine regulierte US-Plattform suchen, ist [Coinbase](REF) eine börsennotierte US-Börse, auf der Einsteiger Bitcoin kaufen, verkaufen und halten können. Vergleichen Sie Gebühren und Sicherheitseinstellungen, bevor Sie beginnen.
+
+!soft: Weiterlesen: [wie die Einnahmen der Miner pro Einheit Rechenleistung unter 2 Cent pro Terahash fielen](/articles/bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026) und [warum Bitcoin unter 49.000 Dollar rutschte, als die Weihnachtsrally abkühlte](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,59 @@
+title: Bitcoin madencilik zorluğu ikinci kez üst üste %5,94 düştü, 2010'dan bu yana ilk yıllık düşüşe gidiyor
+page_title: Bitcoin madencilik zorluğu ikinci kez üst üste %5,94 düştü
+description: Bitcoin madencilik zorluğu 27 Aralık 2026'da %5,94 düşerek 126,67 trilyona indi. Bu, üst üste ikinci düşüş oldu ve zorluk 2026 başının %14,6 altında kalarak 2010'dan bu yana ilk yıllık düşüşe doğru ilerliyor.
+og_description: Zorluk 27 Aralık'ta %5,94 düşerek 126,67 trilyona indi, üst üste ikinci düşüş, ve 2026 başının %14,6 altında.
+label: Piyasalar
+summary: Bitcoin madencilik zorluğu 27 Aralık 2026'da 981.792. blokta %5,94 düşerek yaklaşık 126,67 trilyona indi; bu, 12 Aralık'taki %7,18'lik düşüşün ardından üst üste ikinci düşüş oldu. Zorluk şu anda 2026 başındaki seviyesinin yaklaşık %14,6 altında, bu da bu yılı 2010'dan bu yana daha düşük zorlukla biten ilk takvim yılı yapabilir.
+===
+
+Bitcoin'in madencilik zorluğu 27 Aralık 2026 Pazar günü <strong>%5,94</strong> düştü; bu, üst üste ikinci düşüş oldu. Ayarlama 981.792. blokta 05:08 UTC'de (26 Aralık Cumartesi 23:08 CT) yürürlüğe girdi ve zorluğu yaklaşık <strong>134,68 trilyondan 126,67 trilyona</strong> indirdi, [mempool.space](L1) verilerine göre.
+
+Bu düşüş, zorluğu <strong>2026 başındaki seviyesinin yaklaşık %14,6 altına</strong> çekti. Bir sonraki ayarlama yaklaşık 10 Ocak 2027'den önce beklenmediği için, mevcut seviye yıl sonunda geçerli olacak seviye. Aynı mempool.space geçmişine göre bu, 2026'yı 2010'dan bu yana başladığından daha düşük zorlukla bitiren ilk takvim yılı yapabilir.
+
+!takeaways
+- Zorluk 27 Aralık 2026'da 981.792. blokta %5,94 düşerek yaklaşık 134,68 trilyondan 126,67 trilyona indi.
+- Bu, üst üste ikinci düşüş: zorluk 27 Kasım'daki %7,61'lik artışın ardından 12 Aralık'ta %7,18 düşmüştü.
+- Zorluk, 2026 başındaki seviyesinin (148,26 trilyon) yaklaşık %14,6 ve 27 Kasım'daki 145,09 trilyonluk yerel zirvenin yaklaşık %12,7 altında.
+- Bir sonraki ayarlama 983.808. blokta, yaklaşık 10 Ocak 2027'de bekleniyor; bu nedenle 2026, 2010'dan bu yana başlangıçtakinden daha düşük zorlukla biten ilk takvim yılı olmaya hazırlanıyor.
+
+## Zorluk ayarlaması nedir
+
+Zorluk, madencilerin bir sonraki Bitcoin bloğunu bulmasının ne kadar zor olduğunu ölçer. Ağ, yaklaşık her 10 dakikada bir blok hedefler. Her 2.016 blokta, yani kabaca iki haftada bir, bu bölümün gerçekte ne kadar sürdüğünü kontrol eder ve zorluğu ayarlar. Bloklar 10 dakikadan uzun aralıklarla geldiyse zorluk düşer. Daha hızlı geldiyse yükselir.
+
+27 Aralık'ta sona eren bölüm yaklaşık 14 gün 22 saat sürdü ve bloklar ortalama yaklaşık 10 dakika 39 saniyede bir geldi, mempool.space zaman damgalarına göre. Daha yavaş bloklar genellikle ağa daha az işlem gücü, yani hash oranı yöneltildiği anlamına gelir; bu da madenciler makineleri kapattığında olur.
+
+!figure:chart_difficulty_2026
+
+## Kasım'daki artışın ardından Aralık'ta iki düşüş
+
+Zorluk 27 Kasım'da %7,61 artarak yaklaşık 145,09 trilyona çıktı. Ardından 12 Aralık'ta %7,18 ve 27 Aralık'ta %5,94 düştü. İki Aralık düşüşü birlikte zorluğu 27 Kasım seviyesine göre yaklaşık <strong>%12,7</strong> aşağı çekti, [CryptoPotato](L2) belirtti. Aynı yayın, 29 Ekim'deki yaklaşık 148,36 trilyonluk zirveden düşüşü %14,6 olarak hesapladı.
+
+2026 boyunca mempool.space verileri 26 ayarlama gösteriyor: 14 düşüş ve 12 artış. Bunların 12'si zorluğu herhangi bir yönde %5 veya daha fazla değiştirdi; bunlar arasında 7 Şubat'taki %11,16'lık düşüş, 19 Şubat'taki %14,73'lük sıçrama ve 14 Haziran'daki %10,09'luk düşüş var.
+
+Çalışmaya devam eden madenciler için daha düşük zorluk kısmi bir rahatlama sağlar. Ağ daha kolay olduğunda aynı makine daha fazla blok bulmayı bekleyebilir. Önceki ayara kıyasla, belirli bir işlem gücü artık günde yaklaşık %6,3 daha fazla blok ödülü bekleyebilir, çünkü beklenen üretim eski zorluğun yeni zorluğa bölünmesiyle orantılı olarak artar. [NewsBTC](L3), yeni zorlukta saniyede bir petahash'in 3,125 BTC'lik blok sübvansiyonundan günde yaklaşık 0,000496 BTC kazandığını, öncesinde ise 0,000467 BTC olduğunu tahmin etti; ücretler hariç.
+
+## 2010'dan bu yana ilk yıllık düşüş
+
+mempool.space ayarlama geçmişine göre zorluk, 2011'den 2025'e kadar her takvim yılını başladığından daha yüksek bitirdi. 2025'te yaklaşık %35 artarak 109,78 trilyondan 148,26 trilyona çıktı. Crypto Briefing, 27 Aralık'ta analist Maartunn'a atıfta bulunarak zorluğun [2026'yı 2010'dan bu yana ilk kez daha düşük bitirmeye hazırlandığını](L4) bildirdi.
+
+!figure:fact_difficulty_annual_change
+
+Mevcut seviye yılın en düşüğü değil. Zorluk 23 Ağustos ayarlamasında yaklaşık 125,81 trilyona inmişti, bugünkü 126,67 trilyonun biraz altında.
+
+!mid_cta
+
+## Bu yeni başlayanlar için ne anlama geliyor
+
+Zorluk düşüşü, kaç bitcoin olduğunu veya 21 milyonluk sınırın nasıl işlediğini değiştirmez. Blok sübvansiyonu bir sonraki yarılanmaya kadar 3,125 BTC olarak kalır. Değişen, bu ödülün nasıl paylaşıldığıdır: daha az rakip makine, çalışmaya devam eden her makinenin biraz daha büyük bir pay bekleyebileceği anlamına gelir.
+
+Sadece bitcoin tutan biri için zorluk esas olarak bir sağlık göstergesidir. Düşen zorluk, bazı madencilerin çalışmaya devam etmeyi kârlı bulmadığını gösterir; bu genellikle bitcoin fiyatının elektrik ve ekipman maliyetlerine göre düşük olmasından kaynaklanır. Yükselen zorluk bunun tersini gösterir. Fiyatın bundan sonra nereye gideceği hakkında kesin bir şey söylemez.
+
+983.808. bloktaki bir sonraki ayarlamanın yaklaşık 10 Ocak 2027'de olması bekleniyor. Pazar günkü düşüşten sonraki ilk bloklar yalnızca küçük bir örneklem, bu yüzden bu ayarlamanın hangi yöne gideceğini söylemek için henüz erken.
+
+Bitcoin'de yeniyseniz ve ABD'de düzenlemeye tabi bir platform arıyorsanız, [Coinbase](REF) yeni başlayanların bitcoin alıp satabileceği ve tutabileceği, halka açık bir ABD borsasıdır. Başlamadan önce ücretleri ve güvenlik ayarlarını karşılaştırın.
+
+!soft: İlgili okumalar: [madencilerin işlem gücü birimi başına gelirinin terahash başına 2 sentin altına nasıl düştüğü](/articles/bitcoin-hashprice-below-2-cents-per-terahash-first-time-dec-2026) ve [Noel rallisi zayıflarken bitcoinin neden 49.000 doların altına indiği](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,65 @@
+title: Paribu mengatakan penyerang yang dibantu AI memakai celah pada alat keamanan pihak ketiga dan cookie GitHub untuk mencuri $13,58 juta
+page_title: Laporan Paribu mengaitkan pencurian $13,58 juta dari hot wallet dengan celah pada alat keamanan pihak ketiga
+description: Laporan awal Paribu mengatakan serangan 22 Desember yang mengambil $13,58 juta dari hot wallet-nya dimulai dengan celah SQL injection pada produk keamanan pihak ketiga dan cookie sesi GitHub yang dicuri, dan kemungkinan melibatkan AI canggih.
+og_description: Laporan awal Paribu mengaitkan pencurian $13,58 juta dari hot wallet-nya dengan celah pada alat keamanan pihak ketiga dan cookie GitHub, serta menunjuk pada AI canggih.
+label: Keamanan
+summary: Laporan awal Paribu mengatakan serangan 22 Desember yang mengambil sekitar $13,58 juta dari hot wallet-nya dimulai dengan celah SQL injection pada produk keamanan pihak ketiga dan cookie sesi GitHub milik karyawan yang dicuri. Bursa tersebut mengatakan kecepatan dan ketepatan serangan menunjukkan penggunaan AI canggih.
+===
+
+Bursa kripto Turki Paribu mengatakan serangan 22 Desember 2026 yang mengambil sekitar <strong>$13,58 juta</strong> dari hot wallet-nya dimulai dengan celah pada produk keamanan pihak ketiga dan kemungkinan dilakukan dengan kecerdasan buatan canggih. Bursa tersebut menerbitkan [laporan teknis awal](L1) pada malam Sabtu, 26 Desember, dan pendiri sekaligus CEO Yasin Oral membagikannya di X.
+
+Laporan itu menggambarkan rangkaian beberapa tahap yang bermula dari celah SQL injection pada produk keamanan eksternal hingga kunci deployment yang dicuri dan lingkungan produksi. Paribu mengatakan akses ke akun nasabah tidak dibobol dan kerugian terjadi pada hot wallet yang digunakan untuk penarikan harian.
+
+!takeaways
+- Laporan awal Paribu menelusuri serangan 22 Desember ke celah SQL injection pada produk keamanan pihak ketiga, yang diikuti pencurian cookie sesi GitHub milik seorang karyawan.
+- Penyerang mengirim 39 penarikan tidak sah senilai sekitar $13,58 juta dari hot wallet antara pukul 22:24 dan 22:36 waktu setempat; 214 catatan penarikan lainnya tidak pernah ditandatangani.
+- Paribu mengatakan kecepatan dan ketepatan serangan menunjukkan penggunaan AI canggih, dan butuh sekitar 37 menit dari deteksi anomali hingga penanganan penuh.
+- Sebagian besar aset curian dikonversi ke ETH dan berada di 17 dompet yang menyimpan sekitar 6.718 ETH, tidak bergerak sejak pukul 00:38 pada 23 Desember; Paribu mengatakan telah mengganti lebih dari 50% kekurangan dari dana perusahaan.
+
+## Bagaimana penyerang masuk
+
+Menurut laporan, penyerang memulai dengan memindai sistem Paribu dari luar dan, dengan bantuan AI, mengidentifikasi produk keamanan pihak ketiga dari jejak teknis yang terlihat dari luar. Setelah mempelajari cara kerja produk itu, penyerang menemukan kerentanan SQL injection di dalamnya dan menggunakannya untuk akses awal.
+
+Produk tersebut mencatat permintaan web yang tertangkap oleh filternya, dan salah satu catatan itu berisi cookie sesi GitHub milik akun seorang karyawan. Penyerang mengambil cookie itu dari catatan dan menggunakannya untuk menjangkau beberapa repositori kode Paribu.
+
+Paribu mewajibkan tanda tangan GPG pada perubahan kode. Namun, GitHub menandatangani perubahan yang dikirim melalui antarmuka webnya atas namanya sendiri. Penyerang mengirim perubahan melalui antarmuka itu, sehingga melewati kewajiban tanda tangan tanpa memicu peringatan, dan mencapai kunci akses deployment. Dengan kunci tersebut, penyerang menjalankan kodenya sendiri di lingkungan produksi dengan cara yang menghindari peringatan yang ada, demikian dilaporkan [ShiftDelete.Net](L2) berdasarkan temuan itu.
+
+!figure:diagram_paribu_attack_chain
+
+## 39 penarikan dalam 12 menit, dan 214 yang tidak pernah keluar
+
+Setelah masuk, penyerang menggunakan layanan di lingkungan produksi untuk membuat catatan penarikan tidak sah. Antara pukul 22:24 dan 22:36 waktu setempat pada 22 Desember, 39 di antaranya menjadi transfer kripto dari hot wallet, dengan total sekitar $13,58 juta. Sebanyak 214 catatan lainnya tidak ditandatangani: Paribu mengatakan peringatan dari Paribu Custody mengungkap serangan itu, dan mesin kebijakan sistem kustodi memblokir permintaan transfer tidak sah berikutnya.
+
+Paribu mengatakan infrastruktur penyedia kustodi tidak diakses dan tidak ada kunci penandatanganan blockchain yang dicuri. Perusahaan memperkirakan waktu dari deteksi anomali hingga penanganan penuh sekitar 37 menit, menurut [PANews](L3) dan [Crypto Briefing](L4). Setoran ditutup sekitar 5 jam, dan penarikan tetap ditutup sekitar 14,5 jam untuk aset pertama.
+
+## Mengapa Paribu menunjuk AI
+
+Paribu mengatakan penyerang menyelesaikan pengintaian, akses awal, analisis basis kode, dan pembuatan catatan penarikan tidak sah dengan kecepatan dan ketepatan yang sulit dicapai secara manual. Laporan itu mengatakan jejak yang ada memberi alasan yang masuk akal untuk menduga bahwa model bahasa tanpa sensor, atau alat serangan atau keamanan berbasis AI, telah digunakan. Itu adalah penilaian Paribu sendiri, bukan temuan forensik independen.
+
+Oral menulis bahwa tugas yang dulu memakan waktu berbulan-bulan untuk coba-coba dan analisis kini hanya butuh hitungan menit. Laporan itu juga mengatakan serangan terhadap perusahaan meningkat jumlah dan kompleksitasnya sejak September, saat Paribu sedang berpindah ke penyedia cloud baru. Volume log dan peringatan naik jauh di atas normal, dan perusahaan mengatakan kelelahan terhadap peringatan yang timbul membuat peringatan penting lebih sulit dikenali tepat waktu.
+
+!figure:fact_paribu_report_key_numbers
+
+!mid_cta
+
+## Di mana uangnya, dan apa yang dilakukan Paribu
+
+Sebagian besar aset curian dikonversi ke ETH dan dikumpulkan di 17 dompet, yang menyimpan sekitar <strong>6.718 ETH</strong> dan tidak bergerak sejak pukul 00:38 pada 23 Desember, kata laporan itu. Alamat-alamat tersebut dilaporkan ke perusahaan analitik blockchain. Paribu mengatakan sedang menutup kekurangan dari aset perusahaan dan telah mengganti lebih dari 50% darinya, serta kerugian itu tidak dibebankan ke saldo nasabah.
+
+Penyelidikan kejaksaan sedang berjalan bersama polisi, dan Paribu mengatakan telah memberi tahu regulator termasuk Otoritas Pasar Modal Turki, unit kejahatan keuangan MASAK, dan Direktorat Keamanan Siber. Perusahaan mengatakan akan menempuh jalur hukum, termasuk ganti rugi, terhadap pihak ketiga yang terbukti bertanggung jawab. Sejak malam 22 Desember, perusahaan telah memperbarui semua kunci akses dan kata sandi yang digunakan di seluruh perusahaan.
+
+## Yang bisa dipelajari pemula
+
+Laporan ini mengingatkan bahwa sebuah bursa bergantung pada banyak komponen eksternal, seperti produk keamanan, hosting kode, dan penyedia cloud, dan bahwa titik lemah di salah satunya bisa menjadi jalan menuju komponen lainnya.
+
+- Aktifkan autentikasi dua faktor dengan aplikasi autentikator atau kunci keamanan perangkat keras, dan gunakan kata sandi unik untuk setiap bursa dan akun email.
+- Berhati-hatilah dengan sesi browser: cookie sesi yang dicuri bisa memungkinkan seseorang bertindak sebagai Anda tanpa mengetahui kata sandi Anda. Keluar dari akun sensitif di perangkat bersama.
+- Curigai pesan tak terduga tentang peretasan, pengembalian dana, atau tawaran "pemulihan", karena insiden publik menarik penipuan lanjutan.
+
+Jika Anda membandingkan platform teregulasi di AS, [Coinbase](REF) adalah bursa AS yang tercatat di bursa saham, dan pemula sebaiknya meninjau pengaturan keamanan dan perlindungan penarikannya sebelum menyimpan saldo besar di sana.
+
+!soft: Bacaan terkait: [laporan kami sebelumnya tentang pencurian hot wallet Paribu dan dimulainya kembali penarikan](/articles/paribu-13-6-million-hot-wallet-theft-withdrawals-resume-dec-2026) dan [apa itu dompet kustodian dan swakustodi](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

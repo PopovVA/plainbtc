@@ -1,0 +1,64 @@
+[
+ {
+  "id": "diagram_paribu_attack_chain",
+  "src": "/assets/img/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026/diagram-paribu-attack-chain-dec-2026.webp",
+  "file": "diagram-paribu-attack-chain-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "alt": {
+   "en": "Diagram of the Paribu attack chain: outside scan, SQL injection in a third-party security product, employee GitHub session cookie from its logs, code repositories and web-interface changes bypassing the GPG signature rule, deployment keys and the live environment, then 39 unauthorized hot wallet withdrawals worth $13.58 million, with 214 records left unsigned.",
+   "es": "Diagrama de la cadena del ataque a Paribu: escaneo externo, inyección SQL en un producto de seguridad externo, cookie de sesión de GitHub de un empleado hallada en sus registros, repositorios de código y cambios por la interfaz web que sortearon la regla de firma GPG, claves de despliegue y entorno en producción, y luego 39 retiros no autorizados de la hot wallet por 13,58 millones de dólares, con 214 registros sin firmar.",
+   "pt": "Diagrama da cadeia do ataque à Paribu: varredura externa, injeção de SQL em um produto de segurança de terceiros, cookie de sessão do GitHub de um funcionário encontrado em seus registros, repositórios de código e alterações pela interface web que contornaram a regra de assinatura GPG, chaves de implantação e ambiente de produção, e então 39 saques não autorizados da hot wallet de US$ 13,58 milhões, com 214 registros não assinados.",
+   "fr": "Schéma de la chaîne de l'attaque contre Paribu : analyse externe, injection SQL dans un produit de sécurité tiers, cookie de session GitHub d'un employé trouvé dans ses journaux, dépôts de code et modifications via l'interface web contournant la règle de signature GPG, clés de déploiement et environnement de production, puis 39 retraits non autorisés du hot wallet pour 13,58 millions de dollars, avec 214 demandes non signées.",
+   "de": "Diagramm der Angriffskette bei Paribu: Scan von außen, SQL-Injection in einem Sicherheitsprodukt eines Drittanbieters, GitHub-Sitzungscookie eines Mitarbeiters aus dessen Protokollen, Code-Repositories und Änderungen über die Weboberfläche unter Umgehung der GPG-Signaturpflicht, Deployment-Schlüssel und Live-Umgebung, dann 39 unautorisierte Hot-Wallet-Auszahlungen über 13,58 Millionen Dollar, wobei 214 Datensätze unsigniert blieben.",
+   "ru": "Схема цепочки атаки на Paribu: внешнее сканирование, SQL-инъекция в стороннем продукте безопасности, сессионный cookie GitHub сотрудника из его журналов, репозитории кода и изменения через веб-интерфейс в обход правила GPG-подписи, ключи развертывания и рабочая среда, затем 39 несанкционированных выводов из горячего кошелька на $13,58 млн, при этом 214 записей остались неподписанными.",
+   "tr": "Paribu saldırı zincirinin şeması: dışarıdan tarama, üçüncü taraf bir güvenlik ürününde SQL injection, ürünün kayıtlarından alınan çalışan GitHub oturum çerezi, kod depoları ve GPG imza kuralını aşan web arayüzü değişiklikleri, deploy anahtarları ve canlı ortam, ardından 13,58 milyon dolar değerinde 39 yetkisiz sıcak cüzdan çekimi ve imzalanmadan kalan 214 kayıt.",
+   "id": "Diagram rangkaian serangan terhadap Paribu: pemindaian dari luar, SQL injection pada produk keamanan pihak ketiga, cookie sesi GitHub karyawan dari catatannya, repositori kode dan perubahan melalui antarmuka web yang melewati aturan tanda tangan GPG, kunci deployment dan lingkungan produksi, lalu 39 penarikan tidak sah dari hot wallet senilai $13,58 juta, dengan 214 catatan tidak ditandatangani.",
+   "ja": "Paribuへの攻撃の連鎖を示す図：外部スキャン、第三者のセキュリティ製品へのSQLインジェクション、そのログから取得した従業員のGitHubセッションクッキー、コードリポジトリとGPG署名ルールを回避したウェブインターフェースでの変更、デプロイ用キーと本番環境、そして1,358万ドル相当の不正なホットウォレット出金39件と、署名されないまま残った214件。",
+   "ko": "Paribu 공격 경로 도식: 외부 스캔, 제3자 보안 제품의 SQL 인젝션, 그 로그에서 가져온 직원의 GitHub 세션 쿠키, 코드 저장소와 GPG 서명 규칙을 우회한 웹 인터페이스 변경, 배포 키와 운영 환경, 그리고 1,358만 달러 규모의 무단 핫월렛 출금 39건과 서명되지 않은 채 남은 214건."
+  },
+  "caption": {
+   "en": "The attack chain described in Paribu's preliminary report, from the third-party security product to the hot wallet withdrawals. Source: Paribu preliminary report (Dec. 26, 2026).",
+   "es": "La cadena del ataque descrita en el informe preliminar de Paribu, desde el producto de seguridad externo hasta los retiros de la hot wallet. Fuente: informe preliminar de Paribu (26 de diciembre de 2026).",
+   "pt": "A cadeia do ataque descrita no relatório preliminar da Paribu, do produto de segurança de terceiros aos saques da hot wallet. Fonte: relatório preliminar da Paribu (26 de dezembro de 2026).",
+   "fr": "La chaîne de l'attaque décrite dans le rapport préliminaire de Paribu, du produit de sécurité tiers aux retraits du hot wallet. Source : rapport préliminaire de Paribu (26 décembre 2026).",
+   "de": "Die im vorläufigen Bericht von Paribu beschriebene Angriffskette, vom Sicherheitsprodukt eines Drittanbieters bis zu den Auszahlungen aus der Hot Wallet. Quelle: vorläufiger Bericht von Paribu (26. Dezember 2026).",
+   "ru": "Цепочка атаки, описанная в предварительном отчете Paribu, от стороннего продукта безопасности до выводов из горячего кошелька. Источник: предварительный отчет Paribu (26 декабря 2026 года).",
+   "tr": "Paribu'nun ön raporunda anlatılan saldırı zinciri, üçüncü taraf güvenlik ürününden sıcak cüzdan çekimlerine kadar. Kaynak: Paribu ön raporu (26 Aralık 2026).",
+   "id": "Rangkaian serangan yang dijelaskan dalam laporan awal Paribu, dari produk keamanan pihak ketiga hingga penarikan dari hot wallet. Sumber: laporan awal Paribu (26 Desember 2026).",
+   "ja": "Paribuの暫定報告書に記載された攻撃の連鎖。第三者のセキュリティ製品からホットウォレットの出金まで。出典：Paribu暫定報告書（2026年12月26日）。",
+   "ko": "Paribu의 예비 보고서에 설명된 공격 경로, 제3자 보안 제품부터 핫월렛 출금까지. 출처: Paribu 예비 보고서(2026년 12월 26일)."
+  }
+ },
+ {
+  "id": "fact_paribu_report_key_numbers",
+  "src": "/assets/img/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026/fact-paribu-report-key-numbers-dec-2026.webp",
+  "file": "fact-paribu-report-key-numbers-dec-2026.webp",
+  "w": 1200,
+  "h": 630,
+  "alt": {
+   "en": "Fact card with the Paribu logo: $13.58 million taken in 39 unauthorized withdrawals, 214 records not signed, about 37 minutes to containment, about 6,718 ETH sitting unmoved in 17 wallets, and more than 50% of the shortfall replaced by Paribu.",
+   "es": "Tarjeta de datos con el logo de Paribu: 13,58 millones de dólares sustraídos en 39 retiros no autorizados, 214 registros sin firmar, unos 37 minutos hasta la contención, unos 6.718 ETH inmóviles en 17 billeteras y más del 50% del faltante repuesto por Paribu.",
+   "pt": "Cartão de dados com o logotipo da Paribu: US$ 13,58 milhões levados em 39 saques não autorizados, 214 registros não assinados, cerca de 37 minutos até a contenção, cerca de 6.718 ETH parados em 17 carteiras e mais de 50% do rombo reposto pela Paribu.",
+   "fr": "Fiche de données avec le logo de Paribu : 13,58 millions de dollars emportés en 39 retraits non autorisés, 214 demandes non signées, environ 37 minutes jusqu'au confinement, environ 6 718 ETH immobiles dans 17 portefeuilles, et plus de 50 % du manque remplacé par Paribu.",
+   "de": "Datenkarte mit dem Paribu-Logo: 13,58 Millionen Dollar in 39 unautorisierten Auszahlungen entwendet, 214 Datensätze nicht signiert, etwa 37 Minuten bis zur Eindämmung, etwa 6.718 ETH unbewegt in 17 Wallets und mehr als 50 % der Lücke von Paribu ersetzt.",
+   "ru": "Карточка данных с логотипом Paribu: $13,58 млн выведено в 39 несанкционированных выводах, 214 записей не подписаны, около 37 минут до сдерживания, около 6 718 ETH без движения в 17 кошельках и более 50% недостачи возмещено Paribu.",
+   "tr": "Paribu logolu veri kartı: 39 yetkisiz çekimde alınan 13,58 milyon dolar, imzalanmayan 214 kayıt, kontrol altına almaya kadar yaklaşık 37 dakika, 17 cüzdanda hareketsiz yaklaşık 6.718 ETH ve Paribu tarafından yerine konan açığın %50'den fazlası.",
+   "id": "Kartu data dengan logo Paribu: $13,58 juta diambil dalam 39 penarikan tidak sah, 214 catatan tidak ditandatangani, sekitar 37 menit hingga penanganan, sekitar 6.718 ETH tidak bergerak di 17 dompet, dan lebih dari 50% kekurangan diganti oleh Paribu.",
+   "ja": "Paribuのロゴ入りデータカード：不正な出金39件で流出した1,358万ドル、署名されなかった214件の記録、封じ込めまでの約37分、17のウォレットで動かない約6,718 ETH、Paribuが補填した不足分の50%超。",
+   "ko": "Paribu 로고가 있는 데이터 카드: 무단 출금 39건으로 빠져나간 1,358만 달러, 서명되지 않은 기록 214건, 차단까지 약 37분, 17개 지갑에서 움직이지 않는 약 6,718 ETH, Paribu가 보전한 부족분의 50% 이상."
+  },
+  "caption": {
+   "en": "Key figures from Paribu's preliminary report on the Dec. 22 hot wallet theft. Logo: Paribu, used for identification. Sources: Paribu preliminary report, Crypto Briefing, PANews.",
+   "es": "Cifras clave del informe preliminar de Paribu sobre el robo de la hot wallet del 22 de diciembre. Logo: Paribu, usado con fines de identificación. Fuentes: informe preliminar de Paribu, Crypto Briefing, PANews.",
+   "pt": "Números-chave do relatório preliminar da Paribu sobre o roubo da hot wallet de 22 de dezembro. Logotipo: Paribu, usado para identificação. Fontes: relatório preliminar da Paribu, Crypto Briefing, PANews.",
+   "fr": "Chiffres clés du rapport préliminaire de Paribu sur le vol du hot wallet du 22 décembre. Logo : Paribu, utilisé à des fins d'identification. Sources : rapport préliminaire de Paribu, Crypto Briefing, PANews.",
+   "de": "Wichtige Zahlen aus dem vorläufigen Bericht von Paribu zum Diebstahl aus der Hot Wallet am 22. Dezember. Logo: Paribu, zur Identifizierung verwendet. Quellen: vorläufiger Bericht von Paribu, Crypto Briefing, PANews.",
+   "ru": "Ключевые цифры предварительного отчета Paribu о краже из горячего кошелька 22 декабря. Логотип: Paribu, использован для идентификации. Источники: предварительный отчет Paribu, Crypto Briefing, PANews.",
+   "tr": "22 Aralık sıcak cüzdan hırsızlığına ilişkin Paribu ön raporundaki temel rakamlar. Logo: Paribu, tanımlama amacıyla kullanılmıştır. Kaynaklar: Paribu ön raporu, Crypto Briefing, PANews.",
+   "id": "Angka utama dari laporan awal Paribu tentang pencurian hot wallet 22 Desember. Logo: Paribu, digunakan untuk identifikasi. Sumber: laporan awal Paribu, Crypto Briefing, PANews.",
+   "ja": "12月22日のホットウォレット盗難に関するParibuの暫定報告書の主な数値。ロゴ：Paribu、識別のために使用。出典：Paribu暫定報告書、Crypto Briefing、PANews。",
+   "ko": "12월 22일 핫월렛 탈취에 관한 Paribu 예비 보고서의 주요 수치. 로고: Paribu, 식별 목적으로 사용. 출처: Paribu 예비 보고서, Crypto Briefing, PANews."
+  }
+ }
+]

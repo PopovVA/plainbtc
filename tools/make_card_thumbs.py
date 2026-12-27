@@ -9761,6 +9761,131 @@ def thumb_uae_wlf_exit_dec26():
 
 
 
+
+
+def _dec27_logo(width_units):
+    import io as _io
+    png = cairosvg.svg2png(url=str(ROOT / "tools" / "data" / "paribu-logo.svg"), output_width=int(round(width_units * S * 2)))
+    return Image.open(_io.BytesIO(png)).convert("RGBA")
+
+def _dec27_paste(base, overlay, xy_units, size_units):
+    o = overlay.resize(sz(size_units), Image.Resampling.LANCZOS)
+    base.paste(o, sz(xy_units), o)
+
+def thumb_btc_difficulty_dec27():
+    """Warm cream & copper step chart of Bitcoin mining difficulty across 2026 (mempool.space data frozen Dec 27)."""
+    import datetime as _dt
+    base = gradient_bg(top=(252, 249, 243), bottom=(242, 234, 220))
+    d = Draw(base)
+    ink = (41, 33, 24); copper = (184, 92, 32); muted = (120, 106, 90); grid = (226, 216, 200)
+    red = (185, 28, 28); green = (21, 128, 61)
+    d.rectangle([0, 0, 640, 6], fill=copper)
+    d.rounded_rectangle([24, 16, 214, 36], radius=10, fill=(245, 232, 214), outline=copper, width=1)
+    d.text((119, 26), "BITCOIN MINING  ·  DEC 27, 2026", font=font(FONT_B, 9), fill=copper, anchor="mm")
+    d.text((24, 44), "Mining difficulty, 2026", font=font(FONT_B, 20), fill=ink)
+    d.text((24, 72), "Step chart of each adjustment, trillions (T)", font=font(FONT_R, 10), fill=muted)
+
+    A = sorted(json.loads((ROOT / "tools" / "data" / "mempool-difficulty-adjustments-dec27-2026.json").read_text()))
+    A = [(_dt.datetime.fromtimestamp(a[0], _dt.timezone.utc), a[1], a[2], a[3]) for a in A]
+    start = [a for a in A if a[0].year == 2025][-1]
+    pts = [start] + [a for a in A if a[0].year == 2026]
+    x0, x1, y0, y1 = 62, 452, 100, 300
+    t0 = _dt.datetime(2025, 12, 25, tzinfo=_dt.timezone.utc).timestamp()
+    t1 = _dt.datetime(2027, 1, 12, tzinfo=_dt.timezone.utc).timestamp()
+    X = lambda t: x0 + (t - t0) / (t1 - t0) * (x1 - x0)
+    Y = lambda v: y1 - (v / 1e12 - 120) / 35 * (y1 - y0)
+    for v in range(120, 156, 10):
+        d.line([(x0, Y(v * 1e12)), (x1, Y(v * 1e12))], fill=grid, width=1)
+        d.text((x0 - 6, Y(v * 1e12)), f"{v}T", font=font(FONT_R, 9), fill=muted, anchor="rm")
+    for m in (1, 3, 5, 7, 9, 11):
+        t = _dt.datetime(2026, m, 1, tzinfo=_dt.timezone.utc).timestamp()
+        d.text((X(t), y1 + 6), _dt.date(2026, m, 1).strftime("%b"), font=font(FONT_R, 9), fill=muted, anchor="mt")
+    ys = Y(start[2])
+    for xx in range(int(x0), int(x1), 10):
+        d.line([(xx, ys), (xx + 5, ys)], fill=(150, 130, 105), width=1)
+    d.text((x0 + 4, ys - 4), "Start of 2026: 148.26T", font=font(FONT_B, 8), fill=(120, 100, 80), anchor="lb")
+    coords = []
+    for i, a in enumerate(pts):
+        t = t0 if i == 0 else a[0].timestamp()
+        if i: coords.append((X(t), Y(pts[i - 1][2])))
+        coords.append((X(t), Y(a[2])))
+    coords.append((X(_dt.datetime(2026, 12, 27, 14, tzinfo=_dt.timezone.utc).timestamp()), Y(pts[-1][2])))
+    d.line(coords, fill=copper, width=3, joint="curve")
+    for a in pts[1:]:
+        cx, cy = X(a[0].timestamp()), Y(a[2])
+        col = red if a[3] < 1 else green
+        d.ellipse([cx - 3, cy - 3, cx + 3, cy + 3], fill=col)
+    lx, ly = X(pts[-1][0].timestamp()), Y(pts[-1][2])
+    d.text((lx - 8, ly + 2), "126.67T", font=font(FONT_B, 10), fill=red, anchor="rm")
+
+    # right panel
+    d.rounded_rectangle([470, 44, 616, 318], radius=10, fill=(46, 36, 26))
+    d.text((484, 56), "DEC 27 CUT", font=font(FONT_B, 9), fill=(245, 176, 65))
+    d.text((484, 72), "-5.94%", font=font(FONT_B, 30), fill=(245, 176, 65))
+    d.text((484, 112), "134.68T to 126.67T", font=font(FONT_R, 9), fill=(220, 206, 188))
+    d.line([(484, 132), (602, 132)], fill=(92, 74, 54), width=1)
+    d.text((484, 140), "VS START OF 2026", font=font(FONT_B, 9), fill=(245, 176, 65))
+    d.text((484, 156), "-14.6%", font=font(FONT_B, 30), fill=(248, 113, 113))
+    d.text((484, 196), "from 148.26T", font=font(FONT_R, 9), fill=(220, 206, 188))
+    d.line([(484, 216), (602, 216)], fill=(92, 74, 54), width=1)
+    d.text((484, 224), "2nd straight cut", font=font(FONT_B, 11), fill=(250, 246, 238))
+    d.text((484, 242), "after -7.18% on Dec 12", font=font(FONT_R, 9), fill=(220, 206, 188))
+    d.text((484, 266), "Next: ~Jan 10, 2027", font=font(FONT_B, 10), fill=(250, 246, 238))
+    d.text((484, 282), "block 983,808", font=font(FONT_R, 9), fill=(220, 206, 188))
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=muted)
+    d.text((616, 334), "Source: mempool.space difficulty adjustments", font=font(FONT_R, 8), fill=muted, anchor="ra")
+    return base, {"kind": "chart", "sources": [
+        {"title": "mempool.space difficulty adjustments", "license": "Public blockchain data", "url": "https://mempool.space/api/v1/mining/difficulty-adjustments/17y"},
+    ], "note": "Editorial cream and copper difficulty step chart by PlainBTC from mempool.space data frozen Dec 27, 2026."}
+
+
+def thumb_paribu_report_dec27():
+    """Black & lime incident card with the official Paribu logo and the attack chain from Paribu's preliminary report."""
+    base = gradient_bg(top=(20, 20, 20), bottom=(10, 10, 10))
+    d = Draw(base)
+    lime = (155, 186, 60); limel = (190, 214, 110); white = (245, 245, 245); mut = (160, 160, 160)
+    panel = (28, 28, 28); line = (58, 58, 58); red = (239, 83, 80)
+    d.rectangle([0, 0, 640, 6], fill=lime)
+    logo = _dec27_logo(118)
+    _dec27_paste(base, logo, (24, 18), (118, 22))
+    d.rounded_rectangle([420, 16, 616, 38], radius=11, outline=lime, width=1)
+    d.text((518, 27), "PRELIMINARY REPORT · DEC 26", font=font(FONT_B, 9), fill=limel, anchor="mm")
+    d.text((24, 50), "Attack chain in the Dec 22 hot wallet theft", font=font(FONT_B, 17), fill=white)
+
+    steps = [("1", "Third-party security product", "SQL injection flaw used for initial access"),
+             ("2", "Employee GitHub session cookie", "Found in the product's request logs"),
+             ("3", "Code repositories", "Web-interface changes bypassed GPG signing rule"),
+             ("4", "Deployment keys, live environment", "Attacker ran its own code"),
+             ("5", "Hot wallet withdrawals", "39 sent, 214 records left unsigned")]
+    for i, (n, t, s) in enumerate(steps):
+        y = 82 + i * 48
+        last = i == 4
+        d.rounded_rectangle([24, y, 404, y + 42], radius=8, fill=(42, 22, 22) if last else panel, outline=red if last else line, width=1)
+        d.ellipse([32, y + 10, 54, y + 32], fill=red if last else lime)
+        d.text((43, y + 21), n, font=font(FONT_B, 11), fill=(15, 15, 15), anchor="mm")
+        d.text((64, y + 6), t, font=font(FONT_B, 11), fill=white)
+        d.text((64, y + 23), s, font=font(FONT_R, 9), fill=mut)
+        if i < 4:
+            d.line([(43, y + 42), (43, y + 48)], fill=lime, width=2)
+
+    tiles = [("$13.58M", "taken in 39 withdrawals"), ("~37 min", "to full containment"),
+             ("~6,718 ETH", "unmoved in 17 wallets"), (">50%", "of shortfall replaced")]
+    for i, (big, sub) in enumerate(tiles):
+        y = 82 + i * 60
+        d.rounded_rectangle([420, y, 616, y + 52], radius=8, fill=panel, outline=line, width=1)
+        d.rectangle([420, y + 10, 424, y + 42], fill=lime)
+        d.text((434, y + 5), big, font=font(FONT_B, 20), fill=limel if i in (0, 2) else white)
+        d.text((434, y + 33), sub, font=font(FONT_R, 9), fill=mut)
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=mut)
+    d.text((616, 334), "Source: Paribu preliminary report · Logo: Paribu", font=font(FONT_R, 8), fill=mut, anchor="ra")
+    return base, {"kind": "diagram", "sources": [
+        {"title": "Paribu preliminary report, Dec 26 2026", "license": "Facts cited", "url": "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu"},
+        {"file": "https://www.paribu.com/icon/paribu-color.svg", "license": "Official logo, used for identification", "url": "https://www.paribu.com/", "credit": "Paribu"},
+    ], "note": "Editorial black and lime attack-chain card by PlainBTC with the official Paribu logo."}
+
+
 BUILDERS = {
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
@@ -9997,6 +10122,8 @@ BUILDERS = {
     "bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026": thumb_btc_below_49k_dec26,
     "north-korean-hackers-breached-binance-executives-ai-video-scams-dec-2026": thumb_nk_binance_ai_dec26,
     "uae-firm-exits-49-percent-world-liberty-financial-proposed-bank-dec-2026": thumb_uae_wlf_exit_dec26,
+    "bitcoin-mining-difficulty-falls-5-94-percent-second-straight-cut-annual-decline-dec-2026": thumb_btc_difficulty_dec27,
+    "paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026": thumb_paribu_report_dec27,
 }
 
 def first_figure_source(slug: str) -> Path | None:

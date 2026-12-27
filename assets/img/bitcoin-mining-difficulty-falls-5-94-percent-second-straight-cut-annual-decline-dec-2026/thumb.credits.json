@@ -1,0 +1,21 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "title": "mempool.space difficulty adjustments",
+      "license": "Public blockchain data",
+      "url": "https://mempool.space/api/v1/mining/difficulty-adjustments/17y"
+    }
+  ],
+  "note": "Editorial cream and copper difficulty step chart by PlainBTC from mempool.space data frozen Dec 27, 2026.",
+  "slug": "bitcoin-mining-difficulty-falls-5-94-percent-second-straight-cut-annual-decline-dec-2026",
+  "generated": "2026-12-27T14:09Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}
