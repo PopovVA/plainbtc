@@ -9947,7 +9947,101 @@ def thumb_antarctic_wallet_dec27():
     ], "note": "Editorial glacier ice-blue timeline card by PlainBTC from cited on-chain findings and company statements; no logos or photos."}
 
 
+def thumb_mt_gox_dec28():
+    """Warm cream and plum flow diagram: two Arkham-labeled Mt. Gox wallets (24,051.76 + 10,306.35 BTC)
+    emptied on Dec. 28, 2026 and split into six round lots plus two leftovers."""
+    base = gradient_bg(top=(253, 248, 240), bottom=(244, 232, 222))
+    d = Draw(base)
+    plum = (58, 20, 62); rose = (190, 60, 110); gold = (214, 160, 40); ink = (40, 26, 44); mut = (120, 100, 110)
+    d.rectangle([0, 0, 640, 6], fill=plum)
+    d.rounded_rectangle([24, 16, 214, 36], radius=10, fill=plum)
+    d.text((119, 26), "ON-CHAIN MOVE  ·  DEC 28, 2026", font=font(FONT_B, 9), fill=(255, 214, 120), anchor="mm")
+    d.text((24, 44), "Mt. Gox wallets emptied, coins split into round lots", font=font(FONT_B, 19), fill=plum)
+    d.text((24, 72), "34,358 BTC, about $1.66 billion, 04:27 to 05:57 UTC, after about six months", font=font(FONT_R, 10), fill=mut)
+
+    for name, amt, since, y in [("Wallet 1N7jw...", "24,051.76 BTC", "held since Dec. 5, 2024", 104),
+                               ("Wallet 14FEE...", "10,306.35 BTC", "held since Jun. 2, 2026", 196)]:
+        d.rounded_rectangle([24, y, 190, y + 78], radius=9, fill=plum)
+        d.text((36, y + 9), name, font=font(FONT_R, 9), fill=(230, 200, 220))
+        d.text((36, y + 26), amt, font=font(FONT_B, 17), fill=(255, 214, 120))
+        d.text((36, y + 56), since, font=font(FONT_R, 8), fill=(220, 200, 214))
+    d.rounded_rectangle([232, 140, 336, 206], radius=30, fill=(255, 255, 255), outline=rose, width=2)
+    d.text((284, 160), "12 transactions", font=font(FONT_B, 9), fill=rose, anchor="mm")
+    d.text((284, 174), "split into", font=font(FONT_R, 9), fill=ink, anchor="mm")
+    d.text((284, 186), "round lots", font=font(FONT_R, 9), fill=ink, anchor="mm")
+    d.line([(190, 143), (234, 160)], fill=rose, width=2)
+    d.line([(190, 235), (234, 188)], fill=rose, width=2)
+    d.line([(336, 173), (366, 173)], fill=gold, width=3)
+
+    lots = ["6,000.1", "6,000.1", "6,000.1", "4,250.1", "6,000.1", "6,000.1"]
+    for i, amt in enumerate(lots):
+        x = 372 + (i % 2) * 124; y = 100 + (i // 2) * 58
+        d.rounded_rectangle([x, y, x + 116, y + 50], radius=7, fill=(255, 255, 255), outline=(222, 200, 206), width=1)
+        d.rectangle([x, y + 8, x + 4, y + 42], fill=gold)
+        d.text((x + 12, y + 6), "New address", font=font(FONT_R, 8), fill=mut)
+        d.text((x + 12, y + 20), amt + " BTC", font=font(FONT_B, 14), fill=plum)
+    d.rounded_rectangle([232, 278, 616, 318], radius=7, fill=(244, 232, 214), outline=(222, 200, 170), width=1)
+    d.text((244, 284), "Leftovers: 56.15 BTC and 51.36 BTC in two more new addresses", font=font(FONT_B, 9), fill=ink)
+    d.text((244, 300), "No receiving address had spent coins by 14:12 UTC (mempool.space)", font=font(FONT_R, 8), fill=mut)
+    d.rounded_rectangle([24, 278, 222, 318], radius=7, fill=(255, 255, 255), outline=(222, 200, 206), width=1)
+    d.text((34, 284), "Trustee: no comment yet", font=font(FONT_B, 9), fill=rose)
+    d.text((34, 300), "Moved is not the same as sold", font=font(FONT_R, 8), fill=mut)
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=mut)
+    d.text((616, 334), "Sources: Stalkchain, 99Bitcoins, The Block (Arkham data)", font=font(FONT_R, 8), fill=mut, anchor="ra")
+    return base, {"kind": "diagram", "sources": [
+        {"title": "Stalkchain: Mt. Gox moves 34,358 BTC after six months", "license": "Facts cited", "url": "https://stalkchain.com/news/mt-gox-moves-34358-btc-1-66b-after-six-months"},
+        {"title": "99Bitcoins: Mt. Gox moves 34,358 BTC, what creditors should know", "license": "Facts cited", "url": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors/"},
+        {"title": "The Block: Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets", "license": "Facts cited", "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"},
+    ], "note": "Editorial cream and plum flow diagram by PlainBTC from cited on-chain data; no logos or photos."}
+
+
+def thumb_strategy_pause_dec28():
+    """Deep forest green card: Strategy's Dec. 28, 2026 Form 8-K, $300.0M of MSTR sale proceeds split
+    into $242.6M STRC buybacks and $57.4M USD Cash, with 0 BTC bought and holdings at 855,000 BTC."""
+    base = gradient_bg(top=(16, 62, 50), bottom=(8, 36, 30))
+    d = Draw(base)
+    mint = (140, 220, 176); amber = (240, 168, 60); white = (240, 246, 242); mut = (160, 190, 176); panel = (22, 76, 62)
+    d.rectangle([0, 0, 640, 6], fill=amber)
+    d.rounded_rectangle([24, 16, 214, 36], radius=10, fill=amber)
+    d.text((119, 26), "SEC FORM 8-K  ·  DEC 28, 2026", font=font(FONT_B, 9), fill=(20, 40, 32), anchor="mm")
+    d.text((226, 19), "STRATEGY (MSTR)  ·  WEEK OF DEC 21 TO 27", font=font(FONT_B, 10), fill=mut)
+    d.text((24, 48), "Bitcoin bought this week", font=font(FONT_R, 12), fill=mut)
+    d.text((24, 64), "0 BTC", font=font(FONT_B, 46), fill=amber)
+    d.text((236, 70), "Holdings unchanged", font=font(FONT_R, 11), fill=mut)
+    d.text((236, 86), "855,000 BTC", font=font(FONT_B, 24), fill=mint)
+    d.text((420, 70), "Bought for $64.42B", font=font(FONT_R, 11), fill=mut)
+    d.text((420, 86), "avg $75,340 per BTC", font=font(FONT_B, 14), fill=white)
+
+    d.text((24, 136), "$300.0M raised by selling 4,870,765 MSTR shares", font=font(FONT_B, 13), fill=white)
+    bx0, bx1, by0, by1 = 24, 616, 160, 206
+    ws = round((bx1 - bx0) * 242.6 / 300.0)
+    d.rounded_rectangle([bx0, by0, bx0 + ws, by1], radius=6, fill=mint)
+    d.rounded_rectangle([bx0 + ws + 3, by0, bx1, by1], radius=6, fill=(90, 140, 200))
+    d.text((bx0 + 14, (by0 + by1) // 2), "$242.6M STRC buybacks (about 81%)", font=font(FONT_B, 14), fill=(10, 40, 30), anchor="lm")
+    d.text((bx1 - 10, (by0 + by1) // 2), "$57.4M", font=font(FONT_B, 12), fill=white, anchor="rm")
+    d.text((bx0, by1 + 8), "Blue: added to USD Cash.  2,477,886 STRC shares repurchased, about $97.91 each.", font=font(FONT_R, 9), fill=mut)
+
+    tiles = [("STRC BUYBACKS, 4 WEEKS", "$1.17B", "292.7 + 307.2 + 328.3 + 242.6"),
+             ("BITCOIN BOUGHT, 4 WEEKS", "$116.2M", "500 + 500 + 1,500 + 0 BTC"),
+             ("BUYBACK ROOM LEFT", "$722.5M", "preferred repurchase program")]
+    for i, (lbl, val, sub) in enumerate(tiles):
+        x = 24 + i * 200
+        d.rounded_rectangle([x, 240, x + 192, 318], radius=9, fill=panel)
+        d.text((x + 12, 248), lbl, font=font(FONT_B, 8), fill=mut)
+        d.text((x + 12, 264), val, font=font(FONT_B, 22), fill=amber if i == 1 else mint)
+        d.text((x + 12, 298), sub, font=font(FONT_R, 8), fill=white)
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=mut)
+    d.text((616, 334), "Source: Strategy Inc. Form 8-K, Dec. 28, 2026 (SEC)", font=font(FONT_R, 8), fill=mut, anchor="ra")
+    return base, {"kind": "diagram", "sources": [
+        {"file": "Strategy Inc. SEC Form 8-K (Dec. 28, 2026)", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm", "credit": "Strategy Inc. / SEC EDGAR"},
+        {"title": "Bitcoin Magazine: Strategy pauses bitcoin purchases, spends $242.6M on STRC", "license": "Facts cited", "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"},
+    ], "note": "Editorial deep forest green allocation card by PlainBTC from the cited SEC filing; no logos or photos."}
+
+
 BUILDERS = {
+    "mt-gox-moves-34358-bitcoin-1-66-billion-fresh-wallets-six-month-pause-dec-2026": thumb_mt_gox_dec28,
+    "strategy-pauses-bitcoin-purchases-242-6-million-strc-buyback-dec-2026": thumb_strategy_pause_dec28,
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
     "us-judge-denies-circle-motion-to-dismiss-drift-hack-usdc-lawsuit-dec-2026": thumb_circle_drift_lawsuit_dec24,

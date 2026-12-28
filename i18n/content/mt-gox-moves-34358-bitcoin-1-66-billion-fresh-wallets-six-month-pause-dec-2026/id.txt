@@ -1,0 +1,69 @@
+title: Mt. Gox memindahkan 34,358 bitcoin senilai sekitar $1,66 miliar ke dompet baru setelah enam bulan tanpa aktivitas
+page_title: Mt. Gox memindahkan 34,358 BTC (sekitar $1,66 miliar) ke dompet baru
+description: Dompet yang terkait dengan bursa Mt. Gox yang sudah tutup memindahkan 34,358 BTC, sekitar $1,66 miliar, dini hari pada 28 Desember 2026 dan membagi koin menjadi enam bagian bulat. Wali amanat belum menjelaskan tujuan pemindahan ini.
+og_description: Dompet terkait Mt. Gox memindahkan 34,358 BTC, sekitar $1,66 miliar, ke alamat baru pada 28 Desember 2026. Tidak satu pun alamat baru itu membelanjakan dana hingga 14:12 UTC.
+label: Pasar
+summary: Dompet yang dikaitkan Arkham Intelligence dengan bursa Mt. Gox yang sudah tutup memindahkan 34,358 BTC, sekitar $1,66 miliar, dini hari pada 28 Desember 2026, pergerakan pertamanya dalam sekitar enam bulan. Koin dibagi menjadi enam bagian bulat di alamat baru, dan wali amanat belum menjelaskan transfer tersebut.
+===
+
+Dompet yang terkait dengan Mt. Gox, bursa bitcoin yang runtuh pada 2014, memindahkan 34,358 BTC dini hari pada Senin, 28 Desember 2026. Dengan harga sekitar $48,400, jumlah itu setara sekitar $1,66 miliar. Ini pertama kalinya dalam sekitar enam bulan dompet tersebut memindahkan koin.
+
+Wali amanat rehabilitasi di Tokyo yang mengelola sisa aset bursa belum menjelaskan tujuan transfer ini. Memindahkan bitcoin tidak sama dengan menjualnya, dan sejauh ini tidak ada yang di blockchain yang menunjukkan koin itu sampai ke bursa.
+
+!takeaways
+- Dua dompet yang diberi label Arkham Intelligence sebagai milik Mt. Gox mengirim 24,051.76 BTC dan 10,306.35 BTC antara 04:27 dan 05:57 UTC pada 28 Desember, dalam 12 transaksi.
+- Koin berakhir di delapan alamat baru: lima masing-masing menyimpan 6,000.1 BTC, satu menyimpan 4,250.1 BTC, dan dua sisa sebesar 56.15 BTC dan 51.36 BTC.
+- Pemeriksaan di penjelajah publik mempool.space pada 14:12 UTC tanggal 28 Desember menunjukkan tidak satu pun dari delapan alamat itu membelanjakan koin.
+- Jika alamat baru itu milik pihak lain, hanya 28.813 BTC yang tersisa di dompet yang dikaitkan Arkham dengan Mt. Gox. Jika masih milik wali amanat, harta pailit mengendalikan jumlah yang kurang lebih sama seperti sebelumnya.
+
+## Bagaimana koin berpindah
+
+Pelacak blockchain lebih dulu melaporkan pergerakan ini. SoChain menulis pada 04:54 UTC bahwa dua dompet terkait Mt. Gox memindahkan 34,358 BTC, lalu disusul Lookonchain, The Block, dan Wu Blockchain yang mengutip data Arkham, menurut penelusuran [Stalkchain](L1).
+
+Dompet yang lebih besar, yang diawali 1N7jw, menyimpan 24,051.76 BTC sejak 5 Desember 2024 dan kosong pada 04:27 UTC. Dompet yang lebih kecil, yang diawali 14FEE, menyimpan 10,306.35 BTC sejak 2 Juni 2026 dan kosong pada 04:36 UTC, lapor [99Bitcoins](L2). [The Block](L3) menyebut ini pergerakan Mt. Gox pertama sejak 2 Juni.
+
+Setelah itu setiap bagian melewati rangkaian alamat baru dan dipecah. Sebelum setiap jumlah besar tiba, alamat penerima lebih dulu dikirimi 0.001 BTC, cara umum untuk memastikan sebuah alamat berfungsi. Setoran ke bursa maupun pemindahan antar dompet milik satu pemilik sama-sama memakai langkah ini, jadi langkah itu tidak menunjukkan siapa yang kini mengendalikan koin.
+
+!figure:flow_mt_gox_dec28
+
+## Di mana 34,358 BTC berada sekarang
+
+Stalkchain mengikuti ke-12 transaksi. Lima alamat baru masing-masing menerima sekitar 6,000.1 BTC dan alamat keenam menerima sekitar 4,250.1 BTC. Dua sisa yang lebih kecil, 56.15 BTC dan 51.36 BTC, berada di dua alamat lain, yang oleh Stalkchain dibaca sebagai sisa, meski dicatat bahwa tidak ada bukti di blockchain untuk itu.
+
+Kedelapan alamat itu baru pada hari Senin. SoChain mengatakan "sejauh ini nol label bursa yang diketahui", dan Whale Alert mencantumkan penerima sebagai dompet tidak dikenal, lapor Stalkchain.
+
+Kami memeriksa delapan alamat itu di mempool.space pada 14:12 UTC tanggal 28 Desember. Masing-masing masih menyimpan saldo penuh, dan tidak ada yang memiliki transaksi keluar yang tertunda.
+
+## Apa artinya bagi kreditur
+
+Mt. Gox kehilangan ratusan ribu bitcoin dalam peretasan dan mengajukan kebangkrutan pada 2014. Bursa itu mulai membayar kembali mantan pelanggan, yang disebut kreditur, pada Juli 2024. Bulan itu, koin dikirim ke bursa dan kustodian yang meneruskannya: 48,641.24 BTC ke Kraken pada 16 Juli, 10,216.16 BTC ke Bitstamp pada 23 dan 24 Juli, dan 33,963.89 BTC ke BitGo pada 30 Juli, menurut pembaruan Arkham yang dikutip Stalkchain.
+
+Kali ini alamat penerima tidak memiliki label seperti itu. Transfer ini bisa menjadi awal pembayaran lanjutan, pemindahan ke penyimpanan baru, atau hal lain. Sampai koin sampai ke bursa berlabel atau wali amanat angkat bicara, tidak satu pun kemungkinan itu terkonfirmasi.
+
+Dalam pemberitahuan tertanggal 16 Oktober 2026, wali amanat mengatakan pembayaran sebagian besar selesai bagi kreditur yang menyelesaikan langkah yang disyaratkan, tetapi banyak yang belum menerima karena belum menyelesaikan prosedurnya. Dengan izin pengadilan, batas waktu pembayaran dipindah ke 31 Oktober 2027.
+
+!figure:fact_mt_gox_lots_dec28
+
+!mid_cta
+
+## Harga bitcoin pada hari Senin
+
+Bitcoin turun sepanjang malam. Di Kraken, bitcoin diperdagangkan di sekitar $49,540 pada 23:00 UTC hari Minggu dan menyentuh titik terendah $47,647 pada jam 07:00 UTC hari Senin, sekitar 3.8% lebih rendah. Pada 14:00 UTC harganya kembali di sekitar $48,580.
+
+Stalkchain membandingkan harga bitcoin pada hari pergerakan besar Mt. Gox sebelumnya dengan harga tujuh hari kemudian dan menemukan catatan yang beragam. Pengiriman terbesar, 48,641 BTC ke Kraken pada Juli 2024, diikuti kenaikan 4.3%, sementara empat pergerakan berikutnya diikuti penurunan. Berita lain juga menggerakkan pasar pada setiap minggu itu, jadi perubahan tersebut menunjukkan apa yang terjadi setelahnya, bukan apa penyebabnya.
+
+## Yang bisa dipelajari pemula
+
+Transfer besar dari harta bursa lama sering menjadi berita utama, tetapi transfer saja tidak menunjukkan siapa yang menerima koin atau apakah koin itu akan dijual.
+
+- Tanggapi klaim bahwa Mt. Gox "menjual" koin dengan hati-hati sampai setoran ke bursa atau pernyataan resmi mengonfirmasinya.
+- Jika Anda kreditur Mt. Gox, gunakan hanya situs resmi wali amanat, seperti mtgox.com. Wali amanat telah memperingatkan tentang situs dan email palsu yang memakai namanya.
+- Pergerakan dompet besar bersifat publik. Siapa pun bisa melihat sebuah alamat di penjelajah blok gratis seperti mempool.space.
+
+Jika Anda membeli bitcoin sendiri, [Coinbase](REF) adalah salah satu bursa AS tempat Anda bisa membandingkan biaya dan pengaturan keamanan sebelum memasang order.
+
+!soft: Bacaan terkait: [bitcoin turun di bawah $49,000 saat reli Natal memudar](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026) dan [apa itu dompet kripto](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

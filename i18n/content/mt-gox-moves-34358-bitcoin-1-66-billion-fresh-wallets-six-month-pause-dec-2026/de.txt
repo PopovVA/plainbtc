@@ -1,0 +1,69 @@
+title: Mt. Gox verschiebt 34,358 Bitcoin im Wert von etwa 1,66 Milliarden Dollar auf neue Wallets nach sechs Monaten Ruhe
+page_title: Mt. Gox verschiebt 34,358 BTC (etwa 1,66 Mrd. Dollar) auf neue Wallets
+description: Mit der untergegangenen Börse Mt. Gox verbundene Wallets verschoben am frühen 28. Dezember 2026 34,358 BTC, etwa 1,66 Milliarden Dollar, und teilten die Coins in sechs runde Pakete auf. Der Treuhänder hat nicht gesagt, wozu die Bewegung dient.
+og_description: Mit Mt. Gox verbundene Wallets verschoben am 28. Dezember 2026 34,358 BTC, etwa 1,66 Milliarden Dollar, auf neue Adressen. Keine der neuen Adressen hatte bis 14:12 UTC etwas ausgegeben.
+label: Märkte
+summary: Wallets, die Arkham Intelligence der untergegangenen Börse Mt. Gox zuordnet, verschoben am frühen 28. Dezember 2026 34,358 BTC, etwa 1,66 Milliarden Dollar, ihre erste Bewegung seit etwa sechs Monaten. Die Coins wurden auf neue Adressen in sechs runde Pakete aufgeteilt, und der Treuhänder hat die Überweisung nicht erklärt.
+===
+
+Wallets, die mit Mt. Gox verbunden sind, der 2014 zusammengebrochenen Bitcoin-Börse, verschoben am frühen Montag, dem 28. Dezember 2026, 34,358 BTC. Bei Preisen um 48,400 Dollar sind das etwa 1,66 Milliarden Dollar. Es war das erste Mal seit etwa sechs Monaten, dass diese Wallets Coins bewegten.
+
+Der Rehabilitationstreuhänder in Tokio, der verwaltet, was von der Börse übrig ist, hat nicht gesagt, wozu die Überweisung dient. Bitcoin zu verschieben ist nicht dasselbe wie ihn zu verkaufen, und bisher zeigt nichts auf der Blockchain, dass die Coins eine Börse erreicht haben.
+
+!takeaways
+- Zwei Wallets, die Arkham Intelligence als Mt. Gox zugehörig kennzeichnet, sendeten zwischen 04:27 und 05:57 UTC am 28. Dezember in 12 Transaktionen 24,051.76 BTC und 10,306.35 BTC.
+- Die Coins landeten auf acht neuen Adressen: fünf mit je 6,000.1 BTC, eine mit 4,250.1 BTC und zwei Restbeträge von 56.15 BTC und 51.36 BTC.
+- Eine Prüfung im öffentlichen Explorer mempool.space um 14:12 UTC am 28. Dezember zeigte, dass keine der acht Adressen Coins ausgegeben hatte.
+- Gehören die neuen Adressen jemand anderem, blieben nur 28.813 BTC in Wallets, die Arkham Mt. Gox zuordnet. Gehören sie weiterhin dem Treuhänder, kontrolliert die Masse etwa dieselbe Menge wie zuvor.
+
+## Wie die Coins bewegt wurden
+
+Blockchain-Tracker meldeten die Bewegung zuerst. SoChain schrieb um 04:54 UTC, dass zwei mit Mt. Gox verbundene Wallets 34,358 BTC verschoben hatten, danach folgten Lookonchain, The Block und Wu Blockchain unter Berufung auf Arkham-Daten, so eine Nachverfolgung von [Stalkchain](L1).
+
+Die größere Wallet, die mit 1N7jw beginnt, hielt ihre 24,051.76 BTC seit dem 5. Dezember 2024 und wurde um 04:27 UTC geleert. Die kleinere, die mit 14FEE beginnt, hielt 10,306.35 BTC seit dem 2. Juni 2026 und wurde um 04:36 UTC geleert, berichtete [99Bitcoins](L2). [The Block](L3) schrieb, es seien die ersten Mt.-Gox-Bewegungen seit dem 2. Juni.
+
+Danach lief jedes Paket durch eine Kette neuer Adressen und wurde aufgeteilt. Bevor jeweils ein großer Betrag ankam, erhielt die Empfängeradresse zuerst 0.001 BTC, eine übliche Methode, um zu prüfen, ob eine Adresse funktioniert. Sowohl Einzahlungen bei Börsen als auch Bewegungen zwischen Wallets desselben Eigentümers nutzen diesen Schritt, er zeigt also nicht, wer die Coins jetzt kontrolliert.
+
+!figure:flow_mt_gox_dec28
+
+## Wo die 34,358 BTC jetzt liegen
+
+Stalkchain verfolgte alle 12 Transaktionen. Fünf neue Adressen erhielten je etwa 6,000.1 BTC und eine sechste etwa 4,250.1 BTC. Zwei kleinere Reste, 56.15 BTC und 51.36 BTC, liegen auf zwei weiteren Adressen, die Stalkchain als Restbeträge deutet, wobei die Seite anmerkt, dass nichts auf der Blockchain das beweist.
+
+Alle acht Adressen waren am Montag neu. SoChain sagte, es gebe „bisher keine bekannten Börsen-Kennzeichnungen“, und Whale Alert führt die Empfänger als unbekannte Wallets, berichtete Stalkchain.
+
+Wir haben die acht Adressen um 14:12 UTC am 28. Dezember auf mempool.space geprüft. Jede hielt noch ihr volles Guthaben, und keine hatte eine ausstehende ausgehende Transaktion.
+
+## Was es für Gläubiger bedeuten könnte
+
+Mt. Gox verlor bei einem Hack Hunderttausende Bitcoin und meldete 2014 Insolvenz an. Im Juli 2024 begann die Börse, frühere Kunden, genannt Gläubiger, zu entschädigen. In jenem Monat gingen Coins an Börsen und einen Verwahrer, die sie weitergaben: 48,641.24 BTC an Kraken am 16. Juli, 10,216.16 BTC an Bitstamp am 23. und 24. Juli und 33,963.89 BTC an BitGo am 30. Juli, laut einem von Stalkchain zitierten Arkham-Update.
+
+Diesmal tragen die Empfängeradressen keine solchen Kennzeichnungen. Die Überweisung könnte der Beginn weiterer Rückzahlungen sein, eine Verlagerung in neue Aufbewahrung oder etwas anderes. Bis Coins eine gekennzeichnete Börse erreichen oder der Treuhänder sich äußert, ist keine dieser Möglichkeiten bestätigt.
+
+In einer Mitteilung vom 16. Oktober 2026 sagte der Treuhänder, die Rückzahlungen seien für Gläubiger, die die nötigen Schritte abgeschlossen hatten, weitgehend erledigt, doch viele hätten noch nichts erhalten, weil sie die Verfahren nicht abgeschlossen hatten. Mit Genehmigung des Gerichts wurde die Rückzahlungsfrist auf den 31. Oktober 2027 verschoben.
+
+!figure:fact_mt_gox_lots_dec28
+
+!mid_cta
+
+## Der Bitcoin-Preis am Montag
+
+Bitcoin fiel über Nacht. Auf Kraken lag der Kurs um 23:00 UTC am Sonntag bei knapp 49,540 Dollar und erreichte in der Stunde ab 07:00 UTC am Montag ein Tief von 47,647 Dollar, etwa 3.8 % weniger. Um 14:00 UTC lag er wieder bei knapp 48,580 Dollar.
+
+Stalkchain verglich den Bitcoin-Preis am Tag früherer großer Mt.-Gox-Bewegungen mit dem Preis sieben Tage später und fand ein gemischtes Bild. Auf die größte Lieferung, 48,641 BTC an Kraken im Juli 2024, folgte ein Anstieg von 4.3 %, während auf vier spätere Bewegungen Rückgänge folgten. In jeder dieser Wochen bewegten auch andere Nachrichten den Markt, daher zeigen diese Veränderungen, was danach geschah, nicht, was es verursachte.
+
+## Was Einsteiger daraus mitnehmen können
+
+Große Überweisungen aus alten Börsen-Massen schaffen es oft in die Schlagzeilen, doch eine Überweisung allein zeigt nicht, wer die Coins erhalten hat oder ob sie verkauft werden.
+
+- Behandle Behauptungen, Mt. Gox habe Coins „verkauft“, mit Vorsicht, bis eine Börseneinzahlung oder eine offizielle Erklärung das bestätigt.
+- Wenn du Mt.-Gox-Gläubiger bist, nutze nur die offiziellen Seiten des Treuhänders, etwa mtgox.com. Der Treuhänder hat vor gefälschten Seiten und E-Mails gewarnt, die seinen Namen verwenden.
+- Große Wallet-Bewegungen sind öffentlich. Jeder kann eine Adresse in einem kostenlosen Block-Explorer wie mempool.space nachsehen.
+
+Wenn du selbst Bitcoin kaufst, ist [Coinbase](REF) eine US-Börse, auf der du vor einer Order Gebühren und Sicherheitseinstellungen vergleichen kannst.
+
+!soft: Weiterlesen: [Bitcoin rutscht unter 49,000 Dollar, als die Weihnachtsrally nachließ](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026) und [was eine Krypto-Wallet ist](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

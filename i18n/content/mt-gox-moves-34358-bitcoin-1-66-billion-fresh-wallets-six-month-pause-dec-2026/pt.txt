@@ -1,0 +1,69 @@
+title: Mt. Gox move 34,358 bitcoins, cerca de US$ 1,66 bilhão, para carteiras novas após seis meses de silêncio
+page_title: Mt. Gox move 34,358 BTC (cerca de US$ 1,66 bi) para carteiras novas
+description: Carteiras ligadas à extinta exchange Mt. Gox moveram 34,358 BTC, cerca de US$ 1,66 bilhão, na madrugada de 28 de dezembro de 2026 e dividiram as moedas em seis lotes redondos. O administrador não disse para que serve o movimento.
+og_description: Carteiras ligadas à Mt. Gox moveram 34,358 BTC, cerca de US$ 1,66 bilhão, para endereços novos em 28 de dezembro de 2026. Nenhum dos novos endereços tinha gastado nada até as 14:12 UTC.
+label: Mercados
+summary: Carteiras que a Arkham Intelligence liga à extinta exchange Mt. Gox moveram 34,358 BTC, cerca de US$ 1,66 bilhão, na madrugada de 28 de dezembro de 2026, seu primeiro movimento em cerca de seis meses. As moedas foram divididas em seis lotes redondos em endereços novos, e o administrador não explicou a transferência.
+===
+
+Carteiras ligadas à Mt. Gox, a exchange de bitcoin que faliu em 2014, moveram 34,358 BTC na madrugada de segunda-feira, 28 de dezembro de 2026. A preços em torno de US$ 48,400, isso equivale a cerca de US$ 1,66 bilhão. Foi a primeira vez em cerca de seis meses que essas carteiras moveram moedas.
+
+O administrador da reabilitação em Tóquio que gerencia o que restou da exchange não disse para que serve a transferência. Mover bitcoin não é o mesmo que vendê-lo, e até agora nada na blockchain mostra que as moedas chegaram a uma exchange.
+
+!takeaways
+- Duas carteiras que a Arkham Intelligence identifica como da Mt. Gox enviaram 24,051.76 BTC e 10,306.35 BTC entre 04:27 e 05:57 UTC de 28 de dezembro, em 12 transações.
+- As moedas foram parar em oito endereços novos: cinco com 6,000.1 BTC cada, um com 4,250.1 BTC e duas sobras de 56.15 BTC e 51.36 BTC.
+- Uma verificação no explorador público mempool.space às 14:12 UTC de 28 de dezembro mostrou que nenhum dos oito endereços tinha gastado moedas.
+- Se os novos endereços pertencem a outra pessoa, restariam apenas 28.813 BTC em carteiras que a Arkham liga à Mt. Gox. Se ainda pertencem ao administrador, a massa controla mais ou menos a mesma quantia de antes.
+
+## Como as moedas se moveram
+
+Os rastreadores de blockchain noticiaram o movimento primeiro. A SoChain publicou às 04:54 UTC que duas carteiras ligadas à Mt. Gox tinham movido 34,358 BTC, e depois vieram Lookonchain, The Block e Wu Blockchain, citando dados da Arkham, segundo um rastreamento da [Stalkchain](L1).
+
+A carteira maior, que começa com 1N7jw, guardava seus 24,051.76 BTC desde 5 de dezembro de 2024 e foi esvaziada às 04:27 UTC. A menor, que começa com 14FEE, guardava 10,306.35 BTC desde 2 de junho de 2026 e foi esvaziada às 04:36 UTC, informou o [99Bitcoins](L2). [The Block](L3) disse que eram os primeiros movimentos da Mt. Gox desde 2 de junho.
+
+Depois, cada lote passou por uma cadeia de endereços novos e foi dividido em partes. Antes de cada quantia grande chegar, o endereço receptor recebeu primeiro 0.001 BTC, uma forma comum de verificar se um endereço funciona. Tanto depósitos em exchanges quanto transferências entre carteiras de um mesmo dono usam essa etapa, então ela não mostra quem controla as moedas agora.
+
+!figure:flow_mt_gox_dec28
+
+## Onde estão agora os 34,358 BTC
+
+A Stalkchain acompanhou as 12 transações. Cinco endereços novos receberam cerca de 6,000.1 BTC cada e um sexto recebeu cerca de 4,250.1 BTC. Dois restos menores, 56.15 BTC e 51.36 BTC, estão em outros dois endereços, que a Stalkchain interpreta como sobras, embora observe que nada na blockchain prova isso.
+
+Os oito endereços eram novos na segunda-feira. A SoChain disse que havia "zero etiquetas de exchanges conhecidas até agora", e a Whale Alert lista os receptores como carteiras desconhecidas, segundo a Stalkchain.
+
+Verificamos os oito endereços no mempool.space às 14:12 UTC de 28 de dezembro. Cada um ainda tinha seu saldo completo, e nenhum tinha transação de saída pendente.
+
+## O que isso pode significar para os credores
+
+A Mt. Gox perdeu centenas de milhares de bitcoins em um hack e pediu falência em 2014. Começou a reembolsar antigos clientes, chamados credores, em julho de 2024. Naquele mês, as moedas foram para exchanges e um custodiante que as repassaram: 48,641.24 BTC para a Kraken em 16 de julho, 10,216.16 BTC para a Bitstamp em 23 e 24 de julho e 33,963.89 BTC para a BitGo em 30 de julho, segundo uma atualização da Arkham citada pela Stalkchain.
+
+Desta vez, os endereços receptores não têm essas etiquetas. A transferência pode ser o início de mais reembolsos, uma mudança para um novo armazenamento ou outra coisa. Até que as moedas cheguem a uma exchange identificada ou o administrador se pronuncie, nenhuma dessas hipóteses está confirmada.
+
+Em um aviso datado de 16 de outubro de 2026, o administrador disse que os reembolsos estavam em grande parte concluídos para os credores que terminaram as etapas exigidas, mas que muitos ainda não tinham recebido porque não concluíram os procedimentos. Com permissão do tribunal, o prazo de reembolso foi transferido para 31 de outubro de 2027.
+
+!figure:fact_mt_gox_lots_dec28
+
+!mid_cta
+
+## O preço do bitcoin na segunda-feira
+
+O bitcoin caiu durante a noite. Na Kraken, era negociado perto de US$ 49,540 às 23:00 UTC de domingo e atingiu a mínima de US$ 47,647 na hora das 07:00 UTC de segunda-feira, cerca de 3.8% abaixo. Às 14:00 UTC, estava de volta perto de US$ 48,580.
+
+A Stalkchain comparou o preço do bitcoin no dia de grandes movimentos anteriores da Mt. Gox com o preço sete dias depois e encontrou um histórico misto. A maior entrega, 48,641 BTC para a Kraken em julho de 2024, foi seguida de uma alta de 4.3%, enquanto quatro movimentos posteriores foram seguidos de quedas. Outras notícias mexeram com o mercado em cada uma dessas semanas, então essas variações mostram o que aconteceu depois, não o que causou.
+
+## O que iniciantes podem aprender com isso
+
+Grandes transferências de antigas massas de exchanges costumam virar manchete, mas uma transferência sozinha não mostra quem recebeu as moedas nem se elas serão vendidas.
+
+- Trate com cautela afirmações de que a Mt. Gox "vendeu" moedas até que um depósito em exchange ou uma declaração oficial confirme.
+- Se você é credor da Mt. Gox, use apenas os sites oficiais do administrador, como mtgox.com. O administrador já alertou sobre sites e e-mails falsos que usam seu nome.
+- Grandes movimentos de carteiras são públicos. Qualquer pessoa pode consultar um endereço em um explorador de blocos gratuito como o mempool.space.
+
+Se você compra bitcoin por conta própria, a [Coinbase](REF) é uma exchange dos EUA onde dá para comparar taxas e configurações de segurança antes de fazer uma ordem.
+
+!soft: Leituras relacionadas: [bitcoin caindo abaixo de US$ 49,000 com o fim do rali de Natal](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026) e [o que é uma carteira de criptomoedas](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

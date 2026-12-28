@@ -1,0 +1,69 @@
+title: Mt. Gox, altı aylık sessizliğin ardından yaklaşık 1,66 milyar dolar değerinde 34,358 bitcoin'i yeni cüzdanlara taşıdı
+page_title: Mt. Gox 34,358 BTC'yi (yaklaşık 1,66 milyar dolar) yeni cüzdanlara taşıdı
+description: Kapanan Mt. Gox borsasıyla bağlantılı cüzdanlar 28 Aralık 2026 sabahı erken saatlerde yaklaşık 1,66 milyar dolar değerinde 34,358 BTC taşıdı ve coinleri altı yuvarlak parçaya böldü. Kayyum, hareketin ne için olduğunu açıklamadı.
+og_description: Mt. Gox ile bağlantılı cüzdanlar 28 Aralık 2026'da yaklaşık 1,66 milyar dolar değerinde 34,358 BTC'yi yeni adreslere taşıdı. Yeni adreslerin hiçbiri 14:12 UTC'ye kadar harcama yapmamıştı.
+label: Piyasalar
+summary: Arkham Intelligence'ın kapanan Mt. Gox borsasıyla ilişkilendirdiği cüzdanlar, 28 Aralık 2026 sabahı erken saatlerde yaklaşık 1,66 milyar dolar değerinde 34,358 BTC taşıdı; bu, yaklaşık altı aydaki ilk hareketti. Coinler yeni adreslerde altı yuvarlak parçaya bölündü ve kayyum transferi açıklamadı.
+===
+
+2014'te çöken bitcoin borsası Mt. Gox ile bağlantılı cüzdanlar, 28 Aralık 2026 Pazartesi sabahı erken saatlerde 34,358 BTC taşıdı. Yaklaşık 48,400 dolarlık fiyatlarla bu, yaklaşık 1,66 milyar dolar ediyor. Bu cüzdanların coin taşıması yaklaşık altı ay sonra ilk kez gerçekleşti.
+
+Borsadan geriye kalanı yöneten Tokyo'daki rehabilitasyon kayyumu, transferin ne için olduğunu açıklamadı. Bitcoin taşımak onu satmakla aynı şey değildir ve şu ana kadar blokzincirde coinlerin bir borsaya ulaştığını gösteren bir şey yok.
+
+!takeaways
+- Arkham Intelligence'ın Mt. Gox'a ait olarak etiketlediği iki cüzdan, 28 Aralık'ta 04:27 ile 05:57 UTC arasında 12 işlemle 24,051.76 BTC ve 10,306.35 BTC gönderdi.
+- Coinler sekiz yeni adrese ulaştı: her biri 6,000.1 BTC tutan beş adres, 4,250.1 BTC tutan bir adres ve 56.15 BTC ile 51.36 BTC'lik iki kalan.
+- Herkese açık mempool.space gezgininde 28 Aralık 14:12 UTC'de yapılan kontrol, sekiz adresin hiçbirinin coin harcamadığını gösterdi.
+- Yeni adresler başka birine aitse, Arkham'ın Mt. Gox ile ilişkilendirdiği cüzdanlarda yalnızca 28.813 BTC kalır. Hâlâ kayyuma aitlerse, tereke öncekiyle aşağı yukarı aynı miktarı kontrol ediyor demektir.
+
+## Coinler nasıl hareket etti
+
+Hareketi ilk olarak blokzincir takipçileri bildirdi. SoChain, 04:54 UTC'de Mt. Gox ile bağlantılı iki cüzdanın 34,358 BTC taşıdığını paylaştı; ardından Arkham verilerine atıfta bulunan Lookonchain, The Block ve Wu Blockchain geldi, [Stalkchain](L1) tarafından yapılan izlemeye göre.
+
+1N7jw ile başlayan daha büyük cüzdan, 24,051.76 BTC'sini 5 Aralık 2024'ten beri tutuyordu ve 04:27 UTC'de boşaldı. 14FEE ile başlayan daha küçük cüzdan, 10,306.35 BTC'yi 2 Haziran 2026'dan beri tutuyordu ve 04:36 UTC'de boşaldı, [99Bitcoins](L2) bildirdi. [The Block](L3), bunların 2 Haziran'dan bu yana ilk Mt. Gox hareketleri olduğunu söyledi.
+
+Ardından her parça yeni adreslerden oluşan bir zincirden geçti ve bölündü. Her büyük tutar gelmeden önce alıcı adrese önce 0.001 BTC gönderildi; bu, bir adresin çalıştığını kontrol etmenin yaygın bir yoludur. Hem borsa yatırmaları hem de aynı sahibin cüzdanları arasındaki taşımalar bu adımı kullanır, dolayısıyla bu, coinleri şu anda kimin kontrol ettiğini göstermez.
+
+!figure:flow_mt_gox_dec28
+
+## 34,358 BTC şu anda nerede
+
+Stalkchain 12 işlemin tamamını izledi. Beş yeni adresin her biri yaklaşık 6,000.1 BTC, altıncısı ise yaklaşık 4,250.1 BTC aldı. Daha küçük iki kalan, 56.15 BTC ve 51.36 BTC, iki ayrı adreste duruyor; Stalkchain bunları artık olarak yorumluyor, ancak zincirde bunu kanıtlayan bir şey olmadığını belirtiyor.
+
+Sekiz adresin tümü pazartesi günü yeniydi. Stalkchain'in aktardığına göre SoChain "şimdiye kadar bilinen borsa etiketi sıfır" dedi ve Whale Alert alıcıları bilinmeyen cüzdanlar olarak listeliyor.
+
+Sekiz adresi 28 Aralık 14:12 UTC'de mempool.space üzerinde kontrol ettik. Her biri hâlâ tam bakiyesini tutuyordu ve hiçbirinde bekleyen giden işlem yoktu.
+
+## Bu alacaklılar için ne anlama gelebilir
+
+Mt. Gox bir saldırıda yüz binlerce bitcoin kaybetti ve 2014'te iflas başvurusunda bulundu. Alacaklı denen eski müşterilerine geri ödeme yapmaya Temmuz 2024'te başladı. O ay coinler, onları müşterilere aktaran borsalara ve bir saklama kuruluşuna gitti: 16 Temmuz'da Kraken'e 48,641.24 BTC, 23 ve 24 Temmuz'da Bitstamp'e 10,216.16 BTC ve 30 Temmuz'da BitGo'ya 33,963.89 BTC, Stalkchain'in alıntıladığı bir Arkham güncellemesine göre.
+
+Bu kez alıcı adreslerde böyle etiketler yok. Transfer, yeni geri ödemelerin başlangıcı, yeni bir saklama alanına taşıma ya da başka bir şey olabilir. Coinler etiketli bir borsaya ulaşana ya da kayyum konuşana kadar bunların hiçbiri doğrulanmış değil.
+
+16 Ekim 2026 tarihli bir bildirimde kayyum, gerekli adımları tamamlayan alacaklılar için geri ödemelerin büyük ölçüde tamamlandığını, ancak birçok alacaklının işlemleri tamamlamadığı için hâlâ ödeme almadığını söyledi. Mahkemenin izniyle geri ödeme süresi 31 Ekim 2027'ye taşındı.
+
+!figure:fact_mt_gox_lots_dec28
+
+!mid_cta
+
+## Pazartesi günü bitcoin fiyatı
+
+Bitcoin gece boyunca düştü. Kraken'de pazar 23:00 UTC'de 49,540 dolar civarında işlem görüyordu ve pazartesi 07:00 UTC saatinde 47,647 dolarla dibe indi, yaklaşık %3.8 daha düşük. 14:00 UTC'de yeniden 48,580 dolar civarındaydı.
+
+Stalkchain, önceki büyük Mt. Gox hareketlerinin olduğu gün bitcoin fiyatını yedi gün sonraki fiyatla karşılaştırdı ve karışık bir tablo buldu. En büyük teslimat olan Temmuz 2024'te Kraken'e gönderilen 48,641 BTC'nin ardından %4.3'lük bir yükseliş geldi, sonraki dört hareketin ardından ise düşüşler geldi. Bu haftaların her birinde başka haberler de piyasayı hareket ettirdi, dolayısıyla bu değişimler neyin sebep olduğunu değil, sonrasında ne olduğunu gösteriyor.
+
+## Yeni başlayanlar bundan ne çıkarabilir
+
+Eski borsa terekelerinden yapılan büyük transferler sık sık manşet olur, ancak bir transfer tek başına coinleri kimin aldığını ya da satılıp satılmayacağını göstermez.
+
+- Bir borsa yatırması ya da resmi bir açıklama doğrulayana kadar Mt. Gox'un coin "sattığı" yönündeki iddialara temkinli yaklaşın.
+- Mt. Gox alacaklısıysanız yalnızca kayyumun mtgox.com gibi resmi sitelerini kullanın. Kayyum, adını kullanan sahte siteler ve e-postalar konusunda uyarıda bulundu.
+- Büyük cüzdan hareketleri herkese açıktır. Herkes mempool.space gibi ücretsiz bir blok gezgininde bir adresi inceleyebilir.
+
+Bitcoin'i kendiniz alıyorsanız, [Coinbase](REF) emir vermeden önce ücretleri ve güvenlik ayarlarını karşılaştırabileceğiniz ABD borsalarından biridir.
+
+!soft: İlgili okumalar: [Noel rallisi sönerken bitcoin'in 49,000 doların altına inmesi](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026) ve [kripto cüzdan nedir](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

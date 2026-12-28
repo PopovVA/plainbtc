@@ -1,0 +1,69 @@
+title: Mt. Gox moves 34,358 bitcoin worth about $1.66 billion to fresh wallets after six months of silence
+page_title: Mt. Gox moves 34,358 BTC (about $1.66B) to fresh wallets
+description: Wallets linked to the defunct Mt. Gox exchange moved 34,358 BTC, about $1.66 billion, early on Dec. 28, 2026, and split the coins into six round lots. The trustee has not said what the move is for.
+og_description: Mt. Gox-linked wallets moved 34,358 BTC, about $1.66 billion, into fresh addresses on Dec. 28, 2026. None of the new addresses had spent anything by 14:12 UTC.
+label: Markets
+summary: Wallets that Arkham Intelligence links to the defunct Mt. Gox exchange moved 34,358 BTC, about $1.66 billion, early on Dec. 28, 2026, their first move in about six months. The coins were split into six round lots at new addresses, and the trustee has not explained the transfer.
+===
+
+Wallets linked to Mt. Gox, the bitcoin exchange that collapsed in 2014, moved 34,358 BTC early on Monday, Dec. 28, 2026. At prices around $48,400, that is about $1.66 billion. It was the first time those wallets had moved coins in about six months.
+
+The rehabilitation trustee in Tokyo who manages what is left of the exchange has not said what the transfer is for. Moving bitcoin is not the same as selling it, and so far nothing on the blockchain shows the coins reaching an exchange.
+
+!takeaways
+- Two wallets that Arkham Intelligence labels as Mt. Gox's sent out 24,051.76 BTC and 10,306.35 BTC between 04:27 and 05:57 UTC on Dec. 28, in 12 transactions.
+- The coins ended up in eight new addresses: five holding 6,000.1 BTC each, one holding 4,250.1 BTC, and two leftovers of 56.15 BTC and 51.36 BTC.
+- A check of the public mempool.space explorer at 14:12 UTC on Dec. 28 showed that none of the eight addresses had spent any coins.
+- If the new addresses belong to someone else, only 28.813 BTC would remain in wallets Arkham links to Mt. Gox. If they still belong to the trustee, the estate controls about the same amount as before.
+
+## How the coins moved
+
+Blockchain trackers reported the move first. SoChain posted at 04:54 UTC that two Mt. Gox-linked wallets had moved 34,358 BTC, and Lookonchain, The Block and Wu Blockchain followed, citing Arkham data, according to a trace by [Stalkchain](L1).
+
+The larger wallet, starting with 1N7jw, had held its 24,051.76 BTC since Dec. 5, 2024, and emptied at 04:27 UTC. The smaller one, starting with 14FEE, had held 10,306.35 BTC since June 2, 2026, and emptied at 04:36 UTC, [99Bitcoins](L2) reported. [The Block](L3) said these were the first Mt. Gox moves since June 2.
+
+Each lot then passed through a chain of fresh addresses and was cut into pieces. Before each large amount arrived, the receiving address was first sent 0.001 BTC, a common way to check that an address works. Both exchange deposits and moves between an owner's own wallets use this step, so it does not show who controls the coins now.
+
+!figure:flow_mt_gox_dec28
+
+## Where the 34,358 BTC sits now
+
+Stalkchain followed all 12 transactions. Five new addresses each received about 6,000.1 BTC and a sixth received about 4,250.1 BTC. Two smaller remainders, 56.15 BTC and 51.36 BTC, sit at two further addresses, which Stalkchain reads as leftovers, while noting that nothing on chain proves it.
+
+All eight addresses were new on Monday. SoChain said there were "zero known exchange labels so far," and Whale Alert lists the receivers as unknown wallets, Stalkchain reported.
+
+We checked the eight addresses on mempool.space at 14:12 UTC on Dec. 28. Each still held its full balance, and none had a pending outgoing transaction.
+
+## What it could mean for creditors
+
+Mt. Gox lost hundreds of thousands of bitcoin in a hack and filed for bankruptcy in 2014. It began repaying former customers, called creditors, in July 2024. That month, coins went to exchanges and a custodian that passed them on: 48,641.24 BTC to Kraken on July 16, 10,216.16 BTC to Bitstamp on July 23 and 24, and 33,963.89 BTC to BitGo on July 30, according to an Arkham update quoted by Stalkchain.
+
+This time the receiving addresses carry no such labels. The transfer could be the start of more repayments, a move to new storage, or something else. Until coins reach a labeled exchange or the trustee speaks, none of those is confirmed.
+
+In a notice dated Oct. 16, 2026, the trustee said repayments were largely complete for creditors who finished the required steps, but that many still had not been paid because they had not completed the procedures. With the court's permission, the repayment deadline was moved to Oct. 31, 2027.
+
+!figure:fact_mt_gox_lots_dec28
+
+!mid_cta
+
+## Bitcoin's price on Monday
+
+Bitcoin fell during the night. On Kraken, it traded near $49,540 at 23:00 UTC on Sunday and reached a low of $47,647 in the 07:00 UTC hour on Monday, about 3.8% lower. It was back near $48,580 at 14:00 UTC.
+
+Stalkchain compared bitcoin's price on the day of earlier big Mt. Gox moves with the price seven days later and found a mixed record. The largest delivery, 48,641 BTC to Kraken in July 2024, was followed by a 4.3% rise, while four later moves were followed by drops. Other news moved the market in each of those weeks, so those changes show what happened next, not what caused it.
+
+## What beginners can take from this
+
+Large transfers from old exchange estates often make headlines, but a transfer alone does not show who received the coins or whether they will be sold.
+
+- Treat claims that Mt. Gox "sold" or "dumped" coins with caution until an exchange deposit or an official statement confirms it.
+- If you are a Mt. Gox creditor, use only the trustee's official sites, such as mtgox.com. The trustee has warned about fake sites and emails that use its name.
+- Big wallet moves are public. Anyone can look up an address on a free block explorer such as mempool.space.
+
+If you buy bitcoin yourself, [Coinbase](REF) is one U.S. exchange where you can compare fees and security settings before placing an order.
+
+!soft: Related reading: [bitcoin slipping below $49,000 as the Christmas rally faded](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026) and [what is a crypto wallet](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

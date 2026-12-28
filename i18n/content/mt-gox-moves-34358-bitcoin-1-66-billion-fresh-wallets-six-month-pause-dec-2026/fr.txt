@@ -1,0 +1,69 @@
+title: Mt. Gox déplace 34,358 bitcoins, environ 1,66 milliard de dollars, vers de nouveaux portefeuilles après six mois de silence
+page_title: Mt. Gox déplace 34,358 BTC (environ 1,66 milliard de dollars) vers de nouveaux portefeuilles
+description: Des portefeuilles liés à la plateforme disparue Mt. Gox ont déplacé 34,358 BTC, environ 1,66 milliard de dollars, tôt le 28 décembre 2026, et réparti les pièces en six lots ronds. L'administrateur n'a pas dit à quoi sert ce mouvement.
+og_description: Des portefeuilles liés à Mt. Gox ont déplacé 34,358 BTC, environ 1,66 milliard de dollars, vers de nouvelles adresses le 28 décembre 2026. Aucune des nouvelles adresses n'avait rien dépensé à 14:12 UTC.
+label: Marchés
+summary: Des portefeuilles qu'Arkham Intelligence lie à la plateforme disparue Mt. Gox ont déplacé 34,358 BTC, environ 1,66 milliard de dollars, tôt le 28 décembre 2026, leur premier mouvement en environ six mois. Les pièces ont été réparties en six lots ronds sur de nouvelles adresses, et l'administrateur n'a pas expliqué le transfert.
+===
+
+Des portefeuilles liés à Mt. Gox, la plateforme de bitcoin qui s'est effondrée en 2014, ont déplacé 34,358 BTC tôt le lundi 28 décembre 2026. À des prix autour de 48,400 dollars, cela représente environ 1,66 milliard de dollars. C'était la première fois en environ six mois que ces portefeuilles déplaçaient des pièces.
+
+L'administrateur judiciaire à Tokyo qui gère ce qui reste de la plateforme n'a pas dit à quoi sert ce transfert. Déplacer des bitcoins n'est pas la même chose que les vendre, et jusqu'ici rien sur la blockchain ne montre que les pièces ont atteint une plateforme d'échange.
+
+!takeaways
+- Deux portefeuilles qu'Arkham Intelligence étiquette comme appartenant à Mt. Gox ont envoyé 24,051.76 BTC et 10,306.35 BTC entre 04:27 et 05:57 UTC le 28 décembre, en 12 transactions.
+- Les pièces ont fini sur huit nouvelles adresses : cinq détenant 6,000.1 BTC chacune, une détenant 4,250.1 BTC, et deux restes de 56.15 BTC et 51.36 BTC.
+- Une vérification sur l'explorateur public mempool.space à 14:12 UTC le 28 décembre a montré qu'aucune des huit adresses n'avait dépensé de pièces.
+- Si les nouvelles adresses appartiennent à quelqu'un d'autre, il ne resterait que 28.813 BTC dans les portefeuilles qu'Arkham lie à Mt. Gox. Si elles appartiennent toujours à l'administrateur, la masse contrôle à peu près le même montant qu'avant.
+
+## Comment les pièces ont bougé
+
+Les outils de suivi de la blockchain ont signalé le mouvement en premier. SoChain a publié à 04:54 UTC que deux portefeuilles liés à Mt. Gox avaient déplacé 34,358 BTC, puis Lookonchain, The Block et Wu Blockchain ont suivi, citant des données d'Arkham, selon un traçage de [Stalkchain](L1).
+
+Le plus grand portefeuille, qui commence par 1N7jw, détenait ses 24,051.76 BTC depuis le 5 décembre 2024 et s'est vidé à 04:27 UTC. Le plus petit, qui commence par 14FEE, détenait 10,306.35 BTC depuis le 2 juin 2026 et s'est vidé à 04:36 UTC, a rapporté [99Bitcoins](L2). [The Block](L3) a indiqué qu'il s'agissait des premiers mouvements de Mt. Gox depuis le 2 juin.
+
+Chaque lot est ensuite passé par une chaîne de nouvelles adresses et a été découpé. Avant l'arrivée de chaque gros montant, l'adresse destinataire a d'abord reçu 0.001 BTC, une façon courante de vérifier qu'une adresse fonctionne. Les dépôts sur les plateformes d'échange comme les mouvements entre portefeuilles d'un même propriétaire utilisent cette étape, elle ne montre donc pas qui contrôle les pièces aujourd'hui.
+
+!figure:flow_mt_gox_dec28
+
+## Où se trouvent maintenant les 34,358 BTC
+
+Stalkchain a suivi les 12 transactions. Cinq nouvelles adresses ont reçu environ 6,000.1 BTC chacune et une sixième environ 4,250.1 BTC. Deux restes plus petits, 56.15 BTC et 51.36 BTC, se trouvent sur deux autres adresses, que Stalkchain interprète comme des restes, tout en précisant que rien sur la chaîne ne le prouve.
+
+Les huit adresses étaient nouvelles lundi. SoChain a dit qu'il n'y avait « aucune étiquette de plateforme d'échange connue pour l'instant », et Whale Alert présente les destinataires comme des portefeuilles inconnus, selon Stalkchain.
+
+Nous avons vérifié les huit adresses sur mempool.space à 14:12 UTC le 28 décembre. Chacune détenait encore tout son solde, et aucune n'avait de transaction sortante en attente.
+
+## Ce que cela pourrait signifier pour les créanciers
+
+Mt. Gox a perdu des centaines de milliers de bitcoins dans un piratage et a fait faillite en 2014. La plateforme a commencé à rembourser ses anciens clients, appelés créanciers, en juillet 2024. Ce mois-là, les pièces sont allées à des plateformes d'échange et à un dépositaire qui les ont transmises : 48,641.24 BTC à Kraken le 16 juillet, 10,216.16 BTC à Bitstamp les 23 et 24 juillet, et 33,963.89 BTC à BitGo le 30 juillet, selon une mise à jour d'Arkham citée par Stalkchain.
+
+Cette fois, les adresses destinataires ne portent pas de telles étiquettes. Le transfert pourrait être le début de nouveaux remboursements, un déplacement vers un nouveau stockage, ou autre chose. Tant que les pièces n'atteignent pas une plateforme étiquetée ou que l'administrateur ne s'exprime pas, aucune de ces hypothèses n'est confirmée.
+
+Dans un avis daté du 16 octobre 2026, l'administrateur a dit que les remboursements étaient en grande partie terminés pour les créanciers qui avaient accompli les étapes requises, mais que beaucoup n'avaient toujours pas été payés parce qu'ils n'avaient pas terminé les démarches. Avec l'accord du tribunal, la date limite de remboursement a été reportée au 31 octobre 2027.
+
+!figure:fact_mt_gox_lots_dec28
+
+!mid_cta
+
+## Le prix du bitcoin lundi
+
+Le bitcoin a baissé pendant la nuit. Sur Kraken, il s'échangeait près de 49,540 dollars à 23:00 UTC dimanche et a touché un plus bas de 47,647 dollars pendant l'heure de 07:00 UTC lundi, soit environ 3.8 % de moins. À 14:00 UTC, il était revenu près de 48,580 dollars.
+
+Stalkchain a comparé le prix du bitcoin le jour de précédents grands mouvements de Mt. Gox avec le prix sept jours plus tard et a trouvé un bilan mitigé. La plus grosse livraison, 48,641 BTC à Kraken en juillet 2024, a été suivie d'une hausse de 4.3 %, tandis que quatre mouvements ultérieurs ont été suivis de baisses. D'autres nouvelles ont fait bouger le marché chacune de ces semaines, donc ces variations montrent ce qui s'est passé ensuite, pas ce qui l'a causé.
+
+## Ce que les débutants peuvent en retenir
+
+Les gros transferts d'anciennes masses de plateformes font souvent la une, mais un transfert seul ne montre pas qui a reçu les pièces ni si elles seront vendues.
+
+- Méfiez-vous des affirmations selon lesquelles Mt. Gox aurait « vendu » des pièces tant qu'un dépôt sur une plateforme ou une déclaration officielle ne le confirme pas.
+- Si vous êtes créancier de Mt. Gox, utilisez uniquement les sites officiels de l'administrateur, comme mtgox.com. L'administrateur a mis en garde contre les faux sites et e-mails qui utilisent son nom.
+- Les gros mouvements de portefeuilles sont publics. Tout le monde peut consulter une adresse sur un explorateur de blocs gratuit comme mempool.space.
+
+Si vous achetez du bitcoin vous-même, [Coinbase](REF) est une plateforme américaine où vous pouvez comparer les frais et les réglages de sécurité avant de passer un ordre.
+
+!soft: À lire aussi : [le bitcoin passé sous 49,000 dollars alors que le rebond de Noël s'essoufflait](/articles/bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026) et [ce qu'est un portefeuille crypto](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
