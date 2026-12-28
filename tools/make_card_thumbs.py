@@ -10039,7 +10039,103 @@ def thumb_strategy_pause_dec28():
     ], "note": "Editorial deep forest green allocation card by PlainBTC from the cited SEC filing; no logos or photos."}
 
 
+
+def thumb_bitmine_buyback_dec28():
+    """Pale lilac and indigo card: BitMine's Dec. 28, 2026 update, about 2 million BMNR shares bought
+    back for $26,960,700, ETH holdings 6,117,059 (up 1,106), cash down to $185 million."""
+    base = gradient_bg(top=(246, 245, 253), bottom=(228, 225, 246))
+    d = Draw(base)
+    indigo = (46, 42, 120); violet = (118, 104, 220); coral = (226, 96, 84); ink = (50, 46, 90); mut = (104, 100, 146)
+    d.rectangle([0, 0, 640, 6], fill=indigo)
+    d.rounded_rectangle([24, 16, 236, 36], radius=10, fill=indigo)
+    d.text((130, 26), "BITMINE (BMNR)  \u00b7  DEC 28, 2026", font=font(FONT_B, 9), fill=(255, 255, 255), anchor="mm")
+    d.text((250, 19), "WEEKLY HOLDINGS UPDATE, AS OF DEC 27", font=font(FONT_B, 10), fill=mut)
+    # left: buyback
+    d.rounded_rectangle([24, 50, 316, 214], radius=12, fill=indigo)
+    d.text((40, 60), "COMMON STOCK BOUGHT BACK LAST WEEK", font=font(FONT_B, 9), fill=(190, 184, 240))
+    d.text((40, 76), "$26,960,700", font=font(FONT_B, 34), fill=(255, 206, 120))
+    d.text((40, 124), "about 2 million BMNR shares", font=font(FONT_R, 12), fill=(240, 238, 255))
+    d.text((40, 142), "average $13.48 per share", font=font(FONT_R, 12), fill=(240, 238, 255))
+    d.line([(40, 166), (300, 166)], fill=(90, 84, 170), width=1)
+    d.text((40, 174), "2026 total: 35.1M shares, $547.3M", font=font(FONT_B, 11), fill=(255, 255, 255))
+    d.text((40, 192), "Preferred BMNP: 2,266 shares, $218,387", font=font(FONT_R, 10), fill=(210, 206, 244))
+    # right: ETH
+    d.rounded_rectangle([330, 50, 616, 214], radius=12, fill=(255, 255, 255), outline=(206, 202, 236), width=2)
+    d.text((346, 60), "ETH HELD", font=font(FONT_B, 9), fill=mut)
+    d.text((346, 74), "6,117,059", font=font(FONT_B, 32), fill=indigo)
+    d.text((346, 118), "5.00% of the 122.3M ETH supply", font=font(FONT_R, 11), fill=ink)
+    d.text((346, 136), "Up 1,106 ETH from 6,115,953 a week earlier", font=font(FONT_R, 10), fill=ink)
+    d.rounded_rectangle([346, 160, 600, 202], radius=8, fill=(238, 236, 250))
+    d.text((358, 166), "No ETH purchase figure in this update", font=font(FONT_B, 10), fill=coral)
+    d.text((358, 182), "Dec. 21: Tom Lee confirmed final purchase", font=font(FONT_R, 9), fill=ink)
+    # bottom tiles
+    tiles = [("CASH + SECURITIES", "$185M", "down from $211M"),
+             ("STAKED ETH", "5,227,037", "85% of holdings"),
+             ("TOTAL HOLDINGS", "$10.1B", "crypto, cash, stakes"),
+             ("ETH PRICE USED", "$1,570", "Coinbase, Dec. 27")]
+    for i, (lbl, val, sub) in enumerate(tiles):
+        x = 24 + i * 150
+        d.rounded_rectangle([x, 228, x + 142, 318], radius=9, fill=(255, 255, 255), outline=(206, 202, 236), width=1)
+        d.rectangle([x, 228, x + 142, 233], fill=violet if i != 0 else coral)
+        d.text((x + 12, 242), lbl, font=font(FONT_B, 8), fill=mut)
+        d.text((x + 12, 258), val, font=font(FONT_B, 21), fill=indigo)
+        d.text((x + 12, 294), sub, font=font(FONT_R, 9), fill=ink)
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=mut)
+    d.text((616, 334), "Sources: BitMine press release (SEC Exhibit 99.1), Unchained", font=font(FONT_R, 8), fill=mut, anchor="ra")
+    return base, {"kind": "diagram", "sources": [
+        {"file": "BitMine Immersion Technologies press release, Exhibit 99.1 to Form 8-K (Dec. 28, 2026)", "license": "Facts cited", "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/ex99-1.htm", "credit": "BitMine / SEC EDGAR"},
+        {"title": "Unchained: Bitmine buys back $27 million of its stock", "license": "Facts cited", "url": "https://unchainedcrypto.com/bitmine-buys-back-27-million-of-its-stock-after-tom-lee-calls-an-end-to-eth-purchases/"},
+    ], "note": "Editorial pale lilac and indigo card by PlainBTC from the cited company release; no logos or photos."}
+
+
+def thumb_vietnam_scex_dec28():
+    """Ivory license certificate with red and gold frame: Vietnam's License No. 01/GP-BTC to SCEX,
+    signed Dec. 24, 2026, with the six-month grace period for offshore trading."""
+    base = gradient_bg(top=(255, 251, 240), bottom=(250, 242, 224))
+    d = Draw(base)
+    red = (150, 22, 30); gold = (200, 150, 36); teal = (20, 110, 110); ink = (50, 40, 40); mut = (124, 96, 84)
+    d.rectangle([12, 12, 628, 348], outline=red, width=3)
+    d.rectangle([19, 19, 621, 341], outline=gold, width=1)
+    d.text((320, 30), "LICENSE No. 01/GP-BTC", font=font(FONT_B, 24), fill=red, anchor="ma")
+    d.text((320, 62), "Vietnam's first license to organize a crypto asset trading market", font=font(FONT_R, 11), fill=mut, anchor="ma")
+    d.line([(200, 82), (440, 82)], fill=gold, width=2)
+    rows = [("Holder", "Sacom Crypto Asset Exchange (SCEX)"),
+            ("Signed", "Dec. 24, 2026, State Securities Commission chair"),
+            ("Capital", "VND 10 trillion (about $385 million)")]
+    y = 92
+    for k, v in rows:
+        d.text((40, y), k, font=font(FONT_B, 11), fill=red)
+        d.text((120, y), v, font=font(FONT_R, 11), fill=ink)
+        y += 22
+    acts = ["Organizing\ncrypto trading", "Proprietary\ntrading", "Custody\nservices", "Crypto issuance\nplatforms"]
+    for i, a in enumerate(acts):
+        x = 40 + i * 142
+        d.rounded_rectangle([x, 162, x + 134, 206], radius=7, fill=(255, 255, 255), outline=teal, width=1)
+        l1, l2 = a.split("\n")
+        d.text((x + 67, 169), l1, font=font(FONT_B, 10), fill=teal, anchor="ma")
+        d.text((x + 67, 185), l2, font=font(FONT_B, 10), fill=teal, anchor="ma")
+    # grace period strip
+    d.rounded_rectangle([40, 218, 600, 282], radius=8, fill=(18, 70, 74))
+    d.text((54, 226), "SIX-MONTH GRACE PERIOD (RESOLUTION 05)", font=font(FONT_B, 9), fill=(255, 214, 120))
+    d.line([(110, 262), (530, 262)], fill=gold, width=2)
+    d.ellipse([104, 256, 116, 268], fill=gold)
+    d.ellipse([524, 256, 536, 268], fill=(240, 110, 90))
+    d.text((110, 271), "Dec. 24, 2026: first license", font=font(FONT_R, 8), fill=(220, 236, 232), anchor="ma")
+    d.text((530, 271), "about Jun. 24, 2027 (our count)", font=font(FONT_R, 8), fill=(220, 236, 232), anchor="ma")
+    d.text((320, 239), "Offshore trading by domestic investors may then bring penalties", font=font(FONT_R, 9), fill=(255, 255, 255), anchor="ma")
+    d.text((40, 292), "Trading on SCEX is not live yet: launch date and coin list to be announced separately", font=font(FONT_R, 9), fill=ink)
+    d.text((40, 322), "PLAINBTC.COM", font=font(FONT_B, 8), fill=mut)
+    d.text((600, 322), "Sources: VietnamPlus (VNA), Cointelegraph, Stalkchain", font=font(FONT_R, 8), fill=mut, anchor="ra")
+    return base, {"kind": "diagram", "sources": [
+        {"title": "VietnamPlus: Vietnam grants first licence for crypto asset trading platform", "license": "Facts cited", "url": "https://en.vietnamplus.vn/vietnam-grants-first-licence-for-crypto-asset-trading-platform-post357999.vnp"},
+        {"title": "Cointelegraph: Vietnam grants first crypto exchange license to SCEX", "license": "Facts cited", "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex"},
+        {"title": "Stalkchain: Vietnam licenses its first crypto exchange", "license": "Facts cited", "url": "https://stalkchain.com/news/vietnam-first-licensed-crypto-exchange-scex-01-gp-btc"},
+    ], "note": "Editorial ivory license-certificate card by PlainBTC from cited reports; no logos or photos."}
+
+
 BUILDERS = {
+    "bitmine-buys-back-27-million-stock-eth-holdings-6-117-million-dec-2026": thumb_bitmine_buyback_dec28,
+    "vietnam-grants-first-crypto-exchange-license-scex-dec-2026": thumb_vietnam_scex_dec28,
     "mt-gox-moves-34358-bitcoin-1-66-billion-fresh-wallets-six-month-pause-dec-2026": thumb_mt_gox_dec28,
     "strategy-pauses-bitcoin-purchases-242-6-million-strc-buyback-dec-2026": thumb_strategy_pause_dec28,
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
