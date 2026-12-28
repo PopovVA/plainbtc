@@ -9886,6 +9886,67 @@ def thumb_paribu_report_dec27():
     ], "note": "Editorial black and lime attack-chain card by PlainBTC with the official Paribu logo."}
 
 
+
+def thumb_antarctic_wallet_dec27():
+    """Glacier ice-blue timeline of the Antarctic Wallet hack (Dec 26 to 27, 2026) with loss estimates from on-chain investigators."""
+    base = gradient_bg(top=(236, 246, 250), bottom=(206, 228, 238))
+    d = Draw(base)
+    ink = (15, 42, 61); deep = (11, 58, 84); ice = (31, 122, 156); muted = (78, 106, 124)
+    coral = (214, 84, 62); white = (255, 255, 255); line = (150, 190, 208); panel = (11, 46, 68)
+    # faint ice ridges
+    d.polygon([(0, 300), (90, 250), (170, 292), (260, 236), (350, 296), (440, 258), (530, 300), (640, 262), (640, 360), (0, 360)], fill=(196, 221, 233))
+    d.polygon([(0, 326), (120, 292), (230, 330), (340, 300), (470, 334), (560, 306), (640, 322), (640, 360), (0, 360)], fill=(186, 214, 228))
+    d.rectangle([0, 0, 640, 6], fill=ice)
+    d.rounded_rectangle([24, 16, 236, 36], radius=10, fill=white, outline=ice, width=1)
+    d.text((130, 26), "CUSTODIAL WALLET  ·  DEC 26 TO 27", font=font(FONT_B, 9), fill=ice, anchor="mm")
+    d.text((24, 44), "Antarctic Wallet hack: a timeline", font=font(FONT_B, 20), fill=ink)
+    d.text((24, 72), "Company statements and on-chain findings, times in UTC", font=font(FONT_R, 10), fill=muted)
+
+    # timeline
+    ty = 128
+    d.line([(40, ty), (600, ty)], fill=line, width=3)
+    events = [
+        (52, "DEC 26", "04:59", ["First unauthorized", "transfers on TRON"], ice, False),
+        (166, "DEC 26", "07:26", ["\"Technical failure\",", "\"funds completely safe\""], coral, True),
+        (280, "DEC 26", "08:05", ["Second wave empties", "4,032 TON addresses"], coral, True),
+        (394, "DEC 26", "11:12", ["CEO confirms hack,", "promises full refund"], deep, False),
+        (508, "DEC 27", "16:11", ["Reopen within 24 h,", "balances restored"], (22, 128, 96), False),
+    ]
+    for x, day, t, txt, col, warn in events:
+        cx = x + 40
+        d.ellipse([cx - 8, ty - 8, cx + 8, ty + 8], fill=col, outline=white, width=2)
+        d.text((cx, ty - 16), day, font=font(FONT_B, 8), fill=muted, anchor="mb")
+        d.rounded_rectangle([x, ty + 16, x + 80, ty + 92], radius=8, fill=white, outline=(176, 206, 220), width=1)
+        d.rectangle([x, ty + 24, x + 4, ty + 84], fill=col)
+        d.text((x + 12, ty + 22), t, font=font(FONT_B, 14), fill=col)
+        for j, ln in enumerate(txt):
+            d.text((x + 12, ty + 46 + j * 14), ln, font=font(FONT_R, 8), fill=ink)
+
+    # bottom estimate tiles
+    tiles = [("~1,565 ETH", "to thief's main wallet, ~$2.5M (PublicAML)"),
+             ("~$3.14M", "both waves, incl. 484,883 USDT on TON (Anceta)"),
+             ("28.11 BTC", "out of Relay bridge for 884.7 ETH (PublicAML)")]
+    for i, (big, sub) in enumerate(tiles):
+        x = 24 + i * 200
+        d.rounded_rectangle([x, 252, x + 192, 318], radius=9, fill=panel)
+        d.text((x + 12, 258), big, font=font(FONT_B, 20), fill=(140, 214, 236))
+        # wrap sub
+        words = sub.split(); l1 = ""; l2 = ""
+        for w in words:
+            if d.textlength((l1 + " " + w).strip(), font=font(FONT_R, 8)) <= 170 and not l2: l1 = (l1 + " " + w).strip()
+            else: l2 = (l2 + " " + w).strip()
+        d.text((x + 12, 288), l1, font=font(FONT_R, 8), fill=(214, 230, 238))
+        d.text((x + 12, 300), l2, font=font(FONT_R, 8), fill=(214, 230, 238))
+
+    d.text((24, 334), "PLAINBTC.COM", font=font(FONT_B, 8), fill=muted)
+    d.text((616, 334), "Sources: PublicAML, Anceta Research, 99Bitcoins", font=font(FONT_R, 8), fill=muted, anchor="ra")
+    return base, {"kind": "timeline", "sources": [
+        {"title": "PublicAML: Antarctic Wallet hack", "license": "Facts cited", "url": "https://publicaml.org/antarctic-wallet-hack/"},
+        {"title": "Stalkchain: Antarctic Wallet hack (Anceta Research findings)", "license": "Facts cited", "url": "https://stalkchain.com/news/antarctic-wallet-hack-2m-multi-chain-custodial-drain"},
+        {"title": "99Bitcoins: Antarctic Wallet plans reopening within 24 hours", "license": "Facts cited", "url": "https://99bitcoins.com/news/scams-theft/antarctic-wallet-hack-reopening-balances/"},
+    ], "note": "Editorial glacier ice-blue timeline card by PlainBTC from cited on-chain findings and company statements; no logos or photos."}
+
+
 BUILDERS = {
     "bitcoin-climbs-above-50000-christmas-day-short-liquidations-dec-2026": thumb_btc_50k_christmas_day_dec25,
     "us-spot-bitcoin-etfs-281-million-christmas-eve-weekly-inflow-dec-2026": thumb_btc_etf_christmas_eve_dec25,
@@ -10124,6 +10185,7 @@ BUILDERS = {
     "uae-firm-exits-49-percent-world-liberty-financial-proposed-bank-dec-2026": thumb_uae_wlf_exit_dec26,
     "bitcoin-mining-difficulty-falls-5-94-percent-second-straight-cut-annual-decline-dec-2026": thumb_btc_difficulty_dec27,
     "paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026": thumb_paribu_report_dec27,
+    "antarctic-wallet-hack-plans-reopen-24-hours-restore-balances-dec-2026": thumb_antarctic_wallet_dec27,
 }
 
 def first_figure_source(slug: str) -> Path | None:

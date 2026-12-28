@@ -1,0 +1,69 @@
+title: Antarctic Wallet prévoit de rouvrir sous 24 heures et de restaurer tous les soldes après un piratage ayant drainé environ 1 565 ETH
+page_title: Antarctic Wallet prévoit de rouvrir sous 24 heures après un piratage d'environ 1 565 ETH
+description: Antarctic Wallet dit prévoir de rouvrir sous 24 heures après sa mise à jour du 27 décembre et de restaurer intégralement tous les soldes des utilisateurs, après un piratage du 26 décembre qui, selon des enquêteurs on-chain, a emporté environ 1 565 ETH, soit près de 2,5 millions de dollars, voire davantage.
+og_description: Antarctic Wallet prévoit de rouvrir sous 24 heures et de restaurer tous les soldes après un piratage du 26 décembre. Les enquêteurs retracent environ 1 565 ETH, soit près de 2,5 millions de dollars.
+label: Sécurité
+summary: Antarctic Wallet a déclaré le 27 décembre 2026 prévoir de rouvrir sous 24 heures et de restaurer intégralement tous les soldes des utilisateurs, après un piratage de ses systèmes internes le 26 décembre. Des enquêteurs on-chain disent que le portefeuille Ethereum principal du voleur a reçu environ 1 565 ETH, soit près de 2,5 millions de dollars, et l'un d'eux situe le total près de 3,14 millions de dollars.
+===
+
+Antarctic Wallet, un portefeuille crypto avec conservation et une application de paiement, a déclaré le dimanche 27 décembre 2026 prévoir de remettre son application en service sous 24 heures et de restaurer intégralement le solde de chaque utilisateur. Le service est hors ligne depuis le samedi 26 décembre au matin, après un piratage de ses systèmes internes.
+
+Des enquêteurs on-chain estiment le vol entre environ 2,4 et 3,14 millions de dollars. Antarctic Wallet n'a pas publié son propre montant des pertes.
+
+!takeaways
+- À 16:11 UTC le 27 décembre, Antarctic Wallet a dit prévoir de rouvrir sous 24 heures, en commençant par la connexion et la consultation des soldes, puis de rétablir les autres services par étapes.
+- Le 26 décembre, l'entreprise a d'abord qualifié l'interruption de panne technique et affirmé que les fonds et les données des utilisateurs étaient « totalement en sécurité ». À 11:12 UTC, son PDG a dit que la cause était un piratage de ses systèmes internes.
+- PublicAML dit que le portefeuille Ethereum principal du voleur a reçu environ 1 565 ETH, soit près de 2,5 millions de dollars. Anceta Research situe le total des deux vagues à environ 3,14 millions de dollars.
+- L'entreprise dit qu'elle couvrira toutes les pertes avec son compte de réserve. Elle n'a pas indiqué le montant de cette réserve ni la date de reprise des retraits.
+
+## D'une « panne technique » à un piratage confirmé
+
+Les premiers transferts non autorisés ont quitté les portefeuilles du service sur TRON à 04:59 UTC le samedi 26 décembre, selon une enquête on-chain de [PublicAML](L1). Dans les heures suivantes, les fonds de huit réseaux ont été rassemblés sur une seule adresse Ethereum et convertis en ETH.
+
+À 07:26 UTC, Antarctic Wallet a dit aux utilisateurs que le portefeuille était indisponible en raison d'une panne technique et que leurs fonds et données étaient totalement en sécurité. PublicAML a constaté qu'à ce moment-là, 178 ETH avaient déjà quitté l'adresse de l'attaquant en 22 paiements.
+
+Moins de quatre heures plus tard, à 11:12 UTC, une déclaration du directeur général de l'entreprise a indiqué que l'interruption était due à un piratage de ses systèmes internes et que l'entreprise avait coupé ses serveurs pour bloquer l'accès des attaquants. « Nous compenserons intégralement toutes les conséquences financières de l'incident à partir du compte de réserve de l'entreprise », disait la déclaration, telle que citée par [99Bitcoins](L2).
+
+!figure:timeline_antarctic_wallet_hack
+
+## Combien a été pris, et pourquoi les estimations diffèrent
+
+Aucun des montants en dollars ne vient d'Antarctic Wallet.
+
+- PublicAML dit que le portefeuille Ethereum principal du voleur a reçu environ <strong>1 565 ETH</strong>, soit près de 2,5 millions de dollars. Elle n'a pas vérifié TON, où d'autres chercheurs ont aussi signalé des vols.
+- Bitquery a compté au moins 2,4 millions de dollars dérobés sur huit réseaux, selon PublicAML et [Stalkchain](L3).
+- Anceta Research a signalé une deuxième vague, commencée à 08:05 UTC, 39 minutes après le message affirmant que tout était « en sécurité », qui a vidé 4 032 adresses de dépôt sur TON de 484 883 USDT. Anceta situe le total des deux vagues à environ 3,14 millions de dollars et précise que son avis selon lequel les 4 032 adresses appartiennent à des clients repose sur des échantillons.
+
+## Où sont passées les cryptos, selon les enquêteurs
+
+Entre 06:03 et 10:10 UTC le samedi, le portefeuille Ethereum principal a envoyé 913,5 ETH vers 55 adresses, a constaté PublicAML. Environ 251 ETH sont arrivés sur des adresses de dépôt chez Bybit, HitBTC et HTX, même si PublicAML estime que les plus gros de ces comptes ressemblent à des services d'échange. Environ 229 ETH ont été échangés via THORChain.
+
+La plus grande partie du reste est passée par le pont Relay vers le bitcoin : PublicAML a fait correspondre 884,7 ETH envoyés à Relay avec 28,11 BTC versés à deux portefeuilles Bitcoin du voleur. Elle a ensuite suivi 35,46 BTC jusqu'à des adresses à usage unique du type utilisé pour les échanges directs de bitcoin contre du Monero, une conclusion qu'elle fonde sur la forme des paiements. Au soir du 26 décembre, le portefeuille Ethereum principal était vide.
+
+À 10:40 UTC le 26 décembre, une transaction vers ce portefeuille contenait une lettre offrant à l'attaquant une récompense s'il rendait les fonds avant 05:00 UTC le 27 décembre, a rapporté Stalkchain. L'entreprise n'a pas dit si quelque chose avait été rendu.
+
+!figure:fact_antarctic_wallet_loss_estimates
+
+!mid_cta
+
+## Ce que promet la mise à jour de dimanche
+
+À 16:11 UTC le dimanche, Antarctic Wallet a publié sa mise à jour suivante. Elle prévoit de remettre le portefeuille en service sous 24 heures, en commençant par la connexion et les soldes, puis de rétablir les autres services par étapes. Elle a répété que tous les soldes des utilisateurs seront restaurés intégralement. Elle n'a pas donné de date pour la reprise des retraits.
+
+Antarctic Wallet LLC dit être enregistrée à Bichkek et détenir la licence d'opérateur d'échange d'actifs virtuels n° 167 délivrée par le régulateur du marché financier du Kirghizistan. Ses conditions d'utilisation, telles que résumées par Stalkchain, indiquent que l'entreprise peut conserver les actifs des utilisateurs sur des adresses de portefeuille mutualisées, qu'un solde est une inscription dans le système d'information de l'entreprise et que ces actifs ne sont pas assurés.
+
+## Ce que les débutants peuvent en retenir
+
+Un portefeuille avec conservation détient les clés à votre place. Une intrusion dans l'entreprise peut toucher tous les clients en même temps, et les utilisateurs ne peuvent pas déplacer leurs cryptos tant que le service est hors ligne. Le remboursement dépend alors de la promesse de l'entreprise et de réserves dont le montant n'a pas été divulgué.
+
+- N'envoyez pas de nouveaux dépôts à une adresse Antarctic Wallet, y compris une ancienne adresse enregistrée sur une plateforme, tant que l'entreprise n'a pas dit que c'était sûr.
+- Ignorez toute personne qui propose de récupérer ou de rembourser des fonds contre des frais, ou qui demande un mot de passe, un code ou une phrase de récupération.
+- Gardez une trace de votre solde et de vos dépôts récents, et suivez uniquement le canal officiel de l'entreprise pour les mises à jour.
+
+Si vous comparez des plateformes réglementées aux États-Unis, [Coinbase](REF) est une plateforme américaine cotée en bourse, et les débutants devraient vérifier ses paramètres de sécurité et ses protections de retrait avant d'y conserver des soldes importants.
+
+!soft: À lire aussi : [le rapport préliminaire de Paribu sur le vol de son hot wallet](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026) et [ce que sont les portefeuilles avec conservation et en auto-conservation](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,69 @@
+title: Antarctic Wallet plans to reopen within 24 hours and restore all balances after hack drained about 1,565 ETH
+page_title: Antarctic Wallet plans reopening within 24 hours after hack of about 1,565 ETH
+description: Antarctic Wallet says it plans to reopen within 24 hours of its Dec. 27 update and restore all user balances in full, after a Dec. 26 hack that on-chain investigators say took about 1,565 ETH, roughly $2.5 million, or more.
+og_description: Antarctic Wallet plans to reopen within 24 hours and restore all balances after a Dec. 26 hack. Investigators trace about 1,565 ETH, roughly $2.5 million.
+label: Security
+summary: Antarctic Wallet said on Dec. 27, 2026 that it plans to reopen within 24 hours and restore all user balances in full, after a Dec. 26 hack of its internal systems. On-chain investigators say the thief's main Ethereum wallet received about 1,565 ETH, roughly $2.5 million, and one puts the total near $3.14 million.
+===
+
+Antarctic Wallet, a custodial crypto wallet and payments app, said on Sunday, Dec. 27, 2026, that it plans to bring its app back within 24 hours and restore every user's balance in full. The service has been offline since Saturday morning, Dec. 26, after a hack of its internal systems.
+
+On-chain investigators estimate the theft at roughly $2.4 million to $3.14 million. Antarctic Wallet has not published a loss figure of its own.
+
+!takeaways
+- At 16:11 UTC on Dec. 27, Antarctic Wallet said it plans to reopen within 24 hours, starting with log-ins and balance viewing, and to restore other services in stages.
+- On Dec. 26 the company first called the outage a technical failure and said user funds and data were "completely safe." At 11:12 UTC its CEO said the cause was a hack of its internal systems.
+- PublicAML says the thief's main Ethereum wallet received about 1,565 ETH, roughly $2.5 million. Anceta Research puts the total across two waves at about $3.14 million.
+- The company says it will cover all losses from its reserve account. It has not said how large that reserve is or when withdrawals will resume.
+
+## From "technical failure" to a confirmed hack
+
+The first unauthorized transfers left the service's wallets on TRON at 04:59 UTC on Saturday, Dec. 26, according to an on-chain investigation by [PublicAML](L1). Over the next hours, funds from eight networks were gathered on one Ethereum address and converted to ETH.
+
+At 07:26 UTC, Antarctic Wallet told users that the wallet was down because of a technical failure and that their funds and data were completely safe. PublicAML found that by then 178 ETH had already left the attacker's address in 22 payments.
+
+Less than four hours later, at 11:12 UTC, a statement from the company's chief executive said the outage was caused by a hack of its internal systems and that the company had switched off its servers to cut off the attackers. "We will compensate all financial consequences of the incident in full from the company's reserve account," the statement said, as quoted by [99Bitcoins](L2).
+
+!figure:timeline_antarctic_wallet_hack
+
+## How much was taken, and why the estimates differ
+
+None of the dollar figures comes from Antarctic Wallet.
+
+- PublicAML says the thief's main Ethereum wallet received about <strong>1,565 ETH</strong>, roughly $2.5 million. It did not check TON, where other researchers also reported thefts.
+- Bitquery counted at least $2.4 million taken across eight networks, according to PublicAML and [Stalkchain](L3).
+- Anceta Research reported a second wave that began at 08:05 UTC, 39 minutes after the "safe" message, and emptied 4,032 deposit addresses on TON of 484,883 USDT. Anceta puts the total across both waves at about $3.14 million, and says its view that all 4,032 addresses belong to customers is based on samples.
+
+## Where investigators say the coins went
+
+Between 06:03 and 10:10 UTC on Saturday, the main Ethereum wallet sent 913.5 ETH to 55 addresses, PublicAML found. About 251 ETH reached deposit addresses at Bybit, HitBTC and HTX, though PublicAML says the largest of those accounts look like swap services. About 229 ETH was swapped through THORChain.
+
+Most of the rest went through the Relay bridge into bitcoin: PublicAML matched 884.7 ETH sent into Relay with 28.11 BTC paid out to two of the thief's Bitcoin wallets. It then traced 35.46 BTC to one-time addresses of the kind used in bitcoin-for-Monero swaps, a conclusion it bases on the shape of the payments. By the evening of Dec. 26, the main Ethereum wallet was empty.
+
+At 10:40 UTC on Dec. 26, a transaction to that wallet carried a letter offering the attacker a reward for returning the funds by 05:00 UTC on Dec. 27, Stalkchain reported. The company has not said whether anything came back.
+
+!figure:fact_antarctic_wallet_loss_estimates
+
+!mid_cta
+
+## What Sunday's update promises
+
+At 16:11 UTC on Sunday, Antarctic Wallet posted its next update. It plans to bring the wallet back within 24 hours, starting with log-ins and balances, and to restore other services in stages. It repeated that all user balances will be restored in full. It gave no date for withdrawals to resume.
+
+Antarctic Wallet LLC says it is registered in Bishkek and holds virtual asset exchange operator license No. 167 from Kyrgyzstan's financial market regulator. Its terms of use, as summarized by Stalkchain, say the company may hold users' assets at pooled wallet addresses, that a balance is a record in the company's information system, and that those assets are not insured.
+
+## What beginners can take from this
+
+A custodial wallet holds the keys for you. A break-in at the company can affect every customer at once, and users cannot move coins while the service is offline. Repayment then depends on the company's promise and reserves of undisclosed size.
+
+- Do not send new deposits to an Antarctic Wallet address, including an old one saved at an exchange, until the company says it is safe.
+- Ignore anyone who offers to recover or refund funds for a fee, or who asks for a password, a code or a seed phrase.
+- Keep a record of your balance and recent deposits, and follow only the company's official channel for updates.
+
+If you are comparing regulated U.S. platforms, [Coinbase](REF) is a publicly traded U.S. exchange, and beginners should review its security settings and withdrawal protections before keeping large balances there.
+
+!soft: Related reading: [Paribu's preliminary report on its hot wallet theft](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026) and [what custodial and self-custody wallets are](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

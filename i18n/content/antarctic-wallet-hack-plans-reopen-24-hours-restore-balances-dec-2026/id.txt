@@ -1,0 +1,69 @@
+title: Antarctic Wallet berencana dibuka kembali dalam 24 jam dan memulihkan semua saldo setelah peretasan menguras sekitar 1.565 ETH
+page_title: Antarctic Wallet berencana dibuka kembali dalam 24 jam setelah peretasan sekitar 1.565 ETH
+description: Antarctic Wallet mengatakan berencana dibuka kembali dalam 24 jam setelah pembaruannya pada 27 Desember dan memulihkan seluruh saldo pengguna secara penuh, setelah peretasan pada 26 Desember yang menurut peneliti on-chain membawa sekitar 1.565 ETH, kira-kira 2,5 juta dolar, atau lebih.
+og_description: Antarctic Wallet berencana dibuka kembali dalam 24 jam dan memulihkan semua saldo setelah peretasan pada 26 Desember. Peneliti melacak sekitar 1.565 ETH, kira-kira 2,5 juta dolar.
+label: Keamanan
+summary: Antarctic Wallet mengatakan pada 27 Desember 2026 bahwa mereka berencana dibuka kembali dalam 24 jam dan memulihkan seluruh saldo pengguna secara penuh, setelah peretasan sistem internalnya pada 26 Desember. Peneliti on-chain mengatakan dompet Ethereum utama pencuri menerima sekitar 1.565 ETH, kira-kira 2,5 juta dolar, dan salah satunya memperkirakan totalnya mendekati 3,14 juta dolar.
+===
+
+Antarctic Wallet, dompet kripto kustodian dan aplikasi pembayaran, mengatakan pada Minggu, 27 Desember 2026, bahwa mereka berencana mengaktifkan kembali aplikasinya dalam 24 jam dan memulihkan saldo setiap pengguna secara penuh. Layanan ini tidak aktif sejak Sabtu pagi, 26 Desember, setelah peretasan sistem internalnya.
+
+Peneliti on-chain memperkirakan pencurian tersebut sekitar 2,4 juta hingga 3,14 juta dolar. Antarctic Wallet belum menerbitkan angka kerugiannya sendiri.
+
+!takeaways
+- Pada pukul 16:11 UTC tanggal 27 Desember, Antarctic Wallet mengatakan berencana dibuka kembali dalam 24 jam, dimulai dari login dan tampilan saldo, lalu memulihkan layanan lain secara bertahap.
+- Pada 26 Desember, perusahaan awalnya menyebut gangguan itu sebagai kegagalan teknis dan mengatakan dana serta data pengguna "sepenuhnya aman". Pada pukul 11:12 UTC, CEO-nya mengatakan penyebabnya adalah peretasan sistem internalnya.
+- PublicAML mengatakan dompet Ethereum utama pencuri menerima sekitar 1.565 ETH, kira-kira 2,5 juta dolar. Anceta Research memperkirakan total kedua gelombang sekitar 3,14 juta dolar.
+- Perusahaan mengatakan akan menanggung semua kerugian dari akun cadangannya. Perusahaan belum mengatakan seberapa besar cadangan itu atau kapan penarikan akan dilanjutkan.
+
+## Dari "kegagalan teknis" menjadi peretasan yang dikonfirmasi
+
+Transfer tidak sah pertama keluar dari dompet layanan di TRON pada pukul 04:59 UTC, Sabtu, 26 Desember, menurut investigasi on-chain oleh [PublicAML](L1). Dalam beberapa jam berikutnya, dana dari delapan jaringan dikumpulkan di satu alamat Ethereum dan dikonversi menjadi ETH.
+
+Pada pukul 07:26 UTC, Antarctic Wallet memberi tahu pengguna bahwa dompet tidak tersedia karena kegagalan teknis dan bahwa dana serta data mereka sepenuhnya aman. PublicAML menemukan bahwa saat itu 178 ETH sudah keluar dari alamat penyerang dalam 22 pembayaran.
+
+Kurang dari empat jam kemudian, pada pukul 11:12 UTC, pernyataan dari chief executive perusahaan mengatakan gangguan itu disebabkan oleh peretasan sistem internalnya dan bahwa perusahaan telah mematikan servernya untuk memutus akses para penyerang. "Kami akan mengganti seluruh konsekuensi keuangan insiden ini secara penuh dari akun cadangan perusahaan," kata pernyataan itu, seperti dikutip [99Bitcoins](L2).
+
+!figure:timeline_antarctic_wallet_hack
+
+## Berapa yang diambil, dan mengapa perkiraannya berbeda
+
+Tidak satu pun angka dalam dolar berasal dari Antarctic Wallet.
+
+- PublicAML mengatakan dompet Ethereum utama pencuri menerima sekitar <strong>1.565 ETH</strong>, kira-kira 2,5 juta dolar. PublicAML tidak memeriksa TON, tempat peneliti lain juga melaporkan pencurian.
+- Bitquery menghitung setidaknya 2,4 juta dolar diambil di delapan jaringan, menurut PublicAML dan [Stalkchain](L3).
+- Anceta Research melaporkan gelombang kedua yang dimulai pukul 08:05 UTC, 39 menit setelah pesan bahwa semuanya "aman", dan mengosongkan 4.032 alamat deposit di TON sebesar 484.883 USDT. Anceta memperkirakan total kedua gelombang sekitar 3,14 juta dolar, dan mengatakan pandangannya bahwa semua 4.032 alamat itu milik pelanggan didasarkan pada sampel.
+
+## Ke mana koin itu pergi, menurut para peneliti
+
+Antara pukul 06:03 dan 10:10 UTC pada hari Sabtu, dompet Ethereum utama mengirim 913,5 ETH ke 55 alamat, menurut PublicAML. Sekitar 251 ETH sampai ke alamat deposit di Bybit, HitBTC, dan HTX, meskipun PublicAML mengatakan akun terbesar di antaranya tampak seperti layanan penukaran. Sekitar 229 ETH ditukar melalui THORChain.
+
+Sebagian besar sisanya melewati jembatan Relay menjadi bitcoin: PublicAML mencocokkan 884,7 ETH yang dikirim ke Relay dengan 28,11 BTC yang dibayarkan ke dua dompet Bitcoin milik pencuri. Kemudian PublicAML melacak 35,46 BTC ke alamat sekali pakai seperti yang digunakan dalam penukaran langsung bitcoin ke Monero, kesimpulan yang didasarkan pada bentuk pembayarannya. Pada malam 26 Desember, dompet Ethereum utama sudah kosong.
+
+Pada pukul 10:40 UTC tanggal 26 Desember, sebuah transaksi ke dompet itu membawa surat yang menawarkan imbalan kepada penyerang jika mengembalikan dana sebelum pukul 05:00 UTC tanggal 27 Desember, lapor Stalkchain. Perusahaan belum mengatakan apakah ada yang dikembalikan.
+
+!figure:fact_antarctic_wallet_loss_estimates
+
+!mid_cta
+
+## Apa yang dijanjikan pembaruan hari Minggu
+
+Pada pukul 16:11 UTC hari Minggu, Antarctic Wallet menerbitkan pembaruan berikutnya. Perusahaan berencana mengaktifkan kembali dompet dalam 24 jam, dimulai dari login dan saldo, lalu memulihkan layanan lain secara bertahap. Perusahaan mengulangi bahwa semua saldo pengguna akan dipulihkan secara penuh. Perusahaan tidak memberikan tanggal untuk dimulainya kembali penarikan.
+
+Antarctic Wallet LLC mengatakan terdaftar di Bishkek dan memiliki lisensi operator bursa aset virtual No. 167 dari regulator pasar keuangan Kirgizstan. Ketentuan penggunaannya, sebagaimana dirangkum oleh Stalkchain, mengatakan perusahaan dapat menyimpan aset pengguna di alamat dompet gabungan, bahwa saldo adalah catatan dalam sistem informasi perusahaan, dan bahwa aset tersebut tidak diasuransikan.
+
+## Apa yang bisa dipelajari pemula dari kasus ini
+
+Dompet kustodian menyimpan kunci untuk Anda. Pembobolan di perusahaan dapat memengaruhi semua pelanggan sekaligus, dan pengguna tidak dapat memindahkan koin mereka selama layanan tidak aktif. Penggantian dana kemudian bergantung pada janji perusahaan dan cadangan yang besarnya tidak diungkapkan.
+
+- Jangan kirim deposit baru ke alamat Antarctic Wallet, termasuk alamat lama yang tersimpan di bursa, sampai perusahaan mengatakan itu aman.
+- Abaikan siapa pun yang menawarkan untuk memulihkan atau mengganti dana dengan biaya, atau yang meminta kata sandi, kode, atau seed phrase.
+- Simpan catatan saldo dan deposit terakhir Anda, dan ikuti hanya kanal resmi perusahaan untuk pembaruan.
+
+Jika Anda membandingkan platform teregulasi di AS, [Coinbase](REF) adalah bursa AS yang tercatat di bursa saham, dan pemula sebaiknya meninjau pengaturan keamanan serta perlindungan penarikannya sebelum menyimpan saldo besar di sana.
+
+!soft: Bacaan terkait: [laporan awal Paribu tentang pencurian hot wallet-nya](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026) dan [apa itu dompet kustodian dan dompet swakelola](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

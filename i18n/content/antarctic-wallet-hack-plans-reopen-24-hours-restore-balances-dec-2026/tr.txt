@@ -1,0 +1,69 @@
+title: Antarctic Wallet, yaklaşık 1.565 ETH'nin çalındığı saldırının ardından 24 saat içinde yeniden açılmayı ve tüm bakiyeleri geri yüklemeyi planlıyor
+page_title: Antarctic Wallet, yaklaşık 1.565 ETH'lik saldırının ardından 24 saat içinde yeniden açılmayı planlıyor
+description: Antarctic Wallet, 27 Aralık güncellemesinden sonraki 24 saat içinde yeniden açılmayı ve tüm kullanıcı bakiyelerini eksiksiz geri yüklemeyi planladığını söylüyor. Zincir üstü araştırmacılara göre 26 Aralık saldırısında yaklaşık 1.565 ETH, yani yaklaşık 2,5 milyon dolar ya da daha fazlası çalındı.
+og_description: Antarctic Wallet, 26 Aralık saldırısının ardından 24 saat içinde yeniden açılmayı ve tüm bakiyeleri geri yüklemeyi planlıyor. Araştırmacılar yaklaşık 1.565 ETH, yani yaklaşık 2,5 milyon dolar izledi.
+label: Güvenlik
+summary: Antarctic Wallet, 26 Aralık'ta iç sistemlerine yapılan saldırının ardından 27 Aralık 2026'da 24 saat içinde yeniden açılmayı ve tüm kullanıcı bakiyelerini eksiksiz geri yüklemeyi planladığını söyledi. Zincir üstü araştırmacılar, hırsızın ana Ethereum cüzdanına yaklaşık 1.565 ETH, yani yaklaşık 2,5 milyon dolar geldiğini söylüyor ve biri toplamı 3,14 milyon dolara yakın olarak hesaplıyor.
+===
+
+Saklamalı bir kripto cüzdanı ve ödeme uygulaması olan Antarctic Wallet, 27 Aralık 2026 Pazar günü uygulamasını 24 saat içinde yeniden açmayı ve her kullanıcının bakiyesini eksiksiz geri yüklemeyi planladığını söyledi. Hizmet, iç sistemlerine yapılan bir saldırının ardından 26 Aralık Cumartesi sabahından beri çevrimdışı.
+
+Zincir üstü araştırmacılar hırsızlığı yaklaşık 2,4 milyon ile 3,14 milyon dolar arasında tahmin ediyor. Antarctic Wallet kendi kayıp rakamını yayımlamadı.
+
+!takeaways
+- Antarctic Wallet, 27 Aralık saat 16:11 UTC'de giriş ve bakiye görüntülemeyle başlayarak 24 saat içinde yeniden açılmayı ve diğer hizmetleri aşamalı olarak geri getirmeyi planladığını söyledi.
+- 26 Aralık'ta şirket kesintiyi önce teknik bir arıza olarak nitelendirdi ve kullanıcıların fonları ile verilerinin "tamamen güvende" olduğunu söyledi. Saat 11:12 UTC'de CEO'su, nedenin iç sistemlere yapılan bir saldırı olduğunu söyledi.
+- PublicAML, hırsızın ana Ethereum cüzdanına yaklaşık 1.565 ETH, yani yaklaşık 2,5 milyon dolar geldiğini söylüyor. Anceta Research iki dalganın toplamını yaklaşık 3,14 milyon dolar olarak hesaplıyor.
+- Şirket tüm kayıpları rezerv hesabından karşılayacağını söylüyor. Bu rezervin ne kadar büyük olduğunu ya da çekimlerin ne zaman yeniden başlayacağını açıklamadı.
+
+## "Teknik arıza"dan doğrulanmış saldırıya
+
+[PublicAML](L1) tarafından yapılan zincir üstü incelemeye göre ilk yetkisiz transferler, 26 Aralık Cumartesi saat 04:59 UTC'de hizmetin TRON'daki cüzdanlarından çıktı. Sonraki saatlerde sekiz ağdan gelen fonlar tek bir Ethereum adresinde toplandı ve ETH'ye çevrildi.
+
+Saat 07:26 UTC'de Antarctic Wallet kullanıcılara cüzdanın teknik bir arıza nedeniyle kullanılamadığını ve fonları ile verilerinin tamamen güvende olduğunu söyledi. PublicAML, o ana kadar saldırganın adresinden 22 ödemede 178 ETH'nin çoktan çıktığını tespit etti.
+
+Dört saatten kısa bir süre sonra, saat 11:12 UTC'de şirketin genel müdüründen gelen bir açıklama, kesintinin iç sistemlere yapılan bir saldırıdan kaynaklandığını ve şirketin saldırganların erişimini kesmek için sunucularını kapattığını söyledi. [99Bitcoins](L2) tarafından aktarıldığı şekliyle açıklamada, "Olayın tüm mali sonuçlarını şirketin rezerv hesabından eksiksiz olarak tazmin edeceğiz" denildi.
+
+!figure:timeline_antarctic_wallet_hack
+
+## Ne kadar çalındı ve tahminler neden farklı
+
+Dolar cinsinden rakamların hiçbiri Antarctic Wallet'tan gelmiyor.
+
+- PublicAML, hırsızın ana Ethereum cüzdanına yaklaşık <strong>1.565 ETH</strong>, yani yaklaşık 2,5 milyon dolar geldiğini söylüyor. Diğer araştırmacıların hırsızlık bildirdiği TON'u incelemedi.
+- PublicAML ve [Stalkchain](L3)'e göre Bitquery, sekiz ağda en az 2,4 milyon doların çalındığını saydı.
+- Anceta Research, her şeyin "güvende" olduğunu söyleyen mesajdan 39 dakika sonra, saat 08:05 UTC'de başlayan ikinci bir dalganın TON'daki 4.032 yatırma adresini boşaltarak 484.883 USDT aldığını bildirdi. Anceta iki dalganın toplamını yaklaşık 3,14 milyon dolar olarak hesaplıyor ve 4.032 adresin tamamının müşterilere ait olduğu görüşünün örneklere dayandığını söylüyor.
+
+## Araştırmacılara göre coinler nereye gitti
+
+PublicAML, Cumartesi günü 06:03 ile 10:10 UTC arasında ana Ethereum cüzdanının 55 adrese 913,5 ETH gönderdiğini tespit etti. Yaklaşık 251 ETH, Bybit, HitBTC ve HTX'teki yatırma adreslerine ulaştı, ancak PublicAML bu hesapların en büyüklerinin takas hizmetlerine benzediğini söylüyor. Yaklaşık 229 ETH THORChain üzerinden takas edildi.
+
+Geri kalanın büyük kısmı Relay köprüsü üzerinden bitcoin'e geçti: PublicAML, Relay'e gönderilen 884,7 ETH'yi hırsızın iki Bitcoin cüzdanına ödenen 28,11 BTC ile eşleştirdi. Ardından 35,46 BTC'yi, bitcoin'in doğrudan Monero ile takasında kullanılan türden tek kullanımlık adreslere kadar izledi; bu sonuca ödemelerin biçimine bakarak varıyor. 26 Aralık akşamı ana Ethereum cüzdanı boştu.
+
+Stalkchain, 26 Aralık saat 10:40 UTC'de bu cüzdana gelen bir işlemin, fonları 27 Aralık saat 05:00 UTC'ye kadar iade etmesi karşılığında saldırgana ödül teklif eden bir mektup taşıdığını bildirdi. Şirket herhangi bir şeyin geri gelip gelmediğini açıklamadı.
+
+!figure:fact_antarctic_wallet_loss_estimates
+
+!mid_cta
+
+## Pazar günkü güncelleme ne vaat ediyor
+
+Pazar günü saat 16:11 UTC'de Antarctic Wallet bir sonraki güncellemesini yayımladı. Giriş ve bakiyelerle başlayarak cüzdanı 24 saat içinde yeniden açmayı ve diğer hizmetleri aşamalı olarak geri getirmeyi planlıyor. Tüm kullanıcı bakiyelerinin eksiksiz geri yükleneceğini tekrarladı. Çekimlerin yeniden başlayacağı bir tarih vermedi.
+
+Antarctic Wallet LLC, Bişkek'te kayıtlı olduğunu ve Kırgızistan'ın finans piyasası düzenleyicisinden 167 numaralı sanal varlık borsası işletmecisi lisansına sahip olduğunu söylüyor. Stalkchain'in özetlediği şekliyle kullanım koşulları, şirketin kullanıcı varlıklarını ortak cüzdan adreslerinde tutabileceğini, bakiyenin şirketin bilgi sistemindeki bir kayıt olduğunu ve bu varlıkların sigortalı olmadığını söylüyor.
+
+## Yeni başlayanlar bundan ne çıkarabilir
+
+Saklamalı bir cüzdan anahtarları sizin yerinize tutar. Şirkete yapılan bir saldırı tüm müşterileri aynı anda etkileyebilir ve hizmet çevrimdışıyken kullanıcılar coinlerini taşıyamaz. Geri ödeme o zaman şirketin sözüne ve büyüklüğü açıklanmamış rezervlere bağlı olur.
+
+- Şirket güvenli olduğunu söyleyene kadar, bir borsada kayıtlı eski bir adres dahil, bir Antarctic Wallet adresine yeni yatırma yapmayın.
+- Ücret karşılığında fonları kurtarmayı ya da iade etmeyi teklif eden veya parola, kod ya da kurtarma ifadesi isteyen herkesi dikkate almayın.
+- Bakiyenizin ve son yatırma işlemlerinizin kaydını tutun ve güncellemeler için yalnızca şirketin resmi kanalını takip edin.
+
+ABD'deki düzenlemeye tabi platformları karşılaştırıyorsanız, [Coinbase](REF) borsada işlem gören bir ABD borsasıdır ve yeni başlayanlar orada büyük bakiyeler tutmadan önce güvenlik ayarlarını ve çekim korumalarını incelemelidir.
+
+!soft: İlgili okumalar: [Paribu'nun sıcak cüzdan hırsızlığına ilişkin ön raporu](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026) ve [saklamalı ve öz saklamalı cüzdanlar nedir](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

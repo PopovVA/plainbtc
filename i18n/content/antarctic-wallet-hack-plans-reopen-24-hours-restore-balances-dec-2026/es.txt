@@ -1,0 +1,69 @@
+title: Antarctic Wallet planea reabrir en un plazo de 24 horas y restaurar todos los saldos tras un hackeo que drenó unos 1.565 ETH
+page_title: Antarctic Wallet planea reabrir en 24 horas tras un hackeo de unos 1.565 ETH
+description: Antarctic Wallet dice que planea reabrir en un plazo de 24 horas desde su actualización del 27 de diciembre y restaurar por completo todos los saldos de los usuarios, tras un hackeo del 26 de diciembre que, según investigadores on-chain, se llevó unos 1.565 ETH, aproximadamente 2,5 millones de dólares, o más.
+og_description: Antarctic Wallet planea reabrir en un plazo de 24 horas y restaurar todos los saldos tras un hackeo del 26 de diciembre. Los investigadores rastrean unos 1.565 ETH, aproximadamente 2,5 millones de dólares.
+label: Seguridad
+summary: Antarctic Wallet dijo el 27 de diciembre de 2026 que planea reabrir en un plazo de 24 horas y restaurar por completo todos los saldos de los usuarios, tras un hackeo de sus sistemas internos el 26 de diciembre. Los investigadores on-chain dicen que la billetera principal de Ethereum del ladrón recibió unos 1.565 ETH, aproximadamente 2,5 millones de dólares, y uno sitúa el total cerca de 3,14 millones de dólares.
+===
+
+Antarctic Wallet, una billetera cripto custodial y aplicación de pagos, dijo el domingo 27 de diciembre de 2026 que planea volver a poner en marcha su aplicación en un plazo de 24 horas y restaurar por completo el saldo de todos los usuarios. El servicio está fuera de línea desde la mañana del sábado 26 de diciembre, tras un hackeo de sus sistemas internos.
+
+Los investigadores on-chain estiman el robo en entre unos 2,4 y 3,14 millones de dólares. Antarctic Wallet no ha publicado una cifra propia de pérdidas.
+
+!takeaways
+- A las 16:11 UTC del 27 de diciembre, Antarctic Wallet dijo que planea reabrir en un plazo de 24 horas, empezando por el inicio de sesión y la consulta de saldos, y restablecer otros servicios por etapas.
+- El 26 de diciembre, la empresa primero calificó la interrupción como un fallo técnico y dijo que los fondos y datos de los usuarios estaban "completamente seguros". A las 11:12 UTC, su CEO dijo que la causa fue un hackeo de sus sistemas internos.
+- PublicAML dice que la billetera principal de Ethereum del ladrón recibió unos 1.565 ETH, aproximadamente 2,5 millones de dólares. Anceta Research sitúa el total de las dos oleadas en unos 3,14 millones de dólares.
+- La empresa dice que cubrirá todas las pérdidas con su cuenta de reserva. No ha dicho qué tamaño tiene esa reserva ni cuándo se reanudarán los retiros.
+
+## De un "fallo técnico" a un hackeo confirmado
+
+Las primeras transferencias no autorizadas salieron de las billeteras del servicio en TRON a las 04:59 UTC del sábado 26 de diciembre, según una investigación on-chain de [PublicAML](L1). En las horas siguientes, los fondos de ocho redes se reunieron en una sola dirección de Ethereum y se convirtieron a ETH.
+
+A las 07:26 UTC, Antarctic Wallet dijo a los usuarios que la billetera no estaba disponible por un fallo técnico y que sus fondos y datos estaban completamente seguros. PublicAML encontró que para entonces ya habían salido 178 ETH de la dirección del atacante en 22 pagos.
+
+Menos de cuatro horas después, a las 11:12 UTC, un comunicado del director ejecutivo de la empresa dijo que la interrupción fue causada por un hackeo de sus sistemas internos y que la empresa había apagado sus servidores para cortar el acceso de los atacantes. "Compensaremos todas las consecuencias financieras del incidente en su totalidad con la cuenta de reserva de la empresa", dijo el comunicado, según cita [99Bitcoins](L2).
+
+!figure:timeline_antarctic_wallet_hack
+
+## Cuánto se llevaron y por qué difieren las estimaciones
+
+Ninguna de las cifras en dólares proviene de Antarctic Wallet.
+
+- PublicAML dice que la billetera principal de Ethereum del ladrón recibió unos <strong>1.565 ETH</strong>, aproximadamente 2,5 millones de dólares. No revisó TON, donde otros investigadores también informaron de robos.
+- Bitquery contó al menos 2,4 millones de dólares sustraídos en ocho redes, según PublicAML y [Stalkchain](L3).
+- Anceta Research informó de una segunda oleada que comenzó a las 08:05 UTC, 39 minutos después del mensaje de que todo estaba "seguro", y vació 4.032 direcciones de depósito en TON por 484.883 USDT. Anceta sitúa el total de ambas oleadas en unos 3,14 millones de dólares, y dice que su opinión de que las 4.032 direcciones pertenecen a clientes se basa en muestras.
+
+## Adónde fueron las monedas, según los investigadores
+
+Entre las 06:03 y las 10:10 UTC del sábado, la billetera principal de Ethereum envió 913,5 ETH a 55 direcciones, según PublicAML. Unos 251 ETH llegaron a direcciones de depósito en Bybit, HitBTC y HTX, aunque PublicAML dice que las mayores de esas cuentas parecen servicios de intercambio. Unos 229 ETH se cambiaron a través de THORChain.
+
+La mayor parte del resto pasó por el puente Relay hacia bitcoin: PublicAML relacionó 884,7 ETH enviados a Relay con 28,11 BTC pagados a dos billeteras de Bitcoin del ladrón. Después rastreó 35,46 BTC hasta direcciones de un solo uso del tipo que se usa en intercambios directos de bitcoin por Monero, una conclusión que basa en la forma de los pagos. Para la noche del 26 de diciembre, la billetera principal de Ethereum estaba vacía.
+
+A las 10:40 UTC del 26 de diciembre, una transacción a esa billetera contenía una carta que ofrecía al atacante una recompensa por devolver los fondos antes de las 05:00 UTC del 27 de diciembre, informó Stalkchain. La empresa no ha dicho si se devolvió algo.
+
+!figure:fact_antarctic_wallet_loss_estimates
+
+!mid_cta
+
+## Qué promete la actualización del domingo
+
+A las 16:11 UTC del domingo, Antarctic Wallet publicó su siguiente actualización. Planea volver a poner en marcha la billetera en un plazo de 24 horas, empezando por el inicio de sesión y los saldos, y restablecer otros servicios por etapas. Repitió que todos los saldos de los usuarios se restaurarán por completo. No dio una fecha para la reanudación de los retiros.
+
+Antarctic Wallet LLC dice que está registrada en Biskek y que tiene la licencia de operador de intercambio de activos virtuales n.º 167 del regulador del mercado financiero de Kirguistán. Sus términos de uso, según el resumen de Stalkchain, dicen que la empresa puede guardar los activos de los usuarios en direcciones de billetera agrupadas, que un saldo es un registro en el sistema de información de la empresa y que esos activos no están asegurados.
+
+## Qué pueden aprender los principiantes de esto
+
+Una billetera custodial guarda las claves por ti. Una intrusión en la empresa puede afectar a todos los clientes a la vez, y los usuarios no pueden mover sus monedas mientras el servicio está fuera de línea. El reembolso depende entonces de la promesa de la empresa y de unas reservas cuyo tamaño no se ha revelado.
+
+- No envíes nuevos depósitos a una dirección de Antarctic Wallet, incluida una antigua guardada en un exchange, hasta que la empresa diga que es seguro.
+- Ignora a cualquiera que ofrezca recuperar o reembolsar fondos a cambio de una tarifa, o que pida una contraseña, un código o una frase semilla.
+- Guarda un registro de tu saldo y de tus depósitos recientes, y sigue solo el canal oficial de la empresa para las actualizaciones.
+
+Si estás comparando plataformas reguladas en EE. UU., [Coinbase](REF) es un exchange estadounidense que cotiza en bolsa, y los principiantes deberían revisar sus opciones de seguridad y protecciones de retiro antes de mantener allí saldos grandes.
+
+!soft: Lecturas relacionadas: [el informe preliminar de Paribu sobre el robo de su hot wallet](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026) y [qué son las billeteras custodiales y de autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
