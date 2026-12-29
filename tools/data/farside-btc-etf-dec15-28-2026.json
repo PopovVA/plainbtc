@@ -1,0 +1,48 @@
+{
+  "source": "https://farside.co.uk/btc/",
+  "unit": "USD millions",
+  "retrieved": "2026-12-29",
+  "daily": [
+    [
+      "Dec 15",
+      -250.8
+    ],
+    [
+      "Dec 16",
+      -281.6
+    ],
+    [
+      "Dec 17",
+      -89.4
+    ],
+    [
+      "Dec 18",
+      12.6
+    ],
+    [
+      "Dec 21",
+      -216.6
+    ],
+    [
+      "Dec 22",
+      -77.3
+    ],
+    [
+      "Dec 23",
+      19.8
+    ],
+    [
+      "Dec 24",
+      281.7
+    ],
+    [
+      "Dec 28",
+      147.8
+    ]
+  ],
+  "dec28_funds": {
+    "IBIT": 78.1,
+    "FBTC": 67.6,
+    "Grayscale BTC Mini": 2.1
+  }
+}

@@ -1,0 +1,60 @@
+title: South Korea plans to let financial firms test blockchain services from January 2027, excluding stablecoins
+page_title: South Korea to ease blockchain rules for financial firms in January 2027
+description: South Korea's Financial Services Commission will start granting network separation exemptions in January 2027 so financial firms can test blockchain payments and transfers. Stablecoins are excluded.
+og_description: From January 2027, South Korean financial companies can apply to test blockchain services under a regulatory sandbox. The plan excludes stablecoin services for now.
+label: Regulation
+summary: South Korea's Financial Services Commission will begin offering exemptions from network separation rules in January 2027, allowing approved financial firms to test blockchain services. Stablecoins are excluded for now.
+===
+
+South Korea's Financial Services Commission (FSC) said on Tuesday, Dec. 29, 2026, that it will allow financial companies to apply for exemptions that let them test blockchain-based services, starting in January 2027. The exemptions will be offered through the country's financial regulatory sandbox, a program that lets companies try new services under supervised conditions.
+
+The plan covers services such as money transfers and payments. Stablecoin services, including issuing stablecoins and using them for transfers, payments and remittances, are excluded for now, according to the [FSC announcement](L1).
+
+!takeaways
+- The FSC will begin reviewing applications in January 2027.
+- Approved companies must keep their internal systems separate from blockchain networks and connect only through secured interface systems.
+- Stablecoin services are excluded, and the FSC will decide later whether to extend the exemption to them.
+
+## Why South Korean financial firms faced limits
+
+Under current supervisory rules for electronic financial services, South Korean financial companies must physically separate certain computer systems from outside networks, including the internet. This practice, known as network separation, is meant to protect customer information.
+
+Blockchain networks need connections between multiple participants, which makes that separation a barrier. [The Block](L2) reported that the rule has prevented local firms from connecting internal systems to blockchain networks. It listed overseas remittances, payments and settlement, the issuance and distribution of financial products, and transaction automation as areas where firms could experiment.
+
+A blockchain is a shared record of transactions that several participants can check. Because the record is shared, several institutions can work from the same transaction data.
+
+!figure:korea_connection_dec29
+
+## What companies must do to qualify
+
+The FSC will use its existing review process for innovative financial services. It will look at how innovative a service is and examine six areas of security: whether the chosen blockchain is suitable, how outside access is controlled, how information is processed, how private keys are stored, how fraud is detected, and how consumers are protected. Private keys are the secret codes used to authorize blockchain transactions.
+
+Approved firms must put only the minimum necessary information on a blockchain, because data recorded there can be hard to change or delete. Unique identifiers and personal credit information cannot be written directly to the blockchain, even if they are encrypted, replaced with pseudonyms or converted into hash values.
+
+The companies' internal systems and ledgers may not connect directly to the blockchain. They must go through dedicated external interface systems with security controls.
+
+!figure:korea_facts_dec29
+
+!mid_cta
+
+## Security checks before any commercial launch
+
+Before testing, firms must check the safety of the service. Required protections include limits on access and communication, multi-factor authentication, giving staff only the permissions they need, encrypted connections, and reviews of access logs.
+
+Companies also need plans for notifying users about data breaches, transaction errors or service disruptions, as well as procedures for compensating customers and restoring services. Before a service launches commercially, the Financial Security Institute will review it in an operating environment and may assess the blockchain itself.
+
+## A separate proposal on crypto market makers
+
+On the same day, South Korea's Fair Trade Commission announced a separate plan to allow liquidity providers in the local digital asset market, The Block reported. These providers would operate under the Digital Asset Basic Act, which is still being developed. Liquidity providers keep offering to buy and sell, which can make it easier for other people to trade. The commission said it wants to reduce the concentration of investors on certain large crypto exchanges and limit sharp price swings.
+
+## What happens next
+
+The FSC will only start designating these services in January 2027. The FSC gave no date for reviewing stablecoins. It also said it will work on longer-term changes to financial cybersecurity rules that rely less on network separation.
+
+The announcement does not change the rules for people buying cryptocurrency in the United States. US readers who want to buy crypto directly can compare exchanges such as [Coinbase](REF), checking fees and security options before opening an account.
+
+!soft: Related reading: [Coinbase and Kakao Pay partner on a Korean won stablecoin](/articles/coinbase-kakao-pay-partner-korean-won-stablecoin-dec-2026) and [what is a crypto wallet](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

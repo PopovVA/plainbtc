@@ -1,0 +1,60 @@
+title: Coreia do Sul planeja permitir que instituições financeiras testem serviços de blockchain a partir de janeiro de 2027, sem incluir stablecoins
+page_title: Coreia do Sul flexibilizará regras de blockchain para instituições financeiras em janeiro de 2027
+description: A Comissão de Serviços Financeiros da Coreia do Sul começará a conceder exceções à separação de redes em janeiro de 2027 para que instituições financeiras testem pagamentos e transferências em blockchain. As stablecoins ficam de fora.
+og_description: A partir de janeiro de 2027, empresas financeiras sul-coreanas poderão solicitar autorização para testar serviços de blockchain em um ambiente regulatório experimental. Por enquanto, o plano exclui serviços com stablecoins.
+label: Regulação
+summary: A Comissão de Serviços Financeiros da Coreia do Sul começará a oferecer exceções às regras de separação de redes em janeiro de 2027, permitindo que instituições financeiras aprovadas testem serviços de blockchain. Por enquanto, as stablecoins estão excluídas.
+===
+
+A Comissão de Serviços Financeiros da Coreia do Sul (FSC) anunciou na terça-feira, 29 de dezembro de 2026, que, a partir de janeiro de 2027, empresas financeiras poderão solicitar exceções para testar serviços baseados em blockchain. As exceções serão oferecidas pelo ambiente regulatório experimental financeiro do país, um programa que permite às empresas testar novos serviços sob supervisão.
+
+O plano abrange serviços como transferências de dinheiro e pagamentos. Os serviços com stablecoins, incluindo sua emissão e seu uso em transferências, pagamentos e remessas, estão excluídos por enquanto, de acordo com o [anúncio da FSC](L1).
+
+!takeaways
+- A FSC começará a analisar os pedidos em janeiro de 2027.
+- As empresas aprovadas devem manter seus sistemas internos separados das redes blockchain e se conectar apenas por meio de sistemas de interface protegidos.
+- Os serviços com stablecoins estão excluídos, e a FSC decidirá mais tarde se estende a exceção a eles.
+
+## Por que as instituições financeiras sul-coreanas enfrentavam limites
+
+Pelas atuais regras de supervisão dos serviços financeiros eletrônicos, as empresas financeiras da Coreia do Sul devem separar fisicamente determinados sistemas de informática de redes externas, incluindo a internet. Essa prática, conhecida como separação de redes, tem o objetivo de proteger as informações dos clientes.
+
+As redes blockchain precisam de conexões entre vários participantes, o que torna essa separação uma barreira. [The Block](L2) informou que a regra impediu empresas locais de conectar seus sistemas internos a redes blockchain. O veículo citou remessas internacionais, pagamentos e liquidação, emissão e distribuição de produtos financeiros e automação de transações como áreas em que as empresas poderiam fazer experimentos.
+
+Uma blockchain é um registro compartilhado de transações que vários participantes podem verificar. Como o registro é compartilhado, várias instituições podem trabalhar com os mesmos dados de transações.
+
+!figure:korea_connection_dec29
+
+## O que as empresas precisam fazer para se qualificar
+
+A FSC usará seu processo atual de análise de serviços financeiros inovadores. Ela avaliará o grau de inovação do serviço e examinará seis áreas de segurança: se a blockchain escolhida é adequada, como o acesso externo é controlado, como as informações são processadas, como as chaves privadas são armazenadas, como as fraudes são detectadas e como os consumidores são protegidos. Chaves privadas são os códigos secretos usados para autorizar transações em blockchain.
+
+As empresas aprovadas devem registrar na blockchain apenas o mínimo de informação necessário, porque os dados gravados ali podem ser difíceis de alterar ou excluir. Identificadores únicos e informações pessoais de crédito não podem ser gravados diretamente na blockchain, mesmo que sejam criptografados, substituídos por pseudônimos ou convertidos em valores de hash.
+
+Os sistemas e registros contábeis internos das empresas não podem se conectar diretamente à blockchain. Eles devem passar por sistemas externos de interface dedicados, com controles de segurança.
+
+!figure:korea_facts_dec29
+
+!mid_cta
+
+## Verificações de segurança antes do lançamento comercial
+
+Antes dos testes, as empresas devem verificar a segurança do serviço. As proteções exigidas incluem limites de acesso e comunicação, autenticação multifator, concessão aos funcionários apenas das permissões necessárias, conexões criptografadas e análise dos registros de acesso.
+
+As empresas também precisam de planos para avisar os usuários sobre vazamentos de dados, erros em transações ou interrupções do serviço, além de procedimentos para indenizar clientes e restabelecer os serviços. Antes do lançamento comercial de um serviço, o Instituto de Segurança Financeira fará uma análise em ambiente operacional e poderá avaliar a própria blockchain.
+
+## Proposta separada sobre formadores de mercado de criptomoedas
+
+No mesmo dia, a Comissão de Comércio Justo da Coreia do Sul anunciou um plano separado para permitir provedores de liquidez no mercado local de ativos digitais, informou a The Block. Esses provedores atuariam sob a Lei Básica de Ativos Digitais, que ainda está em elaboração. Provedores de liquidez oferecem continuamente a compra e a venda de ativos, o que pode facilitar as negociações de outras pessoas. A comissão disse que quer reduzir a concentração de investidores em determinadas grandes corretoras de criptomoedas e limitar oscilações bruscas de preços.
+
+## Quais são os próximos passos
+
+A FSC só começará a designar esses serviços em janeiro de 2027. A comissão não deu uma data para reavaliar as stablecoins. Também afirmou que trabalhará em mudanças de longo prazo nas regras de cibersegurança financeira, com menor dependência da separação de redes.
+
+O anúncio não altera as regras para quem compra criptomoedas nos Estados Unidos. Leitores americanos que quiserem comprar criptomoedas diretamente podem comparar corretoras como a [Coinbase](REF), verificando taxas e opções de segurança antes de abrir uma conta.
+
+!soft: Leia também: [Coinbase e Kakao Pay fazem parceria para uma stablecoin atrelada ao won sul-coreano](/articles/coinbase-kakao-pay-partner-korean-won-stablecoin-dec-2026) e [o que é uma carteira de criptomoedas](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

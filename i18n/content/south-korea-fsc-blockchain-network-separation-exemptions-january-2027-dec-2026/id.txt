@@ -1,0 +1,60 @@
+title: Korea Selatan berencana mengizinkan perusahaan keuangan menguji layanan blockchain mulai Januari 2027, kecuali stablecoin
+page_title: Korea Selatan akan melonggarkan aturan blockchain bagi perusahaan keuangan pada Januari 2027
+description: Komisi Jasa Keuangan Korea Selatan akan mulai memberikan pengecualian pemisahan jaringan pada Januari 2027 agar perusahaan keuangan dapat menguji pembayaran dan transfer berbasis blockchain. Stablecoin dikecualikan.
+og_description: Mulai Januari 2027, perusahaan keuangan Korea Selatan dapat mengajukan izin untuk menguji layanan blockchain melalui sandbox regulasi. Untuk saat ini, rencana tersebut tidak mencakup layanan stablecoin.
+label: Regulasi
+summary: Komisi Jasa Keuangan Korea Selatan akan mulai menawarkan pengecualian atas aturan pemisahan jaringan pada Januari 2027, sehingga perusahaan keuangan yang disetujui dapat menguji layanan blockchain. Stablecoin untuk saat ini dikecualikan.
+===
+
+Komisi Jasa Keuangan Korea Selatan (FSC) menyatakan pada Selasa, 29 Desember 2026, bahwa mulai Januari 2027 perusahaan keuangan dapat mengajukan pengecualian yang memungkinkan mereka menguji layanan berbasis blockchain. Pengecualian ini akan diberikan melalui sandbox regulasi keuangan negara tersebut, yaitu program yang memungkinkan perusahaan mencoba layanan baru di bawah pengawasan.
+
+Rencana ini mencakup layanan seperti transfer uang dan pembayaran. Menurut [pengumuman FSC](L1), layanan stablecoin, termasuk penerbitan stablecoin serta penggunaannya untuk transfer, pembayaran, dan remitansi, untuk saat ini dikecualikan.
+
+!takeaways
+- FSC akan mulai meninjau permohonan pada Januari 2027.
+- Perusahaan yang disetujui harus memisahkan sistem internalnya dari jaringan blockchain dan hanya terhubung melalui sistem antarmuka yang aman.
+- Layanan stablecoin dikecualikan, dan FSC akan memutuskan nanti apakah pengecualian ini akan diperluas ke layanan tersebut.
+
+## Mengapa perusahaan keuangan Korea Selatan menghadapi pembatasan
+
+Berdasarkan aturan pengawasan layanan keuangan elektronik saat ini, perusahaan keuangan Korea Selatan harus memisahkan sistem komputer tertentu secara fisik dari jaringan eksternal, termasuk internet. Praktik yang dikenal sebagai pemisahan jaringan ini bertujuan melindungi informasi nasabah.
+
+Jaringan blockchain memerlukan koneksi antara banyak peserta, sehingga pemisahan tersebut menjadi hambatan. [The Block](L2) melaporkan bahwa aturan itu mencegah perusahaan lokal menghubungkan sistem internal ke jaringan blockchain. Media tersebut menyebutkan remitansi ke luar negeri, pembayaran dan penyelesaian transaksi, penerbitan dan distribusi produk keuangan, serta otomatisasi transaksi sebagai bidang yang dapat dicoba oleh perusahaan.
+
+Blockchain adalah catatan transaksi bersama yang dapat diperiksa oleh banyak peserta. Karena catatan tersebut digunakan bersama, beberapa lembaga dapat bekerja dengan data transaksi yang sama.
+
+!figure:korea_connection_dec29
+
+## Persyaratan yang harus dipenuhi perusahaan
+
+FSC akan menggunakan proses peninjauan yang sudah ada untuk layanan keuangan inovatif. Komisi ini akan menilai tingkat inovasi suatu layanan dan memeriksa enam aspek keamanan: kesesuaian blockchain yang dipilih, pengendalian akses eksternal, pemrosesan informasi, penyimpanan kunci privat, pendeteksian penipuan, dan perlindungan konsumen. Kunci privat adalah kode rahasia yang digunakan untuk mengotorisasi transaksi blockchain.
+
+Perusahaan yang disetujui hanya boleh mencatat informasi minimum yang diperlukan di blockchain, karena data yang tercatat di sana sulit diubah atau dihapus. Pengenal unik dan informasi kredit pribadi tidak boleh ditulis langsung di blockchain, meskipun telah dienkripsi, diganti dengan nama samaran, atau diubah menjadi nilai hash.
+
+Sistem dan buku besar internal perusahaan tidak boleh terhubung langsung ke blockchain. Koneksi harus melalui sistem antarmuka eksternal khusus yang dilengkapi kontrol keamanan.
+
+!figure:korea_facts_dec29
+
+!mid_cta
+
+## Pemeriksaan keamanan sebelum peluncuran komersial
+
+Sebelum melakukan pengujian, perusahaan harus memeriksa keamanan layanan. Perlindungan yang diwajibkan mencakup pembatasan akses dan komunikasi, autentikasi multifaktor, pemberian izin kepada staf hanya sesuai kebutuhan, koneksi terenkripsi, dan peninjauan log akses.
+
+Perusahaan juga memerlukan rencana untuk memberi tahu pengguna jika terjadi kebocoran data, kesalahan transaksi, atau gangguan layanan, serta prosedur untuk memberikan kompensasi kepada nasabah dan memulihkan layanan. Sebelum suatu layanan diluncurkan secara komersial, Institut Keamanan Keuangan akan meninjaunya di lingkungan operasional dan dapat menilai blockchain itu sendiri.
+
+## Usulan terpisah tentang pembuat pasar kripto
+
+Pada hari yang sama, Komisi Perdagangan yang Adil Korea Selatan mengumumkan rencana terpisah untuk mengizinkan penyedia likuiditas di pasar aset digital setempat, menurut The Block. Penyedia ini akan beroperasi berdasarkan Undang-Undang Dasar Aset Digital, yang masih dalam penyusunan. Penyedia likuiditas terus menawarkan pembelian dan penjualan, sehingga orang lain dapat lebih mudah bertransaksi. Komisi tersebut mengatakan ingin mengurangi konsentrasi investor pada sejumlah bursa kripto besar dan membatasi fluktuasi harga yang tajam.
+
+## Langkah selanjutnya
+
+FSC baru akan mulai menetapkan layanan-layanan ini pada Januari 2027. FSC tidak memberikan tanggal untuk meninjau stablecoin. Komisi ini juga mengatakan akan menyusun perubahan jangka panjang pada aturan keamanan siber keuangan yang tidak terlalu bergantung pada pemisahan jaringan.
+
+Pengumuman ini tidak mengubah aturan bagi orang yang membeli mata uang kripto di Amerika Serikat. Pembaca di AS yang ingin membeli kripto secara langsung dapat membandingkan bursa seperti [Coinbase](REF), serta memeriksa biaya dan opsi keamanan sebelum membuka akun.
+
+!soft: Bacaan terkait: [Coinbase dan Kakao Pay bermitra untuk stablecoin won Korea](/articles/coinbase-kakao-pay-partner-korean-won-stablecoin-dec-2026) dan [apa itu dompet kripto](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

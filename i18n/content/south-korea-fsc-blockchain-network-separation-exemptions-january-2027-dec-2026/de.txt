@@ -1,0 +1,60 @@
+title: Südkorea will Finanzunternehmen ab Januar 2027 den Test von Blockchain-Diensten erlauben, Stablecoins bleiben ausgenommen
+page_title: Südkorea lockert im Januar 2027 Blockchain-Regeln für Finanzunternehmen
+description: Südkoreas Finanzdienstleistungskommission will ab Januar 2027 Ausnahmen von der Netztrennung gewähren, damit Finanzunternehmen Blockchain-Zahlungen und Überweisungen testen können. Stablecoins sind ausgeschlossen.
+og_description: Ab Januar 2027 können südkoreanische Finanzunternehmen beantragen, Blockchain-Dienste in einer regulatorischen Sandbox zu testen. Stablecoin-Dienste sind vorerst ausgeschlossen.
+label: Regulierung
+summary: Südkoreas Finanzdienstleistungskommission bietet ab Januar 2027 Ausnahmen von den Regeln zur Netztrennung an, damit zugelassene Finanzunternehmen Blockchain-Dienste testen können. Stablecoins sind vorerst ausgenommen.
+===
+
+Südkoreas Finanzdienstleistungskommission (FSC) teilte am Dienstag, dem 29. Dezember 2026, mit, dass Finanzunternehmen ab Januar 2027 Ausnahmen beantragen können, um blockchainbasierte Dienste zu testen. Die Ausnahmen sollen über die regulatorische Finanz-Sandbox des Landes gewährt werden, ein Programm, in dem Unternehmen neue Dienste unter Aufsicht erproben können.
+
+Der Plan umfasst Dienste wie Geldüberweisungen und Zahlungen. Stablecoin-Dienste, darunter die Ausgabe von Stablecoins und ihre Nutzung für Überweisungen, Zahlungen und Auslandsüberweisungen, sind laut der [Mitteilung der FSC](L1) vorerst ausgeschlossen.
+
+!takeaways
+- Die FSC beginnt im Januar 2027 mit der Prüfung von Anträgen.
+- Zugelassene Unternehmen müssen ihre internen Systeme von Blockchain-Netzwerken getrennt halten und dürfen sich nur über gesicherte Schnittstellensysteme verbinden.
+- Stablecoin-Dienste sind ausgeschlossen. Die FSC will später entscheiden, ob die Ausnahme auf sie ausgeweitet wird.
+
+## Warum südkoreanische Finanzunternehmen eingeschränkt waren
+
+Nach den geltenden Aufsichtsregeln für elektronische Finanzdienste müssen südkoreanische Finanzunternehmen bestimmte Computersysteme physisch von externen Netzwerken einschließlich des Internets trennen. Diese sogenannte Netztrennung soll Kundendaten schützen.
+
+Blockchain-Netzwerke benötigen Verbindungen zwischen mehreren Teilnehmern, weshalb diese Trennung ein Hindernis darstellt. [The Block](L2) berichtete, dass die Regel lokale Unternehmen daran gehindert habe, interne Systeme mit Blockchain-Netzwerken zu verbinden. Als mögliche Erprobungsbereiche nannte das Medium Auslandsüberweisungen, Zahlungen und deren Abwicklung, die Ausgabe und den Vertrieb von Finanzprodukten sowie die Automatisierung von Transaktionen.
+
+Eine Blockchain ist ein gemeinsam geführtes Verzeichnis von Transaktionen, das mehrere Teilnehmer überprüfen können. Da das Verzeichnis gemeinsam genutzt wird, können mehrere Institutionen mit denselben Transaktionsdaten arbeiten.
+
+!figure:korea_connection_dec29
+
+## Was Unternehmen für eine Zulassung tun müssen
+
+Die FSC nutzt ihr bestehendes Prüfverfahren für innovative Finanzdienstleistungen. Sie bewertet, wie innovativ ein Dienst ist, und prüft sechs Sicherheitsbereiche: ob die gewählte Blockchain geeignet ist, wie der externe Zugriff kontrolliert wird, wie Informationen verarbeitet werden, wie private Schlüssel gespeichert werden, wie Betrug erkannt wird und wie Verbraucher geschützt werden. Private Schlüssel sind geheime Codes, mit denen Blockchain-Transaktionen autorisiert werden.
+
+Zugelassene Unternehmen dürfen nur die unbedingt erforderlichen Informationen in einer Blockchain speichern, da dort gespeicherte Daten schwer zu ändern oder zu löschen sein können. Eindeutige Identifikationsmerkmale und persönliche Kreditinformationen dürfen nicht direkt in die Blockchain geschrieben werden, auch nicht verschlüsselt, durch Pseudonyme ersetzt oder in Hashwerte umgewandelt.
+
+Die internen Systeme und Hauptbücher der Unternehmen dürfen nicht direkt mit der Blockchain verbunden werden. Die Verbindung muss über spezielle externe Schnittstellensysteme mit Sicherheitskontrollen laufen.
+
+!figure:korea_facts_dec29
+
+!mid_cta
+
+## Sicherheitsprüfungen vor dem kommerziellen Start
+
+Vor den Tests müssen Unternehmen die Sicherheit des Dienstes prüfen. Zu den vorgeschriebenen Schutzmaßnahmen gehören Beschränkungen für Zugriffe und Kommunikation, Multi-Faktor-Authentifizierung, die Vergabe nur der notwendigen Berechtigungen an Mitarbeiter, verschlüsselte Verbindungen und die Überprüfung von Zugriffsprotokollen.
+
+Die Unternehmen benötigen außerdem Pläne, um Nutzer über Datenschutzverletzungen, Transaktionsfehler oder Dienstausfälle zu informieren, sowie Verfahren zur Entschädigung von Kunden und zur Wiederherstellung der Dienste. Bevor ein Dienst kommerziell startet, prüft ihn das Financial Security Institute in einer Betriebsumgebung und kann auch die Blockchain selbst bewerten.
+
+## Separater Vorschlag zu Market Makern für Kryptowährungen
+
+Am selben Tag kündigte Südkoreas Kommission für fairen Handel einen separaten Plan an, Liquiditätsanbieter auf dem heimischen Markt für digitale Vermögenswerte zuzulassen, berichtete The Block. Diese Anbieter sollen auf Grundlage des noch in Arbeit befindlichen Grundgesetzes für digitale Vermögenswerte tätig werden. Liquiditätsanbieter stellen fortlaufend Kauf- und Verkaufsangebote, was anderen den Handel erleichtern kann. Die Kommission erklärte, sie wolle die Konzentration der Anleger auf bestimmte große Kryptobörsen verringern und starke Preisschwankungen begrenzen.
+
+## Wie es weitergeht
+
+Die FSC beginnt erst im Januar 2027 damit, solche Dienste als innovativ einzustufen. Einen Zeitpunkt für die Überprüfung der Stablecoin-Frage nannte sie nicht. Zudem wolle sie an längerfristigen Änderungen der Cybersicherheitsregeln im Finanzsektor arbeiten, die weniger stark auf Netztrennung beruhen.
+
+Die Ankündigung ändert nichts an den Regeln für Menschen, die in den USA Kryptowährungen kaufen. Leser in den USA, die Kryptowährungen direkt kaufen möchten, können Börsen wie [Coinbase](REF) vergleichen und vor der Eröffnung eines Kontos Gebühren und Sicherheitsoptionen prüfen.
+
+!soft: Weiterlesen: [Coinbase und Kakao Pay kooperieren bei einem an den koreanischen Won gekoppelten Stablecoin](/articles/coinbase-kakao-pay-partner-korean-won-stablecoin-dec-2026) und [Was ist eine Krypto-Wallet?](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

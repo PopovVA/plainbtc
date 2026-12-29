@@ -10234,7 +10234,124 @@ def thumb_aave_kelp_dec28():
     return base, credits
 
 
+def thumb_etf_dec29():
+    """Lemon and magenta donut preview; homepage card shows three session tickets."""
+    lemon=(255,235,107); ink=(48,24,57); mag=(224,50,119); purple=(112,48,160); teal=(0,145,135); white=(255,253,239)
+    credits={"kind":"chart","sources":[{"title":"Farside Investors: Bitcoin ETF flow data","license":"Facts cited","url":"https://farside.co.uk/btc/"}],
+             "note":"Editorial chart by PlainBTC from Farside Investors data."}
+    base=gradient_bg(top=lemon,bottom=(255,218,77)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        size0=size
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=0.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    if S==1.0:
+        d.rectangle([0,0,640,360],fill=ink)
+        for i in range(3):
+            x=24+i*202; y=[65,38,78][i]
+            col=[teal,lemon,mag][i]; fg=white if i!=1 else ink
+            d.rounded_rectangle([x+5,y+7,x+193,y+243],radius=15,fill=(25,12,32))
+            d.rounded_rectangle([x,y,x+188,y+237],radius=15,fill=col)
+            t(x+94,y+27,["DEC 23","DEC 24","DEC 28"][i],23,fg,a="mm")
+            d.line([(x+20,y+54),(x+168,y+54)],fill=fg,width=2)
+            # upward arrow
+            cx=x+94
+            d.polygon([(cx,y+76),(cx+39,y+119),(cx+15,y+119),(cx+15,y+153),(cx-15,y+153),(cx-15,y+119),(cx-39,y+119)],fill=fg)
+            t(x+94,y+194,["+$19.8M","+$281.7M","+$147.8M"][i],34,fg,a="mm",width=170)
+        t(320,341,"US SPOT BITCOIN ETFS  /  FARSIDE INVESTORS",12,lemon,a="mm")
+        return base,credits
+
+    d.ellipse([345,40,625,320],fill=ink)
+    vals=[78.1,67.6,2.1]; cols=[mag,purple,teal]; start=-90
+    for v,c in zip(vals,cols):
+        end=start+360*v/sum(vals)
+        d.pieslice([358,53,612,307],start=start,end=end,fill=c)
+        start=end
+    d.ellipse([424,119,546,241],fill=lemon)
+    t(485,168,"DEC 28",20,ink,a="mm")
+    t(485,193,"2026",16,ink,b=False,a="mm")
+    t(30,29,"US SPOT BITCOIN ETFS",15)
+    t(30,61,"+$147.8M",65,ink,width=305)
+    t(30,139,"Net inflow",25,ink,b=False)
+    for i,(lab,c) in enumerate([("BlackRock IBIT   $78.1M",mag),("Fidelity FBTC   $67.6M",purple),("Grayscale Mini   $2.1M",teal)]):
+        y=202+i*36
+        d.rounded_rectangle([31,y,51,y+20],radius=4,fill=c)
+        t(62,y+10,lab,17,ink,a="lm",width=270)
+    t(30,327,"Source: Farside Investors",11,ink,b=False)
+    t(610,327,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_korea_dec29():
+    """Bright aqua calendar and bank-to-blockchain preview; distinct midnight teal card."""
+    aqua=(111,226,221); ink=(8,64,72); white=(246,255,252); orange=(255,137,83); deep=(5,43,53)
+    credits={"kind":"diagram","sources":[{"title":"Financial Services Commission: Regulatory Exemption from Network Separation Available for Use of Blockchain in Innovative Financial Services","license":"Facts cited","url":"https://www.fsc.go.kr/eng/pr010101/88483"}],
+             "note":"Editorial diagram by PlainBTC; no logos or photos."}
+    base=gradient_bg(top=(134,237,228),bottom=(65,199,204)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    def bank(cx,y,w,c,bg):
+        d.polygon([(cx,y),(cx-w/2,y+w*.32),(cx+w/2,y+w*.32)],fill=c)
+        for j in range(4):
+            x=cx-w*.4+j*w*.23
+            d.rectangle([x,y+w*.39,x+w*.11,y+w*.78],fill=c)
+        d.rectangle([cx-w/2,y+w*.83,cx+w/2,y+w*.94],fill=c)
+    if S==1.0:
+        d.rectangle([0,0,640,360],fill=deep)
+        for x in range(0,640,32):
+            d.line([(x,0),(x,360)],fill=(12,59,68),width=1)
+        for y in range(0,360,32):
+            d.line([(0,y),(640,y)],fill=(12,59,68),width=1)
+        d.ellipse([28,75,218,265],outline=aqua,width=3)
+        bank(123,105,130,white,deep)
+        t(123,292,"FINANCIAL FIRMS",17,white,a="mm",width=200)
+        d.line([(229,170),(275,170)],fill=orange,width=5)
+        d.polygon([(320,105),(375,128),(368,190),(320,232),(272,190),(265,128)],fill=orange)
+        d.rounded_rectangle([305,157,335,190],radius=4,fill=deep)
+        d.arc([309,139,331,169],start=180,end=360,fill=deep,width=5)
+        t(320,292,"SECURE GATEWAY",17,orange,a="mm",width=190)
+        d.line([(385,170),(425,170)],fill=aqua,width=5)
+        for j,(x,y) in enumerate([(430,100),(508,100),(469,181)]):
+            d.rounded_rectangle([x,y,x+64,y+64],radius=10,fill=aqua)
+            d.rectangle([x+22,y+22,x+42,y+42],fill=deep)
+        d.line([(494,132),(508,132)],fill=aqua,width=5)
+        d.line([(462,164),(485,181),(540,164),(520,181)],fill=aqua,width=5)
+        t(501,292,"BLOCKCHAIN",17,white,a="mm")
+        t(320,34,"SOUTH KOREA  /  JANUARY 2027",18,aqua,a="mm")
+        t(320,337,"Source: Financial Services Commission",11,aqua,b=False,a="mm")
+        return base,credits
+
+    for r in [80,135,190,245]:
+        d.ellipse([500-r,180-r,500+r,180+r],outline=(160,241,230),width=2)
+    t(30,24,"SOUTH KOREA  /  FINANCIAL SERVICES COMMISSION",13,ink,width=580)
+    # calendar
+    d.rounded_rectangle([36,76,272,306],radius=16,fill=white)
+    d.rounded_rectangle([36,76,272,133],radius=16,fill=orange)
+    d.rectangle([36,110,272,133],fill=orange)
+    for x in [77,225]:
+        d.rounded_rectangle([x,64,x+13,94],radius=5,fill=ink)
+    t(154,106,"APPLICATIONS",20,ink,a="mm")
+    t(154,181,"JANUARY",43,ink,a="mm",width=210)
+    t(154,239,"2027",51,ink,a="mm",width=210)
+    # bank and chain
+    bank(345,113,82,ink,aqua)
+    d.line([(398,151),(444,151)],fill=ink,width=5)
+    d.polygon([(454,151),(439,141),(439,161)],fill=ink)
+    pts=[(490,205),(565,205),(528,130)]
+    d.line([pts[0],pts[1],pts[2],pts[0]],fill=ink,width=4)
+    for x,y in pts:
+        d.rounded_rectangle([x-24,y-24,x+24,y+24],radius=7,fill=ink)
+        d.rounded_rectangle([x-10,y-10,x+10,y+10],radius=3,fill=aqua)
+    d.rounded_rectangle([306,267,608,310],radius=12,fill=ink)
+    t(457,288,"Stablecoins excluded",19,white,a="mm",width=280)
+    t(30,328,"Source: FSC, Dec. 29, 2026",11,ink,b=False)
+    t(610,328,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
 BUILDERS = {
+    "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026": thumb_etf_dec29,
+    "south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026": thumb_korea_dec29,
     "nomura-sells-laser-digital-marex-institutional-crypto-dec-2026": thumb_nomura_laser_digital_dec28,
     "aave-approves-up-to-63-million-kelp-exploit-debt-dec-2026": thumb_aave_kelp_dec28,
     "bitmine-buys-back-27-million-stock-eth-holdings-6-117-million-dec-2026": thumb_bitmine_buyback_dec28,

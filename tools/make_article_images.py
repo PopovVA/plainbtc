@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026": "morning_dec29",
+    "south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026": "morning_dec29",
     "nomura-sells-laser-digital-marex-institutional-crypto-dec-2026": "evening_dec28",
     "aave-approves-up-to-63-million-kelp-exploit-debt-dec-2026": "evening_dec28",
     "bank-of-japan-hikes-rate-to-1-5-percent-bitcoin-slips-below-44000-etf-outflows-1-15b-dec-2026": "boj1218",
@@ -13318,6 +13320,12 @@ def build_bip363_dec16():
 
 
 def build_slug(slug: str, btc=None):
+    if slug in (
+        "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026",
+        "south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026",
+    ):
+        from make_morning_figures_dec29 import build as build_morning_dec29
+        return build_morning_dec29(slug)
     if slug in (
         "nomura-sells-laser-digital-marex-institutional-crypto-dec-2026",
         "aave-approves-up-to-63-million-kelp-exploit-debt-dec-2026",

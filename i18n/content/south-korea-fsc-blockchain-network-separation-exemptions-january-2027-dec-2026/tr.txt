@@ -1,0 +1,60 @@
+title: Güney Kore, Ocak 2027'den itibaren finans kuruluşlarının blok zinciri hizmetlerini test etmesine izin vermeyi planlıyor, stablecoin'ler kapsam dışı
+page_title: Güney Kore, Ocak 2027'de finans kuruluşları için blok zinciri kurallarını esnetecek
+description: Güney Kore Finansal Hizmetler Komisyonu, finans kuruluşlarının blok zinciri tabanlı ödeme ve transferleri test edebilmesi için Ocak 2027'de ağ ayrımı muafiyetleri vermeye başlayacak. Stablecoin'ler kapsam dışında.
+og_description: Ocak 2027'den itibaren Güney Koreli finans şirketleri, düzenleyici deneme alanı kapsamında blok zinciri hizmetlerini test etmek için başvurabilecek. Plan, şimdilik stablecoin hizmetlerini kapsamıyor.
+label: Düzenleme
+summary: Güney Kore Finansal Hizmetler Komisyonu, onay alan finans kuruluşlarının blok zinciri hizmetlerini test edebilmesi için Ocak 2027'de ağ ayrımı kurallarına yönelik muafiyetler sunmaya başlayacak. Stablecoin'ler şimdilik kapsam dışı.
+===
+
+Güney Kore Finansal Hizmetler Komisyonu (FSC), 29 Aralık 2026 Salı günü yaptığı açıklamada, finans şirketlerinin Ocak 2027'den itibaren blok zinciri tabanlı hizmetleri test etmelerine olanak tanıyacak muafiyetler için başvurabileceğini duyurdu. Muafiyetler, şirketlerin yeni hizmetleri denetim altında denemesine olanak tanıyan ülkenin finansal düzenleyici deneme alanı programı kapsamında verilecek.
+
+Plan, para transferleri ve ödemeler gibi hizmetleri kapsıyor. [FSC'nin duyurusuna](L1) göre, stablecoin ihracı ile stablecoin'lerin transfer, ödeme ve yurt dışına para gönderimi amacıyla kullanımı dahil olmak üzere stablecoin hizmetleri şimdilik kapsam dışında.
+
+!takeaways
+- FSC, başvuruları Ocak 2027'de incelemeye başlayacak.
+- Onay alan şirketler iç sistemlerini blok zinciri ağlarından ayrı tutmalı ve yalnızca güvenli arayüz sistemleri üzerinden bağlanmalı.
+- Stablecoin hizmetleri kapsam dışında; FSC muafiyetin bu hizmetlere genişletilip genişletilmeyeceğine daha sonra karar verecek.
+
+## Güney Koreli finans kuruluşları neden sınırlamalarla karşılaşıyordu?
+
+Elektronik finans hizmetlerine ilişkin mevcut denetim kuralları uyarınca Güney Koreli finans şirketlerinin belirli bilgisayar sistemlerini internet dahil dış ağlardan fiziksel olarak ayırması gerekiyor. Ağ ayrımı olarak bilinen bu uygulama, müşteri bilgilerini korumayı amaçlıyor.
+
+Blok zinciri ağları birden fazla katılımcı arasında bağlantı gerektirdiğinden bu ayrım bir engel oluşturuyor. [The Block](L2), kuralın yerel şirketlerin iç sistemlerini blok zinciri ağlarına bağlamasını engellediğini bildirdi. Yayın, yurt dışına para gönderimi, ödemeler ve takas, finansal ürünlerin ihracı ve dağıtımı ile işlemlerin otomasyonunu şirketlerin deney yapabileceği alanlar arasında saydı.
+
+Blok zinciri, birden fazla katılımcının kontrol edebildiği ortak bir işlem kaydıdır. Kayıt ortak olduğu için birçok kurum aynı işlem verileri üzerinden çalışabilir.
+
+!figure:korea_connection_dec29
+
+## Şirketlerin karşılaması gereken koşullar
+
+FSC, yenilikçi finans hizmetleri için mevcut inceleme sürecini kullanacak. Komisyon, hizmetin ne kadar yenilikçi olduğuna bakacak ve altı güvenlik alanını inceleyecek: seçilen blok zincirinin uygunluğu, dış erişimin nasıl kontrol edildiği, bilgilerin nasıl işlendiği, özel anahtarların nasıl saklandığı, dolandırıcılığın nasıl tespit edildiği ve tüketicilerin nasıl korunduğu. Özel anahtarlar, blok zinciri işlemlerini onaylamak için kullanılan gizli kodlardır.
+
+Onaylanan şirketler, blok zincirine kaydedilen verilerin değiştirilmesi veya silinmesi zor olabileceğinden buraya yalnızca gerekli olan asgari bilgiyi kaydetmeli. Benzersiz tanımlayıcılar ve kişisel kredi bilgileri; şifrelenmiş, takma adlarla değiştirilmiş veya özet (hash) değerlerine dönüştürülmüş olsalar bile doğrudan blok zincirine yazılamaz.
+
+Şirketlerin iç sistemleri ve kayıt defterleri blok zincirine doğrudan bağlanamaz. Bağlantılar, güvenlik kontrolleri bulunan özel harici arayüz sistemleri üzerinden kurulmalı.
+
+!figure:korea_facts_dec29
+
+!mid_cta
+
+## Ticari kullanıma sunulmadan önce güvenlik kontrolleri
+
+Şirketler testlerden önce hizmetin güvenliğini kontrol etmeli. Zorunlu korumalar arasında erişim ve iletişim sınırlamaları, çok faktörlü kimlik doğrulama, personele yalnızca ihtiyaç duyduğu yetkilerin verilmesi, şifreli bağlantılar ve erişim kayıtlarının incelenmesi yer alıyor.
+
+Şirketlerin ayrıca veri ihlali, işlem hatası veya hizmet kesintisi durumunda kullanıcıları bilgilendirecek planlara, müşterilere tazminat sağlayacak ve hizmetleri yeniden başlatacak prosedürlere sahip olması gerekiyor. Bir hizmet ticari olarak kullanıma sunulmadan önce Finansal Güvenlik Enstitüsü, hizmeti çalışan bir ortamda inceleyecek ve blok zincirinin kendisini de değerlendirebilecek.
+
+## Kripto piyasa yapıcıları için ayrı bir öneri
+
+The Block'un haberine göre Güney Kore Adil Ticaret Komisyonu aynı gün, yerel dijital varlık piyasasında likidite sağlayıcılara izin vermek için ayrı bir plan açıkladı. Bu sağlayıcılar, hazırlıkları devam eden Dijital Varlıklar Temel Yasası kapsamında faaliyet gösterecek. Likidite sağlayıcılar sürekli alım ve satım teklifleri sunarak diğer kişilerin işlem yapmasını kolaylaştırabilir. Komisyon, yatırımcıların belirli büyük kripto para borsalarında yoğunlaşmasını azaltmak ve sert fiyat dalgalanmalarını sınırlamak istediğini belirtti.
+
+## Bundan sonra ne olacak?
+
+FSC bu hizmetleri belirleme sürecine ancak Ocak 2027'de başlayacak. Komisyon, stablecoin'lerin ne zaman değerlendirileceğine dair bir tarih vermedi. Ayrıca ağ ayrımına daha az dayanan uzun vadeli finansal siber güvenlik kuralları üzerinde çalışacağını söyledi.
+
+Duyuru, Amerika Birleşik Devletleri'nde kripto para satın alan kişiler için geçerli kuralları değiştirmiyor. Doğrudan kripto para satın almak isteyen ABD'deki okuyucular, hesap açmadan önce ücretleri ve güvenlik seçeneklerini inceleyerek [Coinbase](REF) gibi borsaları karşılaştırabilir.
+
+!soft: İlgili yazılar: [Coinbase ve Kakao Pay, Kore wonuna endeksli bir stablecoin için ortaklık kuruyor](/articles/coinbase-kakao-pay-partner-korean-won-stablecoin-dec-2026) ve [kripto cüzdan nedir](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
