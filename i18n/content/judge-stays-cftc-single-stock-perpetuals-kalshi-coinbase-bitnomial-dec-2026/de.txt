@@ -1,0 +1,58 @@
+title: Richterin setzt CFTC-Genehmigungen für unbefristete Futures auf Einzelaktien bei Kalshi, Coinbase und Bitnomial aus
+page_title: Richterin stoppt von der CFTC genehmigte unbefristete Aktienfutures
+description: Eine Bundesrichterin in New York hat die CFTC-Genehmigungen ausgesetzt, mit denen Kalshi, Coinbase und Bitnomial unbefristete Kontrakte auf einzelne Aktien anbieten durften. In diesem Markt werden täglich mehr als 1 Milliarde Dollar umgesetzt.
+og_description: Die vorläufige Entscheidung vom 29. Dezember setzt die Genehmigungen für drei Börsen aus, unbefristete Kontrakte auf einzelne US-Aktien anzubieten, solange der Rechtsstreit läuft.
+label: Regulierung
+summary: Eine Bundesrichterin in New York hat die im November erteilten CFTC-Genehmigungen für unbefristete Kontrakte auf einzelne Aktien bei Kalshi, Coinbase und Bitnomial ausgesetzt. Ihrer Ansicht nach fallen diese Produkte wahrscheinlich unter die Aufsicht der SEC.
+===
+
+Eine Bundesrichterin in New York hat am Dienstag, dem 29. Dezember 2026, die Genehmigungen der US-Terminmarktaufsicht Commodity Futures Trading Commission (CFTC) ausgesetzt, die es Kalshi, Coinbase und Bitnomial erlaubten, unbefristete Kontrakte auf einzelne Aktien anzubieten. Richterin Lorna G. Schofield vom südlichen Bezirk von New York schrieb in [ihrer Entscheidung](L1), dass der Handel mit diesen Produkten bereits mehr als 1 Milliarde Dollar pro Tag beträgt.
+
+Das Gericht gab der CFTC und ihrem Vorsitzenden Michael S. Selig sieben Tage Zeit, die Anordnung umzusetzen. Sie gilt bis zu einem endgültigen Urteil oder bis das Gericht sie aufhebt oder ändert. Es handelt sich um eine vorläufige Entscheidung, das Verfahren selbst ist also noch nicht beendet.
+
+!takeaways
+- Die Aussetzung betrifft die Genehmigungen, die die CFTC am 3. November 2026 an Kalshi, Bitnomial und Coinbase erteilt hat.
+- Die Richterin hält es für wahrscheinlich, dass die Klägerseite nachweisen kann, dass die Kontrakte Swaps sind. Damit würden sie der Aufsicht der Börsenaufsichtsbehörde SEC unterliegen.
+- Unbefristete Kontrakte auf Bitcoin oder andere Kryptowährungen gehören nicht zu den ausgesetzten Genehmigungen.
+
+## Was ist ein unbefristeter Aktienkontrakt?
+
+Mit einem unbefristeten Kontrakt (Perpetual) können Händler darauf wetten, ob der Preis eines Vermögenswerts steigt oder fällt, ohne ihn zu besitzen. Anders als ein herkömmlicher Terminkontrakt hat er kein Ablaufdatum. Damit der Kontraktpreis nahe am Preis des Basiswerts bleibt, leisten Händler mit Long- und Short-Positionen einander regelmäßige Zahlungen, sogenannte Funding-Zahlungen.
+
+Solche Kontrakte werden an Kryptomärkten häufig genutzt. Die CFTC hatte unbefristete Kontrakte lange als Swaps bezeichnet. Das änderte sich am 29. Mai 2026, als sie für Kalshi einen unbefristeten Bitcoin-Kontrakt als Terminkontrakt genehmigte. Laut Gericht erstreckte sich diese frühere Genehmigung nicht auf andere Anlageklassen als digitale Rohstoffe.
+
+Am 3. November ermöglichte es die CFTC den drei Börsen, als erste in den USA unbefristete Kontrakte auf einzelne Aktien anzubieten. Kalshi startete noch am selben Tag, Bitnomial am 7. Dezember und Coinbase am 15. Dezember.
+
+!figure:cftc_timeline_dec29
+
+## Warum das Gericht der Klägerseite folgte
+
+Die Klage wurde von der Capital Markets Alliance Association eingereicht, einem Verband, der Teilnehmer der traditionellen Aktienmärkte vertritt. Zu seinen Mitgliedern gehören Cboe Global Markets und Citadel Securities. Der Verband argumentierte, die Kontrakte müssten als wertpapierbezogene Swaps behandelt werden, für die der Kongress die Börsenaufsichtsbehörde SEC zuständig gemacht hat. Die CFTC vertrat die Auffassung, es handele sich um Wertpapierfutures.
+
+Schofield kam zu dem Schluss, dass der Verband bei dieser Einordnung mit erheblicher Wahrscheinlichkeit Erfolg haben werde, ebenso mit seinem Argument, die CFTC habe ihre geänderte Politik nicht begründet. Zudem stellte sie fest, dass die Mitglieder des Verbands bei einer Fortsetzung des Handels Einnahmen, Marktanteile und Kundenbeziehungen verlieren würden.
+
+Eine andere Richterin hatte am 3. November einen Eilantrag auf Stopp der Produkte abgelehnt, weil der Verband zu diesem Zeitpunkt nicht nachgewiesen hatte, dass seinen Mitgliedern ein irreparabler Schaden drohte. [The Block](L2) berichtete, dass der HYPE-Token von Hyperliquid am Dienstag von rund 67 Dollar am früheren Tagesverlauf auf etwa 64 Dollar am Nachmittag fiel.
+
+!mid_cta
+
+## Hebelwirkung und Anlegerschutz
+
+Die Richterin wies auch auf Risiken für Privatanleger hin. Nach den Regeln der US-Notenbank muss ein Kunde, der normale Aktien auf Kredit kauft, in der Regel zunächst 50 % selbst hinterlegen. Kalshi hatte in seinem Antrag Mindestsicherheiten von etwa 15 % bis 15,5 % für ungesicherte Positionen in unbefristeten Kontrakten vorgeschlagen.
+
+Nach Berechnung des Gerichts könnte ein Kunde mit 2.000 Dollar normalerweise Aktien im Wert von höchstens 4.000 Dollar auf Kredit kaufen. Über einen dieser Kontrakte wäre dagegen eine Position von etwa 12.900 bis 13.300 Dollar möglich. Bei geringeren Anfangseinzahlungen kann schon eine relativ kleine Preisbewegung die Sicherheitsleistung aufzehren und zur Zwangsschließung der Position führen.
+
+Das Gericht ergänzte, dass diese Kontrakte nicht vom Consolidated Audit Trail erfasst wurden, dem System, mit dem Aufsichtsbehörden Orders und Geschäfte an Aktien- und Optionsmärkten überwachen. Diese Lücke könne das Risiko von Marktmanipulation und Insiderhandel erhöhen.
+
+!figure:cftc_margin_dec29
+
+## Worauf Kunden achten sollten
+
+Die schriftliche Anordnung enthält keine detaillierten Anweisungen zur Schließung oder Abwicklung bestehender Kundenpositionen. Wer einen dieser Kontrakte hält, sollte die offiziellen Mitteilungen der Börse prüfen, an der er handelt.
+
+Wer tatsächliche Aktien kauft und hält, befindet sich in einer anderen Lage als jemand, der mit Derivaten handelt. Anfänger in den USA, die lieber Kryptowährungen selbst besitzen möchten, können zum Einstieg Spotbörsen wie [Coinbase](REF) vergleichen und dabei Gebühren und die Verfügbarkeit der Produkte prüfen.
+
+!soft: Weiterlesen: [Coinbase startet 57 unbefristete Aktienfutures in den USA](/articles/coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026) und [Was ist eine Krypto-Wallet](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

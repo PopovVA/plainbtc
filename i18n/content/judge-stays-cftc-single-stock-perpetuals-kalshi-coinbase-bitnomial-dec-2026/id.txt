@@ -1,0 +1,58 @@
+title: Hakim menangguhkan persetujuan CFTC untuk futures perpetual saham individual di Kalshi, Coinbase, dan Bitnomial
+page_title: Hakim menangguhkan persetujuan CFTC untuk futures perpetual saham
+description: Seorang hakim federal di New York menangguhkan persetujuan CFTC yang memungkinkan Kalshi, Coinbase, dan Bitnomial menawarkan kontrak perpetual saham individual, pasar dengan transaksi lebih dari 1 miliar dolar AS per hari.
+og_description: Putusan sementara pada 29 Desember menangguhkan persetujuan bagi tiga bursa untuk mencatatkan kontrak perpetual yang terkait dengan saham individual AS selama gugatan berlangsung.
+label: Regulasi
+summary: Seorang hakim federal di New York menangguhkan persetujuan CFTC pada bulan November untuk kontrak perpetual saham individual di Kalshi, Coinbase, dan Bitnomial, dengan menyatakan bahwa produk tersebut kemungkinan berada di bawah pengawasan SEC.
+===
+
+Seorang hakim federal di New York pada Selasa, 29 Desember 2026, menangguhkan persetujuan Komisi Perdagangan Berjangka Komoditas AS (CFTC) yang memungkinkan Kalshi, Coinbase, dan Bitnomial menawarkan kontrak perpetual yang terkait dengan saham individual. Hakim Lorna G. Schofield dari Distrik Selatan New York menulis dalam [putusan dan perintahnya](L1) bahwa transaksi produk ini sudah mencapai lebih dari 1 miliar dolar AS per hari.
+
+Pengadilan memberi waktu tujuh hari kepada CFTC dan ketuanya, Michael S. Selig, untuk mematuhi perintah tersebut. Perintah ini berlaku hingga putusan akhir atau sampai pengadilan mencabut atau mengubahnya. Ini merupakan putusan sementara, sehingga perkara tersebut belum selesai.
+
+!takeaways
+- Penangguhan ini mencakup persetujuan CFTC pada 3 November 2026 untuk Kalshi, Bitnomial, dan Coinbase.
+- Hakim menilai pihak penggugat kemungkinan dapat membuktikan bahwa kontrak tersebut adalah swap, sehingga berada di bawah pengawasan Komisi Sekuritas dan Bursa AS (SEC).
+- Kontrak perpetual Bitcoin atau mata uang kripto lainnya tidak termasuk dalam persetujuan yang ditangguhkan.
+
+## Apa itu kontrak perpetual saham?
+
+Kontrak perpetual memungkinkan trader bertaruh pada naik atau turunnya harga suatu aset tanpa memiliki aset tersebut. Berbeda dari kontrak futures tradisional, kontrak ini tidak memiliki tanggal kedaluwarsa. Agar harga kontrak tetap mendekati harga aset acuannya, trader yang memegang posisi long dan short secara berkala saling melakukan pembayaran yang disebut pembayaran pendanaan.
+
+Kontrak semacam ini banyak digunakan di pasar kripto. CFTC telah lama menyebut kontrak perpetual sebagai swap. Hal itu berubah pada 29 Mei 2026, ketika CFTC menyetujui kontrak perpetual Bitcoin untuk Kalshi sebagai kontrak futures. Menurut pengadilan, persetujuan sebelumnya itu tidak mencakup kelas aset selain komoditas digital.
+
+Pada 3 November, CFTC mengizinkan ketiga bursa menjadi yang pertama mencatatkan kontrak perpetual saham individual di Amerika Serikat. Kalshi meluncurkannya pada hari yang sama, Bitnomial pada 7 Desember, dan Coinbase pada 15 Desember.
+
+!figure:cftc_timeline_dec29
+
+## Mengapa pengadilan berpihak kepada penggugat
+
+Gugatan diajukan oleh Capital Markets Alliance Association, kelompok yang mewakili pelaku pasar saham tradisional. Anggotanya antara lain Cboe Global Markets dan Citadel Securities. Kelompok ini berpendapat bahwa kontrak tersebut seharusnya diperlakukan sebagai swap berbasis sekuritas, yang oleh Kongres ditempatkan di bawah Komisi Sekuritas dan Bursa AS (SEC). CFTC berpendapat bahwa kontrak itu adalah futures sekuritas.
+
+Schofield menyimpulkan bahwa aliansi tersebut memiliki kemungkinan besar untuk menang terkait klasifikasi itu, serta terkait argumennya bahwa CFTC tidak menjelaskan perubahan kebijakannya. Ia juga menyimpulkan bahwa anggota aliansi akan kehilangan pendapatan, pangsa pasar, dan hubungan dengan pelanggan jika perdagangan berlanjut.
+
+Hakim lain telah menolak permintaan darurat untuk menghentikan produk tersebut pada 3 November, karena saat itu aliansi belum menunjukkan bahwa anggotanya akan mengalami kerugian yang tidak dapat dipulihkan. [The Block](L2) melaporkan bahwa token HYPE milik Hyperliquid turun dari sekitar 67 dolar AS pada Selasa pagi menjadi sekitar 64 dolar AS pada sore hari.
+
+!mid_cta
+
+## Leverage dan perlindungan investor
+
+Hakim juga menyoroti risiko bagi investor individu. Berdasarkan aturan Federal Reserve, nasabah yang membeli saham biasa dengan margin umumnya harus menyetor 50% di awal. Permohonan Kalshi mengusulkan margin minimum sekitar 15% hingga 15,5% untuk posisi perpetual tanpa lindung nilai.
+
+Menurut perhitungan pengadilan, dengan 2.000 dolar AS, seorang nasabah umumnya tidak dapat membeli saham dengan margin lebih dari 4.000 dolar AS, dibandingkan dengan eksposur sekitar 12.900 hingga 13.300 dolar AS melalui salah satu kontrak ini. Setoran awal yang lebih kecil berarti pergerakan harga yang relatif kecil dapat menghabiskan margin trader dan memaksa posisi ditutup.
+
+Pengadilan menambahkan bahwa kontrak ini tidak dilacak oleh Consolidated Audit Trail, sistem yang digunakan regulator untuk memantau pesanan dan transaksi di pasar saham dan opsi. Pengadilan menyatakan bahwa celah tersebut dapat meningkatkan risiko manipulasi pasar dan perdagangan orang dalam.
+
+!figure:cftc_margin_dec29
+
+## Hal yang perlu diperhatikan nasabah
+
+Perintah tertulis itu tidak memuat petunjuk terperinci untuk menutup atau menyelesaikan posisi nasabah yang sudah ada. Siapa pun yang memegang salah satu kontrak ini sebaiknya memeriksa pengumuman resmi dari bursa tempat mereka bertransaksi.
+
+Orang yang membeli dan menyimpan saham sebenarnya berada dalam posisi yang berbeda dari mereka yang memperdagangkan derivatif. Bagi pemula di AS yang lebih tertarik memiliki mata uang kripto secara langsung, membandingkan bursa spot seperti [Coinbase](REF) dapat menjadi langkah awal, setelah meninjau biaya dan ketersediaan produk.
+
+!soft: Bacaan terkait: [Coinbase meluncurkan 57 futures perpetual saham di AS](/articles/coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026) dan [apa itu dompet kripto](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

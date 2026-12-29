@@ -1,0 +1,58 @@
+title: Una jueza suspende las aprobaciones de la CFTC para futuros perpetuos sobre acciones individuales en Kalshi, Coinbase y Bitnomial
+page_title: Jueza suspende aprobaciones de la CFTC a futuros perpetuos sobre acciones
+description: Una jueza federal de Nueva York suspendió las aprobaciones de la CFTC que permitían a Kalshi, Coinbase y Bitnomial ofrecer perpetuos sobre acciones individuales, un mercado que mueve más de 1.000 millones de dólares al día.
+og_description: La resolución preliminar del 29 de diciembre suspende las aprobaciones de tres plataformas para listar contratos perpetuos vinculados a acciones estadounidenses individuales mientras continúa la demanda.
+label: Regulación
+summary: Una jueza federal de Nueva York suspendió las aprobaciones que la CFTC otorgó en noviembre para perpetuos sobre acciones individuales en Kalshi, Coinbase y Bitnomial, al considerar que estos productos probablemente deben estar bajo la supervisión de la SEC.
+===
+
+Una jueza federal de Nueva York suspendió el martes 29 de diciembre de 2026 las aprobaciones de la Comisión de Comercio de Futuros de Productos Básicos (CFTC) que permitían a Kalshi, Coinbase y Bitnomial ofrecer contratos perpetuos vinculados a acciones individuales. La jueza Lorna G. Schofield, del Distrito Sur de Nueva York, escribió en [su opinión y orden judicial](L1) que la negociación de estos productos ya supera los 1.000 millones de dólares al día.
+
+El tribunal dio siete días para cumplir la orden a la CFTC y a su presidente, Michael S. Selig. La medida permanecerá vigente hasta que haya una sentencia definitiva o hasta que el tribunal la anule o la modifique. Se trata de una resolución preliminar, por lo que el caso aún no ha terminado.
+
+!takeaways
+- La suspensión afecta a las aprobaciones que la CFTC concedió el 3 de noviembre de 2026 a Kalshi, Bitnomial y Coinbase.
+- La jueza consideró probable que la parte demandante demuestre que los contratos son swaps, lo que los situaría bajo la supervisión de la Comisión de Bolsa y Valores (SEC).
+- Entre las aprobaciones suspendidas no figuran los perpetuos de Bitcoin ni de otras criptomonedas.
+
+## Qué es un contrato perpetuo sobre acciones
+
+Un contrato perpetuo permite apostar a que el precio de un activo subirá o bajará sin poseerlo. A diferencia de un contrato de futuros tradicional, no tiene fecha de vencimiento. Para mantener el precio del contrato cerca del precio del activo subyacente, quienes mantienen posiciones largas y cortas se realizan pagos periódicos, llamados pagos de financiación.
+
+Estos contratos se utilizan ampliamente en los mercados de criptomonedas. Durante mucho tiempo, la CFTC describió los perpetuos como swaps. Eso cambió el 29 de mayo de 2026, cuando aprobó un perpetuo de Bitcoin para Kalshi como contrato de futuros. Según el tribunal, aquella aprobación anterior no se extendía a otras clases de activos distintas de las materias primas digitales.
+
+El 3 de noviembre, la CFTC permitió que las tres plataformas fueran las primeras en listar perpetuos sobre acciones individuales en Estados Unidos. Kalshi los lanzó ese mismo día, Bitnomial el 7 de diciembre y Coinbase el 15 de diciembre.
+
+!figure:cftc_timeline_dec29
+
+## Por qué el tribunal dio la razón a los demandantes
+
+La demanda fue presentada por Capital Markets Alliance Association, un grupo que representa a participantes de los mercados bursátiles tradicionales. Entre sus miembros están Cboe Global Markets y Citadel Securities. El grupo sostuvo que los contratos debían tratarse como swaps basados en valores, que el Congreso puso bajo la Comisión de Bolsa y Valores (SEC). La CFTC defendió que son futuros sobre valores.
+
+Schofield concluyó que era sustancialmente probable que la alianza ganara en cuanto a esa clasificación y en su argumento de que la CFTC no explicó su cambio de política. También determinó que los miembros de la alianza perderían ingresos, cuota de mercado y relaciones con clientes si continuaba la negociación.
+
+Otra jueza había rechazado el 3 de noviembre una solicitud de emergencia para detener los productos, porque en ese momento la alianza no había demostrado que sus miembros sufrirían un daño irreparable. [The Block](L2) informó que el token HYPE de Hyperliquid cayó desde unos 67 dólares a primera hora del martes hasta aproximadamente 64 dólares por la tarde.
+
+!mid_cta
+
+## Apalancamiento y protección de los inversores
+
+La jueza también señaló riesgos para los inversores particulares. Según las normas de la Reserva Federal, un cliente que compra acciones ordinarias con margen generalmente debe aportar inicialmente el 50%. La solicitud de Kalshi proponía márgenes mínimos de alrededor del 15% al 15,5% para posiciones perpetuas sin cobertura.
+
+Según el cálculo del tribunal, con 2.000 dólares un cliente generalmente no podría comprar más de 4.000 dólares en acciones con margen, frente a una exposición de entre aproximadamente 12.900 y 13.300 dólares mediante uno de estos contratos. Con depósitos iniciales menores, un movimiento de precio relativamente pequeño puede agotar el margen del operador y forzar el cierre de la posición.
+
+El tribunal añadió que estos contratos no quedaban registrados en el Consolidated Audit Trail, el sistema que utilizan los reguladores para supervisar órdenes y operaciones en los mercados de acciones y opciones. Señaló que esa brecha podría aumentar el riesgo de manipulación del mercado y de uso de información privilegiada.
+
+!figure:cftc_margin_dec29
+
+## Qué deben tener en cuenta los clientes
+
+La orden escrita no detalla instrucciones para cerrar o liquidar las posiciones existentes de los clientes. Quien mantenga uno de estos contratos debería consultar los avisos oficiales de la plataforma donde opera.
+
+Las personas que compran y conservan acciones reales están en una situación distinta a la de quienes negocian derivados. Los principiantes de Estados Unidos más interesados en poseer criptomonedas directamente pueden empezar por comparar plataformas de mercado al contado como [Coinbase](REF), después de revisar las comisiones y la disponibilidad de productos.
+
+!soft: Lecturas relacionadas: [Coinbase lanza 57 futuros perpetuos sobre acciones en Estados Unidos](/articles/coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026) y [qué es una billetera de criptomonedas](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

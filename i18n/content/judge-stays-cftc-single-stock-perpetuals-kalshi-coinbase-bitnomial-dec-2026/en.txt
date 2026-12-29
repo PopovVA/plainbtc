@@ -1,0 +1,58 @@
+title: Judge suspends CFTC approvals for single-stock perpetual futures on Kalshi, Coinbase and Bitnomial
+page_title: Judge suspends CFTC approvals for single-stock perpetual futures
+description: A New York federal judge paused CFTC approvals allowing Kalshi, Coinbase and Bitnomial to offer single-stock perpetuals, a market trading over $1 billion a day.
+og_description: The Dec. 29 preliminary ruling pauses three exchanges' approvals to list perpetual contracts tied to individual US stocks while a lawsuit continues.
+label: Regulation
+summary: A federal judge in New York suspended the CFTC's November approvals for single-stock perpetuals on Kalshi, Coinbase and Bitnomial, saying the products likely belong under SEC oversight.
+===
+
+A federal judge in New York on Tuesday, Dec. 29, 2026, suspended the Commodity Futures Trading Commission's (CFTC) approvals allowing Kalshi, Coinbase and Bitnomial to offer perpetual contracts tied to individual stocks. Judge Lorna G. Schofield of the Southern District of New York wrote in [her opinion and order](L1) that trading in these products already amounts to over $1 billion a day.
+
+The court gave the CFTC and its chairman, Michael S. Selig, seven days to comply. The order lasts until a final judgment or until the court dissolves or changes it. It is a preliminary ruling, so the case itself is not over.
+
+!takeaways
+- The stay covers the CFTC's Nov. 3, 2026 approvals for Kalshi, Bitnomial and Coinbase.
+- The judge found that the plaintiffs are likely to show the contracts are swaps, which would put them under Securities and Exchange Commission oversight.
+- The ruling does not list Bitcoin or other cryptocurrency perpetuals among the suspended approvals.
+
+## What a stock perpetual is
+
+A perpetual contract lets a trader bet on whether an asset's price will rise or fall without owning the asset. Unlike a traditional futures contract, it has no expiration date. To keep the contract price close to the underlying price, traders holding long and short positions periodically make payments to each other, called funding payments.
+
+These contracts are widely used in crypto markets. The CFTC had long described perpetuals as swaps. That changed on May 29, 2026, when it approved a Bitcoin perpetual for Kalshi as a futures contract. According to the court, that earlier approval did not extend to asset classes other than digital commodities.
+
+On Nov. 3, the CFTC allowed the three exchanges to become the first to list single-stock perpetuals in the United States. Kalshi launched them the same day, Bitnomial on Dec. 7 and Coinbase on Dec. 15.
+
+!figure:cftc_timeline_dec29
+
+## Why the court sided with the challengers
+
+The lawsuit was filed by Capital Markets Alliance Association, a group representing participants in traditional stock markets. Its members include Cboe Global Markets and Citadel Securities. The group argued that the contracts should be treated as security-based swaps, which Congress placed under the Securities and Exchange Commission (SEC). The CFTC maintained that they are security futures.
+
+Schofield concluded that the alliance was substantially likely to win on that classification and on its argument that the CFTC failed to explain its change in policy. She also found that the alliance's members would lose revenue, market share and customer relationships if trading continued.
+
+A different judge had denied an emergency request to stop the products on Nov. 3, because the alliance had not shown at that point that its members would suffer irreparable harm. [The Block](L2) reported that Hyperliquid's HYPE token fell from around $67 earlier on Tuesday to roughly $64 in the afternoon.
+
+!mid_cta
+
+## Leverage and investor protection
+
+The judge also pointed to risks for individual investors. Under Federal Reserve rules, a customer buying ordinary stocks on margin generally must put up 50% initially. Kalshi's application proposed minimum margins of about 15% to 15.5% for unhedged perpetual positions.
+
+With $2,000, the court calculated, a customer could generally buy no more than $4,000 of stock on margin, compared with roughly $12,900 to $13,300 of exposure through one of these contracts. Smaller upfront deposits mean a relatively modest price move can wipe out a trader's margin and force the position to close.
+
+The court added that these contracts were not tracked by the Consolidated Audit Trail, the system regulators use to monitor orders and trades across stock and options markets. It said that gap could increase the risk of market manipulation and insider trading.
+
+!figure:cftc_margin_dec29
+
+## What customers should watch
+
+The written order does not set out detailed instructions for closing or settling customers' existing positions. Anyone holding one of these contracts should check official notices from the exchange where they trade.
+
+People who buy and hold actual shares are in a different position from those trading derivatives. For US beginners more interested in owning cryptocurrency itself, comparing spot exchanges such as [Coinbase](REF) is one possible starting point, after reviewing fees and product availability.
+
+!soft: Related reading: [Coinbase launches 57 stock perpetual futures in the US](/articles/coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026) and [what is a crypto wallet](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

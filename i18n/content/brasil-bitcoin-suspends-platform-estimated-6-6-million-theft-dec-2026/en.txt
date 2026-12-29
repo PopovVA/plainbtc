@@ -1,0 +1,54 @@
+title: Brasil Bitcoin suspends platform access after suspected theft estimated at $6.6 million
+page_title: Brasil Bitcoin suspends platform after suspected $6.6 million theft
+description: Brazilian exchange Brasil Bitcoin temporarily suspended platform access on Dec. 29, 2026. Bitquery estimated $6.6 million was taken, much of it from new deposits.
+og_description: Blockchain researchers estimate that $6.6 million to $6.7 million left Brasil Bitcoin wallets on Dec. 29. The exchange has confirmed a security incident but not the loss amount.
+label: Security
+summary: Brasil Bitcoin paused access to its platform after a wallet security incident. Researchers estimate losses of $6.6 million to $6.7 million, and the exchange has not confirmed a figure.
+===
+
+Brazilian cryptocurrency exchange Brasil Bitcoin temporarily suspended access to its platform on Tuesday, Dec. 29, 2026, after identifying a security incident involving crypto wallets. Blockchain analytics firm [Bitquery](L1) estimates that about $6.6 million was taken in roughly two hours, with much of that money arriving at the exchange after the theft began.
+
+The exchange told customers, in a statement reported by [Estadão](L2), that it was investigating and tracing the assets together with industry partners and authorities. It said the suspension was a preventive measure. According to [Cointelegraph](L3), Brasil Bitcoin has not confirmed the extent of the losses.
+
+!takeaways
+- Bitquery counted about $6.6 million taken across eight blockchains. Scam Sniffer later estimated $6.7 million across 15 blockchains.
+- Bitquery says about $3.9 million of the stolen funds reached the exchange's wallets after the incident started.
+- It remains unclear how the wallets were compromised or whether the exchange can cover the losses.
+
+## How the transfers unfolded
+
+The suspicious transfers began at around 8:15 a.m. UTC (2:15 a.m. CST) with a $10 test payment, Bitquery reported. More tiny payments followed within less than a minute. An initial sweep then removed about $2.6 million from wallets on eight blockchains: Ethereum, Bitcoin, Tron, the XRP Ledger, Solana, Base, Polygon and BNB Chain.
+
+Afterward, new funds kept arriving in the same wallets and were taken as well. Bitquery identified 22 deposits of $10,000 or more that came in after the first sweep and were stolen. Twelve of those 22 were gone within a minute.
+
+Security firm Scam Sniffer posted the first public alert 28 minutes after the initial test payment, and SlowMist followed three minutes later. About $2.5 million still left the exchange after that first alert, according to Bitquery. The firm said it could not tell what triggered the continued incoming transfers.
+
+!figure:brasil_chart_dec29
+
+## Where the funds went
+
+Bitquery found that almost everything other than Bitcoin was converted into Ether through swap services and bridges, which move assets between blockchains. Tether, the issuer of the USDT stablecoin, can freeze its tokens in a wallet, while no company has the same power over Bitcoin or Ether.
+
+When Bitquery checked its data at 1:26 p.m. UTC for Ethereum and 1:42 p.m. UTC for Bitcoin, it traced about $6.5 million to six wallets, five on Ethereum and one on Bitcoin. It saw no coins leave those wallets between 10:20 a.m. UTC and those checks. That is a snapshot from earlier in the day, and the funds may have moved since. The blockchain records do not identify who took the money.
+
+!mid_cta
+
+## Earlier questions about reserves
+
+The incident came less than three weeks after Brasil Bitcoin published its first proof-of-reserves report on Dec. 10. Such a report compares the assets an exchange holds with what it owes customers. According to Cointelegraph, which cited local outlet Finsiders, a São Paulo court ordered the disclosure on Nov. 30 during a dispute between the exchange's shareholders.
+
+Bitquery calculated that the roughly 29 Bitcoin taken equaled 43% of the Bitcoin listed in the Dec. 10 report. Bitquery also found that the amount of USDT taken exceeded the amount listed in that report, because most of the stolen USDT arrived during the incident itself. Balances may have changed in the 19 days between the report and the incident, so the earlier report does not show the exchange's current position.
+
+!figure:brasil_fact_dec29
+
+## What customers can do now
+
+Customers should wait for updates through the exchange's official channels and avoid sending new deposits while access remains suspended. Public blockchain transfers generally cannot be reversed, so anyone offering to recover stolen funds in exchange for an upfront payment or a wallet recovery phrase should be treated with suspicion.
+
+For people storing crypto elsewhere, keeping only the amount needed for trading on an exchange can limit exposure to an exchange incident. US readers who are comparing platforms can review fees, withdrawal options and security settings at exchanges such as [Coinbase](REF) before deciding where to hold assets.
+
+!soft: Related reading: [what is a crypto wallet, custodial vs. self-custody](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) and [Paribu preliminary report on an AI-assisted attack](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure

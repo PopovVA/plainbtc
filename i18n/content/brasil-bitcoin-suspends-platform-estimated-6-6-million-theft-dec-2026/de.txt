@@ -1,0 +1,54 @@
+title: Brasil Bitcoin sperrt den Plattformzugang nach mutmaßlichem Diebstahl von schätzungsweise 6,6 Millionen Dollar
+page_title: Brasil Bitcoin sperrt Plattform nach mutmaßlichem Diebstahl von 6,6 Millionen Dollar
+description: Die brasilianische Börse Brasil Bitcoin sperrte am 29. Dezember 2026 vorübergehend den Zugang zu ihrer Plattform. Bitquery schätzt, dass 6,6 Millionen Dollar entwendet wurden, ein großer Teil davon aus neuen Einzahlungen.
+og_description: Blockchain-Forscher schätzen, dass am 29. Dezember 6,6 bis 6,7 Millionen Dollar aus Wallets von Brasil Bitcoin abgeflossen sind. Die Börse bestätigte einen Sicherheitsvorfall, aber nicht die Höhe der Verluste.
+label: Sicherheit
+summary: Brasil Bitcoin hat den Zugang zu seiner Plattform nach einem Sicherheitsvorfall bei seinen Wallets ausgesetzt. Forscher schätzen die Verluste auf 6,6 bis 6,7 Millionen Dollar. Die Börse hat keine Zahl bestätigt.
+===
+
+Die brasilianische Kryptobörse Brasil Bitcoin hat am Dienstag, dem 29. Dezember 2026, den Zugang zu ihrer Plattform vorübergehend gesperrt, nachdem sie einen Sicherheitsvorfall bei Krypto-Wallets festgestellt hatte. Das Blockchain-Analyseunternehmen [Bitquery](L1) schätzt, dass innerhalb von etwa zwei Stunden rund 6,6 Millionen Dollar entwendet wurden. Ein großer Teil dieses Geldes erreichte die Börse erst nach Beginn des Diebstahls.
+
+In einer Stellungnahme, über die [Estadão](L2) berichtete, teilte die Börse mit, dass sie den Fall untersuche und die Vermögenswerte gemeinsam mit Branchenpartnern und Behörden zurückverfolge. Die Sperrung sei eine Vorsichtsmaßnahme. Laut [Cointelegraph](L3) hat Brasil Bitcoin das Ausmaß der Verluste nicht bestätigt.
+
+!takeaways
+- Bitquery zählte rund 6,6 Millionen Dollar, die auf acht Blockchains entwendet wurden. Scam Sniffer schätzte später 6,7 Millionen Dollar auf 15 Blockchains.
+- Laut Bitquery erreichten rund 3,9 Millionen Dollar der gestohlenen Gelder die Wallets der Börse erst nach Beginn des Vorfalls.
+- Es ist weiterhin unklar, wie die Wallets kompromittiert wurden und ob die Börse die Verluste decken kann.
+
+## Wie die Überweisungen abliefen
+
+Die verdächtigen Überweisungen begannen laut Bitquery gegen 8:15 UTC (2:15 Uhr nach US-amerikanischer Zentralzeit) mit einer Testzahlung von 10 Dollar. Innerhalb von weniger als einer Minute folgten weitere kleine Zahlungen. In einer ersten Abzugswelle wurden dann rund 2,6 Millionen Dollar aus Wallets auf acht Blockchains entfernt: Ethereum, Bitcoin, Tron, XRP Ledger, Solana, Base, Polygon und BNB Chain.
+
+Danach gingen weiterhin neue Gelder in denselben Wallets ein und wurden ebenfalls entwendet. Bitquery identifizierte 22 Einzahlungen von mindestens 10.000 Dollar, die nach der ersten Welle eingingen und gestohlen wurden. Zwölf dieser 22 Einzahlungen waren innerhalb einer Minute verschwunden.
+
+Das Sicherheitsunternehmen Scam Sniffer veröffentlichte 28 Minuten nach der ersten Testzahlung die erste öffentliche Warnung, drei Minuten später folgte SlowMist. Laut Bitquery verließen nach dieser ersten Warnung noch rund 2,5 Millionen Dollar die Börse. Das Unternehmen erklärte, es könne nicht feststellen, was die weiterhin eingehenden Überweisungen ausgelöst habe.
+
+!figure:brasil_chart_dec29
+
+## Wohin die Gelder flossen
+
+Bitquery stellte fest, dass fast alles außer Bitcoin über Tauschdienste und Brücken, die Vermögenswerte zwischen Blockchains übertragen, in Ether umgewandelt wurde. Tether, der Herausgeber des Stablecoins USDT, kann seine Token in einer Wallet einfrieren. Bei Bitcoin oder Ether hat kein Unternehmen diese Möglichkeit.
+
+Als Bitquery seine Daten um 13:26 UTC für Ethereum und um 13:42 UTC für Bitcoin überprüfte, verfolgte das Unternehmen rund 6,5 Millionen Dollar zu sechs Wallets, fünf davon auf Ethereum und eine auf Bitcoin. Zwischen 10:20 UTC und diesen Überprüfungen sah es keine Abflüsse aus diesen Wallets. Das ist eine Momentaufnahme vom früheren Tagesverlauf, und die Gelder könnten inzwischen bewegt worden sein. Aus den Blockchain-Daten geht nicht hervor, wer das Geld genommen hat.
+
+!mid_cta
+
+## Frühere Fragen zu den Reserven
+
+Der Vorfall ereignete sich weniger als drei Wochen, nachdem Brasil Bitcoin am 10. Dezember seinen ersten Bericht zum Nachweis der Reserven veröffentlicht hatte. Ein solcher Bericht vergleicht die Vermögenswerte einer Börse mit ihren Verpflichtungen gegenüber Kunden. Laut Cointelegraph, das sich auf das lokale Medium Finsiders berief, hatte ein Gericht in São Paulo die Offenlegung am 30. November im Zuge eines Streits zwischen den Aktionären der Börse angeordnet.
+
+Bitquery berechnete, dass die rund 29 entwendeten Bitcoin 43 % der im Bericht vom 10. Dezember aufgeführten Bitcoin entsprachen. Außerdem stellte Bitquery fest, dass die entwendete Menge an USDT die in diesem Bericht angegebene Menge überstieg, weil der Großteil der gestohlenen USDT erst während des Vorfalls eingegangen war. In den 19 Tagen zwischen dem Bericht und dem Vorfall können sich die Bestände geändert haben, daher zeigt der frühere Bericht nicht die aktuelle Lage der Börse.
+
+!figure:brasil_fact_dec29
+
+## Was Kunden jetzt tun können
+
+Kunden sollten auf Neuigkeiten über die offiziellen Kanäle der Börse warten und keine neuen Einzahlungen senden, solange der Zugang gesperrt ist. Überweisungen auf öffentlichen Blockchains lassen sich in der Regel nicht rückgängig machen. Wer anbietet, gestohlene Gelder gegen eine Vorauszahlung oder die Wiederherstellungsphrase einer Wallet zurückzuholen, sollte daher als verdächtig betrachtet werden.
+
+Wer seine Kryptowährungen anderswo aufbewahrt, kann das Risiko eines Vorfalls bei einer Börse begrenzen, indem er dort nur den Betrag hält, den er für den Handel benötigt. Leser in den USA, die Plattformen vergleichen, können Gebühren, Auszahlungsmöglichkeiten und Sicherheitseinstellungen von Börsen wie [Coinbase](REF) prüfen, bevor sie entscheiden, wo sie ihre Vermögenswerte aufbewahren.
+
+!soft: Weiterlesen: [Was ist eine Krypto-Wallet: Fremdverwahrung oder Selbstverwahrung](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) und [vorläufiger Bericht von Paribu über einen KI-gestützten Angriff](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure

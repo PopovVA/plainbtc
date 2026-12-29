@@ -1,0 +1,54 @@
+title: Brasil Bitcoin suspende acesso à plataforma após suspeita de roubo estimado em US$ 6,6 milhões
+page_title: Brasil Bitcoin suspende plataforma após suspeita de roubo de US$ 6,6 milhões
+description: A corretora brasileira Brasil Bitcoin suspendeu temporariamente o acesso à plataforma em 29 de dezembro de 2026. A Bitquery estimou que US$ 6,6 milhões foram levados, grande parte de novos depósitos.
+og_description: Pesquisadores de blockchain estimam que de US$ 6,6 milhões a US$ 6,7 milhões saíram das carteiras da Brasil Bitcoin em 29 de dezembro. A corretora confirmou um incidente de segurança, mas não o valor das perdas.
+label: Segurança
+summary: A Brasil Bitcoin pausou o acesso à sua plataforma após um incidente de segurança nas carteiras. Pesquisadores estimam perdas de US$ 6,6 milhões a US$ 6,7 milhões, e a corretora não confirmou nenhum valor.
+===
+
+A corretora brasileira de criptomoedas Brasil Bitcoin suspendeu temporariamente o acesso à sua plataforma na terça-feira, 29 de dezembro de 2026, após identificar um incidente de segurança envolvendo carteiras de criptomoedas. A empresa de análise de blockchain [Bitquery](L1) estima que cerca de US$ 6,6 milhões foram levados em aproximadamente duas horas, e que boa parte desse dinheiro chegou à corretora depois do início do roubo.
+
+Em nota divulgada pelo [Estadão](L2), a corretora informou que estava apurando o caso e rastreando os ativos em conjunto com parceiros do setor e autoridades. Disse que a suspensão era uma medida preventiva. Segundo a [Cointelegraph](L3), a Brasil Bitcoin não confirmou a extensão das perdas.
+
+!takeaways
+- A Bitquery contabilizou cerca de US$ 6,6 milhões levados em oito blockchains. Mais tarde, a Scam Sniffer estimou US$ 6,7 milhões em 15 blockchains.
+- A Bitquery afirma que cerca de US$ 3,9 milhões dos fundos roubados chegaram às carteiras da corretora depois do início do incidente.
+- Ainda não está claro como as carteiras foram comprometidas nem se a corretora consegue cobrir as perdas.
+
+## Como ocorreram as transferências
+
+As transferências suspeitas começaram por volta das 8h15 UTC (2h15 no horário central dos EUA) com um pagamento de teste de US$ 10, informou a Bitquery. Outros pagamentos pequenos vieram em seguida, em menos de um minuto. Depois, uma primeira varredura retirou cerca de US$ 2,6 milhões de carteiras em oito blockchains: Ethereum, Bitcoin, Tron, XRP Ledger, Solana, Base, Polygon e BNB Chain.
+
+Em seguida, novos recursos continuaram chegando às mesmas carteiras e também foram levados. A Bitquery identificou 22 depósitos de US$ 10.000 ou mais que entraram após a primeira varredura e foram roubados. Doze desses 22 desapareceram em até um minuto.
+
+A empresa de segurança Scam Sniffer publicou o primeiro alerta público 28 minutos após o pagamento de teste inicial, e a SlowMist fez o mesmo três minutos depois. Segundo a Bitquery, cerca de US$ 2,5 milhões ainda saíram da corretora após esse primeiro alerta. A empresa disse que não conseguiu determinar o que provocou a continuidade das transferências recebidas.
+
+!figure:brasil_chart_dec29
+
+## Para onde foram os recursos
+
+A Bitquery constatou que quase tudo, exceto Bitcoin, foi convertido em Ether por meio de serviços de troca e pontes, que movimentam ativos entre blockchains. A Tether, emissora da stablecoin USDT, pode congelar seus tokens em uma carteira, enquanto nenhuma empresa tem o mesmo poder sobre Bitcoin ou Ether.
+
+Quando a Bitquery verificou seus dados, às 13h26 UTC para Ethereum e às 13h42 UTC para Bitcoin, rastreou cerca de US$ 6,5 milhões até seis carteiras, cinco na Ethereum e uma na Bitcoin. Não identificou saída de moedas dessas carteiras entre 10h20 UTC e essas verificações. Esse é um retrato de um momento anterior do dia, e os recursos podem ter sido movimentados desde então. Os registros da blockchain não identificam quem levou o dinheiro.
+
+!mid_cta
+
+## Questionamentos anteriores sobre reservas
+
+O incidente ocorreu menos de três semanas depois de a Brasil Bitcoin publicar seu primeiro relatório de prova de reservas, em 10 de dezembro. Esse tipo de relatório compara os ativos mantidos por uma corretora com o que ela deve aos clientes. Segundo a Cointelegraph, que citou o veículo local Finsiders, um tribunal de São Paulo determinou a divulgação em 30 de novembro, durante uma disputa entre os acionistas da corretora.
+
+A Bitquery calculou que os cerca de 29 bitcoins levados equivaliam a 43% dos bitcoins listados no relatório de 10 de dezembro. A Bitquery também constatou que a quantidade de USDT levada superava a quantidade listada nesse relatório, porque a maior parte do USDT roubado chegou durante o próprio incidente. Os saldos podem ter mudado nos 19 dias entre o relatório e o incidente, portanto o relatório anterior não mostra a situação atual da corretora.
+
+!figure:brasil_fact_dec29
+
+## O que os clientes podem fazer agora
+
+Os clientes devem aguardar atualizações pelos canais oficiais da corretora e evitar enviar novos depósitos enquanto o acesso continuar suspenso. As transferências em blockchains públicas geralmente não podem ser revertidas, portanto é preciso desconfiar de qualquer pessoa que ofereça recuperar fundos roubados em troca de pagamento antecipado ou da frase de recuperação de uma carteira.
+
+Para quem guarda criptomoedas em outros lugares, manter em uma corretora apenas o valor necessário para negociar pode limitar a exposição a um incidente na plataforma. Leitores nos EUA que estiverem comparando plataformas podem analisar as taxas, as opções de saque e as configurações de segurança de corretoras como a [Coinbase](REF) antes de decidir onde guardar seus ativos.
+
+!soft: Leia também: [o que é uma carteira de criptomoedas: custodial ou de autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) e [relatório preliminar da Paribu sobre um ataque com auxílio de IA](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,58 @@
+title: Une juge suspend les autorisations de la CFTC pour les contrats à terme perpétuels sur actions chez Kalshi, Coinbase et Bitnomial
+page_title: Une juge suspend les contrats perpétuels sur actions autorisés par la CFTC
+description: Une juge fédérale de New York a suspendu les autorisations de la CFTC permettant à Kalshi, Coinbase et Bitnomial de proposer des contrats perpétuels sur actions, un marché qui dépasse 1 milliard de dollars par jour.
+og_description: La décision provisoire du 29 décembre suspend les autorisations accordées à trois plateformes pour proposer des contrats perpétuels liés à des actions américaines, pendant la poursuite du procès.
+label: Réglementation
+summary: Une juge fédérale de New York a suspendu les autorisations accordées en novembre par la CFTC pour des contrats perpétuels sur actions chez Kalshi, Coinbase et Bitnomial, estimant que ces produits relèvent probablement de la SEC.
+===
+
+Une juge fédérale de New York a suspendu, le mardi 29 décembre 2026, les autorisations de la Commodity Futures Trading Commission (CFTC) permettant à Kalshi, Coinbase et Bitnomial de proposer des contrats perpétuels liés à des actions individuelles. La juge Lorna G. Schofield, du district sud de New York, écrit dans [sa décision](L1) que les échanges sur ces produits dépassent déjà 1 milliard de dollars par jour.
+
+Le tribunal a donné sept jours à la CFTC et à son président, Michael S. Selig, pour se conformer à l'ordonnance. Celle-ci restera en vigueur jusqu'au jugement définitif, ou jusqu'à ce que le tribunal la lève ou la modifie. Il s'agit d'une décision provisoire : l'affaire n'est donc pas terminée.
+
+!takeaways
+- La suspension concerne les autorisations accordées par la CFTC le 3 novembre 2026 à Kalshi, Bitnomial et Coinbase.
+- La juge estime que la partie plaignante parviendra probablement à démontrer que ces contrats sont des swaps, ce qui les placerait sous la supervision de la Securities and Exchange Commission (SEC).
+- Les contrats perpétuels sur le Bitcoin et les autres cryptomonnaies ne figurent pas parmi les autorisations suspendues.
+
+## Qu'est-ce qu'un contrat perpétuel sur action ?
+
+Un contrat perpétuel permet de parier sur la hausse ou la baisse du prix d'un actif sans le détenir. Contrairement à un contrat à terme classique, il n'a pas de date d'expiration. Pour maintenir le prix du contrat proche de celui de l'actif sous-jacent, les traders en position longue et ceux en position courte se versent périodiquement des paiements, appelés paiements de financement.
+
+Ces contrats sont très utilisés sur les marchés des cryptomonnaies. La CFTC a longtemps décrit les contrats perpétuels comme des swaps. Cela a changé le 29 mai 2026, lorsqu'elle a autorisé Kalshi à proposer un contrat perpétuel sur le Bitcoin en tant que contrat à terme. Selon le tribunal, cette autorisation antérieure ne s'étendait pas aux catégories d'actifs autres que les matières premières numériques.
+
+Le 3 novembre, la CFTC a permis aux trois plateformes d'être les premières à proposer des contrats perpétuels sur actions individuelles aux États-Unis. Kalshi les a lancés le jour même, Bitnomial le 7 décembre et Coinbase le 15 décembre.
+
+!figure:cftc_timeline_dec29
+
+## Pourquoi le tribunal a donné raison aux plaignants
+
+L'action a été engagée par Capital Markets Alliance Association, un groupement qui représente des acteurs des marchés boursiers traditionnels. Cboe Global Markets et Citadel Securities comptent parmi ses membres. Le groupement soutenait que ces contrats devaient être considérés comme des swaps fondés sur des titres, que le Congrès a placés sous l'autorité de la Securities and Exchange Commission (SEC). La CFTC affirmait qu'il s'agissait de contrats à terme sur titres.
+
+La juge Schofield a conclu que l'alliance avait de fortes chances d'obtenir gain de cause sur cette classification, ainsi que sur son argument selon lequel la CFTC n'avait pas expliqué son changement de politique. Elle a également estimé que les membres de l'alliance perdraient des revenus, des parts de marché et des relations avec leurs clients si les échanges continuaient.
+
+Une autre juge avait rejeté, le 3 novembre, une demande d'urgence visant à arrêter ces produits, car l'alliance n'avait pas alors démontré que ses membres subiraient un préjudice irréparable. [The Block](L2) a rapporté que le jeton HYPE d'Hyperliquid était passé d'environ 67 dollars plus tôt dans la journée de mardi à près de 64 dollars dans l'après-midi.
+
+!mid_cta
+
+## Effet de levier et protection des investisseurs
+
+La juge a aussi souligné les risques pour les particuliers. Selon les règles de la Réserve fédérale, un client qui achète des actions ordinaires sur marge doit généralement apporter initialement 50 %. La demande de Kalshi proposait des marges minimales d'environ 15 % à 15,5 % pour les positions perpétuelles non couvertes.
+
+D'après les calculs du tribunal, avec 2 000 dollars, un client ne pourrait généralement pas acheter plus de 4 000 dollars d'actions sur marge, contre une exposition d'environ 12 900 à 13 300 dollars au moyen de l'un de ces contrats. Avec un dépôt initial plus faible, une variation de prix relativement modeste peut effacer la marge du trader et entraîner la clôture forcée de sa position.
+
+Le tribunal a ajouté que ces contrats n'étaient pas suivis par le Consolidated Audit Trail, le système utilisé par les autorités pour surveiller les ordres et les transactions sur les marchés d'actions et d'options. Il a indiqué que cette lacune pourrait accroître le risque de manipulation de marché et de délit d'initié.
+
+!figure:cftc_margin_dec29
+
+## Ce que les clients doivent surveiller
+
+L'ordonnance écrite ne donne pas d'instructions détaillées pour clôturer ou régler les positions existantes des clients. Toute personne détenant l'un de ces contrats devrait consulter les annonces officielles de la plateforme sur laquelle elle intervient.
+
+Les personnes qui achètent et conservent de véritables actions se trouvent dans une situation différente de celles qui négocient des produits dérivés. Les débutants américains qui souhaitent plutôt détenir directement des cryptomonnaies peuvent commencer par comparer des plateformes au comptant comme [Coinbase](REF), en examinant les frais et la disponibilité des produits.
+
+!soft: À lire aussi : [Coinbase lance 57 contrats à terme perpétuels sur actions aux États-Unis](/articles/coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026) et [qu'est-ce qu'un portefeuille de cryptomonnaies](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

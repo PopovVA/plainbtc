@@ -1,0 +1,54 @@
+title: Brasil Bitcoin suspende el acceso a su plataforma tras un presunto robo estimado en 6,6 millones de dólares
+page_title: Brasil Bitcoin suspende su plataforma tras un presunto robo de 6,6 millones
+description: La plataforma brasileña Brasil Bitcoin suspendió temporalmente el acceso el 29 de diciembre de 2026. Bitquery estimó que se sustrajeron 6,6 millones de dólares, en gran parte procedentes de nuevos depósitos.
+og_description: Investigadores de blockchain estiman que el 29 de diciembre salieron de las billeteras de Brasil Bitcoin entre 6,6 y 6,7 millones de dólares. La plataforma confirmó un incidente de seguridad, pero no el monto de las pérdidas.
+label: Seguridad
+summary: Brasil Bitcoin pausó el acceso a su plataforma tras un incidente de seguridad en sus billeteras. Los investigadores estiman pérdidas de entre 6,6 y 6,7 millones de dólares, y la empresa no ha confirmado ninguna cifra.
+===
+
+La plataforma brasileña de criptomonedas Brasil Bitcoin suspendió temporalmente el acceso a su sitio el martes 29 de diciembre de 2026, después de identificar un incidente de seguridad relacionado con billeteras de criptomonedas. La firma de análisis de blockchain [Bitquery](L1) estima que se sustrajeron unos 6,6 millones de dólares en aproximadamente dos horas, y que gran parte de ese dinero llegó a la plataforma después de que comenzara el robo.
+
+Según una declaración difundida por [Estadão](L2), la empresa comunicó que estaba investigando el caso y rastreando los activos junto con socios del sector y las autoridades. Señaló que la suspensión era una medida preventiva. De acuerdo con [Cointelegraph](L3), Brasil Bitcoin no ha confirmado la magnitud de las pérdidas.
+
+!takeaways
+- Bitquery contabilizó unos 6,6 millones de dólares sustraídos en ocho cadenas de bloques. Más tarde, Scam Sniffer estimó 6,7 millones de dólares en 15 cadenas de bloques.
+- Bitquery afirma que unos 3,9 millones de dólares de los fondos robados llegaron a las billeteras de la plataforma después de que comenzara el incidente.
+- Todavía no está claro cómo se comprometieron las billeteras ni si la plataforma puede cubrir las pérdidas.
+
+## Cómo se desarrollaron las transferencias
+
+Las transferencias sospechosas comenzaron alrededor de las 8:15 UTC (2:15, hora central de Estados Unidos) con un pago de prueba de 10 dólares, informó Bitquery. En menos de un minuto se produjeron más pagos pequeños. Después, un primer retiro masivo sacó unos 2,6 millones de dólares de billeteras en ocho cadenas de bloques: Ethereum, Bitcoin, Tron, XRP Ledger, Solana, Base, Polygon y BNB Chain.
+
+Posteriormente, siguieron llegando nuevos fondos a las mismas billeteras y también fueron sustraídos. Bitquery identificó 22 depósitos de 10.000 dólares o más que entraron después del primer retiro y fueron robados. Doce de esos 22 desaparecieron en menos de un minuto.
+
+La firma de seguridad Scam Sniffer publicó la primera alerta pública 28 minutos después del pago de prueba inicial, y SlowMist hizo lo mismo tres minutos después. Según Bitquery, todavía salieron de la plataforma unos 2,5 millones de dólares después de esa primera alerta. La firma dijo que no pudo determinar qué provocó que continuaran las transferencias entrantes.
+
+!figure:brasil_chart_dec29
+
+## Adónde fueron los fondos
+
+Bitquery descubrió que casi todo, excepto Bitcoin, se convirtió en Ether mediante servicios de intercambio y puentes, que trasladan activos entre cadenas de bloques. Tether, la emisora de la moneda estable USDT, puede congelar sus tokens en una billetera, mientras que ninguna empresa tiene esa misma capacidad sobre Bitcoin o Ether.
+
+Cuando Bitquery revisó sus datos a las 13:26 UTC para Ethereum y a las 13:42 UTC para Bitcoin, rastreó unos 6,5 millones de dólares hasta seis billeteras, cinco en Ethereum y una en Bitcoin. No detectó salidas de esas billeteras entre las 10:20 UTC y esas comprobaciones. Se trata de una instantánea de un momento anterior del día, y los fondos podrían haberse movido desde entonces. Los registros de la cadena de bloques no identifican a quién se llevó el dinero.
+
+!mid_cta
+
+## Dudas anteriores sobre las reservas
+
+El incidente ocurrió menos de tres semanas después de que Brasil Bitcoin publicara su primer informe de prueba de reservas el 10 de diciembre. Este tipo de informe compara los activos que posee una plataforma con lo que debe a sus clientes. Según Cointelegraph, que citó al medio local Finsiders, un tribunal de São Paulo ordenó la divulgación el 30 de noviembre durante una disputa entre los accionistas de la plataforma.
+
+Bitquery calculó que los aproximadamente 29 bitcoins sustraídos equivalían al 43% de los bitcoins incluidos en el informe del 10 de diciembre. Bitquery también observó que la cantidad de USDT sustraída superaba la cantidad indicada en ese informe, porque la mayor parte del USDT robado llegó durante el propio incidente. Los saldos podrían haber cambiado en los 19 días transcurridos entre el informe y el incidente, por lo que el informe anterior no muestra la situación actual de la plataforma.
+
+!figure:brasil_fact_dec29
+
+## Qué pueden hacer ahora los clientes
+
+Los clientes deberían esperar novedades a través de los canales oficiales de la plataforma y evitar enviar nuevos depósitos mientras el acceso siga suspendido. Las transferencias en cadenas de bloques públicas generalmente no se pueden revertir, por lo que hay que desconfiar de cualquiera que ofrezca recuperar fondos robados a cambio de un pago por adelantado o de la frase de recuperación de una billetera.
+
+Para quienes guardan criptomonedas en otros lugares, mantener en una plataforma solo la cantidad necesaria para operar puede limitar la exposición a un incidente en esa plataforma. Los lectores de Estados Unidos que estén comparando servicios pueden revisar las comisiones, las opciones de retiro y la configuración de seguridad de plataformas como [Coinbase](REF) antes de decidir dónde conservar sus activos.
+
+!soft: Lecturas relacionadas: [qué es una billetera de criptomonedas: con custodia y de autocustodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) e [informe preliminar de Paribu sobre un ataque asistido por IA](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure

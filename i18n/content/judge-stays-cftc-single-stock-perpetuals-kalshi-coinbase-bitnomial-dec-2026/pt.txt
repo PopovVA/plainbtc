@@ -1,0 +1,58 @@
+title: Juíza suspende aprovações da CFTC para futuros perpétuos de ações individuais na Kalshi, Coinbase e Bitnomial
+page_title: Juíza suspende aprovações da CFTC para futuros perpétuos de ações
+description: Uma juíza federal de Nova York suspendeu as aprovações da CFTC que permitiam à Kalshi, à Coinbase e à Bitnomial oferecer perpétuos de ações individuais, mercado que movimenta mais de US$ 1 bilhão por dia.
+og_description: A decisão preliminar de 29 de dezembro suspende as aprovações de três plataformas para listar contratos perpétuos ligados a ações americanas individuais enquanto o processo continua.
+label: Regulação
+summary: Uma juíza federal de Nova York suspendeu as aprovações concedidas pela CFTC em novembro para perpétuos de ações individuais na Kalshi, na Coinbase e na Bitnomial, afirmando que esses produtos provavelmente devem ficar sob supervisão da SEC.
+===
+
+Uma juíza federal de Nova York suspendeu, na terça-feira, 29 de dezembro de 2026, as aprovações da Comissão de Negociação de Futuros de Commodities (CFTC) que permitiam à Kalshi, à Coinbase e à Bitnomial oferecer contratos perpétuos ligados a ações individuais. A juíza Lorna G. Schofield, do Distrito Sul de Nova York, escreveu em [sua decisão](L1) que as negociações desses produtos já ultrapassam US$ 1 bilhão por dia.
+
+O tribunal deu sete dias para que a CFTC e seu presidente, Michael S. Selig, cumprissem a ordem. A medida vigorará até o julgamento definitivo ou até que o tribunal a revogue ou a altere. Trata-se de uma decisão preliminar, portanto o processo ainda não terminou.
+
+!takeaways
+- A suspensão abrange as aprovações concedidas pela CFTC em 3 de novembro de 2026 à Kalshi, à Bitnomial e à Coinbase.
+- A juíza considerou provável que a parte autora demonstre que os contratos são swaps, o que os colocaria sob a supervisão da Comissão de Valores Mobiliários dos EUA (SEC).
+- Os contratos perpétuos de Bitcoin e de outras criptomoedas não estão entre as aprovações suspensas.
+
+## O que é um contrato perpétuo de ações
+
+Um contrato perpétuo permite apostar na alta ou na queda do preço de um ativo sem possuí-lo. Diferentemente de um contrato futuro tradicional, ele não tem data de vencimento. Para manter o preço do contrato próximo ao preço do ativo subjacente, os investidores com posições compradas e vendidas fazem pagamentos periódicos entre si, chamados pagamentos de financiamento.
+
+Esses contratos são muito usados nos mercados de criptomoedas. Por muito tempo, a CFTC descreveu os perpétuos como swaps. Isso mudou em 29 de maio de 2026, quando o órgão aprovou um perpétuo de Bitcoin para a Kalshi como contrato futuro. Segundo o tribunal, essa aprovação anterior não abrangia outras classes de ativos além de commodities digitais.
+
+Em 3 de novembro, a CFTC permitiu que as três plataformas fossem as primeiras a listar perpétuos de ações individuais nos Estados Unidos. A Kalshi os lançou no mesmo dia, a Bitnomial em 7 de dezembro e a Coinbase em 15 de dezembro.
+
+!figure:cftc_timeline_dec29
+
+## Por que o tribunal decidiu a favor dos autores da ação
+
+A ação foi movida pela Capital Markets Alliance Association, grupo que representa participantes dos mercados tradicionais de ações. Entre seus membros estão a Cboe Global Markets e a Citadel Securities. O grupo argumentou que os contratos deveriam ser tratados como swaps baseados em valores mobiliários, que o Congresso colocou sob a responsabilidade da Comissão de Valores Mobiliários (SEC). A CFTC sustentou que eles são futuros de valores mobiliários.
+
+Schofield concluiu que havia uma probabilidade substancial de a aliança vencer quanto a essa classificação e quanto ao argumento de que a CFTC não explicou sua mudança de política. Ela também entendeu que os membros da aliança perderiam receita, participação de mercado e relacionamento com clientes se as negociações continuassem.
+
+Outra juíza havia negado, em 3 de novembro, um pedido de emergência para interromper os produtos, porque naquele momento a aliança não havia demonstrado que seus membros sofreriam danos irreparáveis. [The Block](L2) informou que o token HYPE, da Hyperliquid, caiu de cerca de US$ 67 no início da terça-feira para aproximadamente US$ 64 à tarde.
+
+!mid_cta
+
+## Alavancagem e proteção ao investidor
+
+A juíza também apontou riscos para investidores individuais. Pelas regras do Federal Reserve, um cliente que compra ações comuns com margem geralmente precisa depositar 50% inicialmente. O pedido da Kalshi propunha margens mínimas de cerca de 15% a 15,5% para posições perpétuas sem proteção contra risco.
+
+Segundo o cálculo do tribunal, com US$ 2.000, um cliente geralmente não poderia comprar mais de US$ 4.000 em ações com margem, em comparação com uma exposição de aproximadamente US$ 12.900 a US$ 13.300 por meio de um desses contratos. Com depósitos iniciais menores, uma variação de preço relativamente pequena pode consumir toda a margem do investidor e forçar o encerramento da posição.
+
+O tribunal acrescentou que esses contratos não eram rastreados pelo Consolidated Audit Trail, sistema usado pelos reguladores para monitorar ordens e negociações nos mercados de ações e opções. Afirmou que essa lacuna poderia aumentar o risco de manipulação de mercado e de uso de informações privilegiadas.
+
+!figure:cftc_margin_dec29
+
+## O que os clientes devem acompanhar
+
+A ordem escrita não apresenta instruções detalhadas para encerrar ou liquidar as posições existentes dos clientes. Quem tiver um desses contratos deve consultar os comunicados oficiais da plataforma onde opera.
+
+Quem compra e mantém ações de fato está em uma situação diferente de quem negocia derivativos. Para iniciantes nos EUA mais interessados em possuir as próprias criptomoedas, comparar corretoras do mercado à vista, como a [Coinbase](REF), pode ser um ponto de partida, após analisar as taxas e a disponibilidade dos produtos.
+
+!soft: Leia também: [Coinbase lança 57 futuros perpétuos de ações nos EUA](/articles/coinbase-launches-57-stock-perpetual-futures-us-24-5-trading-dec-2026) e [o que é uma carteira de criptomoedas](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

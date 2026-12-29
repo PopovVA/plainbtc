@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "judge-stays-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial-dec-2026": "afternoon_dec29",
+    "brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026": "afternoon_dec29",
     "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026": "morning_dec29",
     "south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026": "morning_dec29",
     "nomura-sells-laser-digital-marex-institutional-crypto-dec-2026": "evening_dec28",
@@ -13320,6 +13322,12 @@ def build_bip363_dec16():
 
 
 def build_slug(slug: str, btc=None):
+    if slug in (
+        "judge-stays-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial-dec-2026",
+        "brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026",
+    ):
+        from make_afternoon_figures_dec29 import build as build_afternoon_dec29
+        return build_afternoon_dec29(slug)
     if slug in (
         "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026",
         "south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026",

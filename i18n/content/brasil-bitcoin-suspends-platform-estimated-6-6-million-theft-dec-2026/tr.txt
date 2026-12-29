@@ -1,0 +1,54 @@
+title: Brasil Bitcoin, 6,6 milyon dolar olduğu tahmin edilen hırsızlık şüphesinin ardından platforma erişimi durdurdu
+page_title: Brasil Bitcoin, 6,6 milyon dolarlık hırsızlık şüphesi sonrası erişimi durdurdu
+description: Brezilyalı borsa Brasil Bitcoin, 29 Aralık 2026'da platformuna erişimi geçici olarak durdurdu. Bitquery, büyük bölümü yeni yatırılan paralardan oluşan 6,6 milyon doların alındığını tahmin ediyor.
+og_description: Blok zinciri araştırmacıları, 29 Aralık'ta Brasil Bitcoin cüzdanlarından 6,6 ila 6,7 milyon dolar çıktığını tahmin ediyor. Borsa bir güvenlik olayını doğruladı ancak kayıp miktarını açıklamadı.
+label: Güvenlik
+summary: Brasil Bitcoin, cüzdanlarla ilgili bir güvenlik olayının ardından platformuna erişime ara verdi. Araştırmacılar kayıpları 6,6 ila 6,7 milyon dolar olarak tahmin ediyor; borsa herhangi bir rakamı doğrulamadı.
+===
+
+Brezilyalı kripto para borsası Brasil Bitcoin, kripto cüzdanlarını ilgilendiren bir güvenlik olayı tespit ettikten sonra 29 Aralık 2026 Salı günü platformuna erişimi geçici olarak durdurdu. Blok zinciri analiz şirketi [Bitquery](L1), yaklaşık iki saat içinde yaklaşık 6,6 milyon doların alındığını ve bu paranın önemli bir bölümünün hırsızlık başladıktan sonra borsaya ulaştığını tahmin ediyor.
+
+[Estadão](L2) tarafından aktarılan açıklamada borsa, olayı araştırdığını ve sektör ortakları ile yetkililerle birlikte varlıkların izini sürdüğünü belirtti. Erişimin durdurulmasının önleyici bir tedbir olduğunu söyledi. [Cointelegraph](L3) haberine göre Brasil Bitcoin, kayıpların boyutunu doğrulamadı.
+
+!takeaways
+- Bitquery, sekiz blok zinciri üzerinden yaklaşık 6,6 milyon dolar alındığını hesapladı. Scam Sniffer daha sonra 15 blok zinciri üzerinden 6,7 milyon dolar tahmininde bulundu.
+- Bitquery'ye göre çalınan paranın yaklaşık 3,9 milyon doları, olay başladıktan sonra borsanın cüzdanlarına ulaştı.
+- Cüzdanların güvenliğinin nasıl ihlal edildiği ve borsanın kayıpları karşılayıp karşılayamayacağı henüz belli değil.
+
+## Transferler nasıl gerçekleşti?
+
+Bitquery'nin bildirdiğine göre şüpheli transferler, UTC ile yaklaşık 08:15'te (ABD Orta Standart Saati ile 02:15) 10 dolarlık bir test ödemesiyle başladı. Bir dakikadan kısa süre içinde başka küçük ödemeler de yapıldı. Ardından ilk toplu çekimde sekiz blok zincirindeki cüzdanlardan yaklaşık 2,6 milyon dolar çıkarıldı: Ethereum, Bitcoin, Tron, XRP Ledger, Solana, Base, Polygon ve BNB Chain.
+
+Daha sonra aynı cüzdanlara yeni paralar gelmeye devam etti ve bunlar da alındı. Bitquery, ilk çekimden sonra gelen ve çalınan, her biri 10.000 dolar veya daha fazla olan 22 para yatırma işlemi tespit etti. Bu 22 işlemin on ikisi bir dakika içinde yok oldu.
+
+Güvenlik şirketi Scam Sniffer, ilk test ödemesinden 28 dakika sonra ilk kamuoyu uyarısını yayımladı; SlowMist de üç dakika sonra benzer bir uyarı yaptı. Bitquery'ye göre bu ilk uyarıdan sonra borsadan yaklaşık 2,5 milyon dolar daha çıktı. Şirket, gelen transferlerin devam etmesine neyin yol açtığını belirleyemediğini söyledi.
+
+!figure:brasil_chart_dec29
+
+## Para nereye gitti?
+
+Bitquery, Bitcoin dışındaki hemen her şeyin takas hizmetleri ve varlıkları blok zincirleri arasında taşıyan köprüler aracılığıyla Ether'e dönüştürüldüğünü tespit etti. USDT sabit kripto parasının ihraççısı Tether, bir cüzdandaki tokenlarını dondurabiliyor; ancak hiçbir şirket Bitcoin veya Ether üzerinde aynı yetkiye sahip değil.
+
+Bitquery, Ethereum için UTC ile 13:26'da ve Bitcoin için UTC ile 13:42'de verilerini kontrol ettiğinde, beşi Ethereum'da ve biri Bitcoin'de olmak üzere altı cüzdanda yaklaşık 6,5 milyon dolar tespit etti. UTC ile 10:20 ile bu kontroller arasında söz konusu cüzdanlardan herhangi bir çıkış görmedi. Bu, günün daha erken bir anındaki durumu gösteriyor ve paralar o zamandan beri hareket etmiş olabilir. Blok zinciri kayıtları, parayı kimin aldığını belirlemiyor.
+
+!mid_cta
+
+## Rezervlerle ilgili önceki soru işaretleri
+
+Olay, Brasil Bitcoin'in 10 Aralık'ta ilk rezerv kanıtı raporunu yayımlamasından üç hafta geçmeden meydana geldi. Bu tür bir rapor, bir borsanın elinde bulundurduğu varlıkları müşterilerine olan borçlarıyla karşılaştırır. Yerel yayın kuruluşu Finsiders'ı kaynak gösteren Cointelegraph'a göre, São Paulo'da bir mahkeme, borsanın hissedarları arasındaki bir anlaşmazlık sırasında 30 Kasım'da bu bilgilerin açıklanmasına karar vermişti.
+
+Bitquery, alınan yaklaşık 29 Bitcoin'in 10 Aralık tarihli raporda yer alan Bitcoin'lerin %43'üne karşılık geldiğini hesapladı. Bitquery ayrıca alınan USDT miktarının bu raporda belirtilen miktarı aştığını tespit etti; çünkü çalınan USDT'nin çoğu olay sırasında gelmişti. Rapor ile olay arasındaki 19 günde bakiyeler değişmiş olabilir, bu nedenle önceki rapor borsanın mevcut durumunu göstermiyor.
+
+!figure:brasil_fact_dec29
+
+## Müşteriler şimdi ne yapabilir?
+
+Müşteriler, borsanın resmi kanallarından gelecek güncellemeleri beklemeli ve erişim kapalı kaldığı sürece yeni para yatırmaktan kaçınmalı. Herkese açık blok zincirlerindeki transferler genellikle geri alınamaz. Bu nedenle ön ödeme veya cüzdan kurtarma ifadesi karşılığında çalınan parayı geri getirmeyi teklif eden herkese şüpheyle yaklaşılmalıdır.
+
+Kripto paralarını başka yerlerde saklayan kişiler için, bir borsada yalnızca işlem yapmak için gereken miktarı tutmak, borsadaki bir olaydan etkilenme riskini sınırlayabilir. Platformları karşılaştıran ABD'li okuyucular, varlıklarını nerede tutacaklarına karar vermeden önce [Coinbase](REF) gibi borsaların ücretlerini, para çekme seçeneklerini ve güvenlik ayarlarını inceleyebilir.
+
+!soft: İlgili yazılar: [kripto cüzdan nedir: saklamalı ve kişisel saklamalı cüzdanlar](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) ve [Paribu'nun yapay zekâ destekli saldırıya ilişkin ön raporu](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure

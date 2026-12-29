@@ -1,0 +1,54 @@
+title: Brasil Bitcoin menangguhkan akses ke platform setelah dugaan pencurian yang diperkirakan mencapai 6,6 juta dolar AS
+page_title: Brasil Bitcoin menangguhkan platform setelah dugaan pencurian 6,6 juta dolar AS
+description: Bursa Brasil Bitcoin untuk sementara menangguhkan akses ke platformnya pada 29 Desember 2026. Bitquery memperkirakan 6,6 juta dolar AS diambil, sebagian besar berasal dari setoran baru.
+og_description: Peneliti blockchain memperkirakan 6,6 juta hingga 6,7 juta dolar AS keluar dari dompet Brasil Bitcoin pada 29 Desember. Bursa tersebut mengonfirmasi insiden keamanan, tetapi tidak mengonfirmasi jumlah kerugian.
+label: Keamanan
+summary: Brasil Bitcoin menjeda akses ke platformnya setelah insiden keamanan dompet. Peneliti memperkirakan kerugian sebesar 6,6 juta hingga 6,7 juta dolar AS, dan bursa tersebut belum mengonfirmasi angka apa pun.
+===
+
+Bursa mata uang kripto Brasil, Brasil Bitcoin, untuk sementara menangguhkan akses ke platformnya pada Selasa, 29 Desember 2026, setelah mengidentifikasi insiden keamanan yang melibatkan dompet kripto. Perusahaan analitik blockchain [Bitquery](L1) memperkirakan sekitar 6,6 juta dolar AS diambil dalam waktu kurang lebih dua jam, dan sebagian besar uang tersebut masuk ke bursa setelah pencurian dimulai.
+
+Dalam pernyataan yang dilaporkan oleh [Estadão](L2), bursa tersebut mengatakan bahwa pihaknya sedang menyelidiki kejadian ini dan melacak aset bersama mitra industri serta pihak berwenang. Bursa itu menyebut penangguhan tersebut sebagai langkah pencegahan. Menurut [Cointelegraph](L3), Brasil Bitcoin belum mengonfirmasi besarnya kerugian.
+
+!takeaways
+- Bitquery mencatat sekitar 6,6 juta dolar AS diambil di delapan blockchain. Scam Sniffer kemudian memperkirakan 6,7 juta dolar AS di 15 blockchain.
+- Bitquery mengatakan bahwa sekitar 3,9 juta dolar AS dari dana yang dicuri masuk ke dompet bursa setelah insiden dimulai.
+- Masih belum jelas bagaimana dompet tersebut berhasil dibobol atau apakah bursa mampu menutup kerugian tersebut.
+
+## Bagaimana transfer berlangsung
+
+Bitquery melaporkan bahwa transfer mencurigakan dimulai sekitar pukul 08.15 UTC (02.15 waktu standar tengah AS) dengan pembayaran uji sebesar 10 dolar AS. Beberapa pembayaran kecil lainnya menyusul dalam waktu kurang dari satu menit. Penyapuan awal kemudian mengeluarkan sekitar 2,6 juta dolar AS dari dompet di delapan blockchain: Ethereum, Bitcoin, Tron, XRP Ledger, Solana, Base, Polygon, dan BNB Chain.
+
+Setelah itu, dana baru terus masuk ke dompet yang sama dan juga diambil. Bitquery mengidentifikasi 22 setoran senilai 10.000 dolar AS atau lebih yang masuk setelah penyapuan awal dan dicuri. Dua belas dari 22 setoran tersebut hilang dalam waktu satu menit.
+
+Perusahaan keamanan Scam Sniffer menerbitkan peringatan publik pertama 28 menit setelah pembayaran uji awal, dan SlowMist menyusul tiga menit kemudian. Menurut Bitquery, sekitar 2,5 juta dolar AS masih keluar dari bursa setelah peringatan pertama tersebut. Perusahaan itu mengatakan tidak dapat menentukan apa yang memicu berlanjutnya transfer masuk.
+
+!figure:brasil_chart_dec29
+
+## Ke mana dana tersebut pergi
+
+Bitquery menemukan bahwa hampir semua aset selain Bitcoin diubah menjadi Ether melalui layanan pertukaran dan jembatan, yang memindahkan aset antarblockchain. Tether, penerbit stablecoin USDT, dapat membekukan tokennya di dalam dompet, sedangkan tidak ada perusahaan yang memiliki kemampuan serupa atas Bitcoin atau Ether.
+
+Ketika Bitquery memeriksa datanya pada pukul 13.26 UTC untuk Ethereum dan pukul 13.42 UTC untuk Bitcoin, perusahaan tersebut melacak sekitar 6,5 juta dolar AS ke enam dompet, lima di Ethereum dan satu di Bitcoin. Perusahaan itu tidak melihat adanya aset yang keluar dari dompet tersebut antara pukul 10.20 UTC dan pemeriksaan tersebut. Ini merupakan gambaran pada waktu sebelumnya di hari yang sama, dan dana tersebut mungkin telah berpindah sejak saat itu. Catatan blockchain tidak mengidentifikasi siapa yang mengambil uang tersebut.
+
+!mid_cta
+
+## Pertanyaan sebelumnya tentang cadangan
+
+Insiden ini terjadi kurang dari tiga minggu setelah Brasil Bitcoin menerbitkan laporan bukti cadangan pertamanya pada 10 Desember. Laporan semacam itu membandingkan aset yang dimiliki bursa dengan kewajibannya kepada nasabah. Menurut Cointelegraph, yang mengutip media lokal Finsiders, sebuah pengadilan di São Paulo memerintahkan pengungkapan tersebut pada 30 November di tengah perselisihan antara para pemegang saham bursa.
+
+Bitquery menghitung bahwa sekitar 29 Bitcoin yang diambil setara dengan 43% dari Bitcoin yang tercantum dalam laporan 10 Desember. Bitquery juga menemukan bahwa jumlah USDT yang diambil melebihi jumlah yang tercantum dalam laporan tersebut, karena sebagian besar USDT yang dicuri masuk selama insiden berlangsung. Saldo mungkin telah berubah dalam 19 hari antara laporan dan insiden, sehingga laporan sebelumnya tidak menunjukkan kondisi bursa saat ini.
+
+!figure:brasil_fact_dec29
+
+## Hal yang dapat dilakukan nasabah sekarang
+
+Nasabah sebaiknya menunggu informasi terbaru melalui saluran resmi bursa dan menghindari pengiriman setoran baru selama akses masih ditangguhkan. Transfer blockchain publik umumnya tidak dapat dibatalkan, jadi waspadailah siapa pun yang menawarkan untuk memulihkan dana curian dengan imbalan pembayaran di muka atau frasa pemulihan dompet.
+
+Bagi orang yang menyimpan kripto di tempat lain, menyimpan dana di bursa hanya sebanyak yang dibutuhkan untuk trading dapat membatasi dampak insiden di bursa. Pembaca di AS yang sedang membandingkan platform dapat meninjau biaya, pilihan penarikan, dan pengaturan keamanan di bursa seperti [Coinbase](REF) sebelum memutuskan tempat menyimpan aset.
+
+!soft: Bacaan terkait: [apa itu dompet kripto, kustodian dan nonkustodian](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) dan [laporan awal Paribu tentang serangan berbantuan AI](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure

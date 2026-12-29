@@ -10349,7 +10349,111 @@ def thumb_korea_dec29():
     return base,credits
 
 
+
+def thumb_cftc_perps_dec29_pm():
+    """Coral court order with courthouse; separate olive scales-of-justice thumbnail."""
+    coral=(255,153,126); ink=(73,30,39); paper=(255,249,235); red=(190,42,48); white=(255,255,255)
+    credits={"kind":"illustration","sources":[{"title":"S.D.N.Y.: Capital Markets Alliance Association v. CFTC, Opinion and Order","license":"Facts cited","url":"https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"}],
+             "note":"Editorial illustration by PlainBTC; no logos or photos."}
+    base=gradient_bg(top=(255,177,143),bottom=coral); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    if S==1.0:
+        bg=(77,83,38); light=(239,235,207); gold=(248,202,104)
+        d.rectangle([0,0,640,360],fill=bg)
+        d.ellipse([180,35,460,315],fill=(91,98,46))
+        d.line([(320,55),(320,270)],fill=light,width=9)
+        d.line([(145,108),(495,80)],fill=light,width=8)
+        d.ellipse([308,43,332,67],fill=gold)
+        d.polygon([(292,264),(348,264),(365,278),(275,278)],fill=light)
+        for cx,top,bottom in [(160,107,211),(480,82,187)]:
+            d.line([(cx,top),(cx-65,bottom),(cx+65,bottom),(cx,top)],fill=light,width=3)
+            d.chord([cx-76,bottom-35,cx+76,bottom+35],start=0,end=180,fill=gold)
+        t(160,290,"CFTC",32,light,a="mm")
+        t(480,290,"SEC",32,light,a="mm")
+        t(320,335,"Source: U.S. District Court, S.D.N.Y.",11,light,b=False,a="mm")
+        return base,credits
+
+    # courthouse on the right
+    cx=486
+    d.polygon([(cx,54),(365,119),(607,119)],fill=ink)
+    d.rectangle([365,124,607,139],fill=ink)
+    for j in range(5):
+        x=382+j*47
+        d.rectangle([x,145,x+22,260],fill=paper)
+        d.rectangle([x-5,141,x+27,150],fill=paper)
+        d.rectangle([x-5,255,x+27,264],fill=paper)
+    d.rectangle([365,265,607,279],fill=ink)
+    d.rectangle([352,280,620,294],fill=ink)
+    # order paper
+    d.rounded_rectangle([37,37,379,307],radius=5,fill=(222,112,91))
+    d.rectangle([29,29,370,299],fill=paper)
+    t(49,46,"S.D.N.Y.  /  DEC. 29, 2026",13,ink)
+    t(49,75,"Stock perpetuals",32,ink,width=303)
+    t(49,114,"CFTC approvals",32,ink,width=303)
+    d.rounded_rectangle([49,165,229,218],radius=5,outline=red,width=4)
+    t(139,191,"STAYED",35,red,a="mm")
+    for j,s in enumerate(["Kalshi","Coinbase","Bitnomial"]):
+        x=49+j*103
+        d.rounded_rectangle([x,243,x+94,273],radius=15,fill=(255,226,211))
+        t(x+47,258,s,15,ink,a="mm",width=87)
+    t(30,326,"Source: U.S. District Court, S.D.N.Y.",11,ink,b=False)
+    t(610,326,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_brasil_dec29_pm():
+    """Bright yellow and Brazilian-green fund flow; separate charcoal wallet-network thumbnail."""
+    yellow=(255,211,69); green=(0,124,86); dark=(0,69,55); white=(255,253,240); pink=(239,83,91)
+    credits={"kind":"chart","sources":[{"title":"Bitquery: Brasil Bitcoin hack investigation","license":"Facts cited","url":"https://bitquery.io/investigations/brasil-bitcoin-hack"}],
+             "note":"Editorial chart by PlainBTC from Bitquery data."}
+    base=gradient_bg(top=(255,221,99),bottom=yellow); d=Draw(base)
+    def t(x,y,s,size,c=dark,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+
+    def wallet(x,y,w,h,body,detail):
+        d.rounded_rectangle([x,y,x+w,y+h],radius=w*.12,fill=body)
+        d.rounded_rectangle([x+w*.62,y+h*.34,x+w*1.04,y+h*.68],radius=w*.06,fill=detail)
+        rr=w*.035
+        d.ellipse([x+w*.76-rr,y+h*.51-rr,x+w*.76+rr,y+h*.51+rr],fill=body)
+
+    if S==1.0:
+        bg=(46,39,43); cream=(255,240,211); orange=(255,128,85)
+        d.rectangle([0,0,640,360],fill=bg)
+        for rr in [70,115,160,205]:
+            d.ellipse([175-rr,174-rr,175+rr,174+rr],outline=(66,55,57),width=2)
+        chains=[("Ethereum",440,49),("Bitcoin",535,125),("Tron",440,216),("Solana",535,291)]
+        for name,x,y in chains:
+            d.line([(255,174),(x-85,y)],fill=orange,width=3)
+        wallet(91,111,174,126,cream,orange)
+        for name,x,y in chains:
+            d.rounded_rectangle([x-85,y-22,x+85,y+22],radius=22,fill=(78,60,61),outline=orange,width=2)
+            t(x,y,name,19,cream,a="mm",width=155)
+        t(320,338,"Affected networks (selection)  /  Bitquery",11,cream,b=False,a="mm")
+        return base,credits
+
+    # Green diamond inspired by Brazilian colors
+    d.polygon([(478,25),(650,171),(478,315),(306,171)],fill=green)
+    wallet(385,111,170,120,white,pink)
+    d.line([(535,97),(580,66)],fill=white,width=6)
+    d.polygon([(588,59),(558,65),(579,88)],fill=white)
+    d.rounded_rectangle([395,250,561,283],radius=16,fill=dark)
+    t(478,266,"PLATFORM PAUSED",15,white,a="mm",width=154)
+
+    t(30,28,"BRASIL BITCOIN  /  DEC. 29, 2026",14,dark)
+    t(28,62,"~$6.6M",67,dark,width=320)
+    t(30,137,"Estimated theft",24,dark,b=False)
+    d.rounded_rectangle([30,192,347,274],radius=12,fill=white)
+    t(45,203,"~$3.9M",28,green)
+    t(45,239,"arrived after the theft began",14,dark,b=False,width=290)
+    t(30,326,"Source: Bitquery, Dec. 29, 2026",11,dark,b=False)
+    t(610,326,"PLAINBTC.COM",11,dark,a="ra")
+    return base,credits
 BUILDERS = {
+    "judge-stays-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial-dec-2026": thumb_cftc_perps_dec29_pm,
+    "brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026": thumb_brasil_dec29_pm,
     "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026": thumb_etf_dec29,
     "south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026": thumb_korea_dec29,
     "nomura-sells-laser-digital-marex-institutional-crypto-dec-2026": thumb_nomura_laser_digital_dec28,

@@ -1,0 +1,54 @@
+title: Brasil Bitcoin suspend l'accès à sa plateforme après un vol présumé estimé à 6,6 millions de dollars
+page_title: Brasil Bitcoin suspend sa plateforme après un vol présumé de 6,6 millions de dollars
+description: La plateforme brésilienne Brasil Bitcoin a temporairement suspendu l'accès à son service le 29 décembre 2026. Bitquery estime à 6,6 millions de dollars le montant dérobé, provenant en grande partie de nouveaux dépôts.
+og_description: Des chercheurs spécialisés dans la blockchain estiment que 6,6 à 6,7 millions de dollars ont quitté les portefeuilles de Brasil Bitcoin le 29 décembre. La plateforme a confirmé un incident de sécurité, mais pas le montant des pertes.
+label: Sécurité
+summary: Brasil Bitcoin a suspendu l'accès à sa plateforme après un incident de sécurité touchant ses portefeuilles. Les chercheurs estiment les pertes entre 6,6 et 6,7 millions de dollars, et la plateforme n'a confirmé aucun chiffre.
+===
+
+La plateforme brésilienne de cryptomonnaies Brasil Bitcoin a temporairement suspendu l'accès à son service le mardi 29 décembre 2026, après avoir constaté un incident de sécurité concernant des portefeuilles de cryptomonnaies. La société d'analyse de blockchain [Bitquery](L1) estime qu'environ 6,6 millions de dollars ont été dérobés en à peu près deux heures, et qu'une grande partie de cet argent est arrivée sur la plateforme après le début du vol.
+
+Dans un communiqué rapporté par [Estadão](L2), la plateforme a indiqué qu'elle enquêtait et retraçait les actifs avec des partenaires du secteur et les autorités. Elle a précisé que la suspension était une mesure préventive. Selon [Cointelegraph](L3), Brasil Bitcoin n'a pas confirmé l'ampleur des pertes.
+
+!takeaways
+- Bitquery a recensé environ 6,6 millions de dollars dérobés sur huit blockchains. Scam Sniffer a ensuite estimé le montant à 6,7 millions de dollars sur 15 blockchains.
+- Selon Bitquery, environ 3,9 millions de dollars des fonds volés sont arrivés dans les portefeuilles de la plateforme après le début de l'incident.
+- On ignore encore comment les portefeuilles ont été compromis et si la plateforme peut couvrir les pertes.
+
+## Le déroulement des transferts
+
+Les transferts suspects ont commencé vers 8 h 15 UTC (2 h 15, heure du Centre des États-Unis) par un paiement test de 10 dollars, rapporte Bitquery. D'autres petits paiements ont suivi en moins d'une minute. Une première vague a ensuite retiré environ 2,6 millions de dollars de portefeuilles sur huit blockchains : Ethereum, Bitcoin, Tron, XRP Ledger, Solana, Base, Polygon et BNB Chain.
+
+Par la suite, de nouveaux fonds ont continué d'arriver dans les mêmes portefeuilles et ont eux aussi été dérobés. Bitquery a identifié 22 dépôts de 10 000 dollars ou plus, arrivés après la première vague et volés. Douze de ces 22 dépôts ont disparu en moins d'une minute.
+
+La société de sécurité Scam Sniffer a publié la première alerte publique 28 minutes après le paiement test initial, et SlowMist l'a suivie trois minutes plus tard. Selon Bitquery, environ 2,5 millions de dollars ont encore quitté la plateforme après cette première alerte. La société a indiqué ne pas pouvoir déterminer ce qui avait déclenché la poursuite des transferts entrants.
+
+!figure:brasil_chart_dec29
+
+## Où sont allés les fonds
+
+Bitquery a constaté que la quasi-totalité des actifs, à l'exception du Bitcoin, avait été convertie en Ether par l'intermédiaire de services d'échange et de ponts, qui transfèrent des actifs entre blockchains. Tether, l'émetteur du stablecoin USDT, peut geler ses jetons dans un portefeuille, alors qu'aucune entreprise ne dispose du même pouvoir sur le Bitcoin ou l'Ether.
+
+Lorsque Bitquery a vérifié ses données, à 13 h 26 UTC pour Ethereum et à 13 h 42 UTC pour Bitcoin, la société a retrouvé environ 6,5 millions de dollars dans six portefeuilles, dont cinq sur Ethereum et un sur Bitcoin. Elle n'a constaté aucune sortie de ces portefeuilles entre 10 h 20 UTC et ces vérifications. Il s'agit d'un instantané pris plus tôt dans la journée, et les fonds ont pu être déplacés depuis. Les données de la blockchain ne permettent pas d'identifier l'auteur du vol.
+
+!mid_cta
+
+## Des questions antérieures sur les réserves
+
+L'incident est survenu moins de trois semaines après la publication, le 10 décembre, du premier rapport de preuve des réserves de Brasil Bitcoin. Ce type de rapport compare les actifs détenus par une plateforme à ce qu'elle doit à ses clients. Selon Cointelegraph, citant le média local Finsiders, un tribunal de São Paulo avait ordonné cette publication le 30 novembre, dans le cadre d'un différend entre les actionnaires de la plateforme.
+
+Bitquery a calculé que les quelque 29 bitcoins dérobés représentaient 43 % des bitcoins mentionnés dans le rapport du 10 décembre. Bitquery a également constaté que la quantité d'USDT dérobée dépassait celle indiquée dans ce rapport, car la majeure partie des USDT volés était arrivée pendant l'incident lui-même. Les soldes ont pu changer au cours des 19 jours séparant le rapport de l'incident : ce rapport antérieur ne reflète donc pas la situation actuelle de la plateforme.
+
+!figure:brasil_fact_dec29
+
+## Ce que les clients peuvent faire maintenant
+
+Les clients devraient attendre les informations diffusées par les canaux officiels de la plateforme et éviter d'envoyer de nouveaux dépôts tant que l'accès reste suspendu. Les transferts sur les blockchains publiques sont généralement irréversibles. Il faut donc se méfier de toute personne qui propose de récupérer des fonds volés en échange d'un paiement anticipé ou de la phrase de récupération d'un portefeuille.
+
+Pour les personnes qui conservent leurs cryptomonnaies ailleurs, ne garder sur une plateforme que le montant nécessaire aux transactions peut limiter l'exposition à un incident sur cette plateforme. Les lecteurs américains qui comparent des plateformes peuvent examiner les frais, les possibilités de retrait et les paramètres de sécurité de services comme [Coinbase](REF) avant de décider où conserver leurs actifs.
+
+!soft: À lire aussi : [qu'est-ce qu'un portefeuille de cryptomonnaies, avec ou sans conservation par un tiers](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) et [rapport préliminaire de Paribu sur une attaque assistée par l'IA](/articles/paribu-preliminary-report-ai-assisted-attack-third-party-security-tool-dec-2026).
+
+!end_cta
+
+!disclosure
