@@ -10133,7 +10133,110 @@ def thumb_vietnam_scex_dec28():
     ], "note": "Editorial ivory license-certificate card by PlainBTC from cited reports; no logos or photos."}
 
 
+
+def thumb_nomura_laser_digital_dec28():
+    """Warm coral and brown transfer diagram; the smaller homepage card uses a simplified composition."""
+    brown = (74, 30, 28); coral = (224, 100, 72); peach = (255, 236, 218); yellow = (255, 207, 112)
+    ink = (70, 42, 36); mut = (124, 82, 68)
+    base = gradient_bg(top=(255, 241, 226), bottom=(255, 222, 197))
+    d = Draw(base)
+    d.ellipse([500, -110, 740, 130], fill=(255, 211, 174))
+    d.ellipse([-100, 270, 110, 480], fill=(252, 207, 177))
+    credits = {"kind": "diagram", "sources": [
+        {"title": "Nomura Holdings: Regarding the transfer of Laser Digital to Marex", "license": "Facts cited", "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html"},
+        {"title": "Marex Group: Marex agrees to acquire Laser Digital", "license": "Facts cited", "url": "https://www.globenewswire.com/news-release/2026/12/28/3427587/0/en/marex-agrees-to-acquire-institutional-digital-asset-platform-laser-digital-to-expand-its-prime-services-offering.html"},
+    ], "note": "Editorial coral and brown ownership diagram by PlainBTC; text wordmarks only, no logos or photos."}
+    if S == 1.0:
+        d.rounded_rectangle([22, 22, 618, 338], radius=22, fill=brown)
+        d.text((48, 45), "NOMURA", font=font(FONT_B, 25), fill=peach)
+        d.text((592, 45), "MAREX", font=font(FONT_B, 25), fill=yellow, anchor="ra")
+        d.text((320, 100), "100%", font=font(FONT_B, 112), fill=(255, 245, 232), anchor="ma")
+        d.text((320, 226), "LASER DIGITAL", font=font(FONT_B, 30), fill=yellow, anchor="ma")
+        d.line([(52, 285), (570, 285)], fill=coral, width=6)
+        d.polygon([(590, 285), (560, 269), (560, 301)], fill=coral)
+        return base, credits
+
+    d.text((26, 22), "NOMURA  /  LASER DIGITAL  /  MAREX", font=font(FONT_B, 12), fill=brown)
+    d.text((614, 22), "DEC. 28, 2026", font=font(FONT_B, 11), fill=mut, anchor="ra")
+    d.text((26, 48), "A full change of ownership", font=font(FONT_B, 30), fill=brown)
+
+    d.rounded_rectangle([26, 112, 192, 260], radius=16, fill=(255, 250, 243), outline=brown, width=2)
+    d.text((109, 130), "SELLER", font=font(FONT_B, 10), fill=mut, anchor="ma")
+    d.text((109, 158), "Nomura", font=font(FONT_B, 30), fill=brown, anchor="ma")
+    d.text((109, 204), "Launched Laser Digital", font=font(FONT_R, 11), fill=ink, anchor="ma")
+    d.text((109, 220), "in 2022", font=font(FONT_R, 11), fill=ink, anchor="ma")
+
+    d.rounded_rectangle([224, 98, 416, 274], radius=76, fill=brown)
+    d.text((320, 126), "100%", font=font(FONT_B, 52), fill=yellow, anchor="ma")
+    d.text((320, 190), "Laser Digital", font=font(FONT_B, 21), fill=(255, 250, 243), anchor="ma")
+    d.text((320, 222), "More than 100 clients", font=font(FONT_R, 11), fill=peach, anchor="ma")
+
+    d.rounded_rectangle([448, 112, 614, 260], radius=16, fill=coral)
+    d.text((531, 130), "BUYER", font=font(FONT_B, 10), fill=(255, 240, 225), anchor="ma")
+    d.text((531, 158), "Marex", font=font(FONT_B, 30), fill=(255, 255, 255), anchor="ma")
+    d.text((531, 204), "Nasdaq: MRX", font=font(FONT_R, 11), fill=(255, 245, 235), anchor="ma")
+    d.text((531, 220), "Prime services", font=font(FONT_R, 11), fill=(255, 245, 235), anchor="ma")
+    for a, b in [(196, 220), (420, 444)]:
+        d.line([(a, 186), (b - 7, 186)], fill=brown, width=3)
+        d.polygon([(b, 186), (b - 10, 179), (b - 10, 193)], fill=brown)
+
+    d.rounded_rectangle([26, 290, 614, 318], radius=8, fill=(255, 249, 240))
+    d.text((320, 304), "Pending regulatory approval   |   Expected close: first half of 2027   |   Price not disclosed", font=font(FONT_B, 10), fill=brown, anchor="mm")
+    d.text((26, 331), "PLAINBTC.COM", font=font(FONT_B, 8), fill=mut)
+    d.text((614, 331), "Sources: Nomura Holdings, Marex Group", font=font(FONT_R, 8), fill=mut, anchor="ra")
+    return base, credits
+
+
+def thumb_aave_kelp_dec28():
+    """Burgundy and lime bar chart of BlockPinned's estimate of Aave DAO wallets before and after payment."""
+    bg = (91, 24, 61); dark = (65, 15, 44); lime = (218, 242, 111); pink = (255, 183, 194); white = (255, 246, 242)
+    base = gradient_bg(top=bg, bottom=dark)
+    d = Draw(base)
+    credits = {"kind": "chart", "sources": [
+        {"title": "Aave Governance Forum: Closing the WETH Deficit on Aave V3 Ethereum Core", "license": "Facts cited", "url": "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798"},
+        {"title": "Cointelegraph: Aave approves up to $63M to settle Kelp exploit debt on Ethereum", "license": "Facts cited", "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"},
+    ], "note": "Editorial burgundy and lime chart by PlainBTC using BlockPinned's Dec. 26, 2026 estimate; no logos or photos."}
+    if S == 1.0:
+        d.rectangle([0, 0, 330, 360], fill=lime)
+        d.text((28, 34), "AAVE DAO", font=font(FONT_B, 22), fill=dark)
+        d.text((28, 115), "99.18%", font=font(FONT_B, 66), fill=dark)
+        d.text((30, 200), "of votes in favor", font=font(FONT_B, 22), fill=dark)
+        d.text((30, 296), "Vote on Dec. 26, 2026", font=font(FONT_R, 15), fill=bg)
+        d.text((485, 60), "UP TO", font=font(FONT_B, 18), fill=pink, anchor="ma")
+        d.text((485, 112), "39,639", font=font(FONT_B, 55), fill=white, anchor="ma")
+        d.text((485, 178), "ETH", font=font(FONT_B, 55), fill=lime, anchor="ma")
+        for i in range(3):
+            y = 265 + i * 17
+            d.ellipse([420, y, 550, y + 30], fill=pink if i == 2 else bg, outline=pink, width=3)
+        return base, credits
+
+    d.text((26, 22), "AAVE DAO  /  APPROVED DEC. 26, 2026", font=font(FONT_B, 12), fill=lime)
+    d.text((26, 47), "Up to 39,639 ETH for the Kelp recovery", font=font(FONT_B, 24), fill=white)
+    d.rounded_rectangle([26, 99, 222, 296], radius=14, fill=lime)
+    d.text((124, 124), "CONTRIBUTION", font=font(FONT_B, 11), fill=dark, anchor="ma")
+    d.text((124, 151), "$63M", font=font(FONT_B, 52), fill=dark, anchor="ma")
+    d.text((124, 216), "maximum, approximate", font=font(FONT_R, 11), fill=dark, anchor="ma")
+    d.line([(46, 241), (202, 241)], fill=(160, 184, 65), width=1)
+    d.text((124, 256), "99.18% voted in favor", font=font(FONT_B, 12), fill=dark, anchor="ma")
+
+    d.text((246, 101), "DAO wallets excluding AAVE tokens (estimate)", font=font(FONT_B, 12), fill=white)
+    rows = [("Before the contribution", "$94M", 94, pink), ("After the contribution", "$31M", 31, lime)]
+    for i, (lab, val, n, col) in enumerate(rows):
+        y = 133 + i * 74
+        d.text((246, y), lab, font=font(FONT_R, 12), fill=white)
+        w = 278 * n / 94
+        d.rounded_rectangle([246, y + 21, 246 + w, y + 53], radius=5, fill=col)
+        d.text((258 + w, y + 37), val, font=font(FONT_B, 20), fill=white, anchor="lm")
+    d.text((246, 285), "Some assets excluded; prices as of Dec. 26, 2026", font=font(FONT_R, 9), fill=pink)
+    d.text((26, 312), "Separate technical proposal still needed to clear the 52,964 WETH deficit on Ethereum Core", font=font(FONT_B, 10), fill=white)
+    d.text((26, 332), "PLAINBTC.COM", font=font(FONT_B, 8), fill=pink)
+    d.text((614, 332), "Sources: Aave Governance Forum (TokenLogic, BlockPinned), Cointelegraph", font=font(FONT_R, 8), fill=pink, anchor="ra")
+    return base, credits
+
+
 BUILDERS = {
+    "nomura-sells-laser-digital-marex-institutional-crypto-dec-2026": thumb_nomura_laser_digital_dec28,
+    "aave-approves-up-to-63-million-kelp-exploit-debt-dec-2026": thumb_aave_kelp_dec28,
     "bitmine-buys-back-27-million-stock-eth-holdings-6-117-million-dec-2026": thumb_bitmine_buyback_dec28,
     "vietnam-grants-first-crypto-exchange-license-scex-dec-2026": thumb_vietnam_scex_dec28,
     "mt-gox-moves-34358-bitcoin-1-66-billion-fresh-wallets-six-month-pause-dec-2026": thumb_mt_gox_dec28,
