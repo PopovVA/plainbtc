@@ -1,0 +1,64 @@
+[
+  {
+    "id": "eth_slashing_fact_dec29",
+    "src": "/assets/img/ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026/fact-ethereum-aggregate-slashing-dec29-2026.webp",
+    "file": "fact-ethereum-aggregate-slashing-dec29-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "alt": {
+      "en": "Fact card explaining that one forged proof could affect up to 131,072 Ethereum validators if BLS signatures weakened.",
+      "es": "Tarjeta informativa que explica que una sola prueba falsificada podría afectar a hasta 131,072 validadores de Ethereum si las firmas BLS se debilitaran.",
+      "pt": "Cartão informativo explicando que uma única prova falsificada poderia afetar até 131.072 validadores do Ethereum se as assinaturas BLS se enfraquecessem.",
+      "fr": "Fiche explicative montrant qu'une seule preuve falsifiée pourrait toucher jusqu'à 131 072 validateurs Ethereum si les signatures BLS s'affaiblissaient.",
+      "de": "Infokarte, die erklärt, dass ein einziger gefälschter Nachweis bis zu 131.072 Ethereum-Validatoren betreffen könnte, wenn BLS-Signaturen geschwächt würden.",
+      "ru": "Информационная карточка о том, что одно поддельное доказательство могло бы затронуть до 131 072 валидаторов Ethereum в случае ослабления подписей BLS.",
+      "tr": "BLS imzalarının zayıflaması durumunda tek bir sahte kanıtın 131.072'ye kadar Ethereum doğrulayıcısını etkileyebileceğini açıklayan bilgi kartı.",
+      "id": "Kartu fakta yang menjelaskan bahwa satu bukti palsu dapat memengaruhi hingga 131.072 validator Ethereum jika tanda tangan BLS melemah.",
+      "ja": "BLS署名が弱体化した場合、1件の偽造された証拠で最大131,072のイーサリアムのバリデーターが影響を受ける可能性を説明する図。",
+      "ko": "BLS 서명이 약화될 경우 위조된 증거 하나로 최대 131,072개의 이더리움 검증자가 영향을 받을 수 있음을 설명하는 정보 카드."
+    },
+    "caption": {
+      "en": "The potential risk described in Ethereum's upgrade proposal. Graphic: PlainBTC. Source: EIP-8560.",
+      "es": "El riesgo potencial descrito en la propuesta de actualización de Ethereum. Gráfico: PlainBTC. Fuente: EIP-8560.",
+      "pt": "O risco potencial descrito na proposta de atualização do Ethereum. Gráfico: PlainBTC. Fonte: EIP-8560.",
+      "fr": "Le risque potentiel décrit dans la proposition de mise à jour d'Ethereum. Graphique : PlainBTC. Source : EIP-8560.",
+      "de": "Das im Ethereum-Upgrade-Vorschlag beschriebene mögliche Risiko. Grafik: PlainBTC. Quelle: EIP-8560.",
+      "ru": "Потенциальный риск, описанный в предложении по обновлению Ethereum. Графика: PlainBTC. Источник: EIP-8560.",
+      "tr": "Ethereum güncelleme önerisinde açıklanan olası risk. Grafik: PlainBTC. Kaynak: EIP-8560.",
+      "id": "Risiko potensial yang dijelaskan dalam proposal peningkatan Ethereum. Grafik: PlainBTC. Sumber: EIP-8560.",
+      "ja": "イーサリアムのアップグレード提案で説明されている潜在的なリスク。図：PlainBTC。出典：EIP-8560。",
+      "ko": "이더리움 업그레이드 제안에 설명된 잠재적 위험. 그래픽: PlainBTC. 출처: EIP-8560."
+    }
+  },
+  {
+    "id": "eth_slashing_rules_dec29",
+    "src": "/assets/img/ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026/rules-ethereum-slashing-pause-dec29-2026.webp",
+    "file": "rules-ethereum-slashing-pause-dec29-2026.webp",
+    "w": 1200,
+    "h": 630,
+    "alt": {
+      "en": "Comparison showing automatic attester slashing paused from Jan. 7, 2027, while proposer slashing and slashing protection remain in effect.",
+      "es": "Comparación que muestra la pausa del slashing automático por votos desde el 7 de enero de 2027, mientras se mantienen el slashing de proponentes y la protección contra el slashing.",
+      "pt": "Comparação mostrando o slashing automático por votos suspenso a partir de 7 de janeiro de 2027, enquanto o slashing de proponentes e a proteção contra slashing continuam em vigor.",
+      "fr": "Comparaison montrant la suspension du slashing automatique lié aux votes à partir du 7 janvier 2027, tandis que le slashing des proposeurs et la protection contre le slashing restent en vigueur.",
+      "de": "Vergleich: Automatisches Slashing wegen Abstimmungen wird ab dem 7. Januar 2027 ausgesetzt, während das Slashing von Blockvorschlägern und der Schutz vor Slashing bestehen bleiben.",
+      "ru": "Сравнение: автоматический слэшинг за голосование приостанавливается с 7 января 2027 года, а слэшинг предлагающих блоки валидаторов и защита от слэшинга сохраняются.",
+      "tr": "Oylara ilişkin otomatik slashing'in 7 Ocak 2027'den itibaren durdurulacağını, blok önerenlere yönelik slashing ile slashing korumasının devam edeceğini gösteren karşılaştırma.",
+      "id": "Perbandingan yang menunjukkan slashing otomatis atas suara validator dihentikan sementara mulai 7 Januari 2027, sedangkan slashing pengusul blok dan perlindungan slashing tetap berlaku.",
+      "ja": "2027年1月7日からアテスターの自動スラッシングが停止される一方、ブロック提案者のスラッシングとスラッシング保護は維持されることを示す比較図。",
+      "ko": "2027년 1월 7일부터 검증 투표에 대한 자동 슬래싱은 중단되지만 블록 제안자 슬래싱과 슬래싱 보호는 유지됨을 보여주는 비교 그림."
+    },
+    "caption": {
+      "en": "Which Ethereum validator rules change on Jan. 7. Graphic: PlainBTC. Source: Ethereum Foundation, Dec. 29, 2026.",
+      "es": "Qué reglas para validadores de Ethereum cambian el 7 de enero. Gráfico: PlainBTC. Fuente: Fundación Ethereum, 29 de diciembre de 2026.",
+      "pt": "Quais regras para validadores do Ethereum mudam em 7 de janeiro. Gráfico: PlainBTC. Fonte: Fundação Ethereum, 29 de dezembro de 2026.",
+      "fr": "Les règles des validateurs Ethereum qui changent le 7 janvier. Graphique : PlainBTC. Source : Fondation Ethereum, 29 décembre 2026.",
+      "de": "Welche Regeln für Ethereum-Validatoren sich am 7. Januar ändern. Grafik: PlainBTC. Quelle: Ethereum Foundation, 29. Dezember 2026.",
+      "ru": "Какие правила для валидаторов Ethereum изменятся 7 января. Графика: PlainBTC. Источник: Фонд Ethereum, 29 декабря 2026 года.",
+      "tr": "7 Ocak'ta değişen Ethereum doğrulayıcı kuralları. Grafik: PlainBTC. Kaynak: Ethereum Foundation, 29 Aralık 2026.",
+      "id": "Aturan validator Ethereum yang berubah pada 7 Januari. Grafik: PlainBTC. Sumber: Ethereum Foundation, 29 Desember 2026.",
+      "ja": "1月7日に変わるイーサリアムのバリデーター規則。図：PlainBTC。出典：イーサリアム財団、2026年12月29日。",
+      "ko": "1월 7일 변경되는 이더리움 검증자 규칙. 그래픽: PlainBTC. 출처: 이더리움 재단, 2026년 12월 29일."
+    }
+  }
+]

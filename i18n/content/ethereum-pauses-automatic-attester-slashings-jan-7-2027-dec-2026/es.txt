@@ -1,0 +1,56 @@
+title: Ethereum pausará el 7 de enero de 2027 las penalizaciones automáticas por votos contradictorios de validadores
+page_title: Ethereum pausará el slashing automático de validadores el 7 de enero
+description: Ethereum suspenderá temporalmente las penalizaciones automáticas por votos contradictorios de validadores desde el 7 de enero de 2027, como precaución durante su transición a firmas poscuánticas.
+og_description: La Fundación Ethereum pide a los operadores de nodos y validadores que actualicen su software de consenso antes del 7 de enero. Los usuarios comunes no necesitan hacer nada.
+label: Tecnología
+summary: Ethereum planea una actualización para el 7 de enero de 2027 que pausará las penalizaciones automáticas por votos contradictorios de validadores. La fundación la califica de precaución, y los usuarios comunes no tienen que hacer nada.
+===
+
+Ethereum dejará de penalizar automáticamente a los validadores que firmen votos contradictorios a partir del 7 de enero de 2027, anunció la [Fundación Ethereum](L1) el martes 29 de diciembre de 2026. El cambio entrará en vigor en la red principal a las 06:27:35 UTC, es decir, a las 12:27 a.m. hora estándar del centro de EE. UU. (CST). La fundación describió la medida como una precaución conservadora mientras Ethereum pasa a firmas diseñadas para resistir las computadoras cuánticas.
+
+La penalización se llama slashing: la red retira parte del Ether (ETH) que un validador tiene bloqueado, o en staking, y lo obliga a salir. La fundación citó conversaciones entre los desarrolladores principales sobre cómo proteger a los validadores si las firmas digitales que utilizan, conocidas como firmas BLS, llegaran a debilitarse. Los futuros modelos avanzados de IA podrían servir para falsificar esas firmas y provocar que muchos validadores honestos fueran penalizados al mismo tiempo. El anuncio describe un riesgo potencial, no un ataque reportado.
+
+!takeaways
+- Desde el 7 de enero de 2027, los nodos actualizados rechazarán los bloques que contengan penalizaciones automáticas de validadores por sus votos. Se mantienen las penalizaciones para los validadores que propongan bloques contradictorios.
+- Según la especificación de la actualización, una sola prueba falsificada podría afectar a hasta 131,072 validadores si no se aplicara el cambio.
+- Los operadores de nodos y validadores deben actualizar su software de consenso. La fundación afirma que nadie más necesita hacer nada.
+
+## Cómo una firma falsificada podría afectar a muchos validadores
+
+Los validadores de Ethereum tienen dos tareas principales. Algunos son elegidos para proponer nuevos bloques, mientras que otros votan para confirmarlos. Estos votos se denominan atestaciones. Ethereum puede combinar las firmas BLS de muchas atestaciones en una sola firma agregada, lo que ahorra espacio y hace más eficiente la verificación.
+
+Según la [propuesta de mejora de Ethereum (EIP) 8560](L2), un atacante que recuperara la clave privada correspondiente a una firma agregada podría firmar dos votos contradictorios en nombre de todo el grupo. La especificación indica que una atestación puede incluir hasta 131,072 validadores. Si se penalizara con slashing más de un tercio de todo el ETH en staking, Ethereum ya no podría finalizar transacciones, es decir, llegar al punto en que estas se consideran irreversibles.
+
+!figure:eth_slashing_fact_dec29
+
+## Qué cambia y qué se mantiene
+
+Una vez activo el cambio, los nodos actualizados no aceptarán ni retransmitirán las penalizaciones automáticas por votos, y rechazarán cualquier bloque que las contenga. Seguirán vigentes las penalizaciones por proponer dos bloques diferentes en un mismo intervalo de tiempo, o slot, la unidad básica de tiempo de la red. Los validadores deben seguir respetando las reglas de votación y mantener activada su protección contra el slashing.
+
+La fundación reconoció que la medida implica un sacrificio. Pausar la penalización elimina un incentivo económico para evitar los votos contradictorios. Indicó que no cambia la cantidad de fondos en staking necesaria para finalizar versiones contradictorias de la cadena, y que el proceso de gobernanza de Ethereum aún podría penalizar a un atacante mediante una actualización independiente de la red si fuera necesario.
+
+El cambio es un soft fork, un endurecimiento de las reglas que aplica el software actualizado. Para que funcione de forma segura, deben actualizarse los validadores que representen la mayoría de los fondos en staking.
+
+!mid_cta
+
+## Quién necesita actualizar
+
+Toda persona que opere un nodo de Ethereum debe actualizar el cliente de consenso, el software que sigue la cadena y participa en el acuerdo sobre su estado. Los operadores de validadores deben actualizar tanto su nodo beacon como su cliente validador. Los clientes de ejecución, que procesan transacciones, no necesitan una actualización para este cambio, salvo que incluyan un cliente de consenso integrado.
+
+En la lista de la fundación, seis de ocho clientes de consenso tenían una versión recomendada: Lighthouse, Lodestar, Teku, Nimbus, Prysm y Silver. Las versiones de Grandine y Ethlambda seguían pendientes. Ese mismo día, las redes de prueba Hoodi y Sepolia aplicarán el cambio unos minutos después que la red principal.
+
+Un nodo desactualizado puede seguir sincronizado con la red, pero si propone un bloque que contiene una penalización por votos, los nodos actualizados lo rechazarán y el validador correrá el riesgo de perder su oportunidad de proponer.
+
+!figure:eth_slashing_rules_dec29
+
+## Cuándo volverán las penalizaciones automáticas
+
+Se espera que las penalizaciones automáticas por votos regresen con la actualización Izar, que sustituirá las firmas BLS de los validadores por firmas poscuánticas. La fundación prevé que esto ocurra en el primer trimestre de 2027. Por separado, la actualización Glamsterdam está programada para el 26 de enero de 2027 y requerirá un cliente de ejecución compatible.
+
+Según [Cointelegraph](L3), el cambio no afecta la criptografía que protege las cuentas individuales de los usuarios. Quienes simplemente tienen ETH en una plataforma de intercambio dependen de ella para gestionar el staking que ofrezca. Los lectores que comparan dónde comprar o guardar Ether pueden revisar las comisiones y las condiciones de staking de plataformas como [Coinbase](REF).
+
+!soft: Lecturas relacionadas: [los desarrolladores de Ethereum eligen planes de consenso poscuántico](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) y [Vitalik Buterin propone un nuevo objetivo de seguridad](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

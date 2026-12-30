@@ -1,0 +1,60 @@
+title: Liquidantes da BitMart dizem que fundador não entregou chaves das carteiras, e os dois lados trocam acusações sobre transferências
+page_title: Liquidantes e fundador da BitMart disputam controle das carteiras
+description: Os liquidantes nomeados pela Justiça para a BitMart dizem que o fundador Sheldon Xia não entregou as chaves das carteiras e que ativos foram movimentados sem permissão. Xia culpa a demora dos liquidantes.
+og_description: Os clientes da BitMart ainda não conseguem sacar seus fundos. A disputa pelo controle das carteiras da corretora antecede uma audiência em 20 de janeiro de 2027.
+label: Segurança
+summary: Os liquidantes provisórios da BitMart dizem que o fundador não deu acesso às carteiras e que ativos substanciais foram transferidos sem autorização. O fundador contesta essa versão.
+===
+
+Os liquidantes nomeados pela Justiça para a corretora de criptomoedas BitMart afirmam que o fundador Sheldon Xia não entregou as carteiras, as chaves privadas nem as credenciais de acesso da empresa, e que ativos substanciais foram transferidos sem a permissão deles. Xia, por sua vez, culpou os liquidantes por atrasarem a transferência planejada de ativos para novas carteiras, segundo o [Cointelegraph](L3) na terça-feira, 29 de dezembro de 2026.
+
+Os liquidantes apresentaram sua posição em um [comunicado de 27 de dezembro](L1), assinado pelo liquidante provisório conjunto Richard Murphy. Os clientes da BitMart ainda não conseguem sacar seus fundos. De acordo com o Cointelegraph, os liquidantes não divulgaram o valor total das transferências não autorizadas.
+
+!takeaways
+- Um tribunal das Ilhas Cayman suspendeu os poderes dos diretores da BitMart em 8 de dezembro de 2026 e deu a três liquidantes provisórios o controle da empresa.
+- Os liquidantes dizem que Xia está retendo o acesso às carteiras. Xia afirma que os liquidantes deveriam ter transferido os ativos antes de um suposto roubo.
+- No momento, os clientes não conseguem sacar, e os liquidantes dizem que ainda é cedo para saber quanto será recuperado ou quando.
+
+## Como o tribunal assumiu o controle
+
+Em 24 de novembro de 2026, cinco usuários da BitMart entraram com um pedido no Grande Tribunal das Ilhas Cayman para liquidar a GBM Global Holding Company Limited, controladora da BitMart. O pedido se baseou, em parte, no fato de a BitMart não ter devolvido os ativos dos usuários e em sua divulgação de que uma falha de segurança em dezembro de 2021 reduziu suas reservas em US$ 319,5 milhões, segundo o [comunicado de 14 de dezembro](L2) dos liquidantes.
+
+Em 8 de dezembro, o tribunal nomeou Kenneth Krys, Richard Murphy e Wong Chi Kit como liquidantes provisórios conjuntos. A função deles é proteger ativos e registros e investigar os assuntos da empresa enquanto o tribunal decide sobre o pedido. Os diretores não podem mais agir em nome da empresa sem autorização por escrito dos liquidantes.
+
+O comunicado de 27 de dezembro diz que os advogados da empresa pediram, em 14 de dezembro, o adiamento da entrega das chaves e dos registros. Os liquidantes recusaram.
+
+!figure:bitmart_timeline_dec29
+
+## Versões conflitantes sobre o roubo de dezembro
+
+Xia relatou um suposto roubo em 23 de dezembro. Segundo os liquidantes, ele disse que o incidente começou às 7h34, mas só os avisou às 22h17. Até então, afirmaram, eles já haviam tomado medidas próprias para preservar os ativos e pedido ajuda urgente a plataformas como Hyperliquid e Wagyu.
+
+Xia argumentou que a migração para novas carteiras deveria ter ocorrido na semana anterior e que, se tivesse sido concluída antes, "teria evitado completamente o recente ataque", informou o Cointelegraph. Os liquidantes responderam que o próprio lado de Xia havia tentado adiar a entrega.
+
+No mesmo comunicado, os liquidantes disseram que, após uma falha de segurança anterior em 2 de novembro, Xia havia mencionado publicamente a saída de funcionários das áreas técnica e de segurança. Em 24 de novembro, ele se descreveu como a única pessoa restante para coordenar divulgações e preservar ativos.
+
+!mid_cta
+
+## Transferências encontradas em blockchains públicas
+
+O Cointelegraph examinou registros públicos de blockchain e constatou que uma carteira não identificada começou a receber ativos diretamente de carteiras da BitMart já em 11 de dezembro, incluindo 117.443 PYUSD e 75.608 USDD. Em 23 de dezembro, outra carteira não identificada recebeu aproximadamente US$ 672 mil em tokens de endereços ligados à BitMart na Ethereum, além de mais de 300 transferências de tokens na BNB Chain.
+
+Essa segunda carteira depositou depois aproximadamente US$ 1,43 milhão na Hyperliquid, comprando um token lastreado na criptomoeda de privacidade Monero, informou o Cointelegraph. A carteira que começou a receber ativos em 11 de dezembro tinha aproximadamente US$ 8,8 milhões na segunda-feira. O Cointelegraph não encontrou transferências diretas entre as duas carteiras e disse que não estava claro quem as controla nem se as transferências anteriores faziam parte da migração planejada pela BitMart.
+
+Separadamente, a empresa de tokenização Brickken afirmou que seus tokens BKN foram transferidos e vendidos por 71.036 USDT sem autorização.
+
+!figure:bitmart_status_dec29
+
+## O que os clientes da BitMart podem fazer
+
+Os liquidantes devem apresentar um relatório preliminar ao tribunal em 6 de janeiro de 2027. A audiência sobre o pedido de liquidação está marcada para 20 de janeiro de 2027. Segundo o [site oficial dos liquidantes](L4), os saques estão indisponíveis no momento, e ainda é cedo para dizer quanto será recuperado ou quando.
+
+Nenhum processo de habilitação de créditos começou, e não há prazo definido para apresentar pedidos. Os liquidantes recomendam que os clientes guardem registros dos dados da conta, saldos, depósitos e saques. Eles alertam que nunca pedirão senhas, chaves privadas, frases de recuperação ou pagamentos, e que qualquer outro site ou mensagem que prometa recuperar fundos deve ser tratado como golpe.
+
+O caso ilustra o risco de deixar fundos com uma empresa que controla as chaves privadas. Leitores dos EUA que estejam escolhendo uma corretora para comprar criptomoedas podem comparar opções de saque, recursos de segurança e políticas de custódia em plataformas como a [Coinbase](REF). Transferir moedas para uma carteira pessoal dá controle ao proprietário, junto com total responsabilidade por manter as chaves seguras.
+
+!soft: Leia também: [carteiras de criptomoedas com custódia e autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) e [Brasil Bitcoin suspende plataforma após suspeita de roubo](/articles/brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,56 @@
+title: Ethereum suspendra le 7 janvier 2027 les sanctions automatiques contre les votes contradictoires des validateurs
+page_title: Ethereum suspend le slashing automatique des validateurs le 7 janvier
+description: Ethereum suspendra temporairement les sanctions automatiques visant les votes contradictoires des validateurs à partir du 7 janvier 2027, par précaution pendant sa transition vers des signatures post-quantiques.
+og_description: La Fondation Ethereum demande aux opérateurs de nœuds et de validateurs de mettre à jour leur logiciel de consensus avant le 7 janvier. Les utilisateurs ordinaires n'ont rien à faire.
+label: Technologie
+summary: Ethereum prévoit le 7 janvier 2027 une mise à jour qui suspend les sanctions automatiques contre les votes contradictoires des validateurs. La fondation parle d'une mesure de précaution, et les utilisateurs ordinaires n'ont rien à faire.
+===
+
+Ethereum cessera temporairement de sanctionner automatiquement les validateurs qui signent des votes contradictoires à partir du 7 janvier 2027, a annoncé la [Fondation Ethereum](L1) le mardi 29 décembre 2026. Le changement entrera en vigueur sur le réseau principal à 06:27:35 UTC, soit 00:27, heure normale du centre des États-Unis (CST). La fondation présente cette mesure comme une précaution de sécurité, le temps qu'Ethereum adopte des signatures conçues pour résister aux ordinateurs quantiques.
+
+Cette sanction s'appelle le slashing : le réseau confisque une partie des Ether (ETH) qu'un validateur a immobilisés en staking et l'oblige à quitter ses fonctions. La fondation évoque des discussions entre les principaux développeurs sur la manière de protéger les validateurs si les signatures numériques qu'ils utilisent, appelées signatures BLS, venaient à s'affaiblir. De futurs modèles d'IA avancés pourraient servir à falsifier ces signatures et entraîner la sanction simultanée de nombreux validateurs honnêtes. L'annonce décrit un risque potentiel, et non une attaque signalée.
+
+!takeaways
+- À partir du 7 janvier 2027, les nœuds mis à jour rejetteront les blocs contenant des sanctions automatiques liées aux votes des validateurs. Les sanctions contre les validateurs qui proposent des blocs contradictoires sont maintenues.
+- Selon les spécifications de la mise à jour, une seule preuve falsifiée pourrait sinon toucher jusqu'à 131 072 validateurs.
+- Les opérateurs de nœuds et de validateurs doivent mettre à jour leur logiciel de consensus. La fondation indique que les autres utilisateurs n'ont rien à faire.
+
+## Comment une signature falsifiée pourrait toucher de nombreux validateurs
+
+Les validateurs d'Ethereum remplissent deux fonctions principales. Certains sont choisis pour proposer de nouveaux blocs, tandis que d'autres votent pour les confirmer. Ces votes sont appelés attestations. Ethereum peut combiner les signatures BLS de nombreuses attestations en une seule signature agrégée, ce qui économise de l'espace et rend la vérification plus efficace.
+
+Selon la [proposition d'amélioration d'Ethereum (EIP) 8560](L2), un attaquant qui retrouverait la clé privée correspondant à une signature agrégée pourrait signer deux votes contradictoires au nom de tout le groupe. Les spécifications indiquent qu'une attestation peut répertorier jusqu'à 131 072 validateurs. Si plus d'un tiers de tous les ETH en staking subissaient un slashing, Ethereum ne pourrait plus finaliser les transactions, c'est-à-dire atteindre le stade où elles sont considérées comme irréversibles.
+
+!figure:eth_slashing_fact_dec29
+
+## Ce qui change et ce qui reste en place
+
+Une fois le changement actif, les nœuds mis à jour n'accepteront ni ne transmettront les sanctions automatiques liées aux votes, et ils rejetteront tout bloc qui en contient. Les sanctions pour avoir proposé deux blocs différents dans un même créneau, l'unité de temps de base du réseau, resteront en vigueur. Les validateurs doivent toujours respecter les règles de vote et laisser active leur protection contre le slashing.
+
+La fondation a reconnu que cette mesure comporte une contrepartie. Suspendre la sanction supprime un moyen économique de dissuader les votes contradictoires. Elle précise que la quantité de fonds en staking nécessaire pour finaliser des versions contradictoires de la chaîne reste inchangée, et que le processus de gouvernance d'Ethereum pourrait encore sanctionner un attaquant au moyen d'une mise à jour distincte du réseau si nécessaire.
+
+Ce changement est un soft fork, c'est-à-dire un durcissement des règles appliqué par les logiciels mis à jour. Pour qu'il fonctionne en toute sécurité, les validateurs représentant la majorité des fonds en staking doivent effectuer la mise à jour.
+
+!mid_cta
+
+## Qui doit effectuer la mise à jour
+
+Toute personne qui exploite un nœud Ethereum doit mettre à jour son client de consensus, le logiciel qui suit la chaîne et participe à l'accord sur son état. Les opérateurs de validateurs doivent mettre à jour à la fois leur nœud beacon et leur client validateur. Les clients d'exécution, qui traitent les transactions, n'ont pas besoin d'être mis à jour pour ce changement, sauf s'ils intègrent un client de consensus.
+
+Dans la liste de la fondation, six clients de consensus sur huit disposaient d'une version recommandée : Lighthouse, Lodestar, Teku, Nimbus, Prysm et Silver. Les versions de Grandine et d'Ethlambda étaient encore en attente. Le même jour, les deux réseaux de test Hoodi et Sepolia appliqueront le changement quelques minutes après le réseau principal.
+
+Un nœud obsolète peut rester synchronisé avec le réseau, mais s'il propose un bloc contenant une sanction liée aux votes, les nœuds mis à jour rejetteront ce bloc et le validateur risquera de manquer son tour de proposition.
+
+!figure:eth_slashing_rules_dec29
+
+## Quand les sanctions automatiques reviendront
+
+Les sanctions automatiques liées aux votes devraient revenir avec la mise à jour Izar, qui remplacera les signatures BLS des validateurs par des signatures post-quantiques. La fondation prévoit cette étape au premier trimestre 2027. Par ailleurs, la mise à jour Glamsterdam est programmée le 26 janvier 2027 et nécessitera un client d'exécution compatible.
+
+Selon [Cointelegraph](L3), le changement n'affecte pas la cryptographie qui protège les comptes individuels des utilisateurs. Les personnes qui se contentent de détenir des ETH sur une plateforme d'échange dépendent de celle-ci pour gérer le staking qu'elle propose. Les lecteurs qui comparent les moyens d'acheter ou de conserver des Ether peuvent examiner les frais et les conditions de staking de plateformes comme [Coinbase](REF).
+
+!soft: À lire aussi : [les développeurs d'Ethereum choisissent leurs plans de consensus post-quantique](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) et [Vitalik Buterin propose un nouvel objectif de sécurité](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,56 @@
+title: Ethereum to pause automatic slashing for conflicting validator votes on Jan. 7, 2027
+page_title: Ethereum to pause automatic attester slashing on Jan. 7
+description: Ethereum will temporarily pause automatic penalties for conflicting validator votes starting Jan. 7, 2027, as a precaution while it moves to post-quantum signatures.
+og_description: The Ethereum Foundation wants node and validator operators to update consensus software before Jan. 7. Ordinary users do not need to take action.
+label: Networks
+summary: Ethereum plans a Jan. 7, 2027 upgrade that pauses automatic penalties for conflicting validator votes. The foundation calls it a precaution, and regular users need not do anything.
+===
+
+Ethereum will temporarily stop automatically penalizing validators for signing conflicting votes starting on Jan. 7, 2027, the [Ethereum Foundation](L1) announced on Tuesday, Dec. 29, 2026. The mainnet change takes effect at 06:27:35 UTC, which is 12:27 a.m. CST. The foundation described the move as a conservative safety measure while Ethereum transitions to signatures designed to resist quantum computers.
+
+The penalty is called slashing: the network takes away some of the Ether (ETH) a validator has locked up, or staked, and forces that validator to exit. The foundation cited discussions among core developers about protecting validators if the digital signatures they use, known as BLS signatures, ever weakened. Future advanced AI models could potentially be used to forge such signatures and cause many honest validators to be penalized at once. The announcement describes a potential risk, not a reported attack.
+
+!takeaways
+- From Jan. 7, 2027, updated nodes will reject blocks containing automatic attester slashings. Penalties for validators proposing conflicting blocks remain.
+- According to the upgrade specification, a single forged proof could otherwise affect up to 131,072 validators.
+- Node and validator operators must update their consensus software. The foundation says everyone else needs to take no action.
+
+## How one forged signature could affect many validators
+
+Ethereum validators have two main jobs. Some are chosen to propose new blocks, while others vote to confirm blocks. These votes are called attestations. Ethereum can combine the BLS signatures on many attestations into a single aggregate signature, which saves space and makes verification more efficient.
+
+Under [Ethereum Improvement Proposal (EIP) 8560](L2), an attacker who recovered the private key behind one aggregate could sign two conflicting votes for the entire group. The specification says one attestation can list up to 131,072 validators. If more than one third of all staked ETH were slashed, Ethereum would no longer be able to finalize transactions, meaning it could not reach the point at which those transactions are treated as irreversible.
+
+!figure:eth_slashing_fact_dec29
+
+## What changes and what stays the same
+
+Once the change is active, updated nodes will neither accept nor pass along automatic attester slashings, and they will reject any block that contains one. Penalties for proposing two different blocks in the same slot, the network's basic time unit, will remain in place. Validators must still follow the attestation rules and keep their slashing protection enabled.
+
+The foundation acknowledged a trade-off. Pausing the penalty removes an economic deterrent against conflicting votes. It said the amount of stake required to finalize conflicting versions of the chain remains unchanged, and that Ethereum's governance process could still penalize an attacker through a separate network upgrade if needed.
+
+The change is a soft fork, a tightening of the rules that updated software enforces. For it to work safely, validators representing a majority of the stake must update.
+
+!mid_cta
+
+## Who needs to update
+
+Anyone running an Ethereum node needs to update the consensus client, the software that follows and agrees on the chain. Validator operators need to update both their beacon node and their validator client. Execution clients, which process transactions, do not need an update for this change unless they include a built-in consensus client.
+
+On the foundation's list, six of eight consensus clients had a recommended release: Lighthouse, Lodestar, Teku, Nimbus, Prysm and Silver. Releases for Grandine and Ethlambda were still pending. The same day, the two test networks Hoodi and Sepolia will make the change a few minutes after mainnet.
+
+An outdated node may stay synchronized with the network, but if it proposes a block containing an attester slashing, updated nodes will reject that block and the validator risks missing its chance to propose.
+
+!figure:eth_slashing_rules_dec29
+
+## When automatic penalties return
+
+Automatic attester slashing is expected to return with the Izar upgrade, which will replace BLS signatures for validators with post-quantum signatures. The foundation expects this in the first quarter of 2027. Separately, the Glamsterdam upgrade is scheduled for Jan. 26, 2027, and will require a compatible execution client.
+
+According to [Cointelegraph](L3), the change does not affect the cryptography protecting individual user accounts. People who simply hold ETH on an exchange depend on that platform to manage any staking it offers. Readers comparing where to buy or hold Ether can review fees and staking terms at exchanges such as [Coinbase](REF).
+
+!soft: Related reading: [Ethereum developers pick post-quantum consensus plans](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) and [Vitalik Buterin proposes a new security target](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

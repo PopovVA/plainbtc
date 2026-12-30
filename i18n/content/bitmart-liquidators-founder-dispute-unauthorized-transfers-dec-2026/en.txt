@@ -1,0 +1,60 @@
+title: BitMart liquidators say founder has not handed over wallet keys as both sides blame each other for transfers
+page_title: BitMart liquidators and founder clash over wallet keys
+description: BitMart's court-appointed liquidators say founder Sheldon Xia has not surrendered wallet keys and assets were moved without permission. Xia blames delayed action by the liquidators.
+og_description: BitMart customers still cannot withdraw their funds. The dispute over control of the exchange's wallets comes ahead of a Jan. 20, 2027 court hearing.
+label: Security
+summary: BitMart's provisional liquidators say the founder has withheld wallet access and substantial assets have been transferred without authorization. The founder disputes their account.
+===
+
+The court-appointed liquidators of cryptocurrency exchange BitMart say founder Sheldon Xia has not handed over the company's wallets, private keys or access credentials, and that substantial assets have been transferred without their permission. Xia, in turn, has blamed the liquidators for delaying a planned move of assets to new wallets, [Cointelegraph](L3) reported on Tuesday, Dec. 29, 2026.
+
+The liquidators set out their position in a [Dec. 27 notice](L1) signed by joint provisional liquidator Richard Murphy. BitMart customers still cannot withdraw their funds. The liquidators have not disclosed the total value of the unauthorized transfers, according to Cointelegraph.
+
+!takeaways
+- A Cayman Islands court suspended BitMart's directors' powers on Dec. 8, 2026 and gave three provisional liquidators control of the company.
+- The liquidators say Xia is withholding wallet access. Xia says the liquidators should have moved the assets sooner, before an alleged theft.
+- Customers cannot currently withdraw, and the liquidators say it is too early to know how much will be recovered or when.
+
+## How the court took control
+
+Five BitMart users filed a petition on Nov. 24, 2026 asking the Grand Court of the Cayman Islands to wind up GBM Global Holding Company Limited, BitMart's holding company. The petition relied in part on BitMart's failure to return user assets and its disclosure that a security breach in December 2021 had reduced its reserves by $319.5 million, according to the liquidators' [Dec. 14 notice](L2).
+
+On Dec. 8, the court appointed Kenneth Krys, Richard Murphy and Wong Chi Kit as joint provisional liquidators. Their job is to protect assets and records and investigate the company's affairs while the court decides on the petition. The directors can no longer act for the company unless the liquidators authorize it in writing.
+
+The Dec. 27 notice says the company's lawyers asked on Dec. 14 to postpone handing over the keys and records. The liquidators declined.
+
+!figure:bitmart_timeline_dec29
+
+## Conflicting accounts of the December theft
+
+Xia reported an alleged theft on Dec. 23. According to the liquidators, he said the incident began at 7:34 a.m. but did not notify them until 10:17 p.m. By then, they said, they had taken their own steps to preserve assets and had asked platforms including Hyperliquid and Wagyu for urgent help.
+
+Xia argued that the migration to new wallets should have happened the previous week and that completing it earlier "would have completely prevented the recent hack," Cointelegraph reported. The liquidators responded that Xia's side had itself sought to delay the handover.
+
+In the same notice, the liquidators said that after an earlier security breach on Nov. 2, Xia had publicly mentioned the departure of technical and security staff. On Nov. 24, he described himself as the only person left to coordinate disclosures and preserve assets.
+
+!mid_cta
+
+## Transfers found on public blockchains
+
+Cointelegraph examined public blockchain records and found that an unidentified wallet began receiving assets directly from BitMart wallets as early as Dec. 11, including 117,443 PYUSD and 75,608 USDD. On Dec. 23, a different unidentified wallet received approximately $672,000 in tokens from BitMart-linked addresses on Ethereum, as well as more than 300 token transfers on BNB Chain.
+
+That second wallet later deposited approximately $1.43 million on Hyperliquid, buying a token backed by the privacy cryptocurrency Monero, Cointelegraph reported. The wallet that started receiving assets on Dec. 11 held approximately $8.8 million on Monday. Cointelegraph found no direct transfers between the two wallets and said it was unclear who controls them or whether the earlier transfers were part of BitMart's planned migration.
+
+Separately, tokenization company Brickken said its BKN tokens were transferred and sold for 71,036 USDT without authorization.
+
+!figure:bitmart_status_dec29
+
+## What BitMart customers can do
+
+The liquidators are due to file a preliminary report with the court on Jan. 6, 2027. The hearing on the winding-up petition is set for Jan. 20, 2027. According to the [liquidators' official website](L4), withdrawals are currently unavailable, and it is too early to say how much will be recovered or when.
+
+No claims process has started and no claims deadline has been set. The liquidators advise customers to keep records of their account details, balances, deposits and withdrawals. They warn that they will never ask for passwords, private keys, seed phrases or payment, and that any other website or message claiming to recover funds should be treated as a scam.
+
+The case illustrates the risk of leaving funds with a company that controls the private keys. US readers choosing an exchange for buying crypto can compare withdrawal options, security features and custody policies at platforms such as [Coinbase](REF). Moving coins to a personal wallet gives the owner control, along with full responsibility for keeping the keys safe.
+
+!soft: Related reading: [custodial vs. self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) and [Brasil Bitcoin suspends platform after suspected theft](/articles/brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026).
+
+!end_cta
+
+!disclosure

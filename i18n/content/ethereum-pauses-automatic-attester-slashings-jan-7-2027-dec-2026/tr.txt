@@ -1,0 +1,56 @@
+title: Ethereum, çelişkili doğrulayıcı oylarına uygulanan otomatik cezaları 7 Ocak 2027'de durduracak
+page_title: Ethereum otomatik doğrulayıcı cezalarını 7 Ocak'ta durduruyor
+description: Ethereum, kuantum sonrası imzalara geçiş sürecinde önlem olarak, çelişkili doğrulayıcı oylarına uygulanan otomatik cezaları 7 Ocak 2027'den itibaren geçici olarak durduracak.
+og_description: Ethereum Foundation, düğüm ve doğrulayıcı operatörlerinden 7 Ocak'tan önce konsensüs yazılımlarını güncellemelerini istiyor. Sıradan kullanıcıların bir şey yapması gerekmiyor.
+label: Teknoloji
+summary: Ethereum, 7 Ocak 2027'de çelişkili doğrulayıcı oylarına uygulanan otomatik cezaları durduracak bir güncelleme planlıyor. Vakıf bunu bir önlem olarak niteliyor; sıradan kullanıcıların bir şey yapmasına gerek yok.
+===
+
+[Ethereum Foundation](L1), 29 Aralık 2026 Salı günü yaptığı açıklamada, Ethereum'un 7 Ocak 2027'den itibaren çelişkili oylar imzalayan doğrulayıcıları otomatik olarak cezalandırmayı geçici olarak durduracağını duyurdu. Değişiklik ana ağda 06:27:35 UTC'de, yani ABD merkezî standart saatiyle (CST) 00:27'de yürürlüğe girecek. Vakıf, bu adımı Ethereum'un kuantum bilgisayarlara dayanacak şekilde tasarlanan imzalara geçişi sırasında alınan ihtiyatlı bir güvenlik önlemi olarak tanımladı.
+
+Bu cezaya slashing adı veriliyor: Ağ, bir doğrulayıcının kilitlediği, yani stake ettiği Ether'in (ETH) bir kısmına el koyuyor ve doğrulayıcıyı çıkmaya zorluyor. Vakıf, çekirdek geliştiricilerin, doğrulayıcıların kullandığı BLS imzaları olarak bilinen dijital imzaların zayıflaması durumunda doğrulayıcıları nasıl koruyacaklarını tartıştığını belirtti. Gelecekteki gelişmiş yapay zekâ modelleri, bu tür imzaları sahtelemek ve çok sayıda dürüst doğrulayıcının aynı anda cezalandırılmasına yol açmak için kullanılabilir. Duyuru, bildirilmiş bir saldırıyı değil, olası bir riski ele alıyor.
+
+!takeaways
+- 7 Ocak 2027'den itibaren güncellenmiş düğümler, doğrulayıcı oylarına ilişkin otomatik cezalar içeren blokları reddedecek. Çelişkili bloklar öneren doğrulayıcılara yönelik cezalar devam edecek.
+- Güncelleme şartnamesine göre, bu değişiklik olmasaydı tek bir sahte kanıt 131.072'ye kadar doğrulayıcıyı etkileyebilirdi.
+- Düğüm ve doğrulayıcı operatörlerinin konsensüs yazılımlarını güncellemesi gerekiyor. Vakıf, diğer kullanıcıların bir şey yapmasına gerek olmadığını söylüyor.
+
+## Tek bir sahte imza birçok doğrulayıcıyı nasıl etkileyebilir?
+
+Ethereum doğrulayıcılarının iki temel görevi var. Bazıları yeni bloklar önermek için seçilirken diğerleri blokları onaylamak için oy kullanır. Bu oylara onaylama (attestation) denir. Ethereum, birçok onaylamanın BLS imzasını tek bir toplu imzada birleştirebilir. Bu da yer tasarrufu sağlar ve doğrulamayı daha verimli hâle getirir.
+
+[Ethereum İyileştirme Önerisi (EIP) 8560](L2) uyarınca, toplu bir imzanın arkasındaki özel anahtarı elde eden bir saldırgan, tüm grup adına iki çelişkili oy imzalayabilir. Şartnameye göre bir onaylama 131.072'ye kadar doğrulayıcı içerebilir. Stake edilen tüm ETH'nin üçte birinden fazlası slashing cezasına çarptırılırsa Ethereum işlemleri artık kesinleştiremez, yani bu işlemlerin geri alınamaz kabul edildiği noktaya ulaşamaz.
+
+!figure:eth_slashing_fact_dec29
+
+## Neler değişiyor, neler aynı kalıyor?
+
+Değişiklik etkinleştiğinde güncellenmiş düğümler, oylara ilişkin otomatik cezaları kabul etmeyecek veya iletmeyecek ve bunları içeren her bloğu reddedecek. Ağın temel zaman birimi olan aynı slotta iki farklı blok önermenin cezası yürürlükte kalacak. Doğrulayıcılar onaylama kurallarına uymaya devam etmeli ve slashing korumasını açık tutmalı.
+
+Vakıf, bu kararın bir bedeli olduğunu kabul etti. Cezanın durdurulması, çelişkili oylara karşı ekonomik caydırıcılığı ortadan kaldırıyor. Vakıf, zincirin çelişkili sürümlerini kesinleştirmek için gereken stake miktarının değişmediğini ve gerekirse Ethereum yönetişim sürecinin ayrı bir ağ güncellemesiyle bir saldırganı yine cezalandırabileceğini belirtti.
+
+Bu değişiklik bir soft fork, yani güncellenmiş yazılımın uyguladığı daha sıkı bir kural. Değişikliğin güvenli bir şekilde çalışması için toplam stake'in çoğunluğunu temsil eden doğrulayıcıların güncelleme yapması gerekiyor.
+
+!mid_cta
+
+## Kimlerin güncelleme yapması gerekiyor?
+
+Ethereum düğümü çalıştıran herkesin, zinciri takip eden ve durumu üzerinde uzlaşmaya katılan yazılım olan konsensüs istemcisini güncellemesi gerekiyor. Doğrulayıcı operatörleri hem beacon düğümlerini hem de doğrulayıcı istemcilerini güncellemeli. İşlemleri yürüten yürütme istemcilerinin, içinde yerleşik bir konsensüs istemcisi bulunmadıkça bu değişiklik için güncellenmesi gerekmiyor.
+
+Vakfın listesinde sekiz konsensüs istemcisinden altısı için önerilen bir sürüm vardı: Lighthouse, Lodestar, Teku, Nimbus, Prysm ve Silver. Grandine ve Ethlambda sürümleri henüz bekleniyordu. Aynı gün Hoodi ve Sepolia test ağları da değişikliği ana ağdan birkaç dakika sonra uygulayacak.
+
+Güncellenmemiş bir düğüm ağla eşzamanlı kalabilir. Ancak oylara ilişkin bir ceza içeren bir blok önerirse güncellenmiş düğümler bu bloğu reddeder ve doğrulayıcı blok önerme fırsatını kaçırma riskiyle karşılaşır.
+
+!figure:eth_slashing_rules_dec29
+
+## Otomatik cezalar ne zaman geri dönecek?
+
+Oylara ilişkin otomatik cezaların, doğrulayıcıların BLS imzalarını kuantum sonrası imzalarla değiştirecek olan Izar güncellemesiyle geri dönmesi bekleniyor. Vakıf bunun 2027'nin ilk çeyreğinde gerçekleşmesini bekliyor. Bundan bağımsız olarak Glamsterdam güncellemesi 26 Ocak 2027 için planlandı ve uyumlu bir yürütme istemcisi gerektirecek.
+
+[Cointelegraph](L3) haberine göre değişiklik, bireysel kullanıcı hesaplarını koruyan kriptografiyi etkilemiyor. ETH'sini yalnızca bir borsada tutan kişiler, borsanın sunduğu bir staking hizmeti varsa, bunun yönetimi konusunda o platforma bağlıdır. Ether'i nerede alıp saklayacağını karşılaştıran okuyucular, [Coinbase](REF) gibi borsaların ücretlerini ve staking koşullarını inceleyebilir.
+
+!soft: İlgili içerikler: [Ethereum geliştiricileri kuantum sonrası konsensüs planlarını seçti](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) ve [Vitalik Buterin yeni bir güvenlik hedefi önerdi](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

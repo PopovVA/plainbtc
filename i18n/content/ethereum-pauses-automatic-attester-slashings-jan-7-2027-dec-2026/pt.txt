@@ -1,0 +1,56 @@
+title: Ethereum suspenderá em 7 de janeiro de 2027 as punições automáticas por votos conflitantes de validadores
+page_title: Ethereum suspenderá slashing automático de validadores em 7 de janeiro
+description: O Ethereum suspenderá temporariamente as punições automáticas por votos conflitantes de validadores a partir de 7 de janeiro de 2027, como precaução durante a transição para assinaturas pós-quânticas.
+og_description: A Fundação Ethereum pede que operadores de nós e validadores atualizem o software de consenso antes de 7 de janeiro. Usuários comuns não precisam fazer nada.
+label: Tecnologia
+summary: O Ethereum planeja para 7 de janeiro de 2027 uma atualização que suspende as punições automáticas por votos conflitantes de validadores. A fundação chama a medida de precaução, e usuários comuns não precisam fazer nada.
+===
+
+O Ethereum deixará temporariamente de punir automaticamente os validadores que assinarem votos conflitantes a partir de 7 de janeiro de 2027, anunciou a [Fundação Ethereum](L1) na terça-feira, 29 de dezembro de 2026. A mudança entra em vigor na rede principal às 06:27:35 UTC, ou 0h27 no horário padrão do centro dos EUA (CST). A fundação descreveu a medida como uma precaução de segurança enquanto o Ethereum migra para assinaturas projetadas para resistir a computadores quânticos.
+
+A punição é chamada de slashing: a rede retira parte do Ether (ETH) que um validador mantém bloqueado em staking e o força a sair. A fundação citou discussões entre os desenvolvedores principais sobre como proteger os validadores caso as assinaturas digitais que eles usam, conhecidas como assinaturas BLS, venham a se enfraquecer. Futuros modelos avançados de IA poderiam ser usados para falsificar essas assinaturas e fazer com que muitos validadores honestos fossem punidos ao mesmo tempo. O anúncio descreve um risco potencial, não um ataque relatado.
+
+!takeaways
+- A partir de 7 de janeiro de 2027, os nós atualizados rejeitarão blocos que contenham punições automáticas por votos de validadores. As punições para validadores que propuserem blocos conflitantes continuam.
+- Segundo a especificação da atualização, sem a mudança, uma única prova falsificada poderia afetar até 131.072 validadores.
+- Operadores de nós e validadores precisam atualizar seu software de consenso. A fundação diz que os demais usuários não precisam fazer nada.
+
+## Como uma assinatura falsificada poderia afetar muitos validadores
+
+Os validadores do Ethereum têm duas funções principais. Alguns são escolhidos para propor novos blocos, enquanto outros votam para confirmá-los. Esses votos são chamados de atestações. O Ethereum consegue combinar as assinaturas BLS de muitas atestações em uma única assinatura agregada, economizando espaço e tornando a verificação mais eficiente.
+
+De acordo com a [Proposta de Melhoria do Ethereum (EIP) 8560](L2), um invasor que recuperasse a chave privada correspondente a uma assinatura agregada poderia assinar dois votos conflitantes em nome de todo o grupo. A especificação diz que uma atestação pode listar até 131.072 validadores. Se mais de um terço de todo o ETH em staking sofresse slashing, o Ethereum não conseguiria mais finalizar transações, ou seja, chegar ao ponto em que elas são consideradas irreversíveis.
+
+!figure:eth_slashing_fact_dec29
+
+## O que muda e o que permanece
+
+Depois que a mudança estiver ativa, os nós atualizados não aceitarão nem repassarão punições automáticas por votos, e rejeitarão qualquer bloco que as contenha. Continuam valendo as punições por propor dois blocos diferentes no mesmo slot, a unidade básica de tempo da rede. Os validadores ainda devem seguir as regras de votação e manter ativada a proteção contra slashing.
+
+A fundação reconheceu que a medida tem um custo. Suspender a punição elimina um desestímulo econômico aos votos conflitantes. Ela afirmou que a quantidade de fundos em staking necessária para finalizar versões conflitantes da cadeia continua a mesma e que o processo de governança do Ethereum ainda poderia punir um invasor por meio de uma atualização separada da rede, se necessário.
+
+A mudança é um soft fork, um endurecimento das regras aplicado pelo software atualizado. Para funcionar com segurança, os validadores que representam a maioria dos fundos em staking precisam fazer a atualização.
+
+!mid_cta
+
+## Quem precisa atualizar
+
+Qualquer pessoa que opere um nó do Ethereum precisa atualizar o cliente de consenso, o software que acompanha a cadeia e participa do consenso sobre ela. Os operadores de validadores precisam atualizar tanto o nó beacon quanto o cliente validador. Os clientes de execução, que processam transações, não precisam de atualização para essa mudança, a menos que incluam um cliente de consenso integrado.
+
+Na lista da fundação, seis dos oito clientes de consenso tinham uma versão recomendada: Lighthouse, Lodestar, Teku, Nimbus, Prysm e Silver. As versões de Grandine e Ethlambda ainda estavam pendentes. No mesmo dia, as redes de teste Hoodi e Sepolia farão a mudança alguns minutos depois da rede principal.
+
+Um nó desatualizado pode continuar sincronizado com a rede, mas, se propuser um bloco que contenha uma punição por votos, os nós atualizados rejeitarão esse bloco, e o validador correrá o risco de perder sua oportunidade de propor.
+
+!figure:eth_slashing_rules_dec29
+
+## Quando as punições automáticas voltam
+
+A previsão é que as punições automáticas por votos voltem com a atualização Izar, que substituirá as assinaturas BLS dos validadores por assinaturas pós-quânticas. A fundação espera que isso aconteça no primeiro trimestre de 2027. Separadamente, a atualização Glamsterdam está marcada para 26 de janeiro de 2027 e exigirá um cliente de execução compatível.
+
+Segundo o [Cointelegraph](L3), a mudança não afeta a criptografia que protege as contas individuais dos usuários. Quem apenas mantém ETH em uma corretora depende dessa plataforma para gerenciar qualquer staking que ela ofereça. Leitores que comparam onde comprar ou guardar Ether podem analisar as taxas e as condições de staking em corretoras como a [Coinbase](REF).
+
+!soft: Leia também: [desenvolvedores do Ethereum escolhem planos de consenso pós-quântico](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) e [Vitalik Buterin propõe nova meta de segurança](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

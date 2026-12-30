@@ -1,0 +1,60 @@
+title: Les liquidateurs de BitMart affirment que le fondateur n'a pas remis les clés des portefeuilles, chaque camp accusant l'autre au sujet des transferts
+page_title: BitMart : conflit entre liquidateurs et fondateur sur les clés
+description: Les liquidateurs judiciaires de BitMart affirment que le fondateur Sheldon Xia n'a pas remis les clés des portefeuilles et que des actifs ont été déplacés sans autorisation. Xia reproche aux liquidateurs d'avoir tardé à agir.
+og_description: Les clients de BitMart ne peuvent toujours pas retirer leurs fonds. Le différend sur le contrôle des portefeuilles de la plateforme précède une audience prévue le 20 janvier 2027.
+label: Sécurité
+summary: Les liquidateurs provisoires de BitMart indiquent que le fondateur n'a pas donné accès aux portefeuilles et que des actifs importants ont été transférés sans autorisation. Le fondateur conteste leur version.
+===
+
+Les liquidateurs désignés par la justice pour la plateforme d'échange de cryptomonnaies BitMart affirment que le fondateur Sheldon Xia n'a remis ni les portefeuilles, ni les clés privées, ni les identifiants d'accès de l'entreprise, et que des actifs importants ont été transférés sans leur autorisation. De son côté, Xia accuse les liquidateurs d'avoir retardé un transfert prévu des actifs vers de nouveaux portefeuilles, a rapporté [Cointelegraph](L3) le mardi 29 décembre 2026.
+
+Les liquidateurs ont exposé leur position dans un [avis du 27 décembre](L1), signé par le liquidateur provisoire conjoint Richard Murphy. Les clients de BitMart ne peuvent toujours pas retirer leurs fonds. Selon Cointelegraph, les liquidateurs n'ont pas communiqué la valeur totale des transferts non autorisés.
+
+!takeaways
+- Un tribunal des îles Caïmans a suspendu les pouvoirs des administrateurs de BitMart le 8 décembre 2026 et confié le contrôle de l'entreprise à trois liquidateurs provisoires.
+- Les liquidateurs affirment que Xia refuse de donner accès aux portefeuilles. Xia estime qu'ils auraient dû déplacer les actifs plus tôt, avant un vol présumé.
+- Les clients ne peuvent actuellement pas effectuer de retraits, et les liquidateurs indiquent qu'il est trop tôt pour savoir combien sera récupéré ni quand.
+
+## Comment la justice a pris le contrôle
+
+Le 24 novembre 2026, cinq utilisateurs de BitMart ont demandé à la Grande Cour des îles Caïmans la liquidation de GBM Global Holding Company Limited, la société mère de BitMart. Leur requête s'appuyait notamment sur le fait que BitMart n'avait pas restitué les actifs des utilisateurs et avait révélé qu'une faille de sécurité en décembre 2021 avait amputé ses réserves de 319,5 millions de dollars, selon l'[avis du 14 décembre](L2) des liquidateurs.
+
+Le 8 décembre, le tribunal a nommé Kenneth Krys, Richard Murphy et Wong Chi Kit liquidateurs provisoires conjoints. Leur mission consiste à protéger les actifs et les documents et à enquêter sur les affaires de l'entreprise, en attendant que le tribunal statue sur la requête. Les administrateurs ne peuvent plus agir au nom de l'entreprise sans l'autorisation écrite des liquidateurs.
+
+L'avis du 27 décembre indique que les avocats de l'entreprise ont demandé le 14 décembre de reporter la remise des clés et des documents. Les liquidateurs ont refusé.
+
+!figure:bitmart_timeline_dec29
+
+## Des versions contradictoires sur le vol de décembre
+
+Xia a signalé un vol présumé le 23 décembre. Selon les liquidateurs, il a indiqué que l'incident avait commencé à 7 h 34, mais ne les a prévenus qu'à 22 h 17. Ils avaient alors déjà pris leurs propres mesures pour préserver les actifs et demandé une aide urgente à des plateformes, dont Hyperliquid et Wagyu.
+
+Xia a affirmé que la migration vers de nouveaux portefeuilles aurait dû avoir lieu la semaine précédente et que, si elle avait été achevée plus tôt, elle « aurait complètement empêché le récent piratage », rapporte Cointelegraph. Les liquidateurs ont répondu que le camp de Xia avait lui-même cherché à retarder la remise.
+
+Dans le même avis, les liquidateurs précisent qu'après une précédente faille de sécurité, le 2 novembre, Xia avait évoqué publiquement le départ de membres du personnel technique et de sécurité. Le 24 novembre, il s'était présenté comme la seule personne restante pour coordonner les communications et préserver les actifs.
+
+!mid_cta
+
+## Les transferts repérés sur les blockchains publiques
+
+Cointelegraph a examiné les données publiques des blockchains et constaté qu'un portefeuille non identifié avait commencé à recevoir des actifs directement depuis des portefeuilles de BitMart dès le 11 décembre, dont 117 443 PYUSD et 75 608 USDD. Le 23 décembre, un autre portefeuille non identifié a reçu environ 672 000 dollars de jetons provenant d'adresses liées à BitMart sur Ethereum, ainsi que plus de 300 transferts de jetons sur BNB Chain.
+
+Ce second portefeuille a ensuite déposé environ 1,43 million de dollars sur Hyperliquid, pour acheter un jeton adossé à la cryptomonnaie axée sur la confidentialité Monero, rapporte Cointelegraph. Le portefeuille qui avait commencé à recevoir des actifs le 11 décembre détenait environ 8,8 millions de dollars lundi. Cointelegraph n'a trouvé aucun transfert direct entre les deux portefeuilles et précise qu'on ignore qui les contrôle et si les premiers transferts faisaient partie de la migration prévue par BitMart.
+
+Par ailleurs, l'entreprise de tokenisation Brickken a déclaré que ses jetons BKN avaient été transférés et vendus contre 71 036 USDT sans autorisation.
+
+!figure:bitmart_status_dec29
+
+## Ce que peuvent faire les clients de BitMart
+
+Les liquidateurs doivent remettre un rapport préliminaire au tribunal le 6 janvier 2027. L'audience sur la demande de liquidation est fixée au 20 janvier 2027. Selon le [site officiel des liquidateurs](L4), les retraits sont actuellement impossibles et il est trop tôt pour dire combien sera récupéré ni quand.
+
+Aucune procédure de déclaration de créances n'a commencé et aucune date limite n'a été fixée. Les liquidateurs conseillent aux clients de conserver les informations relatives à leur compte, leurs soldes, leurs dépôts et leurs retraits. Ils préviennent qu'ils ne demanderont jamais de mots de passe, de clés privées, de phrases de récupération ni de paiement, et que tout autre site ou message prétendant récupérer des fonds doit être considéré comme une arnaque.
+
+Cette affaire illustre le risque de confier des fonds à une entreprise qui contrôle les clés privées. Les lecteurs américains qui choisissent une plateforme pour acheter des cryptomonnaies peuvent comparer les possibilités de retrait, les fonctions de sécurité et les politiques de conservation de plateformes comme [Coinbase](REF). Transférer ses cryptomonnaies vers un portefeuille personnel donne le contrôle à son propriétaire, qui devient aussi entièrement responsable de la sécurité des clés.
+
+!soft: À lire aussi : [portefeuilles crypto avec ou sans conservation par un tiers](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) et [Brasil Bitcoin suspend sa plateforme après un vol présumé](/articles/brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026).
+
+!end_cta
+
+!disclosure

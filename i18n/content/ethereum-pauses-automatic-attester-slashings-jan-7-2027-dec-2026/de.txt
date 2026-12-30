@@ -1,0 +1,56 @@
+title: Ethereum setzt automatische Strafen für widersprüchliche Validator-Stimmen ab 7. Januar 2027 aus
+page_title: Ethereum pausiert automatisches Attester-Slashing ab 7. Januar
+description: Ethereum setzt ab dem 7. Januar 2027 vorübergehend automatische Strafen für widersprüchliche Stimmen von Validatoren aus. Das ist eine Vorsichtsmaßnahme beim Übergang zu Post-Quanten-Signaturen.
+og_description: Die Ethereum Foundation fordert Betreiber von Nodes und Validatoren auf, ihre Konsenssoftware vor dem 7. Januar zu aktualisieren. Normale Nutzer müssen nichts tun.
+label: Technologie
+summary: Ethereum plant für den 7. Januar 2027 ein Upgrade, das automatische Strafen für widersprüchliche Validator-Stimmen aussetzt. Die Foundation nennt dies eine Vorsichtsmaßnahme. Normale Nutzer müssen nichts unternehmen.
+===
+
+Ethereum wird Validatoren, die widersprüchliche Stimmen signieren, ab dem 7. Januar 2027 vorübergehend nicht mehr automatisch bestrafen. Das kündigte die [Ethereum Foundation](L1) am Dienstag, dem 29. Dezember 2026, an. Die Änderung tritt im Mainnet um 06:27:35 UTC in Kraft, das ist 00:27 Uhr nach der Normalzeit im Zentrum der USA (CST). Die Foundation bezeichnete den Schritt als vorsichtige Sicherheitsmaßnahme, während Ethereum auf Signaturen umstellt, die Quantencomputern standhalten sollen.
+
+Die Strafe heißt Slashing: Das Netzwerk entzieht einem Validator einen Teil des hinterlegten Ether (ETH), also seines Stakes, und zwingt ihn zum Ausscheiden. Laut Foundation hatten die Kernentwickler besprochen, wie sich Validatoren schützen lassen, falls die von ihnen verwendeten digitalen Signaturen, sogenannte BLS-Signaturen, einmal geschwächt würden. Künftige fortschrittliche KI-Modelle könnten möglicherweise genutzt werden, um solche Signaturen zu fälschen und viele ehrliche Validatoren gleichzeitig bestrafen zu lassen. Die Ankündigung beschreibt ein mögliches Risiko, keinen gemeldeten Angriff.
+
+!takeaways
+- Ab dem 7. Januar 2027 lehnen aktualisierte Nodes Blöcke ab, die automatische Strafen für Validator-Stimmen enthalten. Strafen für Validatoren, die widersprüchliche Blöcke vorschlagen, bleiben bestehen.
+- Laut der Spezifikation des Upgrades könnte ein einziger gefälschter Nachweis andernfalls bis zu 131.072 Validatoren betreffen.
+- Betreiber von Nodes und Validatoren müssen ihre Konsenssoftware aktualisieren. Alle anderen müssen laut Foundation nichts tun.
+
+## Wie eine gefälschte Signatur viele Validatoren betreffen könnte
+
+Ethereum-Validatoren haben zwei Hauptaufgaben. Einige werden ausgewählt, um neue Blöcke vorzuschlagen, andere stimmen ab, um Blöcke zu bestätigen. Diese Abstimmungen heißen Attestierungen. Ethereum kann die BLS-Signaturen vieler Attestierungen zu einer einzigen aggregierten Signatur zusammenfassen. Das spart Platz und macht die Überprüfung effizienter.
+
+Laut dem [Ethereum Improvement Proposal (EIP) 8560](L2) könnte ein Angreifer, der den privaten Schlüssel hinter einer solchen aggregierten Signatur ermittelt, zwei widersprüchliche Stimmen für die gesamte Gruppe signieren. Der Spezifikation zufolge kann eine Attestierung bis zu 131.072 Validatoren umfassen. Würde mehr als ein Drittel aller gestakten ETH durch Slashing bestraft, könnte Ethereum Transaktionen nicht mehr finalisieren, also nicht mehr den Zustand erreichen, in dem sie als unumkehrbar gelten.
+
+!figure:eth_slashing_fact_dec29
+
+## Was sich ändert und was bleibt
+
+Sobald die Änderung aktiv ist, nehmen aktualisierte Nodes automatische Strafen für Validator-Stimmen weder an noch leiten sie diese weiter. Jeden Block, der solche Strafen enthält, lehnen sie ab. Strafen für das Vorschlagen zweier unterschiedlicher Blöcke im selben Slot, der grundlegenden Zeiteinheit des Netzwerks, bleiben bestehen. Validatoren müssen weiterhin die Abstimmungsregeln einhalten und ihren Schutz vor Slashing aktiviert lassen.
+
+Die Foundation räumte ein, dass die Maßnahme einen Nachteil hat. Durch die Pause entfällt ein wirtschaftlicher Anreiz, keine widersprüchlichen Stimmen abzugeben. Die Menge an Stake, die nötig wäre, um widersprüchliche Versionen der Chain zu finalisieren, bleibe unverändert. Zudem könne Ethereum einen Angreifer bei Bedarf weiterhin über seinen Governance-Prozess mithilfe eines separaten Netzwerk-Upgrades bestrafen.
+
+Die Änderung ist ein Soft Fork, also eine Verschärfung der Regeln, die aktualisierte Software durchsetzt. Damit sie sicher funktioniert, müssen Validatoren aktualisieren, die die Mehrheit des Stakes vertreten.
+
+!mid_cta
+
+## Wer aktualisieren muss
+
+Wer einen Ethereum-Node betreibt, muss den Konsens-Client aktualisieren. Diese Software verfolgt die Chain und beteiligt sich an der Einigung über deren Zustand. Betreiber von Validatoren müssen sowohl ihren Beacon-Node als auch ihren Validator-Client aktualisieren. Execution-Clients, die Transaktionen verarbeiten, benötigen für diese Änderung kein Update, es sei denn, sie enthalten einen integrierten Konsens-Client.
+
+Auf der Liste der Foundation war für sechs von acht Konsens-Clients eine empfohlene Version angegeben: Lighthouse, Lodestar, Teku, Nimbus, Prysm und Silver. Die Veröffentlichungen für Grandine und Ethlambda standen noch aus. Am selben Tag setzen die beiden Testnetze Hoodi und Sepolia die Änderung wenige Minuten nach dem Mainnet um.
+
+Ein veralteter Node kann weiterhin mit dem Netzwerk synchronisiert bleiben. Schlägt er jedoch einen Block mit einer Strafe für Validator-Stimmen vor, lehnen aktualisierte Nodes diesen Block ab, und der Validator riskiert, seine Gelegenheit zum Vorschlagen zu verpassen.
+
+!figure:eth_slashing_rules_dec29
+
+## Wann die automatischen Strafen zurückkehren
+
+Die automatischen Strafen für Validator-Stimmen sollen mit dem Izar-Upgrade zurückkehren, das die BLS-Signaturen der Validatoren durch Post-Quanten-Signaturen ersetzt. Die Foundation erwartet dies im ersten Quartal 2027. Unabhängig davon ist das Glamsterdam-Upgrade für den 26. Januar 2027 geplant und erfordert einen kompatiblen Execution-Client.
+
+Laut [Cointelegraph](L3) betrifft die Änderung nicht die Kryptografie, die einzelne Nutzerkonten schützt. Wer ETH lediglich auf einer Kryptobörse hält, ist darauf angewiesen, dass diese Plattform ein von ihr angebotenes Staking verwaltet. Leser, die vergleichen, wo sie Ether kaufen oder aufbewahren können, sollten Gebühren und Staking-Bedingungen von Börsen wie [Coinbase](REF) prüfen.
+
+!soft: Weiterlesen: [Ethereum-Entwickler wählen Pläne für Post-Quanten-Konsens](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) und [Vitalik Buterin schlägt neues Sicherheitsziel vor](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

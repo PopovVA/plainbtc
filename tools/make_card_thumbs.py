@@ -10451,7 +10451,146 @@ def thumb_brasil_dec29_pm():
     t(30,326,"Source: Bitquery, Dec. 29, 2026",11,dark,b=False)
     t(610,326,"PLAINBTC.COM",11,dark,a="ra")
     return base,credits
+def thumb_eth_slashing_dec29_pm():
+    """Mint shield with Ethereum logo; separate lavender validator-network thumbnail."""
+    import math
+    ink=(18,67,62); mint=(190,241,220); teal=(0,119,103); white=(255,255,250); coral=(244,112,94)
+    credits={"kind":"illustration","sources":[
+      {"title":"Ethereum Foundation: Consensus Layer upgrade for January 7, 2027","license":"Facts cited","url":"https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727"},
+      {"title":"Ethereum glyph via @web3icons/core","license":"MIT","url":"https://github.com/0xa3k5/web3icons"}],
+      "note":"Editorial illustration by PlainBTC with Ethereum logo for identification."}
+    base=gradient_bg(top=(211,249,234),bottom=(157,229,207)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    if S==1.0:
+        bg=(92,65,143); light=(239,229,255); mid=(132,101,181); yellow=(255,220,121)
+        d.rectangle([0,0,640,360],fill=bg)
+        for row in range(5):
+            for col in range(10):
+                x=32+col*64+(32 if row%2 else 0); y=25+row*70
+                d.line([(x,y),(x+64,y)],fill=(111,82,160),width=2)
+                if row<4: d.line([(x,y),(x+(32 if row%2==0 else -32),y+70)],fill=(111,82,160),width=2)
+        for row in range(5):
+            for col in range(10):
+                x=32+col*64+(32 if row%2 else 0); y=25+row*70
+                d.ellipse([x-7,y-7,x+7,y+7],fill=mid)
+        d.ellipse([190,40,450,300],fill=(76,51,122))
+        d.ellipse([211,61,429,279],fill=light)
+        d.rounded_rectangle([270,104,306,236],radius=8,fill=bg)
+        d.rounded_rectangle([334,104,370,236],radius=8,fill=bg)
+        for cx,cy in [(125,95),(515,95),(125,245),(515,245)]:
+            d.ellipse([cx-34,cy-34,cx+34,cy+34],fill=yellow)
+            # small vote marks
+            d.line([(cx-14,cy),(cx-4,cy+11),(cx+16,cy-12)],fill=bg,width=6)
+        t(624,337,"Illustration: PlainBTC",11,light,b=False,a="ra")
+        return base,credits
+
+    # shield
+    cx=479
+    d.ellipse([cx-145,31,cx+145,321],fill=(174,235,213))
+    d.polygon([(cx,40),(cx+113,83),(cx+105,190),(cx+73,251),(cx,303),(cx-73,251),(cx-105,190),(cx-113,83)],fill=ink)
+    d.polygon([(cx,55),(cx+97,92),(cx+90,186),(cx+62,239),(cx,283),(cx-62,239),(cx-90,186),(cx-97,92)],fill=white)
+    logo=Image.open(IMG/"coins"/"eth.png")
+    paste_contain(base,logo,(cx-66,91,132,143),pad=0)
+    d=Draw(base)
+    d.ellipse([cx+64,218,cx+130,284],fill=coral)
+    d.rectangle([cx+85,234,cx+94,268],fill=white)
+    d.rectangle([cx+101,234,cx+110,268],fill=white)
+
+    t(30,30,"ETHEREUM  /  EIP-8560",15,ink)
+    t(28,65,"JAN 7",75,ink,width=320)
+    t(31,151,"2027",31,teal)
+    d.rounded_rectangle([30,207,337,290],radius=13,fill=white)
+    t(46,219,"Attester slashing",23,ink,width=275)
+    t(46,254,"Temporary pause",20,teal,b=False,width=275)
+    t(30,325,"Source: Ethereum Foundation. Logo: ethereum.org",11,ink,b=False)
+    t(610,325,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_bitmart_dec29_pm():
+    """Peach illustration of a disputed key; separate turquoise locked-account thumbnail."""
+    ink=(91,31,61); peach=(255,190,164); white=(255,249,238); wine=(139,39,82); gold=(255,215,112)
+    credits={"kind":"illustration","sources":[{"title":"BitMart provisional liquidators: Notice to creditors and users","license":"Facts cited","url":"https://www.bitmart-liquidation.com/documents/2026-12-27-notice-to-users-and-creditors.pdf"}],
+             "note":"Editorial illustration by PlainBTC; no logos or photos."}
+    base=gradient_bg(top=(255,211,187),bottom=peach); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+
+    def key(x,y,col,bg,k=1):
+        d.ellipse([x,y,x+90*k,y+90*k],fill=col)
+        d.ellipse([x+27*k,y+27*k,x+63*k,y+63*k],fill=bg)
+        d.rectangle([x+80*k,y+32*k,x+220*k,y+57*k],fill=col)
+        d.rectangle([x+160*k,y+50*k,x+181*k,y+85*k],fill=col)
+        d.rectangle([x+197*k,y+50*k,x+220*k,y+76*k],fill=col)
+
+    if S==1.0:
+        bg=(22,119,121); light=(224,249,241); deep=(13,83,87); orange=(255,169,112)
+        d.rectangle([0,0,640,360],fill=bg)
+        for i in range(-2,12):
+            d.line([(i*80,0),(i*80+360,360)],fill=(28,132,132),width=22)
+        # account card
+        d.rounded_rectangle([74,65,395,290],radius=18,fill=deep)
+        d.rounded_rectangle([65,55,386,280],radius=18,fill=light)
+        d.rounded_rectangle([65,55,386,105],radius=18,fill=(194,232,222))
+        d.rectangle([65,85,386,105],fill=(194,232,222))
+        t(88,80,"BitMart",23,deep,a="lm")
+        d.ellipse([91,130,147,186],fill=(155,209,199))
+        d.ellipse([108,140,130,162],fill=light)
+        d.pieslice([101,159,137,185],180,360,fill=light)
+        d.rounded_rectangle([164,139,350,153],radius=7,fill=(155,209,199))
+        d.rounded_rectangle([164,168,310,182],radius=7,fill=(189,225,215))
+        d.rounded_rectangle([91,216,300,249],radius=8,fill=(255,218,183))
+        t(195,232,"Withdrawals paused",15,wine,a="mm",width=190)
+        # padlock
+        d.arc([414,64,544,211],180,360,fill=light,width=25)
+        d.rectangle([414,137,439,190],fill=light)
+        d.rectangle([519,137,544,190],fill=light)
+        d.rounded_rectangle([383,174,576,309],radius=20,fill=orange)
+        d.ellipse([463,211,496,244],fill=deep)
+        d.polygon([(470,233),(489,233),(494,270),(465,270)],fill=deep)
+        t(30,335,"Source: BitMart provisional liquidators",11,light,b=False)
+        return base,credits
+
+    t(30,27,"BITMART",18,ink)
+    t(29,57,"Who holds the keys?",43,ink,width=580)
+    # two opposing cards
+    d.rounded_rectangle([30,126,235,296],radius=16,fill=white)
+    d.rounded_rectangle([405,126,610,296],radius=16,fill=white)
+    # court icon left
+    d.polygon([(132,143),(65,177),(200,177)],fill=wine)
+    for j in range(4):
+        x=78+j*33
+        d.rectangle([x,183,x+13,230],fill=wine)
+    d.rectangle([65,234,200,244],fill=wine)
+    t(132,270,"Liquidators",22,ink,a="mm",width=180)
+    # person icon right
+    d.ellipse([482,143,532,193],fill=wine)
+    d.pieslice([461,198,553,288],180,360,fill=wine)
+    t(507,270,"Founder",22,ink,a="mm",width=180)
+
+    # vertical-ish central key drawn on separate layer and rotated
+    layer=Image.new("RGBA",base.size,(0,0,0,0))
+    from PIL import ImageDraw
+    ld=ImageDraw.Draw(layer)
+    def P(box): return tuple(int(round(v*S)) for v in box)
+    ld.ellipse(P((224,164,304,244)),fill=ink)
+    ld.ellipse(P((247,187,281,221)),fill=peach)
+    ld.rectangle(P((294,193,408,215)),fill=ink)
+    ld.rectangle(P((363,210,380,239)),fill=ink)
+    ld.rectangle(P((391,210,408,232)),fill=ink)
+    layer=layer.rotate(90,center=(320*S,207*S),resample=Image.Resampling.BICUBIC)
+    merged=Image.alpha_composite(base.convert("RGBA"),layer).convert("RGB")
+    base.paste(merged); d=Draw(base)
+    t(30,325,"Source: BitMart provisional liquidators, Dec. 27, 2026",11,ink,b=False)
+    t(610,325,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
 BUILDERS = {
+    "ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026": thumb_eth_slashing_dec29_pm,
+    "bitmart-liquidators-founder-dispute-unauthorized-transfers-dec-2026": thumb_bitmart_dec29_pm,
     "judge-stays-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial-dec-2026": thumb_cftc_perps_dec29_pm,
     "brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026": thumb_brasil_dec29_pm,
     "bitcoin-etfs-147-8-million-inflow-dec-28-third-straight-day-dec-2026": thumb_etf_dec29,

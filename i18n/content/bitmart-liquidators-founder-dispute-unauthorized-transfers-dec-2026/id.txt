@@ -1,0 +1,60 @@
+title: Likuidator BitMart mengatakan pendiri belum menyerahkan kunci dompet, kedua pihak saling menyalahkan atas transfer aset
+page_title: Likuidator dan pendiri BitMart berselisih soal kunci dompet
+description: Likuidator BitMart yang ditunjuk pengadilan mengatakan pendiri Sheldon Xia belum menyerahkan kunci dompet dan aset dipindahkan tanpa izin. Xia menyalahkan likuidator karena terlambat bertindak.
+og_description: Nasabah BitMart masih belum dapat menarik dana mereka. Sengketa mengenai kendali atas dompet bursa ini terjadi menjelang sidang pengadilan pada 20 Januari 2027.
+label: Keamanan
+summary: Likuidator sementara BitMart mengatakan pendirinya belum memberikan akses ke dompet dan sejumlah besar aset telah ditransfer tanpa izin. Pendiri tersebut membantah keterangan mereka.
+===
+
+Likuidator yang ditunjuk pengadilan untuk bursa mata uang kripto BitMart mengatakan bahwa pendirinya, Sheldon Xia, belum menyerahkan dompet, kunci privat, atau kredensial akses perusahaan, dan bahwa sejumlah besar aset telah ditransfer tanpa izin mereka. Sebaliknya, Xia menyalahkan para likuidator karena menunda rencana pemindahan aset ke dompet baru, menurut laporan [Cointelegraph](L3) pada Selasa, 29 Desember 2026.
+
+Para likuidator menyampaikan pendirian mereka dalam [pemberitahuan 27 Desember](L1) yang ditandatangani likuidator sementara bersama Richard Murphy. Nasabah BitMart masih belum dapat menarik dana mereka. Menurut Cointelegraph, para likuidator belum mengungkapkan nilai total transfer yang tidak sah.
+
+!takeaways
+- Pengadilan di Kepulauan Cayman menangguhkan kewenangan direksi BitMart pada 8 Desember 2026 dan memberikan kendali perusahaan kepada tiga likuidator sementara.
+- Para likuidator mengatakan Xia menahan akses ke dompet. Xia mengatakan para likuidator seharusnya memindahkan aset lebih cepat, sebelum dugaan pencurian terjadi.
+- Nasabah saat ini tidak dapat melakukan penarikan, dan para likuidator mengatakan masih terlalu dini untuk mengetahui berapa banyak yang akan dipulihkan atau kapan.
+
+## Bagaimana pengadilan mengambil alih kendali
+
+Lima pengguna BitMart mengajukan permohonan pada 24 November 2026 kepada Grand Court Kepulauan Cayman untuk melikuidasi GBM Global Holding Company Limited, perusahaan induk BitMart. Menurut [pemberitahuan para likuidator tanggal 14 Desember](L2), permohonan itu antara lain didasarkan pada kegagalan BitMart mengembalikan aset pengguna dan pengungkapannya bahwa pelanggaran keamanan pada Desember 2021 mengurangi cadangannya sebesar 319,5 juta dolar AS.
+
+Pada 8 Desember, pengadilan menunjuk Kenneth Krys, Richard Murphy, dan Wong Chi Kit sebagai likuidator sementara bersama. Tugas mereka adalah melindungi aset dan catatan serta menyelidiki urusan perusahaan selama pengadilan memutuskan permohonan tersebut. Direksi tidak lagi dapat bertindak atas nama perusahaan kecuali dengan izin tertulis dari para likuidator.
+
+Pemberitahuan 27 Desember menyebutkan bahwa pengacara perusahaan meminta penundaan penyerahan kunci dan catatan pada 14 Desember. Para likuidator menolak permintaan itu.
+
+!figure:bitmart_timeline_dec29
+
+## Keterangan yang saling bertentangan tentang pencurian Desember
+
+Xia melaporkan dugaan pencurian pada 23 Desember. Menurut para likuidator, ia mengatakan insiden dimulai pukul 07:34, tetapi baru memberi tahu mereka pukul 22:17. Saat itu, kata mereka, para likuidator telah mengambil langkah sendiri untuk mengamankan aset dan meminta bantuan segera kepada platform termasuk Hyperliquid dan Wagyu.
+
+Xia berpendapat bahwa migrasi ke dompet baru seharusnya dilakukan pada minggu sebelumnya dan penyelesaian yang lebih awal "akan sepenuhnya mencegah peretasan baru-baru ini", lapor Cointelegraph. Para likuidator menanggapi bahwa pihak Xia sendiri yang berupaya menunda penyerahan.
+
+Dalam pemberitahuan yang sama, para likuidator mengatakan bahwa setelah pelanggaran keamanan sebelumnya pada 2 November, Xia secara terbuka menyebut kepergian staf teknis dan keamanan. Pada 24 November, ia menyebut dirinya sebagai satu-satunya orang yang tersisa untuk mengoordinasikan pengungkapan informasi dan mengamankan aset.
+
+!mid_cta
+
+## Transfer yang ditemukan di blockchain publik
+
+Cointelegraph memeriksa catatan blockchain publik dan menemukan bahwa sebuah dompet tak dikenal mulai menerima aset langsung dari dompet BitMart sejak 11 Desember, termasuk 117.443 PYUSD dan 75.608 USDD. Pada 23 Desember, dompet tak dikenal lainnya menerima token senilai sekitar 672.000 dolar AS dari alamat yang terkait dengan BitMart di Ethereum, serta lebih dari 300 transfer token di BNB Chain.
+
+Cointelegraph melaporkan bahwa dompet kedua tersebut kemudian menyetorkan sekitar 1,43 juta dolar AS ke Hyperliquid dan membeli token yang didukung oleh mata uang kripto privasi Monero. Dompet yang mulai menerima aset pada 11 Desember menyimpan sekitar 8,8 juta dolar AS pada hari Senin. Cointelegraph tidak menemukan transfer langsung antara kedua dompet itu dan mengatakan belum jelas siapa yang mengendalikannya atau apakah transfer sebelumnya merupakan bagian dari migrasi yang direncanakan BitMart.
+
+Secara terpisah, perusahaan tokenisasi Brickken mengatakan bahwa token BKN miliknya ditransfer dan dijual seharga 71.036 USDT tanpa izin.
+
+!figure:bitmart_status_dec29
+
+## Yang dapat dilakukan nasabah BitMart
+
+Para likuidator dijadwalkan mengajukan laporan awal ke pengadilan pada 6 Januari 2027. Sidang permohonan likuidasi ditetapkan pada 20 Januari 2027. Menurut [situs web resmi para likuidator](L4), penarikan saat ini tidak tersedia, dan masih terlalu dini untuk mengatakan berapa banyak yang akan dipulihkan atau kapan.
+
+Belum ada proses pengajuan klaim dan belum ada tenggat waktu klaim. Para likuidator menyarankan nasabah menyimpan catatan rincian akun, saldo, setoran, dan penarikan. Mereka memperingatkan bahwa mereka tidak akan pernah meminta kata sandi, kunci privat, frasa pemulihan, atau pembayaran, dan bahwa situs web atau pesan lain yang mengaku dapat memulihkan dana harus dianggap sebagai penipuan.
+
+Kasus ini menunjukkan risiko menyimpan dana di perusahaan yang mengendalikan kunci privat. Pembaca di AS yang memilih bursa untuk membeli kripto dapat membandingkan pilihan penarikan, fitur keamanan, dan kebijakan penyimpanan di platform seperti [Coinbase](REF). Memindahkan koin ke dompet pribadi memberi kendali kepada pemiliknya, sekaligus tanggung jawab penuh untuk menjaga keamanan kunci.
+
+!soft: Bacaan terkait: [dompet kripto kustodian dan nonkustodian](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) dan [Brasil Bitcoin menghentikan platform setelah dugaan pencurian](/articles/brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026).
+
+!end_cta
+
+!disclosure

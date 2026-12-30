@@ -1,0 +1,56 @@
+title: Ethereum akan menghentikan sementara penalti otomatis untuk suara validator yang bertentangan pada 7 Januari 2027
+page_title: Ethereum menjeda slashing otomatis validator pada 7 Januari
+description: Ethereum akan menghentikan sementara penalti otomatis atas suara validator yang bertentangan mulai 7 Januari 2027, sebagai langkah pencegahan selama transisi ke tanda tangan pascakuantum.
+og_description: Ethereum Foundation meminta operator node dan validator memperbarui perangkat lunak konsensus sebelum 7 Januari. Pengguna biasa tidak perlu melakukan apa pun.
+label: Teknologi
+summary: Ethereum berencana melakukan peningkatan pada 7 Januari 2027 untuk menjeda penalti otomatis atas suara validator yang bertentangan. Yayasan menyebutnya langkah pencegahan, dan pengguna biasa tidak perlu melakukan apa pun.
+===
+
+Ethereum akan sementara berhenti menghukum secara otomatis validator yang menandatangani suara bertentangan mulai 7 Januari 2027, menurut pengumuman [Ethereum Foundation](L1) pada Selasa, 29 Desember 2026. Perubahan di jaringan utama mulai berlaku pukul 06:27:35 UTC, atau pukul 00:27 waktu standar tengah Amerika Serikat (CST). Yayasan tersebut menyebut langkah ini sebagai tindakan pengamanan yang konservatif selama Ethereum beralih ke tanda tangan yang dirancang untuk tahan terhadap komputer kuantum.
+
+Penalti ini disebut slashing: jaringan mengambil sebagian Ether (ETH) yang dikunci atau di-stake oleh validator dan memaksanya keluar. Yayasan merujuk pada diskusi para pengembang inti tentang cara melindungi validator jika tanda tangan digital yang mereka gunakan, yaitu tanda tangan BLS, suatu saat melemah. Model AI canggih di masa depan berpotensi digunakan untuk memalsukan tanda tangan tersebut dan menyebabkan banyak validator jujur dihukum sekaligus. Pengumuman itu menjelaskan risiko potensial, bukan serangan yang dilaporkan.
+
+!takeaways
+- Mulai 7 Januari 2027, node yang telah diperbarui akan menolak blok yang berisi slashing otomatis atas suara validator. Penalti bagi validator yang mengusulkan blok bertentangan tetap berlaku.
+- Menurut spesifikasi peningkatan, tanpa perubahan ini, satu bukti palsu dapat memengaruhi hingga 131.072 validator.
+- Operator node dan validator harus memperbarui perangkat lunak konsensus mereka. Yayasan menyatakan bahwa pengguna lain tidak perlu melakukan apa pun.
+
+## Bagaimana satu tanda tangan palsu dapat memengaruhi banyak validator
+
+Validator Ethereum memiliki dua tugas utama. Sebagian dipilih untuk mengusulkan blok baru, sedangkan yang lain memberikan suara untuk mengonfirmasi blok. Suara ini disebut atestasi. Ethereum dapat menggabungkan tanda tangan BLS dari banyak atestasi menjadi satu tanda tangan agregat, sehingga menghemat ruang dan membuat verifikasi lebih efisien.
+
+Menurut [Ethereum Improvement Proposal (EIP) 8560](L2), penyerang yang berhasil mendapatkan kunci privat di balik satu tanda tangan agregat dapat menandatangani dua suara bertentangan atas nama seluruh kelompok. Spesifikasi tersebut menyebutkan bahwa satu atestasi dapat mencantumkan hingga 131.072 validator. Jika lebih dari sepertiga seluruh ETH yang di-stake terkena slashing, Ethereum tidak lagi dapat memfinalisasi transaksi, yaitu mencapai tahap ketika transaksi dianggap tidak dapat dibatalkan.
+
+!figure:eth_slashing_fact_dec29
+
+## Apa yang berubah dan apa yang tetap
+
+Setelah perubahan aktif, node yang telah diperbarui tidak akan menerima maupun meneruskan slashing otomatis atas suara validator, dan akan menolak blok apa pun yang memuatnya. Penalti untuk mengusulkan dua blok berbeda dalam slot yang sama, yaitu satuan waktu dasar jaringan, tetap berlaku. Validator masih harus mengikuti aturan atestasi dan tetap mengaktifkan perlindungan slashing.
+
+Yayasan mengakui adanya konsekuensi dari langkah ini. Menjeda penalti menghilangkan efek jera secara ekonomi terhadap pemberian suara yang bertentangan. Yayasan menyatakan bahwa jumlah stake yang diperlukan untuk memfinalisasi versi rantai yang saling bertentangan tidak berubah, dan proses tata kelola Ethereum masih dapat menghukum penyerang melalui peningkatan jaringan terpisah jika diperlukan.
+
+Perubahan ini merupakan soft fork, yaitu pengetatan aturan yang ditegakkan oleh perangkat lunak yang telah diperbarui. Agar berjalan aman, validator yang mewakili mayoritas stake harus melakukan pembaruan.
+
+!mid_cta
+
+## Siapa yang perlu memperbarui
+
+Siapa pun yang menjalankan node Ethereum perlu memperbarui klien konsensus, yaitu perangkat lunak yang mengikuti rantai dan ikut menyepakati keadaannya. Operator validator perlu memperbarui beacon node dan klien validator. Klien eksekusi, yang memproses transaksi, tidak memerlukan pembaruan untuk perubahan ini kecuali jika menyertakan klien konsensus bawaan.
+
+Dalam daftar yayasan, enam dari delapan klien konsensus memiliki rilis yang direkomendasikan: Lighthouse, Lodestar, Teku, Nimbus, Prysm, dan Silver. Rilis untuk Grandine dan Ethlambda masih tertunda. Pada hari yang sama, dua jaringan uji Hoodi dan Sepolia akan menerapkan perubahan beberapa menit setelah jaringan utama.
+
+Node yang belum diperbarui mungkin tetap tersinkronisasi dengan jaringan, tetapi jika mengusulkan blok yang berisi slashing atas suara validator, node yang telah diperbarui akan menolak blok tersebut dan validator berisiko kehilangan kesempatan mengusulkan blok.
+
+!figure:eth_slashing_rules_dec29
+
+## Kapan penalti otomatis kembali
+
+Slashing otomatis atas suara validator diperkirakan kembali bersama peningkatan Izar, yang akan menggantikan tanda tangan BLS validator dengan tanda tangan pascakuantum. Yayasan memperkirakan hal ini terjadi pada kuartal pertama 2027. Secara terpisah, peningkatan Glamsterdam dijadwalkan pada 26 Januari 2027 dan akan memerlukan klien eksekusi yang kompatibel.
+
+Menurut [Cointelegraph](L3), perubahan ini tidak memengaruhi kriptografi yang melindungi akun pengguna individual. Orang yang hanya menyimpan ETH di bursa bergantung pada platform tersebut untuk mengelola staking yang ditawarkannya. Pembaca yang membandingkan tempat membeli atau menyimpan Ether dapat memeriksa biaya dan ketentuan staking di bursa seperti [Coinbase](REF).
+
+!soft: Bacaan terkait: [pengembang Ethereum memilih rencana konsensus pascakuantum](/articles/ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026) dan [Vitalik Buterin mengusulkan target keamanan baru](/articles/vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026).
+
+!end_cta
+
+!disclosure

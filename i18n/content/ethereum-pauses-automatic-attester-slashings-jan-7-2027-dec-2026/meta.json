@@ -1,0 +1,30 @@
+{
+  "slug": "ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026",
+  "date": "2026-12-29",
+  "readtime": 4,
+  "related": [
+    "ethereum-developers-pick-pq-orbit-izar-post-quantum-consensus-dec-2026",
+    "vitalik-buterin-proposes-160-bit-security-target-ethereum-ai-cryptanalysis-dec-2026",
+    "ethereum-hegota-schedules-post-quantum-account-migration-eip-7851-eip-8151-dec-2026"
+  ],
+  "sources": [
+    {
+      "url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+      "title": "Ethereum Foundation: Consensus Layer upgrade for January 7, 2027, temporarily pausing automatic attester slashings",
+      "date": "Dec 29, 2026"
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-8560",
+      "title": "Ethereum Improvement Proposals: EIP-8560, Temporarily Disable Attester Slashings",
+      "date": "Dec 16, 2026"
+    },
+    {
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+      "title": "Cointelegraph: Ethereum to pause attester slashing amid AI security concerns",
+      "date": "Dec 29, 2026"
+    }
+  ],
+  "disclosure_variant": "std",
+  "primary_partner": "coinbase",
+  "secondary_partner": "none"
+}

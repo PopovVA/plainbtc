@@ -1,0 +1,60 @@
+title: BitMart tasfiye memurları kurucunun cüzdan anahtarlarını teslim etmediğini söylüyor, iki taraf transferler için birbirini suçluyor
+page_title: BitMart tasfiye memurları ile kurucu arasında anahtar anlaşmazlığı
+description: BitMart'ın mahkeme tarafından atanan tasfiye memurları, kurucu Sheldon Xia'nın cüzdan anahtarlarını teslim etmediğini ve varlıkların izinsiz taşındığını söylüyor. Xia, tasfiye memurlarının geç harekete geçmesini suçluyor.
+og_description: BitMart müşterileri hâlâ paralarını çekemiyor. Borsanın cüzdanlarının kontrolüne ilişkin anlaşmazlık, 20 Ocak 2027'deki mahkeme duruşmasından önce yaşanıyor.
+label: Güvenlik
+summary: BitMart'ın geçici tasfiye memurları, kurucunun cüzdanlara erişim vermediğini ve önemli miktarda varlığın izinsiz transfer edildiğini söylüyor. Kurucu bu anlatıma itiraz ediyor.
+===
+
+Kripto para borsası BitMart için mahkeme tarafından atanan tasfiye memurları, kurucu Sheldon Xia'nın şirketin cüzdanlarını, özel anahtarlarını veya erişim bilgilerini teslim etmediğini ve önemli miktarda varlığın onların izni olmadan transfer edildiğini söylüyor. [Cointelegraph](L3) tarafından 29 Aralık 2026 Salı günü yayımlanan habere göre Xia ise varlıkların yeni cüzdanlara taşınması planını geciktirdikleri gerekçesiyle tasfiye memurlarını suçladı.
+
+Tasfiye memurları tutumlarını, ortak geçici tasfiye memuru Richard Murphy'nin imzaladığı [27 Aralık tarihli duyuruda](L1) açıkladı. BitMart müşterileri hâlâ fonlarını çekemiyor. Cointelegraph'a göre tasfiye memurları izinsiz transferlerin toplam değerini açıklamadı.
+
+!takeaways
+- Cayman Adaları'ndaki bir mahkeme 8 Aralık 2026'da BitMart yöneticilerinin yetkilerini askıya aldı ve şirketin kontrolünü üç geçici tasfiye memuruna verdi.
+- Tasfiye memurları Xia'nın cüzdanlara erişim vermediğini söylüyor. Xia ise iddia edilen hırsızlıktan önce tasfiye memurlarının varlıkları daha erken taşıması gerektiğini savunuyor.
+- Müşteriler şu anda para çekemiyor ve tasfiye memurları ne kadarının ne zaman geri alınacağını söylemek için çok erken olduğunu belirtiyor.
+
+## Mahkeme kontrolü nasıl devraldı?
+
+Beş BitMart kullanıcısı, 24 Kasım 2026'da Cayman Adaları Büyük Mahkemesi'ne BitMart'ın holding şirketi GBM Global Holding Company Limited'in tasfiyesi için başvurdu. Tasfiye memurlarının [14 Aralık tarihli duyurusuna](L2) göre başvuru, kısmen BitMart'ın kullanıcı varlıklarını iade etmemesine ve Aralık 2021'deki bir güvenlik ihlalinin rezervlerini 319,5 milyon dolar azalttığını açıklamasına dayanıyordu.
+
+Mahkeme 8 Aralık'ta Kenneth Krys, Richard Murphy ve Wong Chi Kit'i ortak geçici tasfiye memuru olarak atadı. Görevleri, mahkeme başvuru hakkında karar verene kadar varlıkları ve kayıtları korumak ve şirketin işlerini incelemek. Yöneticiler artık tasfiye memurlarının yazılı izni olmadan şirket adına hareket edemiyor.
+
+27 Aralık tarihli duyuruya göre şirketin avukatları 14 Aralık'ta anahtarların ve kayıtların tesliminin ertelenmesini istedi. Tasfiye memurları bu talebi reddetti.
+
+!figure:bitmart_timeline_dec29
+
+## Aralık ayındaki hırsızlığa ilişkin çelişkili anlatımlar
+
+Xia, 23 Aralık'ta bir hırsızlık iddiasını bildirdi. Tasfiye memurlarına göre olayın saat 07:34'te başladığını söylemesine rağmen onları ancak 22:17'de bilgilendirdi. Tasfiye memurları, o zamana kadar varlıkları korumak için kendi önlemlerini aldıklarını ve Hyperliquid ile Wagyu dahil bazı platformlardan acil yardım istediklerini belirtti.
+
+Cointelegraph'ın haberine göre Xia, yeni cüzdanlara geçişin bir önceki hafta yapılması gerektiğini ve daha önce tamamlansaydı bunun "son saldırıyı tamamen önleyeceğini" savundu. Tasfiye memurları, teslimatı Xia'nın tarafının ertelemek istediği yanıtını verdi.
+
+Tasfiye memurları aynı duyuruda, 2 Kasım'daki önceki güvenlik ihlalinin ardından Xia'nın teknik ve güvenlik personelinin ayrıldığından kamuoyu önünde söz ettiğini belirtti. Xia, 24 Kasım'da kendini açıklamaları koordine etmek ve varlıkları korumak için kalan tek kişi olarak tanımlamıştı.
+
+!mid_cta
+
+## Açık blokzincirlerde tespit edilen transferler
+
+Cointelegraph açık blokzincir kayıtlarını inceledi ve kimliği belirlenemeyen bir cüzdanın 11 Aralık'tan itibaren doğrudan BitMart cüzdanlarından varlık almaya başladığını tespit etti. Bunlar arasında 117.443 PYUSD ve 75.608 USDD bulunuyordu. 23 Aralık'ta farklı bir bilinmeyen cüzdan, Ethereum üzerindeki BitMart bağlantılı adreslerden yaklaşık 672.000 dolarlık token aldı ve BNB Chain üzerinde 300'den fazla token transferi gerçekleşti.
+
+Cointelegraph'a göre bu ikinci cüzdan daha sonra Hyperliquid'e yaklaşık 1,43 milyon dolar yatırarak gizlilik odaklı kripto para Monero ile desteklenen bir token satın aldı. 11 Aralık'ta varlık almaya başlayan cüzdanda pazartesi günü yaklaşık 8,8 milyon dolar bulunuyordu. Cointelegraph iki cüzdan arasında doğrudan transfer bulamadığını, cüzdanları kimin kontrol ettiğinin veya önceki transferlerin BitMart'ın planlanan geçişinin parçası olup olmadığının bilinmediğini belirtti.
+
+Ayrıca tokenleştirme şirketi Brickken, BKN tokenlerinin izinsiz olarak transfer edildiğini ve 71.036 USDT karşılığında satıldığını söyledi.
+
+!figure:bitmart_status_dec29
+
+## BitMart müşterileri ne yapabilir?
+
+Tasfiye memurlarının 6 Ocak 2027'de mahkemeye ön rapor sunması gerekiyor. Tasfiye başvurusuna ilişkin duruşma 20 Ocak 2027'de yapılacak. [Tasfiye memurlarının resmî web sitesine](L4) göre şu anda para çekilemiyor ve ne kadarının ne zaman geri alınacağını söylemek için çok erken.
+
+Henüz bir alacak başvuru süreci başlamadı ve başvuru için son tarih belirlenmedi. Tasfiye memurları müşterilere hesap bilgilerinin, bakiyelerinin, para yatırma ve çekme işlemlerinin kayıtlarını saklamalarını öneriyor. Asla parola, özel anahtar, kurtarma ifadesi veya ödeme istemeyecekleri konusunda uyarıyor ve fonları geri almayı vaat eden diğer tüm web sitelerinin veya mesajların dolandırıcılık olarak değerlendirilmesi gerektiğini belirtiyor.
+
+Bu olay, özel anahtarları kontrol eden bir şirkette fon tutmanın riskini gösteriyor. Kripto para satın almak için borsa seçen ABD'li okuyucular, [Coinbase](REF) gibi platformların para çekme seçeneklerini, güvenlik özelliklerini ve saklama politikalarını karşılaştırabilir. Kripto varlıkları kişisel bir cüzdana taşımak kontrolü sahibine verir, ancak anahtarları güvende tutma sorumluluğunu da tamamen ona yükler.
+
+!soft: İlgili içerikler: [saklamalı ve kişisel kontrolde olan kripto cüzdanlar](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) ve [Brasil Bitcoin, hırsızlık şüphesinin ardından platformunu durdurdu](/articles/brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026).
+
+!end_cta
+
+!disclosure
