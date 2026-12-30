@@ -1,0 +1,60 @@
+title: Bittensor hentikan blockchain setelah serangan memindahkan sekitar 230.000 TAO, salah satu pendiri berjanji memberi ganti rugi
+page_title: Bittensor berhenti setelah serangan memindahkan 230.000 TAO
+description: Bittensor berhenti memproduksi blok pada 30 Desember setelah penyerang memindahkan sekitar 230.000 TAO. Salah satu pendirinya mengatakan 91.000 TAO telah dipulihkan dan berjanji mengganti kerugian pengguna.
+og_description: Salah satu pendirinya menyebut perangkat lunak eksternal sebagai kemungkinan penyebab. Wrapped TAO diperdagangkan dengan diskon besar saat jaringan berhenti.
+label: Keamanan
+summary: Bittensor menjeda jaringannya setelah serangan yang menurut perkiraan salah satu pendirinya memindahkan sekitar 230.000 TAO. Ia mengatakan 91.000 TAO telah dipulihkan.
+===
+
+Blockchain kecerdasan buatan Bittensor berhenti memproduksi blok pada Rabu, 30 Desember 2026, setelah seorang penyerang memindahkan sekitar 230.000 token TAO tanpa izin. Menurut [Unchained](L1), salah satu pendiri Jacob Steeves mengatakan bahwa kerentanan tersebut telah diperbaiki dan 91.000 TAO telah dipulihkan serta akan dikembalikan.
+
+Blok terakhir yang tercatat di jaringan muncul pada pukul 6.22 UTC (0.22 waktu Central AS). Unchained memeriksa dua node publik Bittensor pada pukul 8.07 waktu Eastern AS dan menemukan bahwa jaringan belum kembali berjalan.
+
+!takeaways
+- Steeves mengatakan bukti mengarah pada celah di RISC Zero, alat pihak ketiga untuk memverifikasi bukti kriptografis.
+- Sebagian token mencapai Ethereum melalui bridge, lalu sebuah dompet menjualnya dengan harga 7.871 ETH, senilai sekitar $12,4 juta.
+- Bursa besar membatasi deposit, penarikan, atau perdagangan TAO selama insiden tersebut.
+
+## Dugaan celah pada perangkat lunak eksternal
+
+Bittensor adalah jaringan blockchain untuk proyek kecerdasan buatan, dan TAO adalah mata uang kripto aslinya. Steeves, yang menggunakan nama daring const, mengatakan penyerang menargetkan akun-akun besar. Ia menyatakan bahwa bukti yang ada "sangat mengarah" pada RISC Zero dan masalah tersebut bukan berasal dari kode inti Bittensor.
+
+RISC Zero menerbitkan [peringatan keamanan kritis](L2) pada 15 Desember. Peringatan itu menyebutkan bahwa celah pada versi 3.1.0 dan sebelumnya memungkinkan bukti atas pernyataan palsu diterima sebagai bukti yang valid. Versi 3.2.0 memperbaiki celah tersebut. Peringatan itu sendiri tidak menyebut Bittensor.
+
+Transfer tersebut dikaitkan dengan fitur migrasi kunci pascakuantum Bittensor, yang memungkinkan dompet beralih ke kunci baru menggunakan bukti kriptografis alih-alih tanda tangan biasa. Unchained menemukan bahwa kelima akun yang dikuras memiliki kunci baru yang sama ketika jaringan berhenti.
+
+Sebuah [pembaruan kode Bittensor](L3) yang digabungkan pada 30 Desember mendokumentasikan dua perubahan runtime yang telah diterapkan di jaringan. Runtime 606 menonaktifkan migrasi pascakuantum berbasis bukti sambil mempertahankan pengikatan kunci bertanda tangan yang sudah ada. Runtime 607 menghapus enam pengikatan tidak valid yang dibuat selama insiden, sehingga akun tersebut kembali dapat diakses dengan tanda tangan biasa.
+
+## Bagaimana serangan mencapai Ethereum
+
+Sebelum Steeves berkomentar, pelacak blockchain TraceFast memperkirakan sekitar 229.000 TAO, senilai kurang lebih $39 juta, keluar dari lima akun antara pukul 3.59 dan 6.09 UTC. [Cointelegraph](L4) melaporkan bahwa TraceFast awalnya mengingatkan bahwa catatan blockchain saja tidak dapat menunjukkan apakah pemilik akun mengizinkan transfer tersebut.
+
+Lookonchain, layanan pelacak blockchain lainnya, mengidentifikasi sebuah dompet Ethereum yang menerima 139.204 wrapped TAO (wTAO) dan 19.049 TAO, lalu menjualnya dengan harga 7.871 ETH tersebut. Wrapped token adalah versi mata uang kripto yang diterbitkan di blockchain lain melalui bridge, yaitu layanan yang menghubungkan dua jaringan.
+
+!figure:tao_prices_dec30
+
+Karena wTAO berada di Ethereum, perdagangannya berlanjut setelah Bittensor berhenti. CryptoSlate mencatat penjualan lanjutan oleh dompet itu setelah penghentian, [menurut laporannya](L5). Sementara itu, pemegang wTAO tidak dapat menukarkan tokennya kembali menjadi TAO selama Bittensor berhenti.
+
+Dalam data CoinGecko yang dikutip Cointelegraph, wTAO turun sekitar 77% dari $175 pada pukul 4.45 UTC menjadi sekitar $40, lalu pulih ke $119 pada pukul 9.20 UTC. TAO asli turun 7,3% menjadi $163 pada periode yang sama. Kemudian, pada pukul 13.06 UTC, Unchained melaporkan harga TAO $153,69 dan wTAO $134,84.
+
+!mid_cta
+
+## Bursa membatasi transfer
+
+Bursa Korea Selatan Upbit dan Bithumb menangguhkan deposit dan penarikan TAO sesaat sebelum blok terakhir. Menurut Unchained, Coinbase menonaktifkan perdagangan dan staking TAO serta mengatakan transfer mengalami keterlambatan. TraceFast juga mencatat bahwa 69.161 TAO masih berada di sebuah dompet penerima di Bittensor, tempat penghentian jaringan mencegah transfer lebih lanjut.
+
+!figure:tao_recovery_dec30
+
+## Apa yang terjadi selanjutnya
+
+Steeves mengatakan sisa token telah keluar dari jaringan. Ia menulis bahwa dirinya berkomitmen secara pribadi untuk menjalankan rencana penggantian sukarela dalam bentuk TAO bagi pengguna terdampak selama beberapa minggu mendatang. Unchained mencatat bahwa pembayaran sukarela atau ex gratia semacam ini dilakukan tanpa mengakui kewajiban hukum. Ia juga mengatakan jaringan akan "dibuka perisainya" pada hari Rabu itu untuk membantu pembukaan kembali berjalan lancar, tanpa memberikan waktu pasti.
+
+Ini bukan penghentian darurat pertama Bittensor. Pada Juli 2024, Opentensor Foundation menghentikan transaksi setelah sekitar $8 juta dicuri dari pengguna melalui paket perangkat lunak berbahaya.
+
+Bagi pemula, insiden ini menunjukkan bahwa wrapped token bergantung pada jaringan asal dan bridge. Diskon harga yang besar pada wrapped token dapat mencerminkan keraguan atau keterlambatan dalam mengubahnya kembali, bukan berarti token itu sedang murah. Pemegang TAO sebaiknya memeriksa pemberitahuan dari dompet atau bursa masing-masing sebelum mencoba transfer. Pembaca di AS yang membandingkan platform untuk membeli kripto dapat meninjau biaya, jaringan yang didukung, dan praktik keamanan bursa seperti [Coinbase](REF).
+
+!soft: Bacaan terkait: [eksploitasi bridge ApeChain dan APE yang dipindahkan antarjaringan](/articles/apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026) serta [dompet kripto kustodian dan nonkustodian](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

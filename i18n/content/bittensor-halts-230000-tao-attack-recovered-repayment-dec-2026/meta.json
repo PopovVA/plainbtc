@@ -1,0 +1,40 @@
+{
+  "slug": "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026",
+  "date": "2026-12-30",
+  "readtime": 4,
+  "related": [
+    "apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026",
+    "what-is-a-crypto-wallet-custodial-vs-self-custody",
+    "brasil-bitcoin-suspends-platform-estimated-6-6-million-theft-dec-2026"
+  ],
+  "sources": [
+    {
+      "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+      "title": "Unchained: Bittensor Hit for About 230,000 TAO, Co-Founder Jacob Steeves Says",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4",
+      "title": "RISC Zero: Forged receipts in RISC Zero zkVM 3.1.0 and earlier",
+      "date": "Dec 15, 2026"
+    },
+    {
+      "url": "https://github.com/RaoFoundation/subtensor/pull/3606",
+      "title": "Bittensor: Runtimes 606 and 607, post-quantum migration updates",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+      "title": "Cointelegraph: Bittensor stops producing blocks amid suspected crypto exploit",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
+      "title": "CryptoSlate: Wrapped TAO sales continued during Bittensor block halt",
+      "date": "Dec 30, 2026"
+    }
+  ],
+  "disclosure_variant": "std",
+  "primary_partner": "coinbase",
+  "secondary_partner": "none"
+}

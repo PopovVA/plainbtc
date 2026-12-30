@@ -1,0 +1,60 @@
+title: Bittensor arrête sa blockchain après un vol d'environ 230 000 TAO, son cofondateur promet un remboursement
+page_title: Bittensor à l'arrêt après le déplacement d'environ 230 000 TAO
+description: Bittensor a cessé de produire des blocs le 30 décembre après qu'un pirate a déplacé environ 230 000 TAO. Son cofondateur affirme que 91 000 TAO ont été récupérés et promet de rembourser les utilisateurs touchés.
+og_description: Le cofondateur désigne un logiciel externe comme cause probable. Le TAO encapsulé s'est échangé avec une forte décote pendant l'arrêt du réseau.
+label: Sécurité
+summary: Bittensor a suspendu son réseau après une attaque au cours de laquelle environ 230 000 TAO ont été déplacés, selon son cofondateur. Celui-ci affirme que 91 000 TAO ont été récupérés.
+===
+
+La blockchain dédiée à l'intelligence artificielle Bittensor a cessé de produire des blocs le mercredi 30 décembre 2026, après qu'un pirate a déplacé sans autorisation environ 230 000 de ses jetons TAO. Selon [Unchained](L1), le cofondateur Jacob Steeves affirme que la faille a été corrigée et que 91 000 TAO ont été récupérés et seront restitués.
+
+Le dernier bloc enregistré du réseau est apparu à 6 h 22 UTC (0 h 22, heure du centre des États-Unis). Unchained a vérifié deux nœuds publics de Bittensor à 8 h 07, heure de l'Est américain, et constaté que la chaîne n'avait pas redémarré.
+
+!takeaways
+- Steeves affirme que les éléments disponibles désignent une faille dans RISC Zero, un outil tiers de vérification de preuves cryptographiques.
+- Certains jetons ont atteint Ethereum par un pont, où un portefeuille les a vendus contre 7 871 ETH, soit environ 12,4 millions de dollars.
+- De grandes plateformes d'échange ont restreint les dépôts, les retraits ou les échanges de TAO pendant l'incident.
+
+## Une faille suspectée dans un logiciel externe
+
+Bittensor est un réseau blockchain destiné aux projets d'intelligence artificielle, et le TAO est sa cryptomonnaie native. Steeves, connu en ligne sous le nom de const, a déclaré que le pirate avait ciblé de gros comptes. Selon lui, les éléments disponibles "désignent fortement" RISC Zero et le problème ne vient pas du code central de Bittensor.
+
+RISC Zero a publié un [avis de sécurité critique](L2) le 15 décembre. Il indiquait que des failles de la version 3.1.0 et des versions antérieures permettaient de faire accepter comme valides des preuves d'affirmations fausses. La version 3.2.0 a corrigé ces failles. L'avis lui-même ne mentionne pas Bittensor.
+
+Les transferts ont été associés à la fonction de migration vers des clés post-quantiques de Bittensor, qui permet à un portefeuille de passer à une nouvelle clé au moyen d'une preuve cryptographique plutôt qu'une signature classique. Unchained a constaté que les cinq comptes vidés avaient la même nouvelle clé lorsque la chaîne s'est arrêtée.
+
+Une [mise à jour du code de Bittensor](L3) intégrée le 30 décembre documente deux modifications de l'environnement d'exécution déjà déployées sur le réseau. La version 606 désactive les migrations post-quantiques fondées sur des preuves, tout en conservant les associations de clés signées existantes. La version 607 supprime six associations invalides créées pendant l'incident et rétablit l'accès à ces comptes par signature classique.
+
+## Comment l'attaque a atteint Ethereum
+
+Avant les commentaires de Steeves, le service de suivi blockchain TraceFast estimait qu'environ 229 000 TAO, d'une valeur d'à peu près 39 millions de dollars, avaient quitté cinq comptes entre 3 h 59 et 6 h 09 UTC. TraceFast avait d'abord précisé que les seules données de la blockchain ne permettaient pas de savoir si les propriétaires avaient autorisé les transferts, rapporte [Cointelegraph](L4).
+
+Lookonchain, un autre service de suivi blockchain, a identifié un portefeuille Ethereum ayant reçu 139 204 TAO encapsulés (wTAO) et 19 049 TAO, puis les ayant vendus contre ces 7 871 ETH. Les jetons encapsulés sont des versions d'une cryptomonnaie émises sur une autre blockchain par l'intermédiaire d'un pont, un service qui relie deux réseaux.
+
+!figure:tao_prices_dec30
+
+Comme le wTAO existe sur Ethereum, ses échanges ont continué après l'arrêt de Bittensor. CryptoSlate a relevé d'autres ventes par ce portefeuille après l'arrêt, [selon son article](L5). Pendant ce temps, les détenteurs de wTAO ne pouvaient pas reconvertir leurs jetons en TAO, puisque Bittensor était à l'arrêt.
+
+D'après les données de CoinGecko citées par Cointelegraph, le wTAO a chuté d'environ 77 %, passant de 175 dollars à 4 h 45 UTC à environ 40 dollars, avant de remonter à 119 dollars à 9 h 20 UTC. Le TAO natif a reculé de 7,3 %, à 163 dollars, sur la même période. Plus tard, à 13 h 06 UTC, Unchained indiquait un prix de 153,69 dollars pour le TAO et de 134,84 dollars pour le wTAO.
+
+!mid_cta
+
+## Les plateformes limitent les transferts
+
+Les plateformes sud-coréennes Upbit et Bithumb ont suspendu les dépôts et les retraits de TAO peu avant le dernier bloc. Coinbase a désactivé les échanges et le staking de TAO et signalé des retards de transfert, rapporte Unchained. TraceFast a aussi noté que 69 161 TAO restaient dans un portefeuille récepteur sur Bittensor, où l'arrêt a empêché d'autres transferts.
+
+!figure:tao_recovery_dec30
+
+## La suite des événements
+
+Steeves a déclaré que les jetons restants avaient quitté la chaîne. Il a écrit qu'il s'engageait personnellement à mettre en place un remboursement volontaire en TAO pour les utilisateurs touchés dans les prochaines semaines. Unchained précise qu'un tel paiement, dit ex gratia, est effectué sans reconnaissance d'une obligation légale. Il a également indiqué que la chaîne serait "déblindée" plus tard dans la journée de mercredi pour faciliter sa réouverture, sans donner d'heure précise de redémarrage.
+
+Ce n'est pas la première pause d'urgence de Bittensor. En juillet 2024, l'Opentensor Foundation avait arrêté les transactions après le vol d'environ 8 millions de dollars à des utilisateurs au moyen d'un paquet logiciel malveillant.
+
+Pour les débutants, cet incident montre qu'un jeton encapsulé dépend à la fois du réseau d'origine et du pont. Une forte décote sur un jeton encapsulé peut traduire des doutes ou des retards concernant sa reconversion, plutôt qu'une bonne affaire. Les détenteurs de TAO devraient consulter les avis de leur portefeuille ou de leur plateforme avant de tenter un transfert. Les lecteurs américains qui comparent les plateformes d'achat de cryptomonnaies peuvent examiner les frais, les réseaux pris en charge et les pratiques de sécurité de services comme [Coinbase](REF).
+
+!soft: À lire aussi : [attaque du pont d'ApeChain et APE transféré entre réseaux](/articles/apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026) et [portefeuilles crypto avec ou sans conservation par un tiers](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

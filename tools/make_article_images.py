@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026": "morning_dec30",
+    "south-korea-ftc-blocks-naver-financial-dunamu-upbit-merger-dec-2026": "morning_dec30",
     "ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026": "evening_dec29",
     "bitmart-liquidators-founder-dispute-unauthorized-transfers-dec-2026": "evening_dec29",
     "judge-stays-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial-dec-2026": "afternoon_dec29",
@@ -13324,6 +13326,12 @@ def build_bip363_dec16():
 
 
 def build_slug(slug: str, btc=None):
+    if slug in (
+        "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026",
+        "south-korea-ftc-blocks-naver-financial-dunamu-upbit-merger-dec-2026",
+    ):
+        from make_morning_figures_dec30 import build as build_morning_dec30
+        return build_morning_dec30(slug)
     if slug in (
         "ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026",
         "bitmart-liquidators-founder-dispute-unauthorized-transfers-dec-2026",

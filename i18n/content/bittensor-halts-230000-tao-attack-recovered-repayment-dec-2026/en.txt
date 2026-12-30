@@ -1,0 +1,60 @@
+title: Bittensor halts blockchain after attack moves about 230,000 TAO, co-founder pledges repayment
+page_title: Bittensor halts after attack moves about 230,000 TAO
+description: Bittensor stopped producing blocks on Dec. 30 after an attacker moved about 230,000 TAO. Its co-founder says 91,000 TAO was recovered and promises to repay affected users.
+og_description: The co-founder points to outside software as the likely cause. Wrapped TAO traded at a steep discount while the network was down.
+label: Security
+summary: Bittensor paused its network after an attack that its co-founder estimates moved about 230,000 TAO. He says 91,000 TAO has been recovered.
+===
+
+The artificial intelligence blockchain Bittensor stopped producing blocks on Wednesday, Dec. 30, 2026, after an attacker moved about 230,000 of its TAO tokens without authorization. Co-founder Jacob Steeves says the vulnerability has been patched and that 91,000 TAO has been recovered and will be returned, according to [Unchained](L1).
+
+The network's last recorded block appeared at 6:22 a.m. UTC (12:22 a.m. Central Time). Unchained checked two public Bittensor nodes at 8:07 a.m. Eastern Time and found that the chain had not restarted.
+
+!takeaways
+- Steeves says the evidence points to a flaw in RISC Zero, a third-party tool for verifying cryptographic proofs.
+- Some tokens reached Ethereum through a bridge, where a wallet sold them for 7,871 ETH, worth about $12.4 million.
+- Major exchanges restricted TAO deposits, withdrawals or trading during the incident.
+
+## A suspected flaw in outside software
+
+Bittensor is a blockchain network for artificial intelligence projects, and TAO is its native cryptocurrency. Steeves, who uses the online name const, said the attacker targeted large accounts. He said the evidence "strongly points" to RISC Zero and that the problem did not originate in Bittensor's core code.
+
+RISC Zero published a [critical security advisory](L2) on Dec. 15. It said flaws in version 3.1.0 and earlier allowed proofs of false statements to be accepted as valid. Version 3.2.0 fixed those flaws. The advisory itself does not mention Bittensor.
+
+The transfers were linked to Bittensor's post-quantum key migration feature, which lets a wallet switch to a new key using a cryptographic proof instead of a regular signature. Unchained found that all five drained accounts had the same new key when the chain stopped.
+
+A [Bittensor code update](L3) merged on Dec. 30 documents two runtime changes already deployed to the network. Runtime 606 disables proof-based post-quantum migrations while keeping existing signed key bindings. Runtime 607 clears six invalid bindings created during the incident, restoring ordinary signature access to those accounts.
+
+## How the attack reached Ethereum
+
+Before Steeves commented, blockchain tracker TraceFast estimated that about 229,000 TAO, worth roughly $39 million, left five accounts between 3:59 a.m. and 6:09 a.m. UTC. TraceFast initially cautioned that blockchain records alone could not show whether the owners had authorized the transfers, [Cointelegraph](L4) reported.
+
+Lookonchain, another blockchain tracking service, identified an Ethereum wallet that received 139,204 wrapped TAO (wTAO) and 19,049 TAO and sold them for the 7,871 ETH. Wrapped tokens are versions of a cryptocurrency issued on another blockchain through a bridge, a service that connects two networks.
+
+!figure:tao_prices_dec30
+
+Because wTAO exists on Ethereum, trading in it continued after Bittensor stopped. CryptoSlate recorded further sales by the wallet after the halt, [according to its report](L5). Meanwhile, wTAO holders could not redeem their tokens for TAO while Bittensor was down.
+
+In CoinGecko data cited by Cointelegraph, wTAO fell about 77% from $175 at 4:45 a.m. UTC to around $40, then recovered to $119 by 9:20 a.m. UTC. Native TAO fell 7.3% to $163 over the same period. Later, at 13:06 UTC, Unchained reported TAO at $153.69 and wTAO at $134.84.
+
+!mid_cta
+
+## Exchanges restrict transfers
+
+South Korean exchanges Upbit and Bithumb suspended TAO deposits and withdrawals shortly before the last block. Coinbase disabled TAO trading and staking and said transfers were delayed, Unchained reported. TraceFast also noted that 69,161 TAO remained in a receiving wallet on Bittensor, where the halt prevented further transfers.
+
+!figure:tao_recovery_dec30
+
+## What happens next
+
+Steeves said the remaining tokens had left the chain. He wrote that he is personally committed to a voluntary repayment plan, in TAO, for affected users over the coming weeks. Unchained noted that such an ex gratia payment is made without admitting a legal obligation. He also said the chain would be "unshielded" later on Wednesday to help it reopen smoothly, without giving an exact restart time.
+
+This is not Bittensor's first emergency pause. In July 2024, the Opentensor Foundation stopped transactions after about $8 million was stolen from users through a malicious software package.
+
+For beginners, the incident shows that a wrapped token depends on both the original network and the bridge. A large price discount on a wrapped token can reflect doubts or delays around converting it back, rather than a bargain. People holding TAO should check notices from their own wallet or exchange before attempting a transfer. US readers comparing platforms for buying crypto can review the fees, supported networks and security practices of exchanges such as [Coinbase](REF).
+
+!soft: Related reading: [ApeChain bridge exploit and bridged APE](/articles/apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026) and [custodial vs. self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

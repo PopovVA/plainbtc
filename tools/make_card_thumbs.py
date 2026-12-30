@@ -10588,7 +10588,151 @@ def thumb_bitmart_dec29_pm():
     t(610,325,"PLAINBTC.COM",11,ink,a="ra")
     return base,credits
 
+def thumb_bittensor_dec30_am():
+    """Mustard bridge illustration; separate raspberry and cream neural-network thumbnail."""
+    import math
+    credits={"kind":"illustration","sources":[
+      {"title":"Unchained: Bittensor Hit for About 230,000 TAO","license":"Facts cited","url":"https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/"},
+      {"title":"Ethereum glyph via @web3icons/core","license":"MIT","url":"https://github.com/0xa3k5/web3icons"}],
+      "note":"Editorial illustration by PlainBTC; Ethereum logo for identification."}
+    brown=(80,35,24); cream=(255,247,222); red=(204,54,43); yellow=(255,205,65)
+    base=gradient_bg(top=(255,226,228),bottom=(255,190,190)); d=Draw(base)
+    def t(x,y,s,size,c=brown,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+
+    if S==1.0:
+        bg=(153,35,62); dark=(112,23,49); pink=(219,92,111); light=(255,239,211)
+        d.rectangle([0,0,640,360],fill=bg)
+        left=[[(55,90),(55,180),(55,270)],[(145,55),(145,137),(145,222),(145,305)],[(240,95),(240,180),(240,265)]]
+        right=[[(400+(640-x-400),y) for x,y in []]] 
+        right=[[(640-x,y) for x,y in layer] for layer in reversed(left)]
+        for net,col in ((left,pink),(right,(190,65,91))):
+            for i in range(len(net)-1):
+                for p in net[i]:
+                    for q in net[i+1]:
+                        d.line([p,q],fill=col,width=2)
+            for i,layer in enumerate(net):
+                for x,y in layer:
+                    rr=13 if i==2 else 10
+                    d.ellipse([x-rr,y-rr,x+rr,y+rr],fill=light if net is left else dark,outline=light,width=3)
+        for x in (268,366):
+            d.rounded_rectangle([x-19,147,x+19,213],radius=6,fill=yellow)
+        d.polygon([(326,112),(294,184),(316,184),(303,246),(349,165),(325,165),(344,112)],fill=cream,outline=dark)
+        t(624,335,"Illustration: PlainBTC",11,light,b=False,a="ra")
+        return base,credits
+
+    t(28,25,"BITTENSOR  /  TAO",15,brown)
+    t(27,49,"About 230,000 TAO",51,brown,width=580)
+    t(29,108,"moved without authorization",21,brown,b=False)
+
+    # river
+    d.rounded_rectangle([0,218,640,309],radius=0,fill=(135,190,181))
+    for row in range(3):
+        for col in range(9):
+            x=col*78+(row%2)*25-15; y=234+row*26
+            d.arc([x,y,x+36,y+14],start=190,end=350,fill=(179,220,211),width=3)
+    # banks
+    d.polygon([(0,220),(190,220),(218,310),(0,310)],fill=brown)
+    d.polygon([(450,220),(640,220),(640,310),(422,310)],fill=brown)
+    # bridge decks
+    d.polygon([(45,207),(287,207),(300,222),(45,229)],fill=cream)
+    d.polygon([(354,225),(595,207),(595,229),(350,242)],fill=cream)
+    for x in (105,270):
+        d.rectangle([x,158,x+10,222],fill=brown)
+    for x in (363,526):
+        d.rectangle([x,158,x+10,224],fill=brown)
+    d.line([(45,190),(110,160),(275,160),(294,207)],fill=brown,width=4)
+    d.line([(348,222),(368,160),(531,160),(595,190)],fill=brown,width=4)
+    for x in (145,185,225):
+        d.line([(x,160),(x,207)],fill=brown,width=2)
+    for x in (407,447,487):
+        d.line([(x,160),(x,int(216-(x-368)*.07))],fill=brown,width=2)
+    # pause badge in gap
+    d.ellipse([294,137,350,193],fill=red,outline=cream,width=4)
+    d.rounded_rectangle([311,151,318,179],radius=2,fill=cream)
+    d.rounded_rectangle([327,151,334,179],radius=2,fill=cream)
+    d.rounded_rectangle([28,244,200,299],radius=12,fill=cream)
+    t(114,271,"Bittensor",23,brown,a="mm")
+    d.rounded_rectangle([440,244,612,299],radius=12,fill=cream)
+    logo=Image.open(IMG/"coins"/"eth.png")
+    paste_contain(base,logo,(449,249,38,44),pad=0); d=Draw(base)
+    t(548,271,"wrapped TAO",16,brown,a="mm",width=116)
+    t(28,325,"Source: Unchained, Dec. 30, 2026. Illustration: PlainBTC",11,brown,b=False)
+    t(612,325,"PLAINBTC.COM",11,brown,a="ra")
+    return base,credits
+
+
+def thumb_upbit_naver_dec30_am():
+    """Sky-blue blocked merger; separate olive and cream market-share thumbnail."""
+    import math
+    ink=(19,66,89); white=(255,255,250); blue=(63,151,187); green=(0,153,91); red=(217,64,58)
+    credits={"kind":"diagram","sources":[
+      {"title":"Yonhap News Agency: Watchdog rejects Naver Financial-Dunamu merger","license":"Facts cited","url":"https://en.yna.co.kr/view/AEN20261230003500320"}],
+      "note":"Editorial diagram by PlainBTC; company names used for identification."}
+    base=gradient_bg(top=(211,241,250),bottom=(170,222,239)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+
+    if S==1.0:
+        bg=(235,239,190); olive=(65,78,28); orange=(232,119,52)
+        d.rectangle([0,0,640,360],fill=bg)
+        for x in range(0,640,40):
+            d.line([(x,0),(x,360)],fill=(224,229,176),width=1)
+        cx,cy=218,177
+        d.ellipse([cx-135,cy-135,cx+135,cy+135],fill=white)
+        d.pieslice([cx-128,cy-128,cx+128,cy+128],start=-90,end=162,fill=(24,128,105))
+        d.pieslice([cx-128,cy-128,cx+128,cy+128],start=162,end=270,fill=orange)
+        d.ellipse([cx-78,cy-78,cx+78,cy+78],fill=bg)
+        t(cx,cy-5,"70%",48,olive,a="mm")
+        t(cx,cy+32,"Upbit",16,olive,a="mm")
+        # two separate buildings
+        d.ellipse([450,83,522,155],outline=olive,width=12)
+        d.line([(510,143),(546,181)],fill=olive,width=15)
+        d.rounded_rectangle([426,209,574,292],radius=13,fill=olive)
+        for i,h in enumerate([25,43,32,57]):
+            x=446+i*31
+            d.rounded_rectangle([x,280-h,x+17,280],radius=3,fill=bg if i%2==0 else orange)
+        t(624,337,"Illustration: PlainBTC. Source: Yonhap",11,olive,b=False,a="ra")
+        return base,credits
+
+    t(320,25,"SOUTH KOREA  /  FAIR TRADE COMMISSION",15,ink,a="ma")
+    t(320,51,"Merger blocked",49,ink,a="ma")
+    # left search card
+    d.rounded_rectangle([34,124,265,302],radius=20,fill=white)
+    d.rounded_rectangle([375,124,606,302],radius=20,fill=white)
+    d.rounded_rectangle([64,144,234,186],radius=21,fill=(226,246,235))
+    d.ellipse([78,154,98,174],outline=green,width=4)
+    d.line([(96,172),(105,180)],fill=green,width=4)
+    d.line([(116,165),(216,165)],fill=(125,191,157),width=5)
+    t(149,218,"NAVER",30,green,a="mm")
+    t(149,252,"Financial",21,ink,b=False,a="mm")
+    t(149,280,"Search and payments",13,ink,b=False,a="mm")
+
+    for i,h in enumerate([20,36,27,44,40]):
+        x=438+i*25
+        d.rounded_rectangle([x,187-h,x+14,187],radius=3,fill=blue if i%2==0 else ink)
+    t(490,218,"DUNAMU",30,ink,a="mm")
+    t(490,252,"Upbit",21,ink,b=False,a="mm")
+    t(490,280,"70% of crypto trading",13,ink,b=False,a="mm")
+    # arrows and stop sign
+    d.line([(274,213),(287,213)],fill=ink,width=5)
+    d.line([(353,213),(366,213)],fill=ink,width=5)
+    pts=[]
+    for i in range(8):
+        ang=math.pi/8+i*math.pi/4
+        pts.append((320+57*math.cos(ang),213+57*math.sin(ang)))
+    d.polygon(pts,fill=red)
+    d.rounded_rectangle([289,202,351,224],radius=4,fill=white)
+    t(28,325,"Source: Yonhap News Agency, Dec. 30, 2026",11,ink,b=False)
+    t(612,325,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
 BUILDERS = {
+    "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026": thumb_bittensor_dec30_am,
+    "south-korea-ftc-blocks-naver-financial-dunamu-upbit-merger-dec-2026": thumb_upbit_naver_dec30_am,
     "ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026": thumb_eth_slashing_dec29_pm,
     "bitmart-liquidators-founder-dispute-unauthorized-transfers-dec-2026": thumb_bitmart_dec29_pm,
     "judge-stays-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial-dec-2026": thumb_cftc_perps_dec29_pm,

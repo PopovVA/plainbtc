@@ -1,0 +1,60 @@
+title: Bittensor, yaklaşık 230.000 TAO'nun aktarıldığı saldırının ardından blok zincirini durdurdu, kurucu ortak ödeme sözü verdi
+page_title: Bittensor, yaklaşık 230.000 TAO'luk saldırı sonrası durdu
+description: Bittensor, bir saldırganın yaklaşık 230.000 TAO aktarmasının ardından 30 Aralık'ta blok üretimini durdurdu. Kurucu ortak, 91.000 TAO'nun kurtarıldığını söylüyor ve etkilenen kullanıcılara ödeme sözü veriyor.
+og_description: Kurucu ortak olası neden olarak harici bir yazılımı gösteriyor. Ağ kapalıyken sarılmış TAO büyük bir iskontoyla işlem gördü.
+label: Güvenlik
+summary: Bittensor, kurucu ortağının tahminine göre yaklaşık 230.000 TAO'nun aktarıldığı bir saldırının ardından ağını durdurdu. Kurucu ortak, 91.000 TAO'nun kurtarıldığını belirtiyor.
+===
+
+Yapay zeka blok zinciri Bittensor, bir saldırganın yaklaşık 230.000 TAO tokenını izinsiz aktarmasının ardından 30 Aralık 2026 Çarşamba günü blok üretimini durdurdu. [Unchained](L1) haberine göre kurucu ortak Jacob Steeves, güvenlik açığının giderildiğini, 91.000 TAO'nun kurtarıldığını ve iade edileceğini söylüyor.
+
+Ağın kaydedilen son bloğu 6:22 UTC'de (ABD Merkez Saati ile 0:22) oluştu. Unchained, ABD Doğu Saati ile 8:07'de iki halka açık Bittensor düğümünü kontrol etti ve ağın yeniden başlamadığını tespit etti.
+
+!takeaways
+- Steeves, kanıtların kriptografik ispatları doğrulamak için kullanılan üçüncü taraf bir araç olan RISC Zero'daki bir açığa işaret ettiğini söylüyor.
+- Bazı tokenlar bir köprü aracılığıyla Ethereum'a ulaştı ve bir cüzdan bunları yaklaşık 12,4 milyon dolar değerindeki 7.871 ETH karşılığında sattı.
+- Büyük borsalar olay sırasında TAO yatırma, çekme veya alım satım işlemlerini kısıtladı.
+
+## Harici yazılımda şüphelenilen açık
+
+Bittensor, yapay zeka projeleri için bir blok zinciri ağıdır ve TAO bu ağın yerel kripto parasıdır. İnternette const adını kullanan Steeves, saldırganın büyük hesapları hedef aldığını belirtti. Kanıtların "güçlü biçimde" RISC Zero'ya işaret ettiğini ve sorunun Bittensor'un temel kodundan kaynaklanmadığını söyledi.
+
+RISC Zero, 15 Aralık'ta [kritik bir güvenlik bildirimi](L2) yayımladı. Bildirimde, 3.1.0 ve önceki sürümlerdeki açıkların yanlış ifadelerin ispatlarının geçerli kabul edilmesine izin verdiği belirtildi. 3.2.0 sürümü bu açıkları giderdi. Bildirimin kendisinde Bittensor'dan söz edilmiyor.
+
+Transferler, Bittensor'un kuantum sonrası anahtar geçişi özelliğiyle ilişkilendirildi. Bu özellik, bir cüzdanın normal imza yerine kriptografik bir ispat kullanarak yeni bir anahtara geçmesini sağlıyor. Unchained, ağ durduğunda boşaltılan beş hesabın tamamında aynı yeni anahtarın bulunduğunu tespit etti.
+
+30 Aralık'ta birleştirilen bir [Bittensor kod güncellemesi](L3), ağda halihazırda devreye alınmış iki çalışma zamanı değişikliğini belgeliyor. 606 sürümü, mevcut imzalı anahtar bağlantılarını korurken ispata dayalı kuantum sonrası geçişleri devre dışı bırakıyor. 607 sürümü, olay sırasında oluşturulan altı geçersiz bağlantıyı kaldırarak bu hesaplara normal imzayla erişimi geri veriyor.
+
+## Saldırı Ethereum'a nasıl ulaştı?
+
+Steeves açıklama yapmadan önce blok zinciri takip hizmeti TraceFast, 3:59 ile 6:09 UTC arasında beş hesaptan yaklaşık 39 milyon dolar değerinde 229.000 TAO çıktığını tahmin etti. [Cointelegraph](L4) haberine göre TraceFast başlangıçta, yalnızca blok zinciri kayıtlarına bakılarak sahiplerin transferlere izin verip vermediğinin anlaşılamayacağı uyarısında bulundu.
+
+Bir başka blok zinciri takip hizmeti olan Lookonchain, 139.204 sarılmış TAO (wTAO) ve 19.049 TAO alan ve bunları söz konusu 7.871 ETH karşılığında satan bir Ethereum cüzdanı tespit etti. Sarılmış tokenlar, iki ağı birbirine bağlayan köprü adlı hizmetler aracılığıyla başka bir blok zincirinde çıkarılan kripto para sürümleridir.
+
+!figure:tao_prices_dec30
+
+wTAO Ethereum üzerinde bulunduğu için Bittensor durduktan sonra da işlemlere devam edildi. [CryptoSlate'in haberine göre](L5), durdurmanın ardından aynı cüzdandan yeni satışlar kaydedildi. Bu sırada wTAO sahipleri, Bittensor kapalı olduğu için tokenlarını TAO'ya geri çeviremedi.
+
+Cointelegraph'ın aktardığı CoinGecko verilerine göre wTAO, 4:45 UTC'deki 175 dolardan yaklaşık 40 dolara inerek yüzde 77 civarında düştü, ardından 9:20 UTC'ye kadar 119 dolara yükseldi. Yerel TAO aynı dönemde yüzde 7,3 düşerek 163 dolara geriledi. Daha sonra 13:06 UTC'de Unchained, TAO fiyatını 153,69 dolar, wTAO fiyatını 134,84 dolar olarak bildirdi.
+
+!mid_cta
+
+## Borsalar transferleri kısıtlıyor
+
+Güney Koreli borsalar Upbit ve Bithumb, son bloktan kısa süre önce TAO yatırma ve çekme işlemlerini askıya aldı. Unchained'ın aktardığına göre Coinbase, TAO alım satımını ve staking işlemlerini devre dışı bıraktı ve transferlerde gecikme olduğunu bildirdi. TraceFast ayrıca 69.161 TAO'nun Bittensor üzerindeki alıcı bir cüzdanda kaldığını, durdurmanın yeni transferleri engellediğini belirtti.
+
+!figure:tao_recovery_dec30
+
+## Bundan sonra ne olacak?
+
+Steeves, geri kalan tokenların ağdan çıktığını söyledi. Önümüzdeki haftalarda etkilenen kullanıcılara TAO cinsinden gönüllü ödeme yapılmasını sağlayacak bir plana kişisel olarak bağlı olduğunu yazdı. Unchained, bu tür gönüllü ödemelerin hukuki bir yükümlülük kabul edilmeden yapıldığını belirtti. Steeves ayrıca ağın sorunsuz yeniden açılmasına yardımcı olmak için çarşamba günü ilerleyen saatlerde ağın "kalkanının kaldırılacağını" söyledi ancak kesin bir yeniden başlama saati vermedi.
+
+Bu, Bittensor'un ilk acil durdurması değil. Temmuz 2024'te Opentensor Foundation, kötü amaçlı bir yazılım paketi aracılığıyla kullanıcılardan yaklaşık 8 milyon dolar çalınmasının ardından işlemleri durdurmuştu.
+
+Olay, yeni başlayanlara sarılmış bir tokenın hem orijinal ağa hem de köprüye bağlı olduğunu gösteriyor. Sarılmış bir tokenın fiyatındaki büyük iskonto, bir fırsattan ziyade geri dönüşüme ilişkin şüpheleri veya gecikmeleri yansıtabilir. TAO tutan kişilerin transfer denemeden önce kendi cüzdanlarının veya borsalarının duyurularını kontrol etmesi gerekiyor. Kripto para satın almak için platformları karşılaştıran ABD'li okurlar, [Coinbase](REF) gibi borsaların ücretlerini, destekledikleri ağları ve güvenlik uygulamalarını inceleyebilir.
+
+!soft: İlgili içerikler: [ApeChain köprü saldırısı ve köprülenen APE](/articles/apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026) ile [saklamalı ve kişisel saklamalı kripto cüzdanlar](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,60 @@
+title: Bittensor detiene su blockchain tras un ataque que movió unos 230.000 TAO y su cofundador promete reembolsos
+page_title: Bittensor se detiene tras un ataque que movió unos 230.000 TAO
+description: Bittensor dejó de producir bloques el 30 de diciembre después de que un atacante moviera unos 230.000 TAO. Su cofundador afirma que se recuperaron 91.000 TAO y promete reembolsar a los afectados.
+og_description: El cofundador señala un software externo como la causa probable. El TAO envuelto cotizó con un fuerte descuento mientras la red estuvo detenida.
+label: Seguridad
+summary: Bittensor pausó su red tras un ataque en el que, según estima su cofundador, se movieron unos 230.000 TAO. Afirma que se han recuperado 91.000 TAO.
+===
+
+La blockchain de inteligencia artificial Bittensor dejó de producir bloques el miércoles 30 de diciembre de 2026, después de que un atacante moviera sin autorización unos 230.000 de sus tokens TAO. Según [Unchained](L1), el cofundador Jacob Steeves dice que la vulnerabilidad ya está corregida y que se recuperaron 91.000 TAO que serán devueltos.
+
+El último bloque registrado de la red apareció a las 6:22 UTC (00:22, hora del centro de EE. UU.). Unchained consultó dos nodos públicos de Bittensor a las 8:07, hora del este de EE. UU., y comprobó que la cadena no se había reiniciado.
+
+!takeaways
+- Steeves afirma que las pruebas apuntan a un fallo en RISC Zero, una herramienta de terceros para verificar pruebas criptográficas.
+- Algunos tokens llegaron a Ethereum a través de un puente, donde una billetera los vendió por 7.871 ETH, unos 12,4 millones de dólares.
+- Varias de las principales plataformas de intercambio restringieron los depósitos, los retiros o la negociación de TAO durante el incidente.
+
+## Un posible fallo en software externo
+
+Bittensor es una red blockchain para proyectos de inteligencia artificial, y TAO es su criptomoneda nativa. Steeves, que usa en internet el nombre const, dijo que el atacante se dirigió a cuentas grandes. Afirmó que las pruebas "apuntan claramente" a RISC Zero y que el problema no se originó en el código central de Bittensor.
+
+RISC Zero publicó un [aviso de seguridad crítico](L2) el 15 de diciembre. Indicaba que algunos fallos de la versión 3.1.0 y anteriores permitían aceptar como válidas pruebas de afirmaciones falsas. La versión 3.2.0 corrigió esos fallos. El aviso no menciona a Bittensor.
+
+Las transferencias se relacionaron con la función de migración de claves poscuánticas de Bittensor, que permite a una billetera cambiar a una nueva clave mediante una prueba criptográfica en lugar de una firma normal. Unchained descubrió que las cinco cuentas vaciadas tenían la misma clave nueva cuando se detuvo la cadena.
+
+Una [actualización del código de Bittensor](L3) integrada el 30 de diciembre documenta dos cambios del entorno de ejecución que ya se habían desplegado en la red. La versión 606 desactiva las migraciones poscuánticas basadas en pruebas y mantiene las vinculaciones de claves firmadas existentes. La versión 607 elimina seis vinculaciones inválidas creadas durante el incidente y devuelve a esas cuentas el acceso mediante firmas ordinarias.
+
+## Cómo llegó el ataque a Ethereum
+
+Antes de que Steeves hiciera comentarios, el rastreador blockchain TraceFast calculó que unos 229.000 TAO, con un valor aproximado de 39 millones de dólares, salieron de cinco cuentas entre las 3:59 y las 6:09 UTC. Según [Cointelegraph](L4), TraceFast advirtió inicialmente que los registros de la blockchain por sí solos no permitían saber si los propietarios habían autorizado las transferencias.
+
+Lookonchain, otro servicio de seguimiento de blockchain, identificó una billetera de Ethereum que recibió 139.204 tokens TAO envueltos (wTAO) y 19.049 TAO y los vendió por esos 7.871 ETH. Los tokens envueltos son versiones de una criptomoneda emitidas en otra blockchain mediante un puente, un servicio que conecta dos redes.
+
+!figure:tao_prices_dec30
+
+Como wTAO existe en Ethereum, siguió negociándose después de que Bittensor se detuviera. CryptoSlate registró más ventas de esa billetera tras la interrupción, [según su informe](L5). Mientras tanto, quienes tenían wTAO no podían canjear sus tokens por TAO porque Bittensor estaba fuera de servicio.
+
+Según datos de CoinGecko citados por Cointelegraph, wTAO cayó alrededor de un 77%, desde 175 dólares a las 4:45 UTC hasta unos 40 dólares, y luego se recuperó hasta 119 dólares a las 9:20 UTC. El TAO nativo bajó un 7,3%, hasta 163 dólares, en el mismo periodo. Más tarde, a las 13:06 UTC, Unchained informó de un precio de 153,69 dólares para TAO y de 134,84 dólares para wTAO.
+
+!mid_cta
+
+## Las plataformas restringen las transferencias
+
+Las plataformas surcoreanas Upbit y Bithumb suspendieron los depósitos y retiros de TAO poco antes del último bloque. Coinbase desactivó la negociación y el staking de TAO e indicó que las transferencias sufrían retrasos, informó Unchained. TraceFast también señaló que 69.161 TAO permanecían en una billetera receptora de Bittensor, donde la interrupción impidió nuevas transferencias.
+
+!figure:tao_recovery_dec30
+
+## Qué ocurrirá ahora
+
+Steeves dijo que los tokens restantes habían salido de la cadena. Escribió que está personalmente comprometido con un plan voluntario para reembolsar en TAO a los usuarios afectados durante las próximas semanas. Unchained señaló que este tipo de pago voluntario, o ex gratia, se realiza sin reconocer una obligación legal. También dijo que más tarde, ese mismo miércoles, se retiraría el "blindaje" de la cadena para facilitar su reapertura, sin dar una hora exacta de reinicio.
+
+No es la primera pausa de emergencia de Bittensor. En julio de 2024, la Opentensor Foundation detuvo las transacciones después de que se robaran a usuarios unos 8 millones de dólares mediante un paquete de software malicioso.
+
+Para quienes empiezan, el incidente muestra que un token envuelto depende tanto de la red original como del puente. Un gran descuento en el precio de un token envuelto puede reflejar dudas o retrasos para volver a convertirlo, en lugar de una oportunidad de compra. Quienes tengan TAO deberían consultar los avisos de su billetera o plataforma antes de intentar una transferencia. Los lectores de EE. UU. que comparen plataformas para comprar criptomonedas pueden revisar las comisiones, las redes compatibles y las prácticas de seguridad de servicios como [Coinbase](REF).
+
+!soft: Lecturas relacionadas: [ataque al puente de ApeChain y APE transferido a otras redes](/articles/apechain-exploit-1-ape-to-268-million-138-million-bridged-ape-falls-dec-2026) y [billeteras de criptomonedas con y sin custodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
