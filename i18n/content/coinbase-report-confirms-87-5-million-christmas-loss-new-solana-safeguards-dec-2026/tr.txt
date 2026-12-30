@@ -1,0 +1,58 @@
+title: Coinbase, Noel saldırısındaki kaybını 87,5 milyon dolar olarak açıkladı ve Solana için otomatik durdurma ekledi
+page_title: Coinbase Noel saldırısında 87,5 milyon dolar kaybettiğini doğruladı
+description: Coinbase, 25 Aralık'ta Solana yatırma işlemlerindeki bir hatanın kendisine yaklaşık 87,5 milyon dolara mal olduğunu söyledi. Şirket, müşteri fonlarının etkilenmediğini belirtiyor ve yeni önlemleri açıklıyor.
+og_description: Borsanın olay raporu, para yatırma yazılımının neyi gözden kaçırdığını, ne kadar hızlı müdahale edildiğini ve sonrasında nelerin değiştirildiğini açıklıyor.
+label: Güvenlik
+summary: Coinbase, 25 Aralık'ta Solana yatırma işlemlerindeki bir hata nedeniyle yaklaşık 87,5 milyon dolarlık kurumsal fon kaybettiğini doğruladı. Borsa, müşterilerin fonlarının etkilenmediğini söylüyor.
+===
+
+Coinbase, 29 Aralık 2026'da yayımladığı bir [olay raporunda](L1), Noel günü gerçekleşen bir saldırıda kendi parasından yaklaşık 87,5 milyon dolar kaybettiğini tahmin ettiğini açıkladı. Bir saldırgan, Coinbase'in Solana yatırma işlemlerini gerçekleştirme biçimindeki bir hatadan yararlanarak borsanın hiç almadığı tutarları hesaplara yatırılmış gibi işlemesine neden oldu.
+
+Rapor, blokzincir araştırmacılarının daha önce zararı yaklaşık 86 milyon ile 87,5 milyon dolar arasında tahmin ettiği olay hakkında şirketin ayrıntılı açıklaması niteliğinde. Coinbase, kaybın 30 Eylül 2026 itibarıyla bildirdiği 8,6 milyar dolarlık nakit ve nakit benzerlerinin yaklaşık %1'ine denk geldiğini söyledi. Şirket, müşterilerin fonlarının veya hesaplarının etkilenmediğini ve saldırganın sistemlerine yetkisiz erişim sağlamadığını belirtti.
+
+!takeaways
+- Coinbase, 54 hesap üzerinden 298 sahte para yatırma girişimi kaydetti.
+- Borsa, toplam 16,2 milyon dolar değerindeki 42 sahte para yatırma işlemini engelledi ve yaklaşık 11 milyon dolarlık sahte bakiyeyi geri aldı.
+- Coinbase, hesap sahipliği kontrolleri ve bakiyelerde önemli bir tutarsızlık algılandığında devreye giren otomatik bir durdurma özelliği ekledi.
+
+## Para yatırma kontrollerinde ne yanlış gitti?
+
+Bir müşteri bir borsaya kripto para gönderdiğinde borsa, tutarı müşterinin bakiyesine eklemeden önce işlemin gerçekleştiğini doğrulamak için blokzinciri kontrol eder. Solana'da tokenlar, token hesaplarında tutulur ve her hesabın bir adresi ile bir sahibi vardır.
+
+Coinbase'in yazılımı, bakiye değişikliklerini adrese göre takip ediyordu. Şirkete göre yazılım, alıcı hesabın sahibinin aynı işlem sırasında değişip değişmediğini doğrulamıyordu. Saldırgan bu açıktan yararlanarak bakiyedeki artışın Coinbase'e para yatırma işlemi gibi görünmesini sağladı, ancak tokenları kendisinde tuttu. Hesaplara işlenen tutarlar daha sonra saldırganın para çekmesine olanak tanıdı.
+
+Coinbase, söz konusu blokzincir işlemlerinin geçerli olduğunu söyledi. Şirketin açıkladığı sorun Solana ağının kendisindeki bir arıza değil, kendi para yatırma doğrulama yazılımındaki bir hataydı.
+
+!figure:cb_amounts_dec30
+
+## Saldırı 34 dakika içinde durduruldu
+
+Coinbase'e göre ilk sahte tutarlar 25 Aralık'ta ABD Doğu Saati ile sabah 2:45'te hesaplara işlendi ve saniyeler içinde otomatik para çekme talepleri geldi. Ayrı bir izleme sistemi 8 dakika sonra bir tutarsızlık tespit etti. O dönemde bu uyarı nöbetçi mühendislere iletiliyordu ve mühendisler ABD Doğu Saati ile sabah 3:05'te olay incelemesi başlattı.
+
+Coinbase, ABD Doğu Saati ile sabah 3:16'da Solana işlemlerini durdurmaya başladı. Son sahte tutar, ilkinden 34 dakika sonra, ABD Doğu Saati ile sabah 3:19'da hesaba işlendi. Düzeltme, ABD Doğu Saati ile sabah 4:09'da devreye girdi. Para yatırma işlemleri yeniden başladıktan sonra düzeltilmiş sistem 162 sahte para yatırma girişimini daha reddetti.
+
+[CoinDesk](L2) ve [Decrypt](L3) de Coinbase'in açıkladığı rakamları haberleştirdi. Dış analistlerin sayımları farklılık gösteriyordu: Decrypt'in haberine göre blokzincir analiz şirketi BitOK, 460 sözde para yatırma işlemi tespit etmiş ve en az 57 Coinbase hesabını saldırganla ilişkilendirmişti.
+
+!mid_cta
+
+## Önceki testler ve yeni önlemler
+
+Coinbase, bu yöntemin en erken testinin 28 Mayıs 2025'te yapıldığını belirledi. İlk testlerde borsa yerine başka bir adres kullanıldı ve bu testler Coinbase'i kapsamıyordu. Daha sonraki testler birkaç başka borsanın para yatırma adreslerine gönderildi. Coinbase, yalnızca blokzincir verilerinin bu borsalardan herhangi birinin söz konusu tutarları hesaplara işleyip işlemediğini göstermediğini söyledi. Şirketin araştırması, Coinbase'i kapsayan ilk testlerin Haziran 2026'da yapıldığını ortaya koydu.
+
+!figure:cb_timeline_dec30
+
+Borsa artık yatırılan bir tutarı hesaba işlemeden önce hesap sahipliğine ilişkin ek kontroller yapıyor. Ayrıca önemli bir tutarsızlık ortaya çıktığında, bir kişinin müdahalesini beklemeden Solana işlemlerini otomatik olarak durduran bir güvenlik önlemi ekledi.
+
+Coinbase, raporunu yayımlamadan önce hatanın ayrıntılarını diğer borsalarla paylaştığını, Solana Foundation'ı ve bir bilgi paylaşım kuruluşu olan Crypto-ISAC'ı bilgilendirdiğini söyledi. Şirket, ayrı bir tutar belirtmeden fonların bir kısmını Coinbase'den çıkmadan önce kurtardığını ve geri kalanının izini sürdüğünü belirtti. İlgili hesapları bloke etti ve fonların geri alınması için kolluk kuvvetleri ve diğer kripto para borsalarıyla çalışıyor.
+
+## Müşterilerin ne yapması gerekiyor?
+
+Coinbase işlemleri durdurduğu sırada Solana üzerinden kripto para gönderme ve alma işlemlerinde gecikmeler yaşandı. Şirket, müşterilerin herhangi bir işlem yapmasına gerek olmadığını söyledi. İnsanları yalnızca resmi Coinbase kanallarına güvenmeleri ve kendisini Coinbase olarak tanıtan kişilere karşı dikkatli olmaları konusunda uyardı.
+
+Coinbase, müşteri varlıklarının bire bir oranında tutulduğunu ve müşterilerin mülkiyetinde kaldığını belirtti. Şirket, araştırmasının devam ettiğini ve doğrulanmış yeni bilgileri paylaşacağını söyledi. Bu olay, kripto paralarını nasıl saklayacağına karar veren okuyuculara, bir borsanın kendi parasını müşteri varlıklarından nasıl ayırdığını öğrenmenin önemini hatırlatıyor. Platformları karşılaştıran okuyucular, hesap açmadan önce [Coinbase](REF) dahil borsaların yayımladığı güvenlik bilgilerini inceleyebilir.
+
+!soft: İlgili yazılar: [Zincir üstü veriler Coinbase'e yönelik Noel saldırısını 86 milyon dolar civarında gösteriyor](/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026) ve [Coinbase yeni başlayanlar için güvenli mi?](/articles/is-coinbase-safe-for-beginners).
+
+!end_cta
+
+!disclosure

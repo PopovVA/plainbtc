@@ -1,0 +1,58 @@
+title: Coinbase estime à 87,5 millions de dollars sa perte lors de l'attaque de Noël et ajoute une suspension automatique pour Solana
+page_title: Coinbase confirme une perte de 87,5 millions de dollars à Noël
+description: Coinbase affirme qu'une faille dans les dépôts Solana lui a coûté environ 87,5 millions de dollars de ses propres fonds le 25 décembre. L'entreprise assure que les fonds des clients n'ont pas été touchés et décrit de nouvelles protections.
+og_description: Le rapport d'incident de la plateforme explique ce que son logiciel de dépôt n'avait pas détecté, la rapidité de sa réaction et les changements apportés ensuite.
+label: Sécurité
+summary: Coinbase a confirmé la perte d'environ 87,5 millions de dollars de fonds de l'entreprise le 25 décembre en raison d'une faille dans les dépôts Solana. La plateforme affirme qu'aucun fonds de client n'a été touché.
+===
+
+Coinbase estime avoir perdu environ 87,5 millions de dollars de ses propres fonds lors d'une attaque le jour de Noël, selon un [rapport d'incident](L1) publié par la plateforme le 29 décembre 2026. Un attaquant a exploité une faille dans le traitement des dépôts Solana par Coinbase, ce qui a conduit la plateforme à créditer des dépôts qu'elle n'avait jamais reçus.
+
+Ce rapport constitue l'explication détaillée de l'entreprise sur un incident dont des chercheurs spécialisés dans la blockchain avaient déjà estimé le coût entre environ 86 millions et 87,5 millions de dollars. Coinbase a indiqué que cette perte représentait environ 1 % des 8,6 milliards de dollars de trésorerie et d'équivalents de trésorerie déclarés au 30 septembre 2026. L'entreprise a affirmé qu'aucun fonds ni compte de client n'avait été touché et que l'attaquant n'avait pas obtenu d'accès non autorisé à ses systèmes.
+
+!takeaways
+- Coinbase a enregistré 298 tentatives de faux dépôts sur 54 comptes.
+- La plateforme a bloqué 42 dépôts frauduleux d'une valeur de 16,2 millions de dollars et annulé environ 11 millions de dollars de crédits frauduleux.
+- Coinbase a ajouté des vérifications de propriété et une suspension automatique qui se déclenche lorsqu'un écart important entre les soldes est détecté.
+
+## Le défaut des vérifications de dépôt
+
+Lorsqu'un client envoie des cryptomonnaies à une plateforme d'échange, celle-ci consulte la blockchain pour confirmer l'arrivée du dépôt avant d'ajouter le montant au solde du client. Sur Solana, les jetons sont conservés dans des comptes de jetons, et chaque compte possède une adresse et un propriétaire.
+
+Le logiciel de Coinbase suivait les variations de solde en fonction de l'adresse. Selon l'entreprise, il ne vérifiait pas si le propriétaire du compte destinataire avait changé au cours de la même transaction. L'attaquant a exploité cette lacune pour qu'une augmentation de solde apparaisse comme un dépôt aux yeux de Coinbase, tout en conservant les jetons. Les montants crédités lui ont ensuite permis de retirer des fonds.
+
+Coinbase a précisé que les transactions sous-jacentes sur la blockchain étaient valides. Le problème décrit se trouvait dans son propre logiciel de vérification des dépôts et ne résultait pas d'une défaillance du réseau Solana lui-même.
+
+!figure:cb_amounts_dec30
+
+## L'attaque stoppée en 34 minutes
+
+Selon Coinbase, les premiers faux dépôts ont été crédités à 2 h 45 (heure de l'Est des États-Unis) le 25 décembre, et des demandes de retrait automatisées ont suivi quelques secondes plus tard. Un système de surveillance distinct a détecté un écart 8 minutes plus tard. À l'époque, cette alerte était transmise aux ingénieurs d'astreinte, qui ont ouvert un incident à 3 h 05 (heure de l'Est des États-Unis).
+
+Coinbase a commencé à suspendre le traitement de Solana à 3 h 16 (heure de l'Est des États-Unis). Le dernier faux dépôt a été crédité à 3 h 19 (heure de l'Est des États-Unis), 34 minutes après le premier. Un correctif a été mis en service à 4 h 09 (heure de l'Est des États-Unis). Après la reprise des dépôts, ce correctif a rejeté 162 autres faux dépôts.
+
+[CoinDesk](L2) et [Decrypt](L3) ont également rapporté les chiffres de Coinbase. Les décomptes des analystes externes différaient : selon Decrypt, la société d'analyse de blockchain BitOK avait identifié 460 dépôts supposés et associé au moins 57 comptes Coinbase à l'attaquant.
+
+!mid_cta
+
+## Tests antérieurs et nouvelles protections
+
+Coinbase a retrouvé le premier test de cette méthode, datant du 28 mai 2025. Ces tests initiaux utilisaient une adresse de substitution et n'impliquaient pas Coinbase. Des tests ultérieurs ont été envoyés à des adresses de dépôt de plusieurs autres plateformes d'échange. Coinbase a indiqué que les seules données de la blockchain ne montrent pas si l'une de ces plateformes les avait crédités. Son enquête a établi que les premiers tests impliquant Coinbase ont eu lieu en juin 2026.
+
+!figure:cb_timeline_dec30
+
+La plateforme effectue désormais des vérifications supplémentaires sur la propriété des comptes avant de créditer un dépôt. Elle a également ajouté une protection qui suspend automatiquement le traitement de Solana lorsqu'un écart important apparaît, sans attendre l'intervention d'une personne.
+
+Coinbase a déclaré avoir communiqué les détails de la faille à d'autres plateformes avant de publier son rapport et avoir informé la Fondation Solana et Crypto-ISAC, une organisation de partage d'informations. L'entreprise a indiqué avoir récupéré une partie des fonds avant qu'ils ne quittent Coinbase, sans préciser le montant, et suivre la trace du reste. Elle a bloqué les comptes concernés et collabore avec les forces de l'ordre et d'autres plateformes d'échange de cryptomonnaies pour récupérer les fonds.
+
+## Ce que doivent faire les clients
+
+Les envois et les réceptions de cryptomonnaies sur Solana ont été retardés pendant la suspension du traitement par Coinbase. L'entreprise a indiqué que les clients n'avaient aucune démarche à effectuer. Elle a recommandé de ne faire confiance qu'aux canaux officiels de Coinbase et de se méfier de toute personne se faisant passer pour l'entreprise.
+
+Coinbase a affirmé que les actifs des clients sont détenus à hauteur de un pour un et restent la propriété des clients. L'entreprise a ajouté que son enquête se poursuivait et qu'elle communiquerait d'autres informations vérifiées. Pour les lecteurs qui choisissent comment conserver leurs cryptomonnaies, cet incident rappelle l'importance de savoir comment une plateforme sépare ses propres fonds des actifs de ses clients. Avant d'ouvrir un compte, les personnes qui comparent les plateformes peuvent consulter les informations de sécurité publiées par celles-ci, notamment [Coinbase](REF).
+
+!soft: À lire aussi : [Les données onchain évaluent à près de 86 millions de dollars le piratage de Coinbase à Noël](/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026) et [Coinbase est-elle sûre pour les débutants ?](/articles/is-coinbase-safe-for-beginners).
+
+!end_cta
+
+!disclosure

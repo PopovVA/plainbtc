@@ -1,0 +1,58 @@
+title: Coinbase estima perda de US$ 87,5 milhões com exploit de Natal e adiciona pausa automática para Solana
+page_title: Coinbase confirma perda de US$ 87,5 milhões no exploit de Natal
+description: A Coinbase afirma que uma falha nos depósitos de Solana custou cerca de US$ 87,5 milhões de seu próprio dinheiro em 25 de dezembro. A empresa diz que os fundos dos clientes não foram afetados e descreve novas proteções.
+og_description: O relatório da corretora explica o que seu software de depósitos deixou passar, a rapidez da resposta e o que foi alterado depois.
+label: Segurança
+summary: A Coinbase confirmou a perda de cerca de US$ 87,5 milhões em fundos corporativos em 25 de dezembro devido a uma falha nos depósitos de Solana. A corretora afirma que nenhum fundo de clientes foi afetado.
+===
+
+A Coinbase estima que perdeu cerca de US$ 87,5 milhões de seu próprio dinheiro em um exploit no dia de Natal, segundo um [relatório do incidente](L1) publicado pela corretora em 29 de dezembro de 2026. Um invasor explorou uma falha na forma como a Coinbase processava depósitos de Solana, fazendo com que a corretora creditasse depósitos que nunca recebeu.
+
+O relatório é a explicação detalhada da empresa sobre um incidente cujas perdas pesquisadores de blockchain já haviam estimado entre aproximadamente US$ 86 milhões e US$ 87,5 milhões. A Coinbase disse que a perda equivale a cerca de 1% dos US$ 8,6 bilhões em caixa e equivalentes de caixa que havia informado em 30 de setembro de 2026. A empresa afirmou que nenhum fundo ou conta de clientes foi afetado e que o invasor não obteve acesso não autorizado aos seus sistemas.
+
+!takeaways
+- A Coinbase registrou 298 tentativas de depósitos falsos em 54 contas.
+- A corretora bloqueou 42 depósitos fraudulentos no valor de US$ 16,2 milhões e reverteu aproximadamente US$ 11 milhões em créditos fraudulentos.
+- A Coinbase adicionou verificações de propriedade e uma pausa automática que é ativada quando detecta uma discrepância significativa nos saldos.
+
+## O que falhou nas verificações de depósitos
+
+Quando um cliente envia criptomoedas para uma corretora, ela consulta a blockchain para confirmar que o depósito chegou antes de adicionar o valor ao saldo do cliente. Na Solana, os tokens ficam em contas de tokens, e cada conta tem um endereço e um proprietário.
+
+O software da Coinbase acompanhava as mudanças de saldo pelo endereço. Segundo a empresa, ele não verificava se o proprietário da conta receptora havia mudado durante a mesma transação. O invasor usou essa brecha para fazer com que um aumento de saldo parecesse um depósito para a Coinbase, enquanto ele próprio mantinha os tokens. Os valores creditados permitiram então que o invasor sacasse fundos.
+
+A Coinbase disse que as transações subjacentes na blockchain eram válidas. O problema descrito estava em seu próprio software de verificação de depósitos, e não em uma falha da própria rede Solana.
+
+!figure:cb_amounts_dec30
+
+## O ataque foi interrompido em 34 minutos
+
+Segundo a Coinbase, os primeiros depósitos falsos foram creditados às 2h45 ET de 25 de dezembro, e solicitações automatizadas de saque vieram segundos depois. Um sistema independente de monitoramento detectou uma discrepância 8 minutos mais tarde. Na época, esse alerta era enviado aos engenheiros de plantão, que abriram um incidente às 3h05 ET.
+
+A Coinbase começou a pausar o processamento da Solana às 3h16 ET. O último depósito falso foi creditado às 3h19 ET, 34 minutos após o primeiro. Uma correção entrou em vigor às 4h09 ET. Depois que os depósitos foram retomados, a correção rejeitou outros 162 depósitos falsos.
+
+A [CoinDesk](L2) e a [Decrypt](L3) também noticiaram os números da Coinbase. As contagens de analistas externos foram diferentes: a Decrypt informou que a empresa de análise de blockchain BitOK havia identificado 460 supostos depósitos e associado pelo menos 57 contas da Coinbase ao invasor.
+
+!mid_cta
+
+## Testes anteriores e novas proteções
+
+A Coinbase identificou o primeiro teste desse método em 28 de maio de 2025. Esses testes iniciais usaram um endereço substituto e não envolveram a Coinbase. Testes posteriores foram enviados para endereços de depósito de várias outras corretoras. A Coinbase disse que os dados da blockchain, por si só, não mostram se alguma dessas corretoras creditou os testes. Sua investigação constatou que os primeiros testes envolvendo a Coinbase ocorreram em junho de 2026.
+
+!figure:cb_timeline_dec30
+
+A corretora agora faz verificações adicionais de propriedade da conta antes de creditar um depósito. Ela também adicionou uma proteção que pausa automaticamente o processamento da Solana quando surge uma discrepância significativa, sem esperar a intervenção de uma pessoa.
+
+A Coinbase afirmou que compartilhou detalhes da falha com outras corretoras antes de publicar seu relatório e que notificou a Solana Foundation e a Crypto-ISAC, uma organização de compartilhamento de informações. A empresa disse que recuperou parte dos fundos antes que saíssem da Coinbase, sem informar um valor separado, e que está rastreando o restante. Ela bloqueou as contas envolvidas e trabalha com as autoridades policiais e outras corretoras de criptomoedas na recuperação.
+
+## O que os clientes precisam fazer
+
+O envio e o recebimento de criptomoedas na Solana sofreram atrasos enquanto a Coinbase pausou o processamento. A empresa disse que os clientes não precisam tomar nenhuma providência. Ela alertou que as pessoas devem confiar apenas nos canais oficiais da Coinbase e ter cuidado com qualquer pessoa que se passe pela empresa.
+
+A Coinbase afirmou que os ativos dos clientes são mantidos na proporção de um para um e continuam sendo propriedade dos clientes. A empresa disse que sua investigação continua e que compartilhará novas atualizações verificadas. Para quem está decidindo como armazenar criptomoedas, o incidente reforça a importância de entender como uma corretora separa seu próprio dinheiro dos ativos dos clientes. Antes de abrir uma conta, quem estiver comparando plataformas pode consultar as informações de segurança publicadas pelas corretoras, incluindo a [Coinbase](REF).
+
+!soft: Leia também: [Dados on-chain estimam ataque de Natal à Coinbase em quase US$ 86 milhões](/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026) e [A Coinbase é segura para iniciantes?](/articles/is-coinbase-safe-for-beginners).
+
+!end_cta
+
+!disclosure

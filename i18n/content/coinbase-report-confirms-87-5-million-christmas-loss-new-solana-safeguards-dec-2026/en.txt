@@ -1,0 +1,58 @@
+title: Coinbase puts Christmas Day exploit loss at $87.5 million and adds automatic Solana pause
+page_title: Coinbase confirms $87.5 million Christmas exploit loss
+description: Coinbase says a Solana deposit bug cost it about $87.5 million of its own money on Dec. 25. It says customer funds were unaffected and describes new safeguards.
+og_description: The exchange's incident report explains what its deposit software missed, how quickly it responded and what it changed afterward.
+label: Security
+summary: Coinbase confirmed losing about $87.5 million of corporate funds on Dec. 25 through a Solana deposit bug. The exchange says no customer funds were affected.
+===
+
+Coinbase estimates that it lost about $87.5 million of its own money in a Christmas Day exploit, the exchange said in an [incident report](L1) published Dec. 29, 2026. An attacker exploited a bug in the way Coinbase processed Solana deposits, causing the exchange to credit deposits it never received.
+
+The report is the company's detailed account of an incident that blockchain researchers had already estimated at roughly $86 million to $87.5 million. Coinbase said the loss equals about 1% of the $8.6 billion in cash and cash equivalents it reported as of Sept. 30, 2026. It said no customer funds or accounts were affected and that the attacker did not gain unauthorized access to its systems.
+
+!takeaways
+- Coinbase recorded 298 attempted fake deposits across 54 accounts.
+- The exchange blocked 42 fraudulent deposits worth $16.2 million and reversed approximately $11 million in fraudulent credits.
+- Coinbase added ownership checks and an automatic pause that activates when it detects a significant balance discrepancy.
+
+## What went wrong with deposit checks
+
+When a customer sends crypto to an exchange, the exchange looks at the blockchain to confirm that the deposit arrived before adding the amount to the customer's balance. On Solana, tokens are held in token accounts, and each account has both an address and an owner.
+
+Coinbase's software tracked changes in balances by address. According to the company, it did not verify whether the owner of the receiving account had changed during the same transaction. The attacker used that gap so that a balance increase looked like a deposit to Coinbase while the attacker retained the tokens. The credited amounts then allowed the attacker to withdraw funds.
+
+Coinbase said the underlying blockchain transactions were valid. The problem it described was in its own deposit verification software, rather than a failure of the Solana network itself.
+
+!figure:cb_amounts_dec30
+
+## The attack stopped within 34 minutes
+
+The first false deposits were credited at 2:45 a.m. ET on Dec. 25, and automated withdrawal requests followed within seconds, Coinbase said. A separate monitoring system detected a discrepancy 8 minutes later. At the time, that alert went to on-call engineers, who opened an incident at 3:05 a.m. ET.
+
+Coinbase began pausing Solana processing at 3:16 a.m. ET. The last false deposit was credited at 3:19 a.m. ET, 34 minutes after the first. A fix went live at 4:09 a.m. ET. After deposits resumed, the fix rejected another 162 fake deposits.
+
+[CoinDesk](L2) and [Decrypt](L3) also reported Coinbase's figures. Outside analysts' counts differed: Decrypt reported that blockchain analytics firm BitOK had identified 460 purported deposits and linked at least 57 Coinbase accounts to the attacker.
+
+!mid_cta
+
+## Earlier tests and new safeguards
+
+Coinbase traced the earliest test of the method to May 28, 2025. Those initial tests used a stand-in address and did not involve Coinbase. Later tests were sent to deposit addresses at several other exchanges. Coinbase said blockchain data alone does not show whether any of those exchanges credited them. Its investigation found that the earliest tests involving Coinbase took place in June 2026.
+
+!figure:cb_timeline_dec30
+
+The exchange now performs additional checks on account ownership before crediting a deposit. It has also added a safeguard that automatically pauses Solana processing when a significant discrepancy appears, without waiting for a person to intervene.
+
+Coinbase said it shared details of the bug with other exchanges before publishing its report and notified the Solana Foundation and Crypto-ISAC, an information-sharing organization. It said it recovered a portion of the funds before they left Coinbase, without giving a separate amount, and is tracing the rest. It has blocked the accounts involved and is working with law enforcement and other crypto exchanges on recovery.
+
+## What customers need to do
+
+Sending and receiving crypto on Solana were delayed while Coinbase paused processing. The company said customers do not need to take any action. It warned people to trust only official Coinbase channels and to be careful about anyone impersonating the company.
+
+Coinbase said customer assets are held on a one-to-one basis and remain customers' property. Coinbase said its investigation is ongoing and that it will share further verified updates. For readers deciding how to store crypto, the incident is a reminder to learn how an exchange separates its own money from customer assets. Readers comparing platforms can review the security information published by exchanges, including [Coinbase](REF), before opening an account.
+
+!soft: Related reading: [Onchain data puts Coinbase Christmas Day hack near $86M](/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026) and [Is Coinbase safe for beginners?](/articles/is-coinbase-safe-for-beginners).
+
+!end_cta
+
+!disclosure

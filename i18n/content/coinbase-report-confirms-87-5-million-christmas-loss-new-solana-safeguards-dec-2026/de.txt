@@ -1,0 +1,58 @@
+title: Coinbase beziffert Verlust durch Weihnachtsangriff auf 87,5 Millionen Dollar und führt automatische Solana-Pause ein
+page_title: Coinbase bestätigt Verlust von 87,5 Millionen Dollar durch Weihnachtsangriff
+description: Coinbase zufolge kostete ein Fehler bei Solana-Einzahlungen das Unternehmen am 25. Dezember etwa 87,5 Millionen Dollar eigenes Geld. Kundengelder seien nicht betroffen gewesen. Zudem beschreibt Coinbase neue Schutzmaßnahmen.
+og_description: Der Bericht der Börse erklärt, was ihre Einzahlungssoftware übersehen hatte, wie schnell sie reagierte und was sie anschließend änderte.
+label: Sicherheit
+summary: Coinbase bestätigte, am 25. Dezember durch einen Fehler bei Solana-Einzahlungen etwa 87,5 Millionen Dollar an Unternehmensgeldern verloren zu haben. Kundengelder seien nicht betroffen gewesen.
+===
+
+Coinbase schätzt, dass es bei einem Angriff am ersten Weihnachtstag etwa 87,5 Millionen Dollar seines eigenen Geldes verloren hat. Das teilte die Börse in einem am 29. Dezember 2026 veröffentlichten [Bericht über den Vorfall](L1) mit. Ein Angreifer nutzte einen Fehler bei der Verarbeitung von Solana-Einzahlungen aus, wodurch Coinbase Einzahlungen gutschrieb, die es nie erhalten hatte.
+
+Der Bericht ist die ausführliche Darstellung des Unternehmens zu einem Vorfall, bei dem Blockchain-Forscher den Schaden bereits auf etwa 86 Millionen bis 87,5 Millionen Dollar geschätzt hatten. Laut Coinbase entspricht der Verlust etwa 1 % der 8,6 Milliarden Dollar an Zahlungsmitteln und Zahlungsmitteläquivalenten, die das Unternehmen zum 30. September 2026 ausgewiesen hatte. Kundengelder und Kundenkonten seien nicht betroffen gewesen, und der Angreifer habe keinen unbefugten Zugriff auf die Systeme des Unternehmens erlangt.
+
+!takeaways
+- Coinbase verzeichnete 298 versuchte gefälschte Einzahlungen auf 54 Konten.
+- Die Börse blockierte 42 betrügerische Einzahlungen im Wert von 16,2 Millionen Dollar und machte betrügerische Gutschriften in Höhe von etwa 11 Millionen Dollar rückgängig.
+- Coinbase führte Prüfungen der Kontoinhaberschaft und eine automatische Pause ein, die bei einer erheblichen Abweichung der Kontostände aktiviert wird.
+
+## Was bei den Einzahlungsprüfungen schieflief
+
+Wenn ein Kunde Kryptowährung an eine Börse sendet, prüft die Börse in der Blockchain, ob die Einzahlung angekommen ist, bevor sie den Betrag dem Kundenguthaben hinzufügt. Auf Solana werden Token in Token-Konten gehalten. Jedes Konto hat eine Adresse und einen Inhaber.
+
+Die Software von Coinbase verfolgte Änderungen der Guthaben anhand der Adresse. Laut Unternehmen prüfte sie nicht, ob sich der Inhaber des Empfängerkontos innerhalb derselben Transaktion geändert hatte. Der Angreifer nutzte diese Lücke, sodass eine Erhöhung des Guthabens für Coinbase wie eine Einzahlung aussah, während der Angreifer die Token behielt. Durch die gutgeschriebenen Beträge konnte er anschließend Gelder abheben.
+
+Coinbase erklärte, die zugrunde liegenden Blockchain-Transaktionen seien gültig gewesen. Das beschriebene Problem lag in der eigenen Software des Unternehmens zur Überprüfung von Einzahlungen und nicht in einem Fehler des Solana-Netzwerks selbst.
+
+!figure:cb_amounts_dec30
+
+## Der Angriff wurde innerhalb von 34 Minuten gestoppt
+
+Laut Coinbase wurden die ersten gefälschten Einzahlungen am 25. Dezember um 2:45 Uhr US-Ostküstenzeit gutgeschrieben, und wenige Sekunden später folgten automatisierte Auszahlungsanfragen. Ein separates Überwachungssystem erkannte 8 Minuten später eine Abweichung. Damals ging dieser Alarm an diensthabende Ingenieure, die um 3:05 Uhr US-Ostküstenzeit einen Sicherheitsvorfall eröffneten.
+
+Coinbase begann um 3:16 Uhr US-Ostküstenzeit, die Solana-Verarbeitung anzuhalten. Die letzte gefälschte Einzahlung wurde um 3:19 Uhr US-Ostküstenzeit gutgeschrieben, 34 Minuten nach der ersten. Um 4:09 Uhr US-Ostküstenzeit ging eine Fehlerbehebung in Betrieb. Nach Wiederaufnahme der Einzahlungen wies diese weitere 162 gefälschte Einzahlungen zurück.
+
+Auch [CoinDesk](L2) und [Decrypt](L3) berichteten über die Zahlen von Coinbase. Die Zählungen externer Analysten unterschieden sich: Laut Decrypt hatte das Blockchain-Analyseunternehmen BitOK 460 angebliche Einzahlungen ermittelt und mindestens 57 Coinbase-Konten mit dem Angreifer in Verbindung gebracht.
+
+!mid_cta
+
+## Frühere Tests und neue Schutzmaßnahmen
+
+Coinbase datierte den frühesten Test dieser Methode auf den 28. Mai 2025. Bei diesen ersten Tests wurde eine Ersatzadresse verwendet, Coinbase war nicht betroffen. Spätere Tests wurden an Einzahlungsadressen mehrerer anderer Börsen gesendet. Coinbase sagte, allein anhand der Blockchain-Daten lasse sich nicht feststellen, ob eine dieser Börsen die Testeinzahlungen gutgeschrieben habe. Die Untersuchung ergab, dass die frühesten Tests, die Coinbase betrafen, im Juni 2026 stattfanden.
+
+!figure:cb_timeline_dec30
+
+Die Börse führt nun zusätzliche Prüfungen der Kontoinhaberschaft durch, bevor sie eine Einzahlung gutschreibt. Außerdem fügte sie eine Schutzmaßnahme hinzu, die die Solana-Verarbeitung bei einer erheblichen Abweichung automatisch anhält, ohne auf das Eingreifen einer Person zu warten.
+
+Coinbase erklärte, Einzelheiten des Fehlers vor der Veröffentlichung seines Berichts mit anderen Börsen geteilt und die Solana Foundation sowie Crypto-ISAC, eine Organisation zum Informationsaustausch, informiert zu haben. Das Unternehmen habe einen Teil der Gelder zurückgeholt, bevor diese Coinbase verließen, nannte dafür aber keinen separaten Betrag. Den Rest verfolge es weiter. Coinbase hat die beteiligten Konten gesperrt und arbeitet bei der Wiederbeschaffung mit Strafverfolgungsbehörden und anderen Kryptobörsen zusammen.
+
+## Was Kunden tun müssen
+
+Während Coinbase die Verarbeitung angehalten hatte, verzögerten sich das Senden und Empfangen von Kryptowährungen auf Solana. Laut Unternehmen müssen Kunden nichts unternehmen. Es riet dazu, nur offiziellen Kanälen von Coinbase zu vertrauen und bei Personen vorsichtig zu sein, die sich als Coinbase ausgeben.
+
+Coinbase erklärte, Kundenvermögen würden im Verhältnis eins zu eins gehalten und blieben Eigentum der Kunden. Die Untersuchung laufe weiter, und das Unternehmen werde weitere bestätigte Informationen veröffentlichen. Für Leser, die überlegen, wie sie Kryptowährungen aufbewahren sollen, erinnert der Vorfall daran, sich darüber zu informieren, wie eine Börse ihr eigenes Geld vom Vermögen ihrer Kunden trennt. Wer Plattformen vergleicht, kann vor der Eröffnung eines Kontos die veröffentlichten Sicherheitsinformationen der Börsen lesen, auch die von [Coinbase](REF).
+
+!soft: Weiterlesen: [Onchain-Daten beziffern Weihnachtsangriff auf Coinbase auf knapp 86 Millionen Dollar](/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026) und [Ist Coinbase für Anfänger sicher?](/articles/is-coinbase-safe-for-beginners).
+
+!end_cta
+
+!disclosure

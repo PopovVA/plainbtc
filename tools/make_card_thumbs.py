@@ -10730,7 +10730,114 @@ def thumb_upbit_naver_dec30_am():
     return base,credits
 
 
+def thumb_ny_stablecoin_dec30_pm():
+    """Lavender paired regulations; separate green distributed-reserves thumbnail."""
+    ink=(65,31,83); purple=(123,65,153); cream=(255,249,240); orange=(238,139,91)
+    credits={"kind":"illustration","sources":[{"title":"New York DFS adopts stablecoin regulations","license":"Facts cited","url":"https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230"}],"note":"Editorial illustration by PlainBTC."}
+    base=gradient_bg(top=(238,220,248),bottom=(211,180,233)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    if S==1.0:
+        bg=(30,91,73); light=(239,245,220); gold=(244,199,92); mid=(65,133,105)
+        d.rectangle([0,0,640,360],fill=bg)
+        for yy in range(0,360,24):
+            for xx in range(0,640,24):
+                d.ellipse([xx,yy,xx+3,yy+3],fill=mid)
+        d.ellipse([263,24,377,138],fill=gold,outline=light,width=4)
+        d.ellipse([277,38,363,124],outline=bg,width=3)
+        t(320,81,"$",62,bg,a="mm")
+        for cx in (130,320,510):
+            d.line([(320,138),(320,166),(cx,166),(cx,193)],fill=light,width=4)
+            d.rounded_rectangle([cx-73,193,cx+73,315],radius=15,fill=light)
+            d.ellipse([cx-43,205,cx+43,291],fill=mid)
+            d.ellipse([cx-29,219,cx+29,277],outline=light,width=5)
+            d.line([(cx-22,248),(cx+22,248)],fill=light,width=5)
+            d.line([(cx,226),(cx,270)],fill=light,width=5)
+            d.ellipse([cx-8,240,cx+8,256],fill=gold)
+        t(624,337,"Illustration: PlainBTC",11,light,b=False,a="ra")
+        return base,credits
+
+    t(28,22,"NEW YORK  /  DEPARTMENT OF FINANCIAL SERVICES",14,ink)
+    t(28,46,"State and federal stablecoin rules",36,ink,width=584)
+    for x,top,title,sub,col in [
+        (28,"STATE","New York","DFS regulation",cream),
+        (231,"FEDERAL","GENIUS Act","U.S. framework",cream)]:
+        d.rounded_rectangle([x+5,116,x+184,303],radius=13,fill=(183,148,207))
+        d.rounded_rectangle([x,109,x+179,296],radius=13,fill=col)
+        t(x+18,126,top,13,purple)
+        t(x+18,153,title,25,ink,width=145)
+        t(x+18,188,sub,14,ink,b=False,width=145)
+        for j,ww in enumerate((139,120,132,94)):
+            d.rounded_rectangle([x+18,220+j*15,x+18+ww,225+j*15],radius=2,fill=(220,204,228))
+    d.ellipse([198,247,240,289],fill=orange,outline=cream,width=3)
+    d.line([(211,263),(227,263)],fill=cream,width=4)
+    d.line([(211,272),(227,272)],fill=cream,width=4)
+    d.rounded_rectangle([438,109,612,296],radius=15,fill=ink)
+    d.rounded_rectangle([438,109,612,153],radius=15,fill=purple)
+    d.rectangle([438,137,612,153],fill=purple)
+    t(525,132,"JANUARY 2027",15,cream,a="mm")
+    t(525,202,"18",76,cream,a="mm")
+    t(525,269,"Effective date",16,cream,b=False,a="mm")
+    t(28,325,"Source: New York DFS, Dec. 30, 2026. Illustration: PlainBTC",11,ink,b=False)
+    t(612,325,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_coinbase_report_dec30_pm():
+    """Terracotta loss and safeguard diagram; separate mint account-check thumbnail."""
+    ink=(92,34,36); cream=(255,247,232); red=(187,65,53); teal=(20,116,111); peach=(255,177,139)
+    credits={"kind":"diagram","sources":[{"title":"Coinbase: Update on our December 25 2026 incident","license":"Facts cited","url":"https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"}],"note":"Editorial diagram by PlainBTC; company names used for identification."}
+    base=gradient_bg(top=(255,192,158),bottom=(250,157,126)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+
+    if S==1.0:
+        bg=(218,243,231); dark=(18,83,79); mint=(132,204,184); pink=(239,116,116); white=(255,254,244)
+        d.rectangle([0,0,640,360],fill=bg)
+        for rr in (70,115,160,205):
+            d.ellipse([320-rr,172-rr,320+rr,172+rr],outline=(190,229,213),width=2)
+        # token document, then shield
+        d.rounded_rectangle([70,65,284,288],radius=20,fill=white,outline=dark,width=3)
+        d.rounded_rectangle([96,91,258,145],radius=12,fill=dark)
+        t(177,118,"Solana",24,white,a="mm")
+        for j in range(3):
+            yy=174+j*35
+            d.ellipse([98,yy-6,110,yy+6],fill=pink if j==1 else mint)
+            d.rounded_rectangle([124,yy-5,252-(j%2)*25,yy+5],radius=4,fill=(212,222,213))
+        for xx in range(298,382,20):
+            d.line([(xx,177),(xx+10,177)],fill=dark,width=4)
+        d.polygon([(480,48),(565,82),(558,196),(536,247),(480,300),(424,247),(402,196),(395,82)],fill=dark)
+        d.polygon([(480,70),(544,96),(538,190),(520,232),(480,274),(440,232),(422,190),(416,96)],outline=mint,width=4)
+        d.line([(443,173),(469,200),(519,139)],fill=white,width=13)
+        t(624,337,"Illustration: PlainBTC",11,dark,b=False,a="ra")
+        return base,credits
+
+    t(28,23,"COINBASE  /  INCIDENT REPORT",14,ink)
+    t(27,47,"$87.5 million",67,ink)
+    t(30,125,"Estimated loss of Coinbase's corporate funds on Dec. 25",19,ink,b=False,width=580)
+    d.rounded_rectangle([28,169,392,303],radius=17,fill=cream)
+    t(47,185,"Automatic safeguard added",20,ink,width=326)
+    # waveform stopped at shield
+    pts=[(48,253),(91,253),(108,230),(127,278),(148,218),(169,270),(187,244),(215,244),(232,226),(250,266),(273,244),(305,244)]
+    d.line(pts,fill=red,width=4)
+    d.ellipse([308,218,372,282],fill=red)
+    d.rounded_rectangle([328,233,336,267],radius=2,fill=cream)
+    d.rounded_rectangle([345,233,353,267],radius=2,fill=cream)
+
+    d.rounded_rectangle([410,169,612,303],radius=17,fill=teal)
+    d.ellipse([489,181,533,225],fill=cream)
+    d.line([(500,203),(508,212),(523,194)],fill=teal,width=5)
+    t(511,246,"Customer funds",17,cream,a="mm",width=184)
+    t(511,273,"Coinbase: unaffected",14,cream,b=False,a="mm",width=184)
+    t(28,325,"Source: Coinbase, Dec. 29, 2026. Diagram: PlainBTC",11,ink,b=False)
+    t(612,325,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
 BUILDERS = {
+    "new-york-dfs-adopts-stablecoin-rules-genius-act-jan-18-2027-dec-2026": thumb_ny_stablecoin_dec30_pm,
+    "coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026": thumb_coinbase_report_dec30_pm,
     "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026": thumb_bittensor_dec30_am,
     "south-korea-ftc-blocks-naver-financial-dunamu-upbit-merger-dec-2026": thumb_upbit_naver_dec30_am,
     "ethereum-pauses-automatic-attester-slashings-jan-7-2027-dec-2026": thumb_eth_slashing_dec29_pm,

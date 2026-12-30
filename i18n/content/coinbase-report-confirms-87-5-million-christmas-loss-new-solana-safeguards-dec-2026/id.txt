@@ -1,0 +1,58 @@
+title: Coinbase memperkirakan kerugian akibat eksploitasi Natal sebesar $87,5 juta dan menambahkan penghentian otomatis untuk Solana
+page_title: Coinbase mengonfirmasi kerugian $87,5 juta akibat eksploitasi Natal
+description: Coinbase mengatakan bahwa bug pada deposit Solana menyebabkan kerugian sekitar $87,5 juta dari dana miliknya sendiri pada 25 Desember. Perusahaan menyatakan dana nasabah tidak terpengaruh dan menjelaskan pengamanan baru.
+og_description: Laporan insiden bursa ini menjelaskan hal yang luput dari perangkat lunak depositnya, seberapa cepat perusahaan merespons, dan perubahan yang dilakukan setelahnya.
+label: Keamanan
+summary: Coinbase mengonfirmasi kehilangan dana perusahaan sekitar $87,5 juta pada 25 Desember akibat bug pada deposit Solana. Bursa tersebut menyatakan tidak ada dana nasabah yang terpengaruh.
+===
+
+Coinbase memperkirakan kehilangan dana miliknya sendiri sekitar $87,5 juta dalam sebuah eksploitasi pada hari Natal, menurut [laporan insiden](L1) yang diterbitkan bursa tersebut pada 29 Desember 2026. Seorang penyerang memanfaatkan bug dalam cara Coinbase memproses deposit Solana, sehingga bursa mengkreditkan deposit yang sebenarnya tidak pernah diterimanya.
+
+Laporan ini merupakan penjelasan terperinci perusahaan mengenai insiden yang sebelumnya telah diperkirakan oleh peneliti blockchain menyebabkan kerugian sekitar $86 juta hingga $87,5 juta. Coinbase mengatakan bahwa kerugian tersebut setara dengan sekitar 1% dari kas dan setara kas sebesar $8,6 miliar yang dilaporkannya per 30 September 2026. Perusahaan menyatakan tidak ada dana atau akun nasabah yang terpengaruh dan penyerang tidak mendapatkan akses tanpa izin ke sistemnya.
+
+!takeaways
+- Coinbase mencatat 298 percobaan deposit palsu di 54 akun.
+- Bursa memblokir 42 deposit penipuan senilai $16,2 juta dan membatalkan sekitar $11 juta kredit penipuan.
+- Coinbase menambahkan pemeriksaan kepemilikan dan penghentian otomatis yang aktif ketika mendeteksi perbedaan saldo yang signifikan.
+
+## Kesalahan dalam pemeriksaan deposit
+
+Ketika nasabah mengirim kripto ke bursa, bursa memeriksa blockchain untuk memastikan deposit telah masuk sebelum menambahkan jumlah tersebut ke saldo nasabah. Di Solana, token disimpan dalam akun token, dan setiap akun memiliki alamat serta pemilik.
+
+Perangkat lunak Coinbase melacak perubahan saldo berdasarkan alamat. Menurut perusahaan, perangkat lunak tersebut tidak memverifikasi apakah pemilik akun penerima telah berubah selama transaksi yang sama. Penyerang memanfaatkan celah itu sehingga peningkatan saldo terlihat seperti deposit bagi Coinbase, sementara penyerang tetap menguasai token. Jumlah yang dikreditkan kemudian memungkinkan penyerang menarik dana.
+
+Coinbase mengatakan bahwa transaksi blockchain yang mendasarinya adalah transaksi yang valid. Masalah yang dijelaskannya terdapat pada perangkat lunak verifikasi deposit milik Coinbase sendiri, bukan kegagalan jaringan Solana.
+
+!figure:cb_amounts_dec30
+
+## Serangan dihentikan dalam 34 menit
+
+Menurut Coinbase, deposit palsu pertama dikreditkan pada pukul 2:45 a.m. ET tanggal 25 Desember, dan permintaan penarikan otomatis menyusul beberapa detik kemudian. Sistem pemantauan terpisah mendeteksi perbedaan 8 menit kemudian. Saat itu, peringatan tersebut dikirim kepada teknisi yang sedang berjaga, yang kemudian membuka penanganan insiden pada pukul 3:05 a.m. ET.
+
+Coinbase mulai menghentikan sementara pemrosesan Solana pada pukul 3:16 a.m. ET. Deposit palsu terakhir dikreditkan pada pukul 3:19 a.m. ET, 34 menit setelah yang pertama. Perbaikan mulai berlaku pada pukul 4:09 a.m. ET. Setelah deposit dilanjutkan, perbaikan tersebut menolak 162 deposit palsu lainnya.
+
+[CoinDesk](L2) dan [Decrypt](L3) juga melaporkan angka dari Coinbase. Perhitungan analis eksternal berbeda: Decrypt melaporkan bahwa perusahaan analitik blockchain BitOK telah mengidentifikasi 460 dugaan deposit dan mengaitkan setidaknya 57 akun Coinbase dengan penyerang.
+
+!mid_cta
+
+## Pengujian sebelumnya dan pengamanan baru
+
+Coinbase menelusuri pengujian paling awal metode ini hingga 28 Mei 2025. Pengujian awal tersebut menggunakan alamat pengganti dan tidak melibatkan Coinbase. Pengujian berikutnya dikirim ke alamat deposit di beberapa bursa lain. Coinbase mengatakan bahwa data blockchain saja tidak menunjukkan apakah ada bursa yang mengkreditkan deposit tersebut. Penyidikannya menemukan bahwa pengujian paling awal yang melibatkan Coinbase terjadi pada Juni 2026.
+
+!figure:cb_timeline_dec30
+
+Kini bursa melakukan pemeriksaan tambahan terhadap kepemilikan akun sebelum mengkreditkan deposit. Bursa juga menambahkan pengamanan yang secara otomatis menghentikan sementara pemrosesan Solana ketika muncul perbedaan yang signifikan, tanpa menunggu campur tangan manusia.
+
+Coinbase mengatakan bahwa perusahaan telah membagikan rincian bug tersebut kepada bursa lain sebelum menerbitkan laporannya dan memberi tahu Solana Foundation serta Crypto-ISAC, sebuah organisasi berbagi informasi. Perusahaan menyatakan telah memulihkan sebagian dana sebelum dana itu keluar dari Coinbase, tanpa menyebutkan jumlah tersendiri, dan sedang melacak sisanya. Coinbase telah memblokir akun yang terlibat dan bekerja sama dengan penegak hukum serta bursa kripto lainnya untuk memulihkan dana.
+
+## Hal yang perlu dilakukan nasabah
+
+Pengiriman dan penerimaan kripto di Solana mengalami keterlambatan selama Coinbase menghentikan sementara pemrosesan. Perusahaan mengatakan nasabah tidak perlu melakukan tindakan apa pun. Coinbase mengingatkan masyarakat agar hanya memercayai saluran resmi Coinbase dan berhati-hati terhadap siapa pun yang menyamar sebagai Coinbase.
+
+Coinbase mengatakan bahwa aset nasabah disimpan dengan perbandingan satu banding satu dan tetap menjadi milik nasabah. Perusahaan menyatakan penyidikannya masih berlangsung dan akan membagikan pembaruan terverifikasi berikutnya. Bagi pembaca yang sedang menentukan cara menyimpan kripto, insiden ini mengingatkan pentingnya memahami bagaimana bursa memisahkan uangnya sendiri dari aset nasabah. Pembaca yang membandingkan platform dapat meninjau informasi keamanan yang diterbitkan oleh bursa, termasuk [Coinbase](REF), sebelum membuka akun.
+
+!soft: Bacaan terkait: [Data onchain memperkirakan peretasan Coinbase pada hari Natal mendekati $86 juta](/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026) dan [Apakah Coinbase aman bagi pemula?](/articles/is-coinbase-safe-for-beginners).
+
+!end_cta
+
+!disclosure
