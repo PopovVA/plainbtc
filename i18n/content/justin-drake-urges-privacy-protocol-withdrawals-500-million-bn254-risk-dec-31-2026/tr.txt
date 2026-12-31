@@ -1,0 +1,56 @@
+title: Ethereum araştırmacısı, kripto gizlilik protokollerindeki yaklaşık 500 milyon doların risk altında olabileceği konusunda uyardı
+page_title: Ethereum araştırmacısından gizlilik protokollerindeki 500 milyon dolar için risk uyarısı
+description: Justin Drake, Tornado Cash, RAILGUN ve Privacy Pools kullanıcılarına fonlarını çekmeleri çağrısında bulundu. Uyarısının kişisel değerlendirmesi olduğunu ve kamuya açık bir kanıtı bulunmadığını belirtti.
+og_description: Drake, BN254 eğrisine dayanan gizlilik havuzlarının günler veya haftalar içinde boşaltılabileceğini söylüyor. Protokollerin yükseltme seçenekleri birbirinden farklı.
+label: Güvenlik
+summary: Justin Drake, kullanıcılara üç gizlilik protokolünden çıkmaları çağrısında bulunurken uyarısının kişisel görüşü olduğunu ve Ethereum Vakfı'nın resmi açıklaması olmadığını vurguladı.
+===
+
+Ethereum Vakfı araştırmacısı Justin Drake, 31 Aralık 2026 Perşembe günü gizlilik protokolleri Tornado Cash, RAILGUN ve Privacy Pools'un kullanıcılarına fonlarını çekmeleri çağrısında bulundu. Drake, birkaç blok zincirinde bulunan yaklaşık 500 milyon doların kriptografik bir saldırıya karşı savunmasız olabileceğini tahmin ettiğini söyledi. Uyarının kişisel değerlendirmesi olduğunu belirtti ve bunu destekleyen herhangi bir kanıt yayımlamadığını kabul etti.
+
+Drake, [X'teki paylaşımında](L1), BN254 adlı bir kriptografik eğriyi kullanan havuzların "günler veya haftalar" içinde boşaltılmasının mümkün olduğunu söyledi. Kullanıcılara "güvenli bir şekilde mümkün olan en kısa sürede" çıkmalarını önerirken şunu ekledi: "Panik yapmayın ve acele etmeyin." Drake yeni bir hırsızlık bildirmedi.
+
+!takeaways
+- Drake, uyarısının Ethereum Vakfı'nın açıklaması değil, kişisel görüşü olduğunu söyledi.
+- Tornado Cash ve Privacy Pools'un ilk sürümü kullandıkları kriptografiyi değiştiremiyor, RAILGUN ise farklı bir eğriye geçmeyi planlıyor.
+- Ethereum Vakfı, 6 Aralık tarihli duyurusunda Ethereum ağının kendisinin ve normal cüzdanlarda tutulan ETH ile tokenların etkilenmediğini belirtmişti.
+
+## Uyarı neyle ilgili?
+
+Gizlilik protokolleri, aynı kişinin para yatırma ve çekme işlemleri arasında bağlantı kurulmasını zorlaştırmak için tasarlanmıştır. [crypto.news](L3) haberine göre Drake'in adını verdiği protokoller, sıfır bilgi kanıtlarını kontrol etmek için BN254 kullanıyor. Bu kanıtlar, bir programın işlemle ilgili özel ayrıntıları açıklamadan para çekme işleminin geçerli olduğunu doğrulamasını sağlıyor.
+
+crypto.news'in aktardığına göre Drake, BN254'ün kırılmasının bir saldırganın sahte kanıtlar oluşturmasına ve başkalarına ait varlıkları çekmesine olanak tanıyabileceğini belirtti. Endişe yalnızca gelecekteki kuantum bilgisayarlarla sınırlı değil. Ethereum Vakfı'nın Drake ve Antonio Sanso tarafından yazılan [6 Aralık tarihli duyurusunda](L5), BN254'ün kuantum bilgisayarı olmayan saldırganlara karşı da güvensiz kabul edilmesi gerektiği belirtilmişti.
+
+[Cointelegraph'ın haberine göre](L2), Drake'in son uyarısı, aralarında Ulusal Güvenlik Ajansı'nın da bulunduğu beş ABD devlet kurumunun eşleştirme tabanlı kriptografi kullanan sistemlerin korunması için derhal harekete geçilmesi çağrısından bir gün sonra geldi. BN254 bu kriptografi ailesine ait.
+
+!figure:privacy_chart_dec31
+
+## Havuzlarda ne kadar para kaldı?
+
+Drake, Tornado Cash'te tutulan fonların 6 Aralık tarihli duyurudan bu yana %35 azaldığını söyledi. crypto.news'in aktardığı ETHBEAT takip verilerine göre, 31 Aralık'ta ABD Doğu Saati ile 1:15 itibarıyla ETHBEAT'in izlediği ve BN254 kullanan Ethereum gizlilik protokollerinde 431,57 milyon dolar bulunuyordu. ETHBEAT yalnızca Ethereum'u hesaba kattığı için bu rakam Drake'in tahmininden daha dar bir kapsamı ifade ediyor.
+
+ETHBEAT'in listelediği protokoller arasında Tornado Cash, 24 havuzda 338,62 milyon dolar tutuyordu. RAILGUN'da ise 82,9 milyon dolar vardı. Privacy Pools'un 1. sürümünde 7,67 milyon dolar, 2. sürümünde 1,52 milyon dolar bulunuyordu. İlk uyarıdan bu yana izlenen protokollerde 369,18 milyon dolarlık para çekme ve 193,63 milyon dolarlık yeni para yatırma işlemi gerçekleşmişti. Böylece net çıkış 175,55 milyon dolar oldu.
+
+!mid_cta
+
+## Hangi protokoller yükseltilebiliyor?
+
+Tornado Cash ve Privacy Pools'un 1. sürümü, değiştirilemez akıllı sözleşmeler üzerinde çalışıyor. Bunlar, yayına alındıktan sonra değiştirilemeyen yazılımlardır. Drake, bu nedenle kullanıcıların fonlarını kendilerinin çekmesi gerekeceğini söyledi. Ayrıca Privacy Pools'un 1. sürümünün yakında yeni para yatırma işlemlerini kabul etmeyi bırakabileceğini, ancak doğrulanmış bir tarih olmadığını belirtti.
+
+RAILGUN, tokenlarını stake eden kişilerin güncellemeler için oy kullandığı bir yönetişim sistemi aracılığıyla değiştirilebiliyor. Drake, RAILGUN'un teknik katkıda bulunanlarının kendisine yaklaşık bir ay içinde BLS12-381 adlı başka bir eğriye geçmeyi planladıklarını söylediğini aktardı. Drake bu zaman çizelgesini "çok yetersiz ve çok geç" olarak nitelendirdi.
+
+Privacy Pools'un arkasındaki ekip olan 0xbow, yeni sürüm konusunda farklı bir tutum sergiliyor. [Unchained'ın aktardığına göre](L4) 0xbow, daha önceki bir güncellemede, yükseltilebilen 2. sürümün kullanıcılarının acilen para çekmesine gerek olmadığını söylemişti. Ekip, BN254'e dayanmayan ikinci bir kontrol ekliyor. Cointelegraph, RAILGUN, Privacy Pools ve OpenZeppelin'den yorum istediğini ancak haberini yayımladığında yanıt almadığını bildirdi.
+
+!figure:privacy_status_dec31
+
+## Kullanıcılara yönelik önceki tavsiyeler
+
+Ethereum Vakfı'nın 6 Aralık tarihli duyurusu, Tornado Cash kullanıcılarına fonlarını kontrol ettikleri bir cüzdana çekmelerini öneriyor ve daha iyi gizlilik için her çekim işleminde yeni bir adres kullanmalarını tavsiye ediyordu. Duyuruda ayrıca, bir yatırma işlemine erişim sağlayan gizli bilgi olan çekim notunun hiçbir zaman paylaşılmaması gerektiği ve sahte web siteleri ile sahte kurtarma hizmetleriyle karşılaşılabileceği uyarısı yer alıyordu.
+
+6 Aralık tarihli duyuru BN254 kanıtlarına dayanan uygulamalara odaklandığı için, [Coinbase](REF) veya başka bir borsadaki hesabında kripto tutan kişileri doğrudan kapsamıyor. Vakıf ayrıca Ethereum uygulamalarının çoğunun etkilenmediğini belirtmiş, bu kanıtlar üzerine kurulu hizmetlerden ek güvenlik önlemlerini gözden geçirmelerini istemişti.
+
+!soft: İlgili içerikler: [Ethereum Vakfı'nın BN254 hakkındaki Aralık uyarısı](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026) ve [saklamalı ve kişisel saklamalı kripto cüzdanları](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -11074,7 +11074,123 @@ def thumb_cryptocom_dec31():
     return base,credits
 
 
+
+def thumb_privacy_drake_dec31():
+    """Lime privacy-pool warning preview; separate turquoise outflow thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"Justin Drake on X","license":"Facts cited","url":"https://x.com/drakefjustin/status/2138571461627420929"},
+      {"title":"crypto.news report on privacy pools","license":"Facts cited","url":"https://crypto.news/ethereum-privacy-pools-500m-cryptographic-risk/"}],
+      "note":"Editorial illustration by PlainBTC."}
+    white=(255,253,239)
+    if S==1.0:
+        bg=(19,116,111);light=(218,247,231);gold=(255,220,92);ink=(14,67,65)
+        base,d,t=_dec31_canvas(bg)
+        t(320,38,"Privacy pool withdrawals",32,white,a="mm")
+        d.ellipse([45,265,335,316],fill=(12,87,85))
+        d.polygon([(45,155),(335,155),(313,287),(67,287)],fill=light)
+        d.ellipse([45,122,335,188],fill=white)
+        d.ellipse([65,132,315,178],fill=(42,145,137))
+        t(190,236,"BN254",39,ink,a="mm")
+        for x,y in [(283,91),(358,85),(433,107)]:
+            d.ellipse([x,y,x+49,y+49],fill=gold,outline=white,width=2)
+            t(x+24.5,y+25,"$",25,ink,a="mm")
+        d.rounded_rectangle([391,190,595,304],radius=18,fill=white)
+        d.rounded_rectangle([515,222,606,273],radius=9,fill=gold)
+        d.ellipse([534,241,548,255],fill=ink)
+        t(620,337,"Illustration: PlainBTC",11,light,b=False,a="ra")
+        return base,credits
+
+    bg=(211,232,105);ink=(47,37,70);pur=(94,62,143);pink=(244,153,139)
+    base,d,t=_dec31_canvas(bg)
+    for x in range(15,640,30):
+        for y in range(15,360,30):
+            d.ellipse([x-1.5,y-1.5,x+1.5,y+1.5],fill=(190,213,86))
+    t(36,34,"PRIVACY PROTOCOLS",14,ink)
+    t(34,76,"~$500M",55,ink,width=305)
+    t(38,158,"could be at risk,",29,ink)
+    t(38,195,"researcher warns",29,ink)
+    t(38,251,"Personal assessment",17,pur)
+    t(38,274,"No public proof provided",17,pur,b=False)
+
+    # Shield with a visible crack, representing the researcher's concern.
+    d.polygon([(474,39),(590,82),(580,207),(548,263),(474,312),(400,263),(368,207),(358,82)],fill=pur)
+    d.polygon([(474,61),(568,95),(559,200),(532,247),(474,288),(416,247),(389,200),(380,95)],fill=white)
+    d.arc([435,99,513,181],180,360,fill=ink,width=13)
+    d.line([(441,140),(441,165)],fill=ink,width=13)
+    d.line([(507,140),(507,165)],fill=ink,width=13)
+    d.rounded_rectangle([420,158,528,237],radius=12,fill=pur)
+    d.ellipse([465,181,483,199],fill=bg)
+    d.polygon([(470,194),(478,194),(482,218),(466,218)],fill=bg)
+    d.line([(565,69),(536,112),(558,137),(529,158)],fill=ink,width=6)
+    d.rounded_rectangle([417,267,531,307],radius=20,fill=pink,outline=ink,width=2)
+    t(474,287,"BN254",21,ink,a="mm")
+    t(36,329,"Source: Justin Drake, Dec. 31, 2026",11,ink,b=False)
+    t(604,329,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_iran_seizure_dec31():
+    """Ice-blue courthouse and frozen stablecoin preview; separate peach distribution thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"US Central Command statement, Dec. 31, 2026","license":"Facts cited","url":"https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4687921/centcom-interagency-partners-seize-475-million-in-iranian-cryptocurrency-for-te/"},
+      {"title":"Tether freeze announcement","license":"Facts cited","url":"https://tether.io/news/tether-supports-freeze-of-more-than-344-million-in-usdt-in-coordination-with-ofac-and-u-s-law-enforcement/"}],
+      "note":"Editorial illustration by PlainBTC."}
+    white=(255,255,250)
+    if S==1.0:
+        bg=(255,211,139);ink=(95,44,38);red=(181,73,58);green=(40,116,99)
+        base,d,t=_dec31_canvas(bg)
+        d.ellipse([39,93,243,297],fill=green,outline=white,width=6)
+        d.ellipse([55,109,227,281],outline=(183,226,199),width=3)
+        t(141,173,"USDT",46,white,a="mm")
+        t(141,220,"Stablecoin",20,white,b=False,a="mm")
+        for j,y in enumerate([91,180,269]):
+            d.line([(235,195),(303,195),(303,y),(358,y)],fill=ink,width=4)
+            d.polygon([(357,y-9),(373,y),(357,y+9)],fill=ink)
+            cx=421
+            d.ellipse([cx-21,y-34,cx+21,y+8],fill=red if j!=1 else ink)
+            d.pieslice([cx-38,y+2,cx+38,y+75],180,360,fill=red if j!=1 else ink)
+            d.rounded_rectangle([475,y-23,599,y+24],radius=10,fill=white)
+            d.line([(492,y-7),(580,y-7)],fill=(218,177,128),width=5)
+            d.line([(492,y+8),(552,y+8)],fill=(218,177,128),width=5)
+        t(620,337,"Illustration: PlainBTC",11,ink,b=False,a="ra")
+        return base,credits
+
+    bg=(190,228,240);ink=(35,65,91);mid=(66,119,149);ice=(232,248,252);gold=(239,177,66)
+    base,d,t=_dec31_canvas(bg)
+    d.ellipse([330,-60,720,390],fill=(164,211,229))
+    # Courthouse
+    d.polygon([(30,116),(171,43),(312,116)],fill=ink)
+    d.polygon([(64,108),(171,57),(278,108)],fill=ice)
+    d.rectangle([35,119,307,137],fill=ink)
+    for x in [52,112,172,232,277]:
+        d.rectangle([x,145,x+20,267],fill=white)
+        d.rectangle([x-6,139,x+26,147],fill=mid)
+        d.rectangle([x-6,265,x+26,273],fill=mid)
+    d.rectangle([35,275,307,287],fill=ink)
+    d.rectangle([23,290,319,303],fill=mid)
+
+    # Frozen stablecoin token overlapping the courthouse.
+    cx,cy,rr=235,224,78
+    d.rounded_rectangle([cx-91,cy-91,cx+91,cy+91],radius=22,fill=(226,246,250),outline=white,width=4)
+    d.ellipse([cx-rr+14,cy-rr+14,cx+rr-14,cy+rr-14],fill=(30,129,119),outline=white,width=3)
+    t(cx,cy-8,"USDT",29,white,a="mm")
+    t(cx,cy+25,"Frozen",17,white,b=False,a="mm")
+
+    t(355,53,"US SEIZURE IN 2026",14,ink)
+    t(357,78,"Nearly",24,ink,b=False)
+    t(353,107,"$475M",62,ink,width=255)
+    t(357,181,"Crypto linked to Iran",22,ink,b=False,width=248)
+    d.rounded_rectangle([355,241,611,306],radius=12,fill=white)
+    t(371,251,"1,300+ Americans",23,ink,width=225)
+    t(371,281,"receiving compensation",15,ink,b=False,width=225)
+    t(30,329,"Source: US Central Command, Dec. 31, 2026",11,ink,b=False)
+    t(610,329,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
 BUILDERS = {
+    "justin-drake-urges-privacy-protocol-withdrawals-500-million-bn254-risk-dec-31-2026": thumb_privacy_drake_dec31,
+    "us-seizes-nearly-475-million-iranian-crypto-compensation-victims-dec-31-2026": thumb_iran_seizure_dec31,
     "bitcoin-etfs-first-year-net-outflows-2026-53-2-million-inflow-dec-31-2026": thumb_etf_annual_dec31,
     "crypto-com-warns-exchange-transaction-data-scylladb-breach-dec-2026": thumb_cryptocom_dec31,
     "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026": thumb_btc_rally_dec30_eve,

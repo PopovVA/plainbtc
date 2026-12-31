@@ -1,0 +1,56 @@
+title: Ethereum researcher warns roughly $500 million in crypto privacy protocols may be at risk
+page_title: Ethereum researcher warns of $500 million privacy protocol risk
+description: Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw, calling his warning a personal assessment and saying he had no public proof.
+og_description: Drake says privacy pools that rely on the BN254 curve could be drained in days or weeks. The protocols have different options for upgrading.
+label: Security
+summary: Justin Drake urged users to leave three privacy protocols, while stressing that his warning is his personal view and not an official Ethereum Foundation statement.
+===
+
+Ethereum Foundation researcher Justin Drake on Thursday, Dec. 31, 2026, urged users of the privacy protocols Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds. He estimated that roughly $500 million across several blockchains could be vulnerable to a cryptographic attack. Drake said the warning was his personal assessment and acknowledged that he had not published evidence to support it.
+
+In his [post on X](L1), Drake said pools using a cryptographic curve called BN254 could plausibly be drained within "days or weeks." He told users to leave "as soon as safely possible," while adding: "Don't panic and don't rush." He reported no new theft.
+
+!takeaways
+- Drake said his warning was a personal view, not a statement by the Ethereum Foundation.
+- Tornado Cash and the first version of Privacy Pools cannot change the cryptography they use, while RAILGUN plans to move to a different curve.
+- The Ethereum Foundation said in its Dec. 6 advisory that Ethereum itself and ETH and tokens in ordinary wallets are not affected.
+
+## What the warning is about
+
+Privacy protocols are designed to make it harder to connect deposits and withdrawals by the same person. According to [crypto.news](L3), the protocols named by Drake use BN254 to check zero-knowledge proofs. These proofs allow a program to confirm that a withdrawal is valid without revealing the private details behind it.
+
+Crypto.news reported that, according to Drake, breaking BN254 could let an attacker create false proofs and withdraw assets belonging to other people. The concern is not limited to future quantum computers. The Ethereum Foundation's [Dec. 6 advisory](L5), written by Drake and Antonio Sanso, said BN254 should be treated as insecure even against attackers without quantum computers.
+
+Drake's latest warning came a day after five US government agencies, including the National Security Agency, called for immediate action to protect systems that use pairing-based cryptography, [Cointelegraph reported](L2). BN254 belongs to that family of cryptography.
+
+!figure:privacy_chart_dec31
+
+## How much money remains in the pools
+
+Drake said the funds held in Tornado Cash had fallen by 35% since the Dec. 6 advisory. Data from the tracker ETHBEAT, cited by crypto.news, showed $431.57 million across the Ethereum privacy protocols using BN254 that it tracks, as of 1:15 a.m. ET on Dec. 31. That is a narrower figure than Drake's estimate, because ETHBEAT counts only Ethereum.
+
+Among the protocols listed by ETHBEAT, Tornado Cash accounted for $338.62 million across 24 pools and RAILGUN for $82.9 million. Privacy Pools version 1 held $7.67 million and version 2 held $1.52 million. Since the initial warning, the tracked protocols had recorded $369.18 million in withdrawals and $193.63 million in new deposits, a net outflow of $175.55 million.
+
+!mid_cta
+
+## Which protocols can upgrade
+
+Tornado Cash and Privacy Pools version 1 run on immutable smart contracts, meaning software that cannot be changed after it is deployed. Drake said their users would therefore need to withdraw individually. He also said Privacy Pools version 1 could soon stop accepting new deposits, but gave no confirmed date.
+
+RAILGUN can be changed through governance, in which people who stake its token vote on updates. Drake said RAILGUN's technical contributors told him they plan to switch to another curve, BLS12-381, in about a month. He described that timeline as "too little, too late."
+
+The team behind Privacy Pools, 0xbow, has taken a different position on its newer version. As [Unchained reported](L4), 0xbow said in an earlier update that users of version 2, which can be upgraded, did not need to withdraw urgently. It is adding a second check that does not depend on BN254. Cointelegraph said it had asked RAILGUN, Privacy Pools and OpenZeppelin for comment and had not received replies when it published its report.
+
+!figure:privacy_status_dec31
+
+## Earlier guidance for users
+
+The Dec. 6 Ethereum Foundation advisory told Tornado Cash users to withdraw to a wallet they control and suggested using a fresh address for each withdrawal for better privacy. It warned users never to share their withdrawal note, the secret information that gives access to a deposit, and to expect fake websites and fake recovery services.
+
+Anyone holding crypto through an exchange account, at [Coinbase](REF) or elsewhere, is not directly covered by the Dec. 6 advisory, which focused on applications that rely on BN254 proofs. The foundation also said most Ethereum applications were unaffected, while asking services built on those proofs to review their additional safeguards.
+
+!soft: Related reading: [Ethereum Foundation's December warning about BN254](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026) and [custodial and self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,56 @@
+title: Peneliti Ethereum memperingatkan bahwa sekitar 500 juta dolar AS dalam protokol privasi kripto mungkin berisiko
+page_title: Peneliti Ethereum memperingatkan risiko 500 juta dolar AS dalam protokol privasi
+description: Justin Drake mendesak pengguna Tornado Cash, RAILGUN, dan Privacy Pools untuk menarik dana. Ia menyebut peringatannya sebagai penilaian pribadi dan mengatakan tidak memiliki bukti yang dipublikasikan.
+og_description: Drake mengatakan dana dalam kumpulan privasi yang bergantung pada kurva BN254 dapat dikuras dalam hitungan hari atau minggu. Setiap protokol memiliki pilihan peningkatan yang berbeda.
+label: Keamanan
+summary: Justin Drake mendesak pengguna untuk keluar dari tiga protokol privasi, sambil menegaskan bahwa peringatannya merupakan pandangan pribadi dan bukan pernyataan resmi Ethereum Foundation.
+===
+
+Peneliti Ethereum Foundation, Justin Drake, pada Kamis, 31 Desember 2026, mendesak pengguna protokol privasi Tornado Cash, RAILGUN, dan Privacy Pools untuk menarik dana mereka. Ia memperkirakan sekitar 500 juta dolar AS di beberapa blockchain mungkin rentan terhadap serangan kriptografi. Drake mengatakan bahwa peringatan tersebut merupakan penilaian pribadinya dan mengakui bahwa ia belum menerbitkan bukti yang mendukungnya.
+
+Dalam [unggahannya di X](L1), Drake mengatakan bahwa kumpulan dana yang menggunakan kurva kriptografi bernama BN254 kemungkinan dapat dikuras dalam "hitungan hari atau minggu". Ia meminta pengguna keluar "secepat mungkin dengan cara yang aman", sambil menambahkan: "Jangan panik dan jangan terburu-buru." Ia tidak melaporkan adanya pencurian baru.
+
+!takeaways
+- Drake mengatakan bahwa peringatannya merupakan pandangan pribadi, bukan pernyataan Ethereum Foundation.
+- Tornado Cash dan versi pertama Privacy Pools tidak dapat mengganti kriptografi yang digunakan, sedangkan RAILGUN berencana beralih ke kurva lain.
+- Dalam imbauannya pada 6 Desember, Ethereum Foundation menyatakan bahwa Ethereum sendiri serta ETH dan token di dompet biasa tidak terpengaruh.
+
+## Isi peringatan tersebut
+
+Protokol privasi dirancang untuk mempersulit pihak lain menghubungkan setoran dan penarikan yang dilakukan oleh orang yang sama. Menurut [crypto.news](L3), protokol yang disebutkan Drake menggunakan BN254 untuk memeriksa bukti tanpa pengetahuan. Bukti ini memungkinkan suatu program memastikan bahwa penarikan dana valid tanpa mengungkapkan detail pribadi di baliknya.
+
+Crypto.news melaporkan bahwa, menurut Drake, keberhasilan menembus BN254 dapat memungkinkan penyerang membuat bukti palsu dan menarik aset milik orang lain. Kekhawatiran ini tidak terbatas pada komputer kuantum di masa depan. [Imbauan 6 Desember](L5) dari Ethereum Foundation, yang ditulis oleh Drake dan Antonio Sanso, menyatakan bahwa BN254 harus dianggap tidak aman bahkan terhadap penyerang yang tidak memiliki komputer kuantum.
+
+Peringatan terbaru Drake muncul sehari setelah lima lembaga pemerintah AS, termasuk Badan Keamanan Nasional, menyerukan tindakan segera untuk melindungi sistem yang menggunakan kriptografi berbasis pairing, menurut [laporan Cointelegraph](L2). BN254 termasuk dalam keluarga kriptografi tersebut.
+
+!figure:privacy_chart_dec31
+
+## Berapa banyak dana yang tersisa
+
+Drake mengatakan bahwa dana di Tornado Cash telah turun 35% sejak imbauan 6 Desember. Data dari pelacak ETHBEAT yang dikutip crypto.news menunjukkan adanya 431,57 juta dolar AS di protokol privasi Ethereum yang menggunakan BN254 dan dipantau oleh pelacak tersebut, per pukul 1:15 dini hari waktu bagian timur AS pada 31 Desember. Cakupan angka ini lebih sempit daripada perkiraan Drake karena ETHBEAT hanya menghitung Ethereum.
+
+Di antara protokol yang dicantumkan ETHBEAT, Tornado Cash menyimpan 338,62 juta dolar AS di 24 kumpulan dana dan RAILGUN menyimpan 82,9 juta dolar AS. Privacy Pools versi 1 menyimpan 7,67 juta dolar AS dan versi 2 menyimpan 1,52 juta dolar AS. Sejak peringatan awal, protokol yang dipantau mencatat penarikan sebesar 369,18 juta dolar AS dan setoran baru sebesar 193,63 juta dolar AS, sehingga arus keluar bersih mencapai 175,55 juta dolar AS.
+
+!mid_cta
+
+## Protokol mana yang dapat ditingkatkan
+
+Tornado Cash dan Privacy Pools versi 1 berjalan pada kontrak pintar yang tidak dapat diubah, yaitu perangkat lunak yang tidak bisa diubah setelah diterapkan. Karena itu, Drake mengatakan bahwa pengguna harus menarik dana sendiri. Ia juga mengatakan bahwa Privacy Pools versi 1 mungkin segera berhenti menerima setoran baru, tetapi tidak memberikan tanggal yang pasti.
+
+RAILGUN dapat diubah melalui tata kelola, yaitu proses ketika pemegang token yang melakukan staking memberikan suara untuk pembaruan. Drake mengatakan bahwa kontributor teknis RAILGUN memberitahunya tentang rencana untuk beralih ke kurva lain, BLS12-381, dalam waktu sekitar satu bulan. Ia menyebut jadwal tersebut "terlalu sedikit dan terlalu terlambat".
+
+Tim di balik Privacy Pools, 0xbow, mengambil sikap berbeda terkait versi terbarunya. Seperti [dilaporkan Unchained](L4), dalam pembaruan sebelumnya 0xbow menyatakan bahwa pengguna versi 2, yang dapat ditingkatkan, tidak perlu segera menarik dana. Tim tersebut sedang menambahkan pemeriksaan kedua yang tidak bergantung pada BN254. Cointelegraph mengatakan telah meminta komentar dari RAILGUN, Privacy Pools, dan OpenZeppelin, tetapi belum menerima tanggapan saat menerbitkan laporannya.
+
+!figure:privacy_status_dec31
+
+## Panduan sebelumnya bagi pengguna
+
+Imbauan Ethereum Foundation pada 6 Desember meminta pengguna Tornado Cash menarik dana ke dompet yang mereka kendalikan dan menyarankan penggunaan alamat baru untuk setiap penarikan demi privasi yang lebih baik. Imbauan tersebut memperingatkan pengguna agar tidak pernah membagikan catatan penarikan, yaitu informasi rahasia yang memberikan akses ke setoran, serta mengingatkan mereka tentang kemungkinan munculnya situs web dan layanan pemulihan palsu.
+
+Orang yang menyimpan kripto melalui akun bursa, baik di [Coinbase](REF) maupun di tempat lain, tidak tercakup secara langsung oleh imbauan 6 Desember, yang berfokus pada aplikasi yang bergantung pada bukti BN254. Ethereum Foundation juga menyatakan bahwa sebagian besar aplikasi Ethereum tidak terpengaruh, sambil meminta layanan yang dibangun di atas bukti tersebut untuk meninjau perlindungan tambahan mereka.
+
+!soft: Bacaan terkait: [peringatan Ethereum Foundation tentang BN254 pada bulan Desember](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026) dan [dompet kripto kustodian dan swakustodi](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure

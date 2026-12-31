@@ -1,0 +1,56 @@
+title: Un chercheur d'Ethereum avertit qu'environ 500 millions de dollars dans des protocoles de confidentialité crypto pourraient être menacés
+page_title: Un chercheur d'Ethereum alerte sur un risque de 500 millions de dollars pour des protocoles de confidentialité
+description: Justin Drake a exhorté les utilisateurs de Tornado Cash, RAILGUN et Privacy Pools à retirer leurs fonds, en précisant que cet avertissement reposait sur son évaluation personnelle et qu'il ne disposait d'aucune preuve publique.
+og_description: Selon Drake, les pools de confidentialité qui reposent sur la courbe BN254 pourraient être vidés d'ici quelques jours ou quelques semaines. Les protocoles ne disposent pas tous des mêmes possibilités de mise à niveau.
+label: Sécurité
+summary: Justin Drake a exhorté les utilisateurs à quitter trois protocoles de confidentialité, en insistant sur le fait qu'il s'agissait de son avis personnel et non d'une déclaration officielle de la Fondation Ethereum.
+===
+
+Le jeudi 31 décembre 2026, Justin Drake, chercheur à la Fondation Ethereum, a exhorté les utilisateurs des protocoles de confidentialité Tornado Cash, RAILGUN et Privacy Pools à retirer leurs fonds. Il a estimé qu'environ 500 millions de dollars répartis sur plusieurs blockchains pourraient être vulnérables à une attaque cryptographique. Drake a précisé que cet avertissement correspondait à son évaluation personnelle et a reconnu ne pas avoir publié d'éléments de preuve à l'appui.
+
+Dans son [message sur X](L1), Drake a indiqué qu'il était plausible que les pools utilisant une courbe cryptographique appelée BN254 soient vidés d'ici « quelques jours ou quelques semaines ». Il a conseillé aux utilisateurs de se retirer « dès que possible en toute sécurité », tout en ajoutant : « Ne paniquez pas et ne vous précipitez pas. » Il n'a signalé aucun nouveau vol.
+
+!takeaways
+- Drake a précisé que son avertissement relevait de son opinion personnelle et non d'une déclaration de la Fondation Ethereum.
+- Tornado Cash et la première version de Privacy Pools ne peuvent pas modifier la cryptographie qu'ils utilisent, tandis que RAILGUN prévoit de passer à une autre courbe.
+- Dans son alerte du 6 décembre, la Fondation Ethereum a indiqué qu'Ethereum lui-même, ainsi que l'ETH et les jetons détenus dans des portefeuilles ordinaires, n'étaient pas concernés.
+
+## L'objet de l'avertissement
+
+Les protocoles de confidentialité sont conçus pour rendre plus difficile l'établissement d'un lien entre les dépôts et les retraits d'une même personne. Selon [crypto.news](L3), les protocoles cités par Drake utilisent BN254 pour vérifier des preuves à divulgation nulle de connaissance. Ces preuves permettent à un programme de confirmer qu'un retrait est valide sans révéler les informations privées qui s'y rapportent.
+
+Crypto.news a rapporté que, selon Drake, compromettre BN254 pourrait permettre à un attaquant de fabriquer de fausses preuves et de retirer des actifs appartenant à d'autres personnes. Le problème ne se limite pas aux futurs ordinateurs quantiques. L'[alerte du 6 décembre](L5) de la Fondation Ethereum, rédigée par Drake et Antonio Sanso, indiquait que BN254 devait être considérée comme non sécurisée, même face à des attaquants ne disposant pas d'ordinateurs quantiques.
+
+Le dernier avertissement de Drake est intervenu le lendemain de l'appel de cinq agences du gouvernement américain, dont l'Agence nationale de sécurité (NSA), à prendre des mesures immédiates pour protéger les systèmes utilisant la cryptographie fondée sur les couplages, [a rapporté Cointelegraph](L2). BN254 appartient à cette famille de cryptographie.
+
+!figure:privacy_chart_dec31
+
+## Combien d'argent reste dans les pools
+
+Drake a indiqué que les fonds détenus dans Tornado Cash avaient diminué de 35 % depuis l'alerte du 6 décembre. Les données de l'outil de suivi ETHBEAT citées par crypto.news faisaient état de 431,57 millions de dollars dans les protocoles de confidentialité d'Ethereum utilisant BN254 qu'il suit, le 31 décembre à 1 h 15, heure de l'Est des États-Unis. Ce chiffre a un périmètre plus restreint que l'estimation de Drake, car ETHBEAT ne prend en compte qu'Ethereum.
+
+Parmi les protocoles répertoriés par ETHBEAT, Tornado Cash détenait 338,62 millions de dollars répartis dans 24 pools et RAILGUN 82,9 millions de dollars. La version 1 de Privacy Pools contenait 7,67 millions de dollars et la version 2, 1,52 million de dollars. Depuis l'alerte initiale, les protocoles suivis avaient enregistré 369,18 millions de dollars de retraits et 193,63 millions de dollars de nouveaux dépôts, soit une sortie nette de 175,55 millions de dollars.
+
+!mid_cta
+
+## Quels protocoles peuvent être mis à niveau
+
+Tornado Cash et la version 1 de Privacy Pools fonctionnent avec des contrats intelligents immuables, c'est-à-dire des logiciels qui ne peuvent plus être modifiés après leur déploiement. Drake a donc indiqué que leurs utilisateurs devraient retirer eux-mêmes leurs fonds. Il a également précisé que la version 1 de Privacy Pools pourrait bientôt cesser d'accepter de nouveaux dépôts, sans donner de date confirmée.
+
+RAILGUN peut être modifié par son système de gouvernance, dans lequel les personnes qui mettent son jeton en jeu par staking votent sur les mises à jour. Drake a rapporté que les contributeurs techniques de RAILGUN lui avaient indiqué prévoir de passer à une autre courbe, BLS12-381, d'ici environ un mois. Il a qualifié ce délai de « trop peu, trop tard ».
+
+L'équipe derrière Privacy Pools, 0xbow, a adopté une position différente concernant sa version la plus récente. Comme l'a [rapporté Unchained](L4), 0xbow avait indiqué dans une mise à jour antérieure que les utilisateurs de la version 2, qui peut être mise à niveau, n'avaient pas besoin de retirer leurs fonds en urgence. L'équipe ajoute une seconde vérification qui ne dépend pas de BN254. Cointelegraph a précisé avoir sollicité des commentaires auprès de RAILGUN, Privacy Pools et OpenZeppelin, sans avoir reçu de réponse au moment de la publication de son article.
+
+!figure:privacy_status_dec31
+
+## Les recommandations précédentes aux utilisateurs
+
+L'alerte du 6 décembre de la Fondation Ethereum conseillait aux utilisateurs de Tornado Cash de retirer leurs fonds vers un portefeuille qu'ils contrôlent et suggérait d'utiliser une nouvelle adresse pour chaque retrait afin de mieux protéger leur confidentialité. Elle avertissait qu'il ne fallait jamais partager sa note de retrait, l'information secrète donnant accès à un dépôt, et qu'il fallait s'attendre à voir apparaître de faux sites et de faux services de récupération.
+
+Les personnes qui détiennent des cryptomonnaies sur le compte d'une plateforme d'échange, chez [Coinbase](REF) ou ailleurs, ne sont pas directement visées par l'alerte du 6 décembre, qui portait sur les applications reposant sur des preuves BN254. La fondation avait également précisé que la plupart des applications Ethereum n'étaient pas concernées, tout en demandant aux services fondés sur ces preuves de réexaminer leurs protections supplémentaires.
+
+!soft: À lire aussi : [l'avertissement de décembre de la Fondation Ethereum sur BN254](/articles/ethereum-foundation-bn254-insecure-tornado-cash-12900-eth-withdrawn-dec-2026) et [les portefeuilles crypto avec ou sans délégation de la conservation](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody).
+
+!end_cta
+
+!disclosure
