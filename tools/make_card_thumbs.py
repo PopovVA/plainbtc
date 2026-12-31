@@ -10952,7 +10952,131 @@ def thumb_us_crypto_agencies_dec30_eve():
 
 
 
+
+def _dec31_canvas(top, bottom=None):
+    base=gradient_bg(top=top,bottom=bottom or top);d=Draw(base)
+    def t(x,y,s,size,c,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7:size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    return base,d,t
+
+def thumb_etf_annual_dec31():
+    """Olive and cream annual ledger preview; separate pink three-day flow thumbnail."""
+    data=json.loads((ROOT/"tools/data/farside-btc-etf-dec31-2026.json").read_text())
+    credits={"kind":"chart","sources":[{"title":"Farside Investors Bitcoin ETF flow data","license":"Facts cited","url":"https://farside.co.uk/bitcoin-etf-flow-all-data/"}],"note":"Chart by PlainBTC from Farside Investors data through Dec. 30, 2026."}
+    if S==1.0:
+        bg=(244,190,190);ink=(83,35,48);white=(255,244,235);green=(37,110,88);red=(166,47,65)
+        base,d,t=_dec31_canvas(bg)
+        for x in range(0,640,32):
+            d.line([(x,0),(x,360)],fill=(238,178,180),width=1)
+        d.rectangle([65,30,575,330],fill=white)
+        t(549,48,"US$ million",14,ink,b=False,a="ra")
+        vals=[("Dec 28",147.8),("Dec 29",-12.7),("Dec 30",53.2)]
+        zero=211;scale=0.85
+        for i,(lab,v) in enumerate(vals):
+            cx=155+i*165;y=zero-v*scale
+            d.rectangle([cx-43,min(y,zero),cx+43,max(y,zero)],fill=green if v>0 else red)
+            text=("%+.1f"%v)
+            if v>0:t(cx,y-8,text,23,green,a="ms")
+            else:t(cx,y+8,text,23,red,a="mt")
+            t(cx,276,lab,17,ink,a="mm")
+        d.line([(91,zero),(549,zero)],fill=ink,width=2)
+        t(320,310,"Farside Investors, 2026",12,ink,b=False,a="mm")
+        return base,credits
+
+    olive=(63,77,39);cream=(248,244,218);ink=(45,52,30);green=(111,137,66);red=(190,78,58)
+    base,d,t=_dec31_canvas(olive)
+    d.rectangle([18,18,622,342],fill=cream)
+    t(40,33,"US SPOT BITCOIN ETFS",13,ink)
+    t(40,52,"Annual net flows",32,ink)
+    t(600,65,"Inflows slowed, then reversed",16,ink,b=False,a="rm",width=270)
+    zero=255
+    scale=132/35.2459
+    for i,(yr,v) in enumerate(sorted(data["annual"].items())):
+        cx=135+i*185
+        h=abs(v)/1000*scale
+        if v>0:
+            d.rectangle([cx-48,zero-h,cx+48,zero],fill=green)
+            t(cx,zero-h-6,"+$%.2f billion"%(v/1000),18,ink,a="ms")
+        else:
+            d.rectangle([cx-48,zero,cx+48,zero+h],fill=red)
+            t(cx,zero+h+5,"-$%.2f billion"%(abs(v)/1000),18,red,a="mt")
+        if v>0:t(cx,zero+9,yr,17,ink,a="mt")
+    d.line([(45,zero),(595,zero)],fill=ink,width=1)
+    t(505,zero-12,"2026",17,ink,a="ms")
+    t(40,315,"Source: Farside Investors, through Dec. 30, 2026",11,ink,b=False)
+    t(600,315,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_cryptocom_dec31():
+    """Terracotta email and database illustration preview; separate lavender database thumbnail."""
+    credits={"kind":"diagram","sources":[{"title":"Crypto.com notice on X","license":"Facts cited","url":"https://x.com/cryptocom/status/2138505495875063824"},{"title":"ScyllaDB security incident letter","license":"Facts cited","url":"https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"}],"note":"Editorial illustration by PlainBTC."}
+    def db(d,cx,y,w,h,fill,edge):
+        eh=w*.30
+        d.rectangle([cx-w/2,y,cx+w/2,y+h],fill=fill)
+        d.ellipse([cx-w/2,y+h-eh/2,cx+w/2,y+h+eh/2],fill=fill,outline=edge,width=2)
+        d.rectangle([cx-w/2+2,y,cx+w/2-2,y+h],fill=fill)
+        d.line([(cx-w/2,y),(cx-w/2,y+h)],fill=edge,width=2)
+        d.line([(cx+w/2,y),(cx+w/2,y+h)],fill=edge,width=2)
+        for k in (1/3,2/3,1):
+            yy=y+h*k
+            d.arc([cx-w/2,yy-eh/2,cx+w/2,yy+eh/2],0,180,fill=edge,width=2)
+        d.ellipse([cx-w/2,y-eh/2,cx+w/2,y+eh/2],fill=fill,outline=edge,width=2)
+
+    if S==1.0:
+        bg=(91,72,139);light=(249,243,255);lil=(177,157,218);peach=(255,190,145)
+        base,d,t=_dec31_canvas(bg)
+        for r in [225,175,125]:
+            d.ellipse([320-r,175-r,320+r,175+r],outline=(111,91,158),width=2)
+        db(d,320,90,190,155,lil,light)
+        d.polygon([(325,102),(300,157),(329,157),(307,226),(363,143),(333,143),(352,103)],fill=peach)
+        for j,yy in enumerate([92,163,234]):
+            d.rounded_rectangle([70,yy,205,yy+43],radius=8,fill=light)
+            d.line([(88,yy+15),(180,yy+15)],fill=bg,width=4)
+            d.line([(88,yy+28),(150,yy+28)],fill=lil,width=4)
+        d.rounded_rectangle([447,112,570,241],radius=15,fill=light)
+        d.rounded_rectangle([483,164,535,211],radius=6,fill=bg)
+        d.arc([491,139,527,183],180,360,fill=bg,width=6)
+        d.line([(491,161),(491,166)],fill=bg,width=6)
+        d.line([(527,161),(527,166)],fill=bg,width=6)
+        t(620,337,"Illustration: PlainBTC",11,light,b=False,a="ra")
+        return base,credits
+
+    bg=(181,83,61);ink=(83,43,37);paper=(255,246,231);line=(221,193,172);green=(53,111,91)
+    base,d,t=_dec31_canvas(bg)
+    for i in range(-3,12):
+        d.line([(i*70,360),(i*70+360,0)],fill=(190,94,70),width=18)
+    d.rounded_rectangle([28,30,340,309],radius=5,fill=paper)
+    t(49,49,"CRYPTO.COM",14,bg)
+    d.line([(49,76),(319,76)],fill=line,width=1)
+    t(49,93,"Customer data",29,ink,width=270)
+    t(49,128,"warning",29,ink,width=270)
+    d.rounded_rectangle([49,179,319,235],radius=5,fill=(247,225,211))
+    t(61,188,"Transaction data",17,ink)
+    t(61,212,"May have been affected",14,ink,b=False)
+    t(49,257,"Funds: never at risk,",16,green)
+    t(49,279,"according to Crypto.com",14,green,b=False)
+
+    d.rounded_rectangle([375,62,607,286],radius=10,fill=(255,228,207))
+    d.rectangle([395,170,588,267],fill=(151,65,49))
+    d.polygon([(395,170),(491,112),(588,170)],fill=(129,53,43))
+    d.polygon([(395,170),(491,224),(588,170),(588,267),(395,267)],fill=(240,204,178))
+    d.line([(395,267),(470,211)],fill=(151,65,49),width=2)
+    d.line([(588,267),(513,211)],fill=(151,65,49),width=2)
+    d.line([(395,170),(491,224),(588,170)],fill=(151,65,49),width=2)
+    d.rounded_rectangle([414,42,611,139],radius=8,fill=paper)
+    db(d,453,67,43,46,(211,163,139),ink)
+    t(488,65,"ScyllaDB",22,ink,width=112)
+    t(488,96,"Dec 16 to 19",14,ink,b=False,width=112)
+    t(28,328,"Sources: Crypto.com, ScyllaDB, Blockrora. Dec. 31, 2026",11,paper,b=False)
+    t(612,328,"PLAINBTC.COM",11,paper,a="ra")
+    return base,credits
+
+
 BUILDERS = {
+    "bitcoin-etfs-first-year-net-outflows-2026-53-2-million-inflow-dec-31-2026": thumb_etf_annual_dec31,
+    "crypto-com-warns-exchange-transaction-data-scylladb-breach-dec-2026": thumb_cryptocom_dec31,
     "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026": thumb_btc_rally_dec30_eve,
     "five-us-agencies-name-cryptography-at-risk-ai-advances-dec-30-2026": thumb_us_crypto_agencies_dec30_eve,
     "new-york-dfs-adopts-stablecoin-rules-genius-act-jan-18-2027-dec-2026": thumb_ny_stablecoin_dec30_pm,

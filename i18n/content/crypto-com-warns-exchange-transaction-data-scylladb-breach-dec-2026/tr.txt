@@ -1,0 +1,62 @@
+title: Crypto.com, ScyllaDB ihlalinde bazı Exchange müşterilerinin işlem verilerinin açığa çıkmış olabileceği konusunda uyardı
+page_title: Crypto.com, ScyllaDB ihlalinin ardından olası veri ifşası konusunda uyardı
+description: Crypto.com, veritabanı sağlayıcısı ScyllaDB'de yaşanan bir güvenlik olayının bazı Exchange müşterilerinin işlem verilerini etkilemiş olabileceğini açıkladı. Şirket, müşteri fonlarının hiçbir zaman risk altında olmadığını belirtti.
+og_description: Borsa, etkilenmiş olabilecek müşterilerle iletişime geçti. Scylla Cloud'daki olay 16 ile 19 Aralık tarihleri arasında yaşandı.
+label: Güvenlik
+summary: Crypto.com, veritabanı sağlayıcısı ScyllaDB'deki olayın ardından müşterilerini bilgilendirdi ve fonların, parolaların ve kart bilgilerinin etkilenmediğini açıkladı.
+===
+
+Crypto.com, 31 Aralık 2026 Perşembe günü müşterilerine, üçüncü taraf bir veritabanı sağlayıcısı olan ScyllaDB'de yaşanan güvenlik olayının, Exchange alım satım platformundaki bazı kullanıcıların işlem verilerini etkilemiş olabileceğini bildirdi. Şirket, etkilenmiş olabilecek herkesle iletişime geçtiğini ve müşteri fonlarının hiçbir zaman risk altında olmadığını söyledi.
+
+Olayı daha önce duyuran ScyllaDB, bir saldırganın 16 ile 19 Aralık tarihleri arasında Scylla Cloud hizmetinin bir bölümüne eriştiğini belirtti. Şirket, 20 Aralık itibarıyla kendi müşterilerinden 11'ine veritabanlarından veri okunduğunu bildirmişti. Bu sayı, ScyllaDB'nin kurumsal müşterilerini ifade ediyor; etkilenen Crypto.com kullanıcılarının sayısını göstermiyor.
+
+!takeaways
+- Crypto.com, yalnızca belirli Exchange müşterilerinin işlem verilerinin etkilenmiş olabileceğini söylüyor.
+- Blockrora'nın haberleştirdiği bir e-postaya göre Crypto.com, parolaların ve kredi kartı bilgilerinin etkilenmediğini ve düzenleyici kurumlara bildirimde bulunduğunu belirtiyor.
+- Crypto.com, kaç müşterisinin etkilendiğini veya işlemlerinin hangi ayrıntılarının söz konusu olduğunu kamuoyuna açıklamadı.
+
+## Crypto.com müşterilerine ne söyledi
+
+Crypto.com, [X'teki bir paylaşımında](L1) şunları yazdı: "Yalnızca Exchange müşterilerimizin işlem verileri etkilenmiş olabilir." Şirket, etkilenmiş olabilecek tüm müşterilerle iletişime geçtiğini, müşteri fonlarının güvende olduğunu ve durumu aktif olarak yönettiğini ekledi.
+
+[Blockrora](L2), Crypto.com'un 31 Aralık'ta etkilenmiş olabilecek müşterilere gönderdiği ayrı bir e-postayı haberleştirdi. Şirket bu e-postada, güvenlik ekibinin olaydan 29 Aralık'ta haberdar olduğunu söyledi. Crypto.com ayrıca ilgili düzenleyici makamlara bildirimde bulunduğunu ve riskleri değerlendirip azaltmak için ScyllaDB ile çalışmaya devam ettiğini belirtti. Haberde hangi düzenleyici kurumlara bildirim yapıldığı belirtilmedi.
+
+!figure:cdc_timeline_dec31
+
+## ScyllaDB'de ne yaşandı
+
+ScyllaDB, şirketlerin büyük miktarda bilgiyi depolamak ve almak için kullandığı veritabanı yazılımları geliştiriyor. Scylla Cloud, veritabanlarının müşteriler adına ScyllaDB tarafından işletildiği barındırılan sürümdür.
+
+ScyllaDB'nin kurucu ortağı ve genel müdürü Dor Laor, [kamuya açık bir mektupta ve güncellemelerinde](L3), saldırganın ilk olarak yazılım derlemelerini izlemek için kullanılan dahili bir hizmetteki daha önce bilinmeyen bir açıktan yararlandığını söyledi. Saldırgan, ScyllaDB'nin bulut hesaplarında saklanan kimlik bilgilerini okudu ve sınırlı sayıda müşteri veritabanına ağ erişimi açtı. ScyllaDB saldırıyı kontrol altına almaya başladıktan sonra saldırgan, 19 Aralık'ta çalınmış başka kimlik bilgilerini kullanarak geri döndü.
+
+ScyllaDB, saldırganın bu veritabanlarından bazılarının verilerini okuduğunu belirtti. Şirket, söz konusu mektupta etkilenen firmaların adını vermedi. ScyllaDB, saldırganın erişimini kaldırdığını ve yönettiği kimlik bilgilerini yenilediğini açıkladı; müşterilerinden de kendi veritabanı parolalarını değiştirmelerini ve ayarlarını gözden geçirmelerini istedi.
+
+!mid_cta
+
+## Zamanlamaya ilişkin açık soru
+
+İki şirketin verdiği tarihler yanıtsız bir soru bırakıyor. ScyllaDB ilk mektubunu 19 Aralık'ta yayımladı ve 20 Aralık itibarıyla verileri okunan 11 müşteriye bildirimde bulunduğunu açıkladı. Crypto.com müşterilerine güvenlik ekibinin olaydan 29 Aralık'ta haberdar olduğunu söyledi ve kullanıcıları iki gün sonra uyardı. Her iki şirket de Crypto.com'un neden bu daha ileri tarihi bildirdiğini veya Crypto.com'un ilk 11 müşteri arasında olup olmadığını kamuoyuna açıklamadı.
+
+Crypto.com'un kamuoyuna yaptığı paylaşım da temkinli bir dil kullanıyor ve işlem verilerinin "etkilenmiş olabileceğini" söylüyor. Blockrora'nın aktardığı e-postada ise erişilen bilgilerin belirli Exchange müşterilerine ait işlem verileriyle sınırlı olduğu belirtiliyor. İki açıklamadan hiçbiri kayıtların ne kadar geriye gittiğini belirtmiyor.
+
+!figure:cdc_data_dec31
+
+## İşlem verileri neden yine de önemli
+
+Bir işlem kaydını okumak, tek başına bir kişinin kripto para transfer etmesini sağlamaz. Bir borsa hesabından fon transfer etmek için normalde o hesaba erişim gerekir; kişisel bir cüzdandan fon transfer etmek içinse cüzdanın özel anahtarı veya kurtarma ifadesi gerekir.
+
+Bununla birlikte, sınırlı bilgiler bile bir dolandırıcılığı daha inandırıcı hale getirebilir. Blockrora'ya göre Crypto.com, müşterilerini kimlik avı ve sosyal mühendislik konusunda uyardı. Kimlik avı, çoğunlukla sahte bir e-posta, kısa mesaj veya web sitesi aracılığıyla bir kişiyi bilgi vermeye ya da bir işlemi onaylamaya yönlendiren aldatma girişimidir. Dolandırıcılar, bir olayın ayrıntılarını başka kaynaklardan elde edilen bilgilerle birleştirerek kendilerini müşterinin kullandığı borsa gibi gösterebilir.
+
+Aynı habere göre Crypto.com, müşterilerine çok faktörlü kimlik doğrulamayı etkinleştirmelerini, beklenmedik mesajları resmi kanallar üzerinden doğrulamalarını ve parolalarını veya doğrulama kodlarını asla paylaşmamalarını tavsiye etti. Çok faktörlü kimlik doğrulama, oturum açarken kimlik doğrulama uygulamasından alınan bir kod gibi ek bir kimlik kanıtı ister.
+
+## Crypto.com kullanıcıları ne yapabilir
+
+Etkilenip etkilenmediklerini kontrol etmek isteyen müşteriler, beklenmedik bir mesajdaki bağlantıya tıklamak yerine Crypto.com uygulamasını veya web sitesini doğrudan açabilir. Gerçek bir olaydan söz eden bir mesaj yine de sahte olabilir. Meşru hiçbir destek talebi; parola, doğrulama kodu veya cüzdan kurtarma ifadesinin paylaşılmasını gerektirmemelidir.
+
+Bu olay, bir borsanın güvenliğinin kısmen verilerini saklayan dış şirketlere bağlı olduğunu da hatırlatıyor. [Coinbase](REF) dahil olmak üzere platformları karşılaştıran kişiler, her hizmetin kişisel verileri nasıl işlediğini ve hangi güvenlik ayarlarını sunduğunu inceleyebilir. Crypto.com'un etkilenen hesaplar veya kayıtlar hakkında daha fazla ayrıntı yayımlayıp yayımlamayacağı henüz belli değil.
+
+!soft: İlgili okumalar: [Saklamalı ve saklamasız kripto cüzdanlar](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) ve [Zodia Custody veri ihlali ve kimlik avı riskleri](/articles/zodia-custody-data-breach-cryptio-bithumb-phishing-nov-2026).
+
+!end_cta
+
+!disclosure

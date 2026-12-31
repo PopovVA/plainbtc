@@ -1,0 +1,62 @@
+title: Crypto.com warns some Exchange customers' transaction data may have been exposed in ScyllaDB breach
+page_title: Crypto.com warns of possible data exposure after ScyllaDB breach
+description: Crypto.com says a security incident at database provider ScyllaDB may have affected transaction data of some Exchange customers. It says customer funds were never at risk.
+og_description: The exchange has contacted potentially affected customers. The underlying incident at Scylla Cloud lasted from Dec. 16 to Dec. 19.
+label: Security
+summary: Crypto.com notified customers after an incident at its database provider ScyllaDB, saying funds, passwords and card details were not affected.
+===
+
+Crypto.com told customers on Thursday, Dec. 31, 2026, that transaction data belonging to some users of its Exchange trading platform may have been affected by a security incident at ScyllaDB, a third-party database provider. The company says it has contacted everyone who could be affected and that customer funds were never at risk.
+
+ScyllaDB, the company that disclosed the earlier incident, said an attacker had access to part of its Scylla Cloud service between Dec. 16 and Dec. 19. By Dec. 20, it had notified 11 of its own customers that data had been read from their databases. That number refers to ScyllaDB's business customers, not to the number of Crypto.com users involved.
+
+!takeaways
+- Crypto.com says only transaction data of certain Exchange customers may have been affected.
+- According to an email reported by Blockrora, Crypto.com says passwords and credit card information were not impacted and that it notified regulators.
+- Crypto.com has not publicly said how many of its customers were affected or which details of their transactions were involved.
+
+## What Crypto.com told customers
+
+In a [post on X](L1), Crypto.com wrote: "Only our Exchange customers' transaction data may have been affected." It added that it had reached out to all potentially affected customers, that customer funds were safe, and that it was actively managing the situation.
+
+[Blockrora reported](L2) on a separate email that Crypto.com sent to potentially affected clients on Dec. 31. In that email, the company said its security team became aware of the incident on Dec. 29. Crypto.com also said it had notified the relevant regulatory authorities and was continuing to work with ScyllaDB to assess and reduce the risks. The report did not say which regulators received notice.
+
+!figure:cdc_timeline_dec31
+
+## What happened at ScyllaDB
+
+ScyllaDB makes database software, which companies use to store and retrieve large amounts of information. Scylla Cloud is its hosted version, in which ScyllaDB runs the databases for customers.
+
+In a [public letter and updates](L3), ScyllaDB co-founder and chief executive Dor Laor said the attacker first used a previously unknown flaw in an internal service used to monitor software builds. The attacker read credentials stored in ScyllaDB's cloud accounts and opened network access to a limited number of customer databases. After ScyllaDB began containing the attack, the attacker returned on Dec. 19 using other stolen credentials.
+
+ScyllaDB said the attacker read data on some of those databases. It has not named the affected companies in that letter. The company said it removed the attacker's access and replaced the credentials it manages, and it asked its customers to change their own database passwords and review their settings.
+
+!mid_cta
+
+## An open question about timing
+
+The dates given by the two companies leave a question unanswered. ScyllaDB published its first letter on Dec. 19 and said by Dec. 20 that it had notified the 11 customers whose data was read. Crypto.com told its clients that its security team learned of the incident on Dec. 29, and it alerted users two days later. Neither company has publicly explained why Crypto.com recorded that later date or whether Crypto.com was among the original 11 customers.
+
+Crypto.com's public post also uses cautious wording, saying transaction data "may have been affected." The email described by Blockrora says the information accessed was limited to transaction data belonging to certain Exchange customers. Neither version specifies how far back the records go.
+
+!figure:cdc_data_dec31
+
+## Why transaction data still matters
+
+Reading a record of a transaction does not by itself let someone move crypto. Moving funds from an exchange account normally requires access to that account, and moving funds from a personal wallet requires the wallet's private key or recovery phrase.
+
+However, even limited information can make a scam more convincing. Crypto.com warned customers about phishing and social engineering, according to Blockrora. Phishing is an attempt to trick someone into revealing information or approving an action, often through a fake email, text message or website. Scammers can combine details from one incident with information from other sources and pretend to be a customer's exchange.
+
+According to the same report, Crypto.com advised customers to turn on multi-factor authentication, verify unexpected messages through official channels, and never disclose passwords or verification codes. Multi-factor authentication asks for an additional proof of identity, such as a code from an authenticator app, when signing in.
+
+## What Crypto.com users can do
+
+Customers who want to check whether they were affected can open the Crypto.com app or website directly, rather than following a link in an unexpected message. A message that mentions a real incident may still be fake. No legitimate support request should require sharing a password, a verification code or a wallet recovery phrase.
+
+The incident is also a reminder that an exchange's security depends partly on outside companies that store its data. Anyone comparing platforms, including [Coinbase](REF), may want to review how each service handles personal data and which security settings it offers. Whether Crypto.com will publish further details about the affected accounts or records remains to be seen.
+
+!soft: Related reading: [Custodial and self-custody crypto wallets](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) and [Zodia Custody data breach and phishing risks](/articles/zodia-custody-data-breach-cryptio-bithumb-phishing-nov-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,62 @@
+title: Crypto.com memperingatkan data transaksi sebagian pelanggan Exchange mungkin terekspos dalam insiden ScyllaDB
+page_title: Crypto.com memperingatkan kemungkinan paparan data setelah insiden ScyllaDB
+description: Crypto.com mengatakan insiden keamanan di penyedia basis data ScyllaDB mungkin telah memengaruhi data transaksi sebagian pelanggan Exchange. Perusahaan menyatakan dana pelanggan tidak pernah terancam.
+og_description: Bursa tersebut telah menghubungi pelanggan yang kemungkinan terdampak. Insiden di Scylla Cloud berlangsung dari 16 hingga 19 Desember.
+label: Keamanan
+summary: Crypto.com memberi tahu pelanggan setelah insiden di penyedia basis datanya, ScyllaDB, dan menyatakan bahwa dana, kata sandi, serta detail kartu tidak terdampak.
+===
+
+Pada Kamis, 31 Desember 2026, Crypto.com memberi tahu pelanggan bahwa data transaksi sebagian pengguna platform perdagangannya, Exchange, mungkin terdampak oleh insiden keamanan di ScyllaDB, penyedia basis data pihak ketiga. Perusahaan mengatakan telah menghubungi semua orang yang kemungkinan terdampak dan dana pelanggan tidak pernah terancam.
+
+ScyllaDB, yang sebelumnya telah mengungkapkan insiden tersebut, mengatakan bahwa seorang penyerang memiliki akses ke sebagian layanan Scylla Cloud antara 16 dan 19 Desember. Pada 20 Desember, ScyllaDB telah memberi tahu 11 pelanggannya sendiri bahwa data telah dibaca dari basis data mereka. Angka itu merujuk pada pelanggan bisnis ScyllaDB, bukan jumlah pengguna Crypto.com yang terlibat.
+
+!takeaways
+- Crypto.com mengatakan hanya data transaksi pelanggan Exchange tertentu yang mungkin terdampak.
+- Menurut email yang dilaporkan oleh Blockrora, Crypto.com menyatakan kata sandi dan informasi kartu kredit tidak terdampak serta telah memberi tahu regulator.
+- Crypto.com belum mengumumkan secara terbuka berapa banyak pelanggannya yang terdampak atau detail transaksi mana yang terlibat.
+
+## Apa yang disampaikan Crypto.com kepada pelanggan
+
+Dalam sebuah [unggahan di X](L1), Crypto.com menulis: "Hanya data transaksi pelanggan Exchange kami yang mungkin terdampak." Perusahaan menambahkan bahwa mereka telah menghubungi semua pelanggan yang kemungkinan terdampak, bahwa dana pelanggan aman, dan bahwa perusahaan sedang aktif menangani situasi tersebut.
+
+[Blockrora melaporkan](L2) email terpisah yang dikirim Crypto.com kepada klien yang kemungkinan terdampak pada 31 Desember. Dalam email itu, perusahaan mengatakan tim keamanannya mengetahui insiden tersebut pada 29 Desember. Crypto.com juga mengatakan telah memberi tahu otoritas regulator terkait dan terus bekerja sama dengan ScyllaDB untuk menilai serta mengurangi risiko. Laporan itu tidak menyebutkan regulator mana yang menerima pemberitahuan.
+
+!figure:cdc_timeline_dec31
+
+## Apa yang terjadi di ScyllaDB
+
+ScyllaDB membuat perangkat lunak basis data, yang digunakan perusahaan untuk menyimpan dan mengambil informasi dalam jumlah besar. Scylla Cloud adalah versi terkelolanya, yaitu layanan tempat ScyllaDB menjalankan basis data untuk pelanggan.
+
+Dalam sebuah [surat terbuka beserta pembaruannya](L3), Dor Laor, salah satu pendiri sekaligus CEO ScyllaDB, mengatakan bahwa penyerang pertama-tama menggunakan celah yang sebelumnya tidak diketahui pada layanan internal untuk memantau proses pembangunan perangkat lunak. Penyerang membaca kredensial yang tersimpan di akun cloud ScyllaDB dan membuka akses jaringan ke sejumlah terbatas basis data pelanggan. Setelah ScyllaDB mulai mengendalikan serangan, penyerang kembali pada 19 Desember menggunakan kredensial curian lainnya.
+
+ScyllaDB mengatakan penyerang membaca data di beberapa basis data tersebut. Dalam surat itu, perusahaan tidak menyebutkan nama perusahaan yang terdampak. ScyllaDB menyatakan telah menghapus akses penyerang dan mengganti kredensial yang dikelolanya, serta meminta pelanggan mengganti kata sandi basis data mereka sendiri dan meninjau pengaturannya.
+
+!mid_cta
+
+## Pertanyaan yang belum terjawab tentang waktu
+
+Tanggal yang diberikan kedua perusahaan menyisakan pertanyaan yang belum terjawab. ScyllaDB menerbitkan surat pertamanya pada 19 Desember dan pada 20 Desember mengatakan telah memberi tahu 11 pelanggan yang datanya dibaca. Crypto.com memberi tahu kliennya bahwa tim keamanannya mengetahui insiden itu pada 29 Desember, dan memperingatkan pengguna dua hari kemudian. Kedua perusahaan belum menjelaskan secara terbuka mengapa Crypto.com mencatat tanggal yang lebih akhir itu atau apakah Crypto.com termasuk dalam 11 pelanggan awal.
+
+Unggahan publik Crypto.com juga menggunakan kata-kata yang hati-hati, dengan mengatakan bahwa data transaksi "mungkin terdampak". Email yang dijelaskan oleh Blockrora menyebutkan bahwa informasi yang diakses terbatas pada data transaksi milik pelanggan Exchange tertentu. Tidak satu pun dari kedua versi tersebut menyebutkan seberapa jauh ke belakang cakupan catatan tersebut.
+
+!figure:cdc_data_dec31
+
+## Mengapa data transaksi tetap penting
+
+Membaca catatan transaksi tidak dengan sendirinya memungkinkan seseorang memindahkan kripto. Memindahkan dana dari akun bursa biasanya memerlukan akses ke akun tersebut, sedangkan memindahkan dana dari dompet pribadi memerlukan kunci privat atau frasa pemulihan dompet.
+
+Namun, informasi yang terbatas sekalipun dapat membuat penipuan lebih meyakinkan. Menurut Blockrora, Crypto.com memperingatkan pelanggan tentang phishing dan rekayasa sosial. Phishing adalah upaya menipu seseorang agar mengungkapkan informasi atau menyetujui suatu tindakan, sering kali melalui email, pesan teks, atau situs web palsu. Pelaku penipuan dapat menggabungkan detail dari satu insiden dengan informasi dari sumber lain dan menyamar sebagai bursa yang digunakan pelanggan.
+
+Menurut laporan yang sama, Crypto.com menyarankan pelanggan untuk mengaktifkan autentikasi multifaktor, memverifikasi pesan yang tidak terduga melalui saluran resmi, dan tidak pernah mengungkapkan kata sandi atau kode verifikasi. Autentikasi multifaktor meminta bukti identitas tambahan, seperti kode dari aplikasi autentikator, saat masuk ke akun.
+
+## Hal yang dapat dilakukan pengguna Crypto.com
+
+Pelanggan yang ingin memeriksa apakah mereka terdampak dapat membuka aplikasi atau situs web Crypto.com secara langsung, alih-alih mengikuti tautan dalam pesan yang tidak terduga. Pesan yang menyebutkan insiden nyata tetap bisa merupakan pesan palsu. Tidak ada permintaan dukungan yang sah yang seharusnya mengharuskan pembagian kata sandi, kode verifikasi, atau frasa pemulihan dompet.
+
+Insiden ini juga mengingatkan bahwa keamanan bursa sebagian bergantung pada perusahaan luar yang menyimpan datanya. Siapa pun yang membandingkan platform, termasuk [Coinbase](REF), dapat meninjau cara setiap layanan menangani data pribadi dan pengaturan keamanan yang ditawarkannya. Masih harus dilihat apakah Crypto.com akan menerbitkan detail lebih lanjut tentang akun atau catatan yang terdampak.
+
+!soft: Bacaan terkait: [Dompet kripto kustodian dan dompet dengan penyimpanan mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) dan [Kebocoran data Zodia Custody dan risiko phishing](/articles/zodia-custody-data-breach-cryptio-bithumb-phishing-nov-2026).
+
+!end_cta
+
+!disclosure

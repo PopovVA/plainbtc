@@ -1,0 +1,62 @@
+title: Crypto.com warnt: Bei Einbruch in Systeme von ScyllaDB könnten Transaktionsdaten einiger Exchange-Kunden offengelegt worden sein
+page_title: Crypto.com warnt nach Einbruch bei ScyllaDB vor möglicher Offenlegung von Daten
+description: Laut Crypto.com könnte ein Sicherheitsvorfall beim Datenbankanbieter ScyllaDB Transaktionsdaten einiger Exchange-Kunden betroffen haben. Kundengelder seien nie gefährdet gewesen.
+og_description: Die Börse hat potenziell betroffene Kunden kontaktiert. Der Vorfall bei Scylla Cloud dauerte vom 16. bis zum 19. Dezember.
+label: Sicherheit
+summary: Crypto.com informierte Kunden über einen Vorfall bei seinem Datenbankanbieter ScyllaDB und erklärte, Gelder, Passwörter und Kartendaten seien nicht betroffen.
+===
+
+Crypto.com teilte Kunden am Donnerstag, 31. Dezember 2026, mit, dass Transaktionsdaten einiger Nutzer seiner Handelsplattform Exchange von einem Sicherheitsvorfall bei ScyllaDB, einem externen Datenbankanbieter, betroffen sein könnten. Das Unternehmen erklärt, es habe alle möglicherweise Betroffenen kontaktiert und Kundengelder seien zu keinem Zeitpunkt gefährdet gewesen.
+
+ScyllaDB, das den Vorfall bereits zuvor offengelegt hatte, gab an, ein Angreifer habe zwischen dem 16. und dem 19. Dezember Zugriff auf einen Teil seines Dienstes Scylla Cloud gehabt. Bis zum 20. Dezember hatte ScyllaDB 11 seiner eigenen Kunden darüber informiert, dass Daten aus ihren Datenbanken gelesen worden waren. Diese Zahl bezieht sich auf Geschäftskunden von ScyllaDB, nicht auf die Zahl der betroffenen Crypto.com-Nutzer.
+
+!takeaways
+- Crypto.com zufolge könnten nur Transaktionsdaten bestimmter Exchange-Kunden betroffen gewesen sein.
+- Laut einer von Blockrora beschriebenen E-Mail erklärt Crypto.com, Passwörter und Kreditkartendaten seien nicht betroffen gewesen und die Aufsichtsbehörden seien informiert worden.
+- Crypto.com hat nicht öffentlich bekannt gegeben, wie viele seiner Kunden betroffen waren oder um welche Einzelheiten ihrer Transaktionen es ging.
+
+## Was Crypto.com seinen Kunden mitteilte
+
+In einem [Beitrag auf X](L1) schrieb Crypto.com: „Nur Transaktionsdaten unserer Exchange-Kunden könnten betroffen gewesen sein.“ Das Unternehmen fügte hinzu, es habe alle potenziell betroffenen Kunden kontaktiert, die Kundengelder seien sicher und es arbeite aktiv an der Bewältigung der Situation.
+
+[Blockrora berichtete](L2) über eine separate E-Mail, die Crypto.com am 31. Dezember an potenziell betroffene Kunden sandte. Darin teilte das Unternehmen mit, sein Sicherheitsteam habe am 29. Dezember von dem Vorfall erfahren. Crypto.com erklärte außerdem, es habe die zuständigen Aufsichtsbehörden informiert und arbeite weiterhin mit ScyllaDB zusammen, um die Risiken zu bewerten und zu verringern. Der Bericht nannte nicht, welche Aufsichtsbehörden benachrichtigt wurden.
+
+!figure:cdc_timeline_dec31
+
+## Was bei ScyllaDB geschah
+
+ScyllaDB entwickelt Datenbanksoftware, mit der Unternehmen große Informationsmengen speichern und abrufen. Scylla Cloud ist die gehostete Version, bei der ScyllaDB die Datenbanken für seine Kunden betreibt.
+
+In einem [öffentlichen Brief und späteren Aktualisierungen](L3) schrieb Dor Laor, Mitgründer und Vorstandsvorsitzender von ScyllaDB, der Angreifer habe zunächst eine zuvor unbekannte Schwachstelle in einem internen Dienst zur Überwachung der Softwareerstellung ausgenutzt. Der Angreifer las Zugangsdaten, die in den Cloud-Konten von ScyllaDB gespeichert waren, und öffnete den Netzwerkzugang zu einer begrenzten Zahl von Kundendatenbanken. Nachdem ScyllaDB begonnen hatte, den Angriff einzudämmen, kehrte der Angreifer am 19. Dezember mit anderen gestohlenen Zugangsdaten zurück.
+
+ScyllaDB zufolge las der Angreifer Daten aus einigen dieser Datenbanken. Die betroffenen Unternehmen nannte ScyllaDB in dem Brief nicht. Das Unternehmen erklärte, es habe dem Angreifer den Zugriff entzogen und die von ihm verwalteten Zugangsdaten ersetzt. Seine Kunden forderte es auf, ihre eigenen Datenbankpasswörter zu ändern und ihre Einstellungen zu überprüfen.
+
+!mid_cta
+
+## Eine offene Frage zum zeitlichen Ablauf
+
+Die von den beiden Unternehmen genannten Daten lassen eine Frage offen. ScyllaDB veröffentlichte seinen ersten Brief am 19. Dezember und teilte bis zum 20. Dezember mit, es habe die 11 Kunden benachrichtigt, deren Daten gelesen worden waren. Crypto.com teilte seinen Kunden mit, sein Sicherheitsteam habe am 29. Dezember von dem Vorfall erfahren, und warnte Nutzer zwei Tage später. Keines der beiden Unternehmen hat öffentlich erklärt, warum Crypto.com dieses spätere Datum nannte oder ob Crypto.com zu den ursprünglichen 11 Kunden gehörte.
+
+Auch der öffentliche Beitrag von Crypto.com ist vorsichtig formuliert: Transaktionsdaten „könnten betroffen gewesen sein“. In der von Blockrora beschriebenen E-Mail heißt es, die abgerufenen Informationen hätten sich auf Transaktionsdaten bestimmter Exchange-Kunden beschränkt. Keine der beiden Versionen gibt an, wie weit die Datensätze zurückreichen.
+
+!figure:cdc_data_dec31
+
+## Warum Transaktionsdaten dennoch wichtig sind
+
+Allein das Lesen eines Transaktionsdatensatzes ermöglicht es niemandem, Kryptowährungen zu übertragen. Um Gelder von einem Börsenkonto zu übertragen, ist normalerweise Zugriff auf dieses Konto erforderlich. Für Übertragungen aus einer persönlichen Wallet wird der private Schlüssel oder die Wiederherstellungsphrase der Wallet benötigt.
+
+Selbst begrenzte Informationen können einen Betrugsversuch jedoch überzeugender machen. Laut Blockrora warnte Crypto.com seine Kunden vor Phishing und Social Engineering. Beim Phishing versuchen Betrüger, jemanden zur Preisgabe von Informationen oder zur Genehmigung einer Handlung zu verleiten, häufig durch gefälschte E-Mails, SMS oder Websites. Betrüger können Einzelheiten aus einem Vorfall mit Informationen aus anderen Quellen kombinieren und sich als die Börse des Kunden ausgeben.
+
+Demselben Bericht zufolge empfahl Crypto.com seinen Kunden, die Mehrfaktor-Authentifizierung zu aktivieren, unerwartete Nachrichten über offizielle Kanäle zu überprüfen und niemals Passwörter oder Bestätigungscodes weiterzugeben. Die Mehrfaktor-Authentifizierung verlangt bei der Anmeldung einen zusätzlichen Identitätsnachweis, etwa einen Code aus einer Authentifizierungs-App.
+
+## Was Nutzer von Crypto.com tun können
+
+Kunden, die prüfen möchten, ob sie betroffen sind, können die App oder Website von Crypto.com direkt öffnen, statt einem Link in einer unerwarteten Nachricht zu folgen. Auch eine Nachricht, die einen tatsächlichen Vorfall erwähnt, kann gefälscht sein. Keine berechtigte Supportanfrage sollte verlangen, ein Passwort, einen Bestätigungscode oder die Wiederherstellungsphrase einer Wallet weiterzugeben.
+
+Der Vorfall erinnert zudem daran, dass die Sicherheit einer Börse teilweise von externen Unternehmen abhängt, die ihre Daten speichern. Wer Plattformen einschließlich [Coinbase](REF) vergleicht, kann prüfen, wie der jeweilige Dienst mit persönlichen Daten umgeht und welche Sicherheitseinstellungen er anbietet. Ob Crypto.com weitere Einzelheiten zu den betroffenen Konten oder Datensätzen veröffentlicht, bleibt abzuwarten.
+
+!soft: Weiterlesen: [Krypto-Wallets mit und ohne Fremdverwahrung](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) und [Datenpanne bei Zodia Custody und Phishing-Risiken](/articles/zodia-custody-data-breach-cryptio-bithumb-phishing-nov-2026).
+
+!end_cta
+
+!disclosure
