@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026": "evening_dec30",
+    "five-us-agencies-name-cryptography-at-risk-ai-advances-dec-30-2026": "evening_dec30",
     "new-york-dfs-adopts-stablecoin-rules-genius-act-jan-18-2027-dec-2026": "afternoon_dec30",
     "coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026": "afternoon_dec30",
     "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026": "morning_dec30",
@@ -13328,6 +13330,9 @@ def build_bip363_dec16():
 
 
 def build_slug(slug: str, btc=None):
+    if slug in ("bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026", "five-us-agencies-name-cryptography-at-risk-ai-advances-dec-30-2026"):
+        from make_evening_figures_dec30 import build as build_evening_dec30
+        return build_evening_dec30(slug)
     if slug in ("new-york-dfs-adopts-stablecoin-rules-genius-act-jan-18-2027-dec-2026", "coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026"):
         from make_afternoon_figures_dec30 import build as build_afternoon_dec30
         return build_afternoon_dec30(slug)

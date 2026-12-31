@@ -1,0 +1,64 @@
+title: Lima lembaga AS menyebut sistem kriptografi yang perlu diganti karena kemajuan AI menimbulkan risiko baru
+page_title: Lima lembaga AS menyebut kriptografi yang terancam oleh kemajuan AI
+description: Lima lembaga AS, termasuk NSA dan NIST, menyebut empat kategori kriptografi yang harus lebih cepat diganti. Salah satunya mencakup kurva yang digunakan Bitcoin untuk tanda tangan digital.
+og_description: Lembaga-lembaga itu ingin organisasi beralih lebih cepat ke kriptografi pascakuantum, tetapi menyatakan bahwa penilaian keseluruhan mereka terhadap risiko tidak berubah.
+label: Keamanan
+summary: NSA, NIST, dan tiga lembaga AS lainnya mendaftar jenis kriptografi yang sebaiknya diganti lebih dahulu oleh organisasi berdasarkan temuan AI terbaru.
+===
+
+Lima lembaga pemerintah AS pada Rabu, 30 Desember 2026, menyebut jenis kriptografi yang harus diprioritaskan untuk diganti oleh organisasi swasta, menyusul penemuan matematis oleh laboratorium AI Amerika. Salah satu dari empat kategori tersebut mencakup kurva eliptik yang digunakan Bitcoin untuk mengotorisasi transaksi, meskipun pernyataan itu tidak menyebut Bitcoin atau mata uang kripto lainnya.
+
+[Pernyataan bersama](L1) yang diterbitkan oleh National Institute of Standards and Technology (NIST) ini berasal dari Office of the Director of National Intelligence, Office of the National Cyber Director, National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), dan NIST sendiri. Pernyataan ini menyusul pernyataan bersama sebelumnya pada 2 Desember.
+
+!takeaways
+- Menurut lembaga-lembaga itu, tiga kategori, termasuk kriptografi berbasis pairing, merupakan yang paling rentan dan harus segera dimitigasi.
+- Kategori keempat mencakup kurva eliptik yang mirip dengan secp256k1 milik Bitcoin, yang menurut mereka harus segera diganti.
+- Lembaga-lembaga itu mengatakan penilaian mereka tidak berubah, tetapi mereka ingin organisasi bertindak lebih cepat.
+
+## Daftar yang disampaikan lembaga-lembaga tersebut
+
+Lembaga-lembaga itu mengatakan bahwa penemuan oleh laboratorium superintelligence terkemuka di AS "menimbulkan risiko bagi sebagian kriptografi kunci publik tradisional". Kriptografi kunci publik memungkinkan orang bertukar informasi secara aman dan memverifikasi tanda tangan digital. Dompet kripto menggunakan tanda tangan digital untuk membuktikan bahwa pemilik kunci privat telah menyetujui suatu transaksi.
+
+Tiga kategori yang paling rentan adalah:
+
+- Digital Signature Algorithm, atau DSA, metode lama untuk membuat tanda tangan digital.
+- Grup Diffie-Hellman yang tidak lagi direkomendasikan, yaitu pengaturan usang yang digunakan sistem untuk menyepakati kunci enkripsi bersama.
+- Kriptografi berbasis pairing pada kurva eliptik, teknik yang menurut [catatan Cointelegraph](L2) berkaitan dengan tanda tangan BLS yang digunakan validator Ethereum.
+
+Organisasi yang menggunakan metode tersebut sebaiknya beralih ke kriptografi yang disetujui. Jika belum dapat melakukannya segera, lembaga-lembaga itu menyarankan penambahan perlindungan lain yang menghilangkan paparan risiko atau memberikan lapisan pertahanan tambahan hingga perubahan selesai.
+
+Kategori keempat adalah kriptografi berbasis kurva eliptik medan prima selain dua kurva bernama P-384 dan P-521. Contoh yang diberikan mencakup P-256 dan Ed25519. Pernyataan ini terutama ditujukan kepada organisasi yang melindungi informasi dan sistem sensitif.
+
+!figure:crypto_priorities_dec30
+
+## Artinya bagi Bitcoin
+
+Bitcoin secara tradisional menggunakan metode tanda tangan bernama ECDSA pada kurva bernama secp256k1. Tanda tangan Schnorr yang lebih baru, sebagaimana dijelaskan dalam [BIP 340](L3), menggunakan kurva yang sama. Karena secp256k1 adalah kurva eliptik medan prima 256-bit, kurva ini termasuk dalam kategori keempat yang dijelaskan oleh lembaga-lembaga tersebut.
+
+Pernyataan itu tidak menjelaskan serangan tertentu terhadap secp256k1 dan tidak mengatakan bahwa saat ini ada pihak yang dapat mencuri Bitcoin atau kripto lainnya. Pernyataan itu juga tidak menetapkan tenggat waktu baru. NSA dan mitranya menulis bahwa "penilaian kami tidak berubah", sambil menyerukan percepatan transisi ke kriptografi pascakuantum.
+
+Secara terpisah pada hari Rabu, pengembang Bitcoin Matt Corallo [mengumumkan revisi](L4) terhadap Waystone, usulan peningkatan kriptografi untuk Bitcoin. Dengan revisi ini, jenis output Bitcoin yang baru masih dapat digunakan hanya dengan secp256k1. Ia menjelaskan bahwa perubahan aturan Bitcoin memerlukan persetujuan luas dan bahwa para pengembang tetap akan sangat merekomendasikan penggunaan kriptografi yang lebih kuat.
+
+!mid_cta
+
+## Pengganti yang direkomendasikan
+
+Lembaga-lembaga itu mendorong organisasi untuk bermigrasi ke standar kriptografi pascakuantum NIST. NIST [menyelesaikan tiga standar pertamanya](L5) pada Agustus 2024. Standar tersebut dirancang untuk menahan serangan komputer kuantum, yang pada akhirnya dapat memecahkan banyak metode enkripsi yang digunakan saat ini.
+
+Sebagai langkah sementara, perusahaan dapat menggunakan algoritme lain yang masih disetujui dalam pedoman NIST yang telah direvisi. Sistem keamanan nasional diarahkan untuk menggunakan kumpulan algoritme milik NSA sendiri, yang dikenal sebagai CNSA 2.0, atau CNSA 1.0 yang lebih lama hingga hal itu memungkinkan.
+
+!figure:crypto_quote_dec30
+
+## Cara organisasi menentukan prioritas
+
+Lembaga-lembaga itu mengatakan bahwa aset bernilai tinggi dan sistem terkait harus ditangani lebih dahulu apabila algoritme dan tingkat paparannya sama. Mereka juga menyebutkan faktor lain: berapa lama data sensitif harus tetap dirahasiakan, apakah kunci digunakan untuk autentikasi, apakah suatu sistem terhubung ke internet, dan berapa lama waktu yang dibutuhkan untuk transisi.
+
+Mereka juga menyinggung Perintah Eksekutif 14412 yang ditandatangani pada Juni 2026 sebagai bagian dari upaya pemerintah yang lebih luas untuk mengadopsi kriptografi pascakuantum.
+
+Bagi individu pemegang kripto, pernyataan ini tidak memuat instruksi untuk memindahkan dana. Mengubah metode tanda tangan pada blockchain seperti Bitcoin membutuhkan peningkatan jaringan dan dukungan dari penyedia dompet. Orang yang menyimpan kripto di bursa sebagian bergantung pada praktik keamanan bursa tersebut. Jika Anda membandingkan berbagai platform, termasuk [Coinbase](REF), Anda dapat membaca bagaimana masing-masing platform menjelaskan keamanannya dan rencana peningkatan di masa mendatang.
+
+!soft: Bacaan terkait: [Pengembang Bitcoin mengusulkan peningkatan kuantum Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) dan [Bitcoin sempat menembus $50.000 pada Rabu malam](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+title: Fünf US-Behörden benennen kryptografische Systeme, die wegen neuer Risiken durch KI-Fortschritte ersetzt werden sollen
+page_title: Fünf US-Behörden benennen durch KI gefährdete Kryptografie
+description: Fünf US-Behörden, darunter die NSA und das NIST, nannten vier Kategorien von Kryptografie, die schneller ersetzt werden sollen. Eine davon umfasst die Kurve, die Bitcoin für Signaturen verwendet.
+og_description: Die Behörden wollen, dass Organisationen schneller auf Post-Quanten-Kryptografie umsteigen. Ihre allgemeine Risikoeinschätzung habe sich jedoch nicht geändert.
+label: Sicherheit
+summary: Die NSA, das NIST und drei weitere US-Behörden listeten auf, welche Arten von Kryptografie Organisationen angesichts neuer KI-Erkenntnisse zuerst ersetzen sollten.
+===
+
+Fünf Behörden der US-Regierung benannten am Mittwoch, dem 30. Dezember 2026, die Arten von Kryptografie, deren Ersatz private Organisationen nach mathematischen Entdeckungen amerikanischer KI-Labore priorisieren sollten. Eine der vier Kategorien umfasst die elliptische Kurve, mit der Bitcoin Transaktionen autorisiert, obwohl die Erklärung weder Bitcoin noch eine andere Kryptowährung erwähnt.
+
+Die [gemeinsame Erklärung](L1), veröffentlicht vom National Institute of Standards and Technology (NIST), stammt vom Büro des Direktors des Nationalen Nachrichtendienstes, vom Büro des Nationalen Cyberdirektors, von der National Security Agency (NSA), von der Cybersecurity and Infrastructure Security Agency (CISA) und vom NIST selbst. Sie folgt auf eine frühere gemeinsame Erklärung vom 2. Dezember.
+
+!takeaways
+- Laut den Behörden sind drei Kategorien, darunter paarungsbasierte Kryptografie, am anfälligsten und müssen sofort abgesichert werden.
+- Eine vierte Kategorie umfasst elliptische Kurven ähnlich Bitcoins secp256k1, die nach Angaben der Behörden schnell ersetzt werden sollten.
+- Die Behörden sagen, ihre Einschätzung habe sich nicht geändert, wollen aber, dass Organisationen dringlicher handeln.
+
+## Was die Behörden aufgeführt haben
+
+Die Behörden erklärten, Entdeckungen führender US-Labore für Superintelligenz "stellen ein Risiko für einen Teil der traditionellen Public-Key-Kryptografie dar". Public-Key-Kryptografie ermöglicht es, Informationen sicher auszutauschen und digitale Signaturen zu überprüfen. Krypto-Wallets verwenden digitale Signaturen, um nachzuweisen, dass der Inhaber eines privaten Schlüssels eine Transaktion genehmigt hat.
+
+Die drei anfälligsten Kategorien sind:
+
+- Der Digital Signature Algorithm, kurz DSA, ein älteres Verfahren zur Erstellung digitaler Signaturen.
+- Veraltete Diffie-Hellman-Gruppen, also überholte Einstellungen, mit denen Systeme gemeinsame Verschlüsselungsschlüssel vereinbaren.
+- Paarungsbasierte Kryptografie auf elliptischen Kurven, ein Verfahren, das, wie [Cointelegraph anmerkte](L2), mit den BLS-Signaturen verwandt ist, die Ethereum-Validatoren verwenden.
+
+Organisationen, die diese Verfahren nutzen, sollten auf zugelassene Kryptografie umsteigen. Ist das nicht sofort möglich, sollten sie laut den Behörden weitere Schutzmaßnahmen ergreifen, die die Angriffsfläche beseitigen oder zusätzliche Verteidigungsebenen bieten, bis die Umstellung abgeschlossen ist.
+
+Die vierte Kategorie ist Kryptografie auf Basis elliptischer Kurven über Primkörpern, mit Ausnahme zweier Kurven namens P-384 und P-521. Als Beispiele nennen die Behörden P-256 und Ed25519. Die Erklärung richtet sich vor allem an Organisationen, die sensible Informationen und Systeme schützen.
+
+!figure:crypto_priorities_dec30
+
+## Was das für Bitcoin bedeutet
+
+Bitcoin verwendet traditionell ein Signaturverfahren namens ECDSA auf einer Kurve namens secp256k1. Die neueren Schnorr-Signaturen, die in [BIP 340](L3) beschrieben sind, verwenden dieselbe Kurve. Da secp256k1 eine 256-Bit-Kurve über einem Primkörper ist, fällt sie unter die von den Behörden beschriebene vierte Kategorie.
+
+Die Erklärung beschreibt keinen konkreten Angriff auf secp256k1 und sagt nicht, dass derzeit jemand Bitcoin oder andere Kryptowährungen stehlen kann. Sie nennt auch keine neue Frist. Die NSA und ihre Partner schrieben, "unsere Einschätzung hat sich nicht geändert", und forderten zugleich einen beschleunigten Umstieg auf Post-Quanten-Kryptografie.
+
+Unabhängig davon [kündigte der Bitcoin-Entwickler Matt Corallo am Mittwoch eine Überarbeitung](L4) von Waystone an, einem vorgeschlagenen Kryptografie-Upgrade für Bitcoin. Nach der Überarbeitung könnte der neue Typ von Bitcoin-Ausgaben weiterhin allein mit secp256k1 genutzt werden. Er erklärte, dass Änderungen an den Regeln von Bitcoin breite Zustimmung erforderten und die Entwickler weiterhin nachdrücklich stärkere Kryptografie empfehlen würden.
+
+!mid_cta
+
+## Welche Alternativen die Behörden empfehlen
+
+Die Behörden ermutigen Organisationen, auf die Standards des NIST für Post-Quanten-Kryptografie umzusteigen. Das NIST [verabschiedete seine ersten drei solcher Standards](L5) im August 2024 endgültig. Sie wurden entwickelt, um Angriffen von Quantencomputern standzuhalten, die eines Tages viele der heute verwendeten Verschlüsselungsverfahren brechen könnten.
+
+Als Übergangslösung können Unternehmen andere Algorithmen verwenden, die nach den überarbeiteten Leitlinien des NIST weiterhin zugelassen sind. Systeme der nationalen Sicherheit sollen den eigenen Algorithmussatz der NSA, bekannt als CNSA 2.0, verwenden oder bis dahin den früheren CNSA 1.0.
+
+!figure:crypto_quote_dec30
+
+## Wie Organisationen Prioritäten setzen sollten
+
+Die Behörden sagen, dass besonders wertvolle Vermögenswerte und zugehörige Systeme zuerst behandelt werden sollten, wenn die Algorithmen und das Ausmaß der Gefährdung ansonsten gleich sind. Sie nennen weitere Faktoren: wie lange sensible Daten vertraulich bleiben müssen, ob die Schlüssel zur Authentifizierung dienen, ob ein System mit dem Internet verbunden ist und wie lange eine Umstellung dauern würde.
+
+Außerdem verweisen sie auf die im Juni 2026 unterzeichnete Executive Order 14412 als Teil der umfassenderen Bemühungen der Regierung, Post-Quanten-Kryptografie einzuführen.
+
+Für Privatpersonen, die Kryptowährungen besitzen, enthält die Erklärung keine Anweisungen, Gelder zu bewegen. Um die Signaturverfahren einer Blockchain wie Bitcoin zu ändern, sind Netzwerk-Upgrades und die Unterstützung der Wallet-Anbieter erforderlich. Wer Kryptowährungen auf einer Börse aufbewahrt, ist teilweise von den Sicherheitspraktiken dieser Börse abhängig. Wenn Sie Plattformen vergleichen, einschließlich [Coinbase](REF), können Sie nachlesen, wie die jeweilige Plattform ihre Sicherheit und ihre Pläne für künftige Upgrades beschreibt.
+
+!soft: Weiterlesen: [Bitcoin-Entwickler schlagen das Quanten-Upgrade Waystone vor](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) und [Bitcoin steigt am Mittwochabend kurz über 50.000 Dollar](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure

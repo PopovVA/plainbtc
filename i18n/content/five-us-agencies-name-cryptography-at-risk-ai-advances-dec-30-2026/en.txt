@@ -1,0 +1,64 @@
+title: Five US agencies name cryptographic systems to replace as AI advances raise new risks
+page_title: Five US agencies name cryptography at risk from AI advances
+description: Five US agencies, including the NSA and NIST, named four categories of cryptography for faster replacement. One includes the curve Bitcoin uses for signatures.
+og_description: The agencies want organizations to move faster to post-quantum cryptography, while saying their overall assessment of the risk has not changed.
+label: Security
+summary: The NSA, NIST and three other US agencies listed the types of cryptography organizations should replace first in light of recent AI findings.
+===
+
+Five US government agencies on Wednesday, Dec. 30, 2026, named the types of cryptography that private organizations should prioritize replacing, following mathematical discoveries by American AI labs. One of the four categories covers the elliptic curve Bitcoin uses to authorize transactions, although the statement does not mention Bitcoin or any other cryptocurrency.
+
+The [joint statement](L1), published by the National Institute of Standards and Technology (NIST), came from the Office of the Director of National Intelligence, the Office of the National Cyber Director, the National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA) and NIST itself. It follows an earlier joint statement on Dec. 2.
+
+!takeaways
+- The agencies say three categories, including pairing-based cryptography, are the most vulnerable and should be mitigated immediately.
+- A fourth category includes elliptic curves similar to Bitcoin's secp256k1, which they say should be replaced quickly.
+- The agencies say their assessment has not changed, but they want organizations to act with greater urgency.
+
+## What the agencies listed
+
+The agencies said discoveries by leading US super intelligence labs "pose a risk to some traditional public key cryptography." Public-key cryptography lets people exchange information securely and verify digital signatures. Crypto wallets use digital signatures to prove that the owner of a private key approved a transaction.
+
+The three most vulnerable categories are:
+
+- The Digital Signature Algorithm, or DSA, an older method of creating digital signatures.
+- Deprecated Diffie-Hellman groups, which are outdated settings used by systems to agree on shared encryption keys.
+- Pairing-based cryptography on elliptic curves, a technique that [Cointelegraph noted](L2) is related to the BLS signatures used by Ethereum validators.
+
+Organizations using those methods should switch to approved cryptography. If they cannot do so right away, the agencies say they should add other protections that remove the exposure or provide extra layers of defense until the change is complete.
+
+The fourth category is cryptography based on prime-field elliptic curves other than two curves named P-384 and P-521. The agencies' examples include P-256 and Ed25519. The statement is mainly addressed to organizations that protect sensitive information and systems.
+
+!figure:crypto_priorities_dec30
+
+## What this means for Bitcoin
+
+Bitcoin has traditionally used a signature method called ECDSA on a curve named secp256k1. The newer Schnorr signatures described in [BIP 340](L3) use the same curve. Because secp256k1 is a 256-bit prime-field elliptic curve, it falls within the fourth category as described by the agencies.
+
+The statement does not describe a specific attack on secp256k1, and it does not say that anyone can currently steal Bitcoin or other crypto. It also gives no new deadline. The NSA and its partners wrote that "our assessment has not changed," while calling for an accelerated move to post-quantum cryptography.
+
+Separately on Wednesday, Bitcoin developer Matt Corallo [announced a revision](L4) to Waystone, a proposed cryptography upgrade for Bitcoin. Under the revision, the new type of Bitcoin output could still be used with secp256k1 alone. He explained that changing Bitcoin's rules needs broad agreement, and that developers would still strongly recommend using stronger cryptography.
+
+!mid_cta
+
+## Which replacements the agencies recommend
+
+The agencies encourage organizations to migrate to NIST's post-quantum cryptography standards. NIST [finalized its first three such standards](L5) in August 2024. They were designed to withstand attacks from quantum computers, which could eventually break many of the encryption methods used today.
+
+As an interim step, companies may use other algorithms that remain approved under NIST's revised guidelines. National security systems are told to use the NSA's own set of algorithms, known as CNSA 2.0, or the earlier CNSA 1.0 until that is possible.
+
+!figure:crypto_quote_dec30
+
+## How organizations should set priorities
+
+The agencies say high-value assets and related systems should be addressed first when the algorithms and the level of exposure are otherwise the same. They also list other factors: how long sensitive data must remain confidential, whether the keys are used for authentication, whether a system is exposed to the internet, and how long a transition would take.
+
+They also point to Executive Order 14412, signed in June 2026, as part of the government's broader effort to adopt post-quantum cryptography.
+
+For individual crypto holders, the statement does not include instructions to move funds. Changing the signature methods on a blockchain such as Bitcoin requires network upgrades and support from wallet providers. People who keep crypto on an exchange depend partly on that exchange's security practices. If you are comparing platforms, including [Coinbase](REF), you may want to read how each one describes its security and its plans for future upgrades.
+
+!soft: Related reading: [Bitcoin developers propose the Waystone quantum upgrade](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) and [Bitcoin briefly tops $50,000 on Wednesday evening](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure

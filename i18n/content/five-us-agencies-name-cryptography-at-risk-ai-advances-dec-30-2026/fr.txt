@@ -1,0 +1,64 @@
+title: Cinq agences américaines désignent les systèmes cryptographiques à remplacer face aux nouveaux risques liés à l'IA
+page_title: Cinq agences américaines signalent la cryptographie menacée par l'IA
+description: Cinq agences américaines, dont la NSA et le NIST, ont désigné quatre catégories de cryptographie à remplacer plus rapidement. L'une d'elles comprend la courbe utilisée par Bitcoin pour ses signatures.
+og_description: Les agences veulent que les organisations adoptent plus rapidement la cryptographie post-quantique, tout en affirmant que leur évaluation globale du risque n'a pas changé.
+label: Sécurité
+summary: La NSA, le NIST et trois autres agences américaines ont énuméré les types de cryptographie que les organisations devraient remplacer en premier, à la lumière des récentes découvertes de l'IA.
+===
+
+Le mercredi 30 décembre 2026, cinq agences du gouvernement américain ont désigné les types de cryptographie que les organisations privées devraient remplacer en priorité, à la suite de découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle. L'une des quatre catégories couvre la courbe elliptique que Bitcoin utilise pour autoriser les transactions, même si la déclaration ne mentionne ni Bitcoin ni aucune autre cryptomonnaie.
+
+La [déclaration commune](L1), publiée par l'Institut national des normes et de la technologie (NIST), émane du Bureau du directeur du renseignement national, du Bureau du directeur national de la cybersécurité, de l'Agence nationale de sécurité (NSA), de l'Agence de cybersécurité et de sécurité des infrastructures (CISA) et du NIST lui-même. Elle fait suite à une précédente déclaration commune du 2 décembre.
+
+!takeaways
+- Selon les agences, trois catégories, dont la cryptographie fondée sur les couplages, sont les plus vulnérables et nécessitent des mesures de protection immédiates.
+- Une quatrième catégorie comprend des courbes elliptiques semblables à secp256k1, celle de Bitcoin, qui devraient selon elles être remplacées rapidement.
+- Les agences affirment que leur évaluation n'a pas changé, mais veulent que les organisations agissent avec davantage d'urgence.
+
+## Ce que les agences ont retenu
+
+Les agences ont déclaré que les découvertes de grands laboratoires américains de superintelligence "présentent un risque pour une partie de la cryptographie traditionnelle à clé publique". La cryptographie à clé publique permet d'échanger des informations de manière sécurisée et de vérifier des signatures numériques. Les portefeuilles de cryptomonnaies utilisent des signatures numériques pour prouver que le détenteur d'une clé privée a approuvé une transaction.
+
+Les trois catégories les plus vulnérables sont :
+
+- L'algorithme de signature numérique, ou DSA, une ancienne méthode de création de signatures numériques.
+- Les groupes Diffie-Hellman obsolètes, c'est-à-dire d'anciens paramètres utilisés par les systèmes pour convenir de clés de chiffrement partagées.
+- La cryptographie fondée sur les couplages de courbes elliptiques, une technique qui, comme l'[a relevé Cointelegraph](L2), est liée aux signatures BLS utilisées par les validateurs d'Ethereum.
+
+Les organisations qui utilisent ces méthodes devraient passer à une cryptographie approuvée. Si elles ne peuvent pas le faire immédiatement, les agences leur recommandent d'ajouter d'autres protections supprimant l'exposition ou offrant des couches de défense supplémentaires jusqu'à la fin du changement.
+
+La quatrième catégorie est la cryptographie reposant sur des courbes elliptiques sur des corps premiers, à l'exception de deux courbes nommées P-384 et P-521. Les agences citent notamment P-256 et Ed25519. La déclaration s'adresse principalement aux organisations qui protègent des informations et des systèmes sensibles.
+
+!figure:crypto_priorities_dec30
+
+## Ce que cela signifie pour Bitcoin
+
+Bitcoin utilise traditionnellement une méthode de signature appelée ECDSA sur une courbe nommée secp256k1. Les signatures de Schnorr, plus récentes et décrites dans le [BIP 340](L3), utilisent la même courbe. Comme secp256k1 est une courbe elliptique de 256 bits sur un corps premier, elle relève de la quatrième catégorie décrite par les agences.
+
+La déclaration ne décrit aucune attaque précise contre secp256k1 et n'affirme pas que quelqu'un peut actuellement voler des bitcoins ou d'autres cryptomonnaies. Elle ne fixe pas non plus de nouvelle échéance. La NSA et ses partenaires écrivent que "notre évaluation n'a pas changé", tout en appelant à accélérer le passage à la cryptographie post-quantique.
+
+Par ailleurs, mercredi, le développeur de Bitcoin Matt Corallo [a annoncé une révision](L4) de Waystone, une proposition de mise à niveau cryptographique de Bitcoin. Avec cette révision, le nouveau type de sortie Bitcoin pourrait encore être utilisé avec secp256k1 uniquement. Il a expliqué que modifier les règles de Bitcoin nécessite un large accord et que les développeurs continueraient de recommander vivement l'utilisation d'une cryptographie plus robuste.
+
+!mid_cta
+
+## Les solutions de remplacement recommandées
+
+Les agences encouragent les organisations à migrer vers les normes de cryptographie post-quantique du NIST. Le NIST [a finalisé ses trois premières normes de ce type](L5) en août 2024. Elles ont été conçues pour résister aux attaques d'ordinateurs quantiques, qui pourraient à terme casser bon nombre des méthodes de chiffrement utilisées aujourd'hui.
+
+À titre provisoire, les entreprises peuvent utiliser d'autres algorithmes qui restent approuvés par les recommandations révisées du NIST. Les systèmes de sécurité nationale doivent utiliser l'ensemble d'algorithmes propre à la NSA, appelé CNSA 2.0, ou l'ancien CNSA 1.0 en attendant.
+
+!figure:crypto_quote_dec30
+
+## Comment les organisations devraient établir leurs priorités
+
+Les agences indiquent que les actifs de grande valeur et les systèmes associés doivent être traités en premier lorsque les algorithmes et le niveau d'exposition sont par ailleurs identiques. Elles citent aussi d'autres facteurs : la durée pendant laquelle les données sensibles doivent rester confidentielles, l'utilisation éventuelle des clés pour l'authentification, l'exposition d'un système à Internet et la durée nécessaire à la transition.
+
+Elles mentionnent également le décret présidentiel 14412, signé en juin 2026, dans le cadre de l'effort plus large du gouvernement pour adopter la cryptographie post-quantique.
+
+Pour les particuliers qui détiennent des cryptomonnaies, la déclaration ne donne aucune instruction de déplacer des fonds. Changer les méthodes de signature d'une blockchain comme Bitcoin nécessite des mises à niveau du réseau et la prise en charge par les fournisseurs de portefeuilles. Les personnes qui conservent des cryptomonnaies sur une plateforme d'échange dépendent en partie des pratiques de sécurité de cette plateforme. Si vous comparez des plateformes, dont [Coinbase](REF), vous pouvez consulter la manière dont chacune décrit sa sécurité et ses projets de futures mises à niveau.
+
+!soft: À lire aussi : [Les développeurs de Bitcoin proposent la mise à niveau quantique Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) et [Bitcoin dépasse brièvement 50 000 dollars mercredi soir](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure

@@ -10835,7 +10835,126 @@ def thumb_coinbase_report_dec30_pm():
     t(612,325,"PLAINBTC.COM",11,ink,a="ra")
     return base,credits
 
+
+def thumb_btc_rally_dec30_eve():
+    """Yellow candlestick preview; separate burgundy closing-price thumbnail."""
+    ink=(70,30,45); cream=(255,247,220); yellow=(255,211,77); red=(139,42,65); green=(15,116,94)
+    credits={"kind":"chart","sources":[{"title":"Kraken BTC/USD price data","license":"Public market data","url":"https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5"}],"note":"Chart by PlainBTC from frozen Kraken data."}
+    data=json.loads((ROOT/"tools/data/kraken-BTCUSD-dec30-2026-evening.json").read_text())
+    base=gradient_bg(top=yellow,bottom=(255,190,73)); d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    def dashed(x0,x1,y,c):
+        x=x0
+        while x<x1:
+            d.line([(x,y),(min(x+7,x1),y)],fill=c,width=1.5); x+=13
+    if S==1.0:
+        bg=(117,35,66); light=(255,239,218); peach=(255,190,126)
+        d.rectangle([0,0,640,360],fill=bg)
+        for r in range(150,0,-30):
+            d.ellipse([470-r,125-r,470+r,125+r],fill=(117+(150-r)//4,35+(150-r)//5,66))
+        pts=data["points"]; x0,x1=42,598; top,bot=65,285
+        lo,hi=47900,50300
+        X=lambda tm:x0+(tm-pts[0][0])/(pts[-1][0]-pts[0][0])*(x1-x0)
+        Y=lambda v:bot-(v-lo)/(hi-lo)*(bot-top)
+        y50=Y(50000)
+        dashed(x0,x1,y50,light)
+        t(x0,y50-12,"$50,000",23,light,a="ls")
+        line=[(X(a),Y(b)) for a,b in pts]
+        d.line(line,fill=peach,width=5,joint="curve")
+        hx=X(data["high_time"]+150); hy=Y(data["high"])
+        d.ellipse([hx-8,hy-8,hx+8,hy+8],fill=light)
+        d.line([(x0,300),(x1,300)],fill=(190,111,137),width=1)
+        t(x0,320,"12 p.m. ET",16,light,b=False,a="lm")
+        t(x1,320,"7 p.m. ET",16,light,b=False,a="rm")
+        t(320,343,"Kraken data, Dec. 30, 2026",11,light,b=False,a="mm")
+        return base,credits
+
+    t(28,19,"KRAKEN BTC/USD",14,ink)
+    t(27,51,"$50,146.10",44,ink,width=214)
+    t(30,122,"High on Dec. 30, 2026",17,ink,b=False,width=212)
+    t(30,151,"6:35 to 6:40 p.m. ET",16,ink,b=False,width=212)
+    d.rounded_rectangle([28,190,238,294],radius=12,fill=ink)
+    t(45,202,"+4.0%",43,yellow)
+    t(46,257,"from the 4 p.m. ET price",13,cream,b=False,width=180)
+
+    x0,x1,top,bot=264,614,48,291
+    d.rounded_rectangle([252,35,616,309],radius=12,fill=cream)
+    cs=data["candles"]; lo,hi=48000,50250
+    Y=lambda v:bot-(v-lo)/(hi-lo)*(bot-top)
+    y50=Y(50000)
+    dashed(x0,x1-2,y50,red)
+    t(x0+8,y50-5,"$50,000",13,red,a="ls")
+    step=(x1-x0-12)/len(cs)
+    for i,(tm,o,h,l,c) in enumerate(cs):
+        x=x0+8+step*(i+.5); col=green if c>=o else red
+        d.line([(x,Y(h)),(x,Y(l))],fill=col,width=1.5)
+        a,b=sorted([Y(o),Y(c)])
+        d.rectangle([x-step*.32,a,x+step*.32,max(b,a+1)],fill=col)
+    t(28,328,"Source: Kraken, Dec. 30, 2026. Chart: PlainBTC",11,ink,b=False)
+    t(612,328,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+def thumb_us_crypto_agencies_dec30_eve():
+    """Coral migration priorities preview; separate teal cryptography illustration thumbnail."""
+    import math
+    ink=(65,32,47); cream=(255,247,231); teal=(12,111,115)
+    credits={"kind":"diagram","sources":[{"title":"NIST: USG Follow-Up Joint Statement on Post Quantum Cryptography","license":"Facts cited","url":"https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"}],"note":"Editorial illustration by PlainBTC."}
+    base=gradient_bg(top=(255,157,132),bottom=(250,119,108));d=Draw(base)
+    def t(x,y,s,size,c=ink,b=True,a=None,width=None):
+        while width and d.textlength(s,font=font(FONT_B if b else FONT_R,size))>width and size>7: size-=.5
+        d.text((x,y),s,font=font(FONT_B if b else FONT_R,size),fill=c,anchor=a)
+    if S==1.0:
+        bg=(12,105,110); light=(239,250,238); pale=(118,190,181); yellow=(255,222,103)
+        d.rectangle([0,0,640,360],fill=bg)
+        d.rounded_rectangle([55,62,285,292],radius=24,outline=light,width=4)
+        upper=[];lower=[]
+        for i in range(81):
+            xx=-1.0+2.5*i/80
+            yy=math.sqrt(max(xx**3+1,0))
+            upper.append((157+xx*65,177-yy*38))
+            lower.append((157+xx*65,177+yy*38))
+        d.line(upper,fill=light,width=5,joint="curve")
+        d.line(lower,fill=light,width=5,joint="curve")
+        d.polygon([(310,157),(344,157),(344,135),(382,177),(344,219),(344,197),(310,197)],fill=yellow)
+        for row in range(4):
+            for col in range(4):
+                x=414+col*43;y=93+row*43
+                fill=yellow if (row,col) in [(0,1),(1,1),(1,2),(2,3),(3,0),(3,2)] else pale
+                d.rounded_rectangle([x,y,x+32,y+32],radius=6,fill=fill)
+        d.rounded_rectangle([400,62,598,292],radius=24,outline=light,width=4)
+        t(624,337,"Illustration: PlainBTC",11,light,b=False,a="ra")
+        return base,credits
+
+    t(28,19,"ODNI  /  ONCD  /  NSA  /  CISA  /  NIST",14,ink)
+    t(28,43,"US agencies urge faster migration",33,ink,width=584)
+    rows=[
+      ("DSA", "Immediate", True),
+      ("Deprecated Diffie-Hellman groups","Immediate",True),
+      ("Pairing-based cryptography","Immediate",True),
+      ("Other prime-field elliptic curves","Quick transition",False),
+    ]
+    for i,(name,action,urgent) in enumerate(rows):
+        y=99+i*53
+        d.rounded_rectangle([28,y,612,y+45],radius=9,fill=cream)
+        cx=54;cy=y+22
+        col=ink if urgent else teal
+        d.ellipse([cx-12,cy-12,cx+12,cy+12],fill=col)
+        t(cx,cy,"!" if urgent else ">",15,cream,a="mm")
+        t(78,cy,name,17.5,ink,a="lm",width=350)
+        d.rounded_rectangle([447,y+8,601,y+37],radius=14,fill=col)
+        t(524,cy,action,13,cream,a="mm",width=142)
+    t(28,328,"Source: Joint statement published by NIST, Dec. 30, 2026",11,ink,b=False)
+    t(612,328,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+
 BUILDERS = {
+    "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026": thumb_btc_rally_dec30_eve,
+    "five-us-agencies-name-cryptography-at-risk-ai-advances-dec-30-2026": thumb_us_crypto_agencies_dec30_eve,
     "new-york-dfs-adopts-stablecoin-rules-genius-act-jan-18-2027-dec-2026": thumb_ny_stablecoin_dec30_pm,
     "coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026": thumb_coinbase_report_dec30_pm,
     "bittensor-halts-230000-tao-attack-recovered-repayment-dec-2026": thumb_bittensor_dec30_am,

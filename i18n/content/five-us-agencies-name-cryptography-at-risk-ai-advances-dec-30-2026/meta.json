@@ -1,0 +1,40 @@
+{
+  "slug": "five-us-agencies-name-cryptography-at-risk-ai-advances-dec-30-2026",
+  "date": "2026-12-30",
+  "readtime": 4,
+  "related": [
+    "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026",
+    "bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026",
+    "bitcoin-shrincs-post-quantum-signature-scheme-assigned-bip-363-dec-2026"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "title": "NIST: USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+      "title": "Cointelegraph: US agencies name cryptographic algorithms at risk from AI advances",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki",
+      "title": "Bitcoin BIPs: BIP 340, Schnorr Signatures for secp256k1",
+      "date": "2020"
+    },
+    {
+      "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+      "title": "Delving Bitcoin: Matt Corallo, Waystone Updates",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+      "title": "NIST: NIST releases first 3 finalized post-quantum encryption standards",
+      "date": "Aug 13, 2024"
+    }
+  ],
+  "disclosure_variant": "std",
+  "primary_partner": "coinbase",
+  "secondary_partner": "none"
+}

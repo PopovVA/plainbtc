@@ -1,0 +1,21 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "title": "Kraken BTC/USD price data",
+      "license": "Public market data",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5"
+    }
+  ],
+  "note": "Chart by PlainBTC from frozen Kraken data.",
+  "slug": "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026",
+  "generated": "2026-12-31T00:03Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

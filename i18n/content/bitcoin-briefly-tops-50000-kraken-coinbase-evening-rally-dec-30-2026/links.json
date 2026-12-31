@@ -1,0 +1,8 @@
+{
+ "L1": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60",
+ "L2": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-30T23:30:00Z&end=2026-12-30T23:45:00Z",
+ "L3": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+ "L4": "https://delvingbitcoin.org/t/waystone-updates/4108",
+ "L5": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+ "L6": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+}

@@ -1,0 +1,64 @@
+title: Cinco agências dos EUA indicam sistemas criptográficos a substituir diante de novos riscos trazidos pela IA
+page_title: Cinco agências dos EUA indicam criptografia em risco com a IA
+description: Cinco agências dos EUA, incluindo a NSA e o NIST, indicaram quatro categorias de criptografia para substituição mais rápida. Uma delas inclui a curva que o Bitcoin usa em suas assinaturas.
+og_description: As agências querem que as organizações migrem mais rapidamente para a criptografia pós-quântica, mas afirmam que sua avaliação geral do risco não mudou.
+label: Segurança
+summary: A NSA, o NIST e outras três agências dos EUA listaram os tipos de criptografia que as organizações devem substituir primeiro à luz das recentes descobertas com IA.
+===
+
+Cinco agências do governo dos EUA indicaram, na quarta-feira, 30 de dezembro de 2026, os tipos de criptografia que organizações privadas devem substituir com prioridade, após descobertas matemáticas feitas por laboratórios americanos de IA. Uma das quatro categorias abrange a curva elíptica que o Bitcoin usa para autorizar transações, embora o comunicado não mencione o Bitcoin nem qualquer outra criptomoeda.
+
+O [comunicado conjunto](L1), publicado pelo Instituto Nacional de Padrões e Tecnologia (NIST), foi emitido pelo Escritório do Diretor de Inteligência Nacional, pelo Escritório do Diretor Nacional de Cibersegurança, pela Agência de Segurança Nacional (NSA), pela Agência de Segurança Cibernética e de Infraestrutura (CISA) e pelo próprio NIST. Ele dá continuidade a um comunicado conjunto anterior, de 2 de dezembro.
+
+!takeaways
+- As agências dizem que três categorias, incluindo a criptografia baseada em emparelhamentos, são as mais vulneráveis e devem receber medidas de mitigação imediatas.
+- Uma quarta categoria inclui curvas elípticas semelhantes à secp256k1 do Bitcoin, que, segundo elas, devem ser substituídas rapidamente.
+- As agências afirmam que sua avaliação não mudou, mas querem que as organizações ajam com mais urgência.
+
+## O que as agências listaram
+
+As agências disseram que descobertas de importantes laboratórios americanos de superinteligência "representam um risco para parte da criptografia tradicional de chave pública". A criptografia de chave pública permite trocar informações com segurança e verificar assinaturas digitais. As carteiras de criptomoedas usam assinaturas digitais para provar que o dono de uma chave privada aprovou uma transação.
+
+As três categorias mais vulneráveis são:
+
+- O Algoritmo de Assinatura Digital, ou DSA, um método mais antigo de criação de assinaturas digitais.
+- Grupos Diffie-Hellman obsoletos, que são configurações antigas usadas por sistemas para estabelecer chaves de criptografia compartilhadas.
+- A criptografia baseada em emparelhamentos em curvas elípticas, técnica que, como [observou o Cointelegraph](L2), está relacionada às assinaturas BLS usadas pelos validadores do Ethereum.
+
+As organizações que usam esses métodos devem mudar para uma criptografia aprovada. Se não puderem fazer isso imediatamente, as agências dizem que devem acrescentar outras proteções que eliminem a exposição ou ofereçam camadas extras de defesa até a conclusão da mudança.
+
+A quarta categoria é a criptografia baseada em curvas elípticas sobre corpos primos, com exceção de duas curvas chamadas P-384 e P-521. Os exemplos das agências incluem P-256 e Ed25519. O comunicado é dirigido principalmente a organizações que protegem informações e sistemas sensíveis.
+
+!figure:crypto_priorities_dec30
+
+## O que isso significa para o Bitcoin
+
+O Bitcoin tradicionalmente usa um método de assinatura chamado ECDSA em uma curva chamada secp256k1. As assinaturas Schnorr, mais recentes e descritas no [BIP 340](L3), usam a mesma curva. Como a secp256k1 é uma curva elíptica de 256 bits sobre um corpo primo, ela se enquadra na quarta categoria descrita pelas agências.
+
+O comunicado não descreve um ataque específico à secp256k1 e não diz que alguém possa atualmente roubar Bitcoin ou outras criptomoedas. Ele também não estabelece um novo prazo. A NSA e seus parceiros escreveram que "nossa avaliação não mudou", ao mesmo tempo em que pediram uma transição acelerada para a criptografia pós-quântica.
+
+Separadamente, na quarta-feira, o desenvolvedor do Bitcoin Matt Corallo [anunciou uma revisão](L4) do Waystone, uma proposta de atualização criptográfica para o Bitcoin. Com a revisão, o novo tipo de saída do Bitcoin ainda poderia ser usado somente com a secp256k1. Ele explicou que mudar as regras do Bitcoin exige amplo consenso e que os desenvolvedores continuariam recomendando fortemente o uso de uma criptografia mais forte.
+
+!mid_cta
+
+## Quais substitutos as agências recomendam
+
+As agências incentivam as organizações a migrar para os padrões de criptografia pós-quântica do NIST. O NIST [finalizou seus três primeiros padrões desse tipo](L5) em agosto de 2024. Eles foram projetados para resistir a ataques de computadores quânticos, que poderão, no futuro, quebrar muitos dos métodos de criptografia usados hoje.
+
+Como etapa intermediária, as empresas podem usar outros algoritmos que continuem aprovados pelas diretrizes revisadas do NIST. Os sistemas de segurança nacional devem usar o conjunto próprio de algoritmos da NSA, conhecido como CNSA 2.0, ou o anterior CNSA 1.0, até que isso seja possível.
+
+!figure:crypto_quote_dec30
+
+## Como as organizações devem definir prioridades
+
+As agências dizem que ativos de alto valor e sistemas relacionados devem ser tratados primeiro quando os algoritmos e o nível de exposição forem os mesmos. Elas também listam outros fatores: por quanto tempo os dados sensíveis precisam permanecer confidenciais, se as chaves são usadas para autenticação, se um sistema está exposto à internet e quanto tempo levaria a transição.
+
+Elas também mencionam a Ordem Executiva 14412, assinada em junho de 2026, como parte do esforço mais amplo do governo para adotar a criptografia pós-quântica.
+
+Para pessoas físicas que possuem criptomoedas, o comunicado não traz instruções para movimentar fundos. Mudar os métodos de assinatura em uma blockchain como a do Bitcoin exige atualizações da rede e apoio dos fornecedores de carteiras. Quem mantém criptomoedas em uma corretora depende, em parte, das práticas de segurança dessa corretora. Se você estiver comparando plataformas, incluindo a [Coinbase](REF), pode ser útil ler como cada uma descreve sua segurança e seus planos para futuras atualizações.
+
+!soft: Leia também: [Desenvolvedores do Bitcoin propõem a atualização quântica Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) e [Bitcoin supera brevemente US$ 50.000 na noite de quarta-feira](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure

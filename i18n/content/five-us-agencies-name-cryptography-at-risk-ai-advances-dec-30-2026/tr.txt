@@ -1,0 +1,64 @@
+title: Yapay zekâdaki ilerlemeler yeni riskler doğururken beş ABD kurumu değiştirilmesi gereken kriptografik sistemleri açıkladı
+page_title: Beş ABD kurumu yapay zekâ nedeniyle risk altındaki kriptografiyi açıkladı
+description: NSA ve NIST dahil beş ABD kurumu, daha hızlı değiştirilmesi gereken dört kriptografi kategorisi belirledi. Bunlardan biri Bitcoin'in imzalar için kullandığı eğriyi kapsıyor.
+og_description: Kurumlar, genel risk değerlendirmelerinin değişmediğini belirtmekle birlikte kuruluşların kuantum sonrası kriptografiye daha hızlı geçmesini istiyor.
+label: Güvenlik
+summary: NSA, NIST ve diğer üç ABD kurumu, yapay zekâyla ilgili son bulgular ışığında kuruluşların öncelikle değiştirmesi gereken kriptografi türlerini listeledi.
+===
+
+Beş ABD hükümet kurumu, 30 Aralık 2026 Çarşamba günü, Amerikan yapay zekâ laboratuvarlarının matematiksel keşiflerinin ardından özel kuruluşların öncelikli olarak değiştirmesi gereken kriptografi türlerini açıkladı. Açıklamada Bitcoin veya başka herhangi bir kripto paradan söz edilmese de dört kategoriden biri, Bitcoin'in işlemleri onaylamak için kullandığı eliptik eğriyi kapsıyor.
+
+Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından yayımlanan [ortak açıklama](L1); Ulusal İstihbarat Direktörlüğü Ofisi, Ulusal Siber Direktörlük Ofisi, Ulusal Güvenlik Ajansı (NSA), Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) ve NIST'in kendisinden geldi. Bu açıklama, 2 Aralık'taki önceki ortak açıklamanın devamı niteliğinde.
+
+!takeaways
+- Kurumlar, eşleme tabanlı kriptografinin de aralarında bulunduğu üç kategorinin en savunmasız olduğunu ve bunlara karşı hemen önlem alınması gerektiğini söylüyor.
+- Dördüncü kategori, Bitcoin'in secp256k1 eğrisine benzer eliptik eğrileri içeriyor ve kurumlara göre bunların hızla değiştirilmesi gerekiyor.
+- Kurumlar değerlendirmelerinin değişmediğini, ancak kuruluşların daha acil harekete geçmesini istediklerini belirtiyor.
+
+## Kurumların listeledikleri
+
+Kurumlar, önde gelen ABD süper yapay zekâ laboratuvarlarının keşiflerinin "bazı geleneksel açık anahtarlı kriptografi yöntemleri için risk oluşturduğunu" söyledi. Açık anahtarlı kriptografi, insanların güvenli bir şekilde bilgi alışverişi yapmasını ve dijital imzaları doğrulamasını sağlar. Kripto cüzdanları, özel anahtarın sahibinin bir işlemi onayladığını kanıtlamak için dijital imzalar kullanır.
+
+En savunmasız üç kategori şunlardır:
+
+- Dijital İmza Algoritması veya DSA: dijital imza oluşturmaya yönelik eski bir yöntem.
+- Kullanımdan kaldırılmış Diffie-Hellman grupları: sistemlerin ortak şifreleme anahtarları üzerinde anlaşmak için kullandığı eski ayarlar.
+- Eliptik eğriler üzerinde eşleme tabanlı kriptografi: [Cointelegraph'ın belirttiği](L2) üzere Ethereum doğrulayıcılarının kullandığı BLS imzalarıyla ilişkili bir teknik.
+
+Bu yöntemleri kullanan kuruluşlar onaylı kriptografiye geçmelidir. Kurumlara göre bunu hemen yapamayanlar, değişiklik tamamlanana kadar riski ortadan kaldıran veya ek savunma katmanları sağlayan başka korumalar eklemelidir.
+
+Dördüncü kategori, P-384 ve P-521 adlı iki eğri dışındaki asal cisim eliptik eğrilerine dayanan kriptografidir. Kurumların örnekleri arasında P-256 ve Ed25519 yer alıyor. Açıklama ağırlıklı olarak hassas bilgileri ve sistemleri koruyan kuruluşlara yönelik.
+
+!figure:crypto_priorities_dec30
+
+## Bitcoin için anlamı
+
+Bitcoin geleneksel olarak secp256k1 adlı eğri üzerinde ECDSA adlı bir imza yöntemi kullanır. [BIP 340](L3) belgesinde açıklanan daha yeni Schnorr imzaları da aynı eğriyi kullanır. secp256k1, 256 bitlik bir asal cisim eliptik eğrisi olduğu için kurumların tanımladığı dördüncü kategoriye girer.
+
+Açıklama, secp256k1'e yönelik belirli bir saldırıyı tanımlamıyor ve şu anda herhangi birinin Bitcoin veya başka kripto paraları çalabileceğini söylemiyor. Yeni bir son tarih de vermiyor. NSA ve diğer kurumlar, kuantum sonrası kriptografiye geçişin hızlandırılması çağrısında bulunurken "değerlendirmemiz değişmedi" diye yazdı.
+
+Aynı gün ayrıca Bitcoin geliştiricisi Matt Corallo, Bitcoin için önerilen bir kriptografi yükseltmesi olan Waystone'da [bir revizyon duyurdu](L4). Revizyonla birlikte yeni Bitcoin çıktı türü yalnızca secp256k1 ile de kullanılabilecek. Corallo, Bitcoin kurallarını değiştirmek için geniş bir mutabakat gerektiğini ve geliştiricilerin yine de daha güçlü kriptografinin kullanılmasını şiddetle tavsiye edeceğini açıkladı.
+
+!mid_cta
+
+## Kurumlar hangi alternatifleri öneriyor?
+
+Kurumlar, kuruluşları NIST'in kuantum sonrası kriptografi standartlarına geçmeye teşvik ediyor. NIST, [bu türdeki ilk üç standardını](L5) Ağustos 2024'te kesinleştirdi. Bunlar, ileride bugün kullanılan birçok şifreleme yöntemini kırabilecek kuantum bilgisayarların saldırılarına dayanacak şekilde tasarlandı.
+
+Şirketler geçici bir adım olarak NIST'in revize edilmiş yönergeleri kapsamında onaylı kalmaya devam eden diğer algoritmaları kullanabilir. Ulusal güvenlik sistemlerinin, CNSA 2.0 olarak bilinen NSA'ya ait algoritma setini veya bu mümkün olana kadar önceki CNSA 1.0'ı kullanması isteniyor.
+
+!figure:crypto_quote_dec30
+
+## Kuruluşlar öncelikleri nasıl belirlemeli?
+
+Kurumlar, algoritmalar ve maruz kalma düzeyi aynı olduğunda yüksek değerli varlıklara ve bunlarla ilişkili sistemlere öncelik verilmesi gerektiğini söylüyor. Diğer etkenleri de sıralıyorlar: hassas verilerin ne kadar süre gizli kalması gerektiği, anahtarların kimlik doğrulama için kullanılıp kullanılmadığı, bir sistemin internete açık olup olmadığı ve geçişin ne kadar süreceği.
+
+Kurumlar ayrıca, hükümetin kuantum sonrası kriptografiyi benimsemeye yönelik daha geniş çabalarının bir parçası olarak Haziran 2026'da imzalanan 14412 sayılı başkanlık kararnamesine değiniyor.
+
+Açıklamada, bireysel kripto para sahiplerine fonlarını taşımaları yönünde bir talimat yer almıyor. Bitcoin gibi bir blok zincirinde imza yöntemlerini değiştirmek, ağ yükseltmeleri ve cüzdan sağlayıcılarının desteğini gerektirir. Kripto paralarını bir borsada tutan kişiler kısmen o borsanın güvenlik uygulamalarına bağlıdır. [Coinbase](REF) dahil platformları karşılaştırıyorsanız, her birinin güvenliğini ve gelecekteki yükseltme planlarını nasıl anlattığını okumak isteyebilirsiniz.
+
+!soft: İlgili okumalar: [Bitcoin geliştiricileri Waystone kuantum yükseltmesini öneriyor](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) ve [Bitcoin Çarşamba akşamı kısa süreliğine 50.000 doları aştı](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure

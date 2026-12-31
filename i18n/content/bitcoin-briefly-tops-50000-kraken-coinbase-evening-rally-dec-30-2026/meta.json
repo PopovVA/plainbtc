@@ -1,0 +1,50 @@
+{
+  "slug": "bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026",
+  "date": "2026-12-30",
+  "readtime": 4,
+  "related": [
+    "coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026",
+    "bitcoin-slips-below-49000-christmas-rally-fades-extreme-fear-dec-2026",
+    "five-us-agencies-name-cryptography-at-risk-ai-advances-dec-30-2026"
+  ],
+  "sources": [
+    {
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60",
+      "title": "Kraken: BTC/USD hourly price data (public API)",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-30T23:30:00Z&end=2026-12-30T23:45:00Z",
+      "title": "Coinbase Exchange: BTC/USD price data for Dec. 30, 2026",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "title": "Bitcoin Magazine: Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+      "title": "Delving Bitcoin: Matt Corallo, Waystone Updates",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "title": "Federal Reserve: Release of minutes of the December 8 and 9 FOMC meeting",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "title": "Federal Reserve: Minutes of the Federal Open Market Committee, December 8 and 9, 2026",
+      "date": "Dec 30, 2026"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XXBTZUSD&interval=1440",
+      "title": "Kraken: BTC/USD daily price data (public API)",
+      "date": "Dec 30, 2026"
+    }
+  ],
+  "disclosure_variant": "std",
+  "primary_partner": "coinbase",
+  "secondary_partner": "none"
+}

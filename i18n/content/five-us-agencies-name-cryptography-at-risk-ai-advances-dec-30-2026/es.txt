@@ -1,0 +1,64 @@
+title: Cinco agencias de EE. UU. señalan qué sistemas criptográficos reemplazar ante los nuevos riesgos de los avances de la IA
+page_title: Cinco agencias de EE. UU. señalan la criptografía en riesgo por la IA
+description: Cinco agencias estadounidenses, entre ellas la NSA y el NIST, señalaron cuatro categorías de criptografía que deben reemplazarse con mayor rapidez. Una incluye la curva que Bitcoin usa para sus firmas.
+og_description: Las agencias quieren que las organizaciones adopten más rápido la criptografía poscuántica, aunque afirman que su evaluación general del riesgo no ha cambiado.
+label: Seguridad
+summary: La NSA, el NIST y otras tres agencias de EE. UU. enumeraron los tipos de criptografía que las organizaciones deberían reemplazar primero a la luz de los recientes descubrimientos de la IA.
+===
+
+El miércoles 30 de diciembre de 2026, cinco agencias del Gobierno de Estados Unidos señalaron los tipos de criptografía cuya sustitución deberían priorizar las organizaciones privadas, tras los descubrimientos matemáticos realizados por laboratorios estadounidenses de inteligencia artificial. Una de las cuatro categorías abarca la curva elíptica que Bitcoin utiliza para autorizar transacciones, aunque la declaración no menciona a Bitcoin ni a ninguna otra criptomoneda.
+
+La [declaración conjunta](L1), publicada por el Instituto Nacional de Estándares y Tecnología (NIST), procede de la Oficina del Director de Inteligencia Nacional, la Oficina del Director Nacional de Ciberseguridad, la Agencia de Seguridad Nacional (NSA), la Agencia de Ciberseguridad y Seguridad de las Infraestructuras (CISA) y el propio NIST. Se produce después de una declaración conjunta anterior del 2 de diciembre.
+
+!takeaways
+- Las agencias afirman que tres categorías, entre ellas la criptografía basada en emparejamientos, son las más vulnerables y deben protegerse de inmediato.
+- Una cuarta categoría incluye curvas elípticas similares a secp256k1, la de Bitcoin, que según las agencias deberían reemplazarse rápidamente.
+- Las agencias dicen que su evaluación no ha cambiado, pero quieren que las organizaciones actúen con mayor urgencia.
+
+## Qué incluyeron las agencias en la lista
+
+Las agencias afirmaron que los descubrimientos de importantes laboratorios estadounidenses de superinteligencia "suponen un riesgo para parte de la criptografía tradicional de clave pública". La criptografía de clave pública permite intercambiar información de forma segura y verificar firmas digitales. Las carteras de criptomonedas usan firmas digitales para demostrar que el titular de una clave privada aprobó una transacción.
+
+Las tres categorías más vulnerables son:
+
+- El algoritmo de firma digital, o DSA, un método antiguo para crear firmas digitales.
+- Los grupos Diffie-Hellman obsoletos, que son configuraciones anticuadas que los sistemas utilizan para acordar claves de cifrado compartidas.
+- La criptografía basada en emparejamientos sobre curvas elípticas, una técnica que, como [señaló Cointelegraph](L2), está relacionada con las firmas BLS que utilizan los validadores de Ethereum.
+
+Las organizaciones que utilicen esos métodos deberían cambiar a una criptografía aprobada. Si no pueden hacerlo de inmediato, las agencias indican que deberían añadir otras protecciones que eliminen la exposición o proporcionen capas adicionales de defensa hasta completar el cambio.
+
+La cuarta categoría es la criptografía basada en curvas elípticas sobre cuerpos primos, salvo dos curvas llamadas P-384 y P-521. Entre los ejemplos de las agencias figuran P-256 y Ed25519. La declaración se dirige principalmente a organizaciones que protegen información y sistemas sensibles.
+
+!figure:crypto_priorities_dec30
+
+## Qué significa para Bitcoin
+
+Bitcoin ha utilizado tradicionalmente un método de firma llamado ECDSA sobre una curva llamada secp256k1. Las firmas Schnorr, más recientes y descritas en [BIP 340](L3), usan la misma curva. Como secp256k1 es una curva elíptica de 256 bits sobre un cuerpo primo, queda incluida en la cuarta categoría descrita por las agencias.
+
+La declaración no describe ningún ataque específico contra secp256k1 ni afirma que alguien pueda robar actualmente Bitcoin u otras criptomonedas. Tampoco fija un nuevo plazo. La NSA y las demás agencias escribieron que "nuestra evaluación no ha cambiado", al tiempo que pidieron acelerar la transición a la criptografía poscuántica.
+
+Por otra parte, el miércoles el desarrollador de Bitcoin Matt Corallo [anunció una revisión](L4) de Waystone, una propuesta de actualización criptográfica para Bitcoin. Con esta revisión, el nuevo tipo de salida de Bitcoin aún podría utilizarse únicamente con secp256k1. Explicó que cambiar las reglas de Bitcoin requiere un amplio acuerdo y que los desarrolladores seguirían recomendando encarecidamente usar una criptografía más sólida.
+
+!mid_cta
+
+## Qué alternativas recomiendan las agencias
+
+Las agencias animan a las organizaciones a migrar a los estándares de criptografía poscuántica del NIST. El NIST [aprobó de forma definitiva sus tres primeros estándares de este tipo](L5) en agosto de 2024. Fueron diseñados para resistir ataques de computadoras cuánticas, que con el tiempo podrían romper muchos de los métodos de cifrado actuales.
+
+Como medida provisional, las empresas pueden utilizar otros algoritmos que sigan aprobados según las directrices revisadas del NIST. A los sistemas de seguridad nacional se les indica que utilicen el conjunto de algoritmos propio de la NSA, conocido como CNSA 2.0, o el anterior CNSA 1.0 hasta que eso sea posible.
+
+!figure:crypto_quote_dec30
+
+## Cómo deberían establecer prioridades las organizaciones
+
+Las agencias afirman que los activos de gran valor y los sistemas relacionados deben atenderse primero cuando los algoritmos y el nivel de exposición sean iguales. También enumeran otros factores: cuánto tiempo deben permanecer confidenciales los datos sensibles, si las claves se usan para autenticación, si un sistema está expuesto a internet y cuánto tiempo llevaría la transición.
+
+Asimismo, mencionan la Orden Ejecutiva 14412, firmada en junio de 2026, como parte del esfuerzo más amplio del Gobierno por adoptar la criptografía poscuántica.
+
+En cuanto a los particulares que poseen criptomonedas, la declaración no incluye instrucciones para mover fondos. Cambiar los métodos de firma en una cadena de bloques como Bitcoin requiere actualizar la red y contar con el apoyo de los proveedores de carteras. Quienes guardan criptomonedas en un exchange dependen en parte de las prácticas de seguridad de esa plataforma. Si comparas plataformas, incluida [Coinbase](REF), puede ser útil leer cómo describe cada una su seguridad y sus planes para futuras actualizaciones.
+
+!soft: Lecturas relacionadas: [Los desarrolladores de Bitcoin proponen la actualización cuántica Waystone](/articles/bitcoin-developers-propose-waystone-quantum-upgrade-drops-tripwire-dec-2026) y [Bitcoin supera brevemente los 50.000 dólares el miércoles por la noche](/articles/bitcoin-briefly-tops-50000-kraken-coinbase-evening-rally-dec-30-2026).
+
+!end_cta
+
+!disclosure
