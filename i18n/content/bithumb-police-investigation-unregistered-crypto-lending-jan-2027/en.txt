@@ -1,0 +1,58 @@
+title: South Korean police investigate Bithumb over alleged unregistered crypto lending
+page_title: South Korean police investigate Bithumb crypto lending
+description: Seoul police are investigating whether Bithumb ran a crypto lending service without registering as a lender. The service originally lent up to four times a customer's collateral.
+og_description: Investigators questioned people from Bithumb and its partner. The exchange had said the partner, Block2Real, was the lender.
+label: Regulation
+summary: Investigators are examining a lending product that allowed customers to borrow up to 500 million won in cryptocurrency.
+===
+
+South Korean police are investigating cryptocurrency exchange Bithumb on suspicion that it operated a lending business without registering as a lender. The financial crime unit of the Seoul Metropolitan Police Agency questioned people from Bithumb and a partner company as suspects, according to police cited by [Hankook Ilbo](L1) on Friday, Jan. 1, 2027. The suspected offense is a violation of the country's lending business law.
+
+The case concerns a service that let customers borrow cryptocurrency by putting up Korean won or digital assets as collateral, meaning assets pledged to secure a loan. Bithumb said when the service launched that the partner company was the lender and that the exchange only provided the platform.
+
+!takeaways
+- Police are examining whether Bithumb itself directed the lending service.
+- At launch, customers could borrow up to four times the value of their collateral, with a maximum of 500 million won.
+- Regulators asked South Korean exchanges to stop accepting new crypto loan applications in August 2025.
+
+## Who was actually making the loans?
+
+Police suspect Bithumb may have supplied the cryptocurrency that the partner lent out, and are looking at whether the exchange also set the loan terms and decided how revenue was divided, [Seoul Shinmun](L2) reported. If Bithumb was in practice the lender without being registered, it could have broken the law.
+
+That question is not settled by the law's wording alone. Seoul Shinmun reported that interpretations differ on whether lending cryptocurrency counts as lending money under the current law. Hankook Ilbo reported that police plan to finish their legal review and refer the case soon.
+
+The partner company was Block2Real, according to [GNcrypto](L3), which reported that Bithumb told it that it was difficult to give a specific position while the investigation was ongoing. Questioning someone as a suspect is part of an investigation and is not a finding of wrongdoing by a court.
+
+!figure:bithumb_terms_fact_jan1
+
+## How customers used the loans
+
+Bithumb launched the service, called Lending Plus, in July 2025. Seoul Shinmun reported that borrowers could sell the coins they received and buy them back later to repay the loan if prices fell. That is similar to a short sale, a trade that profits when an asset's price drops.
+
+When Bithumb announced an expanded version on July 9, 2025, the service supported 10 cryptocurrencies, including Bitcoin, ether, XRP and Tether's USDT, GNcrypto reported. Loans could last up to 30 days and carried a daily fee of 0.05% of the amount borrowed. As an illustration, a daily fee of 0.05% on a loan of 10 million won would be 5,000 won per day.
+
+If the value of the collateral fell or the borrowed asset became more expensive, the borrower's position could be forcibly closed. This is called liquidation. [TokenPost](L4) reported that the service had recorded more than 20,000 forced liquidations by the end of September 2025.
+
+!mid_cta
+
+!figure:bithumb_liquidations_chart_jan1
+
+## Regulators stepped in during 2025
+
+GNcrypto put the number of forced liquidations through September 2025 at 21,301, citing data supplied to a lawmaker by the Financial Supervisory Service and crypto exchanges. Customers aged 30 or younger accounted for 9,709 of those cases, or 45.6%. The same report said the service had 34,153 users in September 2025.
+
+In August 2025, South Korea's Financial Services Commission asked domestic exchanges to stop taking new lending applications while it prepared rules, according to GNcrypto. Existing customers could still repay or extend their loans. In September 2025, an industry group of digital asset exchanges issued guidelines that barred loans larger than the collateral deposited.
+
+Bithumb later reduced its limits. GNcrypto reported that the exchange announced on Oct. 1, 2025, that its maximum borrowing ratio had fallen from 200% to 85%, effective Sept. 24, and that new applications were limited to 30 million won. The exchange then took direct control of the service from Block2Real starting Nov. 21, 2025.
+
+## What this means for crypto users
+
+The current investigation looks back at the original arrangement, before those changes. Its outcome may help clarify which company is responsible when an exchange and a separate partner jointly offer loans to customers.
+
+People considering borrowing against crypto should check who the lender is, what fees apply and which price movements can trigger liquidation. Borrowing can increase losses as well as gains. Someone who simply buys digital assets through an exchange such as [Coinbase](REF) and holds them does not take on the same obligation to repay a loan, although the assets themselves can still lose value. This article is for information only and is not financial advice.
+
+!soft: Related reading: [South Korea expands exemptions from blockchain network separation rules](/articles/south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026) and [Relay pauses transfers after a suspected $10.9 million hack](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

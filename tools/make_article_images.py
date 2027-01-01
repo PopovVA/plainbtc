@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027": "morning_jan1",
+    "bithumb-police-investigation-unregistered-crypto-lending-jan-2027": "morning_jan1",
     "bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026": "evening_dec31",
     "crypto-venture-funding-falls-40-percent-2026-prediction-markets-dec-2026": "evening_dec31",
     "justin-drake-urges-privacy-protocol-withdrawals-500-million-bn254-risk-dec-31-2026": "afternoon_dec31",
@@ -13336,6 +13338,9 @@ def build_bip363_dec16():
 
 
 def build_slug(slug: str, btc=None):
+    if slug in ("relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027", "bithumb-police-investigation-unregistered-crypto-lending-jan-2027"):
+        from make_morning_figures_jan1 import build as build_morning_jan1
+        return build_morning_jan1(slug)
     if slug in ("bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026", "crypto-venture-funding-falls-40-percent-2026-prediction-markets-dec-2026"):
         from make_evening_figures_dec31 import build as build_evening_dec31
         return build_evening_dec31(slug)

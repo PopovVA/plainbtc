@@ -1,0 +1,58 @@
+title: La policía de Corea del Sur investiga a Bithumb por supuestos préstamos de criptomonedas sin registro
+page_title: La policía surcoreana investiga los préstamos de criptomonedas de Bithumb
+description: La policía de Seúl investiga si Bithumb gestionó un servicio de préstamos de criptomonedas sin registrarse como prestamista. Originalmente, el servicio prestaba hasta cuatro veces el valor de la garantía del cliente.
+og_description: Los investigadores interrogaron a personas de Bithumb y de su socio. La plataforma había afirmado que el prestamista era su socio, Block2Real.
+label: Regulación
+summary: Los investigadores examinan un producto de préstamos que permitía a los clientes pedir prestadas criptomonedas por hasta 500 millones de wones.
+===
+
+La policía de Corea del Sur investiga a la plataforma de intercambio de criptomonedas Bithumb por sospechar que gestionaba un negocio de préstamos sin registrarse como prestamista. La unidad de delitos financieros de la Agencia de Policía Metropolitana de Seúl interrogó como sospechosos a personas de Bithumb y de una empresa asociada, según informó la policía al diario [Hankook Ilbo](L1) el viernes 1 de enero de 2027. El supuesto delito es una infracción de la ley del país sobre el negocio de préstamos.
+
+El caso se refiere a un servicio que permitía a los clientes pedir prestadas criptomonedas dejando como garantía wones coreanos o activos digitales, es decir, activos entregados para respaldar un préstamo. Cuando lanzó el servicio, Bithumb dijo que la empresa asociada era la prestamista y que la plataforma de intercambio solo proporcionaba el acceso.
+
+!takeaways
+- La policía examina si fue la propia Bithumb la que dirigió el servicio de préstamos.
+- Al lanzarse, los clientes podían pedir prestado hasta cuatro veces el valor de su garantía, con un máximo de 500 millones de wones.
+- En agosto de 2025, los reguladores pidieron a las plataformas de intercambio surcoreanas que dejaran de aceptar nuevas solicitudes de préstamos de criptomonedas.
+
+## ¿Quién concedía realmente los préstamos?
+
+La policía sospecha que Bithumb pudo haber proporcionado las criptomonedas que prestaba su socio y analiza si la plataforma también fijó las condiciones de los préstamos y decidió cómo se repartían los ingresos, según [Seoul Shinmun](L2). Si en la práctica Bithumb actuó como prestamista sin estar registrada, podría haber infringido la ley.
+
+El texto de la ley no resuelve por sí solo esta cuestión. Seoul Shinmun informó de que existen distintas interpretaciones sobre si prestar criptomonedas equivale a prestar dinero según la ley vigente. Hankook Ilbo informó de que la policía prevé terminar su análisis jurídico y remitir el caso en breve.
+
+La empresa asociada era Block2Real, según [GNcrypto](L3), que señaló que Bithumb le respondió que era difícil adoptar una postura concreta mientras continuara la investigación. Interrogar a alguien como sospechoso forma parte de una investigación y no constituye una declaración judicial de culpabilidad.
+
+!figure:bithumb_terms_fact_jan1
+
+## Cómo utilizaban los clientes los préstamos
+
+Bithumb lanzó el servicio, llamado Lending Plus, en julio de 2025. Seoul Shinmun informó de que los prestatarios podían vender las monedas recibidas y volver a comprarlas más tarde para devolver el préstamo si bajaban los precios. Esto es similar a una venta en corto, una operación que obtiene beneficios cuando baja el precio de un activo.
+
+Cuando Bithumb anunció una versión ampliada el 9 de julio de 2025, el servicio admitía 10 criptomonedas, entre ellas Bitcoin, ether, XRP y USDT de Tether, según GNcrypto. Los préstamos podían durar hasta 30 días y tenían una comisión diaria del 0,05% del importe prestado. A modo de ejemplo, una comisión diaria del 0,05% sobre un préstamo de 10 millones de wones sería de 5.000 wones al día.
+
+Si bajaba el valor de la garantía o se encarecía el activo prestado, la posición del prestatario podía cerrarse de forma forzosa. Esto se denomina liquidación. [TokenPost](L4) informó de que el servicio había registrado más de 20.000 liquidaciones forzosas a finales de septiembre de 2025.
+
+!mid_cta
+
+!figure:bithumb_liquidations_chart_jan1
+
+## Los reguladores intervinieron en 2025
+
+GNcrypto cifró en 21.301 las liquidaciones forzosas hasta septiembre de 2025, citando datos facilitados a un legislador por el Servicio de Supervisión Financiera y las plataformas de intercambio de criptomonedas. Los clientes de 30 años o menos representaron 9.709 de esos casos, es decir, el 45,6%. El mismo reportaje indicó que el servicio tenía 34.153 usuarios en septiembre de 2025.
+
+En agosto de 2025, la Comisión de Servicios Financieros de Corea del Sur pidió a las plataformas nacionales que dejaran de aceptar nuevas solicitudes de préstamos mientras preparaba las normas, según GNcrypto. Los clientes existentes aún podían devolver o ampliar sus préstamos. En septiembre de 2025, una agrupación sectorial de plataformas de intercambio de activos digitales publicó directrices que prohibían los préstamos superiores a la garantía depositada.
+
+Más tarde, Bithumb redujo sus límites. GNcrypto informó de que el 1 de octubre de 2025 la plataforma anunció que su proporción máxima de préstamo había bajado del 200% al 85%, con efecto desde el 24 de septiembre, y que las nuevas solicitudes quedaban limitadas a 30 millones de wones. Después, la plataforma asumió el control directo del servicio, que hasta entonces gestionaba Block2Real, a partir del 21 de noviembre de 2025.
+
+## Qué significa esto para los usuarios de criptomonedas
+
+La investigación actual examina el acuerdo original, anterior a esos cambios. Su resultado podría ayudar a aclarar qué empresa es responsable cuando una plataforma de intercambio y un socio independiente ofrecen conjuntamente préstamos a los clientes.
+
+Quienes consideren pedir prestado dejando criptomonedas como garantía deben comprobar quién es el prestamista, qué comisiones se aplican y qué movimientos de precios pueden provocar una liquidación. Pedir prestado puede aumentar tanto las pérdidas como las ganancias. Una persona que simplemente compra activos digitales en una plataforma como [Coinbase](REF) y los conserva no asume la misma obligación de devolver un préstamo, aunque los propios activos aún pueden perder valor. Este artículo es solo informativo y no constituye asesoramiento financiero.
+
+!soft: Lecturas relacionadas: [Corea del Sur amplía las exenciones a las normas de separación de redes blockchain](/articles/south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026) y [Relay pausa las transferencias tras un supuesto hackeo de 10,9 millones de dólares](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

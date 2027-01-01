@@ -1,0 +1,58 @@
+title: La police sud-coréenne enquête sur Bithumb pour des prêts en cryptomonnaies présumés non déclarés
+page_title: La police sud-coréenne enquête sur les prêts en cryptomonnaies de Bithumb
+description: La police de Séoul cherche à savoir si Bithumb a exploité un service de prêts en cryptomonnaies sans s'enregistrer comme prêteur. À l'origine, le service prêtait jusqu'à quatre fois la valeur des garanties du client.
+og_description: Les enquêteurs ont interrogé des personnes de Bithumb et de son partenaire. La plateforme avait affirmé que le partenaire, Block2Real, était le prêteur.
+label: Réglementation
+summary: Les enquêteurs examinent un produit de prêt qui permettait aux clients d'emprunter jusqu'à 500 millions de wons en cryptomonnaies.
+===
+
+La police sud-coréenne enquête sur la plateforme d'échange de cryptomonnaies Bithumb, soupçonnée d'avoir exercé une activité de prêt sans s'être enregistrée comme prêteur. L'unité chargée de la criminalité financière de l'Agence de police métropolitaine de Séoul a interrogé, en tant que suspects, des personnes de Bithumb et d'une entreprise partenaire, selon la police citée par [Hankook Ilbo](L1) le vendredi 1er janvier 2027. L'infraction présumée est une violation de la loi sud-coréenne sur les activités de prêt.
+
+L'affaire concerne un service qui permettait aux clients d'emprunter des cryptomonnaies en déposant des wons sud-coréens ou des actifs numériques à titre de garantie, c'est-à-dire des actifs engagés pour sécuriser un prêt. Au lancement du service, Bithumb avait indiqué que l'entreprise partenaire était le prêteur et que la plateforme d'échange ne faisait que fournir un espace technique.
+
+!takeaways
+- La police cherche à savoir si Bithumb dirigeait elle-même le service de prêt.
+- Au lancement, les clients pouvaient emprunter jusqu'à quatre fois la valeur de leur garantie, dans la limite de 500 millions de wons.
+- En août 2025, les autorités de régulation ont demandé aux plateformes d'échange sud-coréennes de ne plus accepter de nouvelles demandes de prêts en cryptomonnaies.
+
+## Qui accordait réellement les prêts ?
+
+La police soupçonne Bithumb d'avoir fourni les cryptomonnaies prêtées par son partenaire et examine si la plateforme a également fixé les conditions des prêts et décidé de la répartition des revenus, a rapporté [Seoul Shinmun](L2). Si Bithumb était en pratique le prêteur sans être enregistrée, elle pourrait avoir enfreint la loi.
+
+Le texte de la loi ne suffit pas à trancher cette question. Seoul Shinmun a rapporté que les interprétations divergent sur le point de savoir si prêter des cryptomonnaies équivaut à prêter de l'argent selon la loi actuelle. Hankook Ilbo a indiqué que la police prévoyait de terminer son examen juridique et de transmettre prochainement le dossier.
+
+L'entreprise partenaire était Block2Real, selon [GNcrypto](L3), qui a rapporté que Bithumb lui avait répondu qu'il était difficile de donner une position précise tant que l'enquête était en cours. Interroger une personne comme suspect fait partie d'une enquête et ne constitue pas une décision de justice établissant une faute.
+
+!figure:bithumb_terms_fact_jan1
+
+## Comment les clients utilisaient les prêts
+
+Bithumb a lancé le service, appelé Lending Plus, en juillet 2025. Seoul Shinmun a rapporté que les emprunteurs pouvaient vendre les cryptomonnaies reçues puis les racheter pour rembourser le prêt si les prix baissaient. Cela ressemble à une vente à découvert, une opération qui rapporte de l'argent lorsque le prix d'un actif baisse.
+
+Lorsque Bithumb a annoncé une version élargie le 9 juillet 2025, le service prenait en charge 10 cryptomonnaies, dont le Bitcoin, l'ether, le XRP et l'USDT de Tether, a rapporté GNcrypto. Les prêts pouvaient durer jusqu'à 30 jours et comportaient des frais quotidiens de 0,05 % du montant emprunté. À titre d'exemple, des frais quotidiens de 0,05 % sur un prêt de 10 millions de wons représenteraient 5 000 wons par jour.
+
+Si la valeur de la garantie baissait ou si l'actif emprunté devenait plus cher, la position de l'emprunteur pouvait être clôturée de force. On parle alors de liquidation. [TokenPost](L4) a rapporté que le service avait enregistré plus de 20 000 liquidations forcées à la fin du mois de septembre 2025.
+
+!mid_cta
+
+!figure:bithumb_liquidations_chart_jan1
+
+## Les autorités de régulation sont intervenues en 2025
+
+GNcrypto a évalué à 21 301 le nombre de liquidations forcées jusqu'en septembre 2025, citant des données transmises à un parlementaire par le Service de supervision financière et des plateformes d'échange de cryptomonnaies. Les clients âgés de 30 ans ou moins représentaient 9 709 de ces cas, soit 45,6 %. Le même article indiquait que le service comptait 34 153 utilisateurs en septembre 2025.
+
+En août 2025, la Commission des services financiers de Corée du Sud a demandé aux plateformes d'échange nationales de ne plus accepter de nouvelles demandes de prêt pendant qu'elle préparait des règles, selon GNcrypto. Les clients existants pouvaient toujours rembourser ou prolonger leurs prêts. En septembre 2025, un groupement professionnel de plateformes d'échange d'actifs numériques a publié des directives interdisant les prêts supérieurs à la garantie déposée.
+
+Bithumb a ensuite réduit ses limites. GNcrypto a rapporté que la plateforme avait annoncé, le 1er octobre 2025, une baisse de son ratio d'emprunt maximal de 200 % à 85 %, effective depuis le 24 septembre, et un plafonnement des nouvelles demandes à 30 millions de wons. La plateforme a ensuite repris à Block2Real le contrôle direct du service à partir du 21 novembre 2025.
+
+## Ce que cela signifie pour les utilisateurs de cryptomonnaies
+
+L'enquête actuelle porte sur l'organisation initiale, antérieure à ces changements. Son issue pourrait aider à déterminer quelle entreprise est responsable lorsqu'une plateforme d'échange et un partenaire distinct proposent ensemble des prêts aux clients.
+
+Les personnes qui envisagent d'emprunter en mettant des cryptomonnaies en garantie doivent vérifier qui est le prêteur, quels frais s'appliquent et quels mouvements de prix peuvent déclencher une liquidation. Emprunter peut accroître les pertes comme les gains. Une personne qui se contente d'acheter des actifs numériques sur une plateforme comme [Coinbase](REF) et de les conserver n'a pas la même obligation de rembourser un prêt, même si les actifs eux-mêmes peuvent toujours perdre de la valeur. Cet article est fourni à titre informatif uniquement et ne constitue pas un conseil financier.
+
+!soft: À lire aussi : [La Corée du Sud élargit les exemptions aux règles de séparation des réseaux blockchain](/articles/south-korea-fsc-blockchain-network-separation-exemptions-january-2027-dec-2026) et [Relay suspend ses transferts après un piratage présumé de 10,9 millions de dollars](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

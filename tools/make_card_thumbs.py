@@ -11299,7 +11299,134 @@ def thumb_vc_evening_dec31():
     t(610,327,"PLAINBTC.COM",11,white,a="ra")
     return base,credits
 
+def thumb_relay_jan1():
+    """Coral paused bridge preview; separate mint wallet approval thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"Relay Status: Relay service paused across all supported chains","license":"Facts cited","url":"https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6"},
+      {"title":"Cointelegraph: Relay halts services amid suspected exploit","license":"Facts cited","url":"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"}],
+      "note":"Illustration by PlainBTC."}
+    cream=(255,246,222)
+    if S==1.0:
+        bg=(207,239,222);ink=(24,76,70);dark=(24,76,70);yel=(249,201,83);pink=(237,113,91)
+        base,d,t=_dec31_canvas(bg)
+        for i in range(6):
+            d.ellipse([440+i*9,-100+i*9,760-i*9,220-i*9],outline=(190,229,210),width=2)
+        # Wallet
+        d.rounded_rectangle([55,90,330,270],radius=25,fill=dark)
+        d.rounded_rectangle([76,57,302,155],radius=15,fill=yel)
+        d.rounded_rectangle([55,111,330,270],radius=22,fill=(36,105,94))
+        d.rounded_rectangle([245,157,350,220],radius=13,fill=cream)
+        d.ellipse([267,180,285,198],fill=dark)
+        t(75,143,"WALLET",23,cream)
+        t(75,231,"PERMISSIONS",23,cream,width=235)
+        # Two speech cards
+        d.rounded_rectangle([375,57,605,166],radius=16,fill=cream)
+        t(394,72,"RELAY",15,ink)
+        t(394,101,"No action",27,ink,width=195)
+        t(394,133,"needed",20,ink,b=False)
+        d.rounded_rectangle([375,182,605,291],radius=16,fill=pink)
+        t(394,197,"BINANCE WALLET",15,(64,31,28),width=195)
+        t(394,226,"Revoke",29,(64,31,28),width=195)
+        t(394,259,"as a precaution",17,(64,31,28),b=False,width=195)
+        t(30,325,"Sources: Relay Status, TokenPost",11,ink,b=False)
+        t(610,325,"PLAINBTC.COM",11,ink,a="ra")
+        return base,credits
+
+    bg=(241,119,91);ink=(72,30,38);dark=(87,38,48);sun=(255,218,143);teal=(31,94,91)
+    base,d,t=_dec31_canvas(bg)
+    d.ellipse([425,-65,710,220],fill=(247,143,111))
+    d.ellipse([465,-25,670,180],fill=(250,165,130))
+    t(32,27,"RELAY  /  JAN. 1, 2027",16,ink)
+    t(30,57,"$10.9 million",66,cream)
+    t(33,139,"Estimated loss in a suspected exploit",21,ink,b=False)
+    # Suspended bridge with a gap
+    for x in (65,500):
+        d.rectangle([x,180,x+22,290],fill=dark)
+        d.rectangle([x-9,175,x+31,187],fill=dark)
+    for side in (0,1):
+        if side==0:
+            d.line([(0,224),(76,183),(150,225),(270,240)],fill=dark,width=4)
+            d.polygon([(0,243),(273,243),(289,257),(273,265),(0,265)],fill=dark)
+            for x in range(100,265,32):
+                yy=225+(x-100)/164*14 if x>150 else 183+(x-76)/74*42
+                d.line([(x,min(yy,240)),(x,243)],fill=dark,width=3)
+        else:
+            d.line([(640,224),(511,183),(440,225),(367,240)],fill=dark,width=4)
+            d.polygon([(367,243),(640,243),(640,265),(367,265),(352,253)],fill=dark)
+            for x in range(388,500,32):
+                yy=240-(x-367)/144*57
+                d.line([(x,min(yy,240)),(x,243)],fill=dark,width=3)
+    d.ellipse([282,187,358,263],fill=sun,outline=dark,width=3)
+    d.rounded_rectangle([305,207,315,243],radius=2,fill=dark)
+    d.rounded_rectangle([326,207,336,243],radius=2,fill=dark)
+    d.rectangle([0,288,640,360],fill=dark)
+    t(32,296,"ALL SUPPORTED CHAINS PAUSED",15,cream)
+    t(32,321,"Sources: Cointelegraph, Relay Status",11,sun,b=False)
+    t(610,321,"PLAINBTC.COM",11,cream,a="ra")
+    return base,credits
+
+
+def thumb_bithumb_jan1():
+    """Mustard case file preview; separate teal liquidation donut thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"Hankook Ilbo: Police investigate Bithumb crypto lending service","license":"Facts cited","url":"https://www.hankookilbo.com/news/article/A2027010110210002351"},
+      {"title":"Seoul Shinmun: Police investigate Bithumb over alleged illegal crypto lending","license":"Facts cited","url":"https://www.seoul.co.kr/news/society/accident/2027/01/01/20270101500031"},
+      {"title":"GNcrypto: South Korean Police Investigate Bithumb Over Crypto Lending","license":"Facts cited","url":"https://www.gncrypto.news/news/south-korean-police-investigate-bithumb-over-crypto-lending/"}],
+      "note":"Illustration and chart by PlainBTC."}
+    if S==1.0:
+        bg=(31,106,111);cream=(255,247,224);pink=(255,181,144);orange=(244,120,82)
+        base,d,t=_dec31_canvas(bg)
+        d.ellipse([40,57,278,295],fill=cream)
+        d.pieslice([40,57,278,295],start=-90,end=-90+360*9709/21301,fill=orange)
+        d.ellipse([91,108,227,244],fill=bg)
+        t(159,163,"45.6%",34,cream,a="mm")
+        t(159,195,"age 30",14,cream,b=False,a="mm")
+        t(159,212,"or younger",14,cream,b=False,a="mm")
+        t(310,64,"BITHUMB LENDING",16,pink)
+        t(308,99,"21,301",62,cream,width=300)
+        t(311,177,"forced liquidations",24,cream,width=295)
+        t(311,212,"through September 2025",18,cream,b=False,width=295)
+        d.rectangle([312,260,326,274],fill=orange)
+        t(335,258,"9,709 cases: age 30 or younger",14,cream,b=False,width=275)
+        t(30,327,"Data: GNcrypto",11,cream,b=False)
+        t(610,327,"PLAINBTC.COM",11,cream,a="ra")
+        return base,credits
+
+    bg=(239,190,66);ink=(48,42,43);paper=(255,250,233);red=(184,61,47);brown=(125,85,35)
+    base,d,t=_dec31_canvas(bg)
+    for yy in range(12,315,22):
+        for xx in range(12,640,22):
+            d.ellipse([xx,yy,xx+2,yy+2],fill=(225,176,57))
+    t(32,35,"SOUTH KOREA",16,ink)
+    t(30,72,"Bithumb",57,ink)
+    t(32,143,"Who controlled",26,ink)
+    t(32,177,"the crypto loans?",26,ink)
+    d.rounded_rectangle([32,232,265,296],radius=8,fill=ink)
+    t(148,250,"500 million won",25,bg,a="mm",width=215)
+    t(148,279,"original maximum loan",13,paper,b=False,a="mm")
+    # Folder and documents
+    d.rounded_rectangle([310,56,430,100],radius=8,fill=(112,75,40))
+    d.rounded_rectangle([310,75,604,307],radius=9,fill=(112,75,40))
+    d.polygon([(340,40),(565,51),(554,291),(329,280)],fill=paper)
+    t(360,66,"LENDING",25,ink)
+    d.line([(359,105),(537,113)],fill=ink,width=2)
+    t(357,126,"Bithumb and Block2Real",19,ink,b=False,width=190)
+    for i in range(4):
+        d.line([(352,201+i*17),(435-i*7,205+i*17)],fill=(190,175,151),width=4)
+    # Magnifying glass
+    d.line([(533,241),(590,302)],fill=ink,width=18)
+    d.ellipse([449,158,549,258],fill=ink)
+    d.ellipse([459,168,539,248],fill=(255,229,165))
+    t(499,207,"?",54,red,a="mm")
+    t(32,319,"Sources: Seoul Shinmun, Hankook Ilbo, GNcrypto",11,ink,b=False,width=420)
+    t(610,319,"PLAINBTC.COM",11,ink,a="ra")
+    return base,credits
+
+
+
 BUILDERS = {
+    "relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027": thumb_relay_jan1,
+    "bithumb-police-investigation-unregistered-crypto-lending-jan-2027": thumb_bithumb_jan1,
     "bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026": thumb_btc_reversal_evening_dec31,
     "crypto-venture-funding-falls-40-percent-2026-prediction-markets-dec-2026": thumb_vc_evening_dec31,
     "justin-drake-urges-privacy-protocol-withdrawals-500-million-bn254-risk-dec-31-2026": thumb_privacy_drake_dec31,
