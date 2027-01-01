@@ -11424,7 +11424,152 @@ def thumb_bithumb_jan1():
 
 
 
+def thumb_nc_kiosk_jan1():
+    """Lavender shopfront crypto kiosk preview; separate plum receipt thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"North Carolina General Statutes: G.S. 53-457","license":"Facts cited","url":"https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_53/GS_53-457.html"},
+      {"title":"WFAE: New NC law restricts cryptocurrency ATMs to cut down on scams","license":"Facts cited","url":"https://www.wfae.org/business/2026-12-28/new-nc-law-restricts-cryptocurrency-atms-to-cut-down-on-scams"}],
+      "note":"Illustration by PlainBTC."}
+    white=(255,250,242)
+    if S==1.0:
+        bg=(91,42,112);ink=(70,32,87);lime=(211,239,157);pink=(255,181,197)
+        base,d,t=_dec31_canvas(bg)
+        for i in range(5):
+            d.ellipse([340-i*22,-120-i*22,760+i*22,300+i*22],outline=(108,55,129),width=2)
+        # Receipt
+        pts=[(62,35),(302,35),(302,292)]
+        for i in range(12):
+            pts.append((292-i*20,303 if i%2==0 else 292))
+        pts.append((62,303))
+        d.polygon(pts,fill=white)
+        t(182,63,"KIOSK FEES",18,ink,a="mm")
+        t(182,139,"12%",85,bg,a="mm")
+        t(182,204,"maximum, including",17,ink,b=False,a="mm")
+        t(182,227,"the spread",17,ink,b=False,a="mm")
+        d.line([(88,263),(276,263)],fill=pink,width=3)
+        # Timer
+        d.rounded_rectangle([454,45,484,64],radius=4,fill=lime)
+        d.ellipse([382,66,554,238],fill=lime)
+        d.ellipse([395,79,541,225],fill=white)
+        d.pieslice([405,89,531,215],start=-90,end=-10,fill=pink)
+        d.line([(468,152),(468,105)],fill=ink,width=5)
+        d.line([(468,152),(501,170)],fill=ink,width=5)
+        d.ellipse([462,146,474,158],fill=ink)
+        t(468,259,"48-hour hold",25,white,a="mm")
+        t(468,288,"First week of use",16,lime,b=False,a="mm")
+        t(30,328,"Sources: NC General Statutes, WFAE",11,white,b=False)
+        t(610,328,"PLAINBTC.COM",11,white,a="ra")
+        return base,credits
+
+    bg=(229,216,250);ink=(65,31,91);plum=(103,49,126);lime=(206,235,143);pink=(244,139,161)
+    base,d,t=_dec31_canvas(bg)
+    d.rectangle([345,0,640,315],fill=(211,244,185))
+    # Shop awning
+    for i in range(6):
+        x=345+i*50
+        c=plum if i%2==0 else white
+        d.rectangle([x,0,min(x+50,640),43],fill=c)
+        d.pieslice([x,25,x+50,62],start=0,end=180,fill=c)
+    d.rectangle([345,285,640,315],fill=(166,201,132))
+    # Kiosk
+    d.ellipse([391,286,574,302],fill=(133,170,108))
+    d.rounded_rectangle([408,76,554,289],radius=13,fill=plum,outline=ink,width=3)
+    d.rounded_rectangle([425,92,537,177],radius=6,fill=white)
+    t(481,111,"Crypto ATM",16,ink,a="mm",width=102)
+    d.polygon([(481,124),(498,131),(495,151),(481,164),(467,151),(464,131)],fill=(112,158,75))
+    d.line([(473,143),(479,150),(490,136)],fill=white,width=3)
+    d.rounded_rectangle([426,190,489,231],radius=5,fill=ink)
+    for row in range(2):
+        for col in range(3):
+            x=432+col*18;y=195+row*17
+            d.rounded_rectangle([x,y,x+12,y+11],radius=2,fill=(194,161,211))
+    d.rounded_rectangle([501,190,537,231],radius=5,fill=pink)
+    d.line([(509,201),(529,201)],fill=ink,width=3)
+    d.rounded_rectangle([426,246,537,261],radius=4,fill=ink)
+    d.rectangle([410,278,552,293],fill=ink)
+    # Small warning sign beside kiosk
+    d.ellipse([535,214,619,298],fill=pink,outline=white,width=4)
+    t(577,245,"12%",23,ink,a="mm")
+    t(577,271,"fee cap",12,ink,a="mm")
+    t(30,31,"NORTH CAROLINA  /  JAN. 1, 2027",14,ink,width=300)
+    t(28,79,"$2,000",82,ink,width=300)
+    t(31,178,"daily limit for",29,ink,width=295)
+    t(31,214,"new crypto ATM",29,ink,width=295)
+    t(31,250,"customers",29,ink,width=295)
+    d.rectangle([0,309,640,360],fill=ink)
+    t(30,327,"Sources: NC General Statutes, WFAE",11,white,b=False,a="lm")
+    t(610,327,"PLAINBTC.COM",11,white,a="rm")
+    return base,credits
+
+
+def thumb_carf_jan1():
+    """Burgundy postal tax-data preview; separate turquoise calendar thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"The Defiant via Crypto News: Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore","license":"Facts cited","url":"https://cryptonews.net/news/legal/33973454/"},
+      {"title":"Canada Revenue Agency: What is the Crypto-Asset Reporting Framework","license":"Facts cited","url":"https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html"}],
+      "note":"Illustration by PlainBTC."}
+    white=(255,248,235)
+    if S==1.0:
+        bg=(139,220,216);ink=(29,79,80);red=(130,39,68);yel=(255,235,164)
+        base,d,t=_dec31_canvas(bg)
+        for i,(yr,sub,c) in enumerate([("2027","Collect data",ink),("2028","First reports",red)]):
+            x=45+i*320
+            d.rounded_rectangle([x+7,57,x+237,291],radius=15,fill=(113,198,194))
+            d.rounded_rectangle([x,49,x+230,283],radius=15,fill=white)
+            d.rounded_rectangle([x,49,x+230,113],radius=15,fill=c)
+            d.rectangle([x,90,x+230,113],fill=c)
+            for k in (50,180):
+                d.rounded_rectangle([x+k-5,34,x+k+5,70],radius=5,fill=ink)
+            t(x+115,151,yr,54,c,a="mm")
+            for row in range(2):
+                for col in range(7):
+                    xx=x+25+col*27;yy=190+row*19
+                    d.rounded_rectangle([xx,yy,xx+17,yy+10],radius=2,fill=(231,222,208))
+            t(x+115,253,sub,22,ink,a="mm")
+        d.line([(289,166),(347,166)],fill=ink,width=5)
+        d.polygon([(354,166),(337,153),(337,179)],fill=ink)
+        t(30,328,"Source: The Defiant",11,ink,b=False)
+        t(610,328,"PLAINBTC.COM",11,ink,a="ra")
+        return base,credits
+
+    bg=(119,35,66);cream=(255,242,218);gold=(255,207,123);pink=(239,151,159);dark=(83,24,49)
+    base,d,t=_dec31_canvas(bg)
+    # Airmail border
+    for x in range(-20,660,40):
+        d.polygon([(x,0),(x+20,0),(x+34,12),(x+14,12)],fill=gold)
+    t(32,38,"CRYPTO TAX REPORTING",15,gold)
+    t(30,70,"Data collection",34,cream,width=320)
+    t(30,116,"starts in 2027",34,cream,width=320)
+    for i,name in enumerate(["Hong Kong","Canada","Singapore"]):
+        y=181+i*39
+        d.ellipse([34,y+4,46,y+16],fill=gold)
+        t(57,y-3,name,23,cream,b=False)
+    # Government / tax office
+    d.polygon([(493,48),(613,102),(373,102)],fill=gold)
+    d.rectangle([377,105,609,115],fill=cream)
+    for x in (397,455,513,571):
+        d.rectangle([x,120,x+18,179],fill=cream)
+    d.rectangle([373,181,613,193],fill=gold)
+    # Flow arrows
+    d.polygon([(485,207),(501,207),(493,196)],fill=pink)
+    # Document and envelope
+    d.rounded_rectangle([405,210,565,305],radius=5,fill=cream)
+    t(485,229,"TAX DATA",17,bg,a="mm")
+    for y in (246,259):
+        d.line([(427,y),(542,y)],fill=pink,width=4)
+    d.rounded_rectangle([371,239,607,309],radius=8,fill=gold)
+    d.line([(373,243),(489,287),(605,243)],fill=dark,width=3)
+    d.line([(374,305),(440,270)],fill=dark,width=2)
+    d.line([(604,305),(538,270)],fill=dark,width=2)
+    d.rectangle([0,309,640,360],fill=dark)
+    t(30,327,"Sources: The Defiant, Canada Revenue Agency",11,cream,b=False,a="lm")
+    t(610,327,"PLAINBTC.COM",11,cream,a="rm")
+    return base,credits
+
+
 BUILDERS = {
+    "north-carolina-crypto-atm-limits-refunds-scam-warnings-jan-2027": thumb_nc_kiosk_jan1,
+    "hong-kong-canada-singapore-start-crypto-tax-reporting-carf-jan-2027": thumb_carf_jan1,
     "relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027": thumb_relay_jan1,
     "bithumb-police-investigation-unregistered-crypto-lending-jan-2027": thumb_bithumb_jan1,
     "bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026": thumb_btc_reversal_evening_dec31,
