@@ -1,0 +1,26 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "title": "Coinbase Exchange Bitcoin hourly price data",
+      "license": "Facts cited",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-31T00:00:00Z&end=2026-12-31T22:00:00Z"
+    },
+    {
+      "title": "Associated Press market close report",
+      "license": "Facts cited",
+      "url": "https://triblive.com/news/wire-stories/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent-2026/"
+    }
+  ],
+  "note": "Chart and illustration by PlainBTC.",
+  "slug": "bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026",
+  "generated": "2026-12-31T23:59Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}

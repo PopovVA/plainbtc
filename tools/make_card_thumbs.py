@@ -11188,7 +11188,120 @@ def thumb_iran_seizure_dec31():
     return base,credits
 
 
+def thumb_btc_reversal_evening_dec31():
+    """Burgundy year-end Bitcoin candlestick preview; separate apricot market dashboard thumbnail."""
+    from make_evening_figures_dec31 import load_btc
+    credits={"kind":"chart","sources":[
+      {"title":"Coinbase Exchange Bitcoin hourly price data","license":"Facts cited","url":"https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-31T00:00:00Z&end=2026-12-31T22:00:00Z"},
+      {"title":"Associated Press market close report","license":"Facts cited","url":"https://triblive.com/news/wire-stories/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent-2026/"}],
+      "note":"Chart and illustration by PlainBTC."}
+    white=(255,246,226)
+    if S==1.0:
+        bg=(255,190,105);ink=(100,40,43);dark=(133,48,67);copper=(184,91,55)
+        base,d,t=_dec31_canvas(bg)
+        # Oil barrel
+        d.rounded_rectangle([53,72,244,286],radius=22,fill=dark)
+        for yy in [96,171,257]:
+            d.rectangle([46,yy,251,yy+14],fill=ink)
+        d.ellipse([53,55,244,89],fill=(192,91,85),outline=ink,width=3)
+        d.polygon([(149,192),(129,222),(128,234),(138,246),(160,246),(171,234),(170,222)],fill=bg)
+        d.ellipse([128,216,171,249],fill=bg)
+        t(149,128,"OIL",34,white,a="mm")
+        # Copper bars
+        for x,yy in [(285,225),(397,225),(341,174)]:
+            d.polygon([(x+15,yy),(x+91,yy),(x+108,yy+45),(x,yy+45)],fill=copper,outline=ink)
+            d.line([(x+15,yy+8),(x+91,yy+8)],fill=(231,151,103),width=4)
+        t(448,99,"5.21%",61,ink,a="mm")
+        t(448,141,"10 year Treasury yield",18,ink,b=False,a="mm",width=265)
+        t(320,323,"Data: Associated Press, Dec. 31, 2026",12,ink,b=False,a="mm")
+        return base,credits
+
+    bg=(119,35,64);ink=(119,35,64);light=(255,238,211);gold=(255,199,107);pink=(255,151,151)
+    base,d,t=_dec31_canvas(bg)
+    # Year-end calendar
+    d.rounded_rectangle([29,50,211,275],radius=12,fill=light)
+    d.rounded_rectangle([29,50,211,119],radius=12,fill=gold)
+    d.rectangle([29,100,211,119],fill=gold)
+    t(120,88,"DEC 2026",25,ink,a="mm",width=165)
+    for x in [66,174]:
+        d.rounded_rectangle([x-5,38,x+5,66],radius=5,fill=(66,25,46))
+    t(120,183,"31",104,ink,a="mm")
+    t(120,251,"BITCOIN",18,ink,a="mm")
+    t(120,301,"High $51,657",18,white,a="mm",width=190)
+
+    rows=load_btc();x0,x1=244,610
+    def y(v):return 278-(v-48500)/4000*202
+    t(244,30,"BTC/USD",14,gold)
+    for val in [49000,50000,51000,52000]:
+        yy=y(val)
+        if val==50000:
+            for xx in range(x0,x1,16):
+                d.line([(xx,yy),(min(xx+9,x1),yy)],fill=gold,width=2)
+        else:
+            d.line([(x0,yy),(x1,yy)],fill=(143,54,83),width=1)
+    step=(x1-x0)/len(rows)
+    for i,r in enumerate(rows):
+        _,lo,hi,op,cl,_=r
+        cx=x0+step*(i+.5);c=(177,233,196) if cl>=op else pink
+        d.line([(cx,y(hi)),(cx,y(lo))],fill=c,width=2)
+        a,b=sorted([y(op),y(cl)])
+        d.rectangle([cx-5,a,cx+5,max(b,a+1)],fill=c)
+    d.rounded_rectangle([255,y(50000)+12,365,y(50000)+37],radius=5,fill=gold)
+    t(310,y(50000)+25,"$50,000",15,ink,a="mm")
+    t(244,300,"00:00",12,white,b=False)
+    t(610,300,"23:00 UTC",12,white,b=False,a="ra")
+    t(29,327,"Source: Coinbase Exchange",11,light,b=False)
+    t(610,327,"PLAINBTC.COM",11,light,a="ra")
+    return base,credits
+
+
+def thumb_vc_evening_dec31():
+    """Cobalt venture funding vault preview; separate pink prediction market thumbnail."""
+    credits={"kind":"diagram","sources":[
+      {"title":"The Block: Crypto VC funding fell 40% in 2026","license":"Facts cited","url":"https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"}],
+      "note":"Diagram by PlainBTC from The Block data."}
+    white=(255,252,239)
+    if S==1.0:
+        bg=(246,181,211);ink=(83,32,102);pur=(132,65,157);gold=(255,232,145)
+        base,d,t=_dec31_canvas(bg)
+        # Prediction market board
+        d.rounded_rectangle([38,40,602,316],radius=22,fill=ink)
+        t(65,62,"PREDICTION MARKETS",18,gold)
+        t(62,101,"27%",100,white)
+        t(350,126,"of crypto venture",22,white,width=225)
+        t(350,159,"funding through",22,white,width=225)
+        t(350,192,"Nov. 30, 2026",22,white,width=225)
+        d.rounded_rectangle([65,241,575,264],radius=11,fill=(137,92,151))
+        d.rounded_rectangle([65,241,65+510*.27,264],radius=11,fill=gold)
+        t(65,283,"Data: The Block",13,white,b=False)
+        t(575,283,"PLAINBTC.COM",12,white,a="ra")
+        return base,credits
+
+    bg=(41,91,177);ink=(29,54,119);sky=(220,235,255);sun=(255,218,88);green=(132,225,190)
+    base,d,t=_dec31_canvas(bg)
+    for cx in range(20,640,40):
+        d.line([(cx,0),(cx,360)],fill=(48,99,185),width=1)
+    t(32,29,"CRYPTO VENTURE FUNDING",16,white)
+    # Two stacks of funding blocks, proportional in height.
+    bottom=287
+    for cx,yr,h1,label,col in [(105,"2025",180,"About $20B",sky),(265,"2026",108,"Over $12B",sun)]:
+        n=round(h1/20)
+        for j in range(n):
+            yy=bottom-(j+1)*h1/n
+            d.rounded_rectangle([cx-65,yy+2,cx+65,yy+h1/n-1],radius=5,fill=col)
+        t(cx,bottom-h1-20,label,23,white,a="mm",width=155)
+        t(cx,bottom+18,yr,20,white,a="mm")
+    d.ellipse([366,68,609,286],fill=sun)
+    t(487,139,"40%",91,ink,a="mm",width=210)
+    t(487,200,"decline",32,ink,a="mm")
+    t(487,234,"approximately",15,ink,b=False,a="mm")
+    t(32,327,"Source: The Block, Dec. 31, 2026",11,white,b=False)
+    t(610,327,"PLAINBTC.COM",11,white,a="ra")
+    return base,credits
+
 BUILDERS = {
+    "bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026": thumb_btc_reversal_evening_dec31,
+    "crypto-venture-funding-falls-40-percent-2026-prediction-markets-dec-2026": thumb_vc_evening_dec31,
     "justin-drake-urges-privacy-protocol-withdrawals-500-million-bn254-risk-dec-31-2026": thumb_privacy_drake_dec31,
     "us-seizes-nearly-475-million-iranian-crypto-compensation-victims-dec-31-2026": thumb_iran_seizure_dec31,
     "bitcoin-etfs-first-year-net-outflows-2026-53-2-million-inflow-dec-31-2026": thumb_etf_annual_dec31,
