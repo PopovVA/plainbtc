@@ -11567,7 +11567,141 @@ def thumb_carf_jan1():
     return base,credits
 
 
+def thumb_btc_jan1_evening():
+    """Mint hot-air balloon descending preview; separate plum three-asset dial thumbnail."""
+    credits={"kind":"chart","sources":[{"title":"Coinbase Exchange Bitcoin price data","license":"Facts cited","url":"https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2027-01-01T00:00:00Z&end=2027-01-01T23:59:00Z"}],"note":"Illustration by PlainBTC from Coinbase Exchange data for Jan. 1, 2027."}
+    import math
+    white=(255,250,235)
+    if S==1.0:
+        bg=(106,48,103);cream=(255,244,224);mint=(177,239,210);pink=(255,186,170)
+        base,d,t=_dec31_canvas(bg)
+        t(320,42,"Jan. 1, 2027",22,cream,a="mm")
+        items=[("Bitcoin","4%",4.0,mint),("Ether","3.1%",3.1,pink),("Solana","1.9%",1.9,(255,224,139))]
+        for i,(n,v,num,c) in enumerate(items):
+            cx=112+i*208;cy=177
+            d.ellipse([cx-88,cy-88,cx+88,cy+88],fill=(87,35,85))
+            d.arc([cx-88,cy-88,cx+88,cy+88],start=90,end=90+num/4*359,fill=c,width=13)
+            d.polygon([(cx-10,cy-45),(cx+10,cy-45),(cx+10,cy-29),(cx+21,cy-29),(cx,cy-10),(cx-21,cy-29),(cx-10,cy-29)],fill=c)
+            t(cx,cy+23,v,40,c,a="mm",width=135)
+            t(cx,293,n,25,cream,a="mm")
+        t(30,337,"Source: Coinbase Exchange",11,cream,b=False,a="lm")
+        t(610,337,"PLAINBTC.COM",11,cream,a="rm")
+        return base,credits
+
+    bg=(190,242,222);ink=(17,70,59);coral=(239,103,91);pink=(255,151,130);gold=(255,218,120);dark=(17,83,70);water=(43,139,119)
+    base,d,t=_dec31_canvas(bg)
+    # Sun and confetti
+    d.ellipse([365,22,595,252],fill=(255,231,153))
+    confetti=[(350,40,coral),(600,65,ink),(365,255,coral),(610,200,ink),(335,110,water),(590,28,coral),(420,25,ink),(600,270,coral),(320,90,water)]
+    for i,(x,y,_c) in enumerate(confetti):
+        if i%2:d.ellipse([x-4,y-4,x+4,y+4],fill=confetti[i][2])
+        else:d.line([(x-5,y+4),(x+5,y-4)],fill=confetti[i][2],width=4)
+    # Descending balloon
+    cx=478
+    d.line([(437,198),(461,266)],fill=ink,width=2)
+    d.line([(519,198),(496,266)],fill=ink,width=2)
+    d.ellipse([397,40,559,202],fill=coral)
+    d.polygon([(409,155),(547,155),(506,223),(450,223)],fill=coral)
+    d.ellipse([437,40,519,202],fill=white)
+    d.polygon([(447,174),(509,174),(493,223),(463,223)],fill=white)
+    d.ellipse([465,40,491,202],fill=gold)
+    d.polygon([(470,175),(486,175),(483,223),(473,223)],fill=gold)
+    d.line([(453,222),(503,222)],fill=ink,width=4)
+    d.line([(463,224),(465,252)],fill=ink,width=2)
+    d.line([(493,224),(491,252)],fill=ink,width=2)
+    d.rounded_rectangle([457,250,499,278],radius=4,fill=ink)
+    # Down arrow beside balloon
+    d.line([(582,105),(582,177)],fill=ink,width=9)
+    d.polygon([(565,171),(599,171),(582,195)],fill=ink)
+    # Water waves
+    d.rectangle([0,280,640,312],fill=water)
+    for row,y in enumerate([282,297]):
+        pts=[(x,y+4*math.sin(x/19+row)) for x in range(0,641,4)]
+        d.line(pts,fill=(132,211,187) if row==0 else (29,115,99),width=3)
+    t(32,40,"JAN. 1, 2027",16,ink)
+    t(30,83,"Bitcoin",49,ink,width=320)
+    t(30,143,"$46,974.85",48,ink,width=330)
+    t(32,207,"Intraday low",25,ink,b=False)
+    d.rounded_rectangle([32,239,165,269],radius=15,fill=ink)
+    t(98,254,"Day: down 4%",15,white,a="mm",width=125)
+    d.rectangle([0,309,640,360],fill=ink)
+    t(30,327,"Source: Coinbase Exchange",11,white,b=False,a="lm")
+    t(610,327,"PLAINBTC.COM",11,white,a="rm")
+    return base,credits
+
+def thumb_china_gambling_jan1():
+    """Orange gambling payment checkpoint preview; separate blue dice and bank card thumbnail."""
+    credits={"kind":"diagram","sources":[{"title":"Chinese government: Regulations on cross-border gambling","license":"Facts cited","url":"https://www.gov.cn/zhengce/content/202611/content_7087643.htm"}],"note":"Illustration by PlainBTC."}
+    white=(255,248,232)
+    def die(d,x,y,s,face,dot,pip=5):
+        d.rounded_rectangle([x+5,y+6,x+s+5,y+s+6],radius=int(s*.14),fill=(80,45,65))
+        d.rounded_rectangle([x,y,x+s,y+s],radius=int(s*.14),fill=face)
+        positions={1:[(.5,.5)],5:[(.27,.27),(.73,.27),(.5,.5),(.27,.73),(.73,.73)],3:[(.27,.27),(.5,.5),(.73,.73)]}[pip]
+        r=s*.075
+        for px,py in positions:
+            cx,cy=x+s*px,y+s*py
+            d.ellipse([cx-r,cy-r,cx+r,cy+r],fill=dot)
+    if S==1.0:
+        bg=(151,211,239);ink=(35,65,99);pink=(231,91,123);white2=(255,249,235)
+        base,d,t=_dec31_canvas(bg)
+        for x in range(20,640,40):
+            for y in range(20,320,40):
+                d.ellipse([x-1,y-1,x+1,y+1],fill=(127,192,224))
+        d.rounded_rectangle([65,65,390,265],radius=18,fill=(111,174,204))
+        d.rounded_rectangle([55,53,380,253],radius=18,fill=ink)
+        d.rounded_rectangle([80,83,125,116],radius=6,fill=(255,216,126))
+        d.line([(80,99),(125,99)],fill=ink,width=1)
+        t(350,86,"PAYMENT",15,white2,a="ra")
+        d.rounded_rectangle([80,142,355,205],radius=10,fill=white2)
+        t(217,173,"Under review",27,ink,a="mm",width=255)
+        t(81,228,"Jan. 1, 2027",16,white2,a="lm")
+        die(d,405,45,142,white2,(195,53,103),5)
+        die(d,421,195,108,pink,white2,3)
+        t(30,337,"Source: Chinese government",11,ink,b=False,a="lm")
+        t(610,337,"PLAINBTC.COM",11,ink,a="rm")
+        return base,credits
+
+    bg=(255,177,105);ink=(99,36,70);red=(190,55,91);gold=(255,226,157);teal=(27,110,105)
+    base,d,t=_dec31_canvas(bg)
+    # Road
+    d.polygon([(405,155),(525,155),(640,309),(330,309)],fill=(235,137,91))
+    for y,h,w in [(174,24,5),(218,30,7),(270,30,9)]:
+        cx=465+(y-155)*0.35
+        d.polygon([(cx-w/2,y),(cx+w/2,y),(cx+w,y+h),(cx-w,y+h)],fill=white)
+    # Guard booth
+    d.rectangle([515,112,600,302],fill=white)
+    d.polygon([(503,115),(557,73),(611,115)],fill=ink)
+    d.rectangle([528,135,588,190],fill=teal)
+    d.line([(558,135),(558,190)],fill=white,width=3)
+    d.rectangle([538,213,580,302],fill=red)
+    # Barrier
+    d.rounded_rectangle([351,183,378,302],radius=5,fill=ink)
+    d.rectangle([344,294,388,309],fill=ink)
+    d.rounded_rectangle([348,166,526,191],radius=8,fill=white,outline=ink,width=2)
+    for x in [375,425,475]:
+        d.polygon([(x,168),(x+17,168),(x+31,189),(x+14,189)],fill=red)
+    d.ellipse([353,168,376,191],fill=gold,outline=ink,width=2)
+    # Chips and die
+    for j in range(3):
+        y=282-j*13
+        d.ellipse([397,y,459,y+25],fill=red,outline=ink,width=2)
+    d.ellipse([411,256,445,273],outline=gold,width=3)
+    die(d,402,207,64,white,ink,5)
+    die(d,457,244,52,gold,ink,3)
+    t(32,40,"JAN. 1, 2027",16,ink)
+    t(30,83,"China",51,ink,width=300)
+    t(30,145,"Crypto transfers",34,ink,width=310)
+    t(30,187,"monitored",34,ink,width=300)
+    d.rounded_rectangle([32,245,280,278],radius=16,fill=ink)
+    t(156,261,"Cross-border gambling rules",14,white,a="mm",width=230)
+    d.rectangle([0,309,640,360],fill=ink)
+    t(30,327,"Source: Chinese government",11,white,b=False,a="lm")
+    t(610,327,"PLAINBTC.COM",11,white,a="rm")
+    return base,credits
+
 BUILDERS = {
+    "bitcoin-falls-below-48000-briefly-under-47000-jan-1-2027": thumb_btc_jan1_evening,
+    "china-cross-border-gambling-rules-crypto-transfers-jan-2027": thumb_china_gambling_jan1,
     "north-carolina-crypto-atm-limits-refunds-scam-warnings-jan-2027": thumb_nc_kiosk_jan1,
     "hong-kong-canada-singapore-start-crypto-tax-reporting-carf-jan-2027": thumb_carf_jan1,
     "relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027": thumb_relay_jan1,

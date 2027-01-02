@@ -1,0 +1,46 @@
+{
+  "slug": "bitcoin-falls-below-48000-briefly-under-47000-jan-1-2027",
+  "date": "2027-01-01",
+  "readtime": 4,
+  "related": [
+    "bitcoin-falls-below-50000-bond-yields-copper-tariffs-dec-31-2026",
+    "bitcoin-etfs-first-year-net-outflows-2026-53-2-million-inflow-dec-31-2026",
+    "china-cross-border-gambling-rules-crypto-transfers-jan-2027",
+    "how-to-buy-first-bitcoin-coinbase"
+  ],
+  "sources": [
+    {
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2027-01-01T00:00:00Z&end=2027-01-01T23:59:00Z",
+      "title": "Coinbase Exchange: Bitcoin hourly price data for Jan. 1, 2027",
+      "date": "Jan 1, 2027"
+    },
+    {
+      "url": "https://www.kraken.com/prices/bitcoin",
+      "title": "Kraken: Bitcoin price",
+      "date": "Jan 1, 2027"
+    },
+    {
+      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+      "title": "The Defiant: Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+      "date": "Jan 1, 2027"
+    },
+    {
+      "url": "https://www.tokenpost.com/news/investing/85204",
+      "title": "TokenPost: Bitcoin Falls Below $48,000 as Traders Face Liquidations",
+      "date": "Jan 1, 2027"
+    },
+    {
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=3600&start=2027-01-01T00:00:00Z&end=2027-01-01T23:59:00Z",
+      "title": "Coinbase Exchange: Ether hourly price data for Jan. 1, 2027",
+      "date": "Jan 1, 2027"
+    },
+    {
+      "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=3600&start=2027-01-01T00:00:00Z&end=2027-01-01T23:59:00Z",
+      "title": "Coinbase Exchange: Solana hourly price data for Jan. 1, 2027",
+      "date": "Jan 1, 2027"
+    }
+  ],
+  "disclosure_variant": "std",
+  "primary_partner": "coinbase",
+  "secondary_partner": "none"
+}

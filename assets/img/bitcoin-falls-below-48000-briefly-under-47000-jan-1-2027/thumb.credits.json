@@ -1,0 +1,21 @@
+{
+  "kind": "chart",
+  "sources": [
+    {
+      "title": "Coinbase Exchange Bitcoin price data",
+      "license": "Facts cited",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2027-01-01T00:00:00Z&end=2027-01-01T23:59:00Z"
+    }
+  ],
+  "note": "Illustration by PlainBTC from Coinbase Exchange data for Jan. 1, 2027.",
+  "slug": "bitcoin-falls-below-48000-briefly-under-47000-jan-1-2027",
+  "generated": "2027-01-02T00:05Z",
+  "size": [
+    640,
+    360
+  ],
+  "files": [
+    "thumb.webp",
+    "thumb.jpg"
+  ]
+}
