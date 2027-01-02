@@ -1,0 +1,56 @@
+title: Alby confirms Bitcoin theft from cloud wallets and tells some self-hosted users to shut down
+page_title: Alby confirms Bitcoin theft, keeps wallets offline
+description: Lightning wallet provider Alby says attackers drained funds from some cloud wallets. It has shut down its systems and warned users with linked self-hosted wallets.
+og_description: A researcher traced about 3.23 BTC to one suspected address, while Alby investigates how attackers gained access.
+label: Security
+summary: Alby has taken its systems offline after confirming that funds were drained from some of its hosted Lightning wallets.
+===
+
+Bitcoin wallet company Alby confirmed on Saturday, Jan. 2, 2027, that attackers had drained funds from some customers of its Alby Cloud hosting service. The company shut down its systems earlier that day and is investigating the breach, according to [The Hacker News](L1).
+
+Alby also asked people who run its wallet on their own hardware and have linked it to an Alby account to shut down their wallets for now as a precaution. It has not said how many customers lost money or given a total for the stolen funds.
+
+!takeaways
+- Alby confirmed that funds were drained from some Alby Cloud wallets.
+- Outside researchers traced about 3.23 BTC to one address suspected of receiving stolen Bitcoin.
+- Alby warned users never to share a seed phrase or password.
+
+## What Alby announced
+
+Alby first disclosed the incident at 3:40 a.m. UTC on Jan. 2, which was 9:40 p.m. Central time on Jan. 1. In its post, the company said attackers had gained access to some of its systems and that hosted Alby Hub instances were affected, as [Crypto.news](L2) reported. The disclosure followed complaints from users who found Bitcoin missing from their wallets.
+
+A follow-up message at 10:55 a.m. UTC confirmed the theft. Alby told Alby Cloud customers to write to support@getalby.com and said it would contact affected users directly. It also warned everyone never to share a seed phrase or password. A seed phrase is the list of words that can restore a crypto wallet, and anyone who has it can usually take the funds.
+
+!figure:alby_transfers_jan2
+
+## Researchers tracked hundreds of transfers
+
+Alex Thorn, who leads research at Galaxy, counted 449 payments carrying a combined amount of about 3.23 BTC, worth roughly $152,000 at the time of his report, to a single address. The payments began at 6:13 p.m. UTC on Jan. 1. According to The Hacker News, 240 were sweeps of regular on-chain Bitcoin balances and 209 moved funds out of Lightning channels onto the blockchain.
+
+A higher figure of about 4.3 BTC also circulated. The Hacker News reported that this total counts some Bitcoin twice because the address sent funds onward and received the remainder back as change. Alby has not publicly linked the address to the breach, and the public records do not establish whose Bitcoin all of those payments carried.
+
+## How Alby Hub wallets work
+
+Alby Hub is an open-source wallet for running a Lightning node. The Lightning Network lets people send Bitcoin payments through payment channels without recording every payment on the main Bitcoin blockchain. Customers of the cloud service pay Alby to keep their node online, while other users install the software on their own computer or server.
+
+Self-hosting means the user operates the software, but the wallet can still be connected to an Alby account. That optional connection lets the web account act as a remote interface for the wallet. Alby's documentation says the recovery phrase is stored in encrypted form, protected by the user's unlock password. A wallet that is running still needs to use its keys, so the security of the computer hosting it also matters.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## What users have been asked to do
+
+For self-hosted wallets linked to an Alby account, the company's instruction is to shut the wallet down temporarily. Alby did not ask those users to close their Lightning channels, delete wallet data or move their funds. Some self-hosted users also reported missing funds, according to Crypto.news, but Alby has not confirmed publicly whether any wallet outside its cloud service was affected.
+
+Alby has not explained how the attackers got in, when services will return or what would make it safe to restart a wallet. Incidents like this one are often followed by fake offers of help. Users should rely on Alby's own announcements and avoid sending account details to people who contact them unexpectedly.
+
+## What the incident means for beginners
+
+The episode shows that different ways of holding Bitcoin carry different kinds of risk. With a hosted wallet, the user depends on the provider's servers. With a wallet run at home, the user is responsible for the device and for any apps connected to it. An exchange such as [Coinbase](REF) holds assets on behalf of its customers, which brings its own set of considerations. Before choosing any service, it helps to check who controls the keys and how the account can be recovered. This article is for information only.
+
+!soft: Related reading: [Custodial and self-custody crypto wallets explained](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) and [Relay pauses cross-chain transfers after an exploit](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

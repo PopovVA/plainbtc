@@ -1,0 +1,58 @@
+title: Las pérdidas por hackeos de criptomonedas cayeron un 25% en diciembre, hasta $206 millones, pero los incidentes marcaron un máximo de 2026
+page_title: Hackeos de criptomonedas en diciembre: $206 millones perdidos en 86 incidentes
+description: PeckShield contabilizó 86 hackeos importantes de criptomonedas en diciembre de 2026, la cifra mensual más alta del año pasado, con pérdidas de $206.1 millones encabezadas por el incidente de Navidad en Coinbase.
+og_description: Las pérdidas económicas por hackeos de criptomonedas bajaron respecto a noviembre, mientras que el número de incidentes importantes subió a 86.
+label: Seguridad
+summary: Según PeckShield, los hackeos de criptomonedas causaron pérdidas de unos $206.1 millones en diciembre a lo largo de 86 incidentes importantes.
+===
+
+Los hackeos de criptomonedas causaron pérdidas de unos $206.1 millones en 86 incidentes importantes durante diciembre de 2026, según informó la firma de seguridad de blockchain PeckShield. El importe fue aproximadamente un 25% inferior al de noviembre, cuando las pérdidas alcanzaron los $274.9 millones, pero el número de incidentes fue el más alto de cualquier mes de 2026, de acuerdo con [Cointelegraph](L1) y [Crypto Briefing](L2).
+
+PeckShield es una empresa de seguridad de blockchain que publica alertas sobre ataques y un balance mensual. El mayor caso de diciembre en su recuento fue el incidente de Navidad en el exchange estadounidense Coinbase.
+
+!takeaways
+- En diciembre se perdieron unos $206.1 millones, aproximadamente un 25% menos que en noviembre.
+- Los 86 incidentes importantes superaron la cifra de cualquier otro mes de 2026.
+- Los diez mayores incidentes representaron aproximadamente el 86% de las pérdidas del mes.
+
+## Los mayores incidentes de diciembre
+
+PeckShield estimó la pérdida de Coinbase en unos $80 millones y situó el incidente en el noveno lugar entre los mayores hackeos de criptomonedas de 2026. La propia Coinbase dio una cifra superior, de unos $87.5 millones en fondos corporativos. Según Crypto Briefing, los informes indican que los activos de los clientes no se vieron afectados.
+
+Los siguientes casos por importe fueron Bitpanda, con unos $37 millones, Paribu, con unos $13.58 millones, y Bittensor, con unos $12.34 millones, según Crypto Briefing. En conjunto, los diez mayores incidentes representaron aproximadamente el 86% de todas las pérdidas registradas durante el mes. Esto significa que unos pocos ataques concentraron la mayor parte del dinero perdido, aunque también se produjeron decenas de incidentes menores.
+
+!figure:peckshield_top_jan2
+
+## Dónde se robó el dinero
+
+Las instituciones y los exchanges centralizados representaron unos $137 millones, el 66.5% de las pérdidas de diciembre. Los exchanges centralizados son empresas que custodian las criptomonedas de sus clientes y gestionan las operaciones en sus propios sistemas. Los puentes, que trasladan activos de una cadena de bloques a otra, representaron aproximadamente $35 millones, el 17%.
+
+El ataque a Coinbase aprovechó un fallo en la forma en que el exchange verificaba los depósitos de la red Solana. Cointelegraph informó de que el atacante intentó realizar 298 depósitos fraudulentos en 54 cuentas. Coinbase dijo que sus sistemas de vigilancia detectaron el fallo en ocho minutos y que tardó 34 minutos en dejar de acreditar los depósitos falsos.
+
+## Más incidentes, menores pérdidas
+
+PeckShield había contabilizado 56 hackeos importantes en octubre y 64 en noviembre, según un análisis de [StalkChain](L3) basado en las publicaciones mensuales de la firma. Por tanto, los 86 de diciembre prolongaron la tendencia al alza en el número de ataques. El mismo análisis señaló que los diez mayores incidentes sumaron $176.65 millones y que los otros 76 representaron unos $29.45 millones.
+
+Si solo se mira el importe total, podría parecer que el sector de las criptomonedas fue más seguro en diciembre. El número de incidentes apunta en otra dirección. Un dato mide cuánto valor se sustrajo y el otro, con qué frecuencia tuvieron éxito los ataques.
+
+!mid_cta
+
+!figure:peckshield_months_jan2
+
+## Por qué las firmas de seguridad publican cifras diferentes
+
+Otra firma de seguridad, CertiK, cifró las pérdidas de diciembre en $179.6 millones en 79 incidentes, según StalkChain. Las firmas difieren en los incidentes que incluyen y en el momento en que calculan el valor en dólares de los tokens robados. Algunas también reducen sus cifras cuando se recuperan o congelan fondos.
+
+Las estimaciones mensuales también pueden cambiar más adelante. StalkChain señaló que PeckShield informó inicialmente de unas pérdidas de $268.8 millones en noviembre, antes de revisar la cifra a $274.9 millones. Cointelegraph dijo que los datos disponibles no mostraban cuánto del total de diciembre se había recuperado.
+
+## Qué significa esto para los usuarios
+
+Un informe mensual no indica a una persona si una empresa o una cartera concreta es segura. Sin embargo, puede servir para que los usuarios revisen cómo guardan sus criptomonedas. Tanto si alguien opera en [Coinbase](REF) como si usa otro exchange o mueve activos mediante un puente, conviene entender quién custodia los fondos en cada paso y qué ocurre si ese servicio sufre un ataque.
+
+Usar una contraseña única y autenticación de dos factores, mantener en privado las frases de recuperación y tener cuidado con las nuevas aplicaciones de criptomonedas puede reducir algunos riesgos personales. Estas medidas no pueden evitar todas las intrusiones en una empresa. Los ataques de enero, incluida la intrusión que reveló Alby, se contabilizarán por separado del total de diciembre. Este artículo tiene únicamente fines informativos y no constituye asesoramiento financiero.
+
+!soft: Lecturas relacionadas: [Coinbase confirma su pérdida de $87.5 millones en Navidad](/articles/coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026) y [Relay pausa las transferencias entre cadenas tras un ataque](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

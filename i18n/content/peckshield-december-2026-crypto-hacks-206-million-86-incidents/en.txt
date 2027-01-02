@@ -1,0 +1,58 @@
+title: December crypto hack losses fell 25% to $206 million, but incidents hit a 2026 high
+page_title: December crypto hacks: $206 million lost in 86 incidents
+description: PeckShield counted 86 major crypto hacks in December 2026, the most of any month last year, with losses of $206.1 million led by Coinbase's Christmas Day incident.
+og_description: Dollar losses from crypto hacks dropped from November, while the number of major incidents rose to 86.
+label: Security
+summary: Crypto hacks caused about $206.1 million in losses in December across 86 major incidents, according to PeckShield.
+===
+
+Crypto hacks caused about $206.1 million in losses across 86 major incidents in December 2026, blockchain security firm PeckShield reported. The dollar total was about 25% lower than in November, when losses reached $274.9 million, but the number of incidents was the highest of any month in 2026, according to [Cointelegraph](L1) and [Crypto Briefing](L2).
+
+PeckShield is a blockchain security company that posts alerts about attacks and publishes a monthly tally. The largest December case in its count was the Christmas Day incident at the US exchange Coinbase.
+
+!takeaways
+- December losses were about $206.1 million, down about 25% from November.
+- The 86 major incidents were more than in any other month of 2026.
+- The ten largest incidents accounted for roughly 86% of the month's losses.
+
+## The largest December incidents
+
+PeckShield estimated the Coinbase loss at about $80 million and ranked the incident ninth among the largest crypto hacks of 2026. Coinbase itself put the loss higher, at about $87.5 million in corporate funds. Customer assets were reportedly not affected, Crypto Briefing wrote.
+
+The next largest cases were Bitpanda, at around $37 million, Paribu, at around $13.58 million, and Bittensor, at around $12.34 million, Crypto Briefing reported. Together, the ten largest incidents made up roughly 86% of all reported losses for the month. That means a small number of attacks drove most of the dollar total, even though dozens of smaller incidents also occurred.
+
+!figure:peckshield_top_jan2
+
+## Where the money was stolen
+
+Institutions and centralized exchanges accounted for about $137 million, or 66.5% of December's losses. Centralized exchanges are companies that hold customers' crypto and handle trading on their own systems. Bridges, which move assets from one blockchain to another, accounted for roughly $35 million, or 17%.
+
+The Coinbase attack involved a flaw in how the exchange verified deposits on the Solana network. Cointelegraph reported that the attacker attempted 298 fraudulent deposits across 54 accounts. Coinbase said its monitoring systems detected the flaw in eight minutes, and it took 34 minutes to stop crediting the fake deposits.
+
+## More incidents, smaller losses
+
+PeckShield had counted 56 major hacks in October and 64 in November, according to an analysis by [StalkChain](L3) based on the firm's monthly posts. December's 86 therefore continued an upward trend in the number of attacks. The same analysis noted that the ten largest incidents totaled $176.65 million, leaving about $29.45 million for the other 76.
+
+Looking only at the dollar total could give the impression that crypto became safer in December. The incident count points in a different direction. One is a measure of how much value was taken, and the other is a measure of how often attacks succeeded.
+
+!mid_cta
+
+!figure:peckshield_months_jan2
+
+## Why security firms report different numbers
+
+Another security firm, CertiK, put December losses at $179.6 million across 79 incidents, StalkChain reported. Firms differ in which incidents they include and in when they calculate the dollar value of stolen tokens. Some also reduce their figures when funds are recovered or frozen.
+
+Monthly estimates can change later as well. StalkChain noted that PeckShield initially reported November losses of $268.8 million before revising that figure to $274.9 million. Cointelegraph said the available figures did not show how much of December's total had been recovered.
+
+## What this means for everyday users
+
+A monthly report does not tell an individual whether a particular company or wallet is safe. It can, however, prompt users to review how they store their crypto. Whether someone trades on [Coinbase](REF), uses another exchange or moves assets across a bridge, it is worth understanding who holds the funds at each step and what happens if that service is attacked.
+
+Using a unique password and two-factor authentication, keeping recovery phrases private and being cautious with new crypto apps can reduce some personal risks. These steps cannot prevent every breach at a company. The January attacks, including the breach disclosed by Alby, will be counted separately from December's total. This article is for information only and is not financial advice.
+
+!soft: Related reading: [Coinbase confirms its $87.5 million Christmas loss](/articles/coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026) and [Relay pauses cross-chain transfers after an exploit](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

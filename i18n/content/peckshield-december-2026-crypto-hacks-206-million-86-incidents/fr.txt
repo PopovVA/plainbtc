@@ -1,0 +1,58 @@
+title: En décembre, les pertes dues aux piratages crypto ont baissé de 25%, à $206 millions, mais le nombre d'incidents a atteint son plus haut niveau de 2026
+page_title: Piratages crypto en décembre : $206 millions perdus lors de 86 incidents
+description: PeckShield a recensé 86 piratages crypto majeurs en décembre 2026, un record mensuel pour l'année écoulée, avec $206.1 millions de pertes, dominées par l'incident survenu chez Coinbase le jour de Noël.
+og_description: Les pertes financières dues aux piratages crypto ont diminué par rapport à novembre, tandis que le nombre d'incidents majeurs est monté à 86.
+label: Sécurité
+summary: Selon PeckShield, 86 piratages crypto majeurs ont causé environ $206.1 millions de pertes en décembre.
+===
+
+Les piratages crypto ont causé environ $206.1 millions de pertes lors de 86 incidents majeurs en décembre 2026, a indiqué la société de cybersécurité blockchain PeckShield. Ce montant était inférieur d'environ 25% à celui de novembre, où les pertes avaient atteint $274.9 millions, mais le nombre d'incidents était le plus élevé de tous les mois de 2026, selon [Cointelegraph](L1) et [Crypto Briefing](L2).
+
+PeckShield est une entreprise de sécurité blockchain qui publie des alertes sur les attaques ainsi qu'un bilan mensuel. Le plus gros cas de décembre dans son décompte était l'incident survenu le jour de Noël sur la plateforme d'échange américaine Coinbase.
+
+!takeaways
+- Les pertes de décembre s'élevaient à environ $206.1 millions, soit une baisse d'environ 25% par rapport à novembre.
+- Les 86 incidents majeurs dépassent le total de tous les autres mois de 2026.
+- Les dix plus gros incidents représentaient environ 86% des pertes du mois.
+
+## Les plus gros incidents de décembre
+
+PeckShield a estimé la perte de Coinbase à environ $80 millions et classé l'incident au neuvième rang des plus gros piratages crypto de 2026. Coinbase a pour sa part annoncé une perte plus élevée, d'environ $87.5 millions de fonds de l'entreprise. Les actifs des clients n'auraient pas été touchés, a écrit Crypto Briefing.
+
+Venaient ensuite Bitpanda, avec environ $37 millions, Paribu, avec environ $13.58 millions, et Bittensor, avec environ $12.34 millions, selon Crypto Briefing. Ensemble, les dix plus gros incidents représentaient environ 86% de toutes les pertes déclarées pour le mois. Un petit nombre d'attaques explique donc l'essentiel du montant perdu, même si des dizaines d'incidents plus modestes se sont également produits.
+
+!figure:peckshield_top_jan2
+
+## Où l'argent a été volé
+
+Les institutions et les plateformes d'échange centralisées représentaient environ $137 millions, soit 66.5% des pertes de décembre. Les plateformes centralisées sont des entreprises qui conservent les cryptomonnaies de leurs clients et gèrent les échanges sur leurs propres systèmes. Les ponts, qui transfèrent des actifs d'une blockchain à une autre, représentaient environ $35 millions, soit 17%.
+
+L'attaque contre Coinbase a exploité une faille dans la manière dont la plateforme vérifiait les dépôts sur le réseau Solana. Cointelegraph a rapporté que l'attaquant avait tenté 298 dépôts frauduleux sur 54 comptes. Coinbase a indiqué que ses systèmes de surveillance avaient détecté la faille en huit minutes et qu'il lui avait fallu 34 minutes pour cesser de créditer les faux dépôts.
+
+## Plus d'incidents, des pertes moindres
+
+PeckShield avait recensé 56 piratages majeurs en octobre et 64 en novembre, selon une analyse de [StalkChain](L3) fondée sur les publications mensuelles de la société. Les 86 cas de décembre prolongent donc une tendance à la hausse du nombre d'attaques. La même analyse soulignait que les dix plus gros incidents totalisaient $176.65 millions, les 76 autres représentant environ $29.45 millions.
+
+Le seul montant total pourrait donner l'impression que le secteur crypto est devenu plus sûr en décembre. Le nombre d'incidents indique autre chose. Le premier mesure la valeur dérobée, le second la fréquence des attaques réussies.
+
+!mid_cta
+
+!figure:peckshield_months_jan2
+
+## Pourquoi les sociétés de sécurité donnent des chiffres différents
+
+Une autre société de sécurité, CertiK, a évalué les pertes de décembre à $179.6 millions pour 79 incidents, selon StalkChain. Les sociétés ne prennent pas toutes en compte les mêmes incidents et ne calculent pas au même moment la valeur en dollars des jetons volés. Certaines réduisent aussi leurs chiffres lorsque des fonds sont récupérés ou gelés.
+
+Les estimations mensuelles peuvent également changer par la suite. StalkChain a relevé que PeckShield avait d'abord annoncé $268.8 millions de pertes en novembre, avant de réviser ce chiffre à $274.9 millions. Cointelegraph a précisé que les données disponibles n'indiquaient pas quelle part du total de décembre avait été récupérée.
+
+## Ce que cela signifie pour les utilisateurs
+
+Un rapport mensuel ne permet pas à une personne de savoir si une entreprise ou un portefeuille donné est sûr. Il peut toutefois inciter les utilisateurs à réexaminer leur façon de conserver leurs cryptomonnaies. Qu'une personne effectue des transactions sur [Coinbase](REF), utilise une autre plateforme ou transfère des actifs par un pont, il est utile de comprendre qui détient les fonds à chaque étape et ce qui se passe si ce service est attaqué.
+
+Utiliser un mot de passe unique et l'authentification à deux facteurs, garder ses phrases de récupération secrètes et se montrer prudent avec les nouvelles applications crypto peut réduire certains risques personnels. Ces mesures ne peuvent pas empêcher toutes les intrusions dans une entreprise. Les attaques de janvier, dont l'intrusion révélée par Alby, seront comptabilisées séparément du total de décembre. Cet article est fourni à titre informatif uniquement et ne constitue pas un conseil financier.
+
+!soft: À lire aussi : [Coinbase confirme sa perte de $87.5 millions à Noël](/articles/coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026) et [Relay suspend les transferts entre blockchains après une attaque](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

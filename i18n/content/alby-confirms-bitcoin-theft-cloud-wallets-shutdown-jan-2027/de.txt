@@ -1,0 +1,56 @@
+title: Alby bestätigt Bitcoin-Diebstahl aus Cloud-Wallets und fordert einige Nutzer zum Abschalten selbst betriebener Wallets auf
+page_title: Alby bestätigt Bitcoin-Diebstahl und lässt Wallets offline
+description: Der Lightning-Wallet-Anbieter Alby erklärt, dass Angreifer Guthaben aus einigen Cloud-Wallets abgezogen haben. Das Unternehmen hat seine Systeme abgeschaltet und Nutzer verknüpfter selbst betriebener Wallets gewarnt.
+og_description: Ein Forscher verfolgte etwa 3.23 BTC zu einer verdächtigen Adresse, während Alby untersucht, wie die Angreifer Zugang erlangten.
+label: Sicherheit
+summary: Alby hat seine Systeme vom Netz genommen, nachdem das Unternehmen den Diebstahl von Guthaben aus einigen von ihm gehosteten Lightning-Wallets bestätigt hatte.
+===
+
+Der Bitcoin-Wallet-Anbieter Alby bestätigte am Samstag, dem 2. Januar 2027, dass Angreifer Guthaben einiger Kunden seines Hosting-Dienstes Alby Cloud abgezogen hatten. Das Unternehmen hatte seine Systeme bereits früher am Tag abgeschaltet und untersucht nun den Angriff, wie [The Hacker News](L1) berichtet.
+
+Aus Vorsicht bat Alby außerdem Personen, die die Wallet auf eigener Hardware betreiben und mit einem Alby-Konto verknüpft haben, ihre Wallets vorerst abzuschalten. Das Unternehmen teilte weder mit, wie viele Kunden Geld verloren haben, noch nannte es einen Gesamtbetrag der gestohlenen Mittel.
+
+!takeaways
+- Alby bestätigte, dass Guthaben aus einigen Alby-Cloud-Wallets abgezogen wurden.
+- Externe Forscher verfolgten etwa 3.23 BTC zu einer Adresse, die vermutlich gestohlene Bitcoin erhalten hat.
+- Alby warnte Nutzer davor, jemals eine Seed-Phrase oder ein Passwort weiterzugeben.
+
+## Was Alby bekannt gab
+
+Alby meldete den Vorfall erstmals am 2. Januar um 3:40 UTC, also am 1. Januar um 21:40 Uhr nach der Zentralzeit der USA. In seinem Beitrag schrieb das Unternehmen, dass Angreifer Zugang zu einigen seiner Systeme erlangt hätten und gehostete Instanzen von Alby Hub betroffen seien, wie [Crypto.news](L2) berichtete. Zuvor hatten sich Nutzer gemeldet, die fehlende Bitcoin in ihren Wallets festgestellt hatten.
+
+Eine weitere Nachricht um 10:55 UTC bestätigte den Diebstahl. Alby forderte Kunden von Alby Cloud auf, an support@getalby.com zu schreiben, und erklärte, betroffene Nutzer direkt zu kontaktieren. Zudem warnte das Unternehmen alle davor, jemals eine Seed-Phrase oder ein Passwort weiterzugeben. Eine Seed-Phrase ist die Wörterliste, mit der sich eine Krypto-Wallet wiederherstellen lässt. Wer sie kennt, kann sich in der Regel das Guthaben aneignen.
+
+!figure:alby_transfers_jan2
+
+## Forscher verfolgten Hunderte Überweisungen
+
+Alex Thorn, Leiter der Forschungsabteilung von Galaxy, zählte 449 Zahlungen an eine einzige Adresse mit insgesamt etwa 3.23 BTC, zum Zeitpunkt seines Berichts rund $152,000 wert. Die Zahlungen begannen am 1. Januar um 18:13 UTC. Laut The Hacker News wurden bei 240 Zahlungen reguläre Bitcoin-Guthaben auf der Blockchain abgezogen, während 209 Zahlungen Mittel aus Lightning-Kanälen auf die Blockchain übertrugen.
+
+Auch eine höhere Zahl von etwa 4.3 BTC machte die Runde. The Hacker News berichtete, dass dabei einige Bitcoin doppelt gezählt werden, weil die Adresse Mittel weiterleitete und den Rest als Wechselgeld zurückerhielt. Alby hat die Adresse öffentlich nicht mit dem Angriff in Verbindung gebracht, und aus den öffentlichen Daten geht nicht hervor, wem sämtliche Bitcoin aus diesen Zahlungen gehörten.
+
+## Wie Alby-Hub-Wallets funktionieren
+
+Alby Hub ist eine Open-Source-Wallet zum Betrieb eines Lightning-Knotens. Über das Lightning Network lassen sich Bitcoin-Zahlungen durch Zahlungskanäle senden, ohne jede Zahlung in der Haupt-Blockchain von Bitcoin zu speichern. Kunden des Cloud-Dienstes bezahlen Alby dafür, ihren Knoten online zu halten. Andere Nutzer installieren die Software auf ihrem eigenen Computer oder Server.
+
+Beim Selbstbetrieb verwaltet der Nutzer die Software, kann die Wallet aber dennoch mit einem Alby-Konto verbinden. Durch diese optionale Verbindung dient das Webkonto als Fernzugriff auf die Wallet. Laut der Dokumentation von Alby wird die Wiederherstellungsphrase verschlüsselt gespeichert und durch das Entsperrpasswort des Nutzers geschützt. Eine laufende Wallet muss jedoch ihre Schlüssel verwenden, weshalb auch die Sicherheit des Computers, auf dem sie läuft, wichtig ist.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## Wozu Nutzer aufgefordert wurden
+
+Für selbst betriebene Wallets, die mit einem Alby-Konto verknüpft sind, lautet die Anweisung des Unternehmens, die Wallet vorübergehend abzuschalten. Alby bat diese Nutzer nicht darum, ihre Lightning-Kanäle zu schließen, Wallet-Daten zu löschen oder ihr Guthaben zu verschieben. Laut Crypto.news meldeten auch einige Nutzer selbst betriebener Wallets fehlende Mittel. Alby hat jedoch öffentlich nicht bestätigt, ob Wallets außerhalb seines Cloud-Dienstes betroffen waren.
+
+Alby hat nicht erklärt, wie die Angreifer eindrangen, wann die Dienste wieder verfügbar sein werden und unter welchen Bedingungen eine Wallet sicher neu gestartet werden kann. Auf solche Vorfälle folgen oft falsche Hilfsangebote. Nutzer sollten sich auf die Mitteilungen von Alby selbst verlassen und keine Kontodaten an Personen senden, die sie unerwartet kontaktieren.
+
+## Was der Vorfall für Einsteiger bedeutet
+
+Der Vorfall zeigt, dass verschiedene Arten der Bitcoin-Aufbewahrung unterschiedliche Risiken mit sich bringen. Bei einer gehosteten Wallet ist der Nutzer von den Servern des Anbieters abhängig. Bei einer Wallet, die zu Hause läuft, ist der Nutzer für das Gerät und alle damit verbundenen Apps verantwortlich. Eine Börse wie [Coinbase](REF) verwahrt Vermögenswerte für ihre Kunden, wobei wiederum andere Aspekte zu berücksichtigen sind. Vor der Wahl eines Dienstes sollte man prüfen, wer die Schlüssel kontrolliert und wie sich der Zugang zum Konto wiederherstellen lässt. Dieser Artikel dient nur zur Information.
+
+!soft: Weiterlesen: [Krypto-Wallets mit und ohne Fremdverwahrung erklärt](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) und [Relay setzt kettenübergreifende Überweisungen nach einem Angriff aus](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "alby_transfers_jan2",
+    "src": "/assets/img/alby-confirms-bitcoin-theft-cloud-wallets-shutdown-jan-2027/chart-alby-transfers-jan2-2027.webp",
+    "file": "chart-alby-transfers-jan2-2027.webp",
+    "w": 1200,
+    "h": 630,
+    "alt": {
+      "en": "Stacked bar chart of 449 payments traced to one Bitcoin address, totaling about 3.23 BTC: 240 on-chain balance sweeps and 209 Lightning swap-outs.",
+      "ru": "Составная столбчатая диаграмма: 449 платежей на один биткоин-адрес общей суммой около 3.23 BTC, из них 240 выводов средств из основной сети и 209 переводов из Lightning в основную сеть.",
+      "es": "Gráfico de barras apiladas de 449 pagos rastreados hasta una dirección de bitcoin, por un total de unos 3.23 BTC: 240 retiradas de saldos en cadena y 209 conversiones desde Lightning.",
+      "pt": "Gráfico de barras empilhadas de 449 pagamentos rastreados até um endereço de bitcoin, somando cerca de 3.23 BTC: 240 retiradas de saldos na blockchain e 209 conversões a partir da Lightning.",
+      "fr": "Graphique à barres empilées représentant 449 paiements vers une même adresse Bitcoin, pour un total d'environ 3.23 BTC : 240 transferts de soldes sur la blockchain et 209 conversions depuis Lightning.",
+      "de": "Gestapeltes Balkendiagramm von 449 Zahlungen an eine Bitcoin-Adresse mit insgesamt etwa 3.23 BTC: 240 Abbuchungen von Guthaben auf der Blockchain und 209 Übertragungen aus Lightning.",
+      "tr": "Tek bir Bitcoin adresine gönderilen, toplam yaklaşık 3.23 BTC değerindeki 449 ödemeyi gösteren yığılmış çubuk grafik: 240 zincir üstü bakiye boşaltma işlemi ve 209 Lightning'den zincire aktarım.",
+      "id": "Diagram batang bertumpuk yang menunjukkan 449 pembayaran ke satu alamat Bitcoin dengan total sekitar 3.23 BTC: 240 penarikan saldo di blockchain dan 209 pemindahan dari Lightning ke blockchain.",
+      "ja": "1つのビットコインアドレスに送られた合計約3.23 BTC、449件の支払いを示す積み上げ棒グラフ。内訳はオンチェーン残高の移転が240件、Lightningからのスワップアウトが209件。",
+      "ko": "비트코인 주소 한 곳으로 전송된 총 약 3.23 BTC의 결제 449건을 보여 주는 누적 막대그래프. 온체인 잔액 이체 240건과 라이트닝에서 온체인으로의 전환 209건으로 구성됩니다."
+    },
+    "caption": {
+      "en": "Breakdown of payments traced by Alex Thorn. Graphic: PlainBTC. Data: The Hacker News.",
+      "ru": "Распределение платежей, отслеженных Алексом Торном. Графика: PlainBTC. Данные: The Hacker News.",
+      "es": "Desglose de los pagos rastreados por Alex Thorn. Gráfico: PlainBTC. Datos: The Hacker News.",
+      "pt": "Distribuição dos pagamentos rastreados por Alex Thorn. Gráfico: PlainBTC. Dados: The Hacker News.",
+      "fr": "Répartition des paiements retracés par Alex Thorn. Graphique : PlainBTC. Données : The Hacker News.",
+      "de": "Aufschlüsselung der von Alex Thorn verfolgten Zahlungen. Grafik: PlainBTC. Daten: The Hacker News.",
+      "tr": "Alex Thorn'un izlediği ödemelerin dağılımı. Grafik: PlainBTC. Veri: The Hacker News.",
+      "id": "Rincian pembayaran yang dilacak oleh Alex Thorn. Grafik: PlainBTC. Data: The Hacker News.",
+      "ja": "Alex Thorn氏が追跡した支払いの内訳。グラフ：PlainBTC。データ：The Hacker News。",
+      "ko": "Alex Thorn이 추적한 결제의 구성. 그래픽: PlainBTC. 데이터: The Hacker News."
+    }
+  },
+  {
+    "id": "alby_guidance_jan2",
+    "src": "/assets/img/alby-confirms-bitcoin-theft-cloud-wallets-shutdown-jan-2027/fact-alby-guidance-jan2-2027.webp",
+    "file": "fact-alby-guidance-jan2-2027.webp",
+    "w": 1200,
+    "h": 630,
+    "alt": {
+      "en": "Fact card showing Alby's guidance for cloud customers and linked self-hosted wallets, and its warning never to share a seed phrase or password.",
+      "ru": "Карточка с рекомендациями Alby для облачных клиентов и пользователей связанных самостоятельных кошельков, а также предупреждением никому не сообщать сид-фразу или пароль.",
+      "es": "Tarjeta informativa con las indicaciones de Alby para clientes de la nube y carteras autoalojadas vinculadas, y su advertencia de no compartir nunca una frase semilla ni una contraseña.",
+      "pt": "Cartão informativo com as orientações da Alby para clientes da nuvem e carteiras auto-hospedadas vinculadas, além do alerta para nunca compartilhar uma frase-semente ou senha.",
+      "fr": "Fiche présentant les consignes d'Alby aux clients du cloud et aux utilisateurs de portefeuilles auto-hébergés liés, ainsi que son avertissement de ne jamais partager une phrase de récupération ou un mot de passe.",
+      "de": "Infokarte mit den Empfehlungen von Alby für Cloud-Kunden und verknüpfte selbst betriebene Wallets sowie der Warnung, niemals eine Seed-Phrase oder ein Passwort weiterzugeben.",
+      "tr": "Alby'nin bulut müşterileri ve bağlı, kendi bünyesinde barındırılan cüzdanlar için talimatlarını ve kurtarma kelimelerinin veya parolanın asla paylaşılmaması uyarısını gösteren bilgi kartı.",
+      "id": "Kartu fakta yang menampilkan panduan Alby bagi pelanggan cloud dan dompet mandiri yang terhubung, serta peringatannya agar tidak pernah membagikan frasa pemulihan atau kata sandi.",
+      "ja": "クラウド顧客と連携済みセルフホストウォレットに対するAlbyの案内と、シードフレーズやパスワードを決して他人に教えないよう求める警告を示すカード。",
+      "ko": "클라우드 고객과 연결된 자체 호스팅 지갑을 위한 Alby의 안내, 그리고 시드 문구나 비밀번호를 절대 공유하지 말라는 경고를 담은 정보 카드."
+    },
+    "caption": {
+      "en": "Alby's instructions to users after the breach. Graphic: PlainBTC. Data: The Hacker News.",
+      "ru": "Инструкции Alby для пользователей после взлома. Графика: PlainBTC. Данные: The Hacker News.",
+      "es": "Instrucciones de Alby a los usuarios tras la intrusión. Gráfico: PlainBTC. Datos: The Hacker News.",
+      "pt": "Instruções da Alby aos usuários após a invasão. Gráfico: PlainBTC. Dados: The Hacker News.",
+      "fr": "Consignes d'Alby aux utilisateurs après l'intrusion. Graphique : PlainBTC. Données : The Hacker News.",
+      "de": "Anweisungen von Alby an Nutzer nach dem Angriff. Grafik: PlainBTC. Daten: The Hacker News.",
+      "tr": "İhlalin ardından Alby'nin kullanıcılara verdiği talimatlar. Grafik: PlainBTC. Veri: The Hacker News.",
+      "id": "Instruksi Alby kepada pengguna setelah pembobolan. Grafik: PlainBTC. Data: The Hacker News.",
+      "ja": "侵害後にAlbyが利用者に示した指示。グラフ：PlainBTC。データ：The Hacker News。",
+      "ko": "침해 사건 이후 Alby가 이용자에게 전달한 지침. 그래픽: PlainBTC. 데이터: The Hacker News."
+    }
+  }
+]

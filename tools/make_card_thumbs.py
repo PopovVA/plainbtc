@@ -11699,7 +11699,120 @@ def thumb_china_gambling_jan1():
     t(610,327,"PLAINBTC.COM",11,white,a="rm")
     return base,credits
 
+def thumb_alby_jan2():
+    """Unplugged cloud wallet preview; separate teal power switch thumbnail."""
+    credits={"kind":"diagram","sources":[{"title":"The Hacker News: Alby confirms Bitcoin theft from cloud wallets","license":"Facts cited","url":"https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"}],"note":"Illustration by PlainBTC."}
+    def cloud(d,x,y,s,c):
+        d.ellipse([x,y+35*s,x+100*s,y+125*s],fill=c)
+        d.ellipse([x+50*s,y,x+165*s,y+120*s],fill=c)
+        d.ellipse([x+125*s,y+30*s,x+220*s,y+125*s],fill=c)
+        d.rounded_rectangle([x+25*s,y+70*s,x+195*s,y+125*s],radius=int(25*s),fill=c)
+    white=(255,249,231)
+    if S==1.0:
+        bg=(35,111,113);dark=(23,78,83);cream=(255,240,204);red=(244,123,99);gold=(255,207,112)
+        base,d,t=_dec31_canvas(bg)
+        for r in [75,120,165,210]:
+            d.ellipse([320-r,151-r,320+r,151+r],outline=(43,126,126),width=2)
+        cloud(d,70,78,1.1,cream)
+        d.rounded_rectangle([355,65,535,245],radius=30,fill=dark)
+        d.rounded_rectangle([405,88,485,222],radius=40,fill=(18,57,62))
+        d.ellipse([411,145,479,213],fill=red)
+        d.line([(455,72),(455,50)],fill=gold,width=4)
+        d.rounded_rectangle([190,255,450,303],radius=12,fill=gold)
+        t(320,279,"Alby: service offline",25,dark,a="mm",width=245)
+        t(30,337,"Source: The Hacker News",11,white,b=False,a="lm")
+        t(610,337,"PLAINBTC.COM",11,white,a="rm")
+        return base,credits
+
+    bg=(255,214,119);ink=(111,46,51);red=(218,91,70);cream=(255,249,230);dark=(74,43,48)
+    base,d,t=_dec31_canvas(bg)
+    d.ellipse([345,25,625,305],fill=(255,230,163))
+    cloud(d,350,55,1.2,cream)
+    # Open wallet hanging below the cloud
+    d.polygon([(420,185),(555,165),(565,207),(425,222)],fill=red)
+    d.rounded_rectangle([405,183,555,275],radius=15,fill=ink)
+    d.rounded_rectangle([507,213,568,246],radius=8,fill=red)
+    d.ellipse([522,224,534,236],fill=cream)
+    # Disconnected plug and cable
+    d.line([(405,232),(363,232),(348,270),(365,292),(420,292)],fill=dark,width=6,joint="curve")
+    d.rounded_rectangle([420,281,443,300],radius=4,fill=dark)
+    d.line([(443,285),(455,285)],fill=dark,width=3)
+    d.line([(443,296),(455,296)],fill=dark,width=3)
+    d.rounded_rectangle([475,281,502,301],radius=4,fill=dark)
+    d.line([(502,291),(590,291)],fill=dark,width=6)
+    # Warning sign
+    d.polygon([(575,183),(537,248),(613,248)],fill=red)
+    t(575,224,"!",37,cream,a="mm")
+    t(32,40,"JAN. 2, 2027",16,ink)
+    t(30,83,"Alby",62,ink,width=300)
+    t(30,160,"Cloud wallets",32,ink,width=305)
+    t(30,199,"taken offline",32,ink,width=300)
+    d.rounded_rectangle([32,249,279,280],radius=15,fill=ink)
+    t(155,264,"Bitcoin theft confirmed",15,white,a="mm",width=230)
+    d.rectangle([0,309,640,360],fill=ink)
+    t(30,327,"Source: The Hacker News",11,white,b=False,a="lm")
+    t(610,327,"PLAINBTC.COM",11,white,a="rm")
+    return base,credits
+
+def thumb_peckshield_jan2():
+    """December calendar preview; separate lilac category donut thumbnail."""
+    credits={"kind":"chart","sources":[{"title":"Crypto Briefing: PeckShield tallies 86 crypto hacks in December","license":"Facts cited","url":"https://cryptobriefing.com/peckshield-86-crypto-hacks-december-coinbase/"},{"title":"Cointelegraph: December crypto hack losses fall","license":"Facts cited","url":"https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says"}],"note":"Illustration by PlainBTC."}
+    white=(255,248,234)
+    if S==1.0:
+        bg=(220,205,244);ink=(65,40,103);pur=(117,73,166);orange=(234,139,77);cream=(255,248,234)
+        base,d,t=_dec31_canvas(bg)
+        t(30,25,"December 2026 hack losses",27,ink,width=580)
+        d.ellipse([42,78,282,318],fill=(239,230,218))
+        d.pieslice([42,78,282,318],start=-90,end=-90+360*.665,fill=pur)
+        end=-90+360*.665
+        d.pieslice([42,78,282,318],start=end,end=end+360*.17,fill=orange)
+        d.ellipse([94,130,230,266],fill=bg)
+        t(162,188,"$206.1M",31,ink,a="mm",width=126)
+        t(162,216,"total",16,ink,b=False,a="mm")
+        for i,(c,n,v) in enumerate([
+          (pur,"Institutions and exchanges","66.5%"),
+          (orange,"Bridges","17%"),
+          ((239,230,218),"Rest of the total","Other types")]):
+            y=91+i*73
+            d.rounded_rectangle([313,y+4,331,y+22],radius=4,fill=c)
+            t(343,y,n,18,ink,b=False,width=270)
+            t(343,y+25,v,27,ink,width=260)
+        t(30,337,"Sources: PeckShield via Crypto Briefing",11,ink,b=False,a="lm")
+        t(610,337,"PLAINBTC.COM",11,ink,a="rm")
+        return base,credits
+
+    bg=(139,53,57);ink=(83,37,55);cream=(255,244,218);orange=(248,177,99);red=(207,85,69)
+    base,d,t=_dec31_canvas(bg)
+    for i in range(-360,700,36):
+        d.line([(i,0),(i+360,360)],fill=(151,59,62),width=12)
+    d.rounded_rectangle([354,48,608,298],radius=14,fill=ink)
+    d.rounded_rectangle([344,38,598,288],radius=14,fill=cream)
+    d.rounded_rectangle([344,38,598,99],radius=14,fill=orange)
+    d.rectangle([344,78,598,99],fill=orange)
+    t(471,70,"DECEMBER 2026",21,ink,a="mm",width=220)
+    for x in [382,552]:
+        d.rounded_rectangle([x,27,x+12,51],radius=5,fill=ink)
+    for i in range(31):
+        col=i%7;row=i//7
+        x=365+col*31;y=116+row*32
+        d.rounded_rectangle([x,y,x+22,y+22],radius=4,fill=red if i==24 else (238,218,190))
+        t(x+11,y+11,str(i+1),10,cream if i==24 else ink,b=i==24,a="mm")
+    t(32,40,"PECKSHIELD REPORT",16,cream)
+    t(30,78,"86",80,orange,width=125)
+    t(165,99,"crypto",30,cream,width=160)
+    t(165,135,"hacks",30,cream,width=160)
+    t(32,185,"$206.1M in losses",32,cream,width=300)
+    d.rounded_rectangle([32,245,290,277],radius=15,fill=cream)
+    t(161,261,"Losses down 25% from November",14,ink,a="mm",width=245)
+    d.rectangle([0,309,640,360],fill=ink)
+    t(30,327,"Source: PeckShield via Cointelegraph",11,white,b=False,a="lm")
+    t(610,327,"PLAINBTC.COM",11,white,a="rm")
+    return base,credits
+
+
 BUILDERS = {
+    "alby-confirms-bitcoin-theft-cloud-wallets-shutdown-jan-2027": thumb_alby_jan2,
+    "peckshield-december-2026-crypto-hacks-206-million-86-incidents": thumb_peckshield_jan2,
     "bitcoin-falls-below-48000-briefly-under-47000-jan-1-2027": thumb_btc_jan1_evening,
     "china-cross-border-gambling-rules-crypto-transfers-jan-2027": thumb_china_gambling_jan1,
     "north-carolina-crypto-atm-limits-refunds-scam-warnings-jan-2027": thumb_nc_kiosk_jan1,

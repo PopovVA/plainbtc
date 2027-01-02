@@ -1,0 +1,56 @@
+title: Alby confirme le vol de bitcoins dans des portefeuilles cloud et demande à certains utilisateurs d'éteindre leur portefeuille auto-hébergé
+page_title: Alby confirme un vol de bitcoins et maintient ses portefeuilles hors ligne
+description: Alby, fournisseur de portefeuilles Lightning, affirme que des pirates ont vidé certains portefeuilles cloud. L'entreprise a arrêté ses systèmes et alerté les utilisateurs de portefeuilles auto-hébergés liés à son service.
+og_description: Un chercheur a retracé l'envoi d'environ 3.23 BTC vers une adresse suspecte, tandis qu'Alby cherche à comprendre comment les pirates ont obtenu un accès.
+label: Sécurité
+summary: Alby a mis ses systèmes hors ligne après avoir confirmé que des fonds avaient été dérobés dans certains des portefeuilles Lightning qu'elle héberge.
+===
+
+Alby, une entreprise de portefeuilles Bitcoin, a confirmé le samedi 2 janvier 2027 que des pirates avaient dérobé des fonds à certains clients de son service d'hébergement Alby Cloud. L'entreprise avait arrêté ses systèmes plus tôt dans la journée et enquête sur cette intrusion, selon [The Hacker News](L1).
+
+Par précaution, Alby a également demandé aux personnes qui utilisent son portefeuille sur leur propre matériel et l'ont associé à un compte Alby de l'éteindre pour le moment. Elle n'a pas indiqué combien de clients avaient perdu de l'argent ni donné le montant total des fonds volés.
+
+!takeaways
+- Alby a confirmé que des fonds avaient été dérobés dans certains portefeuilles Alby Cloud.
+- Des chercheurs indépendants ont retracé l'envoi d'environ 3.23 BTC vers une adresse soupçonnée d'avoir reçu les bitcoins volés.
+- Alby a averti les utilisateurs de ne jamais partager une phrase de récupération ou un mot de passe.
+
+## Ce qu'Alby a annoncé
+
+Alby a révélé l'incident pour la première fois le 2 janvier à 3:40 UTC, soit le 1er janvier à 21:40, heure du Centre des États-Unis. Dans son message, l'entreprise indiquait que des pirates avaient accédé à certains de ses systèmes et que les instances hébergées d'Alby Hub étaient touchées, a rapporté [Crypto.news](L2). Cette annonce faisait suite aux plaintes d'utilisateurs ayant constaté la disparition de bitcoins de leur portefeuille.
+
+Un second message, publié à 10:55 UTC, a confirmé le vol. Alby a demandé aux clients d'Alby Cloud d'écrire à support@getalby.com et a indiqué qu'elle contacterait directement les utilisateurs concernés. Elle a aussi averti tout le monde de ne jamais partager une phrase de récupération ou un mot de passe. Une phrase de récupération est la liste de mots permettant de restaurer un portefeuille crypto, et quiconque la possède peut généralement s'emparer des fonds.
+
+!figure:alby_transfers_jan2
+
+## Des chercheurs ont retracé des centaines de transferts
+
+Alex Thorn, responsable de la recherche chez Galaxy, a recensé 449 paiements vers une seule adresse, pour un total d'environ 3.23 BTC, soit environ $152,000 au moment de son rapport. Les paiements ont commencé le 1er janvier à 18:13 UTC. Selon The Hacker News, 240 correspondaient au transfert de soldes de bitcoins détenus directement sur la blockchain, et 209 déplaçaient des fonds de canaux Lightning vers la blockchain.
+
+Un chiffre plus élevé, d'environ 4.3 BTC, a également circulé. The Hacker News a expliqué que ce total comptabilise certains bitcoins deux fois, car l'adresse a envoyé des fonds ailleurs et reçu le reste en retour sous forme de monnaie. Alby n'a pas publiquement relié cette adresse à l'intrusion, et les données publiques ne permettent pas d'établir à qui appartenaient tous les bitcoins de ces paiements.
+
+## Comment fonctionnent les portefeuilles Alby Hub
+
+Alby Hub est un portefeuille open source permettant d'exploiter un nœud Lightning. Le Lightning Network permet d'envoyer des paiements en bitcoins par des canaux de paiement sans enregistrer chaque paiement sur la blockchain principale de Bitcoin. Les clients du service cloud paient Alby pour que leur nœud reste en ligne, tandis que d'autres utilisateurs installent le logiciel sur leur propre ordinateur ou serveur.
+
+En auto-hébergement, l'utilisateur fait fonctionner lui-même le logiciel, mais le portefeuille peut tout de même être connecté à un compte Alby. Cette connexion facultative permet au compte web de servir d'interface à distance pour le portefeuille. La documentation d'Alby indique que la phrase de récupération est stockée sous forme chiffrée et protégée par le mot de passe de déverrouillage de l'utilisateur. Un portefeuille en fonctionnement doit néanmoins utiliser ses clés, de sorte que la sécurité de l'ordinateur qui l'héberge compte également.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## Ce qui a été demandé aux utilisateurs
+
+Pour les portefeuilles auto-hébergés liés à un compte Alby, l'entreprise demande d'éteindre temporairement le portefeuille. Alby n'a pas demandé à ces utilisateurs de fermer leurs canaux Lightning, de supprimer les données de leur portefeuille ou de déplacer leurs fonds. Certains utilisateurs de portefeuilles auto-hébergés ont aussi signalé des fonds manquants, selon Crypto.news, mais Alby n'a pas confirmé publiquement qu'un portefeuille extérieur à son service cloud avait été touché.
+
+Alby n'a pas expliqué comment les pirates sont entrés, quand les services seront rétablis ni à quelles conditions le redémarrage d'un portefeuille serait sûr. Ce type d'incident est souvent suivi de fausses propositions d'aide. Les utilisateurs doivent se fier aux annonces d'Alby et éviter d'envoyer les informations de leur compte à des personnes qui les contactent de manière inattendue.
+
+## Ce que cet incident signifie pour les débutants
+
+Cet épisode montre que chaque manière de conserver des bitcoins comporte des risques différents. Avec un portefeuille hébergé, l'utilisateur dépend des serveurs du fournisseur. Avec un portefeuille installé chez soi, l'utilisateur est responsable de l'appareil et de toutes les applications qui y sont connectées. Une plateforme d'échange comme [Coinbase](REF) conserve les actifs pour le compte de ses clients, ce qui soulève d'autres questions. Avant de choisir un service, il est utile de vérifier qui contrôle les clés et comment récupérer l'accès au compte. Cet article est fourni à titre informatif uniquement.
+
+!soft: À lire aussi : [Portefeuilles crypto avec ou sans conservation par un tiers](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) et [Relay suspend les transferts entre blockchains après une attaque](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

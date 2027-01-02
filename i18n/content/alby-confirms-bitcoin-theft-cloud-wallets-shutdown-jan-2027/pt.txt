@@ -1,0 +1,56 @@
+title: Alby confirma roubo de bitcoins de carteiras na nuvem e pede que alguns usuários desliguem carteiras próprias
+page_title: Alby confirma roubo de bitcoins e mantém carteiras fora do ar
+description: A Alby, provedora de carteiras Lightning, diz que invasores drenaram fundos de algumas carteiras na nuvem. A empresa desligou seus sistemas e alertou usuários de carteiras auto-hospedadas vinculadas ao serviço.
+og_description: Um pesquisador rastreou cerca de 3.23 BTC até um endereço suspeito, enquanto a Alby investiga como os invasores obtiveram acesso.
+label: Segurança
+summary: A Alby tirou seus sistemas do ar após confirmar que fundos foram drenados de algumas das carteiras Lightning hospedadas por ela.
+===
+
+A Alby, empresa de carteiras de bitcoin, confirmou no sábado, 2 de janeiro de 2027, que invasores haviam drenado fundos de alguns clientes de seu serviço de hospedagem Alby Cloud. A empresa desligou seus sistemas mais cedo no mesmo dia e está investigando a invasão, segundo o [The Hacker News](L1).
+
+Por precaução, a Alby também pediu que as pessoas que executam sua carteira em equipamentos próprios e a vincularam a uma conta Alby desligassem suas carteiras por enquanto. A empresa não informou quantos clientes perderam dinheiro nem divulgou o total de fundos roubados.
+
+!takeaways
+- A Alby confirmou que fundos foram drenados de algumas carteiras da Alby Cloud.
+- Pesquisadores externos rastrearam cerca de 3.23 BTC até um endereço suspeito de ter recebido os bitcoins roubados.
+- A Alby alertou os usuários para nunca compartilharem uma frase-semente ou uma senha.
+
+## O que a Alby anunciou
+
+A Alby divulgou o incidente pela primeira vez em 2 de janeiro, às 3:40 UTC, ou seja, em 1º de janeiro, às 21:40 no horário central dos Estados Unidos. Na publicação, a empresa disse que invasores haviam obtido acesso a alguns de seus sistemas e que as instâncias hospedadas do Alby Hub foram afetadas, conforme noticiou o [Crypto.news](L2). O anúncio veio após reclamações de usuários que perceberam a falta de bitcoins em suas carteiras.
+
+Uma nova mensagem, às 10:55 UTC, confirmou o roubo. A Alby orientou os clientes da Alby Cloud a escrever para support@getalby.com e disse que entraria em contato diretamente com os usuários afetados. Também alertou todos para nunca compartilharem uma frase-semente ou uma senha. A frase-semente é a lista de palavras que pode restaurar uma carteira de criptomoedas, e quem a tiver geralmente consegue ficar com os fundos.
+
+!figure:alby_transfers_jan2
+
+## Pesquisadores rastrearam centenas de transferências
+
+Alex Thorn, chefe de pesquisa da Galaxy, contabilizou 449 pagamentos para um único endereço, somando cerca de 3.23 BTC, o equivalente a aproximadamente $152,000 na época de seu relatório. Os pagamentos começaram em 1º de janeiro, às 18:13 UTC. Segundo o The Hacker News, 240 foram retiradas de saldos comuns de bitcoin mantidos na blockchain, e 209 transferiram fundos de canais Lightning para a blockchain.
+
+Um valor maior, de cerca de 4.3 BTC, também circulou. O The Hacker News informou que esse total conta alguns bitcoins duas vezes, porque o endereço enviou fundos adiante e recebeu o restante de volta como troco. A Alby não associou publicamente o endereço à invasão, e os registros públicos não determinam de quem eram todos os bitcoins desses pagamentos.
+
+## Como funcionam as carteiras Alby Hub
+
+O Alby Hub é uma carteira de código aberto para executar um nó Lightning. A Lightning Network permite enviar pagamentos em bitcoin por meio de canais de pagamento sem registrar cada pagamento na blockchain principal do Bitcoin. Os clientes do serviço em nuvem pagam à Alby para manter seu nó on-line, enquanto outros usuários instalam o programa em seu próprio computador ou servidor.
+
+Na auto-hospedagem, o usuário opera o programa, mas a carteira ainda pode ser conectada a uma conta Alby. Essa conexão opcional permite que a conta na web funcione como uma interface remota da carteira. A documentação da Alby diz que a frase de recuperação é armazenada de forma criptografada, protegida pela senha de desbloqueio do usuário. Ainda assim, uma carteira em funcionamento precisa usar suas chaves, então a segurança do computador que a hospeda também é importante.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## O que foi pedido aos usuários
+
+Para as carteiras auto-hospedadas vinculadas a uma conta Alby, a orientação da empresa é desligar a carteira temporariamente. A Alby não pediu que esses usuários fechassem seus canais Lightning, apagassem dados da carteira ou movimentassem seus fundos. Alguns usuários de carteiras auto-hospedadas também relataram o desaparecimento de fundos, segundo o Crypto.news, mas a Alby não confirmou publicamente se alguma carteira fora de seu serviço em nuvem foi afetada.
+
+A Alby não explicou como os invasores entraram, quando os serviços voltarão nem o que tornaria seguro reiniciar uma carteira. Incidentes como esse costumam ser seguidos por ofertas falsas de ajuda. Os usuários devem se basear nos anúncios da própria Alby e evitar enviar dados da conta a pessoas que entrem em contato inesperadamente.
+
+## O que o incidente significa para iniciantes
+
+O episódio mostra que diferentes formas de guardar bitcoins envolvem diferentes tipos de risco. Em uma carteira hospedada, o usuário depende dos servidores do provedor. Em uma carteira executada em casa, o usuário é responsável pelo dispositivo e por quaisquer aplicativos conectados a ela. Uma corretora como a [Coinbase](REF) mantém os ativos em nome de seus clientes, o que traz outras considerações. Antes de escolher qualquer serviço, vale verificar quem controla as chaves e como a conta pode ser recuperada. Este artigo é apenas informativo.
+
+!soft: Leia também: [Carteiras de criptomoedas custodiais e de autocustódia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) e [Relay pausa transferências entre blockchains após ataque](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

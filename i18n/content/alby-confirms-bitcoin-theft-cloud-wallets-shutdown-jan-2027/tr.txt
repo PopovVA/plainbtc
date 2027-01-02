@@ -1,0 +1,56 @@
+title: Alby, bulut cüzdanlarından Bitcoin çalındığını doğruladı ve kendi sunucusunda cüzdan çalıştıran bazı kullanıcılardan cüzdanlarını kapatmalarını istedi
+page_title: Alby Bitcoin hırsızlığını doğruladı, cüzdanları çevrimdışı tutuyor
+description: Lightning cüzdan sağlayıcısı Alby, saldırganların bazı bulut cüzdanlarındaki paraları boşalttığını açıkladı. Şirket sistemlerini kapattı ve hesabına bağlı kendi sunucusunda çalışan cüzdanların kullanıcılarını uyardı.
+og_description: Bir araştırmacı yaklaşık 3.23 BTC'nin şüpheli bir adrese gönderildiğini izlerken Alby, saldırganların nasıl erişim sağladığını araştırıyor.
+label: Güvenlik
+summary: Alby, barındırdığı bazı Lightning cüzdanlarındaki paraların çalındığını doğruladıktan sonra sistemlerini devre dışı bıraktı.
+===
+
+Bitcoin cüzdan şirketi Alby, 2 Ocak 2027 Cumartesi günü saldırganların Alby Cloud barındırma hizmetini kullanan bazı müşterilerin paralarını boşalttığını doğruladı. [The Hacker News](L1) haberine göre şirket, aynı gün daha önce sistemlerini kapattı ve ihlali araştırıyor.
+
+Alby ayrıca önlem olarak, cüzdanını kendi donanımında çalıştıran ve bir Alby hesabına bağlayan kişilerden şimdilik cüzdanlarını kapatmalarını istedi. Şirket kaç müşterinin para kaybettiğini açıklamadı ve çalınan paraların toplamını bildirmedi.
+
+!takeaways
+- Alby, bazı Alby Cloud cüzdanlarındaki paraların boşaltıldığını doğruladı.
+- Bağımsız araştırmacılar, çalınan Bitcoin'leri aldığı düşünülen bir adrese yaklaşık 3.23 BTC gönderildiğini tespit etti.
+- Alby, kullanıcıları kurtarma kelimelerini veya parolalarını asla paylaşmamaları konusunda uyardı.
+
+## Alby ne açıkladı?
+
+Alby olayı ilk kez 2 Ocak'ta 3:40 UTC'de, yani ABD'nin orta kesim saatiyle 1 Ocak'ta 21:40'ta duyurdu. [Crypto.news](L2) haberine göre şirket paylaşımında, saldırganların bazı sistemlerine erişim sağladığını ve barındırılan Alby Hub kurulumlarının etkilendiğini belirtti. Açıklama, cüzdanlarında Bitcoin eksildiğini fark eden kullanıcıların şikâyetlerinin ardından geldi.
+
+10:55 UTC'deki ikinci bir mesaj hırsızlığı doğruladı. Alby, Alby Cloud müşterilerinden support@getalby.com adresine yazmalarını istedi ve etkilenen kullanıcılarla doğrudan iletişime geçeceğini söyledi. Ayrıca herkesi kurtarma kelimelerini veya parolasını asla paylaşmaması konusunda uyardı. Kurtarma kelimeleri, bir kripto cüzdanı geri yükleyebilen kelime listesidir ve bu listeye sahip olan kişi genellikle paralara erişebilir.
+
+!figure:alby_transfers_jan2
+
+## Araştırmacılar yüzlerce transferi izledi
+
+Galaxy'nin araştırma birimini yöneten Alex Thorn, tek bir adrese toplam yaklaşık 3.23 BTC taşıyan 449 ödeme saydı. Bu tutar, raporunu yayımladığı sırada yaklaşık $152,000 değerindeydi. Ödemeler 1 Ocak'ta 18:13 UTC'de başladı. The Hacker News'e göre bunların 240'ı blokzincir üzerindeki normal Bitcoin bakiyelerinin boşaltılmasıydı, 209'u ise Lightning kanallarındaki paraları blokzincire aktardı.
+
+Yaklaşık 4.3 BTC'lik daha yüksek bir rakam da dolaşıma girdi. The Hacker News, adres paraları başka bir yere gönderip kalanını para üstü olarak geri aldığı için bu toplamda bazı Bitcoin'lerin iki kez sayıldığını bildirdi. Alby bu adresi kamuoyu önünde ihlalle ilişkilendirmedi. Herkese açık kayıtlar da bu ödemelerdeki tüm Bitcoin'lerin kime ait olduğunu ortaya koymuyor.
+
+## Alby Hub cüzdanları nasıl çalışır?
+
+Alby Hub, bir Lightning düğümü çalıştırmaya yarayan açık kaynaklı bir cüzdandır. Lightning Network, her ödemeyi ana Bitcoin blokzincirine kaydetmeden ödeme kanalları üzerinden Bitcoin gönderilmesini sağlar. Bulut hizmetinin müşterileri, düğümlerinin çevrimiçi kalması için Alby'ye ödeme yapar. Diğer kullanıcılar ise yazılımı kendi bilgisayarlarına veya sunucularına kurar.
+
+Kendi bünyesinde barındırmada yazılımı kullanıcı çalıştırır, ancak cüzdan yine de bir Alby hesabına bağlanabilir. Bu isteğe bağlı bağlantı, web hesabının cüzdan için uzaktan erişim arayüzü olarak kullanılmasını sağlar. Alby'nin belgelerine göre kurtarma kelimeleri, kullanıcının kilit açma parolasıyla korunan şifrelenmiş bir biçimde saklanır. Bununla birlikte çalışan bir cüzdanın anahtarlarını kullanması gerekir, bu nedenle cüzdanı barındıran bilgisayarın güvenliği de önemlidir.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## Kullanıcılardan ne istendi?
+
+Bir Alby hesabına bağlı, kullanıcının kendi bünyesinde barındırdığı cüzdanlar için şirketin talimatı cüzdanı geçici olarak kapatmaktır. Alby bu kullanıcılardan Lightning kanallarını kapatmalarını, cüzdan verilerini silmelerini veya paralarını taşımalarını istemedi. Crypto.news'e göre kendi cüzdanını barındıran bazı kullanıcılar da para kaybı bildirdi, ancak Alby bulut hizmeti dışındaki herhangi bir cüzdanın etkilenip etkilenmediğini kamuoyuna açıklamadı.
+
+Alby, saldırganların nasıl girdiğini, hizmetlerin ne zaman geri geleceğini veya bir cüzdanı yeniden başlatmanın hangi koşullarda güvenli olacağını açıklamadı. Bu tür olayların ardından sıklıkla sahte yardım teklifleri ortaya çıkar. Kullanıcılar Alby'nin kendi duyurularını esas almalı ve kendileriyle beklenmedik şekilde iletişime geçen kişilere hesap bilgilerini göndermemelidir.
+
+## Olay yeni başlayanlar için ne anlama geliyor?
+
+Bu olay, Bitcoin saklamanın farklı yollarının farklı türde riskler taşıdığını gösteriyor. Barındırılan bir cüzdanda kullanıcı, sağlayıcının sunucularına bağlıdır. Evde çalıştırılan bir cüzdanda ise kullanıcı cihazdan ve ona bağlı tüm uygulamalardan sorumludur. [Coinbase](REF) gibi bir borsa, varlıkları müşterileri adına saklar ve bu da başka hususları gündeme getirir. Herhangi bir hizmeti seçmeden önce anahtarları kimin kontrol ettiğini ve hesaba erişimin nasıl kurtarılabileceğini öğrenmek faydalıdır. Bu makale yalnızca bilgilendirme amaçlıdır.
+
+!soft: İlgili içerikler: [Saklamalı ve kişisel saklamalı kripto cüzdanlar](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) ve [Relay, güvenlik açığı saldırısının ardından zincirler arası transferleri durdurdu](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

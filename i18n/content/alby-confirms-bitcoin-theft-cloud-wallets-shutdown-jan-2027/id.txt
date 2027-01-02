@@ -1,0 +1,56 @@
+title: Alby mengonfirmasi pencurian Bitcoin dari dompet cloud dan meminta sebagian pengguna mematikan dompet yang dijalankan sendiri
+page_title: Alby mengonfirmasi pencurian Bitcoin dan tetap menonaktifkan dompet
+description: Alby, penyedia dompet Lightning, mengatakan bahwa penyerang telah menguras dana dari sejumlah dompet cloud. Perusahaan ini mematikan sistemnya dan memperingatkan pengguna dompet mandiri yang terhubung ke layanannya.
+og_description: Seorang peneliti melacak sekitar 3.23 BTC ke satu alamat yang mencurigakan, sementara Alby menyelidiki cara penyerang memperoleh akses.
+label: Keamanan
+summary: Alby menonaktifkan sistemnya setelah mengonfirmasi bahwa dana dikuras dari sejumlah dompet Lightning yang dihosting olehnya.
+===
+
+Perusahaan dompet Bitcoin, Alby, pada Sabtu, 2 Januari 2027, mengonfirmasi bahwa penyerang telah menguras dana milik sejumlah pelanggan layanan hosting Alby Cloud. Perusahaan mematikan sistemnya lebih awal pada hari yang sama dan sedang menyelidiki pembobolan tersebut, menurut [The Hacker News](L1).
+
+Sebagai langkah pencegahan, Alby juga meminta orang yang menjalankan dompetnya di perangkat sendiri dan telah menghubungkannya ke akun Alby untuk mematikan dompet mereka untuk sementara. Alby belum mengungkapkan berapa banyak pelanggan yang kehilangan uang atau memberikan jumlah total dana yang dicuri.
+
+!takeaways
+- Alby mengonfirmasi bahwa dana dikuras dari sejumlah dompet Alby Cloud.
+- Peneliti eksternal melacak sekitar 3.23 BTC ke satu alamat yang diduga menerima Bitcoin curian.
+- Alby memperingatkan pengguna agar tidak pernah membagikan frasa pemulihan atau kata sandi.
+
+## Apa yang diumumkan Alby
+
+Alby pertama kali mengungkapkan insiden ini pada 2 Januari pukul 3:40 UTC, atau 1 Januari pukul 21:40 waktu bagian tengah Amerika Serikat. Dalam unggahannya, perusahaan menyatakan bahwa penyerang telah memperoleh akses ke sebagian sistemnya dan bahwa instalasi Alby Hub yang dihosting terdampak, seperti dilaporkan [Crypto.news](L2). Pengungkapan ini muncul setelah pengguna mengeluh karena menemukan Bitcoin hilang dari dompet mereka.
+
+Pesan lanjutan pada pukul 10:55 UTC mengonfirmasi pencurian tersebut. Alby meminta pelanggan Alby Cloud mengirim email ke support@getalby.com dan mengatakan akan menghubungi pengguna yang terdampak secara langsung. Perusahaan juga memperingatkan semua orang agar tidak pernah membagikan frasa pemulihan atau kata sandi. Frasa pemulihan adalah daftar kata yang dapat digunakan untuk memulihkan dompet kripto, dan siapa pun yang memilikinya biasanya dapat mengambil dana di dalamnya.
+
+!figure:alby_transfers_jan2
+
+## Peneliti melacak ratusan transfer
+
+Alex Thorn, yang memimpin bagian riset di Galaxy, menghitung 449 pembayaran ke satu alamat dengan total sekitar 3.23 BTC, senilai kurang lebih $152,000 saat laporannya dibuat. Pembayaran dimulai pada 1 Januari pukul 18:13 UTC. Menurut The Hacker News, 240 di antaranya merupakan penarikan saldo Bitcoin biasa di blockchain, sedangkan 209 lainnya memindahkan dana dari saluran Lightning ke blockchain.
+
+Angka yang lebih tinggi, sekitar 4.3 BTC, juga beredar. The Hacker News melaporkan bahwa total tersebut menghitung sebagian Bitcoin dua kali karena alamat itu mengirim dana ke tempat lain dan menerima sisanya kembali sebagai kembalian. Alby belum secara terbuka mengaitkan alamat tersebut dengan pembobolan ini, dan catatan publik tidak menunjukkan siapa pemilik seluruh Bitcoin dalam pembayaran tersebut.
+
+## Cara kerja dompet Alby Hub
+
+Alby Hub adalah dompet sumber terbuka untuk menjalankan node Lightning. Lightning Network memungkinkan orang mengirim pembayaran Bitcoin melalui saluran pembayaran tanpa mencatat setiap pembayaran di blockchain utama Bitcoin. Pelanggan layanan cloud membayar Alby agar node mereka tetap online, sedangkan pengguna lain memasang perangkat lunak ini di komputer atau server mereka sendiri.
+
+Menjalankan sendiri berarti pengguna mengoperasikan perangkat lunaknya, tetapi dompet tersebut masih dapat dihubungkan ke akun Alby. Koneksi opsional ini memungkinkan akun web berfungsi sebagai antarmuka jarak jauh untuk dompet. Dokumentasi Alby menyatakan bahwa frasa pemulihan disimpan dalam bentuk terenkripsi dan dilindungi oleh kata sandi pembuka kunci milik pengguna. Namun, dompet yang sedang berjalan tetap perlu menggunakan kuncinya, sehingga keamanan komputer yang menjalankannya juga penting.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## Apa yang diminta dari pengguna
+
+Untuk dompet mandiri yang terhubung ke akun Alby, instruksi perusahaan adalah mematikan dompet untuk sementara. Alby tidak meminta pengguna tersebut menutup saluran Lightning, menghapus data dompet, atau memindahkan dana. Menurut Crypto.news, sejumlah pengguna dompet mandiri juga melaporkan dana hilang, tetapi Alby belum mengonfirmasi secara terbuka apakah ada dompet di luar layanan cloud-nya yang terdampak.
+
+Alby belum menjelaskan cara penyerang masuk, kapan layanan akan kembali tersedia, atau kondisi apa yang membuat dompet aman untuk dijalankan kembali. Insiden seperti ini sering diikuti penawaran bantuan palsu. Pengguna sebaiknya mengandalkan pengumuman Alby sendiri dan menghindari pengiriman detail akun kepada orang yang tiba-tiba menghubungi mereka.
+
+## Arti insiden ini bagi pemula
+
+Peristiwa ini menunjukkan bahwa setiap cara menyimpan Bitcoin membawa risiko yang berbeda. Pada dompet yang dihosting, pengguna bergantung pada server penyedia. Pada dompet yang dijalankan di rumah, pengguna bertanggung jawab atas perangkat dan semua aplikasi yang terhubung ke dompet tersebut. Bursa seperti [Coinbase](REF) menyimpan aset atas nama pelanggannya, yang memiliki pertimbangan tersendiri. Sebelum memilih layanan apa pun, ada baiknya memeriksa siapa yang mengendalikan kunci dan bagaimana akun dapat dipulihkan. Artikel ini hanya untuk tujuan informasi.
+
+!soft: Bacaan terkait: [Penjelasan dompet kripto kustodian dan kustodi mandiri](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) dan [Relay menghentikan sementara transfer lintas rantai setelah eksploitasi](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

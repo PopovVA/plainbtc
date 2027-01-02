@@ -10951,6 +10951,8 @@ def build_wlf_hearing_dec15():
 
 
 BUILDERS = {
+    "alby-confirms-bitcoin-theft-cloud-wallets-shutdown-jan-2027": "morning_jan2",
+    "peckshield-december-2026-crypto-hacks-206-million-86-incidents": "morning_jan2",
     "bitcoin-falls-below-48000-briefly-under-47000-jan-1-2027": "evening_jan1",
     "china-cross-border-gambling-rules-crypto-transfers-jan-2027": "evening_jan1",
     "north-carolina-crypto-atm-limits-refunds-scam-warnings-jan-2027": "afternoon_jan1",
@@ -13342,6 +13344,9 @@ def build_bip363_dec16():
 
 
 def build_slug(slug: str, btc=None):
+    if slug in ("alby-confirms-bitcoin-theft-cloud-wallets-shutdown-jan-2027", "peckshield-december-2026-crypto-hacks-206-million-86-incidents"):
+        from make_morning_figures_jan2 import build as build_morning_jan2
+        return build_morning_jan2(slug)
     if slug in ("bitcoin-falls-below-48000-briefly-under-47000-jan-1-2027", "china-cross-border-gambling-rules-crypto-transfers-jan-2027"):
         from make_evening_figures_jan1 import build as build_evening_jan1
         return build_evening_jan1(slug)

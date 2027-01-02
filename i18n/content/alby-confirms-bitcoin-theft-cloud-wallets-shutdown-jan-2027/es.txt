@@ -1,0 +1,56 @@
+title: Alby confirma el robo de bitcoins de carteras en la nube y pide a algunos usuarios que apaguen las que alojan por su cuenta
+page_title: Alby confirma el robo de bitcoins y mantiene sus carteras fuera de servicio
+description: Alby, proveedor de carteras para Lightning, afirma que unos atacantes sustrajeron fondos de algunas carteras en la nube. La empresa ha apagado sus sistemas y ha advertido a los usuarios de carteras autoalojadas vinculadas a su servicio.
+og_description: Un investigador rastreó unos 3.23 BTC hasta una dirección sospechosa, mientras Alby investiga cómo accedieron los atacantes.
+label: Seguridad
+summary: Alby ha desconectado sus sistemas tras confirmar que se sustrajeron fondos de algunas de las carteras Lightning que aloja.
+===
+
+La empresa de carteras de bitcoin Alby confirmó el sábado 2 de enero de 2027 que unos atacantes habían sustraído fondos de algunos clientes de su servicio de alojamiento Alby Cloud. La empresa apagó sus sistemas antes ese mismo día y está investigando la intrusión, según [The Hacker News](L1).
+
+Como medida de precaución, Alby también pidió a quienes ejecutan su cartera en equipos propios y la tienen vinculada a una cuenta de Alby que la apagaran por ahora. No ha informado de cuántos clientes perdieron dinero ni ha dado una cifra total de los fondos robados.
+
+!takeaways
+- Alby confirmó que se sustrajeron fondos de algunas carteras de Alby Cloud.
+- Investigadores externos rastrearon unos 3.23 BTC hasta una dirección que presuntamente recibió los bitcoins robados.
+- Alby advirtió a los usuarios que nunca compartan una frase semilla ni una contraseña.
+
+## Qué anunció Alby
+
+Alby dio a conocer el incidente por primera vez el 2 de enero a las 3:40 UTC, es decir, el 1 de enero a las 21:40, hora central de Estados Unidos. En su publicación, la empresa dijo que los atacantes habían accedido a algunos de sus sistemas y que las instancias alojadas de Alby Hub estaban afectadas, según informó [Crypto.news](L2). El anuncio llegó después de las quejas de usuarios que descubrieron que faltaban bitcoins en sus carteras.
+
+Un segundo mensaje, publicado a las 10:55 UTC, confirmó el robo. Alby indicó a los clientes de Alby Cloud que escribieran a support@getalby.com y afirmó que contactaría directamente con los usuarios afectados. También advirtió a todos que nunca compartieran una frase semilla ni una contraseña. Una frase semilla es la lista de palabras que permite restaurar una cartera de criptomonedas, y quien la tenga normalmente puede quedarse con los fondos.
+
+!figure:alby_transfers_jan2
+
+## Los investigadores rastrearon cientos de transferencias
+
+Alex Thorn, responsable de investigación de Galaxy, contabilizó 449 pagos a una sola dirección por un total de unos 3.23 BTC, equivalentes a aproximadamente $152,000 en el momento de su informe. Los pagos comenzaron el 1 de enero a las 18:13 UTC. Según The Hacker News, 240 consistieron en retiradas de saldos de bitcoin mantenidos directamente en la cadena y 209 trasladaron fondos de canales Lightning a la cadena de bloques.
+
+También circuló una cifra mayor, de unos 4.3 BTC. The Hacker News informó de que ese total cuenta dos veces algunos bitcoins, porque la dirección envió fondos a otro lugar y recibió de vuelta el resto como cambio. Alby no ha vinculado públicamente esa dirección con la intrusión, y los registros públicos no permiten determinar a quién pertenecían todos los bitcoins de esos pagos.
+
+## Cómo funcionan las carteras Alby Hub
+
+Alby Hub es una cartera de código abierto para ejecutar un nodo Lightning. La red Lightning permite enviar pagos en bitcoin mediante canales de pago sin registrar cada pago en la cadena de bloques principal de Bitcoin. Los clientes del servicio en la nube pagan a Alby para que mantenga su nodo en línea, mientras que otros usuarios instalan el programa en su propio ordenador o servidor.
+
+El autoalojamiento significa que el usuario opera el programa, pero la cartera aún puede conectarse a una cuenta de Alby. Esa conexión opcional permite usar la cuenta web como interfaz remota para la cartera. La documentación de Alby indica que la frase de recuperación se almacena cifrada y protegida por la contraseña de desbloqueo del usuario. Sin embargo, una cartera en funcionamiento necesita usar sus claves, por lo que la seguridad del ordenador que la aloja también es importante.
+
+!mid_cta
+
+!figure:alby_guidance_jan2
+
+## Qué se ha pedido a los usuarios
+
+Para las carteras autoalojadas vinculadas a una cuenta de Alby, la instrucción de la empresa es apagarlas temporalmente. Alby no pidió a esos usuarios que cerraran sus canales Lightning, borraran los datos de la cartera ni movieran sus fondos. Algunos usuarios de carteras autoalojadas también informaron de la pérdida de fondos, según Crypto.news, pero Alby no ha confirmado públicamente si se vio afectada alguna cartera ajena a su servicio en la nube.
+
+Alby no ha explicado cómo entraron los atacantes, cuándo volverán a funcionar los servicios ni qué condiciones permitirían reiniciar una cartera de forma segura. A menudo, tras incidentes como este aparecen falsas ofertas de ayuda. Los usuarios deberían basarse en los anuncios de la propia Alby y evitar enviar datos de su cuenta a personas que los contacten inesperadamente.
+
+## Qué implica este incidente para quienes empiezan
+
+Este episodio muestra que cada forma de guardar bitcoins conlleva distintos tipos de riesgo. Con una cartera alojada, el usuario depende de los servidores del proveedor. Con una cartera que funciona en casa, el usuario es responsable del dispositivo y de las aplicaciones conectadas a ella. Un exchange como [Coinbase](REF) custodia los activos de sus clientes, lo que plantea otras consideraciones. Antes de elegir cualquier servicio, conviene comprobar quién controla las claves y cómo se puede recuperar la cuenta. Este artículo tiene únicamente fines informativos.
+
+!soft: Lecturas relacionadas: [Carteras de criptomonedas con y sin custodia](/articles/what-is-a-crypto-wallet-custodial-vs-self-custody) y [Relay pausa las transferencias entre cadenas tras un ataque](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

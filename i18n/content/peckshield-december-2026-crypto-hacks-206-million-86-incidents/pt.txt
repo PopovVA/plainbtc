@@ -1,0 +1,58 @@
+title: Perdas com ataques a criptomoedas caíram 25% em dezembro, para $206 milhões, mas incidentes atingiram recorde de 2026
+page_title: Ataques a criptomoedas em dezembro: $206 milhões perdidos em 86 incidentes
+description: A PeckShield contabilizou 86 grandes ataques a criptomoedas em dezembro de 2026, o maior número mensal do ano passado, com perdas de $206.1 milhões, lideradas pelo incidente de Natal na Coinbase.
+og_description: As perdas financeiras com ataques a criptomoedas caíram em relação a novembro, enquanto o número de grandes incidentes subiu para 86.
+label: Segurança
+summary: Segundo a PeckShield, ataques a criptomoedas causaram cerca de $206.1 milhões em perdas em dezembro, em 86 grandes incidentes.
+===
+
+Ataques a criptomoedas causaram cerca de $206.1 milhões em perdas em 86 grandes incidentes em dezembro de 2026, informou a empresa de segurança de blockchain PeckShield. O valor foi cerca de 25% menor que em novembro, quando as perdas chegaram a $274.9 milhões, mas o número de incidentes foi o maior de qualquer mês de 2026, segundo o [Cointelegraph](L1) e o [Crypto Briefing](L2).
+
+A PeckShield é uma empresa de segurança de blockchain que publica alertas sobre ataques e um balanço mensal. O maior caso de dezembro em sua contagem foi o incidente de Natal na corretora americana Coinbase.
+
+!takeaways
+- As perdas de dezembro foram de cerca de $206.1 milhões, uma queda de aproximadamente 25% em relação a novembro.
+- Os 86 grandes incidentes superaram o total de qualquer outro mês de 2026.
+- Os dez maiores incidentes responderam por aproximadamente 86% das perdas do mês.
+
+## Os maiores incidentes de dezembro
+
+A PeckShield estimou a perda da Coinbase em cerca de $80 milhões e classificou o incidente como o nono maior ataque a criptomoedas de 2026. A própria Coinbase informou uma perda maior, de cerca de $87.5 milhões em recursos da empresa. Segundo o Crypto Briefing, os ativos dos clientes não teriam sido afetados.
+
+Na sequência vieram Bitpanda, com cerca de $37 milhões, Paribu, com cerca de $13.58 milhões, e Bittensor, com cerca de $12.34 milhões, informou o Crypto Briefing. Juntos, os dez maiores incidentes representaram aproximadamente 86% de todas as perdas registradas no mês. Isso significa que poucos ataques concentraram a maior parte do valor perdido, embora também tenham ocorrido dezenas de incidentes menores.
+
+!figure:peckshield_top_jan2
+
+## De onde o dinheiro foi roubado
+
+Instituições e corretoras centralizadas responderam por cerca de $137 milhões, ou 66.5% das perdas de dezembro. Corretoras centralizadas são empresas que guardam as criptomoedas dos clientes e operam as negociações em seus próprios sistemas. As pontes, que movem ativos de uma blockchain para outra, responderam por aproximadamente $35 milhões, ou 17%.
+
+O ataque à Coinbase envolveu uma falha na forma como a corretora verificava depósitos na rede Solana. O Cointelegraph informou que o invasor tentou fazer 298 depósitos fraudulentos em 54 contas. A Coinbase disse que seus sistemas de monitoramento detectaram a falha em oito minutos e que levou 34 minutos para interromper o crédito dos depósitos falsos.
+
+## Mais incidentes, perdas menores
+
+A PeckShield havia contabilizado 56 grandes ataques em outubro e 64 em novembro, segundo uma análise da [StalkChain](L3) baseada nas publicações mensais da empresa. Portanto, os 86 de dezembro deram continuidade à tendência de alta no número de ataques. A mesma análise observou que os dez maiores incidentes somaram $176.65 milhões, restando cerca de $29.45 milhões para os outros 76.
+
+Olhar apenas para o valor total poderia dar a impressão de que o setor de criptomoedas ficou mais seguro em dezembro. O número de incidentes aponta em outra direção. Um mede quanto valor foi levado, e o outro mede a frequência com que os ataques tiveram sucesso.
+
+!mid_cta
+
+!figure:peckshield_months_jan2
+
+## Por que as empresas de segurança informam números diferentes
+
+Outra empresa de segurança, a CertiK, estimou as perdas de dezembro em $179.6 milhões em 79 incidentes, informou a StalkChain. As empresas diferem quanto aos incidentes que incluem e ao momento em que calculam o valor em dólares dos tokens roubados. Algumas também reduzem seus números quando os fundos são recuperados ou congelados.
+
+As estimativas mensais também podem mudar depois. A StalkChain observou que a PeckShield inicialmente informou perdas de $268.8 milhões em novembro, antes de revisar o valor para $274.9 milhões. O Cointelegraph disse que os dados disponíveis não mostravam quanto do total de dezembro havia sido recuperado.
+
+## O que isso significa para os usuários comuns
+
+Um relatório mensal não informa a uma pessoa se determinada empresa ou carteira é segura. No entanto, pode motivar os usuários a rever como armazenam suas criptomoedas. Seja para quem negocia na [Coinbase](REF), usa outra corretora ou movimenta ativos por uma ponte, vale entender quem detém os fundos em cada etapa e o que acontece se esse serviço for atacado.
+
+Usar uma senha exclusiva e autenticação de dois fatores, manter as frases de recuperação em sigilo e ter cautela com novos aplicativos de criptomoedas pode reduzir alguns riscos pessoais. Essas medidas não impedem todas as invasões a uma empresa. Os ataques de janeiro, incluindo a invasão divulgada pela Alby, serão contabilizados separadamente do total de dezembro. Este artigo é apenas informativo e não constitui aconselhamento financeiro.
+
+!soft: Leia também: [Coinbase confirma perda de $87.5 milhões no Natal](/articles/coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026) e [Relay pausa transferências entre blockchains após ataque](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure

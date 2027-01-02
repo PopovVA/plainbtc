@@ -1,0 +1,58 @@
+title: Kerugian akibat peretasan kripto pada Desember turun 25% menjadi $206 juta, tetapi jumlah insiden tertinggi sepanjang 2026
+page_title: Peretasan kripto Desember: kerugian $206 juta dalam 86 insiden
+description: PeckShield mencatat 86 peretasan kripto besar pada Desember 2026, jumlah terbanyak dalam satu bulan selama tahun lalu, dengan kerugian $206.1 juta yang terbesar berasal dari insiden Natal di Coinbase.
+og_description: Nilai kerugian akibat peretasan kripto turun dibandingkan November, sementara jumlah insiden besar naik menjadi 86.
+label: Keamanan
+summary: Menurut PeckShield, peretasan kripto menyebabkan kerugian sekitar $206.1 juta pada Desember melalui 86 insiden besar.
+===
+
+Peretasan kripto menyebabkan kerugian sekitar $206.1 juta melalui 86 insiden besar pada Desember 2026, menurut laporan perusahaan keamanan blockchain PeckShield. Nilai tersebut sekitar 25% lebih rendah daripada November, ketika kerugian mencapai $274.9 juta, tetapi jumlah insidennya merupakan yang tertinggi dibandingkan semua bulan pada 2026, menurut [Cointelegraph](L1) dan [Crypto Briefing](L2).
+
+PeckShield adalah perusahaan keamanan blockchain yang menerbitkan peringatan tentang serangan dan menyusun laporan bulanan. Kasus Desember terbesar dalam catatannya adalah insiden Natal di bursa Amerika Serikat, Coinbase.
+
+!takeaways
+- Kerugian pada Desember sekitar $206.1 juta, turun sekitar 25% dari November.
+- Jumlah 86 insiden besar lebih banyak daripada bulan mana pun pada 2026.
+- Sepuluh insiden terbesar mencakup sekitar 86% kerugian bulan tersebut.
+
+## Insiden terbesar pada Desember
+
+PeckShield memperkirakan kerugian Coinbase sekitar $80 juta dan menempatkan insiden itu di peringkat kesembilan peretasan kripto terbesar pada 2026. Coinbase sendiri melaporkan kerugian yang lebih tinggi, yaitu sekitar $87.5 juta dari dana perusahaan. Menurut laporan yang dikutip Crypto Briefing, aset pelanggan tidak terdampak.
+
+Kasus terbesar berikutnya adalah Bitpanda dengan sekitar $37 juta, Paribu dengan sekitar $13.58 juta, dan Bittensor dengan sekitar $12.34 juta, menurut Crypto Briefing. Secara keseluruhan, sepuluh insiden terbesar mencakup sekitar 86% dari seluruh kerugian yang dilaporkan pada bulan itu. Artinya, sejumlah kecil serangan menyebabkan sebagian besar nilai kerugian, meskipun puluhan insiden yang lebih kecil juga terjadi.
+
+!figure:peckshield_top_jan2
+
+## Dari mana uang dicuri
+
+Institusi dan bursa terpusat mencakup sekitar $137 juta, atau 66.5% dari kerugian pada Desember. Bursa terpusat adalah perusahaan yang menyimpan kripto pelanggan dan menangani perdagangan di sistem mereka sendiri. Jembatan, yang memindahkan aset dari satu blockchain ke blockchain lain, mencakup sekitar $35 juta, atau 17%.
+
+Serangan terhadap Coinbase melibatkan celah dalam cara bursa tersebut memverifikasi setoran di jaringan Solana. Cointelegraph melaporkan bahwa penyerang mencoba melakukan 298 setoran palsu melalui 54 akun. Coinbase mengatakan sistem pemantauannya mendeteksi celah tersebut dalam delapan menit, dan diperlukan 34 menit untuk menghentikan penambahan saldo dari setoran palsu.
+
+## Lebih banyak insiden, kerugian lebih kecil
+
+PeckShield mencatat 56 peretasan besar pada Oktober dan 64 pada November, menurut analisis [StalkChain](L3) berdasarkan unggahan bulanan perusahaan tersebut. Dengan demikian, 86 insiden pada Desember melanjutkan tren kenaikan jumlah serangan. Analisis yang sama mencatat bahwa sepuluh insiden terbesar berjumlah $176.65 juta, sehingga tersisa sekitar $29.45 juta untuk 76 insiden lainnya.
+
+Jika hanya melihat total nilai kerugian, orang bisa mendapat kesan bahwa dunia kripto menjadi lebih aman pada Desember. Jumlah insiden menunjukkan arah yang berbeda. Ukuran pertama menunjukkan berapa banyak nilai yang dicuri, sedangkan ukuran kedua menunjukkan seberapa sering serangan berhasil.
+
+!mid_cta
+
+!figure:peckshield_months_jan2
+
+## Mengapa perusahaan keamanan melaporkan angka yang berbeda
+
+Perusahaan keamanan lain, CertiK, mencatat kerugian Desember sebesar $179.6 juta dalam 79 insiden, menurut StalkChain. Setiap perusahaan berbeda dalam menentukan insiden yang dimasukkan dan waktu perhitungan nilai dolar dari token yang dicuri. Sebagian juga mengurangi angka mereka ketika dana berhasil dipulihkan atau dibekukan.
+
+Perkiraan bulanan juga dapat berubah kemudian. StalkChain mencatat bahwa PeckShield awalnya melaporkan kerugian November sebesar $268.8 juta sebelum merevisi angka tersebut menjadi $274.9 juta. Cointelegraph mengatakan bahwa data yang tersedia tidak menunjukkan berapa banyak dari total kerugian Desember yang telah dipulihkan.
+
+## Arti laporan ini bagi pengguna sehari-hari
+
+Laporan bulanan tidak memberi tahu seseorang apakah perusahaan atau dompet tertentu aman. Namun, laporan ini dapat mendorong pengguna untuk meninjau cara mereka menyimpan kripto. Baik seseorang bertransaksi di [Coinbase](REF), menggunakan bursa lain, maupun memindahkan aset melalui jembatan, ada baiknya memahami siapa yang memegang dana pada setiap tahap dan apa yang terjadi jika layanan tersebut diserang.
+
+Menggunakan kata sandi unik dan autentikasi dua faktor, merahasiakan frasa pemulihan, serta berhati-hati terhadap aplikasi kripto baru dapat mengurangi beberapa risiko pribadi. Langkah-langkah ini tidak dapat mencegah semua pembobolan di sebuah perusahaan. Serangan pada Januari, termasuk pembobolan yang diungkapkan Alby, akan dihitung terpisah dari total Desember. Artikel ini hanya untuk tujuan informasi dan bukan merupakan saran keuangan.
+
+!soft: Bacaan terkait: [Coinbase mengonfirmasi kerugian Natal sebesar $87.5 juta](/articles/coinbase-report-confirms-87-5-million-christmas-loss-new-solana-safeguards-dec-2026) dan [Relay menghentikan sementara transfer lintas rantai setelah eksploitasi](/articles/relay-pauses-cross-chain-transfers-10-9-million-exploit-jan-2027).
+
+!end_cta
+
+!disclosure
